@@ -304,26 +304,7 @@ const oasis_village = {
 
 function buildLibraryMap() {
   const W = 35, H = 30;
-  const m = [];
-  for (let y = 0; y < H; y++) {
-    const row = [];
-    for (let x = 0; x < W; x++) {
-      let tile = SAND;
-      // Stone courtyard (grass tiles) in center
-      if (x >= 10 && x <= 24 && y >= 8 && y <= 22) tile = GRASS;
-      // Inner reading garden
-      if (x >= 14 && x <= 20 && y >= 12 && y <= 18) tile = GRASS;
-      // Small reflecting pool
-      if (x >= 16 && x <= 18 && y >= 14 && y <= 16) tile = WATER;
-      // Garden path entrance from south
-      if (x >= 16 && x <= 18 && y >= 22 && y <= 29) tile = GRASS;
-      // Garden path to north
-      if (x >= 16 && x <= 18 && y >= 0 && y <= 8) tile = GRASS;
-      row.push(tile);
-    }
-    m.push(row);
-  }
-  return m;
+  return Array.from({ length: H }, () => Array(W).fill(SAND));
 }
 
 const ancient_library = {
@@ -340,76 +321,44 @@ const ancient_library = {
 
   objects: [
     // Library building structures — temple structures (BLDG-02)
-    { key: 'kenmi-desert-temple-desert-temple', x: 14, y: 5, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-desert-temple-desert-temple', x: 20, y: 5, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-desert-houses-desert-house-1.4', x: 8, y: 10, collide: true, collideW: 180, collideH: 80 },
-    { key: 'kenmi-desert-houses-desert-house-2.4', x: 26, y: 10, collide: true, collideW: 180, collideH: 80 },
-    // Obelisk pillars lining courtyard
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 10, y: 8, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 10, y: 14, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 10, y: 20, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 24, y: 8, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 24, y: 14, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 24, y: 20, collide: true, collideW: 20, collideH: 20 },
-    // Broken obelisks for ruins atmosphere
-    { key: 'kenmi-desert-temple-desert-obelisk-small-2', x: 6, y: 4, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-2', x: 28, y: 4, collide: true, collideW: 20, collideH: 20 },
-    // Trees around library
-    { key: 'kenmi-desert-props-acacia-tree', x: 4, y: 15, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-acacia-tree', x: 30, y: 15, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-halfdead-tree', x: 12, y: 24, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-halfdead-tree', x: 22, y: 24, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 3, y: 8, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 31, y: 8, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-temple-desert-temple', x: 17, y: 3, collide: true, collideW: 240, collideH: 100 },
+    { key: 'kenmi-desert-houses-desert-house-2.1', x: 6, y: 9, collide: true, collideW: 180, collideH: 80 },
+    // Obelisks are grouped at the temple steps, court corners, gate, and NW ruins.
+    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 15, y: 8, collide: true, collideW: 20, collideH: 20 },
+    { key: 'kenmi-desert-temple-desert-obelisk-small-2', x: 22, y: 8, collide: true, collideW: 20, collideH: 20 },
+    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 14, y: 22, collide: true, collideW: 20, collideH: 20 },
+    { key: 'kenmi-desert-temple-desert-obelisk-small-2', x: 20, y: 22, collide: true, collideW: 20, collideH: 20 },
+    { key: 'kenmi-desert-temple-desert-obelisk-small-2', x: 5, y: 5, collide: true, collideW: 20, collideH: 20 },
+    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 8, y: 5, collide: true, collideW: 20, collideH: 20 },
+    // Sparse desert texture outside the precinct; palms stay with the garden and approach.
+    { key: 'kenmi-desert-props-halfdead-tree', x: 27, y: 28, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-props-palm-tree-1', x: 12, y: 19, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-props-palm-tree-2', x: 21, y: 20, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-props-ambarakaman-plant', x: 14, y: 20, collide: false },
+    { key: 'kenmi-desert-props-ambarakaman-plant', x: 19, y: 21, collide: false },
+    { key: 'kenmi-desert-props-desert-grass-props', x: 13, y: 18, collide: false },
+    { key: 'kenmi-desert-props-desert-grass-props', x: 22, y: 19, collide: false },
     // Rocks
-    { key: 'kenmi-desert-props-desert-rocks', x: 2, y: 20, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 32, y: 20, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 5, y: 27, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 29, y: 27, collide: true, collideW: 30, collideH: 20 },
-    // Gate entrance
-    { key: 'kenmi-desert-temple-desert-obelisk-1', x: 17, y: 22, collide: true, collideW: 120, collideH: 40 },
-    // DECO-04: Obelisks flanking the library gate + golden pot in reading garden
-    { key: 'kenmi-desert-temple-desert-obelisk-2', x: 12, y: 22, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-2', x: 22, y: 22, collide: true, collideW: 20, collideH: 20 },
-    // DECO-05: NPC-adjacent props
-    { key: 'kenmi-desert-props-sleeping-mat', x: 18, y: 12, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 30, y: 25, collide: true, collideW: 30, collideH: 20 },
+    // Court work surfaces and manuscript bundles.
     { key: 'kenmi-desert-props-water-sack-on-stick', x: 11, y: 17, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 10, y: 26, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 31, y: 12, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 31, y: 20, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 24, y: 25, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 27, y: 18, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 26, y: 15, collide: false },
     // desert-ladder removed: free-standing 1x3-tile ladder leaned on nothing.
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 11, y: 9, collide: false },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 5, y: 9, collide: false },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 6, y: 11, collide: false },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 9, y: 10, collide: false },
     { key: 'kenmi-desert-props-desert-pots-sacks', x: 28, y: 11, collide: false },
-    { key: 'kenmi-desert-props-desert-rugs', x: 27, y: 13, collide: false },
-    { key: 'kenmi-desert-props-desert-rugs', x: 17, y: 12, collide: false },
+    { key: 'kenmi-base-buildings-house-decor-bookshelves', x: 10, y: 12, collide: true, collideW: 24, collideH: 20, cropIndex: 0 },
+    { key: 'kenmi-base-buildings-house-decor-bookshelves', x: 22, y: 12, collide: true, collideW: 24, collideH: 20, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-rugs', x: 24, y: 13, collide: false },
     { key: 'kenmi-desert-props-desert-rugs', x: 20, y: 17, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 13, y: 16, collide: false },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 10, y: 16, collide: false, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 13, y: 17, collide: false, cropIndex: 4 },
     { key: 'kenmi-desert-props-fire-pit', x: 13, y: 7, collide: false },
-    { key: 'kenmi-desert-props-fire-pit', x: 15, y: 7, collide: false },
-    { key: 'kenmi-desert-props-fire-pit', x: 19, y: 7, collide: false },
-    { key: 'kenmi-desert-props-fire-pit', x: 21, y: 7, collide: false },
-    { key: 'kenmi-desert-props-fire-pit', x: 15, y: 7, collide: false },
-    { key: 'kenmi-desert-props-cactus', x: 9, y: 5, collide: false },
     { key: 'kenmi-desert-props-cactus', x: 26, y: 2, collide: false },
-    { key: 'kenmi-desert-props-cactus', x: 8, y: 2, collide: false },
   
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 8, y: 21, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 6, y: 14, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 7, y: 17, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 13, y: 26, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 20, y: 27, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 14, y: 28, collide: false },
-    { key: 'kenmi-military-campfire-pot-anim', x: 13, y: 15, collide: false },
     { key: 'kenmi-desert-props-cactus', x: 5, y: 23, collide: false },
     { key: 'kenmi-desert-props-cactus', x: 4, y: 25, collide: false },
     { key: 'kenmi-desert-props-cactus', x: 4, y: 21, collide: false },
   
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-water-decor-animations-water-plants-lillypad-green-2-anim', x: 17, y: 15, collide: false }
-
   ],
 
   npcs: [
@@ -779,6 +728,67 @@ const desert_marketplace = {
 // ZONE 4: Farmland (45×35)
 // ============================================================
 
+const FARM_OBJECTS = [
+  // Homestead Row: staggered buildings with collision only on their base strips.
+  { key: 'kenmi-desert-houses-desert-house-3.1', x: 4, y: 5, collide: true, collideW: 192, collideH: 24 },
+  { key: 'kenmi-base-buildings-buildings-unique-buildings-barn-barn-base-blue', x: 10, y: 3, collide: true, collideW: 128, collideH: 24 },
+  { key: 'kenmi-base-buildings-buildings-unique-buildings-silo-silo', x: 14, y: 9, collide: true, collideW: 32, collideH: 24 },
+  { key: 'kenmi-base-buildings-buildings-unique-buildings-windmill-windmill', x: 17, y: 5, collide: true, collideW: 96, collideH: 24 },
+  { key: 'kenmi-base-buildings-buildings-unique-buildings-coop-coop-base-blue', x: 23, y: 6, collide: true, collideW: 160, collideH: 24 },
+  { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 9, y: 8, collide: false, cropIndex: 0 },
+  { key: 'kenmi-base-outdoor-decoration-well', x: 19, y: 8, collide: true, collideW: 40, collideH: 24 },
+  // Coop yard: a small flock clustered around the feed and shade.
+  { key: 'kenmi-base-animals-chicken-chicken-01', x: 27, y: 11, collide: false, cropIndex: 0 },
+  { key: 'kenmi-base-animals-chicken-chicken-02', x: 29, y: 11, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-animals-chicken-chicken-01', x: 28, y: 13, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-animals-chicken-rooster', x: 31, y: 13, collide: false, cropIndex: 0 },
+
+  // Paddock & Quiet Corner: a broken fence line and a small, occupied pen.
+  { key: 'kenmi-base-outdoor-decoration-fence-big', x: 4, y: 11, collide: false },
+  { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-other-animations-fence-big-gate', x: 12, y: 11, collide: false },
+  { key: 'kenmi-base-outdoor-decoration-water-troughs', x: 8, y: 14, collide: false },
+  { key: 'kenmi-base-animals-cow-cow-01', x: 5, y: 16, collide: false, cropIndex: 0 },
+  { key: 'kenmi-base-animals-cow-cow-04', x: 9, y: 16, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-animals-sheep-sheep-01', x: 6, y: 16, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-animals-sheep-sheep-04', x: 10, y: 16, collide: false, cropIndex: 0 },
+
+  // Pond & Falaj Head: the waterfall surround is sparse; the water story does
+  // the visual work, with only a spring prop and two framing rocks.
+  { key: 'kenmi-desert-props-water-sack-on-stick', x: 31, y: 9, collide: false },
+  { key: 'kenmi-desert-props-desert-rocks', x: 40, y: 7, collide: false, cropIndex: 2 },
+
+  // Crop Quarters: varied crop runs, deliberately broken rather than a grid.
+  { key: 'kenmi-base-crops-crops', x: 6, y: 18, collide: false, cropIndex: 0 },
+  { key: 'kenmi-base-crops-crops', x: 8, y: 18, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-crops-crops', x: 6, y: 20, collide: false, cropIndex: 2 },
+  { key: 'kenmi-base-crops-crops', x: 12, y: 20, collide: false, cropIndex: 3 },
+  { key: 'kenmi-base-crops-crops', x: 26, y: 16, collide: false, cropIndex: 3 },
+  { key: 'kenmi-base-crops-crops', x: 25, y: 16, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-crops-berries', x: 26, y: 19, collide: false, cropIndex: 0 },
+  { key: 'kenmi-base-outdoor-decoration-scarecrows', x: 28, y: 15, collide: false },
+  { key: 'kenmi-base-crops-crops', x: 6, y: 28, collide: false, cropIndex: 2 },
+  { key: 'kenmi-base-crops-crops-2', x: 8, y: 29, collide: false, cropIndex: 4 },
+  { key: 'kenmi-base-crops-berries', x: 12, y: 27, collide: false, cropIndex: 1 },
+
+  // Herbalist's Garden and Farm Plaza: compact service clusters.
+  { key: 'kenmi-base-crops-crops-2', x: 32, y: 17, collide: false, cropIndex: 1 },
+  { key: 'kenmi-base-crops-grapes-bower', x: 38, y: 29, collide: false },
+  { key: 'kenmi-base-crops-berries', x: 31, y: 22, collide: false, cropIndex: 2 },
+  { key: 'kenmi-base-buildings-buildings-unique-buildings-stalls-market-stalls', x: 18, y: 24, collide: false },
+  { key: 'kenmi-desert-props-desert-rugs', x: 18, y: 25, collide: false, cropIndex: 0 },
+
+  // Date Orchard: the only intentionally regular block in the map.
+  { key: 'kenmi-desert-props-palm-tree-1', x: 29, y: 25, collide: false },
+  { key: 'kenmi-desert-props-palm-tree-2', x: 33, y: 25, collide: false },
+  { key: 'kenmi-desert-props-palm-tree-1', x: 29, y: 29, collide: false },
+  { key: 'kenmi-desert-props-palm-tree-2', x: 33, y: 29, collide: false },
+
+  // Steppe Vista and South Approach: a few asymmetrical landmarks, not filler.
+  { key: 'kenmi-desert-props-cactus', x: 41, y: 20, collide: false },
+  { key: 'kenmi-desert-props-desert-rocks', x: 15, y: 30, collide: false, cropIndex: 1 },
+  { key: 'kenmi-desert-props-dead-bush', x: 17, y: 31, collide: false },
+];
+
 function buildFarmlandMap() {
   const W = 45, H = 35;
   const m = [];
@@ -811,252 +821,45 @@ const farmland = {
   mapWidth: 45,
   mapHeight: 35,
   buildMap: buildFarmlandMap,
-  spawnPoint: { x: 22, y: 33 },
+    spawnPoint: { x: 20, y: 32 },
   vocabCategories: ['nature', 'animals', 'body', 'verbs_basic'],
   gatheringSpots: true,
 
-  objects: [
-    // Farm buildings — grass biome (barn + wood houses)
-    { key: 'kenmi-base-buildings-buildings-unique-buildings-barn-barn-base-blue', x: 10, y: 3, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-base-buildings-buildings-houses-wood-house-1-wood-base-blue', x: 35, y: 3, collide: true, collideW: 180, collideH: 80 },
-    { key: 'kenmi-base-buildings-buildings-houses-wood-house-2-wood-base-red', x: 8, y: 22, collide: true, collideW: 180, collideH: 80 },
-    // Trees around fields
-    { key: 'kenmi-desert-props-acacia-tree', x: 5, y: 5, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-acacia-tree', x: 20, y: 5, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 25, y: 5, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 40, y: 5, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-halfdead-tree', x: 10, y: 15, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-halfdead-tree', x: 35, y: 15, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-acacia-tree', x: 15, y: 20, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-acacia-tree', x: 30, y: 20, collide: true, collideW: 40, collideH: 20 },
-    // Rocks along edges
-    { key: 'kenmi-desert-props-desert-rocks', x: 2, y: 10, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 42, y: 10, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 2, y: 30, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 42, y: 30, collide: true, collideW: 30, collideH: 20 },
-    // Palm trees
-    { key: 'kenmi-desert-props-palm-tree-1', x: 40, y: 22, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 3, y: 18, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 42, y: 18, collide: true, collideW: 20, collideH: 16 },
-    // DECO-05: NPC-adjacent props (Omar 12,10 and Maryam 33,25)
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 11, y: 11, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 34, y: 26, collide: false },
-
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 13, y: 21, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 9, y: 22, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 10, y: 22, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 11, y: 22, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 4, y: 22, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 6, y: 26, collide: false, cropIndex: 9 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 14, y: 17, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 18, y: 17, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 19, y: 19, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 8, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 10, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 12, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 6, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 38, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 36, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 34, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 32, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 17, y: 29, collide: false, cropIndex: 8 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 13, y: 27, collide: false, cropIndex: 35 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 10, y: 26, collide: false, cropIndex: 17 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 9, y: 29, collide: false, cropIndex: 18 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 13, y: 25, collide: false, cropIndex: 19 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 30, y: 29, collide: false, cropIndex: 45 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 27, y: 27, collide: false, cropIndex: 32 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 30, y: 25, collide: false, cropIndex: 35 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 26, y: 25, collide: false, cropIndex: 31 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 25, y: 29, collide: false, cropIndex: 39 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 28, y: 29, collide: false, cropIndex: 43 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 31, y: 6, collide: false, cropIndex: 17 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 30, y: 9, collide: false, cropIndex: 44 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 27, y: 11, collide: false, cropIndex: 42 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 29, y: 12, collide: false, cropIndex: 18 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 32, y: 11, collide: false, cropIndex: 38 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 15, y: 17, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 19, y: 16, collide: false, cropIndex: 24 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 10, y: 16, collide: false, cropIndex: 32 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 26, y: 16, collide: false, cropIndex: 7 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 30, y: 18, collide: false, cropIndex: 24 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 35, y: 17, collide: false, cropIndex: 46 },
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 13, y: 16, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 4, y: 16, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 32, y: 16, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-lantern', x: 12, y: 5, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 17, y: 17, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 33, y: 18, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 37, y: 19, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 40, y: 26, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 37, y: 24, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 35, y: 27, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 38, y: 29, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 40, y: 28, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 35, y: 29, collide: false, cropIndex: 3 },
-    { key: 'kenmi-desert-props-flies-anim', x: 38, y: 27, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 39, y: 24, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 35, y: 26, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 37, y: 29, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 16, y: 3, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 30, y: 3, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 39, y: 14, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 31, y: 14, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 6, y: 14, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 14, y: 14, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 6, y: 2, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 5, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 8, y: 5, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 24, y: 7, collide: false, cropIndex: 13 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 21, y: 23, collide: false, cropIndex: 5 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 24, y: 27, collide: false, cropIndex: 13 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 21, y: 27, collide: false, cropIndex: 4 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 25, y: 24, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 27, y: 24, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 29, y: 24, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 31, y: 24, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 25, y: 26, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 27, y: 26, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 29, y: 26, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 31, y: 26, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 25, y: 28, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 27, y: 28, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 29, y: 28, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 31, y: 28, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 27, y: 5, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 29, y: 5, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 31, y: 5, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 25, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 27, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 29, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 31, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 27, y: 9, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 29, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 31, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 13, y: 24, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 16, y: 24, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 13, y: 26, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 13, y: 28, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 16, y: 28, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 13, y: 30, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 16, y: 30, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 25, y: 9, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 16, y: 26, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 32, y: 1, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 32, y: 3, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 38, y: 3, collide: false, cropIndex: 5 },
- 
-    { key: 'kenmi-base-outdoor-decoration-scarecrows', x: 15, y: 25, collide: false, cropIndex: 0 },
-
-    // G4: real crop rows so the fields read as FARMLAND, not open grass.
-    // cropIndex → kenmi-base-crops-crops regions: 0 wheat, 1 tomato, 2 carrot,
-    // 3 corn (tall), 4 turnip, 5 cabbage (PROP_CROP_REGIONS in MapLoader.js).
-    // West field — wheat block (x6-11, y7-9)
-    { key: 'kenmi-base-crops-crops', x: 6, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 7, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 8, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 9, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 10, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 11, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 6, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 7, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 8, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 9, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 10, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 11, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 6, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 7, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 8, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 9, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 10, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-crops-crops', x: 11, y: 9, collide: false, cropIndex: 0 },
-    // West field — tall corn rows (x14-18, y7/9)
-    { key: 'kenmi-base-crops-crops', x: 14, y: 7, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-crops-crops', x: 16, y: 7, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-crops-crops', x: 18, y: 7, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-crops-crops', x: 14, y: 9, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-crops-crops', x: 16, y: 9, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-crops-crops', x: 18, y: 9, collide: false, cropIndex: 3 },
-    // East field — tomato rows (x34-39, y7-8)
-    { key: 'kenmi-base-crops-crops', x: 34, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 35, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 36, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 37, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 38, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 39, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 34, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 35, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 36, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 37, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 38, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-crops-crops', x: 39, y: 8, collide: false, cropIndex: 1 },
-    // East field — cabbage rows (x34-39, y10-11)
-    { key: 'kenmi-base-crops-crops', x: 34, y: 10, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 35, y: 10, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 36, y: 10, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 37, y: 10, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 38, y: 10, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 39, y: 10, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 34, y: 11, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 35, y: 11, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 36, y: 11, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 37, y: 11, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 38, y: 11, collide: false, cropIndex: 5 },
-    { key: 'kenmi-base-crops-crops', x: 39, y: 11, collide: false, cropIndex: 5 },
-    // South field — carrot rows beside the scarecrow (x17-19, y24-26)
-    { key: 'kenmi-base-crops-crops', x: 17, y: 24, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 18, y: 24, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 19, y: 24, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 17, y: 25, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 18, y: 25, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 19, y: 25, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 17, y: 26, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 18, y: 26, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-crops-crops', x: 19, y: 26, collide: false, cropIndex: 2 },
-    // South field — turnip rows just below the path, east of the canal
-    // (x25-27, y21-22 — lands inside the map-centre camera frame)
-    { key: 'kenmi-base-crops-crops', x: 25, y: 21, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-crops-crops', x: 26, y: 21, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-crops-crops', x: 27, y: 21, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-crops-crops', x: 25, y: 22, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-crops-crops', x: 26, y: 22, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-crops-crops', x: 27, y: 22, collide: false, cropIndex: 4 },
-
-  ],
+  objects: FARM_OBJECTS,
 
   npcs: [
-    { id: 'farmer-omar', key: 'npc-farmer-omar', name: 'Farmer Omar', nameArabic: 'المُزارِع عُمَر', x: 12, y: 10 },
-    { id: 'herbalist-maryam', key: 'npc-herbalist-maryam', name: 'Herbalist Maryam', nameArabic: 'العَشّابَة مَريَم', x: 33, y: 25 },
+    { id: 'farmer-omar', key: 'npc-farmer-omar', name: 'Farmer Omar', nameArabic: 'المُزارِع عُمَر', x: 13, y: 10 },
+    { id: 'herbalist-maryam', key: 'npc-herbalist-maryam', name: 'Herbalist Maryam', nameArabic: 'العَشّابَة مَريَم', x: 33, y: 19 },
   ],
 
   interactables: [
-    { id: 'sign-farm-entrance', type: 'sign', x: 22, y: 32, textArabic: 'الأَرض الزِّراعِيَّة', textEnglish: 'The Farmland' },
-    { id: 'sign-farm-barn', type: 'sign', x: 10, y: 4, textArabic: 'المَزرَعَة', textEnglish: 'The Farm' },
-    { id: 'bookshelf-nature', type: 'bookshelf', x: 7, y: 8, category: 'nature' },
-    { id: 'bookshelf-animals', type: 'bookshelf', x: 37, y: 8, category: 'animals' },
-    { id: 'bookshelf-body', type: 'bookshelf', x: 20, y: 25, category: 'body' },
-    { id: 'chest-farm-hidden', type: 'chest', x: 42, y: 3, minDirhams: 30, maxDirhams: 90 },
-    { id: 'chest-farm-pond', type: 'chest', x: 36, y: 30, minDirhams: 25, maxDirhams: 75 },
-    { id: 'door-barn', type: 'door', x: 15, y: 8, interiorId: 'farmhouse_interior', locked: false, labelArabic: 'بَيْت المُزارِع', labelEnglish: "Farmer's House" },
+    { id: 'sign-farm-entrance', type: 'sign', x: 22, y: 31, textArabic: 'الأَرض الزِّراعِيَّة', textEnglish: 'The Farmland' },
+    { id: 'sign-farm-barn', type: 'sign', x: 12, y: 8, textArabic: 'المَزرَعَة', textEnglish: 'The Farm' },
+    { id: 'bookshelf-nature', type: 'bookshelf', x: 8, y: 9, category: 'nature' },
+    { id: 'bookshelf-animals', type: 'bookshelf', x: 17, y: 11, category: 'animals' },
+    { id: 'bookshelf-body', type: 'bookshelf', x: 18, y: 27, category: 'body' },
+    { id: 'chest-farm-hidden', type: 'chest', x: 42, y: 4, minDirhams: 30, maxDirhams: 90 },
+    { id: 'chest-farm-pond', type: 'chest', x: 39, y: 16, minDirhams: 25, maxDirhams: 75 },
+    { id: 'door-barn', type: 'door', x: 6, y: 9, interiorId: 'farmhouse_interior', locked: false, labelArabic: 'بَيْت المُزارِع', labelEnglish: "Farmer's House" },
     // --- Phase 23: Interactive Objects ---
-    { id: 'pot-farm-1', type: 'pot', x: 8, y: 10, labelArabic: 'قِدر', labelEnglish: 'Cooking Pot', descriptionEnglish: 'A large iron pot bubbling with farm-fresh vegetable stew.', descriptionArabic: 'قدر كبير من الحساء بالخضار الطازجة.', culturalNote: 'Communal cooking pots are central to rural Arab hospitality, always ready for unexpected guests.', vocabWordId: 'flower_w26', vocabCategory: 'nature', repeatable: true },
-    { id: 'pot-farm-2', type: 'pot', x: 16, y: 12, labelArabic: 'قِدر', labelEnglish: 'Herb Pot', descriptionEnglish: 'A clay pot growing fresh mint and basil for cooking.', vocabWordId: 'earth_w22', vocabCategory: 'nature', repeatable: true },
-    { id: 'pot-farm-3', type: 'pot', x: 30, y: 23, labelArabic: 'قِدر', labelEnglish: 'Seed Pot', descriptionEnglish: 'A pot filled with seeds ready for the next planting season.', vocabWordId: 'tree_w27', vocabCategory: 'nature', repeatable: true },
-    { id: 'barrel-farm-1', type: 'barrel', x: 14, y: 7, labelArabic: 'برميل', labelEnglish: 'Crop Barrel', descriptionEnglish: 'A barrel of freshly harvested wheat, golden and fragrant.', vocabWordId: 'sun_w19', vocabCategory: 'nature', loot: { type: 'dirhams', min: 5, max: 12 }, repeatable: false, stateChange: 'inspected' },
-    { id: 'barrel-farm-2', type: 'barrel', x: 28, y: 8, labelArabic: 'برميل', labelEnglish: 'Water Barrel', descriptionEnglish: 'A barrel collecting irrigation water from the canal.', vocabWordId: 'water_w13', vocabCategory: 'nature', repeatable: true },
-    { id: 'barrel-farm-3', type: 'barrel', x: 18, y: 28, labelArabic: 'برميل', labelEnglish: 'Fruit Barrel', descriptionEnglish: 'A barrel packed with ripe pomegranates from the orchard.', culturalNote: 'Pomegranates are mentioned in the Quran and symbolise abundance and prosperity.', vocabWordId: 'rain_w14', vocabCategory: 'nature', repeatable: true },
-    { id: 'statue-farm-1', type: 'statue', x: 12, y: 22, labelArabic: 'تمثال', labelEnglish: 'Nature Statue', descriptionEnglish: 'A carved stone depicting a farmer sowing seeds under a crescent moon.', culturalNote: 'Traditional Arab farmers used the lunar calendar to determine planting seasons.', vocabWordId: 'camel_1', vocabCategory: 'animals', repeatable: true },
-    { id: 'fountain-farm-1', type: 'fountain', x: 38, y: 26, labelArabic: 'نافورة', labelEnglish: 'Pond Fountain', descriptionEnglish: 'A small stone fountain feeding the farm pond. Fish dart beneath the surface.', vocabWordId: 'river_w15', vocabCategory: 'nature', repeatable: true },
-    { id: 'lantern-farm-1', type: 'lantern', x: 8, y: 17, labelArabic: 'فانوس', labelEnglish: 'Path Lantern', descriptionEnglish: 'A lantern marking the main farm path, lit at dusk by the farmer.', vocabWordId: 'moon_w20', vocabCategory: 'nature', repeatable: true },
-    { id: 'lantern-farm-2', type: 'lantern', x: 38, y: 17, labelArabic: 'فانوس', labelEnglish: 'Path Lantern', descriptionEnglish: 'A matching lantern on the eastern stretch of the farm path.', vocabWordId: 'star_w21', vocabCategory: 'nature', repeatable: true },
-    { id: 'crate-farm-1', type: 'crate', x: 34, y: 6, labelArabic: 'صندوق', labelEnglish: 'Tool Crate', descriptionEnglish: 'A wooden crate holding farming tools: hoes, sickles, and rope.', vocabWordId: 'wind_w24', vocabCategory: 'nature', loot: { type: 'dirhams', min: 4, max: 10 }, repeatable: false, stateChange: 'inspected' },
-    { id: 'painting-farm-1', type: 'painting', x: 9, y: 24, labelArabic: 'لوحة', labelEnglish: 'Harvest Mural', descriptionEnglish: 'A cheerful mural painted on the farmhouse wall showing the autumn harvest.', vocabWordId: 'sky_w18', vocabCategory: 'nature', repeatable: true },
-    { id: 'stall-farm-1', type: 'stall', x: 25, y: 22, labelArabic: 'دكان', labelEnglish: 'Farm Stand', descriptionEnglish: 'A roadside stand selling fresh eggs, honey, and goat cheese.', vocabWordId: 'goat_1', vocabCategory: 'animals', repeatable: true },
+    { id: 'pot-farm-1', type: 'pot', x: 4, y: 9, labelArabic: 'قِدر', labelEnglish: 'Cooking Pot', descriptionEnglish: 'A large iron pot bubbling with farm-fresh vegetable stew.', descriptionArabic: 'قدر كبير من الحساء بالخضار الطازجة.', culturalNote: 'Communal cooking pots are central to rural Arab hospitality, always ready for unexpected guests.', vocabWordId: 'flower_w26', vocabCategory: 'nature', repeatable: true },
+    { id: 'pot-farm-2', type: 'pot', x: 21, y: 8, labelArabic: 'قِدر', labelEnglish: 'Herb Pot', descriptionEnglish: 'A clay pot growing fresh mint and basil for cooking.', vocabWordId: 'earth_w22', vocabCategory: 'nature', repeatable: true },
+    { id: 'pot-farm-3', type: 'pot', x: 31, y: 19, labelArabic: 'قِدر', labelEnglish: 'Seed Pot', descriptionEnglish: 'A pot filled with seeds ready for the next planting season.', vocabWordId: 'tree_w27', vocabCategory: 'nature', repeatable: true },
+    { id: 'barrel-farm-1', type: 'barrel', x: 10, y: 8, labelArabic: 'برميل', labelEnglish: 'Crop Barrel', descriptionEnglish: 'A barrel of freshly harvested wheat, golden and fragrant.', vocabWordId: 'sun_w19', vocabCategory: 'nature', loot: { type: 'dirhams', min: 5, max: 12 }, repeatable: false, stateChange: 'inspected' },
+    { id: 'barrel-farm-2', type: 'barrel', x: 24, y: 26, labelArabic: 'برميل', labelEnglish: 'Water Barrel', descriptionEnglish: 'A barrel collecting irrigation water from the canal.', vocabWordId: 'water_w13', vocabCategory: 'nature', repeatable: true },
+    { id: 'barrel-farm-3', type: 'barrel', x: 29, y: 23, labelArabic: 'برميل', labelEnglish: 'Fruit Barrel', descriptionEnglish: 'A barrel packed with ripe pomegranates from the orchard.', culturalNote: 'Pomegranates are mentioned in the Quran and symbolise abundance and prosperity.', vocabWordId: 'rain_w14', vocabCategory: 'nature', repeatable: true },
+    { id: 'statue-farm-1', type: 'statue', x: 22, y: 25, labelArabic: 'تمثال', labelEnglish: 'Nature Statue', descriptionEnglish: 'A carved stone depicting a farmer sowing seeds under a crescent moon.', culturalNote: 'Traditional Arab farmers used the lunar calendar to determine planting seasons.', vocabWordId: 'camel_1', vocabCategory: 'animals', repeatable: true },
+    { id: 'fountain-farm-1', type: 'fountain', x: 32, y: 10, labelArabic: 'نافورة', labelEnglish: 'Pond Fountain', descriptionEnglish: 'A small stone fountain feeding the farm pond. Fish dart beneath the surface.', vocabWordId: 'river_w15', vocabCategory: 'nature', repeatable: true },
+    { id: 'lantern-farm-1', type: 'lantern', x: 17, y: 32, labelArabic: 'فانوس', labelEnglish: 'Path Lantern', descriptionEnglish: 'A lantern marking the main farm path, lit at dusk by the farmer.', vocabWordId: 'moon_w20', vocabCategory: 'nature', repeatable: true },
+    { id: 'lantern-farm-2', type: 'lantern', x: 22, y: 32, labelArabic: 'فانوس', labelEnglish: 'Path Lantern', descriptionEnglish: 'A matching lantern on the eastern stretch of the farm path.', vocabWordId: 'star_w21', vocabCategory: 'nature', repeatable: true },
+    { id: 'crate-farm-1', type: 'crate', x: 18, y: 25, labelArabic: 'صندوق', labelEnglish: 'Tool Crate', descriptionEnglish: 'A wooden crate holding farming tools: hoes, sickles, and rope.', vocabWordId: 'wind_w24', vocabCategory: 'nature', loot: { type: 'dirhams', min: 4, max: 10 }, repeatable: false, stateChange: 'inspected' },
+    { id: 'painting-farm-1', type: 'painting', x: 7, y: 9, labelArabic: 'لوحة', labelEnglish: 'Harvest Mural', descriptionEnglish: 'A cheerful mural painted on the farmhouse wall showing the autumn harvest.', vocabWordId: 'sky_w18', vocabCategory: 'nature', repeatable: true },
+    { id: 'stall-farm-1', type: 'stall', x: 18, y: 24, labelArabic: 'دكان', labelEnglish: 'Farm Stand', descriptionEnglish: 'A roadside stand selling fresh eggs, honey, and goat cheese.', vocabWordId: 'goat_1', vocabCategory: 'animals', repeatable: true },
     // --- Phase 45: Hidden inscription (root family discovery) ---
     {
       id: 'inscription-farmland-1',
       type: 'inscription',
-      x: 2, y: 32,
+      x: 3, y: 14,
       labelArabic: 'نَقش',
       labelEnglish: 'Ancient Inscription',
       rootFamily: 'ز-ر-ع',
@@ -1072,7 +875,7 @@ const farmland = {
     {
       id: 'inscription-farmland-2',
       type: 'inscription',
-      x: 42, y: 32,
+      x: 40, y: 21,
       labelArabic: 'نَقش',
       labelEnglish: 'Harvest Inscription',
       rootFamily: 'ز-ر-ع',
@@ -1087,7 +890,7 @@ const farmland = {
     {
       id: 'inscription-farmland-3',
       type: 'inscription',
-      x: 22, y: 5,
+      x: 34, y: 3,
       labelArabic: 'نَقش',
       labelEnglish: 'Harvest Prayer',
       rootFamily: 'ح-م-د',
@@ -1105,7 +908,7 @@ const farmland = {
     {
       id: 'farm-to-marketplace',
       edge: 'south',
-      tileRange: [19, 25],
+      tileRange: [19, 21],
       targetZone: 'desert_marketplace',
       targetEntry: 'from_farmland',
       label: 'Desert Marketplace',
@@ -1114,7 +917,7 @@ const farmland = {
     {
       id: 'farm-to-bedouin',
       edge: 'east',
-      tileRange: [15, 19],
+      tileRange: [16, 18],
       targetZone: 'bedouin_camp',
       targetEntry: 'from_farmland',
       label: 'Bedouin Camp',
@@ -1128,8 +931,8 @@ const farmland = {
   battleBackground: 'bg-farmland',
 
   entries: {
-    from_marketplace: { x: 22, y: 33 },
-    from_bedouin: { x: 43, y: 17 },
+      from_marketplace: { x: 20, y: 32 },
+      from_bedouin: { x: 42, y: 17 },
   },
 };
 
@@ -1139,17 +942,25 @@ const farmland = {
 
 function buildBedouinMap() {
   const W = 35, H = 25;
+  const water = new Set([
+    '27,17', '28,17', '29,17',
+    '27,18', '28,18', '29,18',
+    '28,19', '29,19', '30,19',
+  ]);
+  const oasis = new Set([
+    '24,16', '25,16', '26,16', '27,16', '28,16', '29,16',
+    '23,17', '24,17', '25,17', '26,17', '29,17', '30,17',
+    '23,18', '24,18', '25,18', '26,18', '30,18',
+    '24,19', '25,19', '26,19', '27,19', '30,19',
+    '25,20', '26,20', '27,20', '28,20', '29,20',
+  ]);
   const m = [];
   for (let y = 0; y < H; y++) {
     const row = [];
     for (let x = 0; x < W; x++) {
       let tile = SAND;
-      // G3: the central gathering circle stays SAND — a bedouin campfire circle
-      // sits on open desert, not a lawn (the tent patches below keep their grass)
-      // Tent areas (small grass patches)
-      if (x >= 5 && x <= 10 && y >= 6 && y <= 10) tile = GRASS;
-      if (x >= 24 && x <= 30 && y >= 6 && y <= 10) tile = GRASS;
-      if (x >= 5 && x <= 10 && y >= 16 && y <= 20) tile = GRASS;
+      if (water.has(`${x},${y}`)) tile = WATER;
+      else if (oasis.has(`${x},${y}`)) tile = GRASS;
       row.push(tile);
     }
     m.push(row);
@@ -1170,77 +981,107 @@ const bedouin_camp = {
   gatheringSpots: true,
 
   objects: [
-    // Tent structures — military tents (BLDG-05)
-    { key: 'kenmi-military-military-tents', x: 7, y: 6, collide: true, collideW: 180, collideH: 80 },
-    { key: 'kenmi-military-military-tents', x: 27, y: 6, collide: true, collideW: 180, collideH: 80 },
-    { key: 'kenmi-military-military-tents', x: 7, y: 17, collide: true, collideW: 180, collideH: 80 },
-    // Lookout tower
-    { key: 'kenmi-military-lookout-towers', x: 17, y: 1, collide: true, collideW: 40, collideH: 30 },
-    // Palisades flanking the camp
-    { key: 'kenmi-military-palisade', x: 1, y: 12, collide: true, collideW: 30, collideH: 60 },
-    { key: 'kenmi-military-palisade', x: 33, y: 12, collide: true, collideW: 30, collideH: 60 },
+    // Four inward-facing tent clusters around the court. The military sheet's
+    // warm, blue, green, and red canvas crops read as civilian tents here.
+    { key: 'kenmi-military-military-tents', x: 7, y: 6, cropIndex: 0, collide: true, collideW: 150, collideH: 50 },
+    { key: 'kenmi-base-buildings-buildings-tent-tent-small', x: 4, y: 5, collide: true, collideW: 110, collideH: 36 },
+    { key: 'kenmi-military-military-tents', x: 10, y: 8, cropIndex: 1, collide: true, collideW: 150, collideH: 50 },
+    { key: 'kenmi-military-military-tents', x: 27, y: 6, cropIndex: 2, collide: true, collideW: 150, collideH: 50 },
+    { key: 'kenmi-base-buildings-buildings-tent-tent-small', x: 26, y: 10, collide: true, collideW: 110, collideH: 36 },
+    { key: 'kenmi-military-military-tents', x: 7, y: 17, cropIndex: 3, collide: true, collideW: 150, collideH: 50 },
+    { key: 'kenmi-base-buildings-buildings-tent-tent-small', x: 8, y: 22, collide: true, collideW: 110, collideH: 36 },
+    { key: 'kenmi-military-military-tents', x: 13, y: 17, cropIndex: 4, collide: true, collideW: 150, collideH: 50 },
+    { key: 'kenmi-base-buildings-buildings-tent-tent-small', x: 21, y: 16, collide: true, collideW: 110, collideH: 36 },
+    { key: 'kenmi-military-banners-anim', x: 2, y: 5, collide: false },
+    { key: 'kenmi-military-flags-anim', x: 3, y: 18, collide: false },
+    // Every tent has a threshold vignette so none sits on bare sand.
+    { key: 'kenmi-desert-props-desert-rugs', x: 7, y: 9, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-rugs', x: 4, y: 7, collide: false, cropIndex: 1 },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 10, y: 10, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 27, y: 8, collide: false, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-rugs', x: 25, y: 12, collide: false, cropIndex: 3 },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 7, y: 19, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 8, y: 24, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 13, y: 19, collide: false },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 21, y: 18, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 8, y: 2, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 16, y: 2, collide: false, cropIndex: 1 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 25, y: 2, collide: false, cropIndex: 0 },
     // Central gathering area
-    { key: 'kenmi-desert-props-desert-rocks', x: 16, y: 12, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 18, y: 14, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 20, y: 22, collide: true, collideW: 30, collideH: 20 },
     // G3: the actual campfire — animated, centre-front of Elder Tariq (17,13)
     // so it is not hidden behind his name label, with rugs closing the circle
-    { key: 'kenmi-military-campfire-pot-anim', x: 17, y: 14, collide: false },
+    { key: 'kenmi-desert-props-desert-campfire', x: 17, y: 14, collide: false },
+    { key: 'kenmi-military-split-log-benches', x: 15, y: 15, collide: false },
+    { key: 'kenmi-military-split-log-benches', x: 19, y: 15, collide: false },
     { key: 'kenmi-desert-props-desert-rugs', x: 15, y: 13, collide: false, cropIndex: 0 },
     { key: 'kenmi-desert-props-desert-rugs', x: 19, y: 13, collide: false, cropIndex: 4 },
-    // Scattered palms
-    { key: 'kenmi-desert-props-palm-tree-1', x: 2, y: 5, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 32, y: 5, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 2, y: 20, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 32, y: 20, collide: true, collideW: 20, collideH: 16 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 13, y: 2, collide: true, collideW: 30, collideH: 20 },
+    // Palm shade belongs to the oasis only.
+    { key: 'kenmi-desert-props-palm-tree-1', x: 27, y: 16, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-props-palm-tree-2', x: 30, y: 18, collide: true, collideW: 20, collideH: 16 },
+    { key: 'kenmi-base-outdoor-decoration-water-troughs', x: 32, y: 16, collide: true, collideW: 30, collideH: 18 },
     // Edge rocks
-    { key: 'kenmi-desert-props-desert-rocks', x: 12, y: 22, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 17, y: 22, collide: true, collideW: 30, collideH: 20 },
     { key: 'kenmi-desert-props-desert-rocks', x: 25, y: 22, collide: true, collideW: 30, collideH: 20 },
     { key: 'kenmi-desert-props-desert-rocks', x: 30, y: 15, collide: true, collideW: 30, collideH: 20 },
+    { key: 'kenmi-desert-animals-camel-camel-1', x: 23, y: 11, cropIndex: 0, collide: true, collideW: 28, collideH: 18 },
+    { key: 'kenmi-desert-animals-camel-camel-1', x: 24, y: 13, cropIndex: 1, collide: true, collideW: 28, collideH: 18 },
+    { key: 'kenmi-desert-animals-camel-camel-1', x: 18, y: 19, cropIndex: 1, collide: true, collideW: 28, collideH: 18 },
+    { key: 'kenmi-desert-animals-camel-camel-1', x: 28, y: 20, cropIndex: 0, collide: true, collideW: 28, collideH: 18 },
+    { key: 'kenmi-base-animals-sheep-sheep-01', x: 6, y: 19, cropIndex: 0, collide: true, collideW: 20, collideH: 16 },
+    { key: 'kenmi-base-animals-sheep-sheep-04', x: 8, y: 19, cropIndex: 1, collide: true, collideW: 20, collideH: 16 },
+    { key: 'kenmi-base-animals-sheep-sheep-01', x: 12, y: 20, cropIndex: 1, collide: true, collideW: 20, collideH: 16 },
+    { key: 'kenmi-base-animals-sheep-sheep-04', x: 13, y: 21, cropIndex: 0, collide: true, collideW: 20, collideH: 16 },
     // DECO-05: NPC-adjacent props (Tariq 17,13; Noor 8,8; Ali 27,8)
-    { key: 'kenmi-desert-props-sleeping-mat', x: 16, y: 14, collide: false },
     // Moved off (18,14): it clipped straight through the rock pile authored there.
-    { key: 'kenmi-desert-props-water-sack-on-stick', x: 20, y: 14, collide: false },
-    { key: 'kenmi-desert-props-desert-rugs', x: 9, y: 9, collide: false },
-    { key: 'kenmi-desert-props-sleeping-mat', x: 28, y: 9, collide: false },
 
-    { key: 'kenmi-desert-props-desert-rugs', x: 6, y: 13, collide: false, cropIndex: 1 },
     { key: 'kenmi-desert-props-desert-rugs', x: 25, y: 13, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 10, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 5, y: 9, collide: false, cropIndex: 3 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 33, y: 8, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 28, y: 2, collide: false, cropIndex: 10 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 6, y: 2, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-golden-pots', x: 8, y: 20, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-golden-pots', x: 9, y: 20, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-golden-pots', x: 5, y: 20, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 30, y: 8, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 30, y: 7, collide: false, cropIndex: 3 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 24, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-military-banners-anim', x: 10, y: 3, collide: false },
-    { key: 'kenmi-military-banners-anim', x: 24, y: 3, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 15, y: 19, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 19, y: 19, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 27, y: 20, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-lantern', x: 25, y: 10, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 12, y: 10, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 12, y: 14, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 22, y: 12, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 19, y: 22, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 29, y: 17, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 8, y: 23, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 13, y: 7, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 16, y: 6, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 19, y: 8, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-fern', x: 5, y: 3, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 30, y: 3, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 33, y: 2, collide: false },
-    { key: 'kenmi-desert-props-golden-pots', x: 16, y: 16, collide: false, cropIndex: 0 },
-    { key: 'kenmi-military-campfire-pot-anim', x: 17, y: 7, collide: false },
-    { key: 'kenmi-military-palisade', x: 33, y: 15, collide: false, cropIndex: 1 },
-    { key: 'kenmi-military-flags-anim', x: 10, y: 16, collide: false },
-    { key: 'kenmi-military-flags-anim', x: 10, y: 6, collide: false },
-    { key: 'kenmi-military-flags-anim', x: 24, y: 6, collide: false },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 23, y: 14, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 25, y: 14, collide: false, cropIndex: 1 },
+    { key: 'npc-wanderer-ali', x: 24, y: 12, collide: false },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 4, y: 22, collide: false },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 2, y: 12, collide: false, cropIndex: 3 },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 24, y: 10, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 21, y: 10, collide: false, cropIndex: 3 },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 21, y: 18, collide: false },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 30, y: 14, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 23, y: 23, collide: false, cropIndex: 0 },
+    // Perimeter clumps keep the open approaches inhabited without adding
+    // another ground material.
+    { key: 'kenmi-desert-props-desert-rocks', x: 33, y: 12, collide: false, cropIndex: 1 },
+    // Camp clusters and loose desert dressing.
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 25, y: 7, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 32, y: 7, collide: false, cropIndex: 1 },
+    { key: 'kenmi-desert-props-desert-bones', x: 23, y: 8, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 8, y: 16, collide: false, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-bones', x: 13, y: 19, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 5, y: 20, collide: false, cropIndex: 0 },
+    { key: 'kenmi-base-outdoor-decoration-hay-bales', x: 10, y: 21, collide: false, cropIndex: 1 },
+    { key: 'kenmi-base-outdoor-decoration-water-troughs', x: 12, y: 23, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 11, y: 18, collide: false, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 14, y: 20, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 10, y: 23, collide: false, cropIndex: 1 },
+    { key: 'kenmi-desert-props-desert-rugs', x: 14, y: 15, collide: false, cropIndex: 3 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 16, y: 16, collide: false, cropIndex: 3 },
+    { key: 'kenmi-desert-props-desert-rugs', x: 18, y: 16, collide: false, cropIndex: 1 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 32, y: 12, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-bones', x: 25, y: 23, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 27, y: 23, collide: false, cropIndex: 1 },
+    // Fire-court ring and approach dressing.
+    { key: 'kenmi-desert-props-sleeping-mat', x: 13, y: 12, collide: false },
+    { key: 'kenmi-desert-props-sleeping-mat', x: 21, y: 12, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 14, y: 14, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-rugs', x: 20, y: 14, collide: false, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 15, y: 16, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 19, y: 16, collide: false, cropIndex: 2 },
+    { key: 'kenmi-desert-props-desert-rocks', x: 1, y: 8, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-bones', x: 2, y: 9, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 33, y: 5, collide: false, cropIndex: 1 },
+    { key: 'kenmi-desert-props-desert-bones', x: 32, y: 6, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 30, y: 22, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-bones', x: 29, y: 23, collide: false },
+    { key: 'kenmi-desert-props-dead-bush', x: 31, y: 24, collide: false },
+    { key: 'kenmi-desert-props-desert-rocks', x: 33, y: 23, collide: false, cropIndex: 1 },
 
   ],
 
@@ -1363,13 +1204,9 @@ function buildMountainMap() {
     const row = [];
     for (let x = 0; x < W; x++) {
       let tile = ICE_GRASS;
-      // Rocky mountain paths
       if ((y >= 13 && y <= 16) || (x >= 18 && x <= 21)) tile = SAND;
-      // Village clearing
       if (x >= 12 && x <= 28 && y >= 8 && y <= 22) tile = GRASS;
-      // Mountain stream
       if (x >= 30 && x <= 31 && y >= 3 && y <= 27) tile = WATER;
-      // Small pond
       if (x >= 20 && x <= 23 && y >= 18 && y <= 20) tile = WATER;
       row.push(tile);
     }
@@ -1385,94 +1222,38 @@ const mountain_village = {
   nameArabic: 'قَرية الجَبَل',
   mapWidth: 40,
   mapHeight: 30,
-  buildMap: buildMountainMap,
   spawnPoint: { x: 20, y: 27 },
   vocabCategories: ['clothing', 'animals', 'adjectives'],
   gatheringSpots: true,
+  buildMap: buildMountainMap,
 
   objects: [
-    // Village buildings — snow biome (limestone/stone dark-variant houses)
-    { key: 'kenmi-base-buildings-buildings-houses-limestone-house-3-limestone-base-black', x: 15, y: 9, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-base-buildings-buildings-houses-limestone-house-4-limestone-base-black', x: 25, y: 9, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-base-buildings-buildings-houses-stone-house-1-stone-base-black', x: 14, y: 18, collide: true, collideW: 180, collideH: 80 },
-    // Phase 97 Plan 06: KENMI_CATALOG has a typo-suffixed key 'stone-house-2-stone-base-blackpng'
-    // (auto-generator leaked .png into key name). Use stone-house-3-stone-base-blue as a working variant
-    // until scripts/generate-kenmi-catalog.js is fixed. Preserves visual intent (dark stone village).
-    { key: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', x: 26, y: 18, collide: true, collideW: 180, collideH: 80 },
-    // Mountain trees (dead/sparse trees fitting cold climate)
-    { key: 'kenmi-desert-props-dead-tree', x: 4, y: 6, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-dead-tree', x: 8, y: 4, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-dead-tree', x: 35, y: 6, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-dead-tree', x: 37, y: 4, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-acacia-tree', x: 12, y: 14, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-acacia-tree', x: 28, y: 14, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 6, y: 20, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-ambarakaman-plant', x: 34, y: 20, collide: true, collideW: 40, collideH: 20 },
-    // Rocks and obelisks
-    { key: 'kenmi-desert-props-desert-rocks', x: 3, y: 14, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 37, y: 14, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 8, y: 26, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 33, y: 26, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 18, y: 8, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 22, y: 8, collide: true, collideW: 20, collideH: 20 },
-    // DECO-05: NPC-adjacent props (Salim 20,13; Zahra 15,20; Khadija 27,20)
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 19, y: 14, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 16, y: 21, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 28, y: 21, collide: false },
-    
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 14, y: 9, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 13, y: 9, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 28, y: 8, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 28, y: 9, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 25, y: 18, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 12, y: 19, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 18, y: 24, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 20, y: 5, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 34, y: 13, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 9, y: 14, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-lantern', x: 26, y: 10, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-water-decor-animations-water-plants-lillypad-brown-2-anim', x: 22, y: 19, collide: false },
-    { key: 'kenmi-desert-props-desert-rocks', x: 25, y: 3, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 34, y: 2, collide: false, cropIndex: 3 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 36, y: 9, collide: false, cropIndex: 10 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 8, y: 6, collide: false, cropIndex: 11 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 5, y: 8, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 9, y: 10, collide: false, cropIndex: 10 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 9, y: 21, collide: false, cropIndex: 11 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 13, y: 27, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 26, y: 25, collide: false, cropIndex: 3 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 35, y: 23, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 18, y: 10, collide: false, cropIndex: 4 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 13, y: 11, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 23, y: 11, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 21, y: 17, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 21, y: 6, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 18, y: 3, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 20, y: 2, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 6, y: 13, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 8, y: 16, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 11, y: 16, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 18, y: 27, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 21, y: 24, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 19, y: 23, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 34, y: 16, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 36, y: 13, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 33, y: 13, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-dead-bush', x: 12, y: 2, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 7, y: 5, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-dead-bush', x: 6, y: 1, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 11, y: 26, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 9, y: 24, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-dead-bush', x: 10, y: 28, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-dead-bush', x: 36, y: 22, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-dead-bush', x: 36, y: 26, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 27, y: 27, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 26, y: 2, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-dead-bush', x: 38, y: 7, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-dead-bush', x: 33, y: 9, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 16, y: 12, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 22, y: 11, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 18, y: 16, collide: false, cropIndex: 5 },
+    { key: 'kenmi-desert-temple-desert-temple', x: 25, y: 18, collide: true, collideW: 96, collideH: 32 },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-1-stone-base-black', x: 15, y: 14, collide: true, collideW: 180, collideH: 90 },
+    { key: 'kenmi-base-buildings-buildings-houses-limestone-house-4-limestone-base-black', x: 11, y: 23, collide: true, collideW: 150, collideH: 80 },
+    { key: 'kenmi-base-buildings-buildings-houses-limestone-house-2-limestone-base-red', x: 1, y: 24, collide: true, collideW: 32, collideH: 24 },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-2-stone-base-blue', x: 6, y: 28, collide: true, collideW: 32, collideH: 24 },
+    { key: 'kenmi-base-buildings-buildings-houses-limestone-house-3-limestone-base-blue', x: 15, y: 28, collide: true, collideW: 32, collideH: 24 },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-4-stone-base-red', x: 27, y: 28, collide: true, collideW: 32, collideH: 24 },
+    { key: 'kenmi-base-buildings-buildings-houses-limestone-house-5-limestone-base-black', x: 36, y: 28, collide: true, collideW: 32, collideH: 24 },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-5-stone-green-blue', x: 20, y: 28, collide: true, collideW: 24, collideH: 20 },
+    { key: 'kenmi-base-outdoor-decoration-lantern', x: 19, y: 22, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-lantern', x: 21, y: 22, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-well', x: 20, y: 25, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-stalls-market-stalls', x: 16, y: 24, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-stalls-market-stalls', x: 25, y: 24, collide: false },
+    { key: 'kenmi-desert-props-desert-rugs', x: 16, y: 25, collide: false, cropIndex: 1 },
+    { key: 'kenmi-base-outdoor-decoration-stone-fence-small', x: 34, y: 20, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-minecrats', x: 28, y: 14, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-ores', x: 25, y: 13, collide: false, cropIndex: 9 },
+    { key: 'kenmi-base-outdoor-decoration-ores', x: 25, y: 14, collide: false, cropIndex: 18 },
+    { key: 'kenmi-base-trees-medium-spruce-tree', x: 7, y: 4, collide: true, collideW: 45, collideH: 25 },
+    { key: 'kenmi-base-trees-small-spruce-tree', x: 34, y: 5, collide: true, collideW: 35, collideH: 20 },
+    { key: 'kenmi-base-outdoor-decoration-ores', x: 10, y: 8, collide: false },
+    { key: 'kenmi-dungeons-dungeon-1-dungeon-1-stairs', x: 9, y: 17, collide: false },
+    { key: 'kenmi-dungeons-dungeon-2-dungeon-2-stairs', x: 4, y: 7, collide: false },
+    { key: 'kenmi-base-animals-sheep-sheep-01', x: 6, y: 15, collide: false, cropIndex: 1 },
+    { key: 'kenmi-base-animals-sheep-sheep-04', x: 10, y: 15, collide: false, cropIndex: 0 },
   ],
 
   npcs: [
@@ -1623,119 +1404,33 @@ const coastal_port = {
   gatheringSpots: true,
 
   objects: [
-    // Port buildings — grass biome (stone + inn + fisherman house)
-    { key: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', x: 15, y: 10, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-base-buildings-buildings-unique-buildings-inn-inn-blue', x: 22, y: 10, collide: true, collideW: 240, collideH: 100 },
-    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', x: 10, y: 22, collide: true, collideW: 180, collideH: 80 },
-    { key: 'kenmi-base-buildings-buildings-houses-wood-house-3-wood-base-red', x: 22, y: 22, collide: true, collideW: 180, collideH: 80 },
-    // Dock structures — obelisk markers
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 33, y: 8, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 33, y: 14, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 33, y: 20, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 33, y: 26, collide: true, collideW: 20, collideH: 20 },
-    // Palms near coast
-    { key: 'kenmi-desert-props-palm-tree-1', x: 30, y: 5, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 30, y: 30, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 5, y: 8, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 5, y: 26, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 28, y: 12, collide: true, collideW: 20, collideH: 16 },
-    // Rocks
-    { key: 'kenmi-desert-props-desert-rocks', x: 3, y: 5, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 3, y: 30, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 15, y: 30, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 25, y: 5, collide: true, collideW: 30, collideH: 20 },
-    // Trees in town
-    { key: 'kenmi-desert-props-acacia-tree', x: 10, y: 14, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-halfdead-tree', x: 25, y: 14, collide: true, collideW: 30, collideH: 20 },
-    // DECO-05: NPC-adjacent props (Rashid 33,17; Hana 18,17; Daud 12,24)
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 34, y: 18, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 17, y: 18, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 11, y: 25, collide: false },
-
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 13, y: 13, collide: false, cropIndex: 6 },
-    { key: 'kenmi-base-outdoor-decoration-barrels', x: 18, y: 11, collide: false, cropIndex: 10 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 30, y: 14, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 31, y: 8, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 32, y: 2, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 30, y: 20, collide: false, cropIndex: 3 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 30, y: 25, collide: false, cropIndex: 4 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 30, y: 28, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-camp-decor', x: 32, y: 33, collide: false, cropIndex: 1 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 20, y: 27, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-fences', x: 22, y: 27, collide: false, cropIndex: 0 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 32, y: 32, collide: false, cropIndex: 17 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 31, y: 24, collide: false, cropIndex: 29 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 31, y: 14, collide: false, cropIndex: 42 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 31, y: 9, collide: false, cropIndex: 25 },
-    { key: 'kenmi-base-outdoor-decoration-flowers', x: 33, y: 4, collide: false, cropIndex: 6 },
-    { key: 'kenmi-base-outdoor-decoration-lantern', x: 24, y: 11, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 23, y: 15, collide: false, cropIndex: 7 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 19, y: 15, collide: false, cropIndex: 2 },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor', x: 15, y: 19, collide: false, cropIndex: 4 },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 30, y: 12, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 30, y: 2, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 30, y: 22, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 31, y: 29, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 29, y: 34, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 27, y: 31, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-boat', x: 37, y: 17, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-1-anim', x: 11, y: 11, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-1-anim', x: 7, y: 20, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-1-anim', x: 10, y: 32, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-10-anim', x: 23, y: 31, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-11-anim', x: 27, y: 27, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-12-anim', x: 14, y: 28, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-3-anim', x: 10, y: 2, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-4-anim', x: 14, y: 3, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-flower-grass-5-anim', x: 26, y: 2, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-grass-2-anim', x: 7, y: 14, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-grass-2-anim', x: 18, y: 26, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-grass-animations-grass-2-anim', x: 25, y: 24, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-rock-animations-cave-rock-1-anim', x: 29, y: 32, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-rock-animations-cave-rock-2-anim', x: 29, y: 27, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-rock-animations-cave-rock-3-anim', x: 31, y: 11, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-water-decor-animations-other-water-decor-branch-water-anim', x: 39, y: 6, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-water-decor-animations-water-rocks-rock-10-water-anim', x: 40, y: 32, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-water-decor-animations-water-rocks-rock-15-water-anim', x: 37, y: 28, collide: false },
-    { key: 'kenmi-base-outdoor-decoration-outdoor-decor-animations-water-decor-animations-water-rocks-rock-16-water-anim', x: 37, y: 31, collide: false },
-    { key: 'kenmi-desert-props-cactus', x: 9, y: 4, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-cactus', x: 9, y: 29, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-cactus', x: 5, y: 32, collide: false, cropIndex: 5 },
-    { key: 'kenmi-desert-props-dead-bush', x: 18, y: 32, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 6, y: 21, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-dead-bush', x: 5, y: 2, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-fern', x: 27, y: 20, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 20, y: 23, collide: false },
-    { key: 'kenmi-desert-props-desert-fern', x: 7, y: 19, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 12, y: 32, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 6, y: 29, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 8, y: 25, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 15, y: 24, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 22, y: 25, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 20, y: 30, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 5, y: 11, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 10, y: 6, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 12, y: 4, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 30, y: 10, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 31, y: 4, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 33, y: 2, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 7, y: 22, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 9, y: 23, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 26, y: 21, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 26, y: 22, collide: false, cropIndex: 4 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 25, y: 23, collide: false, cropIndex: 4 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 14, y: 11, collide: false, cropIndex: 2 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 13, y: 11, collide: false, cropIndex: 1 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 26, y: 11, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 30, y: 9, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 30, y: 7, collide: false, cropIndex: 0 },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 30, y: 8, collide: false, cropIndex: 4 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 25, y: 32, collide: false, cropIndex: 11 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 11, y: 29, collide: false, cropIndex: 9 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 12, y: 3, collide: false, cropIndex: 3 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 9, y: 2, collide: false, cropIndex: 11 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 31, y: 3, collide: false, cropIndex: 1 },
-    { key: 'kenmi-military-campfire-pot-anim', x: 15, y: 26, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-inn-inn-blue', x: 15, y: 21, collide: true, collideW: 96, collideH: 64 },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', x: 23, y: 21, collide: true, collideW: 64, collideH: 48 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-blacksmith-house-blacksmith-house-blue', x: 10, y: 26, collide: true, collideW: 64, collideH: 48 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', x: 4, y: 6, collide: true, collideW: 64, collideH: 64 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', x: 14, y: 6, collide: true, collideW: 64, collideH: 64 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-green-blue', x: 24, y: 6, collide: true, collideW: 64, collideH: 64 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', x: 4, y: 14, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', x: 24, y: 14, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-green-blue', x: 4, y: 21, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', x: 28, y: 14, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', x: 28, y: 21, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-green-blue', x: 4, y: 31, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', x: 24, y: 31, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', x: 32, y: 14, collide: false },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', x: 12, y: 31, collide: false },
+    { key: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', x: 28, y: 27, collide: false },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-blacksmith-house-blacksmith-house-blue', x: 17, y: 31, collide: false },
+    { key: 'kenmi-volcano-buildings-volcano-tower', x: 42, y: 29, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-boat', x: 36, y: 11, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-boat', x: 36, y: 22, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-boat', x: 33, y: 33, collide: false, cropIndex: 1 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-stalls-market-stalls', x: 13, y: 12, collide: false, cropIndex: 2 },
+    { key: 'kenmi-base-buildings-buildings-unique-buildings-stalls-market-stalls', x: 18, y: 10, collide: false, cropIndex: 3 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 18, y: 18, collide: false, cropIndex: 0 },
+    { key: 'kenmi-desert-props-desert-pots-sacks', x: 18, y: 20, collide: false, cropIndex: 4 },
+    { key: 'kenmi-base-outdoor-decoration-barrels', x: 29, y: 17, collide: false },
+    { key: 'kenmi-base-outdoor-decoration-barrels', x: 31, y: 23, collide: false },
   ],
 
   npcs: [
@@ -2158,4 +1853,3 @@ export const ZONE_ORDER = [
 ];
 
 // Tile type constants for external use
-

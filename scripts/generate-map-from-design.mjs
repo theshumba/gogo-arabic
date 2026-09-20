@@ -145,6 +145,219 @@ const ZONE_PROFILES = {
     priority: ['road', 'lane', 'pave', 'trample', 'grass', 'sand'],
     decalsFromComma: false, // ',' is a real floor material here, not a decal hint
   },
+  farmland: {
+    classes: {
+      C: 'cliff',
+      W: 'waterfall',
+      w: 'water',
+      c: 'farmland-wet',
+      b: null,
+      T: 'sand+block',
+      s: 'sand',
+      ',': 'scrub',
+      g: 'grass',
+      F: 'farmland',
+      O: 'farmland',
+      f: 'farmland+block',
+      '.': 'lane',
+      P: 'lane',
+      B: 'bldg',
+      '#': 'sand+block',
+    },
+    tilesets: ['farmland', 'water', 'waterfall', 'grass3', 'cliff'],
+    buildingGlyphs: 'B',
+    buildings: [
+      {
+        contains: [4, 5],
+        assetKey: 'kenmi-desert-houses-desert-house-3.1',
+        label: 'Farmhouse',
+        doorId: 'door-barn',
+      },
+      {
+        contains: [10, 4],
+        assetKey: 'kenmi-base-buildings-buildings-unique-buildings-barn-barn-base-blue',
+        label: 'Barn and Silo',
+      },
+      {
+        contains: [17, 5],
+        assetKey: 'kenmi-base-buildings-buildings-unique-buildings-windmill-windmill',
+        label: 'Windmill',
+      },
+      {
+        contains: [23, 6],
+        assetKey: 'kenmi-base-buildings-buildings-unique-buildings-coop-coop-base-blue',
+        label: 'Coop',
+      },
+    ],
+    priority: ['water', 'farmland-wet', 'farmland', 'lane', 'grass', 'scrub', 'sand'],
+    decalsFromComma: false,
+  },
+  mountain_village: {
+    id: 'mountain_village',
+    classes: {
+      '#': 'cliff',
+      '=': 'stone',
+      ':': 'road',
+      '.': 'stone',
+      'v': 'waterfall',
+      '~': 'water',
+      B: 'bridge',
+      C: 'cave',
+      M: 'bldg',
+      H: 'bldg',
+      D: null,
+      O: 'stone+block',
+      r: 'stone+block',
+      T: 'stone+block',
+      f: 'stone+block',
+      g: 'grass',
+      d: 'trample',
+      E: null,
+    },
+    tilesets: ['stone', 'water', 'waterfall-base', 'cliff-stone', 'cave', 'bridge'],
+  cliffFrames: { FACE_TOP: 22, FACE_MID: 36, FACE_BASE: 50 },
+    waterfallFrames: { TOP: 0, MID: 18, BOTTOM: 36 },
+    buildingGlyphs: 'MH',
+    buildings: [
+      {
+        contains: [23, 21],
+        assetKey: 'kenmi-desert-temple-desert-temple',
+        label: 'Mountain Mosque',
+      },
+      {
+        contains: [12, 11],
+        assetKey: 'kenmi-base-buildings-buildings-houses-stone-house-1-stone-base-black',
+        label: 'Mountain Home',
+      },
+      {
+        contains: [22, 11],
+        assetKey: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue',
+        label: 'Healer House',
+      },
+      {
+        contains: [17, 23],
+        assetKey: 'kenmi-base-buildings-buildings-houses-limestone-house-4-limestone-base-black',
+        label: 'Lower House',
+      },
+    ],
+    priority: ['water', 'waterfall', 'bridge', 'road', 'stone', 'grass', 'cliff'],
+    baseAlias: { bridge: 'stone', cave: 'stone' },
+    detailDensity: { stone: 8, trample: 4 },
+    decalsFromComma: false,
+  },
+  coastal_port: {
+    id: 'coastal_port',
+    classes: {
+      '~': 'water',
+      'b': 'beach',
+      'd': 'deck',
+      'Q': 'quay',
+      'q': 'quay+block',
+      'C': 'cliff',
+      'r': 'stone',
+      '=': 'road',
+      P: 'pave',
+      ':': 'lane',
+      'p': 'pave',
+      'g': 'grass',
+      's': 'sand',
+      H: 'bldg',
+      o: 'stone+block',
+      E: null,
+    },
+    tilesets: ['water', 'beach', 'deck', 'quay', 'foam', 'cliff-stone', 'stone', 'cobble', 'grass3', 'pave'],
+    cliffFrames: { FACE_TOP: 22, FACE_MID: 36, FACE_BASE: 50 },
+    openWaterFrame: 10,
+    seaEdges: ['east'],
+    waterRipples: true,
+    buildingGlyphs: 'H',
+    buildings: [
+      { contains: [15, 21], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-inn-inn-blue', label: 'Port Tavern', doorId: 'door-port-tavern' },
+      { contains: [22, 21], assetKey: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', label: 'Port Warehouse', doorId: 'door-port-warehouse' },
+      { contains: [12, 23], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-blacksmith-house-blacksmith-house-blue', label: 'Port Smithy' },
+      { contains: [4, 6], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', label: 'Fisherman House 1' },
+      { contains: [11, 5], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', label: 'Fisherman House 2' },
+      { contains: [16, 5], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-green-blue', label: 'Fisherman House 3' },
+      { contains: [3, 5], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', label: 'Fisherman House 4' },
+      { contains: [9, 5], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', label: 'Fisherman House 5' },
+      { contains: [20, 5], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-green-blue', label: 'Fisherman House 6' },
+      { contains: [25, 6], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-red', label: 'Fisherman House 7' },
+      { contains: [7, 10], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-fisherman-house-fisherman-house-base-blue', label: 'Fisherman House 8' },
+      { contains: [11, 20], assetKey: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', label: 'South House 1' },
+      { contains: [21, 20], assetKey: 'kenmi-base-buildings-buildings-houses-stone-house-3-stone-base-blue', label: 'South House 2' },
+      { contains: [10, 22], assetKey: 'kenmi-base-buildings-buildings-unique-buildings-blacksmith-house-blacksmith-house-blue', label: 'South House 3' },
+    ],
+    extraObjects: [
+      { id: 'harbour-lighthouse', assetKey: 'kenmi-volcano-buildings-volcano-tower', x: 39, y: 27, w: 6, h: 9 },
+      { id: 'port-boat-north', assetKey: 'kenmi-base-outdoor-decoration-boat', x: 36, y: 11, w: 3, h: 3 },
+      { id: 'port-boat-south', assetKey: 'kenmi-base-outdoor-decoration-boat', x: 36, y: 22, w: 3, h: 3 },
+    ],
+    priority: ['deck', 'quay', 'pave', 'road', 'lane', 'beach', 'grass', 'stone', 'sand', 'water'],
+    baseAlias: { cliff: 'stone', deck: 'quay' },
+    detailDensity: { beach: 5, stone: 4, sand: 3, grass: 18 },
+    decalsFromComma: false,
+  },
+  bedouin_camp: {
+    id: 'bedouin_camp',
+    classes: {
+      '.': 'sand',
+      ',': 'sand',
+      'd': 'camp',
+      ':': 'track',
+      'C': 'dune',
+      'w': 'water',
+      'g': 'grass',
+      'r': 'stone',
+      'D': null,
+      'E': null,
+      'T': null,
+      'F': 'camp',
+      'f': 'camp',
+      'b': 'camp',
+      'B': 'sand',
+      '=': 'sand',
+      'G': 'sand',
+    },
+    tilesets: ['water', 'foam-desert', 'cliff', 'stone'],
+    cliffFrames: { FACE_TOP: 41, FACE_MID: 54, FACE_BASE: 67 },
+    waterRipples: true,
+    buildingGlyphs: '',
+    buildings: [],
+    priority: ['water', 'track', 'camp', 'stone', 'grass', 'sand'],
+    detailDensity: { sand: 0, camp: 0, track: 0 },
+    decalsFromComma: false,
+  },
+  ancient_library: {
+    id: 'ancient_library',
+    classes: {
+      '.': 'sand',
+      '=': 'road',
+      P: 'pave',
+      '#': 'wall',
+      T: 'bldg',
+      H: 'bldg',
+      D: null,
+      E: null,
+    },
+  tilesets: ['cobble', 'pave', 'wall'],
+    buildingGlyphs: 'TH',
+    buildings: [
+      {
+        contains: [19, 5],
+        assetKey: 'kenmi-desert-temple-desert-temple',
+        label: 'Ancient Library Temple',
+      },
+      {
+        contains: [7, 10],
+      assetKey: 'kenmi-desert-houses-desert-house-2.1',
+        label: 'Library Study Annexe',
+        doorId: 'door-library-study',
+      },
+    ],
+    priority: ['road', 'scrub', 'sand'],
+    detailDensity: { scrub: 0 },
+    decalsFromComma: false,
+  },
   royal_palace: {
     classes: {
       s: 'sand',
@@ -190,12 +403,47 @@ function parseGrid() {
   for (const block of blocks) {
     const rows = [];
     for (const line of block.split('\n')) {
-      let m = line.match(/^(.*\S)\s+(\d+)\s*$/); // trailing row index
-      if (m && m[1].length === W && !/^[\d\s]+$/.test(m[1])) { rows[+m[2]] = m[1]; continue; }
-      m = line.match(/^\s*(\d+)\s\s*(\S.{1,}?)\s*$/); // leading row index
-      if (m && m[2].length === W && !/^[\d\s]+$/.test(m[2])) { rows[+m[1]] = m[2]; continue; }
-      m = line.match(/^y(\d+)\s+(\S.*?)\s*$/); // leading yNN row label
-      if (m && m[2].length === W && !/^[\d\s]+$/.test(m[2])) rows[+m[1]] = m[2];
+      // Farmland's canonical rows are compact run declarations, for example
+      // "y5: T(0-2) s(3) B(4-7) ...". Expand those declarations into the
+      // same single-cell grid consumed by every other profile.
+      let m = line.match(/^\s*y(\d+):\s*(.+)$/);
+      if (m) {
+        const row = Array(W).fill(null);
+        const body = m[2]
+          .replace(/=[^)]*/g, '')
+          .split(/\s+/)
+          .filter(Boolean)
+          .map((token) => token.replace(/,$/, ''));
+        for (const token of body) {
+          let run = token.match(/^(\d+)×([A-Za-z#.,]+)$/);
+          if (run) {
+            const count = +run[1];
+            const chars = [...run[2]];
+            if (chars.length !== 1) continue;
+            const start = row.findIndex((cell) => cell === null);
+            for (let i = 0; i < count && start + i < W; i++) row[start + i] = chars[0];
+            continue;
+          }
+          run = token.match(/^([A-Za-z#.,]+)\((\d+)(?:-(\d+))?(?:=[^)]*)?\)$/);
+          if (!run) continue;
+          const chars = [...run[1]];
+          const x0 = +run[2];
+          const x1 = run[3] == null ? x0 : +run[3];
+          const width = x1 - x0 + 1;
+          if (chars.length !== 1 && chars.length !== width) continue;
+          for (let x = x0; x <= x1 && x < W; x++) {
+            row[x] = chars.length === 1 ? chars[0] : chars[x - x0];
+          }
+        }
+        if (row.every((cell) => cell !== null)) rows[+m[1]] = row.join('');
+        continue;
+      }
+      let m2 = line.match(/^(.*\S)\s+(\d+)\s*$/); // trailing row index
+      if (m2 && m2[1].length === W && !/^[\d\s]+$/.test(m2[1])) { rows[+m2[2]] = m2[1]; continue; }
+      m2 = line.match(/^\s*(\d+)\s\s*(\S.{1,}?)\s*$/); // leading row index
+      if (m2 && m2[2].length === W && !/^[\d\s]+$/.test(m2[2])) { rows[+m2[1]] = m2[2]; continue; }
+      m2 = line.match(/^\s*y(\d+)\s+(\S.*?)\s*$/); // leading yNN row label
+      if (m2 && m2[2].length === W && !/^[\d\s]+$/.test(m2[2])) rows[+m2[1]] = m2[2];
     }
     if (rows.filter(Boolean).length >= H) return rows.slice(0, H);
   }
@@ -243,7 +491,7 @@ if (PROFILE) {
     const xs = cells.map(([x]) => x); const ys = cells.map(([, y]) => y);
     const doors = cells.filter(([x, y]) => grid[y][x] === 'D');
     const b = {
-      id: `B${i + 1}`, label: def.label, asset: def.asset,
+      id: `B${i + 1}`, label: def.label, asset: def.asset, assetKey: def.assetKey,
       x0: Math.min(...xs), y0: Math.min(...ys), x1: Math.max(...xs), y1: Math.max(...ys),
       door: null, cells,
     };
@@ -275,6 +523,14 @@ if (!buildings.length) warn('no buildings parsed from the Buildings table');
 const unified = { spawn: null, npcs: [], interactables: [], exits: [], entries: [] };
 {
   const sec = tableRows(/^## 5\. Contract placement table/m);
+  const spawnRow = md.match(/^\|\s*`?spawnPoint`?\s*\|\s*\((\d+),(\d+)\)\s*\|/m);
+  if (spawnRow) unified.spawn = { x: +spawnRow[1], y: +spawnRow[2] };
+  for (const m of md.matchAll(/^\|\s*entry\s+`([\w-]+)`\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)) {
+    unified.entries.push({ key: m[1], x: +m[2], y: +m[3] });
+  }
+  for (const m of md.matchAll(/^\|\s*`entries\.([\w-]+)`\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)) {
+    unified.entries.push({ key: m[1], x: +m[2], y: +m[3] });
+  }
   for (const m of sec.matchAll(/^\|\s*`([\w-]+)`([^|]*)\|\s*([^|]+?)\s*\|\s*([^|]*?)\s*\|/gm)) {
     const [, id, idExtra, kind, tileText] = m;
     if (/^exit$/i.test(kind)) {
@@ -300,6 +556,9 @@ const unified = { spawn: null, npcs: [], interactables: [], exits: [], entries: 
       unified.interactables.push(it);
     }
   }
+  for (const m of sec.matchAll(/^\|\s*`([\w-]+)`[^|]*\|\s*(north|south|east|west)\s*\|\s*\[(\d+),(\d+)\]\s*\|/gm)) {
+    unified.exits.push({ id: m[1], edge: m[2], range: [+m[3], +m[4]] });
+  }
 }
 
 // spawnPoint — "spawnPoint **(x,y)**" (oasis) or "`spawnPoint: (x,y)`" (marketplace)
@@ -320,7 +579,16 @@ for (const m of md.matchAll(/^\|\s*`([\w-]+)`\s*\|\s*edge=(\w+),\s*tileRange\s*\
 for (const m of md.matchAll(/^\|\s*`([\w-]+)`\s*\|\s*(north|south|east|west)[^|]*\|\s*[xy]\[(\d+),(\d+)\]\s*\|/gm)) {
   exits.push({ id: m[1], edge: m[2], range: [+m[3], +m[4]] });
 }
+for (const m of md.matchAll(/^\|\s*`([\w-]+)`[^|]*\|\s*(north|south|east|west)\s*\|\s*\[(\d+),(\d+)\]\s*\|/gm)) {
+  exits.push({ id: m[1], edge: m[2], range: [+m[3], +m[4]] });
+}
+for (const m of md.matchAll(/^\|\s*`([\w-]+)`\s*\|\s*edge=\*\*(north|south|east|west)\*\*,\s*tileRange=\**\[(\d+),(\d+)\]\**/gm)) {
+  exits.push({ id: m[1], edge: m[2], range: [+m[3], +m[4]] });
+}
 for (const m of md.matchAll(/^\|\s*entry\s*`(\w+)`\s*\|\s*\*\*\((\d+),(\d+)\)\*\*/gm)) {
+  entries.push({ key: m[1], x: +m[2], y: +m[3] });
+}
+for (const m of md.matchAll(/^\|\s*entry\s+`([\w-]+)`\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)) {
   entries.push({ key: m[1], x: +m[2], y: +m[3] });
 }
 {
@@ -367,6 +635,11 @@ function tableRows(sectionRe) {
 const npcSec = tableRows(/^\*\*NPCs \(\d+\):\*\*/m);
 const npcs = [...npcSec.matchAll(/^\|\s*`([\w-]+)`\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)]
   .map((m) => ({ id: m[1], x: +m[2], y: +m[3] }));
+if (!npcs.length) {
+  const sec = md.match(/\*\*NPCs(?: \(\d+\))?(?::)?\*\*([\s\S]*?)(?=\n\*\*)/)?.[1] || '';
+  npcs.push(...[...sec.matchAll(/^\|\s*`([\w-]+)`\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)]
+    .map((m) => ({ id: m[1], x: +m[2], y: +m[3] })));
+}
 if (!npcs.length) npcs.push(...unified.npcs);
 
 const itSec = tableRows(/^\*\*Interactables \(\d+\):\*\*/m);
@@ -381,10 +654,35 @@ for (const m of itSec.matchAll(/^\|\s*`([\w.-]+)`\s*(\[[^\]]*\])?\s*\|\s*\((\d+)
   interactables.push(it);
 }
 if (!interactables.length) interactables.push(...unified.interactables);
+if (!interactables.length) {
+  const sec = md.match(/\*\*Interactables \(\d+\)\*\*([\s\S]*?)(?=\n\*\*)/)?.[1] || '';
+  for (const m of sec.matchAll(/^\|\s*`([\w.-]+)`(?:\s*→\s*`?([\w]+_interior)`?)?\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)) {
+    interactables.push({
+      id: m[1], x: +m[3], y: +m[4], type: m[1].split('-')[0],
+      ...(m[2] ? { interiorId: m[2] } : {}),
+    });
+  }
+}
+if (!interactables.length) {
+  for (const m of md.matchAll(/^\|\s*`([\w.-]+)`\s*\|\s*([^|]+?)\s*\|\s*\((\d+),(\d+)\)\s*\|/gm)) {
+    const [, id, kind, x, y] = m;
+    if (/^(sign|bookshelf|chest|door|statue|painting|pot|lantern|fountain|barrel|crate|inscription)/i.test(kind)) {
+      const it = { id, x: +x, y: +y, type: kind.split(/\s|→/)[0] };
+      const intM = kind.match(/`([\w]+_interior)`/);
+      if (intM) it.interiorId = intM[1];
+      interactables.push(it);
+    }
+  }
+}
 
 const spotSec = tableRows(/^\*\*Gathering spots \(\d+[^)]*\):\*\*/m);
 const spots = [...spotSec.matchAll(/^\|\s*`(spot_[\w]+)`\s*\|\s*([\w]+)\s*\/\s*([\w]+)\s*\|\s*\((\d+),(\d+)\)/gm)]
   .map((m) => ({ id: m[1], item: m[2], gatherType: m[3], x: +m[4], y: +m[5] }));
+if (!spots.length) {
+  const sec = md.match(/\*\*Gathering spots \(\d+[^)]*\)\*\*([\s\S]*?)(?=\n\*\*)/)?.[1] || '';
+  spots.push(...[...sec.matchAll(/^\|\s*`(spot_[\w]+)`\s*\|\s*([\w]+)\s*\/\s*([\w]+)\s*\|\s*\((\d+),(\d+)\)/gm)]
+    .map((m) => ({ id: m[1], item: m[2], gatherType: m[3], x: +m[4], y: +m[5] })));
+}
 
 const trigSec = tableRows(/^\*\*Step triggers \(\d+\):\*\*/m);
 const stepTriggers = [...trigSec.matchAll(/^\|\s*`([\w-]+)`\s*\|\s*\((\d+),(\d+)\)\s*(\d+)[×x](\d+)/gm)]
@@ -442,12 +740,30 @@ const TS_SAND3 = addTs('kenmi-desert-tiles-desert-beach-tiles-3', '../kenmi/dese
 const EXTRA_TILESETS = {
   water: ['kenmi-desert-tiles-desert-water-tiles-1', '../kenmi/desert/tiles/desert-water-tiles-1.png', 96, 48],
   cliff: ['kenmi-desert-tiles-desert-cliff-tiles-1', '../kenmi/desert/tiles/desert-cliff-tiles-1.png', 208, 176],
+  waterfall: ['kenmi-desert-tiles-desert-cliff-waterfall-1', '../kenmi/desert/tiles/desert-cliff-waterfall-1.png', 288, 96],
+  'waterfall-base': ['kenmi-base-tiles-waterfall-waterfall-1', '../kenmi/base/tiles/waterfall/waterfall-1.png', 288, 80],
+  'cliff-stone': ['kenmi-base-tiles-cliff-stone-cliff-1-tile', '../kenmi/base/tiles/cliff/stone-cliff-1-tile.png', 224, 96],
+  farmland: ['kenmi-base-tiles-farmland-farmland-tile', '../kenmi/base/tiles/farmland/farmland-tile.png', 112, 128],
+  'farmland-wet': ['kenmi-base-tiles-farmland-farmland-wet-tile', '../kenmi/base/tiles/farmland/farmland-wet-tile.png', 112, 128],
+  grass3: ['kenmi-base-tiles-grass-grass-tiles-3', '../kenmi/base/tiles/grass/grass-tiles-3.png', 256, 160],
   cobble: ['kenmi-base-tiles-cobble-road-cobble-road-2', '../kenmi/base/tiles/cobble-road/cobble-road-2.png', 48, 80],
   pave: ['kenmi-base-tiles-pavement-tiles', '../kenmi/base/tiles/pavement-tiles.png', 144, 128],
   wall: ['kenmi-desert-props-desert-fencewall', '../kenmi/desert/props/desert-fencewall.png', 64, 64],
   hedge: ['kenmi-base-tiles-hedge-tiles', '../kenmi/base/tiles/hedge-tiles.png', 64, 64],
+  stone: ['kenmi-base-tiles-cobble-road-cobble-road-1', '../kenmi/base/tiles/cobble-road/cobble-road-1.png', 48, 80],
+  cave: ['kenmi-base-tiles-cliff-stone-cliff-1-cave-entrance', '../kenmi/base/tiles/cliff/stone-cliff-1-cave-entrance.png', 48, 48],
+  bridge: ['kenmi-base-tiles-bridge-bridge-stone-horizontal', '../kenmi/base/tiles/bridge/bridge-stone-horizontal.png', 192, 112],
+  beach: ['kenmi-desert-tiles-desert-beach-tiles-1', '../kenmi/desert/tiles/desert-beach-tiles-1.png', 80, 48],
+  deck: ['kenmi-base-tiles-wooden-deck-tiles', '../kenmi/base/tiles/wooden-deck-tiles.png', 80, 96],
+  quay: ['kenmi-base-tiles-water-water-stone-tile-3', '../kenmi/base/tiles/water/water-stone-tile-3.png', 48, 80],
+  foam: ['kenmi-base-tiles-water-water-foam-animation', '../kenmi/base/tiles/water/water-foam-animation.png', 320, 48],
+  'foam-desert': ['kenmi-desert-tiles-desert-water-foam-animation', '../kenmi/desert/tiles/desert-water-foam-animation.png', 320, 48],
 };
-let TS_WATER = null; let TS_CLIFF = null; let TS_COBBLE = null; let TS_PAVE = null; let TS_WALL = null; let TS_HEDGE = null;
+let TS_WATER = null; let TS_CLIFF = null; let TS_WATERFALL = null; let TS_FARMLAND = null;
+let TS_FARMLAND_WET = null; let TS_GRASS3 = null; let TS_COBBLE = null; let TS_PAVE = null;
+let TS_WALL = null; let TS_HEDGE = null;
+let TS_STONE = null; let TS_CAVE = null; let TS_BRIDGE = null;
+let TS_BEACH = null; let TS_DECK = null; let TS_QUAY = null; let TS_FOAM = null;
 if (!PROFILE) {
   TS_WATER = addTs(...EXTRA_TILESETS.water);
 }
@@ -459,14 +775,25 @@ if (!PROFILE) {
     if (!EXTRA_TILESETS[short]) die(`profile tileset "${short}" not in EXTRA_TILESETS`);
     const ts = addTs(...EXTRA_TILESETS[short]);
     if (short === 'water') TS_WATER = ts;
-    else if (short === 'cliff') TS_CLIFF = ts;
+    else if (short === 'cliff' || short === 'cliff-stone') TS_CLIFF = ts;
+    else if (short === 'waterfall' || short === 'waterfall-base') TS_WATERFALL = ts;
+    else if (short === 'farmland') TS_FARMLAND = ts;
+    else if (short === 'farmland-wet') TS_FARMLAND_WET = ts;
+    else if (short === 'grass3') TS_GRASS3 = ts;
     else if (short === 'cobble') TS_COBBLE = ts;
     else if (short === 'pave') TS_PAVE = ts;
     else if (short === 'wall') TS_WALL = ts;
     else if (short === 'hedge') TS_HEDGE = ts;
+    else if (short === 'stone') TS_STONE = ts;
+    else if (short === 'cave') TS_CAVE = ts;
+    else if (short === 'bridge') TS_BRIDGE = ts;
+    else if (short === 'beach') TS_BEACH = ts;
+    else if (short === 'deck') TS_DECK = ts;
+    else if (short === 'quay') TS_QUAY = ts;
+    else if (short === 'foam' || short === 'foam-desert') TS_FOAM = ts;
   }
 }
-const tilesets = [TS_SAND1, TS_SAND2, TS_SAND3, TS_WATER, TS_GRASS, TS_CLIFF, TS_COBBLE, TS_PAVE, TS_WALL, TS_HEDGE]
+const tilesets = [TS_SAND1, TS_SAND2, TS_SAND3, TS_WATER, TS_GRASS, TS_GRASS3, TS_FARMLAND, TS_FARMLAND_WET, TS_WATERFALL, TS_CLIFF, TS_COBBLE, TS_PAVE, TS_WALL, TS_HEDGE, TS_STONE, TS_CAVE, TS_BRIDGE, TS_BEACH, TS_DECK, TS_QUAY, TS_FOAM]
   .filter(Boolean).sort((a, b) => a.firstgid - b.firstgid);
 
 const SAND_SOLID = 6;                       // 5x3 beach sheets: (1,1) solid sand
@@ -475,18 +802,47 @@ const G_PLAZA = TS_SAND2.firstgid + SAND_SOLID;  // oasis plaza `p` / market tra
 const G_ROAD = TS_SAND3.firstgid + SAND_SOLID;   // oasis road/lane / market lane `-`
 // water pool-in-sand blob (right 3x3 of the 6x3 sheet), keyed by open (land) sides
 const WATER_F = { NW: 3, N: 4, NE: 5, W: 9, C: 10, E: 11, SW: 15, S: 16, SE: 17 };
+const WATER_ALT_F = { NW: 0, N: 1, NE: 2, W: 6, C: 7, E: 8, SW: 12, S: 13, SE: 14 };
 // grass overlay frames (3 cols): hole-blob edges + 2x2 patch corners + solid
 const GRASS_F = {
   SOLID: 11,
   EDGE_N: 7, EDGE_S: 1, EDGE_W: 5, EDGE_E: 3,           // sand on that side
-  CORNER_NW: 9, CORNER_NE: 10, CORNER_SW: 12, CORNER_SE: 13, // sand on both sides
-  INNER_NW: 8, INNER_NE: 6, INNER_SW: 2, INNER_SE: 0,   // sand on that diagonal only
+  CORNER_NW: 6, CORNER_NE: 8, CORNER_SW: 2, CORNER_SE: 0, // sand on both sides
 };
+const LEGACY_GRASS_F = {
+  SOLID: 11,
+  EDGE_N: 7, EDGE_S: 1, EDGE_W: 5, EDGE_E: 3,
+  CORNER_NW: 9, CORNER_NE: 10, CORNER_SW: 12, CORNER_SE: 13,
+  INNER_NW: 8, INNER_NE: 6, INNER_SW: 2, INNER_SE: 0,
+};
+const PROFILE_GRASS_F = PROFILE?.id === 'bedouin_camp' ? GRASS_F : LEGACY_GRASS_F;
+const FARMLAND_F = {
+  CORNER_TL: 0,
+  EDGE_TOP: 1,
+  CORNER_TR: 2,
+  EDGE_LEFT: 7,
+  SOLID: 8,
+  EDGE_RIGHT: 9,
+  CORNER_BL: 14,
+  EDGE_BOTTOM: 15,
+  CORNER_BR: 16,
+};
+const WATERFALL_F = { TOP: 0, MID: 18, BOTTOM: 36 };
 const CLIFF_F = { FACE_TOP: 41, FACE_MID: 54, FACE_BASE: 67 };
+const PLATEAU_TOP_F = [98, 99, 100, 101, 111, 112, 113, 114, 124, 125, 126, 127];
+const PLATEAU_FACE_F = [20, 22, 23, 24, 33, 35, 36, 37, 46, 48, 49, 50];
+const PLATEAU_OUTLINE_F = [15, 16, 27, 29, 42, 43, 44, 55, 56, 57, 95, 96, 108, 109];
+const PLATEAU_LIP_F = [69, 70, 71, 80, 81, 92, 93, 94, 106, 107];
+const PLATEAU_CRACK_F = [76, 77, 89, 90, 102, 103, 115, 116];
 const RUBBLE_F = [98, 111, 124, 137, 100, 113, 126, 139]; // plain x4 + decorated x4
 // cobble-road-2 blob (3x5): 0-8 = blob-on-sand transitions (f4 = solid centre),
 // 9/12/13 solid variants, 10 sand-pothole variant, 11/14 transparent (never place)
 const COBBLE_F = { NW: 0, N: 1, NE: 2, W: 3, C: 4, E: 5, SW: 6, S: 7, SE: 8, VAR: [9, 12, 13], POTHOLE: 10 };
+const STONE_F = { ...COBBLE_F };
+const CAVE_F = { MOUTH: 4 };
+const BRIDGE_F = { SOLID: 13 };
+const DECK_F = { HORIZONTAL: 0, VERTICAL: 5, END: 10 };
+const BEACH_F = { SAND: 6, NORTH: 4, EAST: 5, SOUTH: 8, WEST: 3, CORNER: 6 };
 // pavement-tiles: flat light-brick block = frames 0,1 / 9,10 (9-col sheet)
 const PAVE_F = [0, 1, 9, 10];
 // desert-fencewall (4x4) frame atlas by wall-neighbour mask — see header
@@ -589,21 +945,20 @@ if (!PROFILE) {
   function grassFrame(x, y) {
     const n = !isGrassT(x, y - 1); const s = !isGrassT(x, y + 1);
     const w = !isGrassT(x - 1, y); const e = !isGrassT(x + 1, y);
-    if (n && w) return GRASS_F.CORNER_NW;
-    if (n && e) return GRASS_F.CORNER_NE;
-    if (s && w) return GRASS_F.CORNER_SW;
-    if (s && e) return GRASS_F.CORNER_SE;
+    if (n && w) return LEGACY_GRASS_F.CORNER_NW;
+    if (n && e) return LEGACY_GRASS_F.CORNER_NE;
+    if (s && w) return LEGACY_GRASS_F.CORNER_SW;
+    if (s && e) return LEGACY_GRASS_F.CORNER_SE;
     if (n) return GRASS_F.EDGE_N;
     if (s) return GRASS_F.EDGE_S;
     if (w) return GRASS_F.EDGE_W;
     if (e) return GRASS_F.EDGE_E;
-    // interior: inner corners where sand touches diagonally
     const nw = !isGrassT(x - 1, y - 1); const ne = !isGrassT(x + 1, y - 1);
     const sw = !isGrassT(x - 1, y + 1); const se = !isGrassT(x + 1, y + 1);
-    if (nw && !ne && !sw && !se) return GRASS_F.INNER_NW;
-    if (ne && !nw && !sw && !se) return GRASS_F.INNER_NE;
-    if (sw && !nw && !ne && !se) return GRASS_F.INNER_SW;
-    if (se && !nw && !ne && !sw) return GRASS_F.INNER_SE;
+    if (nw && !ne && !sw && !se) return LEGACY_GRASS_F.INNER_NW;
+    if (ne && !nw && !sw && !se) return LEGACY_GRASS_F.INNER_NE;
+    if (sw && !nw && !ne && !se) return LEGACY_GRASS_F.INNER_SW;
+    if (se && !nw && !ne && !sw) return LEGACY_GRASS_F.INNER_SE;
     return GRASS_F.SOLID;
   }
 
@@ -652,8 +1007,6 @@ if (!PROFILE) {
   }
 } else {
   // ══ PROFILE path (desert_marketplace + later zones) ══
-  const raw = (x, y) => (x >= 0 && x < W && y >= 0 && y < H ? grid[y][x] : null);
-
   // 3a. classify every cell; building glyphs handled after; unknown glyphs = marks.
   // 'mark+block' cells (royal_palace palms) resolve their underlay like a mark but
   // still paint Collision (sprite via zones.js).
@@ -709,19 +1062,79 @@ if (!PROFILE) {
     return c === 'road' || c === null; // OOB counts as road so exit cuts run to the edge
   };
   const isGrass = (x, y) => base(x, y) === 'grass';
-  const isWaterP = (x, y) => {
-    if (x < 0 || x >= W || y < 0 || y >= H) return true; // sea continues off-map
-    return base(x, y) === 'water';
+  const isFarmland = (x, y) => {
+    const c = base(x, y);
+    return c === 'farmland' || c === 'farmland-wet';
   };
+  const usesFarmlandWet = Boolean(PROFILE?.classes && Object.values(PROFILE.classes).includes('farmland-wet'));
+  const offMapSea = (x, y) => {
+    if (!PROFILE?.seaEdges) return x < 0 || x >= W || y < 0 || y >= H;
+    return (PROFILE.seaEdges.includes('west') && x < 0)
+      || (PROFILE.seaEdges.includes('east') && x >= W)
+      || (PROFILE.seaEdges.includes('north') && y < 0)
+      || (PROFILE.seaEdges.includes('south') && y >= H);
+  };
+  const isWaterP = (x, y) => {
+    if (offMapSea(x, y)) return true;
+    if (x < 0 || y < 0 || y >= H) return false;
+    const c = base(x, y);
+    return c === 'water' || (usesFarmlandWet && c === 'farmland-wet');
+  };
+  const isWaterLikeP = (x, y) => {
+    if (offMapSea(x, y)) return true;
+    if (x < 0 || y < 0 || y >= H) return false;
+    const c = base(x, y);
+    return c === 'water' || c === 'farmland-wet';
+  };
+  const isDeckP = (x, y) => base(x, y) === 'deck';
   const isCliffP = (x, y) => {
     if (x < 0 || x >= W || y < 0 || y >= H) return true; // container continues off-map
-    return base(x, y) === 'cliff';
+    return base(x, y) === 'cliff' || base(x, y) === 'dune';
+  };
+  const isWaterfallP = (x, y) => {
+    if (x < 0 || x >= W || y < 0 || y >= H) return false;
+    return base(x, y) === 'waterfall';
   };
   const isHedge = (x, y) => cls(x, y) === 'hedge';
 
   function waterFrameP(x, y) { // pool-in-sand blob keyed by open LAND sides (legacy math)
     const n = !isWaterP(x, y - 1); const s = !isWaterP(x, y + 1);
     const w = !isWaterP(x - 1, y); const e = !isWaterP(x + 1, y);
+    const variant = hash(x, y) % 2 ? WATER_ALT_F : WATER_F;
+    if (n && w && !s && !e) return variant.NW;
+    if (n && e && !s && !w) return variant.NE;
+    if (s && w && !n && !e) return variant.SW;
+    if (s && e && !n && !w) return variant.SE;
+    if (n && !s && !w && !e) return variant.N;
+    if (s && !n && !w && !e) return variant.S;
+    if (w && !e && !n && !s) return variant.W;
+    if (e && !w && !n && !s) return variant.E;
+    return WATER_F.C; // interior, straits and 3-sided nubs fall back to open water
+  }
+
+  function beachFrameP(x, y) {
+    const n = isWaterP(x, y - 1); const s = isWaterP(x, y + 1);
+    const w = isWaterP(x - 1, y); const e = isWaterP(x + 1, y);
+    if (n && !s && !w && !e) return BEACH_F.NORTH;
+    if (e && !w && !n && !s) return BEACH_F.EAST;
+    if (s && !n && !w && !e) return BEACH_F.SOUTH;
+    if (w && !e && !n && !s) return BEACH_F.WEST;
+    if ((n || s) && (w || e)) return BEACH_F.CORNER;
+    return BEACH_F.SAND;
+  }
+
+  function deckFrame(x, y) {
+    const horizontal = isDeckP(x - 1, y) || isDeckP(x + 1, y);
+    const vertical = isDeckP(x, y - 1) || isDeckP(x, y + 1);
+    if (horizontal && !vertical) return DECK_F.HORIZONTAL;
+    if (vertical && !horizontal) return DECK_F.VERTICAL;
+    if (!horizontal && !vertical) return DECK_F.END;
+    return horizontal ? DECK_F.HORIZONTAL : DECK_F.VERTICAL;
+  }
+
+  function channelWaterFrameP(x, y) {
+    const n = !isWaterLikeP(x, y - 1); const s = !isWaterLikeP(x, y + 1);
+    const w = !isWaterLikeP(x - 1, y); const e = !isWaterLikeP(x + 1, y);
     if (n && w && !s && !e) return WATER_F.NW;
     if (n && e && !s && !w) return WATER_F.NE;
     if (s && w && !n && !e) return WATER_F.SW;
@@ -730,13 +1143,34 @@ if (!PROFILE) {
     if (s && !n && !w && !e) return WATER_F.S;
     if (w && !e && !n && !s) return WATER_F.W;
     if (e && !w && !n && !s) return WATER_F.E;
-    return WATER_F.C; // interior, straits and 3-sided nubs fall back to open water
+    return WATER_F.C;
   }
 
   function cliffFrameP(x, y) {
-    if (!isCliffP(x, y + 1)) return CLIFF_F.FACE_BASE; // rock base meets the ground below
-    if (!isCliffP(x, y - 1)) return CLIFF_F.FACE_TOP;
-    return CLIFF_F.FACE_MID;
+    const frames = PROFILE?.cliffFrames || CLIFF_F;
+    if (!isCliffP(x, y + 1)) return frames.FACE_BASE; // rock base meets the ground below
+    if (!isCliffP(x, y - 1)) return frames.FACE_TOP;
+    return frames.FACE_MID;
+  }
+
+  function plateauTopFrame(x, y) {
+    return PLATEAU_TOP_F[hash(x + 13, y + 29) % PLATEAU_TOP_F.length];
+  }
+
+  function plateauFaceFrame(x, y) {
+    return PLATEAU_FACE_F[hash(x + 31, y + 47) % PLATEAU_FACE_F.length];
+  }
+
+  function plateauDetailFrame(x, y) {
+    const n = isCliffP(x, y - 1);
+    const s = isCliffP(x, y + 1);
+    const w = isCliffP(x - 1, y);
+    const e = isCliffP(x + 1, y);
+    if (!s && (w || e)) return PLATEAU_LIP_F[hash(x + 5, y + 11) % PLATEAU_LIP_F.length];
+    if (!n && !s && (w || e)) return PLATEAU_OUTLINE_F[hash(x + 7, y + 17) % PLATEAU_OUTLINE_F.length];
+    if (!n || !s || !w || !e) return PLATEAU_OUTLINE_F[hash(x + 19, y + 23) % PLATEAU_OUTLINE_F.length];
+    if (hash(x + 41, y + 53) % 17 === 0) return PLATEAU_CRACK_F[hash(x + 61, y + 71) % PLATEAU_CRACK_F.length];
+    return null;
   }
 
   function hedgeFrame(x, y) {
@@ -778,15 +1212,29 @@ if (!PROFILE) {
     const n = !isGrass(x, y - 1); const s = !isGrass(x, y + 1);
     const w = !isGrass(x - 1, y); const e = !isGrass(x + 1, y);
     if (n && s && w && e) return GRASS_F.SOLID; // isolated planter tuft: solid, no quarter-round
-    if (n && w) return GRASS_F.CORNER_NW;
-    if (n && e) return GRASS_F.CORNER_NE;
-    if (s && w) return GRASS_F.CORNER_SW;
-    if (s && e) return GRASS_F.CORNER_SE;
-    if (n) return GRASS_F.EDGE_N;
-    if (s) return GRASS_F.EDGE_S;
-    if (w) return GRASS_F.EDGE_W;
-    if (e) return GRASS_F.EDGE_E;
-    return GRASS_F.SOLID;
+    if (n && w) return PROFILE_GRASS_F.CORNER_NW;
+    if (n && e) return PROFILE_GRASS_F.CORNER_NE;
+    if (s && w) return PROFILE_GRASS_F.CORNER_SW;
+    if (s && e) return PROFILE_GRASS_F.CORNER_SE;
+    if (n) return PROFILE_GRASS_F.EDGE_N;
+    if (s) return PROFILE_GRASS_F.EDGE_S;
+    if (w) return PROFILE_GRASS_F.EDGE_W;
+    if (e) return PROFILE_GRASS_F.EDGE_E;
+    return PROFILE_GRASS_F.SOLID;
+  }
+
+  function farmlandFrameP(x, y) {
+    const n = !isFarmland(x, y - 1); const s = !isFarmland(x, y + 1);
+    const w = !isFarmland(x - 1, y); const e = !isFarmland(x + 1, y);
+    if (n && w) return FARMLAND_F.CORNER_TL;
+    if (n && e) return FARMLAND_F.CORNER_TR;
+    if (s && w) return FARMLAND_F.CORNER_BL;
+    if (s && e) return FARMLAND_F.CORNER_BR;
+    if (n) return FARMLAND_F.EDGE_TOP;
+    if (s) return FARMLAND_F.EDGE_BOTTOM;
+    if (w) return FARMLAND_F.EDGE_LEFT;
+    if (e) return FARMLAND_F.EDGE_RIGHT;
+    return FARMLAND_F.SOLID;
   }
 
   function wallFrame(x, y) {
@@ -829,11 +1277,76 @@ if (!PROFILE) {
           break;
         case 'water':
           ground[i] = TS_WATER.firstgid + waterFrameP(x, y);
+          if (PROFILE?.waterRipples
+            && isWaterP(x, y - 1) && isWaterP(x, y + 1)
+            && isWaterP(x - 1, y) && isWaterP(x + 1, y)
+            && hash(x + 41, y + 67) % 5 === 0) {
+            const rippleFrames = [3, 8, 13, 18, 23];
+            detail[i] = TS_FOAM.firstgid + rippleFrames[hash(x + 73, y + 19) % rippleFrames.length];
+          }
           collision[i] = COLLIDE_GID; // bible §6: water is impassable
           break;
+        case 'beach':
+          ground[i] = G_SAND;
+          if (isWaterP(x, y - 1) || isWaterP(x, y + 1) || isWaterP(x - 1, y) || isWaterP(x + 1, y)) {
+            detail[i] = TS_BEACH.firstgid + beachFrameP(x, y);
+          }
+          break;
+        case 'deck':
+          ground[i] = TS_DECK.firstgid + deckFrame(x, y);
+          break;
+        case 'quay':
+          ground[i] = TS_STONE.firstgid + STONE_F.C;
+          break;
+        case 'quay+block':
+          ground[i] = TS_STONE.firstgid + STONE_F.C;
+          collision[i] = COLLIDE_GID;
+          break;
+        case 'waterfall': {
+          ground[i] = G_SAND;
+          const waterfallFrames = PROFILE?.waterfallFrames || WATERFALL_F;
+          const waterfallFrame = !isWaterfallP(x, y - 1)
+            ? waterfallFrames.TOP
+            : !isWaterfallP(x, y + 1)
+              ? waterfallFrames.BOTTOM
+              : waterfallFrames.MID;
+          detail[i] = TS_WATERFALL.firstgid
+            + waterfallFrame
+            + (x % 2);
+          collision[i] = COLLIDE_GID;
+          break;
+        }
         case 'cliff':
           ground[i] = TS_CLIFF.firstgid + cliffFrameP(x, y);
           collision[i] = COLLIDE_GID;
+          break;
+        case 'dune': {
+          const face = y > 0 && isCliffP(x, y - 1);
+          ground[i] = TS_CLIFF.firstgid + (face ? plateauFaceFrame(x, y) : plateauTopFrame(x, y));
+          const detailFrame = plateauDetailFrame(x, y);
+          if (detailFrame != null) detail[i] = TS_CLIFF.firstgid + detailFrame;
+          if (face) collision[i] = COLLIDE_GID;
+          break;
+        }
+        case 'cave':
+          ground[i] = TS_STONE.firstgid + STONE_F.C;
+          detail[i] = TS_CAVE.firstgid + CAVE_F.MOUTH;
+          collision[i] = COLLIDE_GID;
+          break;
+        case 'bridge':
+          ground[i] = TS_STONE.firstgid + STONE_F.C;
+          detail[i] = TS_BRIDGE.firstgid + BRIDGE_F.SOLID;
+          break;
+        case 'farmland':
+          ground[i] = TS_FARMLAND.firstgid + farmlandFrameP(x, y);
+          break;
+        case 'farmland-wet':
+          ground[i] = TS_WATER.firstgid + channelWaterFrameP(x, y);
+          collision[i] = COLLIDE_GID;
+          break;
+        case 'scrub':
+          ground[i] = G_SAND;
+          detail[i] = TS_GRASS.firstgid + grassFrameP(x, y);
           break;
         case 'hedge': // hedge overlay on its 1-tile pavement curb (LINT-10 seam law)
           ground[i] = TS_PAVE.firstgid + PAVE_F[hash(x, y) % PAVE_F.length];
@@ -841,11 +1354,16 @@ if (!PROFILE) {
           collision[i] = COLLIDE_GID;
           break;
         case 'bldg':
-          ground[i] = G_SAND;
+          ground[i] = PROFILE.id === 'coastal_port'
+            ? TS_GRASS3.firstgid + 151
+            : G_SAND;
           if (!doorCells.has(`${x},${y}`)) collision[i] = COLLIDE_GID;
           break;
         case 'road':
-          ground[i] = TS_COBBLE.firstgid + cobbleFrame(x, y);
+          ground[i] = (TS_COBBLE || TS_STONE).firstgid + cobbleFrame(x, y);
+          break;
+        case 'stone':
+          ground[i] = TS_STONE.firstgid + STONE_F.C;
           break;
         case 'lane':
           ground[i] = G_ROAD;
@@ -853,15 +1371,43 @@ if (!PROFILE) {
         case 'trample':
           ground[i] = G_PLAZA;
           break;
+        case 'camp':
+          ground[i] = G_SAND;
+          break;
+        case 'track':
+          ground[i] = G_SAND;
+          break;
         case 'pave':
           ground[i] = TS_PAVE.firstgid + PAVE_F[hash(x, y) % PAVE_F.length];
           break;
-        case 'grass':
-          ground[i] = G_SAND;
-          detail[i] = TS_GRASS.firstgid + grassFrameP(x, y);
+        case 'grass': {
+          if (PROFILE.id === 'coastal_port') {
+            ground[i] = TS_GRASS3.firstgid + 151;
+            break;
+          }
+          if (PROFILE.id === 'farmland' && TS_GRASS3) {
+            ground[i] = TS_GRASS3.firstgid + 151;
+          } else {
+            ground[i] = G_SAND;
+            const touchesWater = isWaterP(x, y - 1) || isWaterP(x, y + 1)
+              || isWaterP(x - 1, y) || isWaterP(x + 1, y);
+            if (touchesWater) {
+              detail[i] = TS_GRASS.firstgid + grassFrameP(x, y);
+            } else if (hash(x + 23, y + 37) % 2 === 0) {
+              detail[i] = TS_GRASS.firstgid + [9, 10, 12, 13][hash(x + 41, y + 53) % 4];
+            }
+          }
           break;
-        default: // sand
+        }
+      default: // sand
           ground[i] = G_SAND;
+      }
+      const density = PROFILE?.detailDensity?.[b] || 0;
+      const coastalShore = PROFILE?.id === 'coastal_port'
+        && (isWaterP(x, y - 1) || isWaterP(x, y + 1) || isWaterP(x - 1, y) || isWaterP(x + 1, y));
+      if (density > 0 && !coastalShore && detail[i] === 0 && hash(x, y) % 100 < density) {
+        const decalFrames = [9, 10, 12, 13];
+        detail[i] = TS_GRASS.firstgid + decalFrames[hash(x + 17, y + 31) % decalFrames.length];
       }
       if (block) collision[i] = COLLIDE_GID;
     }
@@ -923,10 +1469,16 @@ const entryObjects = [
 ];
 const buildingObjects = buildings.map((b) => obj(b.id, b.x0 * SRC_TILE, b.y0 * SRC_TILE,
   (b.x1 - b.x0 + 1) * SRC_TILE, (b.y1 - b.y0 + 1) * SRC_TILE, [
-    P('assetKey', 'string', `kenmi-desert-houses-${b.asset}`),
+    P('assetKey', 'string', b.assetKey || `kenmi-desert-houses-${b.asset}`),
     P('label', 'string', b.label),
+    ...(PROFILE?.id === 'coastal_port' ? [P('collide', 'bool', true)] : []),
     ...(b.door ? [P('doorId', 'string', b.door.id)] : [P('enterable', 'bool', false)]),
   ], 'building'));
+const extraObjects = (PROFILE?.extraObjects || []).map((extra) => obj(extra.id,
+  extra.x * SRC_TILE, extra.y * SRC_TILE, extra.w * SRC_TILE, extra.h * SRC_TILE, [
+    P('assetKey', 'string', extra.assetKey),
+    P('enterable', 'bool', false),
+  ], 'prop'));
 for (const b of buildingObjects) {
   const key = b.properties.find((p) => p.name === 'assetKey').value;
   if (!catalogKeys.has(key)) warn(`building assetKey "${key}" not in kenmiCatalog`);
@@ -973,7 +1525,7 @@ const map = {
     tileLayer('Collision', collision, false),
     objLayer('Exits', exitObjects),
     objLayer('Entries', entryObjects),
-    objLayer('Buildings', buildingObjects),
+    objLayer('Buildings', [...buildingObjects, ...extraObjects]),
     objLayer('NPCs', npcObjects),
     objLayer('Interactables', itObjects),
     objLayer('GatheringSpots', spotObjects),
