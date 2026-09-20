@@ -1,20 +1,22 @@
 @import '../../styles/variables.css';
 
 .container {
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
+  position: absolute;
+  right: calc(100% - var(--hud-canvas-right, 100%) + var(--hud-inset));
+  bottom: calc(100% - var(--hud-canvas-bottom, 100%) + var(--hud-inset));
   width: 180px;
   min-height: 120px;
-  background: rgba(43, 41, 44, 0.95);
-  border: 3px solid var(--color-light);
-  border-radius: 8px;
+  background: linear-gradient(180deg, var(--surface-parchment-light), var(--surface-parchment));
+  border: 3px solid var(--border-gold);
+  border-radius: 0;
   padding: 12px;
   z-index: var(--z-minimap);
   cursor: pointer;
   transition: transform 0.2s, box-shadow 0.2s;
   font-family: var(--font-pixel);
-  color: var(--color-white);
+  color: var(--ink-primary);
+  outline: 2px solid var(--surface-wood-deep);
+  box-shadow: var(--shadow-pixel-panel);
   display: flex;
   flex-direction: column;
   gap: 6px;
@@ -22,8 +24,8 @@
 
 .container:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(212, 168, 67, 0.3);
-  border-color: var(--color-xp-gold);
+  box-shadow: 0 0 0 2px var(--surface-wood-deep), 5px 7px 0 rgba(31, 15, 11, 0.48);
+  border-color: var(--border-gold-light);
 }
 
 .container:active {
@@ -38,7 +40,7 @@
 .zoneName {
   font-size: 12px;
   font-weight: bold;
-  color: var(--color-cyan);
+  color: var(--ink-primary);
   text-align: center;
   text-transform: uppercase;
   letter-spacing: 0.5px;
@@ -47,7 +49,7 @@
 .zoneNameArabic {
   font-family: 'Noto Naskh Arabic', serif;
   font-size: 14px;
-  color: var(--color-xp-gold);
+  color: var(--border-gold-dark);
   text-align: center;
   margin-bottom: 4px;
 }
@@ -64,7 +66,7 @@
   align-items: center;
   gap: 4px;
   font-size: 10px;
-  color: var(--color-white);
+  color: var(--ink-primary);
   padding: 2px 4px;
   border-radius: 3px;
   background: rgba(255, 255, 255, 0.05);
@@ -78,7 +80,7 @@
 .exitArrow {
   font-size: 12px;
   font-weight: bold;
-  color: var(--color-xp-gold);
+  color: var(--border-gold-dark);
 }
 
 .exitLabel {
@@ -105,8 +107,6 @@
     width: 150px;
     min-height: 100px;
     padding: 10px;
-    bottom: 80px; /* Avoid overlap with mobile controls */
-    right: 10px;
   }
 
   .zoneName {
@@ -127,8 +127,8 @@
     width: 120px;
     min-height: 80px;
     padding: 8px;
-    bottom: 70px;
-    right: 8px;
+    right: calc(100% - var(--hud-canvas-right, 100%) + 7px);
+    bottom: calc(100% - var(--hud-canvas-bottom, 100%) + 76px);
   }
 
   .zoneName {

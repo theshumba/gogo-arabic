@@ -45,6 +45,9 @@ export class SceneStackManager {
     );
 
     if (interiorScene) {
+      // Custom scene cleanup is not a Phaser lifecycle callback by name.
+      // Remove its external listeners before stop destroys the physics bodies.
+      if (typeof interiorScene.shutdown === 'function') interiorScene.shutdown();
       interiorScene.scene.stop();
     }
 

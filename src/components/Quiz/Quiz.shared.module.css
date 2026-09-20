@@ -1,32 +1,33 @@
 @import '../../styles/variables.css';
 
 .quizPanel {
-  background: #1a1a2e;
-  border-radius: 12px;
+  background: var(--surface-parchment);
+  border: 3px solid var(--border-gold);
+  border-radius: 0;
   padding: 20px;
 }
 
 .optionButton {
-  background: #2a2a4e;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  border-radius: 8px;
+  background: var(--surface-parchment-light);
+  border: 2px solid var(--border-gold-dark);
+  border-radius: 0;
   padding: 12px;
-  color: #fff;
+  color: var(--ink-primary);
   cursor: pointer;
 }
 
 .optionButton:hover {
-  border-color: #E63946;
+  border-color: var(--border-gold);
 }
 
 .correct {
-  border-color: #4ade80;
-  background: rgba(74, 222, 128, 0.1);
+  border-color: var(--feedback-correct);
+  background: var(--feedback-correct-soft);
 }
 
 .incorrect {
-  border-color: #ef4444;
-  background: rgba(239, 68, 68, 0.1);
+  border-color: var(--feedback-wrong);
+  background: var(--feedback-wrong-soft);
 }
 
 .arabicText {

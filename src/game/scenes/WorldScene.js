@@ -246,6 +246,7 @@ export class WorldScene extends Phaser.Scene {
     if (this.introSequencer) { this.introSequencer.cleanup(); this.introSequencer = null; }
     if (this.dialogueBox) { this.dialogueBox.destroy(); this.dialogueBox = null; }
     EventBus.off(EVENTS.NPC_SIMPLE_DIALOGUE, this._handleSimpleDialogue, this);
+    if (this.npcManager) { this.npcManager.destroy(); this.npcManager = null; }
 
     if (this.autoSave) { this.autoSave.stop(); this.autoSave = null; }
     if (this.gameplayStats) { this.gameplayStats.stop(); this.gameplayStats = null; }

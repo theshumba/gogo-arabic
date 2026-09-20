@@ -57,6 +57,8 @@ export class CinematicIntroSequencer {
     this._glowTween = null;
     this._wordObject = null;
     this._active = true;
+    this._crawlFinished = false;
+    this._panStarted = false;
 
     // FloatingWordObject instance (Plan 47-02)
     this._floatingWord = null;
@@ -156,7 +158,7 @@ export class CinematicIntroSequencer {
    * All text is at depth 9800, scroll-factor 0 (fixed to camera).
    */
   _startTextCrawl() {
-    if (!this._active) return;
+    if (!this._active || this._crawlFinished) return;
 
     const CRAWL_LINES = [
       { text: 'في زمنٍ بعيد...', arabic: true },
@@ -197,7 +199,7 @@ export class CinematicIntroSequencer {
             {
               fontSize: '18px',
               color: '#d4a843',
-              fontFamily: "'Press Start 2P', monospace",
+              fontFamily: "'Noto Naskh Arabic', 'Amiri', serif",
             }
           );
           textObj
@@ -261,7 +263,10 @@ export class CinematicIntroSequencer {
    * and start the camera pan.
    */
   _fadeOutCrawl() {
-    if (!this._active) return;
+    if (!this._active || this._crawlFinished) return;
+    this._crawlFinished = true;
+    this.scene.input.off('pointerdown', this._skipHandler);
+    this.scene.input.keyboard.off('keydown-SPACE', this._skipHandler);
 
     // Filter to non-null objects only
     const targets = this._crawlObjects.filter(Boolean);
@@ -296,7 +301,9 @@ export class CinematicIntroSequencer {
    * and jumps directly to the camera pan.
    */
   _skipCrawl() {
-    if (!this._active) return;
+    if (!this._active || this._crawlFinished) return;
+    this._crawlFinished = true;
+    this.scene.input.off('pointerdown', this._skipHandler);
 
     // Remove remaining keyboard listener (pointer listener is already consumed via .once)
     this.scene.input.keyboard.off('keydown-SPACE', this._skipHandler);
@@ -324,7 +331,8 @@ export class CinematicIntroSequencer {
    * Spawn: tile (20, 18) × 64px = world pixel (1280, 1152)
    */
   _startCameraPan() {
-    if (!this._active) return;
+    if (!this._active || this._panStarted) return;
+    this._panStarted = true;
 
     const TILE = 64;
     const spawnX = 20 * TILE; // 1280

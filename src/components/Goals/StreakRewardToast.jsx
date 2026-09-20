@@ -1,32 +1,57 @@
-import { useEffect, useCallback, memo } from 'react';
+import { useEffect, useCallback, useRef, memo } from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import { motion, AnimatePresence } from 'framer-motion';
-import { selectStreakReward, dismissStreakReward, addXP } from '../../store/slices/playerSlice.js';
+import PropTypes from 'prop-types';
+import {
+  selectStreakReward,
+  dismissStreakReward,
+  claimStreakReward,
+} from '../../store/slices/playerSlice.js';
 import styles from './StreakRewardToast.module.css';
 
-function StreakRewardToast() {
+const DISPLAY_DURATION_MS = 4000;
+
+function StreakRewardToast({ suspended = false }) {
   const dispatch = useDispatch();
   const reward = useSelector(selectStreakReward);
+  const rewardKey = reward
+    ? `${reward.days}:${reward.xp}:${reward.dirhams}:${reward.message}`
+    : null;
+  const remainingMsRef = useRef(DISPLAY_DURATION_MS);
 
   const handleDismiss = useCallback(() => {
     dispatch(dismissStreakReward());
   }, [dispatch]);
 
   useEffect(() => {
-    if (reward) {
-      // Award XP bonus
-      if (reward.xp > 0) {
-        dispatch(addXP(reward.xp));
-      }
+    remainingMsRef.current = DISPLAY_DURATION_MS;
+  }, [rewardKey]);
 
-      // Auto-dismiss after 4 seconds
-      const timer = setTimeout(() => {
-        handleDismiss();
-      }, 4000);
-
-      return () => clearTimeout(timer);
+  useEffect(() => {
+    // New rewards are already awarded atomically by updateStreak. This action
+    // only migrates an older persisted pending reward that has no claimed flag.
+    if (reward && reward.claimed !== true) {
+      dispatch(claimStreakReward());
     }
-  }, [reward, dispatch, handleDismiss]);
+  }, [reward, dispatch]);
+
+  useEffect(() => {
+    if (!rewardKey || suspended) return undefined;
+
+    const startedAt = Date.now();
+    const timer = setTimeout(() => {
+      remainingMsRef.current = 0;
+      handleDismiss();
+    }, remainingMsRef.current);
+
+    return () => {
+      clearTimeout(timer);
+      remainingMsRef.current = Math.max(
+        0,
+        remainingMsRef.current - (Date.now() - startedAt),
+      );
+    };
+  }, [rewardKey, suspended, handleDismiss]);
 
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -46,12 +71,13 @@ function StreakRewardToast() {
     ? { duration: 0.2 }
     : { duration: 0.4, ease: 'easeOut' };
 
-  if (!reward) return null;
+  if (!reward || suspended) return null;
 
   return (
     <div className={styles.container}>
       <AnimatePresence mode="wait">
         <motion.div
+          key={rewardKey}
           className={styles.toast}
           onClick={handleDismiss}
           variants={reduceMotion ? toastVariantsReduced : toastVariants}
@@ -97,12 +123,19 @@ function StreakRewardToast() {
 
           {/* Progress bar */}
           <div className={styles.progressBar}>
-            <div className={styles.progressFill} />
+            <div
+              className={styles.progressFill}
+              style={{ animationDuration: `${Math.max(remainingMsRef.current, 1)}ms` }}
+            />
           </div>
         </motion.div>
       </AnimatePresence>
     </div>
   );
 }
+
+StreakRewardToast.propTypes = {
+  suspended: PropTypes.bool,
+};
 
 export default memo(StreakRewardToast);

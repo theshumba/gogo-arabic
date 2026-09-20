@@ -31,8 +31,8 @@
  *     agents (TiledMapLoader exposes them via map.objects; nothing consumes them yet).
  *
  * Engine split (Phase 3 extension, 2026-07-03):
- *   - LEGACY path — oasis_village ships on the original hardcoded desert glyph profile
- *     (verified byte-identical after this refactor; never touch its GID decisions).
+ *   - LEGACY path: oasis_village starts from the historical desert glyph profile,
+ *     then oasisComposition.js applies the current locally reviewed arrangement.
  *   - PROFILE path — zones with an entry in ZONE_PROFILES get a data-driven glyph->class
  *     map plus per-zone tilesets. desert_marketplace is the first; later desert zones add
  *     their own profile entries instead of new scripts.
@@ -73,6 +73,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { composeOasisTerrain } from '../src/data/oasisComposition.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(__dirname, '..');
@@ -1537,6 +1538,7 @@ const map = {
 map.nextlayerid = layerId;
 map.nextobjectid = nextObjectId;
 
+if (zoneId === 'oasis_village') composeOasisTerrain(map);
 fs.writeFileSync(OUT, JSON.stringify(map, null, 2) + '\n', 'utf8');
 
 const census = {};

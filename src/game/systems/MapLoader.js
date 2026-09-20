@@ -1624,7 +1624,31 @@ export class MapLoader {
       this.wallGroup = this.scene.physics.add.staticGroup();
     }
     this.placeObjects(zone.objects || []);
+    if (zone.id === 'oasis_village') this._placeOasisRipples();
     return this.objectSprites;
+  }
+
+  _placeOasisRipples() {
+    const key = 'kenmi-desert-tiles-desert-water-foam-animation';
+    if (!this.scene.textures.exists(key)) return;
+    const texture = this.scene.textures.get(key);
+    // The supplied 320x48 strip contains eight 40x48 pictures, not 16px tiles.
+    if (texture.source[0].width !== 320 || texture.source[0].height !== 48) return;
+    const animation = 'oasis-water-ripples';
+    const frames = Array.from({ length: 8 }, (_, i) => {
+      const frame = `oasis-ripple-${i}`;
+      if (!texture.has(frame)) texture.add(frame, 0, i * 40, 0, 40, 48);
+      return { key, frame };
+    });
+    if (!this.scene.anims.exists(animation)) {
+      this.scene.anims.create({ key: animation, frames, frameRate: 5, repeat: -1 });
+    }
+    for (const [x, y, startFrame] of [[24, 14.5, 0], [26.5, 15.5, 3], [24.8, 17, 6]]) {
+      const ripple = this.scene.add.sprite(x * TILE, y * TILE, key, frames[startFrame].frame);
+      ripple.setScale(1.6).setDepth(0.5).setAlpha(0.3);
+      ripple.play({ key: animation, startFrame });
+      this.objectSprites.push(ripple);
+    }
   }
 
   placeObjects(objects) {
@@ -1681,7 +1705,7 @@ export class MapLoader {
             ? randomPool[Math.floor(Math.random() * randomPool.length)]
             : Math.floor(Math.random() * cropRegions.length));
         const region = cropRegions[idx];
-        const scale = croppedPropScale(region);
+        const scale = obj.renderScale ?? croppedPropScale(region);
         sprite.setCrop(region.x, region.y, region.w, region.h);
         sprite.setScale(scale);
         // Pin origin to the visual center of the crop region so py lands on the
@@ -1689,28 +1713,28 @@ export class MapLoader {
         const src = this.scene.textures.get(textureKey).source[0];
         sprite.setOrigin(
           (region.x + region.w / 2) / src.width,
-          (region.y + region.h / 2) / src.height
+          (region.y + region.h * (obj.footAnchor ? 1 : 0.5)) / src.height
         );
         // Flat ground props (rugs, mats) sit just above the tilemap.
         // Everything else uses visual-bottom Y-sort.
         depth = FLAT_GROUND_PROPS.has(textureKey)
           ? 0.5 + py * 0.0001
-          : py + (region.h / 2) * scale;
+          : py + (obj.footAnchor ? 0 : region.h / 2) * scale;
       } else if (isFrameCrop) {
         sprite.setOrigin(0.5, 0.5);
-        sprite.setScale(KENMI_SCALE);
+        sprite.setScale(obj.renderScale ?? KENMI_SCALE);
         depth = py + TILE * 0.5;
       } else {
-        sprite.setOrigin(0.5, 0.8);
+        sprite.setOrigin(0.5, obj.footAnchor ? 1 : 0.8);
         // No crop region: 16px images are tiles (4x -> one tile); larger native
         // images (80-144px buildings) are multi-tile Kenmi art rendered at 2x,
         // capped at MAX_OBJECT_FOOTPRINT_TILES. Mirrors _createDecoSprite.
         const src = this.scene.textures.get(textureKey).source[0];
-        sprite.setScale(nativeObjectScale(src && src.width, src && src.height));
+        sprite.setScale(obj.renderScale ?? nativeObjectScale(src && src.width, src && src.height));
         // Foot = visual bottom with origin 0.8 → py + displayHeight * 0.2
         depth = FLAT_GROUND_PROPS.has(textureKey)
           ? 0.5 + py * 0.0001
-          : py + sprite.displayHeight * 0.2;
+          : py + sprite.displayHeight * (obj.footAnchor ? 0 : 0.2);
       }
 
       sprite.setDepth(depth);
@@ -1718,7 +1742,7 @@ export class MapLoader {
       this.objectSprites.push(sprite);
 
       if (obj.collide) {
-        const collider = this.wallGroup.create(px, py + 20, null);
+        const collider = this.wallGroup.create(px, py + (obj.collideOffsetY ?? 20), null);
         collider.setVisible(false);
         collider.body.setSize(obj.collideW || 40, obj.collideH || 20);
         collider.refreshBody();

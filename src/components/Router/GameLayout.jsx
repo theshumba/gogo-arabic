@@ -16,6 +16,8 @@ import { useKeyboardShortcuts } from '../../hooks/useKeyboardShortcuts.js';
 import { useTutorialTrigger } from '../../hooks/useTutorialTrigger.js';
 import { WORLD_STATE_KEYS } from '../../data/worldStateKeys.js';
 import { selectWelcomeBackShown } from '../../store/slices/dailyGoalsSlice.js';
+import { selectNewAchievements } from '../../store/slices/achievementSlice.js';
+import { selectLevelUpReward } from '../../store/slices/playerSlice.js';
 
 // STATIC — always visible on game screen
 import { PhaserGame } from '../../game/PhaserGame.jsx';
@@ -77,12 +79,32 @@ import styles from './GameLayout.module.css';
  */
 export default function GameLayout() {
   const phaserRef = useRef(null);
+  const layoutRef = useRef(null);
   const dispatch = useDispatch();
   const navigate = useNavigate();
   const location = useLocation();
   const { playSFX } = useAudio();
   const store = useStore();
   const spacedListeningEnabled = useSelector(selectSpacedListeningEnabled);
+
+  const handleCanvasRectChange = useCallback((canvasRect) => {
+    const layout = layoutRef.current;
+    if (!layout || !canvasRect) return;
+
+    const layoutRect = layout.getBoundingClientRect();
+    const values = {
+      '--hud-canvas-left': `${canvasRect.left - layoutRect.left}px`,
+      '--hud-canvas-top': `${canvasRect.top - layoutRect.top}px`,
+      '--hud-canvas-right': `${canvasRect.right - layoutRect.left}px`,
+      '--hud-canvas-bottom': `${canvasRect.bottom - layoutRect.top}px`,
+      '--hud-canvas-width': `${canvasRect.width}px`,
+      '--hud-canvas-height': `${canvasRect.height}px`,
+    };
+
+    Object.entries(values).forEach(([property, value]) => {
+      layout.style.setProperty(property, value);
+    });
+  }, []);
 
   // Custom hooks for EventBus, session tracking, and keyboard shortcuts
   useEventBusListeners(phaserRef, playSFX, navigate);
@@ -121,6 +143,8 @@ export default function GameLayout() {
   // Resolved skip: either source confirms onboarding done
   const onboardingSkip = onboardingComplete || worldOnboardingComplete;
   const anyOverlayOpen = useSelector(selectAnyOverlayOpen);
+  const newAchievements = useSelector(selectNewAchievements);
+  const levelUpReward = useSelector(selectLevelUpReward);
   // Guard: PathChoice overlay should not appear if path was already chosen via ink dialogue
   const pathAlreadyChosen = useSelector(
     (state) => state.worldState?.flags?.[WORLD_STATE_KEYS.ONBOARDING_PATH_CHOSEN] ?? false
@@ -130,6 +154,12 @@ export default function GameLayout() {
   const [showPathSwitch, setShowPathSwitch] = React.useState(false);
   const [showFactionPanel, setShowFactionPanel] = React.useState(false);
   const [zoneLoading, setZoneLoading] = React.useState(false);
+  const [nativeDialogueOpen, setNativeDialogueOpen] = useState(false);
+  useEffect(() => {
+    const onNativeDialogue = ({ visible }) => setNativeDialogueOpen(visible);
+    EventBus.on('dialogue:native-visible', onNativeDialogue);
+    return () => EventBus.off('dialogue:native-visible', onNativeDialogue);
+  }, []);
 
   // Welcome Back overlay state (Phase 69)
   const [showWelcomeBack, setShowWelcomeBack] = useState(false);
@@ -331,31 +361,64 @@ export default function GameLayout() {
     }
   }, [anyOverlayOpen, showWardrobe]);
 
+  const toastNotificationsSuspended =
+    nativeDialogueOpen ||
+    anyOverlayOpen ||
+    zoneLoading ||
+    showWelcome ||
+    showWelcomeBack ||
+    showWardrobe ||
+    showPathSwitch ||
+    showFactionPanel ||
+    Boolean(microReviewWordIds) ||
+    Boolean(poetryBattleData) ||
+    Boolean(levelUpReward) ||
+    tutorialPhase === 'cinematic_intro' ||
+    tutorialPhase === 'path_choice';
+  const streakToastSuspended = toastNotificationsSuspended || newAchievements.length > 0;
+
   return (
-    <div className={styles.container}>
+    <div
+      ref={layoutRef}
+      className={styles.container}
+      style={{
+        '--hud-canvas-left': '0px',
+        '--hud-canvas-top': '0px',
+        '--hud-canvas-right': '100%',
+        '--hud-canvas-bottom': '100%',
+        '--hud-canvas-width': '100%',
+        '--hud-canvas-height': '100%',
+      }}
+    >
       {/* Phaser canvas - full screen, lowest z-index */}
-      <PhaserGame ref={phaserRef} />
+      <PhaserGame ref={phaserRef} onCanvasRectChange={handleCanvasRectChange} />
 
       {/* Zone loading indicator -- shown during zone transition asset loading */}
       {zoneLoading && <div className={styles.zoneLoading}>Loading zone...</div>}
 
       {/* HUD overlay bar */}
-      <HUD onMenu={() => { audioManager.playSFX('click'); dispatch(toggleMenu()); }} />
+      <HUD hideWorldLabels={nativeDialogueOpen || anyOverlayOpen} onMenu={() => { audioManager.playSFX('click'); dispatch(toggleMenu()); }} />
 
       {/* MiniMap - bottom right corner */}
-      {location.pathname === '/game' && <MiniMap />}
+      {location.pathname === '/game' && !nativeDialogueOpen && !anyOverlayOpen && <MiniMap />}
 
       {/* Toast notifications */}
       <NotificationToast />
 
       {/* Achievement toast */}
-      <Suspense fallback={null}><AchievementToast /></Suspense>
+      {!toastNotificationsSuspended && (
+        <Suspense fallback={null}><AchievementToast /></Suspense>
+      )}
 
-      {/* Streak reward toast */}
-      <Suspense fallback={null}><StreakRewardToast /></Suspense>
+      {/* Keep mounted so a temporary overlay cannot replay reward side effects. */}
+      <Suspense fallback={null}>
+        <StreakRewardToast suspended={streakToastSuspended} />
+      </Suspense>
 
       {/* Level up modal */}
-      <Suspense fallback={null}><LevelUpModal /></Suspense>
+      {onboardingSkip && !nativeDialogueOpen && !anyOverlayOpen && !showWelcomeBack && !showWelcome && (
+        <Suspense fallback={null}><LevelUpModal /></Suspense>
+      )}
 
       {/* Learning path choice — Scholar/Traveler/Historian (settings fallback only) */}
       {tutorialPhase === 'path_choice' && !pathAlreadyChosen && (
@@ -370,12 +433,12 @@ export default function GameLayout() {
       )}
 
       {/* Tutorial hints (non-blocking arrows/prompts) */}
-      {!onboardingSkip && tutorialPhase !== 'cinematic_intro' && tutorialPhase !== 'path_choice' && (
+      {!onboardingSkip && !nativeDialogueOpen && !anyOverlayOpen && !showWelcome && tutorialPhase !== 'cinematic_intro' && tutorialPhase !== 'path_choice' && (
         <Suspense fallback={null}><TutorialHints /></Suspense>
       )}
 
       {/* Welcome splash — auto-fades after 3 seconds */}
-      {showWelcome && (
+      {showWelcome && !anyOverlayOpen && (
         <Suspense fallback={null}><WelcomeSplash onDone={() => setShowWelcome(false)} /></Suspense>
       )}
 

@@ -1,7 +1,47 @@
-import Phaser from 'phaser';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import { prepareArabicText } from './ArabicText.js';
+
+const THEME_FALLBACKS = {
+  parchment: '#f3ddb2',
+  parchmentLight: '#fff0ce',
+  wood: '#4a2920',
+  woodDeep: '#241310',
+  ink: '#2c1815',
+  gold: '#d4a843',
+  goldLight: '#f0ce78',
+};
+
+function readCssToken(name, fallback) {
+  if (typeof document === 'undefined' || typeof getComputedStyle !== 'function') return fallback;
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+}
+
+function colorNumber(value, fallback) {
+  const normalized = value.startsWith('#') ? value.slice(1) : '';
+  return /^[0-9a-f]{6}$/i.test(normalized) ? Number.parseInt(normalized, 16) : fallback;
+}
+
+function readTheme() {
+  const css = {
+    parchment: readCssToken('--surface-parchment', THEME_FALLBACKS.parchment),
+    parchmentLight: readCssToken('--surface-parchment-light', THEME_FALLBACKS.parchmentLight),
+    wood: readCssToken('--surface-wood', THEME_FALLBACKS.wood),
+    woodDeep: readCssToken('--surface-wood-deep', THEME_FALLBACKS.woodDeep),
+    ink: readCssToken('--ink-primary', THEME_FALLBACKS.ink),
+    gold: readCssToken('--border-gold', THEME_FALLBACKS.gold),
+    goldLight: readCssToken('--border-gold-light', THEME_FALLBACKS.goldLight),
+  };
+
+  return {
+    ...css,
+    parchmentNumber: colorNumber(css.parchment, 0xf3ddb2),
+    parchmentLightNumber: colorNumber(css.parchmentLight, 0xfff0ce),
+    woodNumber: colorNumber(css.wood, 0x4a2920),
+    woodDeepNumber: colorNumber(css.woodDeep, 0x241310),
+    goldNumber: colorNumber(css.gold, 0xd4a843),
+  };
+}
 
 /**
  * DialogueBox — In-canvas NPC dialogue display.
@@ -27,6 +67,7 @@ export class DialogueBox {
     this.nameText = null;
     this.bodyText = null;
     this.cursor = null;
+    this.theme = null;
 
     // Tweens / timers
     this.cursorTween = null;
@@ -54,10 +95,12 @@ export class DialogueBox {
 
   _create() {
     const cam = this.scene.cameras.main;
-    const boxW = Math.min(cam.width - 40, 600);
-    const boxH = 120;
+    const boxW = Math.min(Math.max(cam.width - 48, 240), 1100, cam.width - 16);
+    const boxH = Math.min(178, Math.max(148, Math.round(cam.height * 0.24)));
     const boxX = (cam.width - boxW) / 2;
-    const boxY = cam.height - boxH - 20;
+    const boxY = cam.height - boxH - 24;
+    const theme = readTheme();
+    this.theme = theme;
 
     // Root container — fixed to camera, above everything
     this.container = this.scene.add.container(0, 0);
@@ -65,44 +108,56 @@ export class DialogueBox {
     this.container.setDepth(10000);
     this.container.setVisible(false);
 
-    // Background panel — dark with gold border
+    // Broad parchment panel with wood and gold pixel-art framing.
     const bg = this.scene.add.graphics();
-    bg.fillStyle(0x1a1a2e, 0.95);
-    bg.fillRoundedRect(boxX, boxY, boxW, boxH, 6);
-    bg.lineStyle(3, 0xd4a843, 1);
-    bg.strokeRoundedRect(boxX, boxY, boxW, boxH, 6);
+    bg.fillStyle(theme.woodDeepNumber, 0.52);
+    bg.fillRect(boxX + 7, boxY + 7, boxW, boxH);
+    bg.fillStyle(theme.parchmentNumber, 0.98);
+    bg.fillRect(boxX, boxY, boxW, boxH);
+    bg.lineStyle(6, theme.woodDeepNumber, 1);
+    bg.strokeRect(boxX, boxY, boxW, boxH);
+    bg.lineStyle(2, theme.goldNumber, 1);
+    bg.strokeRect(boxX + 5, boxY + 5, boxW - 10, boxH - 10);
+
+    // Speaker nameplate overlaps the top frame, matching the React dialogue.
+    const namePlateW = Math.min(260, boxW * 0.42);
+    bg.fillStyle(theme.woodNumber, 1);
+    bg.fillRect(boxX + 20, boxY - 12, namePlateW, 30);
+    bg.lineStyle(2, theme.goldNumber, 1);
+    bg.strokeRect(boxX + 20, boxY - 12, namePlateW, 30);
     this.container.add(bg);
     this.bg = bg;
 
-    // NPC name label — gold, top-left
-    this.nameText = this.scene.add.text(boxX + 16, boxY + 8, '', {
+    this.nameText = this.scene.add.text(boxX + 34, boxY - 4, '', {
       fontFamily: "'Press Start 2P', monospace",
-      fontSize: '11px',
-      color: '#d4a843',
+      fontSize: '10px',
+      color: theme.parchmentLight,
     });
     this.container.add(this.nameText);
 
-    // Body text — white, word-wrapped
-    this.bodyText = this.scene.add.text(boxX + 16, boxY + 30, '', {
+    this.bodyText = this.scene.add.text(boxX + 28, boxY + 42, '', {
       fontFamily: "'Press Start 2P', monospace",
-      fontSize: '10px',
-      color: '#f4fefa',
-      wordWrap: { width: boxW - 32 },
-      lineSpacing: 6,
+      fontSize: '11px',
+      color: theme.ink,
+      wordWrap: { width: boxW - 56 },
+      lineSpacing: 9,
     });
     this.container.add(this.bodyText);
 
-    // Blinking input cursor (▼) — gold, bottom-right
+    // Visible input affordance in the same dark-wood button treatment.
     this.cursor = this.scene.add.text(
-      boxX + boxW - 24,
-      boxY + boxH - 20,
-      '\u25bc', // ▼
+      boxX + boxW - 28,
+      boxY + boxH - 25,
+      'SPACE  \u25bc',
       {
         fontFamily: "'Press Start 2P', monospace",
-        fontSize: '10px',
-        color: '#d4a843',
+        fontSize: '8px',
+        color: theme.wood,
+        backgroundColor: theme.goldLight,
+        padding: { x: 8, y: 5 },
       },
     );
+    this.cursor.setOrigin(1, 0.5);
     this.cursor.setVisible(false);
     this.container.add(this.cursor);
 
@@ -133,6 +188,7 @@ export class DialogueBox {
 
     this.container.setVisible(true);
     this.nameText.setText(npcName);
+    EventBus.emit('dialogue:native-visible', { visible: true });
 
     // Freeze player movement while dialogue is open
     EventBus.emit(EVENTS.PLAYER_FREEZE);
@@ -171,6 +227,7 @@ export class DialogueBox {
   hide() {
     this.isVisible = false;
     this.container.setVisible(false);
+    EventBus.emit('dialogue:native-visible', { visible: false });
 
     this._clearTimers();
     this.cursor.setVisible(false);
@@ -198,6 +255,8 @@ export class DialogueBox {
    */
   destroy() {
     this._clearTimers();
+    this.isVisible = false;
+    EventBus.emit('dialogue:native-visible', { visible: false });
     if (this.container) {
       this.container.destroy();
       this.container = null;
@@ -221,21 +280,30 @@ export class DialogueBox {
     // Switch font style based on content language
     if (isArabic) {
       this.bodyText.setStyle({
-        fontFamily: "'PixelAE', 'Amiri', 'Noto Naskh Arabic', serif",
-        fontSize: '14px',
-        color: '#f4fefa',
-        wordWrap: { width: this._boxW - 32 },
-        lineSpacing: 6,
+        fontFamily: "'Noto Naskh Arabic', 'Amiri', serif",
+        fontSize: '28px',
+        color: this.theme.ink,
+        wordWrap: { width: this._boxW - 56 },
+        lineSpacing: 10,
         align: 'right',
+        rtl: true,
       });
+      this.bodyText.setRTL(true);
+      this.bodyText.setOrigin(1, 0);
+      this.bodyText.setPosition(this._boxX + this._boxW - 28, this._boxY + 38);
     } else {
       this.bodyText.setStyle({
         fontFamily: "'Press Start 2P', monospace",
-        fontSize: '10px',
-        color: '#f4fefa',
-        wordWrap: { width: this._boxW - 32 },
-        lineSpacing: 6,
+        fontSize: '11px',
+        color: this.theme.ink,
+        wordWrap: { width: this._boxW - 56 },
+        lineSpacing: 9,
+        align: 'left',
+        rtl: false,
       });
+      this.bodyText.setRTL(false);
+      this.bodyText.setOrigin(0, 0);
+      this.bodyText.setPosition(this._boxX + 28, this._boxY + 42);
     }
 
     this.bodyText.setText('');
@@ -245,19 +313,24 @@ export class DialogueBox {
     // Prepare the display text (reshape Arabic in logical order, or use as-is for English)
     const displayMsg = isArabic ? prepareArabicText(msg) : msg;
 
-    let charIndex = 0;
-    const speed = isArabic ? 20 : 30; // Arabic flows faster (fewer "visual" chars due to reshaping)
+    // Arabic reveals whole already-shaped words, avoiding broken joining forms
+    // during the typewriter animation. Latin dialogue retains character reveal.
+    const revealUnits = isArabic
+      ? (displayMsg.match(/\S+\s*/g) || [displayMsg])
+      : Array.from(displayMsg);
+    let unitIndex = 0;
+    const speed = isArabic ? 80 : 30;
 
     this._clearTimers();
 
     this.typeTimer = this.scene.time.addEvent({
       delay: speed,
-      repeat: displayMsg.length - 1,
+      repeat: Math.max(revealUnits.length - 1, 0),
       callback: () => {
-        charIndex++;
-        this.bodyText.setText(displayMsg.substring(0, charIndex));
+        unitIndex++;
+        this.bodyText.setText(revealUnits.slice(0, unitIndex).join(''));
 
-        if (charIndex >= displayMsg.length) {
+        if (unitIndex >= revealUnits.length) {
           this.isTyping = false;
           this._showCursor();
         }

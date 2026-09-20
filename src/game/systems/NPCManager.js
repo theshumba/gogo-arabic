@@ -4,7 +4,7 @@ import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import { store } from '../../store/store.js';
 import { selectNpcQuestMarkers } from '../../store/slices/questSlice.js';
-import { shouldSpawnNpc, evaluateSchedule } from './ScheduleEvaluator.js';
+import { evaluateSchedule } from './ScheduleEvaluator.js';
 import { selectGameTime } from '../../store/slices/timeSlice.js';
 import npcsEnriched from '../../data/npcsEnriched.js';
 import { evaluateActionSets, executeActions } from './ActionSetExecutor.js';
@@ -31,10 +31,11 @@ export class NPCManager {
 
   /**
    * Spawn NPCs from zone config
-   * NPCs with a schedule are only spawned if their schedule matches the
-   * current zone and hour. NPCs without a schedule always spawn.
+   * Every authored zone NPC is instantiated at its authored position. Scheduled
+   * NPCs outside their active hours start hidden and inactive so a later phase
+   * change can make them available without rebuilding the zone.
    */
-  create(npcConfigs, playerSprite, wallGroup, domOverlay) {
+  create(npcConfigs, playerSprite, _wallGroup, _domOverlay) {
     this.npcs = [];
 
     // Read current game time and story flags for schedule evaluation
@@ -43,11 +44,7 @@ export class NPCManager {
     const flags = store.getState().narrative?.storyFlags || {};
 
     npcConfigs.forEach((cfg) => {
-      // Schedule filtering: skip NPCs whose schedule doesn't match
       const fullNpcData = NPC_DATA_MAP.get(cfg.id);
-      if (fullNpcData && !shouldSpawnNpc(fullNpcData, hour, currentZone, flags)) {
-        return; // Not in this zone at this time — skip
-      }
 
       // Visibility flag filtering: skip story-gated NPCs whose flag doesn't match (Phase 34)
       if (fullNpcData?.visibilityFlag) {
@@ -65,27 +62,22 @@ export class NPCManager {
         nameArabic: cfg.nameArabic,
       });
 
+      // Zone config is the world-layout authority. Schedule coordinates are
+      // legacy metadata and must never relocate authored world characters.
+      npc._authoredX = npcX;
+      npc._authoredY = npcY;
+
       // Store active schedule entry on sprite for use by movement system
       if (fullNpcData?.schedule?.length) {
-        npc._scheduleEntry = evaluateSchedule(fullNpcData, hour, currentZone, flags);
-      }
-
-      // Initialize movement behavior from schedule entry (Phase 33)
-      if (npc._scheduleEntry) {
-        const behavior = npc._scheduleEntry.behavior;
-        if (behavior === 'wander') {
-          npc.startWander(96); // 1.5-tile radius
-        } else if (behavior === 'patrol' && npc._scheduleEntry.patrol) {
-          npc.startPatrol(
-            npc._scheduleEntry.patrol.path,
-            npc._scheduleEntry.patrol.durations
-          );
-        }
-        // 'static' = do nothing (default behavior)
+        npc._scheduleEntry = this._getScheduleEntry(fullNpcData, hour, currentZone, flags);
       }
 
       this.npcs.push(npc);
       this.scene.physics.add.collider(playerSprite, npc);
+
+      if (fullNpcData?.schedule?.length) {
+        this._applyScheduleEntry(npc, npc._scheduleEntry, true);
+      }
 
       // DOM NPC label removed — Arabic + English name labels now rendered as Phaser text sprites on NPC (Phase 42)
       // domOverlay.createNpcLabel() call removed — NPC.arabicNameLabel via createArabicText() replaces it
@@ -103,6 +95,10 @@ export class NPCManager {
     const onboardingTargetNpc = store.getState().player.onboardingTargetNpc;
 
     this.npcs.forEach((npc) => {
+      // Off-hours scheduled NPCs remain registered for later activation, but
+      // they must not show prompts, tick movement, or accept interaction.
+      if (npc.active === false || npc.visible === false) return;
+
       const dist = Phaser.Math.Distance.Between(
         playerSprite.x,
         playerSprite.y,
@@ -179,7 +175,7 @@ export class NPCManager {
    */
   autoInteract(npcId) {
     const npc = this.npcs.find((n) => n.npcId === npcId);
-    if (!npc) return;
+    if (!npc || npc.active === false || npc.visible === false) return;
 
     EventBus.emit(EVENTS.NPC_INTERACT, {
       npcId: npc.npcId,
@@ -199,7 +195,8 @@ export class NPCManager {
   /**
    * Re-evaluate all spawned NPCs' schedules when time phase changes.
    * NPCs whose schedule no longer matches the current time are hidden.
-   * NPCs whose schedule location changed are tweened to the new position.
+   * Reactivated NPCs return to their authored zone position, while schedule
+   * entries continue to control availability and movement behavior.
    * Called by EventBus TIME_PHASE_CHANGED listener.
    */
   _onPhaseChanged({ phase: _phase }) {
@@ -214,49 +211,67 @@ export class NPCManager {
       const fullData = NPC_DATA_MAP.get(npc.npcId);
       if (!fullData?.schedule?.length) return; // No schedule = always active, skip
 
-      const entry = evaluateSchedule(fullData, hour, currentZone, flags);
-
-      if (!entry) {
-        // NPC should not be visible in this zone at this time
-        npc.stopMovement();
-        npc.setActive(false).setVisible(false);
-        if (npc.body) npc.body.enable = false;
-      } else {
-        // NPC should be visible — show and move to schedule location
-        npc.setActive(true).setVisible(true);
-        if (npc.body) npc.body.enable = true;
-
-        // Calculate new position from schedule entry tile coords
-        const tileSize = 64;
-        const newX = entry.location.x * tileSize + tileSize / 2;
-        const newY = entry.location.y * tileSize + tileSize / 2;
-
-        // Tween to new position (smooth 2s transition, not teleport)
-        npc.stopMovement();
-        this.scene.tweens.add({
-          targets: npc,
-          x: newX,
-          y: newY,
-          duration: 2000,
-          ease: 'Linear',
-          onComplete: () => {
-            // Start new behavior from updated schedule entry
-            npc._scheduleEntry = entry;
-            if (entry.behavior === 'wander') {
-              npc._spawnX = newX;
-              npc._spawnY = newY;
-              npc.startWander(96);
-            } else if (entry.behavior === 'patrol' && entry.patrol) {
-              npc.startPatrol(entry.patrol.path, entry.patrol.durations);
-            } else {
-              // Static — restore immovable
-              npc.setImmovable(true);
-              npc.setVelocity(0, 0);
-            }
-          },
-        });
-      }
+      const entry = this._getScheduleEntry(fullData, hour, currentZone, flags);
+      this._applyScheduleEntry(npc, entry);
     });
+  }
+
+  /**
+   * Resolve the current entry, keeping the onboarding guide available in the
+   * oasis until the introduction is complete.
+   */
+  _getScheduleEntry(fullData, hour, currentZone, flags) {
+    const entry = evaluateSchedule(fullData, hour, currentZone, flags);
+    const player = store.getState().player || {};
+    const guideNeeded =
+      fullData.id === 'guide-amira' &&
+      currentZone === 'oasis_village' &&
+      !player.onboardingComplete;
+
+    return entry || (guideNeeded ? { behavior: 'static', onboardingOverride: true } : null);
+  }
+
+  /**
+   * Apply availability and behavior without consuming schedule coordinates.
+   * Zone config remains canonical for placement.
+   */
+  _applyScheduleEntry(npc, entry, initial = false) {
+    const wasActive = npc.active !== false;
+    npc.stopMovement();
+
+    if (!entry) {
+      npc.setInteractionHint(false);
+      npc.setQuestMarker(null);
+      npc.setOnboardingHighlight(false);
+      npc.setActive(false).setVisible(false);
+      if (npc.nameLabel) npc.nameLabel.setVisible(false);
+      if (npc.arabicNameLabel) npc.arabicNameLabel.setVisible(false);
+      if (npc._hijabSprite) npc._hijabSprite.setVisible(false);
+      if (npc.body) npc.body.enable = false;
+      npc._scheduleEntry = null;
+      return;
+    }
+
+    // An NPC returning from off-hours respawns at the world author's location.
+    if (!wasActive && !initial) {
+      npc.setPosition(npc._authoredX, npc._authoredY);
+    }
+
+    npc.setActive(true).setVisible(true);
+    if (npc.nameLabel) npc.nameLabel.setVisible(true);
+    if (npc.arabicNameLabel) npc.arabicNameLabel.setVisible(true);
+    if (npc._hijabSprite) npc._hijabSprite.setVisible(true);
+    if (npc.body) npc.body.enable = true;
+    npc._scheduleEntry = entry;
+
+    if (entry.behavior === 'wander') {
+      npc.startWander(96);
+    } else if (entry.behavior === 'patrol' && entry.patrol) {
+      npc.startPatrol(entry.patrol.path, entry.patrol.durations);
+    } else {
+      npc.setImmovable(true);
+      npc.setVelocity(0, 0);
+    }
   }
 
   /**

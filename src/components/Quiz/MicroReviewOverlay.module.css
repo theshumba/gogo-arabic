@@ -13,15 +13,13 @@
 }
 
 .card {
-  background: var(--color-beige);
-  border: 3px solid var(--color-dark);
+  background: var(--surface-parchment);
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
   padding: 16px 20px;
   width: 100%;
   max-width: 480px;
-  box-shadow:
-    inset -3px -3px 0px 0px rgba(0,0,0,0.08),
-    inset 3px 3px 0px 0px rgba(255,255,255,0.4),
-    6px -4px 0px 0px rgba(0,0,0,0.3);
+  box-shadow: var(--shadow-pixel-panel);
 }
 
 .header {
@@ -31,7 +29,7 @@
   margin-bottom: 12px;
   font-family: var(--font-pixel);
   font-size: 9px;
-  color: var(--color-brown);
+  color: var(--ink-primary);
   text-transform: uppercase;
   letter-spacing: 1px;
 }
@@ -40,21 +38,21 @@
   font-family: var(--font-pixel);
   font-size: 8px;
   padding: 4px 10px;
-  background: var(--color-gray);
-  color: var(--color-white);
-  border: 2px solid var(--color-dark);
+  background: var(--surface-wood);
+  color: var(--surface-parchment-light);
+  border: 2px solid var(--border-gold);
   cursor: pointer;
 }
 
 .skipBtn:hover {
-  background: var(--color-light-gray);
+  background: var(--surface-wood-soft);
 }
 
 .prompt {
   font-family: var(--font-arabic);
   font-size: 32px;
   text-align: center;
-  color: var(--color-dark);
+  color: var(--ink-primary);
   padding: 8px 0 16px;
 }
 
@@ -68,15 +66,15 @@
   font-family: var(--font-pixel);
   font-size: 9px;
   padding: 10px 8px;
-  background: var(--color-creamy-beige);
-  color: var(--color-dark);
-  border: 2px solid var(--color-brown);
+  background: var(--surface-parchment-light);
+  color: var(--ink-primary);
+  border: 2px solid var(--border-gold-dark);
   cursor: pointer;
   transition: background 0.15s, transform 0.1s;
 }
 
 .choiceBtn:hover:not(:disabled) {
-  background: var(--color-olive-green);
+  background: var(--surface-parchment-shade);
   transform: translateY(-1px);
 }
 
@@ -85,13 +83,14 @@
 }
 
 .correct {
-  background: var(--color-green) !important;
+  background: var(--feedback-correct-soft) !important;
+  color: var(--ink-primary);
   color: var(--color-white);
   border-color: var(--color-dark);
 }
 
 .wrong {
-  background: var(--color-red) !important;
-  color: var(--color-white);
+  background: var(--feedback-wrong-soft) !important;
+  color: var(--ink-primary);
   border-color: var(--color-dark);
 }

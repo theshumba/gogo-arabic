@@ -5,13 +5,14 @@
 
 .wrapper {
   position: absolute;
-  top: 44px; /* just below the HUD bar */
-  left: 50%;
+  top: calc(var(--hud-canvas-top, 0px) + 92px);
+  left: calc(var(--hud-canvas-left, 0px) + (var(--hud-canvas-width, 100%) / 2));
   transform: translateX(-50%);
   z-index: 101;
   pointer-events: none;
   display: flex;
   justify-content: center;
+  width: min(640px, calc(var(--hud-canvas-width, 100%) - 32px));
 }
 
 .toast {
@@ -21,13 +22,13 @@
   display: flex;
   align-items: center;
   gap: 10px;
-  white-space: nowrap;
+  white-space: normal;
   image-rendering: pixelated;
-  box-shadow:
-    inset -2px -2px 0px 0px rgba(0,0,0,0.3),
-    inset 2px 2px 0px 0px rgba(255,255,255,0.1),
-    0 3px 0 0 rgba(0,0,0,0.4),
-    0 4px 12px rgba(0,0,0,0.5);
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  background: var(--surface-wood) !important;
+  color: var(--surface-parchment-light) !important;
+  box-shadow: var(--shadow-pixel-panel);
 }
 
 .iconBadge {
@@ -35,16 +36,16 @@
   font-size: 10px;
   font-weight: bold;
   padding: 3px 6px;
-  background: rgba(0,0,0,0.5);
-  border: 1px solid rgba(255,255,255,0.2);
+  background: var(--surface-wood-deep);
+  border: 1px solid var(--border-gold-dark);
   line-height: 1;
   letter-spacing: 0.5px;
 }
 
 .message {
   font-family: var(--font-pixel);
-  font-size: 12px;
-  line-height: 1.3;
+  font-size: 10px;
+  line-height: 1.6;
   letter-spacing: 0.3px;
 }
 

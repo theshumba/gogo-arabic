@@ -2,18 +2,19 @@
 
 .tracker {
   position: absolute;
-  top: 48px;
-  left: 12px;
+  left: calc(var(--hud-canvas-left, 0px) + var(--hud-inset));
+  bottom: calc(100% - var(--hud-canvas-bottom, 100%) + var(--hud-inset));
   display: flex;
   align-items: center;
   gap: 8px;
-  background: rgba(43, 41, 44, 0.88);
-  border: 2px solid var(--color-dark);
-  border-top: none;
-  padding: 6px 10px;
+  background: linear-gradient(180deg, var(--surface-parchment-light), var(--surface-parchment));
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  padding: 9px 12px;
   pointer-events: none;
-  z-index: 99;
-  max-width: 280px;
+  z-index: var(--z-quest-tracker);
+  max-width: min(320px, 44vw);
+  box-shadow: var(--shadow-pixel-panel);
 }
 
 .questInfo {
@@ -26,7 +27,7 @@
 .questName {
   font-family: var(--font-pixel);
   font-size: 10px;
-  color: var(--color-xp-gold);
+  color: var(--ink-primary);
   text-transform: uppercase;
   letter-spacing: 0.5px;
   white-space: nowrap;
@@ -43,8 +44,7 @@
 .objectiveHint {
   font-family: var(--font-pixel);
   font-size: 8px;
-  color: var(--color-light);
-  opacity: 0.85;
+  color: var(--ink-muted);
   line-height: 1.4;
   white-space: nowrap;
   overflow: hidden;
@@ -54,46 +54,46 @@
 .progressText {
   font-family: var(--font-pixel);
   font-size: 9px;
-  color: var(--color-white);
+  color: var(--ink-primary);
 }
 
 .progressPct {
   font-family: var(--font-pixel);
   font-size: 8px;
-  color: var(--color-xp-gold);
+  color: var(--border-gold-dark);
   opacity: 0.9;
 }
 
 .progressBar {
   width: 100%;
   height: 4px;
-  background: var(--color-dark);
-  border: 1px solid var(--color-gray);
+  background: var(--surface-parchment-shade);
+  border: 1px solid var(--border-gold-dark);
   overflow: hidden;
   min-width: 80px;
 }
 
 .progressFill {
   height: 100%;
-  background: var(--color-xp-gold);
+  background: var(--border-gold-dark);
   transition: width 0.3s;
 }
 
 .compass {
   width: 28px;
   height: 28px;
-  border: 2px solid var(--color-xp-gold);
+  border: 2px solid var(--border-gold);
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(43, 41, 44, 0.9);
+  background: var(--surface-wood);
   flex-shrink: 0;
 }
 
 .compassArrow {
   font-size: 14px;
-  color: var(--color-xp-gold);
+  color: var(--border-gold-light);
   line-height: 1;
   transition: transform 0.15s ease-out;
 }
@@ -101,8 +101,6 @@
 /* Responsive */
 @media (max-width: 768px) {
   .tracker {
-    top: 44px;
-    left: 8px;
     max-width: 220px;
     padding: 5px 8px;
   }
@@ -127,9 +125,9 @@
 
 @media (max-width: 480px) {
   .tracker {
-    top: 40px;
-    left: 4px;
-    max-width: 180px;
+    left: calc(var(--hud-canvas-left, 0px) + 7px);
+    bottom: calc(100% - var(--hud-canvas-bottom, 100%) + 7px);
+    max-width: 210px;
     padding: 4px 6px;
     gap: 4px;
   }

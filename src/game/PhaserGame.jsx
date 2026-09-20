@@ -5,10 +5,14 @@ import { EventBus } from '../utils/eventBus.js';
 import { EVENTS } from '../utils/eventBusTypes.js';
 import { store } from '../store/store.js';
 import { startWarmupSampler } from '../services/devicePerformance.js';
+import { isPerfOverlayEnabled } from './perfOverlayGate.js';
+import { subscribeToCanvasRect } from './canvasRect.js';
 
-export const PhaserGame = forwardRef(function PhaserGame({ onSceneReady }, ref) {
+export const PhaserGame = forwardRef(function PhaserGame({ onSceneReady, onCanvasRectChange }, ref) {
   const gameRef = useRef(null);
   const containerRef = useRef(null);
+  const onCanvasRectChangeRef = useRef(onCanvasRectChange);
+  onCanvasRectChangeRef.current = onCanvasRectChange;
 
   useImperativeHandle(ref, () => ({
     game: gameRef.current,
@@ -28,7 +32,13 @@ export const PhaserGame = forwardRef(function PhaserGame({ onSceneReady }, ref) 
     // Expose for debugging (dev only)
     if (import.meta.env.DEV) {
       window.__PHASER_GAME__ = game;
+      window.__GOGO_STORE__ = store;
     }
+
+    const cleanupCanvasRect = subscribeToCanvasRect(
+      game,
+      (canvasRect) => onCanvasRectChangeRef.current?.(canvasRect)
+    );
 
     // When WorldScene is ready, notify parent and optionally mount the perf overlay.
     EventBus.once(EVENTS.SCENE_READY, async () => {
@@ -48,16 +58,14 @@ export const PhaserGame = forwardRef(function PhaserGame({ onSceneReady }, ref) 
       }
 
       // Plan 102-06 (OBS-05): gated dynamic import of PerfOverlay.
-      // - `?perf=1` URL flag OR `import.meta.env.DEV` → load and mount.
+      // - `?perf=1` URL flag → load and mount in dev or production.
       // - Production build without the flag → `await import` is NOT reached, so
       //   Vite tree-shakes PerfOverlay.js into its own chunk that the prod bundle
       //   never fetches. Zero runtime cost when off (T-102-19 mitigation,
       //   RESEARCH Pitfall 6).
       // - PerfOverlay is local-only debug instrumentation — no PostHog/telemetry
       //   coupling here. (TODO Plan 03: optional perf-session tag.)
-      const perfEnabled =
-        import.meta.env.DEV ||
-        new URLSearchParams(window.location.search).has('perf');
+      const perfEnabled = isPerfOverlayEnabled({ search: window.location.search });
       if (perfEnabled && worldScene) {
         try {
           const { default: PerfOverlay } = await import('./ui/PerfOverlay.js');
@@ -74,6 +82,7 @@ export const PhaserGame = forwardRef(function PhaserGame({ onSceneReady }, ref) 
     });
 
     return () => {
+      cleanupCanvasRect();
       // Tear down the perf overlay first so its timer/text don't reference a
       // destroyed scene.
       if (typeof window !== 'undefined' && window.__PERF_OVERLAY__) {
@@ -81,6 +90,11 @@ export const PhaserGame = forwardRef(function PhaserGame({ onSceneReady }, ref) 
         delete window.__PERF_OVERLAY__;
       }
       if (gameRef.current) {
+        // Phaser does not call a scene's custom shutdown() method by name.
+        // Release external EventBus/timers while its physics objects still exist.
+        for (const scene of [...gameRef.current.scene.getScenes(false)].reverse()) {
+          if (typeof scene.shutdown === 'function') scene.shutdown();
+        }
         gameRef.current.destroy(true);
         gameRef.current = null;
       }

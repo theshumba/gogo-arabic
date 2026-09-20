@@ -2,18 +2,15 @@
 
 .container {
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  padding: 8px 12px;
+  top: calc(var(--hud-canvas-top, 0px) + var(--hud-inset));
+  left: calc(var(--hud-canvas-left, 0px) + var(--hud-inset));
+  width: calc(var(--hud-canvas-width, 100%) - (var(--hud-inset) * 2));
   display: flex;
+  align-items: flex-start;
   justify-content: space-between;
-  align-items: center;
-  background: rgba(43, 41, 44, 0.92);
-  border-bottom: 4px solid var(--color-dark);
-  font-family: var(--font-ui);
-  font-size: 12px;
-  color: var(--color-white);
+  box-sizing: border-box;
+  color: var(--surface-parchment-light);
+  font-family: var(--font-pixel);
   pointer-events: none;
   z-index: var(--z-hud);
 }
@@ -22,344 +19,328 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  max-width: min(430px, 47vw);
+  min-height: 64px;
+  padding: 8px 12px;
+  background: linear-gradient(180deg, var(--surface-wood) 0%, var(--surface-wood-deep) 100%);
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  box-shadow: var(--shadow-pixel-panel);
+  pointer-events: none;
+}
+
+.playerProgress {
+  display: grid;
+  gap: 5px;
+  min-width: 112px;
+}
+
+.progressHeading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .right {
+  position: relative;
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: var(--hud-control-gap);
+  padding: 7px;
+  background: linear-gradient(180deg, var(--surface-wood) 0%, var(--surface-wood-deep) 100%);
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  box-shadow: var(--shadow-pixel-panel);
+  pointer-events: auto;
 }
 
 .levelBadge {
-  background: var(--color-brown);
-  border: 2px solid var(--color-xp-gold);
-  color: var(--color-xp-gold);
-  font-family: var(--font-ui);
-  font-size: 12px;
-  padding: 4px 8px;
-  font-weight: bold;
+  color: var(--border-gold-light);
+  font-size: 9px;
   line-height: 1;
+  letter-spacing: 0.06em;
+}
+
+.xpBarOuter,
+.staminaBarOuter {
+  height: 8px;
+  background: var(--surface-wood-deep);
+  border: 2px solid var(--border-gold-dark);
+  overflow: hidden;
 }
 
 .xpBarOuter {
-  width: 90px;
-  height: 10px;
-  background: var(--color-dark);
-  border: 2px solid var(--color-light);
-  overflow: hidden;
+  width: 112px;
 }
 
 .xpBarFill {
   height: 100%;
-  background: var(--color-xp-gold);
+  background: linear-gradient(90deg, var(--border-gold-dark), var(--border-gold-light));
   transition: width 0.3s;
 }
 
 .xpText {
-  font-family: var(--font-ui);
-  font-size: 12px;
-  color: var(--color-xp-gold);
+  color: var(--surface-parchment);
+  font-size: 7px;
+  white-space: nowrap;
 }
 
 .staminaBarOuter {
-  width: 90px;
-  height: 8px;
-  background: var(--color-dark);
-  border: 2px solid var(--color-light);
-  overflow: hidden;
+  width: 58px;
 }
 
 .staminaBarFill {
   height: 100%;
-  background: var(--color-cyan);
+  background: var(--color-water);
   transition: width 0.2s;
 }
 
 .progressStrip {
   display: flex;
   align-items: center;
-  gap: 6px;
-  margin-left: 8px;
-  padding: 2px 8px;
-  background: rgba(0, 0, 0, 0.3);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  gap: 5px;
+  align-self: stretch;
+  padding-left: 10px;
+  border-left: 1px solid var(--border-gold-dark);
 }
 
 .progressItem {
   display: flex;
   align-items: center;
   gap: 3px;
-  font-family: var(--font-ui);
-  font-size: 9px;
-  color: var(--color-light);
+  font-size: 7px;
+  color: var(--surface-parchment-shade);
 }
 
 .progressIcon {
-  font-size: 10px;
-  color: var(--color-xp-gold);
+  color: var(--border-gold-light);
+  font-family: var(--font-arabic-display);
+  font-size: 13px;
 }
 
 .progressValue {
-  color: var(--color-white);
-  font-weight: bold;
+  color: var(--surface-parchment-light);
 }
 
 .progressSep {
-  color: rgba(255, 255, 255, 0.2);
-  font-size: 8px;
+  color: var(--border-gold-dark);
+  font-size: 7px;
 }
 
 .btn {
-  font-family: var(--font-ui);
-  font-size: 12px;
-  padding: 6px 10px;
-  border: none;
-  cursor: pointer;
-  image-rendering: pixelated;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
   position: relative;
-  background: var(--color-gray);
-  color: var(--color-white);
-  box-shadow:
-    inset -2px -2px 0px 0px rgba(0, 0, 0, 0.3),
-    inset 2px 2px 0px 0px rgba(255, 255, 255, 0.1),
-    0 2px 0 0 #1a191b;
+  min-width: 46px;
+  min-height: 42px;
+  padding: 8px 10px;
+  border: 2px solid var(--border-gold);
+  background: var(--surface-wood-soft);
+  color: var(--surface-parchment-light);
+  box-shadow: var(--shadow-pixel-button);
+  cursor: pointer;
+  font-family: var(--font-pixel);
+  font-size: 8px;
+  line-height: 1.2;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  image-rendering: pixelated;
   pointer-events: auto;
-  transition: transform 0.05s;
+  transition: transform 80ms ease, background-color 100ms ease;
 }
 
 .btn:hover {
+  background: var(--border-gold-dark);
   transform: translateY(-1px);
-  box-shadow:
-    inset -2px -2px 0px 0px rgba(0, 0, 0, 0.3),
-    inset 2px 2px 0px 0px rgba(255, 255, 255, 0.15),
-    0 3px 0 0 #1a191b;
 }
 
 .btn:active {
-  transform: translateY(1px);
-  box-shadow:
-    inset -2px -2px 0px 0px rgba(0, 0, 0, 0.4),
-    inset 2px 2px 0px 0px rgba(255, 255, 255, 0.05),
-    0 1px 0 0 #1a191b;
+  transform: translateY(2px);
+  box-shadow: inset 0 2px 0 rgba(36, 19, 16, 0.35);
 }
 
 .btn:focus-visible {
-  outline: var(--focus-ring);
-  outline-offset: var(--focus-ring-offset);
-}
-
-.mapBtn {
-  background: var(--color-blue);
-  font-weight: bold;
+  outline: 3px solid var(--border-gold-light);
+  outline-offset: 3px;
 }
 
 .lettersBtn {
-  background: var(--color-green);
-  font-weight: bold;
-  font-family: 'Noto Naskh Arabic', serif;
-  font-size: 14px;
-  position: relative;
+  min-width: 54px;
+  background: var(--surface-parchment);
+  color: var(--ink-primary);
+  font-family: var(--font-arabic-display);
+  font-size: 17px;
+  font-weight: 700;
+  direction: rtl;
 }
 
-.lettersBadge {
-  background: var(--color-xp-gold);
-  color: var(--color-dark);
+.lettersBtn:hover {
+  background: var(--surface-parchment-light);
+}
+
+.toolsToggle {
+  background: var(--border-gold-dark);
+}
+
+.toolsTray {
+  position: absolute;
+  top: calc(100% + 9px);
+  right: -3px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(78px, 1fr));
+  gap: 8px;
+  width: 190px;
+  padding: 10px;
+  background: linear-gradient(180deg, var(--surface-parchment-light), var(--surface-parchment));
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  box-shadow: var(--shadow-pixel-panel);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-7px);
+  transition: opacity 120ms ease, transform 120ms ease, visibility 120ms;
+}
+
+.toolsTrayOpen {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.toolsTray .btn {
+  width: 100%;
+}
+
+.trayStatus {
+  grid-column: 1 / -1;
+  min-height: 18px;
+  color: var(--ink-muted);
+  font-family: var(--font-ui);
+  font-size: 10px;
+}
+
+.mapBtn,
+.reviewBtn {
+  background: var(--border-gold-dark);
+}
+
+.inventoryIcon {
   font-family: var(--font-pixel);
-  font-size: 9px;
-}
-
-/* Pulse animation to attract attention when no letters learned */
-.lettersPulse {
-  animation: lettersPulse 2s infinite;
-}
-
-@keyframes lettersPulse {
-
-  0%,
-  100% {
-    box-shadow:
-      inset -2px -2px 0px 0px rgba(0, 0, 0, 0.3),
-      inset 2px 2px 0px 0px rgba(255, 255, 255, 0.1),
-      0 2px 0 0 #1a191b;
-  }
-
-  50% {
-    box-shadow:
-      inset -2px -2px 0px 0px rgba(0, 0, 0, 0.3),
-      inset 2px 2px 0px 0px rgba(255, 255, 255, 0.1),
-      0 2px 0 0 #1a191b,
-      0 0 20px rgba(103, 193, 103, 0.8);
-  }
+  font-size: 8px;
 }
 
 .badge {
   position: absolute;
-  top: -6px;
-  right: -6px;
-  min-width: 16px;
-  height: 16px;
-  border-radius: 8px;
+  top: -7px;
+  right: -7px;
   display: flex;
   align-items: center;
   justify-content: center;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 3px;
+  border: 2px solid var(--surface-wood-deep);
+  border-radius: 9px;
+  background: var(--border-gold-light);
+  color: var(--ink-primary);
   font-family: var(--font-pixel);
-  font-size: 9px;
-  font-weight: bold;
+  font-size: 7px;
   line-height: 1;
-  padding: 0 4px;
-  border: 2px solid var(--color-dark);
   pointer-events: none;
 }
 
-.questBadge {
-  background: var(--color-green);
-  color: var(--color-dark);
+.questBadge,
+.goalBadge,
+.reviewBadge,
+.achievementBadge,
+.inventoryBadge,
+.cefrBadge,
+.lettersBadge {
+  background: var(--border-gold-light);
+  color: var(--ink-primary);
 }
 
-.achievementBadge {
-  background: var(--color-xp-gold);
-  color: var(--color-dark);
-}
-
-.goalBadge {
-  background: var(--color-cyan);
-  color: var(--color-dark);
-}
-
-.reviewBtn {
-  background: var(--color-fire);
-  color: var(--color-dark);
-  font-weight: bold;
-}
-
-.reviewBadge {
-  background: var(--color-blue);
-  color: var(--color-dark);
-}
-
-.inventoryIcon {
-  font-family: var(--font-arabic);
-  font-size: 14px;
-  direction: rtl;
-}
-
-.inventoryBadge {
-  background: var(--color-brown);
-  color: var(--color-xp-gold);
-}
-
-.cefrBadge {
-  background: #e2b659;
-  color: #1a1a2e;
-  font-weight: bold;
-}
-
-/* Pulse animation for review button when >10 FSRS cards are due */
+.lettersPulse,
 .duePulse {
-  animation: duePulse 1.5s ease-in-out infinite;
+  animation: hudAttention 1.8s ease-in-out infinite;
 }
 
-@keyframes duePulse {
-
-  0%,
-  100% {
-    box-shadow:
-      inset -2px -2px 0px 0px rgba(0, 0, 0, 0.3),
-      inset 2px 2px 0px 0px rgba(255, 255, 255, 0.1),
-      0 2px 0 0 #1a191b;
-  }
-
-  50% {
-    box-shadow:
-      inset -2px -2px 0px 0px rgba(0, 0, 0, 0.3),
-      inset 2px 2px 0px 0px rgba(255, 255, 255, 0.1),
-      0 2px 0 0 #1a191b,
-      0 0 20px rgba(240, 49, 49, 0.7);
-  }
+@keyframes hudAttention {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.18); }
 }
 
-/* Media queries for responsive design */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .container {
-    font-size: 10px;
-    padding: 6px 10px;
-    flex-wrap: wrap;
+    --hud-inset: 10px;
   }
 
-  .levelBadge,
-  .xpText {
-    font-size: 10px;
-  }
-
-  .btn {
-    font-size: 10px;
-    padding: 8px 12px;
-    /* Ensure min 44px touch target */
-    min-height: 44px;
-    min-width: 44px;
-  }
-
-  .right {
-    gap: 8px;
-  }
-
-  .xpBarOuter {
-    width: 70px;
+  .left {
+    max-width: 48vw;
+    padding: 6px 8px;
   }
 
   .progressStrip {
     display: none;
-    /* Hide on tablet to prevent HUD overflow */
   }
 
-  .badge {
-    font-size: 10px;
-    min-width: 18px;
-    height: 18px;
-  }
-}
-
-@media (max-width: 480px) {
-  .container {
-    font-size: 8px;
-    padding: 4px 8px;
-    flex-wrap: wrap;
-    border-bottom: 3px solid var(--color-dark);
-  }
-
-  .levelBadge,
-  .xpText {
-    font-size: 8px;
+  .right {
+    gap: 5px;
+    padding: 5px;
   }
 
   .btn {
-    font-size: 8px;
-    padding: 8px 10px;
-    /* WCAG touch target compliance */
-    min-height: 44px;
     min-width: 44px;
+    min-height: 44px;
+    padding: 7px;
+    font-size: 7px;
+  }
+}
+
+@media (max-width: 560px) {
+  .container {
+    top: calc(var(--hud-canvas-top, 0px) + 7px);
+    left: calc(var(--hud-canvas-left, 0px) + 7px);
+    width: calc(var(--hud-canvas-width, 100%) - 14px);
   }
 
-  .xpBarOuter {
-    width: 60px;
-    height: 8px;
+  .left {
+    min-height: 48px;
+    max-width: calc(100% - 196px);
+    padding: 4px 6px;
   }
 
-  .progressStrip {
+  .playerProgress {
     display: none;
-    /* Hidden on mobile -- metrics accessible via dashboard */
   }
 
-  .left,
   .right {
-    gap: 6px;
+    padding: 4px;
   }
 
-  .badge {
-    font-size: 9px;
-    min-width: 16px;
-    height: 16px;
+  .btn {
+    min-width: 42px;
+    padding: 6px 5px;
+  }
+
+  .lettersBtn {
+    min-width: 44px;
+    font-size: 15px;
+  }
+
+  .toolsTray {
+    width: min(190px, calc(100vw - 28px));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lettersPulse,
+  .duePulse {
+    animation: none;
+  }
+
+  .toolsTray,
+  .btn {
+    transition: none;
   }
 }

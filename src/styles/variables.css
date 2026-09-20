@@ -41,6 +41,25 @@
   --color-panel-border: rgba(255, 255, 255, 0.15);
   --color-overlay: rgba(0, 0, 0, 0.85);
 
+  /* Oasis interface surfaces */
+  --surface-parchment: #f3ddb2;
+  --surface-parchment-light: #fff0ce;
+  --surface-parchment-shade: #d7ad72;
+  --surface-wood: #4a2920;
+  --surface-wood-deep: #241310;
+  --surface-wood-soft: #6a3d2e;
+  --ink-primary: #2c1815;
+  --ink-muted: #6f5140;
+  --border-gold: #d4a843;
+  --border-gold-light: #f0ce78;
+  --border-gold-dark: #8b5b24;
+  --feedback-correct: #477947;
+  --feedback-correct-soft: #dce6c7;
+  --feedback-wrong: #a64232;
+  --feedback-wrong-soft: #efd0b8;
+  --shadow-pixel-panel: 0 0 0 2px var(--surface-wood-deep), 5px 5px 0 rgba(31, 15, 11, 0.42);
+  --shadow-pixel-button: inset 0 -3px 0 rgba(36, 19, 16, 0.28), inset 0 2px 0 rgba(255, 240, 206, 0.22), 0 3px 0 var(--surface-wood-deep);
+
   /* Fonts */
   --font-pixel: 'Press Start 2P', cursive;
   --font-pixel-arabic: 'PixelAE', 'Amiri', 'Noto Naskh Arabic', serif;
@@ -67,6 +86,12 @@
   --focus-ring: 2px solid var(--color-cyan);
   --focus-ring-offset: 2px;
   --focus-ring-inset: 0 0 0 3px var(--color-cyan);
+
+  /* HUD layout */
+  --hud-inset: 16px;
+  --hud-control-gap: 8px;
+  --z-quest-tracker: 95;
+  --z-hud-notification: 101;
 
   /* Z-Index Tokens (top-level layers) */
   --z-phaser-overlay: 10;
@@ -116,6 +141,22 @@
   --color-panel: #000000;
   --color-panel-border: rgba(255, 255, 255, 0.6);
   --color-overlay: rgba(0, 0, 0, 0.95);
+
+  --surface-parchment: #ffffff;
+  --surface-parchment-light: #ffffff;
+  --surface-parchment-shade: #ffffff;
+  --surface-wood: #000000;
+  --surface-wood-deep: #000000;
+  --surface-wood-soft: #222222;
+  --ink-primary: #000000;
+  --ink-muted: #222222;
+  --border-gold: #ffcc00;
+  --border-gold-light: #ffff66;
+  --border-gold-dark: #996600;
+  --feedback-correct: #008800;
+  --feedback-correct-soft: #ffffff;
+  --feedback-wrong: #cc0000;
+  --feedback-wrong-soft: #ffffff;
 
   --focus-ring: 3px solid #ffcc00;
   --focus-ring-offset: 3px;

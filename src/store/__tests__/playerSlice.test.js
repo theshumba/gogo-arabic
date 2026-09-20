@@ -9,6 +9,7 @@ import playerReducer, {
   spendDirhams,
   incrementWordsLearned,
   updateStreak,
+  claimStreakReward,
   setCurrentZone,
   unlockZone,
   addToInventory,
@@ -178,6 +179,12 @@ describe('playerSlice', () => {
       const state = playerReducer(initialState, updateStreak());
       expect(state.streak).toBe(1);
       expect(state.lastPlayedDate).toBe(new Date().toDateString());
+      expect(state.xp).toBe(10);
+      expect(state.streakRewardPending).toMatchObject({
+        days: 1,
+        xp: 10,
+        claimed: true,
+      });
     });
 
     it('should not increment streak on same day', () => {
@@ -217,6 +224,47 @@ describe('playerSlice', () => {
       };
       const state = playerReducer(startState, updateStreak());
       expect(state.streak).toBe(1);
+    });
+  });
+
+  describe('claimStreakReward', () => {
+    it('awards an older persisted pending reward only once', () => {
+      const persistedState = {
+        ...initialState,
+        xp: 40,
+        streakRewardPending: {
+          days: 3,
+          xp: 25,
+          dirhams: 0,
+          title: null,
+          message: '3-day streak! Keep it up!',
+        },
+      };
+
+      let state = playerReducer(persistedState, claimStreakReward());
+      expect(state.xp).toBe(65);
+      expect(state.streakRewardPending.claimed).toBe(true);
+
+      state = playerReducer(state, claimStreakReward());
+      expect(state.xp).toBe(65);
+    });
+
+    it('does not replay a claimed reward restored after reload', () => {
+      const persistedState = {
+        ...initialState,
+        xp: 65,
+        streakRewardPending: {
+          days: 3,
+          xp: 25,
+          dirhams: 0,
+          title: null,
+          message: '3-day streak! Keep it up!',
+          claimed: true,
+        },
+      };
+
+      const state = playerReducer(persistedState, claimStreakReward());
+      expect(state.xp).toBe(65);
     });
   });
 

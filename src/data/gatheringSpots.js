@@ -17,6 +17,8 @@ import { RESOURCES } from './resources.js';
 /**
  * GATHERING_SPOTS — Flat object keyed by spotId for O(1) lookup
  */
+import { OASIS_GATHERING_POSITIONS } from './oasisComposition.js';
+
 export const GATHERING_SPOTS = {
   // ════════════════════════════════════════════════════════════════════════
   // OASIS VILLAGE (oasis_village) — 8 spots
@@ -709,6 +711,10 @@ export const GATHERING_SPOTS = {
  * @param {string} zoneId - Zone ID
  * @returns {array} Array of gathering spot configs
  */
+for (const [id, [x, y]] of Object.entries(OASIS_GATHERING_POSITIONS)) {
+  Object.assign(GATHERING_SPOTS[id], { x, y });
+}
+
 export function getGatheringSpotsForZone(zoneId) {
   return Object.values(GATHERING_SPOTS).filter(spot => spot.zoneId === zoneId);
 }

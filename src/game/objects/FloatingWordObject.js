@@ -25,6 +25,17 @@ import { createArabicText } from '../ui/ArabicText.js';
  */
 
 const INTERACT_RANGE = 128; // Match InteractableManager (64 * 2)
+const DISPLAY_DEPTH = 9000;
+
+function readCssToken(name, fallback) {
+  if (typeof document === 'undefined' || typeof getComputedStyle !== 'function') return fallback;
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+}
+
+function colorNumber(value, fallback) {
+  const normalized = value.startsWith('#') ? value.slice(1) : '';
+  return /^[0-9a-f]{6}$/i.test(normalized) ? Number.parseInt(normalized, 16) : fallback;
+}
 
 export class FloatingWordObject {
   /**
@@ -44,8 +55,12 @@ export class FloatingWordObject {
 
     // Display objects
     this._glowGraphics = null;
+    this._labelBacking = null;
     this._arabicText = null;
     this._englishText = null;
+    this._promptBacking = null;
+    this._promptText = null;
+    this._promptVisible = false;
 
     // Tweens
     this._glowTween = null;
@@ -62,13 +77,22 @@ export class FloatingWordObject {
   // ============================================================
 
   _create() {
+    const wood = readCssToken('--surface-wood', '#4a2920');
+    const woodDeep = readCssToken('--surface-wood-deep', '#241310');
+    const parchment = readCssToken('--surface-parchment-light', '#fff0ce');
+    const gold = readCssToken('--border-gold', '#d4a843');
+    const goldLight = readCssToken('--border-gold-light', '#f0ce78');
+    const woodNumber = colorNumber(wood, 0x4a2920);
+    const woodDeepNumber = colorNumber(woodDeep, 0x241310);
+    const goldNumber = colorNumber(gold, 0xd4a843);
+
     // 1. Glow circle (Graphics at world position, no scrollFactor override — follows camera)
     this._glowGraphics = this.scene.add.graphics();
-    this._glowGraphics.fillStyle(0xd4a843, 1);
+    this._glowGraphics.fillStyle(goldNumber, 1);
     this._glowGraphics.fillCircle(0, 0, 32);
     this._glowGraphics.setPosition(this.x, this.y);
     this._glowGraphics.setAlpha(0.15);
-    this._glowGraphics.setDepth(50);
+    this._glowGraphics.setDepth(DISPLAY_DEPTH - 3);
 
     // 2. Pulsing glow tween (stored for cleanup)
     this._glowTween = this.scene.tweens.add({
@@ -87,12 +111,14 @@ export class FloatingWordObject {
       this.y - 8,
       this.wordData.arabic,
       {
-        fontSize: '20px',
-        color: '#d4a843',
-        fontFamily: "'Press Start 2P', monospace",
+        fontSize: '24px',
+        color: goldLight,
+        fontFamily: "'Noto Naskh Arabic', 'Amiri', serif",
+        stroke: woodDeep,
+        strokeThickness: 4,
       }
     );
-    this._arabicText.setOrigin(0.5).setDepth(51);
+    this._arabicText.setOrigin(0.5).setDepth(DISPLAY_DEPTH);
 
     // 4. English label below
     this._englishText = this.scene.add.text(
@@ -102,13 +128,42 @@ export class FloatingWordObject {
       {
         fontFamily: "'Press Start 2P', monospace",
         fontSize: '8px',
-        color: '#f4fefa',
+        color: parchment,
+        stroke: woodDeep,
+        strokeThickness: 3,
       }
-    ).setOrigin(0.5).setDepth(51);
+    ).setOrigin(0.5).setDepth(DISPLAY_DEPTH);
+
+    // A compact wood plaque keeps both labels readable over bright sand and
+    // busy sprites without introducing a second copy of the English word.
+    const labelW = Math.max(this._arabicText.width || 0, this._englishText.width || 0, 92) + 24;
+    this._labelBacking = this.scene.add.graphics();
+    this._labelBacking.fillStyle(woodNumber, 0.9);
+    this._labelBacking.fillRoundedRect(-labelW / 2, -34, labelW, 68, 4);
+    this._labelBacking.lineStyle(2, goldNumber, 1);
+    this._labelBacking.strokeRoundedRect(-labelW / 2, -34, labelW, 68, 4);
+    this._labelBacking.setPosition(this.x, this.y + 3);
+    this._labelBacking.setDepth(DISPLAY_DEPTH - 1);
+
+    // Instruction appears only inside the existing interaction range.
+    this._promptBacking = this.scene.add.graphics();
+    this._promptBacking.fillStyle(woodDeepNumber, 0.94);
+    this._promptBacking.fillRoundedRect(-72, -14, 144, 28, 3);
+    this._promptBacking.lineStyle(2, goldNumber, 1);
+    this._promptBacking.strokeRoundedRect(-72, -14, 144, 28, 3);
+    this._promptBacking.setPosition(this.x, this.y + 58);
+    this._promptBacking.setDepth(DISPLAY_DEPTH);
+    this._promptBacking.setVisible(false);
+
+    this._promptText = this.scene.add.text(this.x, this.y + 58, 'PRESS SPACE', {
+      fontFamily: "'Press Start 2P', monospace",
+      fontSize: '8px',
+      color: parchment,
+    }).setOrigin(0.5).setDepth(DISPLAY_DEPTH + 1).setVisible(false);
 
     // 5. Bob tween — gentle vertical float on both text objects
     this._bobTween = this.scene.tweens.add({
-      targets: [this._arabicText, this._englishText],
+      targets: [this._labelBacking, this._arabicText, this._englishText],
       y: '-=8',
       duration: 1200,
       ease: 'Sine.easeInOut',
@@ -135,7 +190,14 @@ export class FloatingWordObject {
     if (this._interacted) return;
 
     const dist = Phaser.Math.Distance.Between(playerX, playerY, this.x, this.y);
-    if (dist <= INTERACT_RANGE && Phaser.Input.Keyboard.JustDown(this._interactKey)) {
+    const inRange = dist <= INTERACT_RANGE;
+    if (inRange !== this._promptVisible) {
+      this._promptVisible = inRange;
+      this._promptBacking.setVisible(inRange);
+      this._promptText.setVisible(inRange);
+    }
+
+    if (inRange && Phaser.Input.Keyboard.JustDown(this._interactKey)) {
       this._triggerInteraction();
     }
   }
@@ -220,6 +282,10 @@ export class FloatingWordObject {
       this._glowGraphics.destroy();
       this._glowGraphics = null;
     }
+    if (this._labelBacking) {
+      this._labelBacking.destroy();
+      this._labelBacking = null;
+    }
     if (this._arabicText) {
       this._arabicText.destroy();
       this._arabicText = null;
@@ -227,6 +293,14 @@ export class FloatingWordObject {
     if (this._englishText) {
       this._englishText.destroy();
       this._englishText = null;
+    }
+    if (this._promptBacking) {
+      this._promptBacking.destroy();
+      this._promptBacking = null;
+    }
+    if (this._promptText) {
+      this._promptText.destroy();
+      this._promptText = null;
     }
   }
 }

@@ -3,6 +3,8 @@
  * Each zone provides: map builder, objects, NPCs, interactables, exits, and unlock rules.
  */
 
+import { composeOasisObjects, placeOasisContracts } from './oasisComposition.js';
+
 export const TILE = 64;
 export const SAND = 0;
 export const GRASS = 1;
@@ -1807,6 +1809,10 @@ const royal_palace = {
 
 import { realWorldZones } from './zones/realWorldZones.js';
 import { fantasyZones } from './zones/fantasyZones.js';
+
+oasis_village.objects = composeOasisObjects(oasis_village.objects);
+oasis_village.npcs = placeOasisContracts(oasis_village.npcs);
+oasis_village.interactables = placeOasisContracts(oasis_village.interactables);
 
 export const ZONES = {
   oasis_village,

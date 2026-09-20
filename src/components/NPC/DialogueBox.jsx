@@ -1,5 +1,5 @@
 import { useSelector } from 'react-redux';
-import { useEffect, useMemo, useRef } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useTypewriter } from '../../hooks/useTypewriter.js';
 import { useFormatArabic } from '../../hooks/useFormatArabic.js';
 import { selectFsrsCards } from '../../store/slices/vocabularySlice.js';
@@ -10,11 +10,6 @@ import FilteredArabicLine from './FilteredArabicLine.jsx';
 import RelationshipIndicator from './RelationshipIndicator.jsx';
 import { EventBus } from '../../utils/eventBus.js';
 import styles from './DialogueOverlay.module.css';
-
-const moodToEmoji = (mood) => {
-  const map = { cheerful: '😊', serious: '🤔', worried: '😟', excited: '🤩', angry: '😠', sad: '😢', neutral: '😐' };
-  return map[mood] || '😐';
-};
 
 /**
  * Renders Arabic text with vocabulary highlights (only after typewriter completes).
@@ -57,7 +52,16 @@ function renderArabicWithHighlights(arabicText, inlineVocab) {
  * The dialogue bubble UI showing speaker name, Arabic text, English text, and continue prompt
  * Now features typewriter effect for dialogue text and inline vocabulary highlighting
  */
-export default function DialogueBox({ npc, line, onAdvance, portrait, teachWordCard, isHubAndSpoke, relationshipLevel }) {
+export default function DialogueBox({
+  npc,
+  line,
+  onAdvance,
+  portrait,
+  teachWordCard,
+  isHubAndSpoke,
+  relationshipLevel,
+  advanceControlRef,
+}) {
   const settings = useSelector((s) => s.settings);
   const fsrsCards = useSelector(selectFsrsCards);
   const formatArabic = useFormatArabic();
@@ -87,11 +91,19 @@ export default function DialogueBox({ npc, line, onAdvance, portrait, teachWordC
     20
   );
 
+  // Identify the exact line whose staged animations were explicitly skipped.
+  // Comparing by line object resets synchronously when the dialogue advances,
+  // without a one-frame flash of the next line fully revealed.
+  const [forceRevealedLine, setForceRevealedLine] = useState(null);
+  const isForceRevealed = forceRevealedLine === line;
+
   // Determine if all text is fully revealed
   const allComplete =
-    arabicTypewriter.isComplete &&
-    (!line.english || englishTypewriter.isComplete) &&
-    (!line.transliteration || !settings?.showTransliteration || translitTypewriter.isComplete);
+    isForceRevealed || (
+      arabicTypewriter.isComplete &&
+      (!line.english || englishTypewriter.isComplete) &&
+      (!line.transliteration || !settings?.showTransliteration || translitTypewriter.isComplete)
+    );
 
   // Guard ref to ensure we emit cultural note event only once per line reveal
   const culturalNoteEmittedRef = useRef(false);
@@ -112,17 +124,37 @@ export default function DialogueBox({ npc, line, onAdvance, portrait, teachWordC
   }, [allComplete, line, npc]);
 
   // Handle advance - first skip typing, then advance to next line
-  const handleAdvance = () => {
+  const handleAdvance = useCallback(() => {
     if (!allComplete) {
       // Skip all typing animations
       arabicTypewriter.skip();
       englishTypewriter.skip();
       translitTypewriter.skip();
+      setForceRevealedLine(line);
     } else {
       // All text revealed, advance to next line
       onAdvance();
     }
-  };
+  }, [
+    allComplete,
+    arabicTypewriter,
+    englishTypewriter,
+    line,
+    onAdvance,
+    translitTypewriter,
+  ]);
+
+  // DialogueOverlay uses the same reveal-aware action for backdrop and
+  // window-level keyboard input, so one physical key press has one outcome.
+  useEffect(() => {
+    if (!advanceControlRef) return undefined;
+    advanceControlRef.current = handleAdvance;
+    return () => {
+      if (advanceControlRef.current === handleAdvance) {
+        advanceControlRef.current = null;
+      }
+    };
+  }, [advanceControlRef, handleAdvance]);
 
   return (
     <div
@@ -134,6 +166,7 @@ export default function DialogueBox({ npc, line, onAdvance, portrait, teachWordC
       onKeyDown={(e) => {
         if (e.key === ' ' || e.key === 'Enter') {
           e.preventDefault();
+          e.stopPropagation();
           handleAdvance();
         }
       }}
@@ -149,7 +182,7 @@ export default function DialogueBox({ npc, line, onAdvance, portrait, teachWordC
             </div>
             {npc.personality?.mood && (
               <span className={styles.npcMood} aria-label={`NPC mood: ${npc.personality.mood}`}>
-                {moodToEmoji(npc.personality.mood)}
+                {npc.personality.mood}
               </span>
             )}
           </div>
@@ -164,23 +197,25 @@ export default function DialogueBox({ npc, line, onAdvance, portrait, teachWordC
           </div>
         )}
         {line.arabic && (
-          <div className={styles.arabicLine} lang="ar">
-            {arabicTypewriter.isComplete && line.inlineVocab
+          <div className={styles.arabicLine} lang="ar" dir="rtl">
+            {allComplete && line.inlineVocab
               ? renderArabicWithHighlights(formatArabic(line.arabic), line.inlineVocab)
-              : arabicTypewriter.isComplete && filteredLine?.hasUnknownWords
+              : allComplete && filteredLine?.hasUnknownWords
               ? <FilteredArabicLine annotations={filteredLine.annotations} vocabAll={vocabulary} knownWordIds={knownWordIds} />
               : arabicTypewriter.displayText}
           </div>
         )}
-        {line.english && arabicTypewriter.isComplete && (
-          <div className={styles.englishLine}>{englishTypewriter.displayText}</div>
+        {line.english && (arabicTypewriter.isComplete || isForceRevealed) && (
+          <div className={styles.englishLine}>
+            {isForceRevealed ? line.english : englishTypewriter.displayText}
+          </div>
         )}
-        {settings?.showTransliteration && line.transliteration && englishTypewriter.isComplete && (
+        {settings?.showTransliteration && line.transliteration && (englishTypewriter.isComplete || isForceRevealed) && (
           <div
             className={styles.translitLine}
             aria-label={`Transliteration: ${line.transliteration}`}
           >
-            {translitTypewriter.displayText}
+            {isForceRevealed ? line.transliteration : translitTypewriter.displayText}
           </div>
         )}
         {/* Cultural note - only show when all text is revealed */}

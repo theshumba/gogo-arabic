@@ -57,6 +57,7 @@ function makeScene() {
     cameras: { main: camera },
     input: {
       once: vi.fn(),
+      off: vi.fn(),
       keyboard: { once: vi.fn(), off: vi.fn() },
     },
     time: {
@@ -119,5 +120,25 @@ describe('CinematicIntroSequencer beat chain', () => {
     for (const tw of [...scene._tweens]) tw.onComplete?.();
     expect(scene.cameras.main._panCallback).toBeTypeOf('function');
     expect(scene.cameras.main._panTarget).toEqual({ x: 20 * 64, y: 18 * 64 });
+  });
+
+  it('a late skip cannot restart the pan and duplicate the first word', () => {
+    const scene = makeScene();
+    const seq = new CinematicIntroSequencer(scene);
+    seq.run();
+    seq._fadeOutCrawl();
+    const callback = scene.cameras.main._panCallback;
+    seq._skipCrawl();
+    expect(scene.cameras.main._panCallback).toBe(callback);
+    expect(scene.input.off).toHaveBeenCalledWith('pointerdown', seq._skipHandler);
+  });
+
+  it('skipping before fade-in completes does not start a second crawl', () => {
+    const scene = makeScene();
+    const seq = new CinematicIntroSequencer(scene);
+    seq.run();
+    seq._skipCrawl();
+    scene.cameras.main._fadeCallback(scene.cameras.main, 1);
+    expect(scene._scheduled).toHaveLength(0);
   });
 });

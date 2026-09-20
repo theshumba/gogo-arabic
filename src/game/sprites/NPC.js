@@ -2,6 +2,25 @@ import Phaser from 'phaser';
 import { NPC_KEY_MAP } from '../../data/spriteKeyMap.js';
 import { createArabicText } from '../ui/ArabicText.js';
 
+const LABEL_THEME_FALLBACKS = {
+  woodDeep: '#241310',
+  parchmentLight: '#fff0ce',
+  goldLight: '#f0ce78',
+};
+
+function readCssToken(name, fallback) {
+  if (typeof document === 'undefined' || typeof getComputedStyle !== 'function') return fallback;
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
+}
+
+function readLabelTheme() {
+  return {
+    woodDeep: readCssToken('--surface-wood-deep', LABEL_THEME_FALLBACKS.woodDeep),
+    parchmentLight: readCssToken('--surface-parchment-light', LABEL_THEME_FALLBACKS.parchmentLight),
+    goldLight: readCssToken('--border-gold-light', LABEL_THEME_FALLBACKS.goldLight),
+  };
+}
+
 /**
  * NPC sprite supporting both legacy 128x128 spritesheets (4×4 grid)
  * and Kenmi 16x16 spritesheets (12 cols × 20 rows).
@@ -62,6 +81,7 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
     this.npcId = id;
     this.npcName = name;
     this.npcNameArabic = nameArabic || '';
+    this._labelTheme = readLabelTheme();
 
     // Count available frames in the texture
     const texture = scene.textures.get(textureKey);
@@ -279,22 +299,34 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
     this.hintText = scene.add.text(x, y - 40, '\u25BC', {
       fontFamily: "'Press Start 2P', monospace",
       fontSize: '12px',
-      color: '#d4a843',
+      color: this._labelTheme.goldLight,
+      stroke: this._labelTheme.woodDeep,
+      strokeThickness: 3,
     }).setOrigin(0.5).setVisible(false).setDepth(10001);
     this._hintTween = null;
 
     // Add name label above NPC
     this.nameLabel = scene.add.text(x, y - 56, name, {
-      fontFamily: "'Press Start 2P'",
-      fontSize: '7px',
-      color: '#e2b659',
+      fontFamily: "'Press Start 2P', monospace",
+      fontSize: '8px',
+      color: this._labelTheme.parchmentLight,
+      backgroundColor: this._labelTheme.woodDeep,
+      padding: { x: 6, y: 4 },
     }).setOrigin(0.5).setVisible(true).setDepth(9999);
 
     // Arabic name label above English label (Phase 42 — replaces DOM overlay)
     if (nameArabic) {
       this.arabicNameLabel = createArabicText(
-        scene, x, y - 70, nameArabic,
-        { fontSize: '12px', color: '#d4a843' }
+        scene, x, y - 74, nameArabic,
+        {
+          fontFamily: "'Noto Naskh Arabic', 'Amiri', serif",
+          fontSize: '16px',
+          color: this._labelTheme.goldLight,
+          backgroundColor: this._labelTheme.woodDeep,
+          padding: { x: 6, y: 2 },
+          stroke: this._labelTheme.woodDeep,
+          strokeThickness: 2,
+        }
       );
       this.arabicNameLabel.setDepth(9999);
     } else {
@@ -302,7 +334,7 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
     }
 
     // Quest marker (! or ?) above NPC head
-    this.questMarker = scene.add.text(x, y - 85, '', {
+    this.questMarker = scene.add.text(x, y - 96, '', {
       fontFamily: "'Press Start 2P'",
       fontSize: '14px',
       color: '#FFD700',
@@ -311,7 +343,7 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
     }).setOrigin(0.5).setVisible(false).setDepth(10000);
 
     // Onboarding highlight elements
-    this.onboardingArrow = scene.add.text(x, y - 100, '\u25BC', {
+    this.onboardingArrow = scene.add.text(x, y - 112, '\u25BC', {
       fontFamily: "'Press Start 2P'",
       fontSize: '16px',
       color: '#FFD700',
@@ -344,10 +376,10 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
     this.hintText.setPosition(this.x, this.y - 40);
     this.nameLabel.setPosition(this.x, this.y - 56);
     if (this.arabicNameLabel) {
-      this.arabicNameLabel.setPosition(this.x, this.y - 70);
+      this.arabicNameLabel.setPosition(this.x, this.y - 74);
     }
-    this.questMarker.setPosition(this.x, this.y - 85);
-    this.onboardingArrow.setPosition(this.x, this.y - 100);
+    this.questMarker.setPosition(this.x, this.y - 96);
+    this.onboardingArrow.setPosition(this.x, this.y - 112);
     this.onboardingGlow.setPosition(this.x, this.y + 10);
     if (this._hijabSprite) {
       this._hijabSprite.setPosition(this.x, this.y);
@@ -409,7 +441,7 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
     if (visible) {
       this._arrowTween = this.scene.tweens.add({
         targets: this.onboardingArrow,
-        y: this.y - 110,
+        y: this.y - 122,
         duration: 600,
         yoyo: true,
         repeat: -1,
@@ -427,7 +459,7 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
       });
     } else {
       // Reset to initial state
-      this.onboardingArrow.setPosition(this.x, this.y - 100);
+      this.onboardingArrow.setPosition(this.x, this.y - 112);
       this.onboardingGlow.setScale(1).setAlpha(0.3);
     }
   }
@@ -571,6 +603,13 @@ export class NPC extends Phaser.Physics.Arcade.Sprite {
    * Checks if NPC reached its wander target; stops velocity if so.
    */
   update() {
+    // Keep the two-row name plaque attached while wander/patrol physics moves
+    // the sprite. setInteractionHint also syncs these before proximity checks.
+    this.nameLabel.setPosition(this.x, this.y - 56);
+    if (this.arabicNameLabel) {
+      this.arabicNameLabel.setPosition(this.x, this.y - 74);
+    }
+
     // Sync hijab overlay position (Phase 41)
     if (this._hijabSprite) {
       this._hijabSprite.setPosition(this.x, this.y);

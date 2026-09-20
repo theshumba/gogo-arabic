@@ -185,6 +185,23 @@ describe('DialogueOverlay', () => {
     expect(screen.getByText(/Welcome to the oasis!/i)).toBeInTheDocument();
   });
 
+  it('advances exactly once from either focused dialogue surface', () => {
+    renderWithProviders(<DialogueOverlay />, { preloadedState: mockPreloadedState });
+    const continueSurfaces = screen.getAllByRole('button', { name: 'Continue dialogue' });
+    expect(continueSurfaces).toHaveLength(2);
+
+    fireEvent.keyDown(continueSurfaces[0], { key: 'Enter' });
+    expect(mockUseDialogue.advance).toHaveBeenCalledTimes(1);
+
+    mockUseDialogue.advance.mockClear();
+    fireEvent.keyDown(continueSurfaces[1], { key: 'Enter' });
+    expect(mockUseDialogue.advance).toHaveBeenCalledTimes(1);
+
+    mockUseDialogue.advance.mockClear();
+    fireEvent.keyDown(window, { key: 'Enter' });
+    expect(mockUseDialogue.advance).toHaveBeenCalledTimes(1);
+  });
+
   it('should not render when dialogueOpen is false', () => {
     const closedState = {
       ...mockPreloadedState,
@@ -260,5 +277,20 @@ describe('DialogueOverlay', () => {
 
     // The choices rendered should come from filteredChoices
     expect(screen.getByRole('dialog')).toHaveAttribute('aria-label', 'Dialogue choices');
+  });
+
+  it('preserves number-key selection for dialogue choices', () => {
+    mockUseDialogue.lineIndex = 1;
+    mockUseDialogue.isHubAndSpoke = true;
+    mockUseDialogue.phase = 'topic';
+    mockUseDialogue.filteredChoices = [
+      { text: 'Filtered choice', action: 'test' },
+    ];
+
+    renderWithProviders(<DialogueOverlay />, { preloadedState: mockPreloadedState });
+    fireEvent.keyDown(window, { key: '1' });
+
+    expect(mockUseDialogue.handleChoice).toHaveBeenCalledTimes(1);
+    expect(mockUseDialogue.handleChoice).toHaveBeenCalledWith(mockUseDialogue.filteredChoices[0]);
   });
 });

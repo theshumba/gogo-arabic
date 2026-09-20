@@ -42,6 +42,18 @@ describe('SceneStackManager', () => {
     expect(scene.scene.resume).not.toHaveBeenCalled();
   });
 
+  it('releases external interior listeners before stopping its physics scene', () => {
+    const lifecycle = [];
+    const interior = {
+      shutdown: () => lifecycle.push('release listeners'),
+      scene: { key: 'InteriorScene', stop: () => lifecycle.push('stop physics') },
+    };
+    scene.scene.manager.getScenes.mockReturnValue([scene, interior]);
+    manager.pushScene('InteriorScene');
+    manager.popScene();
+    expect(lifecycle).toEqual(['release listeners', 'stop physics']);
+  });
+
   it('isInBuilding returns true after push, false after pop', () => {
     expect(manager.isInBuilding).toBe(false);
 

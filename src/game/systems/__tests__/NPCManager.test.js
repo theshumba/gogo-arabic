@@ -2,6 +2,8 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { createMockScene } from './mocks/sceneMock.js';
 import { NPCManager } from '../NPCManager.js';
 import { EVENTS } from '../../../utils/eventBusTypes.js';
+import { evaluateSchedule } from '../ScheduleEvaluator.js';
+import { store } from '../../../store/store.js';
 
 // Mock dependencies
 vi.mock('../../../utils/eventBus.js', () => ({
@@ -57,7 +59,16 @@ vi.mock('../actionContext.js', () => ({
 }));
 
 vi.mock('../../../data/npcsEnriched.js', () => ({
-  default: [],
+  default: [
+    {
+      id: 'scheduled-npc',
+      schedule: [{ startHour: 8, endHour: 17, zone: 'oasis_village', location: { x: 1, y: 1 }, behavior: 'static' }],
+    },
+    {
+      id: 'guide-amira',
+      schedule: [{ startHour: 7, endHour: 20, zone: 'oasis_village', location: { x: 5, y: 5 }, behavior: 'wander' }],
+    },
+  ],
 }));
 
 vi.mock('../../sprites/NPC.js', () => ({
@@ -67,6 +78,11 @@ vi.mock('../../sprites/NPC.js', () => ({
       this.y = y;
       this.npcId = config.id;
       this.npcName = config.name;
+      this.active = true;
+      this.visible = true;
+      this.body = { enable: true };
+      this.nameLabel = { setVisible: vi.fn() };
+      this.arabicNameLabel = { setVisible: vi.fn() };
       this.setInteractionHint = vi.fn();
       this.setQuestMarker = vi.fn();
       this.setOnboardingHighlight = vi.fn();
@@ -75,6 +91,21 @@ vi.mock('../../sprites/NPC.js', () => ({
       this.update = vi.fn();
       this.setFlipX = vi.fn();
       this.stopMovement = vi.fn();
+      this.setActive = vi.fn((active) => {
+        this.active = active;
+        return this;
+      });
+      this.setVisible = vi.fn((visible) => {
+        this.visible = visible;
+        return this;
+      });
+      this.setPosition = vi.fn((x, y) => {
+        this.x = x;
+        this.y = y;
+        return this;
+      });
+      this.setImmovable = vi.fn().mockReturnThis();
+      this.setVelocity = vi.fn().mockReturnThis();
     }
     destroy() {}
   }
@@ -87,6 +118,13 @@ describe('NPCManager', () => {
   let mockPlayerSprite;
 
   beforeEach(() => {
+    store.getState.mockReturnValue({
+      player: { onboardingTargetNpc: null, onboardingComplete: false },
+      quests: { npcMarkers: {} },
+      time: { totalGameMinutes: 480, dayNumber: 1, paused: false },
+      narrative: { storyFlags: {} },
+    });
+    evaluateSchedule.mockReturnValue(null);
     scene = createMockScene();
     npcManager = new NPCManager(scene);
 
@@ -134,6 +172,35 @@ describe('NPCManager', () => {
       npcManager.create([], mockPlayerSprite, null, mockDomOverlay);
 
       expect(npcManager.npcs).toHaveLength(0);
+    });
+
+    it('keeps off-hours scheduled NPCs registered but hidden and inactive', async () => {
+      const { evaluateSchedule } = await import('../ScheduleEvaluator.js');
+      evaluateSchedule.mockReturnValue(null);
+      scene.currentZone = 'oasis_village';
+
+      npcManager.create([
+        { id: 'scheduled-npc', x: 12, y: 7, key: 'student', name: 'Student', nameArabic: '' },
+      ], mockPlayerSprite, null, mockDomOverlay);
+
+      expect(npcManager.npcs).toHaveLength(1);
+      expect(npcManager.npcs[0].active).toBe(false);
+      expect(npcManager.npcs[0].visible).toBe(false);
+      expect(npcManager.npcs[0].body.enable).toBe(false);
+    });
+
+    it('keeps Guide Amira available at the authored position during onboarding', async () => {
+      const { evaluateSchedule } = await import('../ScheduleEvaluator.js');
+      evaluateSchedule.mockReturnValue(null);
+      scene.currentZone = 'oasis_village';
+
+      npcManager.create([
+        { id: 'guide-amira', x: 19, y: 16, key: 'guide', name: 'Guide Amira', nameArabic: '' },
+      ], mockPlayerSprite, null, mockDomOverlay);
+
+      expect(npcManager.npcs[0].active).toBe(true);
+      expect(npcManager.npcs[0].x).toBe(19 * 64 + 32);
+      expect(npcManager.npcs[0].y).toBe(16 * 64 + 32);
     });
   });
 
@@ -237,6 +304,62 @@ describe('NPCManager', () => {
       npcManager.update(mockPlayerSprite, mockDomOverlay, interactKey, false, setInteractCooldown);
 
       expect(npcManager.npcs[0].setOnboardingHighlight).toHaveBeenCalledWith(true);
+    });
+
+    it('does not update or interact with an inactive scheduled NPC', async () => {
+      const { evaluateSchedule } = await import('../ScheduleEvaluator.js');
+      const { EventBus } = await import('../../../utils/eventBus.js');
+      const Phaser = await import('phaser');
+      evaluateSchedule.mockReturnValue(null);
+      scene.currentZone = 'oasis_village';
+      npcManager.create([
+        { id: 'scheduled-npc', x: 5, y: 5, key: 'student', name: 'Student', nameArabic: '' },
+      ], mockPlayerSprite, null, mockDomOverlay);
+      vi.spyOn(Phaser.default.Input.Keyboard, 'JustDown').mockReturnValue(true);
+
+      npcManager.update(mockPlayerSprite, mockDomOverlay, interactKey, false, setInteractCooldown);
+
+      expect(npcManager.npcs[0].update).not.toHaveBeenCalled();
+      expect(EventBus.emit).not.toHaveBeenCalledWith(EVENTS.NPC_INTERACT, expect.any(Object));
+    });
+  });
+
+  describe('_onPhaseChanged()', () => {
+    it('reactivates an off-hours NPC at its authored position with scheduled behavior', async () => {
+      const { evaluateSchedule } = await import('../ScheduleEvaluator.js');
+      evaluateSchedule.mockReturnValue(null);
+      scene.currentZone = 'oasis_village';
+      npcManager.create([
+        { id: 'scheduled-npc', x: 12, y: 7, key: 'student', name: 'Student', nameArabic: '' },
+      ], mockPlayerSprite, null, mockDomOverlay);
+
+      evaluateSchedule.mockReturnValue({
+        location: { x: 1, y: 1 },
+        behavior: 'wander',
+      });
+      npcManager._onPhaseChanged({ phase: 'morning' });
+
+      const npc = npcManager.npcs[0];
+      expect(npc.active).toBe(true);
+      expect(npc.visible).toBe(true);
+      expect(npc.setPosition).toHaveBeenCalledWith(12 * 64 + 32, 7 * 64 + 32);
+      expect(npc.startWander).toHaveBeenCalledWith(96);
+      expect(scene.tweens.add).not.toHaveBeenCalled();
+    });
+
+    it('never relocates an active NPC to legacy schedule coordinates', async () => {
+      const { evaluateSchedule } = await import('../ScheduleEvaluator.js');
+      evaluateSchedule.mockReturnValue({ location: { x: 1, y: 1 }, behavior: 'static' });
+      scene.currentZone = 'oasis_village';
+      npcManager.create([
+        { id: 'scheduled-npc', x: 19, y: 16, key: 'student', name: 'Student', nameArabic: '' },
+      ], mockPlayerSprite, null, mockDomOverlay);
+
+      npcManager._onPhaseChanged({ phase: 'morning' });
+
+      expect(npcManager.npcs[0].x).toBe(19 * 64 + 32);
+      expect(npcManager.npcs[0].y).toBe(16 * 64 + 32);
+      expect(scene.tweens.add).not.toHaveBeenCalled();
     });
   });
 

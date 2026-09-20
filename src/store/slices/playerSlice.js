@@ -25,6 +25,43 @@ export const PATH_FIRST_QUESTS = {
   polymath: 'path_traveler_first_quest', // fallback
 };
 
+function applyXP(state, amount) {
+  if (!Number.isFinite(amount) || amount <= 0) return;
+
+  state.xp += amount;
+
+  // Auto level-up: keep levelling while XP exceeds the threshold for next level
+  let nextLevelThreshold = getXPForLevel(state.level + 1);
+  const levelsGained = [];
+
+  while (state.xp >= nextLevelThreshold) {
+    state.level += 1;
+    levelsGained.push(state.level);
+    nextLevelThreshold = getXPForLevel(state.level + 1);
+  }
+
+  state.xpToNextLevel = nextLevelThreshold;
+
+  // Award level-up rewards for the highest level gained
+  if (levelsGained.length > 0) {
+    const highestLevel = levelsGained[levelsGained.length - 1];
+    const reward = getLevelReward(highestLevel);
+
+    state.dirhams += reward.dirhams;
+
+    if (reward.title && !state.titles.includes(reward.title)) {
+      state.titles.push(reward.title);
+    }
+
+    state.levelUpRewards = {
+      level: highestLevel,
+      dirhams: reward.dirhams,
+      title: reward.title,
+      message: reward.message,
+    };
+  }
+}
+
 const initialState = {
   name: '',
   skinTone: 0, // index 0-3
@@ -84,42 +121,7 @@ const playerSlice = createSlice({
     },
 
     addXP(state, action) {
-      state.xp += action.payload;
-
-      // Auto level-up: keep levelling while XP exceeds the threshold for next level
-      let nextLevelThreshold = getXPForLevel(state.level + 1);
-      const levelsGained = [];
-
-      while (state.xp >= nextLevelThreshold) {
-        state.level += 1;
-        levelsGained.push(state.level);
-        nextLevelThreshold = getXPForLevel(state.level + 1);
-      }
-
-      // xpToNextLevel = how much total XP is needed for the next level
-      state.xpToNextLevel = nextLevelThreshold;
-
-      // Award level-up rewards for the highest level gained
-      if (levelsGained.length > 0) {
-        const highestLevel = levelsGained[levelsGained.length - 1];
-        const reward = getLevelReward(highestLevel);
-
-        // Add dirhams reward
-        state.dirhams += reward.dirhams;
-
-        // Add title if provided
-        if (reward.title && !state.titles.includes(reward.title)) {
-          state.titles.push(reward.title);
-        }
-
-        // Store reward for modal display
-        state.levelUpRewards = {
-          level: highestLevel,
-          dirhams: reward.dirhams,
-          title: reward.title,
-          message: reward.message,
-        };
-      }
+      applyXP(state, action.payload);
     },
 
     addDirhams(state, action) {
@@ -189,7 +191,10 @@ const playerSlice = createSlice({
         // Mark this streak milestone as earned
         state.streakRewardsEarned.push(state.streak);
 
-        // Award XP bonus (will be added via middleware)
+        // Apply every reward in the same transaction. The toast is presentation
+        // only, so mounting it again can never duplicate the milestone XP.
+        applyXP(state, streakReward.xp);
+
         // Award dirhams
         state.dirhams += streakReward.dirhams;
 
@@ -205,6 +210,7 @@ const playerSlice = createSlice({
           dirhams: streakReward.dirhams,
           title: streakReward.title,
           message: streakReward.message,
+          claimed: true,
         };
       }
     },
@@ -277,6 +283,16 @@ const playerSlice = createSlice({
 
     dismissStreakReward(state) {
       state.streakRewardPending = null;
+    },
+
+    claimStreakReward(state) {
+      const reward = state.streakRewardPending;
+      if (!reward || reward.claimed === true) return;
+
+      // Backward-compatible migration for persisted pending rewards created
+      // before streak XP moved into updateStreak. Mark and award atomically.
+      reward.claimed = true;
+      applyXP(state, reward.xp);
     },
 
     setCurrentTitle(state, action) {
@@ -414,6 +430,7 @@ export const {
   markBookRead,
   dismissLevelUpReward,
   dismissStreakReward,
+  claimStreakReward,
   setCurrentTitle,
   addTitle,
   completeOnboarding,

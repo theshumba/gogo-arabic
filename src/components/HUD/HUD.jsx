@@ -5,7 +5,7 @@ import { openDialogue, openInventory } from '../../store/slices/uiSlice.js';
 import { selectUnlockedCount } from '../../store/slices/achievementSlice.js';
 import { selectPlayerStats } from '../../store/slices/playerSlice.js';
 import { selectActiveQuestCount } from '../../store/slices/questSlice.js';
-import { selectReviewQueueCount, selectLearnedWordCount, selectDueCardCount } from '../../store/slices/vocabularySlice.js';
+import { selectLearnedWordCount, selectDueCardCount } from '../../store/slices/vocabularySlice.js';
 import { selectCompletedGoalsCount, selectTotalGoalsCount } from '../../store/slices/dailyGoalsSlice.js';
 import { selectInventoryCount } from '../../store/slices/inventorySlice.js';
 import { selectCefrLevel } from '../../store/slices/cefrProgressSlice.js';
@@ -24,12 +24,13 @@ import ClockHUD from './ClockHUD.jsx';
 import OfflineIndicator from './OfflineIndicator.jsx';
 import TouchControls from '../Mobile/TouchControls.jsx';
 
-function HUD({ onMenu }) {
+function HUD({ onMenu, hideWorldLabels = false }) {
   const dispatch = useDispatch();
   const [achievementPanelOpen, setAchievementPanelOpen] = useState(false);
   const [dailyGoalsPanelOpen, setDailyGoalsPanelOpen] = useState(false);
   const [cefrReportOpen, setCefrReportOpen] = useState(false);
   const [companionsOpen, setCompanionsOpen] = useState(false);
+  const [toolsOpen, setToolsOpen] = useState(false);
   const [stamina, setStamina] = useState(100);
   const [maxStamina, setMaxStamina] = useState(100);
   const [showStamina, setShowStamina] = useState(false);
@@ -37,7 +38,6 @@ function HUD({ onMenu }) {
   // Use memoized selectors from Redux slices
   const { level, xp, xpToNextLevel } = useSelector(selectPlayerStats);
   const activeQuestCount = useSelector(selectActiveQuestCount);
-  const reviewDueCount = useSelector(selectReviewQueueCount);
   const achievementCount = useSelector(selectUnlockedCount);
   const completedGoalsCount = useSelector(selectCompletedGoalsCount);
   const totalGoalsCount = useSelector(selectTotalGoalsCount);
@@ -170,20 +170,25 @@ function HUD({ onMenu }) {
   return (
     <>
       <div className={styles.container} role="banner" aria-label="Game HUD">
-        {/* Left: Level + XP bar + Stamina bar */}
+        {/* Compact world status plaque */}
         <div className={styles.left}>
-          <span className={styles.levelBadge} aria-label={`Level ${level}`}>Lv.{level}</span>
-          <div
-            className={styles.xpBarOuter}
-            role="progressbar"
-            aria-label="Experience progress to next level"
-            aria-valuenow={xp}
-            aria-valuemin={0}
-            aria-valuemax={xpToNextLevel}
-          >
-            <div className={styles.xpBarFill} style={{ width: `${Math.min(xpPercent, 100)}%` }} />
+          <ClockHUD />
+          <div className={styles.playerProgress}>
+            <div className={styles.progressHeading}>
+              <span className={styles.levelBadge} aria-label={`Level ${level}`}>Lv.{level}</span>
+              <span className={styles.xpText} aria-label={`${xp} XP out of ${xpToNextLevel}`}>{xp}/{xpToNextLevel} XP</span>
+            </div>
+            <div
+              className={styles.xpBarOuter}
+              role="progressbar"
+              aria-label="Experience progress to next level"
+              aria-valuenow={xp}
+              aria-valuemin={0}
+              aria-valuemax={xpToNextLevel}
+            >
+              <div className={styles.xpBarFill} style={{ width: `${Math.min(xpPercent, 100)}%` }} />
+            </div>
           </div>
-          <span className={styles.xpText} aria-label={`${xp} XP out of ${xpToNextLevel}`}>{xp}/{xpToNextLevel}</span>
 
           {/* Stamina bar - only visible when sprinting or recharging */}
           {showStamina && (
@@ -217,15 +222,8 @@ function HUD({ onMenu }) {
           </div>
         </div>
 
-        {/* Right: Buttons */}
+        {/* Right: three immediate actions plus a compact secondary tray */}
         <div className={styles.right}>
-
-          {/* Offline indicator */}
-          <OfflineIndicator />
-
-          {/* Clock HUD */}
-          <ClockHUD />
-
           {/* Alphabet/Letters button with progress badge */}
           <motion.button
             className={`${styles.btn} ${styles.lettersBtn} ${lettersLearned === 0 ? styles.lettersPulse : ''}`}
@@ -241,31 +239,6 @@ function HUD({ onMenu }) {
             )}
           </motion.button>
 
-          {/* Map button */}
-          <motion.button
-            className={`${styles.btn} ${styles.mapBtn}`}
-            onClick={openMap}
-            aria-label="Open world map (M key)"
-            {...buttonProps}
-          >
-            Map
-          </motion.button>
-
-          {/* Quests button with active quest badge */}
-          <motion.button
-            className={styles.btn}
-            onClick={openQuestLog}
-            aria-label={`Quest log ${activeQuestCount > 0 ? `${activeQuestCount} active quests` : ''}`}
-            {...buttonProps}
-          >
-            Quests
-            {activeQuestCount > 0 && (
-              <span className={`${styles.badge} ${styles.questBadge}`} aria-hidden="true">
-                {activeQuestCount}
-              </span>
-            )}
-          </motion.button>
-
           {/* Inventory button (v6.0 equipment system) */}
           <motion.button
             className={styles.btn}
@@ -273,83 +246,13 @@ function HUD({ onMenu }) {
             aria-label={`Inventory ${inventoryCount}/200 items. Press I key.`}
             {...buttonProps}
           >
-            <span className={styles.inventoryIcon} aria-hidden="true">حقيبة</span>
+            <span className={styles.inventoryIcon} aria-hidden="true">Bag</span>
             {inventoryCount > 0 && (
               <span className={`${styles.badge} ${styles.inventoryBadge}`} aria-hidden="true">
                 {inventoryCount}
               </span>
             )}
           </motion.button>
-
-          {/* Daily Goals button */}
-          <motion.button
-            className={styles.btn}
-            onClick={openDailyGoals}
-            aria-label={`Daily goals ${completedGoalsCount}/${totalGoalsCount} completed`}
-            {...buttonProps}
-          >
-            <span role="img" aria-label="target">🎯</span>
-            {completedGoalsCount > 0 && (
-              <span className={`${styles.badge} ${styles.goalBadge}`} aria-hidden="true">
-                {completedGoalsCount}/{totalGoalsCount}
-              </span>
-            )}
-          </motion.button>
-
-          {/* CEFR Progress Report button — only shown after placement test */}
-          {cefrLevel && (
-            <motion.button
-              className={styles.btn}
-              onClick={openCefrReport}
-              aria-label={`CEFR Progress Report. Current level: ${cefrLevel}`}
-              {...buttonProps}
-            >
-              CEFR
-              <span className={`${styles.badge} ${styles.cefrBadge}`} aria-hidden="true">
-                {cefrLevel}
-              </span>
-            </motion.button>
-          )}
-
-          {/* Companions button */}
-          <motion.button
-            className={styles.btn}
-            onClick={openCompanions}
-            aria-label="Companions roster"
-            {...buttonProps}
-          >
-            <span role="img" aria-label="companions">🐾</span>
-          </motion.button>
-
-          {/* Achievements button */}
-          <motion.button
-            className={styles.btn}
-            onClick={openAchievements}
-            aria-label={`Achievements ${achievementCount > 0 ? `${achievementCount} unlocked` : ''}`}
-            {...buttonProps}
-          >
-            <span role="img" aria-label="trophy">🏆</span>
-            {achievementCount > 0 && (
-              <span className={`${styles.badge} ${styles.achievementBadge}`} aria-hidden="true">
-                {achievementCount}
-              </span>
-            )}
-          </motion.button>
-
-          {/* Review button with FSRS due count badge — always shown when words are due */}
-          {fsrsDueCount > 0 && (
-            <motion.button
-              className={`${styles.btn} ${styles.reviewBtn} ${fsrsDueCount > 10 ? styles.duePulse : ''}`}
-              onClick={openReviewSession}
-              aria-label={`Start review session - ${fsrsDueCount} words due for review`}
-              {...buttonProps}
-            >
-              Review
-              <span className={`${styles.badge} ${styles.reviewBadge}`} aria-hidden="true">
-                {fsrsDueCount}
-              </span>
-            </motion.button>
-          )}
 
           <motion.button
             className={styles.btn}
@@ -359,14 +262,128 @@ function HUD({ onMenu }) {
           >
             Menu
           </motion.button>
+
+          <motion.button
+            className={`${styles.btn} ${styles.toolsToggle}`}
+            onClick={() => setToolsOpen((open) => !open)}
+            aria-label="More game tools"
+            aria-expanded={toolsOpen}
+            aria-controls="hud-tools-tray"
+            {...buttonProps}
+          >
+            {toolsOpen ? 'Close' : 'More'}
+          </motion.button>
+
+          <div
+            id="hud-tools-tray"
+            className={`${styles.toolsTray} ${toolsOpen ? styles.toolsTrayOpen : ''}`}
+            aria-hidden={!toolsOpen}
+          >
+            <div className={styles.trayStatus}><OfflineIndicator /></div>
+
+            <motion.button
+              className={`${styles.btn} ${styles.mapBtn}`}
+              onClick={openMap}
+              aria-label="Open world map (M key)"
+              tabIndex={toolsOpen ? 0 : -1}
+              {...buttonProps}
+            >
+              Map
+            </motion.button>
+
+            <motion.button
+              className={styles.btn}
+              onClick={openQuestLog}
+              aria-label={`Quest log ${activeQuestCount > 0 ? `${activeQuestCount} active quests` : ''}`}
+              tabIndex={toolsOpen ? 0 : -1}
+              {...buttonProps}
+            >
+              Quests
+              {activeQuestCount > 0 && (
+                <span className={`${styles.badge} ${styles.questBadge}`} aria-hidden="true">
+                  {activeQuestCount}
+                </span>
+              )}
+            </motion.button>
+
+            <motion.button
+              className={styles.btn}
+              onClick={openDailyGoals}
+              aria-label={`Daily goals ${completedGoalsCount}/${totalGoalsCount} completed`}
+              tabIndex={toolsOpen ? 0 : -1}
+              {...buttonProps}
+            >
+              Goals
+              {completedGoalsCount > 0 && (
+                <span className={`${styles.badge} ${styles.goalBadge}`} aria-hidden="true">
+                  {completedGoalsCount}/{totalGoalsCount}
+                </span>
+              )}
+            </motion.button>
+
+            {cefrLevel && (
+              <motion.button
+                className={styles.btn}
+                onClick={openCefrReport}
+                aria-label={`CEFR Progress Report. Current level: ${cefrLevel}`}
+                tabIndex={toolsOpen ? 0 : -1}
+                {...buttonProps}
+              >
+                CEFR
+                <span className={`${styles.badge} ${styles.cefrBadge}`} aria-hidden="true">
+                  {cefrLevel}
+                </span>
+              </motion.button>
+            )}
+
+            <motion.button
+              className={styles.btn}
+              onClick={openCompanions}
+              aria-label="Companions roster"
+              tabIndex={toolsOpen ? 0 : -1}
+              {...buttonProps}
+            >
+              Pals
+            </motion.button>
+
+            <motion.button
+              className={styles.btn}
+              onClick={openAchievements}
+              aria-label={`Achievements ${achievementCount > 0 ? `${achievementCount} unlocked` : ''}`}
+              tabIndex={toolsOpen ? 0 : -1}
+              {...buttonProps}
+            >
+              Awards
+              {achievementCount > 0 && (
+                <span className={`${styles.badge} ${styles.achievementBadge}`} aria-hidden="true">
+                  {achievementCount}
+                </span>
+              )}
+            </motion.button>
+
+            {fsrsDueCount > 0 && (
+              <motion.button
+                className={`${styles.btn} ${styles.reviewBtn} ${fsrsDueCount > 10 ? styles.duePulse : ''}`}
+                onClick={openReviewSession}
+                aria-label={`Start review session - ${fsrsDueCount} words due for review`}
+                tabIndex={toolsOpen ? 0 : -1}
+                {...buttonProps}
+              >
+                Review
+                <span className={`${styles.badge} ${styles.reviewBadge}`} aria-hidden="true">
+                  {fsrsDueCount}
+                </span>
+              </motion.button>
+            )}
+          </div>
         </div>
       </div>
 
       {/* Active quest tracker - below HUD bar */}
-      <QuestTracker />
+      {!hideWorldLabels && <QuestTracker />}
 
       {/* Next objective indicator - below quest tracker */}
-      <NextObjectiveIndicator />
+      {!hideWorldLabels && <NextObjectiveIndicator />}
 
       {/* Touch controls — self-hidden on desktop via @media (pointer: coarse) */}
       <TouchControls />

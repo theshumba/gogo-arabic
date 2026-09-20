@@ -235,6 +235,7 @@ export default function DialogueOverlay() {
   useOverlayClose(close);
 
   const line = (npc && currentTree) ? currentTree.lines[lineIndex] : null;
+  const dialogueAdvanceRef = useRef(null);
 
   /* ---- keyboard shortcuts (Space/Enter to advance, number keys for choices) ---- */
   /* NOTE: ESC is handled by useOverlayClose above (capture phase) */
@@ -242,7 +243,15 @@ export default function DialogueOverlay() {
     if (!line) return;
 
     const handleKeyDown = (e) => {
-      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.defaultPrevented || inkDialogueState) return;
+      const tagName = e.target?.tagName;
+      if (
+        tagName === 'INPUT' ||
+        tagName === 'TEXTAREA' ||
+        tagName === 'SELECT' ||
+        tagName === 'BUTTON' ||
+        e.target?.isContentEditable
+      ) return;
 
       // If current line has choices, handle number keys for choice selection
       if (line?.choices) {
@@ -260,7 +269,7 @@ export default function DialogueOverlay() {
         case 'Enter':
           e.preventDefault();
           if (!line?.choices) {
-            advance();
+            dialogueAdvanceRef.current?.();
           }
           break;
         default:
@@ -271,7 +280,7 @@ export default function DialogueOverlay() {
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [line, lineIndex, currentTree, isHubAndSpoke, filteredChoices]);
+  }, [line, lineIndex, currentTree, isHubAndSpoke, filteredChoices, inkDialogueState]);
 
   // ── Ink dialogue rendering (PATH-01 / PATH-02) ──────────────────
   // Render directly from ink state — bypasses legacy NPC data entirely.
@@ -606,14 +615,15 @@ export default function DialogueOverlay() {
     <div ref={focusTrapRef} className={styles.overlay} role="dialog" aria-label={`Dialogue with ${npc.name}`}>
       <motion.div
         className={styles.backdrop}
-        onClick={advance}
+        onClick={() => dialogueAdvanceRef.current?.()}
         role="button"
         tabIndex={0}
         aria-label="Continue dialogue"
         onKeyDown={(e) => {
           if (e.key === ' ' || e.key === 'Enter') {
             e.preventDefault();
-            advance();
+            e.stopPropagation();
+            dialogueAdvanceRef.current?.();
           }
         }}
         variants={backdropVariants}
@@ -638,6 +648,7 @@ export default function DialogueOverlay() {
           teachWordCard={line.teachWord ? <TeacherWordCard wordId={line.teachWord} /> : null}
           isHubAndSpoke={isHubAndSpoke}
           relationshipLevel={relationshipLevel}
+          advanceControlRef={dialogueAdvanceRef}
         />
 
         {/* Gift button — always available during dialogue */}

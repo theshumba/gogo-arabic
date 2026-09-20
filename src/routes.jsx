@@ -345,7 +345,7 @@ function SaveLoadRoute() {
     <PageTransition>
       <ErrorBoundary>
         <Suspense fallback={<LoadingScreen />}>
-          <SaveLoadMenu onBack={goBack} />
+          <SaveLoadMenu onClose={goBack} />
         </Suspense>
       </ErrorBoundary>
     </PageTransition>

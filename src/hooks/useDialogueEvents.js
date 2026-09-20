@@ -10,9 +10,23 @@ import {
 import { unlockEntry } from '../store/slices/codexSlice.js';
 import { addJournalEntry, JOURNAL_CATEGORIES } from '../store/slices/journalSlice.js';
 import questsData from '../data/quests.json';
+import npcsMetadata from '../data/npcs-meta.json';
+import { getDialogueForNpc, loadZoneDialogue } from '../data/npcDialogueLoader.js';
 import { EventBus } from '../utils/eventBus.js';
 import { EVENTS } from '../utils/eventBusTypes.js';
 import { store } from '../store/store.js';
+
+const NPC_METADATA_BY_ID = new Map(npcsMetadata.map((npc) => [npc.id, npc]));
+
+function getNpcDialogueZone(npcId, currentZone) {
+  const npc = NPC_METADATA_BY_ID.get(npcId);
+  return npc?.zone || npc?.schedule?.find((entry) => entry.zone)?.zone || currentZone;
+}
+
+function hasDialogueForNpc(npcId) {
+  const dialogueTrees = getDialogueForNpc(npcId);
+  return Array.isArray(dialogueTrees) && dialogueTrees.length > 0;
+}
 
 /**
  * useDialogueEvents — NPC interaction and dialogue lifecycle event handlers
@@ -27,9 +41,12 @@ export function useDialogueEvents(playSFX) {
   const dispatch = useDispatch();
 
   useEffect(() => {
-    const handleNpcInteract = ({ npcId, npcName }) => {
+    let isMounted = true;
+    let latestInteraction = 0;
+
+    const handleNpcInteract = async ({ npcId, npcName }) => {
+      const interactionId = ++latestInteraction;
       playSFX('click');
-      dispatch(openDialogue({ npcId, npcName }));
 
       // Journal: first-ever NPC meeting (check BEFORE visitNpc so the npcId is not yet in the list)
       const npcsVisitedBefore = store.getState().quests.npcsVisited || [];
@@ -79,6 +96,36 @@ export function useDialogueEvents(playSFX) {
           }
         }
       }
+
+      // Dialogue data is split by zone and may not exist in the synchronous NPC
+      // getter on the first interaction. Exact metadata lookup intentionally keeps
+      // interior NPC ids intact, because their dialogue is distinct from the
+      // outdoor NPC. Schedule zone is the fallback for legacy entries such as
+      // Guide Amira that do not have a top-level zone.
+      const currentZone = store.getState().player.currentZone;
+      const dialogueZone = getNpcDialogueZone(npcId, currentZone);
+      if (dialogueZone) {
+        await loadZoneDialogue(dialogueZone);
+      }
+
+      if (!isMounted || interactionId !== latestInteraction) return;
+
+      // A small legacy split contains NPCs whose metadata had no top-level zone.
+      // Only load it when the resolved zone did not provide this NPC's dialogue.
+      if (!hasDialogueForNpc(npcId)) {
+        await loadZoneDialogue('unknown');
+      }
+
+      if (!isMounted || interactionId !== latestInteraction) return;
+
+      // Never open the React overlay without a tree, because it immediately
+      // closes and leaves the player with a blank interaction.
+      if (!hasDialogueForNpc(npcId)) {
+        EventBus.emit(EVENTS.PLAYER_UNFREEZE);
+        return;
+      }
+
+      dispatch(openDialogue({ npcId, npcName }));
     };
 
     const handleEffectExecuted = (payload) => {
@@ -151,6 +198,8 @@ export function useDialogueEvents(playSFX) {
     EventBus.on('dialogue:cultural_note_shown', handleCulturalNoteShown);
 
     return () => {
+      isMounted = false;
+      latestInteraction++;
       // Cleanup: unregister all listeners
       EventBus.off(EVENTS.NPC_INTERACT, handleNpcInteract);
       EventBus.off(EVENTS.DIALOGUE_EFFECT_EXECUTED, handleEffectExecuted);

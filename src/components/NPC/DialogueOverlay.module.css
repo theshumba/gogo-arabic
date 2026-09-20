@@ -1056,3 +1056,334 @@
   margin-top: 4px;
   font-size: 12px;
 }
+
+/* Oasis parchment dialogue treatment */
+.overlay {
+  top: var(--hud-canvas-top, 0px);
+  left: var(--hud-canvas-left, 0px);
+  right: auto;
+  bottom: auto;
+  width: var(--hud-canvas-width, 100%);
+  height: var(--hud-canvas-height, 100%);
+}
+
+.backdrop {
+  background: rgba(36, 19, 16, 0.18);
+}
+
+.dialogueBox,
+.historyPanel {
+  width: calc(100% - 32px);
+  max-width: 1200px;
+  min-height: 206px;
+  margin: 0 auto 16px;
+  padding: 28px 28px 24px;
+  gap: 22px;
+  background:
+    linear-gradient(rgba(255, 240, 206, 0.22), rgba(215, 173, 114, 0.12)),
+    var(--surface-parchment);
+  border: 4px solid var(--border-gold);
+  outline: 3px solid var(--surface-wood-deep);
+  color: var(--ink-primary);
+  box-shadow:
+    inset 0 0 0 3px var(--surface-parchment-light),
+    inset 0 0 0 5px var(--border-gold-dark),
+    7px 7px 0 rgba(31, 15, 11, 0.5);
+  cursor: pointer;
+}
+
+.dialogueBox::before,
+.dialogueBox::after {
+  content: '';
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--border-gold-light);
+  border: 2px solid var(--border-gold-dark);
+  transform: rotate(45deg);
+}
+
+.dialogueBox::before {
+  top: 8px;
+  left: 8px;
+}
+
+.dialogueBox::after {
+  right: 8px;
+  bottom: 8px;
+}
+
+.portraitWrap {
+  justify-content: center;
+}
+
+.portrait {
+  width: 104px;
+  height: 104px;
+  background: var(--surface-wood);
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  box-shadow: inset 0 0 0 2px var(--surface-parchment-shade);
+}
+
+.portraitImg {
+  width: 104px;
+  height: 104px;
+}
+
+.portraitName,
+.portraitNameArabic {
+  width: 100%;
+  max-width: 112px;
+  color: var(--ink-primary);
+}
+
+.portraitName {
+  font-size: 8px;
+}
+
+.portraitNameArabic {
+  font-size: 15px;
+}
+
+.content {
+  justify-content: flex-start;
+  padding: 2px 0 34px;
+}
+
+.speakerName {
+  align-self: flex-start;
+  width: fit-content;
+  margin: -42px 0 16px;
+  padding: 10px 16px;
+  background: var(--surface-wood);
+  border: 3px solid var(--border-gold);
+  outline: 2px solid var(--surface-wood-deep);
+  color: var(--surface-parchment-light);
+  font-size: 10px;
+  line-height: 1.2;
+}
+
+.npcHeader {
+  align-items: flex-start;
+  margin: 0;
+}
+
+.npcHeader .speakerName {
+  margin-bottom: 12px;
+}
+
+.npcMood {
+  margin-top: -31px;
+  color: var(--ink-muted);
+  font-family: var(--font-pixel);
+  font-size: 7px;
+  text-transform: uppercase;
+}
+
+.arabicLine {
+  color: var(--ink-primary);
+  font-family: var(--font-arabic-body);
+  font-size: clamp(27px, 3vw, 38px);
+  font-weight: 600;
+  line-height: 1.9;
+  unicode-bidi: plaintext;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+
+.englishLine {
+  color: var(--ink-primary);
+  font-size: 11px;
+  line-height: 1.75;
+}
+
+.translitLine,
+.trustLabel,
+.choiceHint,
+.inkContinueHint {
+  color: var(--ink-muted);
+}
+
+.translitLine {
+  font-family: var(--font-ui);
+  font-size: 12px;
+}
+
+.continueHint {
+  right: 28px;
+  bottom: 22px;
+  padding: 9px 13px;
+  background: var(--surface-wood);
+  border: 2px solid var(--border-gold);
+  color: var(--surface-parchment-light);
+  font-size: 7px;
+  text-shadow: none;
+}
+
+.choiceBtn,
+.topicBtn {
+  background: var(--surface-parchment-light);
+  border: 3px solid var(--border-gold-dark);
+  color: var(--ink-primary);
+  box-shadow: var(--shadow-pixel-button);
+}
+
+.choiceBtn:hover,
+.topicBtn:hover {
+  background: var(--surface-parchment);
+  border-color: var(--border-gold);
+}
+
+.choiceNumber {
+  background: var(--surface-wood);
+  color: var(--border-gold-light);
+}
+
+.choiceArabic {
+  color: var(--ink-primary);
+  font-family: var(--font-arabic-body);
+  font-size: 21px;
+  line-height: 1.8;
+  unicode-bidi: plaintext;
+}
+
+.relationshipBar {
+  margin-top: -7px;
+}
+
+.trustEmpty {
+  color: var(--surface-parchment-shade);
+}
+
+.trustFilled,
+.topicCheck,
+.vocabHighlight,
+.historyDiscussed {
+  color: var(--border-gold-dark);
+}
+
+.culturalNote,
+.wordCard,
+.giftPanel {
+  background: rgba(255, 240, 206, 0.68);
+  border: 2px solid var(--border-gold-dark);
+  color: var(--ink-primary);
+}
+
+.culturalNote {
+  border-left: 4px solid var(--border-gold-dark);
+}
+
+.culturalNoteLabel,
+.giftPanelTitle,
+.inkNpcName {
+  color: var(--border-gold-dark);
+}
+
+.culturalNoteText,
+.wordCardEnglish,
+.wordCardTranslit,
+.inkLine,
+.giftItemBtn {
+  color: var(--ink-primary);
+}
+
+.wordCardArabic {
+  color: var(--ink-primary);
+  unicode-bidi: plaintext;
+}
+
+.inkChoiceBtn,
+.giftBtn,
+.giftItemBtn {
+  background: var(--surface-parchment-light);
+  border: 2px solid var(--border-gold-dark);
+  border-radius: 0;
+  color: var(--ink-primary);
+}
+
+.inkChoiceBtn:hover {
+  background: var(--surface-parchment-shade);
+}
+
+.endConversationBtn {
+  background: var(--surface-wood);
+  border-color: var(--border-gold);
+  color: var(--surface-parchment-light);
+}
+
+.vocabTooltip {
+  background: var(--surface-wood);
+  border-color: var(--border-gold);
+}
+
+@media (max-width: 768px) {
+  .dialogueBox,
+  .historyPanel {
+    width: calc(100% - 20px);
+    min-height: 190px;
+    margin-bottom: 10px;
+    padding: 24px 18px 18px;
+    gap: 14px;
+  }
+
+  .portrait,
+  .portraitImg {
+    width: 78px;
+    height: 78px;
+  }
+
+  .speakerName {
+    margin-top: -37px;
+  }
+
+  .arabicLine {
+    font-size: clamp(24px, 5vw, 31px);
+  }
+}
+
+@media (max-width: 480px) {
+  .dialogueBox,
+  .historyPanel {
+    width: calc(100% - 14px);
+    max-height: min(62vh, 430px);
+    overflow-y: auto;
+    padding: 16px 14px 18px;
+  }
+
+  .portraitWrap {
+    width: auto;
+    flex-direction: row;
+    align-self: flex-start;
+  }
+
+  .portrait,
+  .portraitImg {
+    width: 54px;
+    height: 54px;
+  }
+
+  .content {
+    padding-bottom: 44px;
+  }
+
+  .speakerName {
+    margin: 0 0 10px;
+    padding: 7px 10px;
+  }
+
+  .npcMood {
+    margin-top: 10px;
+  }
+
+  .continueHint {
+    right: 14px;
+    bottom: 13px;
+    max-width: calc(100% - 28px);
+  }
+
+  .arabicLine {
+    font-size: 23px;
+  }
+}

@@ -3,7 +3,7 @@
 .overlay {
   position: absolute;
   inset: 0;
-  background: var(--color-overlay);
+  background: rgba(36, 19, 16, 0.68);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -12,19 +12,22 @@
 }
 
 .card {
-  background: var(--color-beige);
-  border: 4px solid var(--color-dark);
+  background:
+    linear-gradient(rgba(255, 240, 206, 0.26), rgba(215, 173, 114, 0.12)),
+    var(--surface-parchment);
+  border: 4px solid var(--border-gold);
+  outline: 3px solid var(--surface-wood-deep);
   padding: 24px 28px;
-  color: var(--color-dark);
+  color: var(--ink-primary);
   text-align: center;
   width: 100%;
   max-width: 620px;
   max-height: 90vh;
   overflow-y: auto;
   box-shadow:
-    inset -4px -4px 0px 0px rgba(0,0,0,0.08),
-    inset 4px 4px 0px 0px rgba(255,255,255,0.4),
-    8px 8px 0px 0px rgba(0,0,0,0.3);
+    inset 0 0 0 3px var(--surface-parchment-light),
+    inset 0 0 0 5px var(--border-gold-dark),
+    8px 8px 0 rgba(31, 15, 11, 0.52);
 }
 
 .header {
@@ -33,10 +36,10 @@
   align-items: center;
   margin-bottom: 20px;
   padding-bottom: 12px;
-  border-bottom: 2px solid var(--color-brown);
+  border-bottom: 3px double var(--border-gold-dark);
   font-family: var(--font-pixel);
   font-size: 11px;
-  color: var(--color-brown);
+  color: var(--ink-primary);
   text-transform: uppercase;
   letter-spacing: 1px;
 }
@@ -45,9 +48,9 @@
   font-family: var(--font-pixel);
   font-size: 9px;
   padding: 6px 12px;
-  background: var(--color-gray);
-  color: var(--color-white);
-  border: 2px solid var(--color-dark);
+  background: var(--surface-wood);
+  color: var(--surface-parchment-light);
+  border: 2px solid var(--border-gold);
   cursor: pointer;
   text-transform: uppercase;
 }
@@ -55,7 +58,7 @@
 .score {
   font-family: var(--font-pixel);
   font-size: 12px;
-  color: var(--color-gold);
+  color: var(--border-gold-dark);
 }
 
 .feedbackRow {
@@ -70,14 +73,14 @@
   padding: 12px 24px;
   text-transform: uppercase;
   letter-spacing: 1px;
-  background: var(--color-gray);
-  border: 4px solid var(--color-dark);
-  color: var(--color-white);
+  background: var(--surface-wood);
+  border: 3px solid var(--border-gold);
+  color: var(--surface-parchment-light);
   cursor: pointer;
   box-shadow:
     inset -2px -2px 0px 0px rgba(0,0,0,0.2),
     inset 2px 2px 0px 0px rgba(255,255,255,0.2),
-    0 4px 0 0 var(--color-light-gray);
+    0 4px 0 0 var(--surface-wood-deep);
   transition: all 0.1s;
 }
 
@@ -86,7 +89,7 @@
   box-shadow:
     inset -2px -2px 0px 0px rgba(0,0,0,0.2),
     inset 2px 2px 0px 0px rgba(255,255,255,0.2),
-    0 2px 0 0 var(--color-light-gray);
+    0 2px 0 0 var(--surface-wood-deep);
 }
 
 .nextBtn:active {
@@ -97,7 +100,7 @@
 }
 
 .nextBtnCorrect {
-  background: var(--color-green);
+  background: var(--feedback-correct);
   color: var(--color-white);
   box-shadow:
     inset -4px -4px 0px 0px rgba(0,0,0,0.2),
@@ -121,7 +124,7 @@
 }
 
 .nextBtnWrong {
-  background: var(--color-red);
+  background: var(--feedback-wrong);
   color: var(--color-white);
   box-shadow:
     inset -4px -4px 0px 0px rgba(0,0,0,0.2),
@@ -152,7 +155,7 @@
 .summaryTitle {
   font-family: var(--font-pixel);
   font-size: 14px;
-  color: var(--color-brown);
+  color: var(--ink-primary);
   text-transform: uppercase;
   letter-spacing: 2px;
   margin-bottom: 8px;
@@ -161,15 +164,15 @@
 .summaryScore {
   font-family: var(--font-pixel);
   font-size: 36px;
-  color: var(--color-gold);
+  color: var(--border-gold-dark);
   margin: 16px 0;
-  text-shadow: 2px 2px 0px var(--color-brown);
+  text-shadow: 2px 2px 0 var(--surface-parchment-light);
 }
 
 .summaryMsg {
   font-family: var(--font-pixel);
   font-size: 11px;
-  color: var(--color-brown);
+  color: var(--ink-muted);
   margin-bottom: 8px;
 }
 
@@ -178,9 +181,9 @@
   margin-top: 20px;
   font-size: 11px;
   padding: 14px 32px;
-  background: var(--color-xp-gold);
-  border: 4px solid var(--color-gold);
-  color: var(--color-brown);
+  background: var(--surface-wood);
+  border: 3px solid var(--border-gold);
+  color: var(--surface-parchment-light);
   cursor: pointer;
   box-shadow:
     inset -2px -2px 0px 0px rgba(0,0,0,0.2),
@@ -242,7 +245,7 @@
 }
 
 .communityStat {
-  color: #888;
+  color: var(--ink-muted);
   font-size: 0.75rem;
   text-align: center;
   margin: 4px 0 12px;
@@ -259,7 +262,7 @@
 .emptyStateTitle {
   font-family: var(--font-pixel);
   font-size: 14px;
-  color: var(--color-brown);
+  color: var(--ink-primary);
   text-transform: uppercase;
   letter-spacing: 2px;
   margin-bottom: 12px;
@@ -268,7 +271,7 @@
 .emptyStateMsg {
   font-family: var(--font-pixel);
   font-size: 11px;
-  color: var(--color-brown);
+  color: var(--ink-muted);
   margin-bottom: 8px;
   line-height: 1.6;
 }

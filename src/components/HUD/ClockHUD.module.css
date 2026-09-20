@@ -1,38 +1,54 @@
 .container {
-  position: absolute;
-  top: 16px;
-  right: 220px; /* Positioned left of MiniMap */
-  background: rgba(22, 17, 10, 0.85);
-  padding: 8px 16px;
-  border-radius: 8px;
-  border: 2px solid #e7c27d;
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 22px auto;
+  grid-template-areas:
+    'icon time'
+    'icon phase';
+  column-gap: 8px;
   align-items: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  min-width: 104px;
+  padding-right: 10px;
+  border-right: 1px solid var(--border-gold-dark);
   pointer-events: none;
-  min-width: 80px;
-  z-index: 100;
 }
 
 .time {
-  font-family: 'Outfit', sans-serif;
-  font-size: 24px;
-  font-weight: 700;
-  color: #fff;
-  line-height: 1;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  grid-area: time;
+  font-family: var(--font-pixel);
+  font-size: 11px;
+  color: var(--surface-parchment-light);
+  line-height: 1.25;
 }
 
 .phase {
-  font-family: 'Noto Naskh Arabic', serif;
-  font-size: 14px;
-  color: #dab068;
-  margin-top: 4px;
+  grid-area: phase;
+  font-family: var(--font-arabic-display);
+  font-size: 13px;
+  color: var(--border-gold-light);
+  line-height: 1.35;
+  direction: rtl;
+  text-align: left;
 }
 
 .icon {
-  font-size: 16px;
-  margin-bottom: 2px;
-  color: #ffd700;
+  grid-area: icon;
+  font-size: 20px;
+  color: var(--border-gold-light);
+}
+
+@media (max-width: 560px) {
+  .container {
+    grid-template-columns: 19px auto;
+    min-width: 88px;
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .time {
+    font-size: 9px;
+  }
+
+  .phase {
+    font-size: 11px;
+  }
 }
