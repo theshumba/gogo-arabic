@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · every screen, the new look</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('../../public/assets/fonts/PixeloidSans.ttf') format('truetype'); }
+
+:root {
+  /* primitives */
+  --p-sand: #e4a066; --p-sand-light: #ecb47f; --p-sand-dark: #d38f58;
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-wood-soft: #6a3d2e;
+  --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-light: #f0ce78; --p-gold-dark: #8b5b24;
+  --p-green: #477947; --p-green-soft: #dce6c7; --p-red: #a64232; --p-red-soft: #efd0b8;
+  --p-night: #0d0a14; --p-sea: #1b8fb0; --p-sea-deep: #136f8c; --p-teal: #1aa6b5;
+  --p-grass: #3e8948; --p-epic: #7b4bb3; --p-rare: #2f7fc1;
+
+  /* semantic */
+  --surface-panel: var(--p-parch);
+  --surface-panel-light: var(--p-parch-light);
+  --surface-panel-shade: var(--p-parch-shade);
+  --surface-frame: var(--p-wood);
+  --surface-frame-deep: var(--p-wood-deep);
+  --surface-frame-soft: var(--p-wood-soft);
+  --surface-dim: rgba(20, 10, 8, .62);
+  --surface-night: var(--p-night);
+  --ink: var(--p-ink);
+  --ink-muted: var(--p-ink-muted);
+  --ink-on-dark: #fbeed2;
+  --ink-on-dark-muted: #cdb38c;
+  --accent: var(--p-gold);
+  --accent-light: var(--p-gold-light);
+  --accent-dark: var(--p-gold-dark);
+  --good: var(--p-green); --good-soft: var(--p-green-soft);
+  --bad: var(--p-red); --bad-soft: var(--p-red-soft);
+  --rarity-rare: var(--p-rare); --rarity-epic: var(--p-epic);
+  --ground-sand: var(--p-sand); --ground-path: var(--p-sand-light); --ground-sand-dark: var(--p-sand-dark);
+  --water: var(--p-teal); --sea: var(--p-sea); --sea-deep: var(--p-sea-deep);
+
+  --shadow-panel: 0 0 0 3px var(--surface-frame-deep), 6px 6px 0 rgba(31, 15, 11, .45);
+  --shadow-btn: inset 0 -4px 0 rgba(36, 19, 16, .28), inset 0 2px 0 rgba(255, 240, 206, .25), 0 4px 0 var(--surface-frame-deep);
+
+  --font-title: 'Press Start 2P', monospace;
+  --font-ui: 'Pixeloid', 'Press Start 2P', monospace;
+  --font-ar: 'Noto Naskh Arabic', 'Amiri', serif;
+  --font-ar-title: 'Amiri', 'Noto Naskh Arabic', serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #16121c; color: var(--ink-on-dark); font-family: var(--font-ui); overflow: hidden; }
+img { image-rendering: pixelated; }
+
+/* ---------- viewer shell ---------- */
+.shell { display: grid; grid-template-columns: 290px 1fr; height: 100vh; }
+.nav { background: #1d1823; border-right: 2px solid #2d2535; overflow-y: auto; padding: 18px 14px 40px; }
+.nav h1 { font-family: var(--font-title); font-size: 12px; line-height: 1.6; color: var(--accent-light); margin-bottom: 4px; }
+.nav .sub { font-size: 11px; color: #a896b8; margin-bottom: 16px; line-height: 1.5; }
+.nav .grp { font-size: 10px; letter-spacing: 1px; color: #7d6d8c; text-transform: uppercase; margin: 16px 0 6px; }
+.nav button { display: block; width: 100%; text-align: left; background: none; border: 0; color: #d9cde3; font: 12px var(--font-ui); padding: 7px 10px; border-radius: 4px; cursor: pointer; }
+.nav button:hover { background: #2a2331; }
+.nav button.on { background: var(--accent); color: var(--ink); }
+.nav button .n { display: inline-block; width: 24px; color: #8b7a99; }
+.nav button.on .n { color: var(--ink); }
+.main { display: grid; grid-template-rows: 1fr auto; min-width: 0; }
+.stagewrap { position: relative; overflow: hidden; display: grid; place-items: center; }
+.stage { position: absolute; width: 1280px; height: 720px; transform-origin: top left; overflow: hidden; background: #000; box-shadow: 0 0 0 2px #3a3043, 0 20px 60px rgba(0,0,0,.6); }
+.caption { background: #1d1823; border-top: 2px solid #2d2535; padding: 14px 22px; display: flex; gap: 20px; align-items: center; }
+.caption .t { font-family: var(--font-title); font-size: 11px; color: var(--accent-light); white-space: nowrap; }
+.caption .d { font-size: 13px; color: #d9cde3; line-height: 1.55; flex: 1; }
+.caption .d b { color: var(--accent-light); font-weight: normal; }
+.caption .keys { font-size: 11px; color: #7d6d8c; white-space: nowrap; }
+
+.screen { position: absolute; inset: 0; display: none; }
+.screen.on { display: block; }
+
+/* ---------- shared game UI ---------- */
+.ar { font-family: var(--font-ar); direction: rtl; unicode-bidi: isolate; }
+.panel { background: var(--surface-panel); color: var(--ink); box-shadow: var(--shadow-panel); border: 3px solid var(--accent); border-radius: 2px; }
+.panel-dark { background: var(--surface-frame); color: var(--ink-on-dark); box-shadow: var(--shadow-panel); border: 3px solid var(--accent-dark); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; font: 14px var(--font-ui); color: var(--ink-on-dark); background: var(--surface-frame-soft); border: 3px solid var(--surface-frame-deep); box-shadow: var(--shadow-btn); padding: 12px 20px; }
+.btn.primary { background: var(--accent); color: var(--ink); }
+.btn .k { font-size: 10px; padding: 2px 5px; border: 2px solid currentColor; opacity: .75; }
+.kchip { display: inline-block; font: 11px var(--font-ui); background: var(--surface-frame-deep); color: var(--accent-light); border: 2px solid var(--accent-dark); padding: 2px 6px; }
+.title { font-family: var(--font-title); }
+.dim { position: absolute; inset: 0; background: var(--surface-dim); }
+.center { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); }
+.row { display: flex; gap: 14px; }
+.pill { display: inline-block; padding: 3px 9px; font-size: 11px; border: 2px solid var(--surface-frame-deep); background: var(--surface-panel-light); color: var(--ink); }
+
+/* ---------- world scene ---------- */
+.world { position: absolute; inset: 0; overflow: hidden; z-index: 0; }
+.planks { background-color: #9a6440; background-image: repeating-linear-gradient(90deg, transparent 0 62px, rgba(60,30,15,.55) 62px 64px), repeating-linear-gradient(0deg, transparent 0 22px, rgba(60,30,15,.35) 22px 24px), linear-gradient(90deg, rgba(255,220,170,.06) 50%, transparent 50%); background-size: 64px 24px, 64px 24px, 128px 48px; }
+.g-sand { background-color: var(--ground-sand);
+  background-image: radial-gradient(circle at 20% 30%, rgba(255,230,190,.10) 0 2px, transparent 3px), radial-gradient(circle at 70% 80%, rgba(150,80,40,.10) 0 2px, transparent 3px);
+  background-size: 46px 46px, 64px 64px; }
+.g-grass { background: url('assets/tile-grass.png') 0 0 / 32px 32px; }
+.g-pave { background: url('assets/tile-pave.png') 0 0 / 64px 64px; }
+.g-night { background: #1b1a2e; }
+.patch { position: absolute; }
+.patch.path { background: var(--ground-path); border-radius: 10px; box-shadow: inset 0 0 0 4px rgba(211,143,88,.35); }
+.patch.soil { background: #8a5a3b; border-radius: 6px; box-shadow: inset 0 0 0 4px #6d4329; background-image: repeating-linear-gradient(0deg, transparent 0 28px, rgba(0,0,0,.12) 28px 32px); }
+.patch.pave { background: url('assets/tile-pave.png') 0 0 / 64px 64px; box-shadow: 0 0 0 4px rgba(120,80,50,.25); }
+.patch.grasstile { background: url('assets/tile-grass.png') 0 0 / 32px 32px; border-radius: 14px; }
+.patch.deck { background: url('assets/tile-deck.png') 0 0 / 32px 32px; box-shadow: 0 6px 0 rgba(0,0,0,.25); }
+.patch.sea { background: linear-gradient(180deg, var(--sea-deep), var(--sea)); overflow: hidden; }
+.patch.sea::after, .pond::after { content: ''; position: absolute; inset: 0; background-image: radial-gradient(ellipse 10px 2px at 30% 40%, rgba(255,255,255,.45), transparent), radial-gradient(ellipse 8px 2px at 70% 70%, rgba(255,255,255,.35), transparent); background-size: 90px 60px, 130px 80px; animation: ripple 3.5s linear infinite; }
+@keyframes ripple { to { background-position: 90px 0, -130px 0; } }
+.patch.foam { background: repeating-linear-gradient(90deg, rgba(255,255,255,.75) 0 14px, rgba(255,255,255,.35) 14px 22px); height: 8px; animation: ripple 5s linear infinite; }
+.pond { position: absolute; border-style: solid; border-width: 32px; border-image: url('assets/pond9.png') 16 fill / 32px round; image-rendering: pixelated; }
+.pond::before { content: ''; position: absolute; inset: -4px; background: radial-gradient(ellipse at 50% 55%, rgba(8,70,95,.38), transparent 70%); }
+.grass9 { position: absolute; border-style: solid; border-width: 32px; border-image: url('assets/grass9.png') 16 fill / 32px round; image-rendering: pixelated; }
+.spr { position: absolute; image-rendering: pixelated; }
+.fire { position: absolute; width: 48px; height: 48px; background: url('assets/campfire-strip.png') 0 0 / 288px 48px; image-rendering: pixelated; animation: fire .7s steps(6) infinite; }
+@keyframes fire { to { background-position: -288px 0; } }
+.shadow { filter: drop-shadow(0 3px 0 rgba(70,35,20,.25)); }
+.night { position: absolute; inset: 0; background: linear-gradient(rgba(90,50,120,.28), rgba(255,140,60,.12)); mix-blend-mode: multiply; pointer-events: none; }
+
+/* ---------- labels (the new label system) ---------- */
+.tag { position: absolute; transform: translate(-50%, -100%); text-align: center; pointer-events: none; z-index: 900; }
+.tag .plate { background: rgba(36,19,16,.88); border: 2px solid var(--accent-dark); padding: 3px 10px 4px; box-shadow: 0 3px 0 rgba(0,0,0,.3); }
+.tag .ar { display: block; font-size: 21px; line-height: 1.35; color: var(--ink-on-dark); font-weight: 600; }
+.tag .en { display: block; font-size: 10px; color: var(--ink-on-dark-muted); margin-top: -1px; letter-spacing: .5px; }
+.tag .tail { width: 0; height: 0; margin: 0 auto; border: 6px solid transparent; border-top-color: var(--accent-dark); }
+.tag.obj .plate { background: var(--surface-panel-light); border-color: var(--accent-dark); }
+.tag.obj .ar { color: var(--ink); font-size: 23px; }
+.tag.obj .en { color: var(--ink-muted); }
+.tag .act { display: inline-block; margin-top: 4px; }
+.mark { position: absolute; transform: translate(-50%, -100%); z-index: 899; width: 22px; height: 26px; background: var(--accent); color: var(--ink); font: 16px var(--font-title); display: grid; place-items: center; border: 2px solid var(--surface-frame-deep); animation: bob 1.2s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translate(-50%, calc(-100% - 5px)); } }
+
+/* ---------- HUD ---------- */
+.hud-tl { position: absolute; left: 18px; top: 16px; z-index: 950; display: flex; align-items: center; gap: 14px; padding: 8px 14px 8px 8px; }
+.lvl { width: 52px; height: 52px; background: var(--accent); border: 3px solid var(--surface-frame-deep); display: grid; place-items: center; text-align: center; color: var(--ink); }
+.lvl b { font: 18px var(--font-title); display: block; }
+.lvl small { font-size: 8px; display: block; margin-top: 2px; }
+.hud-stats { display: grid; gap: 6px; }
+.xpbar { width: 170px; height: 10px; background: var(--surface-frame-deep); border: 2px solid var(--accent-dark); position: relative; }
+.xpbar i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(var(--accent-light), var(--accent)); }
+.hud-nums { display: flex; gap: 14px; font-size: 12px; color: var(--ink-on-dark); }
+.hud-nums span b { color: var(--accent-light); font-weight: normal; }
+.hud-tr { position: absolute; right: 18px; top: 16px; z-index: 950; display: flex; gap: 8px; }
+.hbtn { width: 70px; padding: 8px 0 6px; text-align: center; font-size: 10px; background: var(--surface-frame); border: 3px solid var(--accent-dark); color: var(--ink-on-dark); box-shadow: 0 3px 0 var(--surface-frame-deep); }
+.hbtn .ic { display: block; height: 26px; margin: 0 auto 3px; }
+.hbtn .ic img { height: 26px; }
+.hbtn .k { display: block; color: var(--ink-on-dark-muted); font-size: 9px; margin-top: 2px; }
+.goal { position: absolute; left: 18px; bottom: 18px; z-index: 950; display: flex; align-items: center; gap: 12px; padding: 10px 16px 10px 12px; max-width: 520px; }
+.goal .arrow { width: 30px; height: 30px; background: var(--accent); color: var(--ink); display: grid; place-items: center; font: 14px var(--font-title); border: 2px solid var(--surface-frame-deep); }
+.goal .txt { font-size: 13px; }
+.goal .txt small { display: block; font-size: 10px; color: var(--ink-on-dark-muted); margin-bottom: 3px; letter-spacing: 1px; }
+.banner { position: absolute; left: 50%; top: 14px; transform: translateX(-50%); z-index: 940; text-align: center; padding: 6px 34px 10px; min-width: 380px; }
+.banner .ar { font-family: var(--font-ar-title); font-size: 34px; line-height: 1.75; color: var(--ink); font-weight: 700; }
+.banner .en { font: 11px var(--font-title); color: var(--ink-muted); margin-top: 4px; }
+.banner .meta { font-size: 11px; color: var(--ink-muted); margin-top: 8px; }
+
+/* ---------- dialogue ---------- */
+.dlg { position: absolute; left: 60px; right: 60px; bottom: 26px; height: 236px; z-index: 960; display: grid; grid-template-columns: 150px 1fr; gap: 22px; padding: 20px 26px; }
+.portrait { background: var(--surface-panel-shade); border: 3px solid var(--surface-frame-deep); display: grid; place-items: end center; overflow: hidden; height: 140px; }
+.portrait img { height: 140px; margin-bottom: -18px; }
+.who { text-align: center; margin-top: 6px; font-size: 11px; color: var(--ink-muted); }
+.who .ar { font-size: 17px; display: block; color: var(--ink); font-weight: 600; }
+.line-ar { font-size: 38px; line-height: 1.5; color: var(--ink); text-align: right; font-weight: 600; }
+.line-ar .w { border-bottom: 3px dotted var(--accent-dark); }
+.line-tr { font-size: 12px; color: var(--ink-muted); text-align: right; margin-top: 10px; font-style: italic; }
+.line-en { font-size: 15px; margin-top: 12px; }
+.dlg .next { position: absolute; right: 22px; bottom: 16px; }
+
+/* ---------- cards / lists ---------- */
+.choice { background: var(--surface-panel-light); border: 3px solid var(--surface-frame-deep); padding: 18px; color: var(--ink); box-shadow: 0 4px 0 var(--surface-frame-deep); position: relative; }
+.choice.sel { background: #ffe7a6; outline: 4px solid var(--accent); outline-offset: 2px; }
+.choice h3 { font: 13px var(--font-title); line-height: 1.5; margin-bottom: 8px; }
+.choice p { font-size: 13px; line-height: 1.55; color: var(--ink-muted); }
+.choice .ar { font-size: 26px; line-height: 1.4; color: var(--ink); font-weight: 700; }
+.badge { position: absolute; top: -12px; right: 14px; background: var(--good); color: #fff; font-size: 10px; padding: 3px 8px; border: 2px solid var(--surface-frame-deep); }
+.bar { height: 14px; background: var(--surface-frame-deep); border: 2px solid var(--surface-frame-deep); position: relative; }
+.bar i { position: absolute; inset: 0 auto 0 0; background: var(--accent); }
+.bar.good i { background: #6aa84f; }
+.opt { background: var(--surface-panel-light); border: 3px solid var(--surface-frame-deep); box-shadow: 0 4px 0 var(--surface-frame-deep); color: var(--ink); padding: 14px 18px; font-size: 15px; display: flex; align-items: center; gap: 14px; }
+.opt .n { width: 26px; height: 26px; display: grid; place-items: center; background: var(--surface-frame); color: var(--ink-on-dark); font-size: 11px; }
+.opt.right { background: var(--good-soft); border-color: var(--good); }
+.stepper { display: flex; gap: 6px; }
+.stepper i { width: 38px; height: 8px; background: var(--surface-panel-shade); border: 2px solid var(--surface-frame-deep); }
+.stepper i.done { background: var(--accent); }
+
+/* ---------- specific screens ---------- */
+.koi { position: absolute; inset: 0; background: #0f3460 url('../../public/assets/backgrounds/pixel-fishes.gif') center / cover; }
+.crawl-sky { position: absolute; inset: 0; background: radial-gradient(ellipse at 50% 120%, #3b2440 0%, #140d1d 55%, #07050b 100%); }
+.stars { position: absolute; inset: 0; background-image: radial-gradient(1.5px 1.5px at 10% 20%, #fff, transparent), radial-gradient(1px 1px at 30% 60%, #ddd, transparent), radial-gradient(1.5px 1.5px at 55% 15%, #fff, transparent), radial-gradient(1px 1px at 80% 40%, #ccc, transparent), radial-gradient(1px 1px at 92% 75%, #fff, transparent), radial-gradient(1px 1px at 68% 88%, #bbb, transparent); background-size: 300px 300px; opacity: .9; }
+.dunes { position: absolute; left: 0; right: 0; bottom: 0; height: 150px; background: radial-gradient(ellipse 60% 100% at 25% 100%, #2a1a22 60%, transparent 61%), radial-gradient(ellipse 70% 100% at 80% 100%, #1f141b 60%, transparent 61%); }
+.crawl-view { position: absolute; left: 50%; top: 0; width: 820px; height: 720px; transform: translateX(-50%); perspective: 380px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent 0%, #000 30%, #000 100%); mask-image: linear-gradient(transparent 0%, #000 30%, #000 100%); }
+.crawl { position: absolute; left: 0; right: 0; top: 100%; transform-origin: 50% 100%; transform: rotateX(28deg); animation: crawl 38s linear infinite; text-align: center; color: #f3c95c; }
+.crawl .ar { font-family: var(--font-ar-title); font-size: 64px; display: block; margin-bottom: 10px; }
+.crawl h2 { font: 20px var(--font-title); margin-bottom: 40px; letter-spacing: 3px; }
+.crawl p { font-size: 26px; line-height: 1.7; margin-bottom: 34px; font-family: var(--font-ui); text-align: justify; }
+@keyframes crawl { from { top: 100%; } to { top: -170%; } }
+.skip { position: absolute; right: 26px; bottom: 22px; font-size: 11px; color: #bba; }
+
+.map { position: absolute; inset: 0; background: #c79a5e; }
+.mapsheet { position: absolute; inset: 40px 60px 40px 60px; background: radial-gradient(ellipse at 50% 50%, #f5dfae 0%, #e7c68a 70%, #cfa568 100%); border: 4px solid var(--surface-frame); box-shadow: inset 0 0 60px rgba(120,70,20,.35), var(--shadow-panel); }
+.loc { position: absolute; transform: translate(-50%, -50%); text-align: center; }
+.loc .pin { width: 58px; height: 58px; border-radius: 50%; background: var(--surface-panel-light); border: 4px solid var(--surface-frame); display: grid; place-items: center; margin: 0 auto; box-shadow: 0 4px 0 rgba(60,30,10,.35); overflow: hidden; }
+.loc .pin img { width: 44px; }
+.loc.lock .pin { filter: grayscale(1) brightness(.8); }
+.loc.here .pin { border-color: var(--accent); outline: 4px solid var(--accent-light); }
+.loc .ar { font-size: 20px; font-weight: 700; color: var(--ink); display: block; margin-top: 4px; line-height: 1.3; }
+.loc .en { font-size: 10px; color: var(--ink-muted); }
+.loc .page { position: absolute; top: -8px; right: -12px; font-size: 9px; background: var(--accent); color: var(--ink); padding: 2px 5px; border: 2px solid var(--surface-frame-deep); }
+
+.vs { position: absolute; inset: 0; background: linear-gradient(115deg, #7a2d1d 0 49.6%, var(--accent) 49.6% 50.4%, #1d3f6b 50.4% 100%); overflow: hidden; }
+.vs::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(115deg, rgba(255,255,255,.06) 0 20px, transparent 20px 60px); animation: slide 1.2s linear infinite; }
+@keyframes slide { to { background-position: 120px 0; } }
+.battle { position: absolute; inset: 0; background: linear-gradient(180deg, #f7dca8 0%, #eec48a 55%, #d99c62 55%, #e4a066 100%); }
+.plat { position: absolute; width: 300px; height: 70px; border-radius: 50%; background: radial-gradient(ellipse at 50% 40%, #f0c58a, #c98b52); box-shadow: inset 0 -6px 0 rgba(0,0,0,.12); }
+.hpbox { position: absolute; padding: 12px 18px; width: 380px; }
+.hpbox .nm { display: flex; justify-content: space-between; align-items: baseline; }
+.hpbox .nm .ar { font-size: 24px; font-weight: 700; }
+.hpbox .nm small { font-size: 11px; color: var(--ink-muted); }
+.hp { height: 12px; background: var(--surface-frame-deep); margin-top: 8px; position: relative; border: 2px solid var(--surface-frame-deep); }
+.hp i { position: absolute; inset: 0 auto 0 0; background: #6aa84f; }
+.hp.low i { background: #d9822b; }
+
+.page-art { width: 360px; height: 460px; background: radial-gradient(ellipse at 50% 40%, #fbe9c0, #e7c386 80%, #c99c5c); border: 4px solid var(--surface-frame); box-shadow: var(--shadow-panel); position: relative; padding: 30px; text-align: center; color: var(--ink); }
+.page-art .ar-big { font-family: var(--font-ar-title); font-size: 56px; line-height: 1.6; color: #5b2a14; }
+.page-art .orn { height: 14px; margin: 14px 0; background: repeating-linear-gradient(90deg, var(--accent-dark) 0 10px, transparent 10px 16px); opacity: .7; }
+.seal { position: absolute; right: -46px; bottom: -40px; width: 92px; height: 92px; border-radius: 50%; background: radial-gradient(circle at 40% 35%, #c9473a, #7e1f16); border: 4px solid #5a140e; display: grid; place-items: center; color: #ffd9a8; font: 11px var(--font-title); transform: rotate(-12deg); }
+.glow { position: absolute; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle, rgba(255,215,120,.55), transparent 65%); animation: pulse 2s ease-in-out infinite; }
+@keyframes pulse { 50% { transform: translate(-50%,-50%) scale(1.08); opacity: .8; } }
+
+.rays { position: absolute; inset: -300px; background: repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,220,130,.22) 0 8deg, transparent 8deg 20deg); animation: spin 18s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.loot { width: 170px; padding: 16px 12px; text-align: center; color: var(--ink); position: relative; }
+.loot .ic { height: 80px; display: grid; place-items: center; }
+.loot .ic img { height: 64px; }
+.loot .ar { font-size: 26px; font-weight: 700; display: block; line-height: 1.3; }
+.loot .en { font-size: 11px; color: var(--ink-muted); }
+.rar { display: inline-block; margin-top: 8px; font-size: 10px; padding: 2px 8px; color: #fff; border: 2px solid var(--surface-frame-deep); }
+.slot { width: 104px; height: 118px; background: var(--surface-panel-light); border: 3px solid var(--surface-frame-deep); display: grid; place-items: center; text-align: center; color: var(--ink); padding: 6px; }
+.slot img { height: 44px; }
+.slot .ar { font-size: 20px; font-weight: 700; display: block; line-height: 1.2; }
+.slot .en { font-size: 10px; color: var(--ink-muted); }
+.slot.sel { outline: 4px solid var(--accent); background: #ffe7a6; }
+.tbl { width: 100%; border-collapse: collapse; color: var(--ink); }
+.tbl td, .tbl th { padding: 10px 12px; border-bottom: 2px solid var(--surface-panel-shade); text-align: left; font-size: 13px; }
+.tbl th { font-size: 10px; letter-spacing: 1px; color: var(--ink-muted); font-weight: normal; }
+.tbl .ar { font-size: 26px; font-weight: 700; }
+.toggle { width: 54px; height: 28px; background: var(--surface-frame-deep); border: 3px solid var(--surface-frame-deep); position: relative; }
+.toggle::after { content: ''; position: absolute; top: 2px; left: 2px; width: 18px; height: 18px; background: var(--surface-panel-shade); }
+.toggle.on { background: var(--good); }
+.toggle.on::after { left: auto; right: 2px; background: #fff; }
+.note-art { position: absolute; right: 16px; bottom: 16px; z-index: 990; font-size: 10px; color: var(--ink-on-dark); background: rgba(0,0,0,.55); padding: 5px 8px; max-width: 360px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="nav" id="nav">
+    <h1>Gogo Arabic<br>the new look</h1>
+    <div class="sub">Every screen, start to finish. Use the arrow keys or click. Nothing here is built yet: this is for you to approve or change.</div>
+  </nav>
+  <div class="main">
+    <div class="stagewrap" id="wrap"><div class="stage" id="stage">
+
+<!-- ===================== FIRST LAUNCH ===================== -->
+
+<section class="screen" data-group="First launch" data-title="Koi menu with word of the day" data-note="<b>Back as the first thing you see.</b> Continue sits on top for returning players, so you never skip past this screen. The word of the day becomes a real word with a real, checked source, instead of a random list of numbers. Alphabet and Grammar move inside the game.">
+  <div class="koi"></div>
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%, rgba(8,14,30,.55), rgba(8,14,30,.1) 70%)"></div>
+  <div class="center" style="text-align:center;width:460px">
+    <div class="title" style="font-size:34px;color:#fff3d0;text-shadow:4px 4px 0 #1a1a2e">Gogo Arabic</div>
+    <div class="ar" style="font-family:var(--font-ar-title);font-size:44px;color:var(--accent-light);margin:6px 0 18px;text-shadow:3px 3px 0 #1a1a2e">يَلَّا عَرَبِي</div>
+    <div class="panel-dark" style="padding:16px 20px;text-align:center;margin-bottom:22px;background:rgba(36,19,16,.92)">
+      <div style="font-size:10px;letter-spacing:2px;color:var(--accent-light)">WORD OF THE DAY</div>
+      <div class="ar" style="font-size:56px;font-weight:700;line-height:1.3">صَبْر</div>
+      <div style="font-size:14px">patience &nbsp;·&nbsp; <span style="color:var(--ink-on-dark-muted)">sabr</span></div>
+      <div class="ar" style="font-size:22px;margin-top:10px;color:var(--ink-on-dark)">إِنَّ اللَّهَ مَعَ الصَّابِرِينَ</div>
+      <div style="font-size:11px;color:var(--ink-on-dark-muted);margin-top:4px">"Indeed, Allah is with the patient." · Al-Baqarah 2:153</div>
+    </div>
+    <div style="display:grid;gap:12px">
+      <div class="btn primary" style="font-size:15px;flex-direction:column;gap:4px">CONTINUE<small style="font-size:10px;opacity:.8">Level 2 · Oasis Village · 12 words</small></div>
+      <div class="btn">NEW GAME</div>
+      <div class="btn">DAILY REVIEW &nbsp;<span class="kchip">3 due</span></div>
+      <div class="btn">SETTINGS</div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="First launch" data-title="Opening story crawl" data-note="<b>The Star Wars style opening, done properly.</b> Full screen, night desert, gold text rolling away into the distance. The village is not visible behind it, so nothing collides. Any key skips it, and it only plays once.">
+  <div class="crawl-sky"></div><div class="stars"></div><div class="dunes"></div>
+  <div class="crawl-view"><div class="crawl">
+    <span class="ar">مَخْطُوطَةُ الوَاحَةِ</span>
+    <h2>THE OASIS MANUSCRIPT</h2>
+    <p>Long ago, in a land of palms and sand, the scholars wrote the words of a whole world into a single manuscript.</p>
+    <p>One night the manuscript was torn into eight pages, and the pages were carried to the eight corners of the land.</p>
+    <p>Each page can only be read by someone who understands its Arabic.</p>
+    <p>You are a young traveller who has just arrived at a quiet oasis, carrying nothing but a curious mind.</p>
+    <p>Learn the words. Earn the pages. Read the manuscript.</p>
+  </div></div>
+  <div class="skip">press any key to skip</div>
+</section>
+
+<section class="screen" data-group="First launch" data-title="Create your character" data-note="<b>Same choices as today, laid out like a real game.</b> Big preview on the left, choices on the right. Arabic labels are properly sized, where today they are tiny and hard to read.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:980px;padding:30px 36px;display:grid;grid-template-columns:320px 1fr;gap:36px">
+    <div>
+      <div style="height:380px;background:var(--surface-panel-shade);border:3px solid var(--surface-frame-deep);display:grid;place-items:end center;position:relative;overflow:hidden">
+        <div style="position:absolute;bottom:30px;width:180px;height:30px;border-radius:50%;background:rgba(80,40,20,.25)"></div>
+        <img src="assets/player.png" style="height:300px;margin-bottom:20px">
+      </div>
+      <div style="display:flex;justify-content:center;gap:10px;margin-top:12px"><span class="kchip">◀ turn</span><span class="kchip">turn ▶</span></div>
+    </div>
+    <div>
+      <div class="title" style="font-size:18px">Create your character</div>
+      <div class="ar" style="font-size:30px;font-weight:700;text-align:left;direction:rtl;margin:4px 0 18px">أَنْشِئْ شَخْصِيَّتَكَ</div>
+      <div style="font-size:11px;letter-spacing:1px;color:var(--ink-muted);margin-bottom:6px">YOUR NAME · <span class="ar" style="font-size:16px">اِسْمُكَ</span></div>
+      <div style="background:var(--surface-frame-deep);color:var(--ink-on-dark);padding:12px 14px;font-size:16px;border:3px solid var(--accent);margin-bottom:18px">Yusuf</div>
+      <div style="font-size:11px;letter-spacing:1px;color:var(--ink-muted);margin-bottom:8px">SKIN TONE · <span class="ar" style="font-size:16px">لَوْنُ البَشَرَةِ</span></div>
+      <div class="row" style="margin-bottom:18px"><i style="width:40px;height:40px;background:#f3cfa8;border:3px solid var(--surface-frame-deep)"></i><i style="width:40px;height:40px;background:#d9a36d;border:3px solid var(--surface-frame-deep);outline:4px solid var(--accent)"></i><i style="width:40px;height:40px;background:#a8703f;border:3px solid var(--surface-frame-deep)"></i><i style="width:40px;height:40px;background:#6b3f22;border:3px solid var(--surface-frame-deep)"></i></div>
+      <div style="font-size:11px;letter-spacing:1px;color:var(--ink-muted);margin-bottom:8px">HEAD COVERING · <span class="ar" style="font-size:16px">غِطَاءُ الرَّأْسِ</span></div>
+      <div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:18px"><span class="pill" style="background:var(--accent)">Kufi</span><span class="pill">Ghutra</span><span class="pill">Turban</span><span class="pill">Hijab</span><span class="pill">Hood</span><span class="pill">None</span></div>
+      <div style="font-size:11px;letter-spacing:1px;color:var(--ink-muted);margin-bottom:8px">OUTFIT · <span class="ar" style="font-size:16px">اللِّبَاسُ</span></div>
+      <div class="row" style="gap:8px;margin-bottom:26px"><span class="pill" style="background:var(--accent)">Thobe</span><span class="pill">Abaya</span><span class="pill">Cloak</span></div>
+      <div class="btn primary" style="width:100%">NEXT: YOUR ARABIC ▶</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== YOUR ARABIC ===================== -->
+
+<section class="screen" data-group="Your Arabic" data-title="How much Arabic do you know?" data-note="<b>The new first question.</b> Three paths: start from zero, tell us your level (from a certificate or test you already have), or take a short test. Every path ends in the same place: your starting level.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="center" style="width:1080px;text-align:center">
+    <div class="stepper" style="justify-content:center;margin-bottom:22px"><i class="done"></i><i></i><i></i><i></i></div>
+    <div class="ar" style="font-family:var(--font-ar-title);font-size:48px;color:var(--accent-light);font-weight:700">كَمْ تَعْرِفُ مِنَ العَرَبِيَّةِ؟</div>
+    <div class="title" style="font-size:16px;margin:8px 0 34px;color:var(--ink-on-dark)">How much Arabic do you know?</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left">
+      <div class="choice"><div class="ar">مِنَ البِدَايَةِ</div><h3>Start from the beginning</h3><p>You know little or no Arabic. We start with the letters and your first words in the oasis.</p><div style="margin-top:14px" class="pill">Level 1</div></div>
+      <div class="choice"><div class="ar">أَعْرِفُ مُسْتَوَايَ</div><h3>I know my level</h3><p>You have a certificate, a test score or a school grade. Tell us and we start you there.</p><div style="margin-top:14px" class="pill">1 minute</div></div>
+      <div class="choice sel"><span class="badge">RECOMMENDED</span><div class="ar">اِخْتَبِرْ مُسْتَوَاكَ</div><h3>Test my level</h3><p>A short test that gets harder or easier as you answer. It checks reading, words, grammar and listening.</p><div style="margin-top:14px" class="pill">About 10 minutes</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="I know my level: pick your system" data-note="<b>For people who already have a result.</b> These are real scales that exist: the European CEFR, the American ACTFL, the US government ILR scale that the military DLPT test uses, UK school exams, and Quran school. Whichever one you pick is converted into a Gogo level.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="center" style="width:1100px">
+    <div class="stepper" style="justify-content:center;margin-bottom:18px"><i class="done"></i><i class="done"></i><i></i><i></i></div>
+    <div class="title" style="font-size:16px;text-align:center;margin-bottom:6px">Where does your level come from?</div>
+    <div class="ar" style="font-size:26px;text-align:center;color:var(--accent-light);margin-bottom:26px">مِنْ أَيْنَ تَعْرِفُ مُسْتَوَاكَ؟</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
+      <div class="choice"><h3>CEFR</h3><p>European scale, A1 to C2. Used by many language schools and online courses.</p></div>
+      <div class="choice sel"><h3>ACTFL</h3><p>American scale, Novice to Superior. Used by US universities.</p></div>
+      <div class="choice"><h3>ILR / DLPT</h3><p>US government scale, 0 to 5. The military DLPT test reports on this scale.</p></div>
+      <div class="choice"><h3>GCSE / A-level</h3><p>UK school exams in Arabic, with the grade you got.</p></div>
+      <div class="choice"><h3>Quran school</h3><p>You learned to read the Quran or memorised parts of it. Reading and understanding are asked about separately.</p></div>
+      <div class="choice"><h3>Gogo level</h3><p>You have played before on another device and know your Gogo level.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="The Gogo level ladder" data-note="<b>Six levels, named after the first six letters, like JLPT for Japanese.</b> Each shows the rough match on the other scales. <b>The matches are approximate</b> and must be checked by an Arabic teacher before release. You can also take the test to confirm.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:1120px;padding:24px 30px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px">
+      <div class="title" style="font-size:15px">Pick your level</div>
+      <div style="font-size:12px;color:var(--ink-muted)">Showing matches for: <b>ACTFL</b> (with CEFR and ILR beside it)</div>
+    </div>
+    <table class="tbl">
+      <tr><th>GOGO</th><th>WHAT YOU CAN DO</th><th>CEFR</th><th>ACTFL</th><th>ILR</th></tr>
+      <tr><td><span class="ar">أ</span> &nbsp;1 · Alif</td><td>Read the letters, know a handful of words</td><td>A1</td><td>Novice Low–Mid</td><td>0+</td></tr>
+      <tr><td><span class="ar">ب</span> &nbsp;2 · Ba</td><td>Simple sentences, greetings, numbers, shopping</td><td>A2</td><td>Novice High–Int. Low</td><td>1</td></tr>
+      <tr style="background:#ffe7a6"><td><span class="ar">ج</span> &nbsp;3 · Jim</td><td>Everyday conversations, short simple texts</td><td>B1</td><td>Intermediate Mid–High</td><td>1+</td></tr>
+      <tr><td><span class="ar">د</span> &nbsp;4 · Dal</td><td>News, short Quran passages with some help</td><td>B2</td><td>Advanced Low–Mid</td><td>2</td></tr>
+      <tr><td><span class="ar">هـ</span> &nbsp;5 · Ha</td><td>Classical texts and poetry with a dictionary</td><td>C1</td><td>Advanced High</td><td>2+ to 3</td></tr>
+      <tr><td><span class="ar">و</span> &nbsp;6 · Waw</td><td>Close to fluent in reading and listening</td><td>C2</td><td>Superior</td><td>3+</td></tr>
+    </table>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:18px">
+      <div style="font-size:11px;color:var(--bad)">Approximate matches, to be checked by a teacher before release.</div>
+      <div class="row"><div class="btn">NOT SURE? TAKE THE TEST</div><div class="btn primary">START AT LEVEL 3 ▶</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="Placement test: reading" data-note="<b>Set inside the world, not a school exam.</b> Scholar Yusuf asks the questions in the library. The test adapts: get one right and the next is harder, get one wrong and it gets easier. It stops as soon as it knows your level.">
+  <div class="world" data-scene="library" data-labels="none" data-hud="off"></div>
+  <div class="dim"></div>
+  <div class="panel center" style="width:900px;padding:26px 32px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+      <div style="display:flex;align-items:center;gap:12px"><img src="assets/npc-librarian-ibrahim.png" style="height:60px"><div><div class="title" style="font-size:12px">Placement · Reading</div><div style="font-size:11px;color:var(--ink-muted)">Question 4 · getting harder</div></div></div>
+      <div class="stepper"><i class="done"></i><i class="done"></i><i class="done"></i><i></i><i></i><i></i></div>
+    </div>
+    <div style="font-size:14px;color:var(--ink-muted);margin-bottom:6px">What does this sentence mean?</div>
+    <div class="ar" style="font-size:46px;font-weight:700;text-align:center;margin:10px 0 22px">ذَهَبَ الوَلَدُ إِلَى المَدْرَسَةِ</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+      <div class="opt"><span class="n">1</span>The girl went to the market.</div>
+      <div class="opt right"><span class="n">2</span>The boy went to school.</div>
+      <div class="opt"><span class="n">3</span>The boy is at home.</div>
+      <div class="opt"><span class="n">4</span>The teacher came to school.</div>
+    </div>
+    <div style="text-align:right;margin-top:16px;font-size:11px;color:var(--ink-muted)">I don't know · <span class="kchip">0</span></div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="Placement test: listening" data-note="<b>Listening is tested separately.</b> Many people can read Arabic well but struggle to hear it, or the other way round. Similar-sounding words tell us a lot quickly.">
+  <div class="world" data-scene="library" data-labels="none" data-hud="off"></div>
+  <div class="dim"></div>
+  <div class="panel center" style="width:900px;padding:26px 32px;text-align:center">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px">
+      <div class="title" style="font-size:12px">Placement · Listening</div>
+      <div class="stepper"><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i class="done"></i><i></i></div>
+    </div>
+    <div style="font-size:14px;color:var(--ink-muted)">Listen, then pick the word you heard.</div>
+    <div style="width:110px;height:110px;margin:22px auto;border-radius:50%;background:var(--accent);border:4px solid var(--surface-frame-deep);display:grid;place-items:center;font:34px var(--font-title);color:var(--ink);box-shadow:0 5px 0 var(--surface-frame-deep)">▶</div>
+    <div style="font-size:11px;color:var(--ink-muted);margin-bottom:18px">Play again · <span class="kchip">R</span> &nbsp; Slower · <span class="kchip">S</span></div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px">
+      <div class="opt" style="justify-content:center"><span class="ar" style="font-size:40px;font-weight:700">بَيْت</span></div>
+      <div class="opt" style="justify-content:center"><span class="ar" style="font-size:40px;font-weight:700">بِنْت</span></div>
+      <div class="opt right" style="justify-content:center"><span class="ar" style="font-size:40px;font-weight:700">بِئْر</span></div>
+      <div class="opt" style="justify-content:center"><span class="ar" style="font-size:40px;font-weight:700">نَبْت</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="Your result" data-note="<b>You see your level and why.</b> It shows each skill separately, then says in plain words what the game will do about it. This example is someone who learned to read the Quran: strong reading, fewer words.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:960px;padding:30px 36px;display:grid;grid-template-columns:260px 1fr;gap:34px;align-items:center">
+    <div style="text-align:center">
+      <div style="font-size:11px;letter-spacing:2px;color:var(--ink-muted)">YOUR LEVEL</div>
+      <div class="ar" style="font-family:var(--font-ar-title);font-size:150px;line-height:1.1;color:#5b2a14">ب</div>
+      <div class="title" style="font-size:18px">Level 2 · Ba</div>
+      <div style="font-size:12px;color:var(--ink-muted);margin-top:8px">About A2 · Novice High</div>
+    </div>
+    <div>
+      <div style="display:grid;gap:14px;margin-bottom:22px">
+        <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span>Letters and reading</span><span>Strong</span></div><div class="bar good"><i style="width:82%"></i></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span>Words you know</span><span>Growing</span></div><div class="bar"><i style="width:40%"></i></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span>Grammar</span><span>Early</span></div><div class="bar"><i style="width:28%"></i></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:5px"><span>Listening</span><span>Growing</span></div><div class="bar"><i style="width:44%"></i></div></div>
+      </div>
+      <div style="background:var(--surface-panel-light);border:3px solid var(--surface-frame-deep);padding:14px 16px;font-size:14px;line-height:1.6">You read Arabic well but know fewer words. That is common for people who learned to read the Quran. We will skip the letter lessons, start you at Level 2 and give you extra word practice.</div>
+      <div style="text-align:right;margin-top:18px"><div class="btn primary">CHOOSE YOUR FOCUS ▶</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="Choose your focus" data-note="<b>Everyone learns Classical Arabic and Modern Standard Arabic.</b> The focus decides which words come first, which side stories you get and who becomes your extra mentor. Pick one main focus and one extra. You can change it later in Settings.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="center" style="width:1180px">
+    <div class="stepper" style="justify-content:center;margin-bottom:16px"><i class="done"></i><i class="done"></i><i class="done"></i><i></i></div>
+    <div class="title" style="font-size:16px;text-align:center">What do you want Arabic for?</div>
+    <div class="ar" style="font-size:26px;text-align:center;color:var(--accent-light);margin:6px 0 24px">لِمَاذَا تَتَعَلَّمُ العَرَبِيَّةَ؟</div>
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:14px">
+      <div class="choice sel"><span class="badge">MAIN</span><div class="ar">القُرْآن</div><h3>The Quran</h3><p>Quran words first, with verse references. Short passages in your challenges.</p><p style="margin-top:8px;font-size:11px">Extra mentor: Imam Muhammad</p></div>
+      <div class="choice" style="outline:4px dashed var(--accent);outline-offset:2px"><span class="badge" style="background:var(--accent-dark)">EXTRA</span><div class="ar">الشِّعْر</div><h3>Poetry</h3><p>Classical poems, rhythm and imagery. Poetry duels at the Bedouin camp.</p><p style="margin-top:8px;font-size:11px">Extra mentor: Poet Rumi</p></div>
+      <div class="choice"><div class="ar">الفُصْحَى المُعَاصِرَة</div><h3>News and media</h3><p>Modern Standard Arabic: headlines, signs, reports and interviews.</p><p style="margin-top:8px;font-size:11px">Extra mentor: Scribe Amina</p></div>
+      <div class="choice"><div class="ar">التُّرَاث</div><h3>Classical texts</h3><p>Hadith, history and old books. Grammar gets extra attention.</p><p style="margin-top:8px;font-size:11px">Extra mentor: Librarian Ibrahim</p></div>
+      <div class="choice"><div class="ar">الحَيَاة اليَوْمِيَّة</div><h3>Everyday life</h3><p>Food, travel, family and shopping, all in standard Arabic.</p><p style="margin-top:8px;font-size:11px">Extra mentor: Merchant Fatima</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Your Arabic" data-title="Your journey begins" data-note="<b>This is how two players end up with different games.</b> Your level, focus and route are shown before you start. A poetry player would visit the Bedouin camp much earlier. From here, your memory data keeps adjusting which words come back.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:1080px;padding:28px 34px">
+    <div class="title" style="font-size:16px">Your journey</div>
+    <div style="display:grid;grid-template-columns:300px 1fr;gap:30px;margin-top:18px">
+      <div style="display:grid;gap:12px;align-content:start">
+        <div class="choice"><h3>Level</h3><div class="ar" style="font-size:30px">ب · الباء</div><p>Level 2 · Ba</p></div>
+        <div class="choice"><h3>Focus</h3><div class="ar" style="font-size:24px">القُرْآن + الشِّعْر</div><p>The Quran, with poetry as your extra</p></div>
+        <div class="choice"><h3>Daily goal</h3><p><b style="color:var(--ink)">15 minutes</b> · 10 new words a day</p></div>
+      </div>
+      <div>
+        <div style="font-size:11px;letter-spacing:1px;color:var(--ink-muted);margin-bottom:10px">YOUR ROUTE THROUGH THE EIGHT WORLDS</div>
+        <div style="display:grid;gap:8px" id="route"></div>
+      </div>
+    </div>
+    <div style="text-align:right;margin-top:18px"><div class="btn primary">BEGIN ▶</div></div>
+  </div>
+</section>
+
+<!-- ===================== IN THE WORLD ===================== -->
+
+<section class="screen" data-group="In the world" data-title="Arriving at the Oasis" data-note="<b>The label rules in action.</b> Only the nearest person gets a full name tag. Others just show a gold ! if they have something for you. Object words appear only when you walk close, one at a time. One goal at the bottom instead of three boxes. World art uses sprites we already own, composed properly.">
+  <div class="world" data-scene="oasis"></div>
+  <div class="banner panel" style="opacity:.96"><div class="ar">قَرْيَةُ الوَاحَةِ</div><div class="en">OASIS VILLAGE</div><div class="meta">World 1 of 8 · Page of Letters</div></div>
+</section>
+
+<section class="screen" data-group="In the world" data-title="Walking around (the label rules)" data-note="<b>How labels behave, shown on the same scene.</b> 1: people far away show only a gold !. 2: the nearest person gets an Arabic name plate with small English under it. 3: an object you stand next to shows its word and the key to press. The Arabic is always bigger than the English, and no more than three labels are ever on screen.">
+  <div class="world" data-scene="oasis" data-labels="rules"></div>
+</section>
+
+<section class="screen" data-group="In the world" data-title="Talking to Guide Amira" data-note="<b>Dialogue that teaches.</b> Big Arabic first, then how to say it, then English. Dotted words can be tapped to see their meaning. Amira speaks standard Arabic, not a local dialect. Portraits use each character's own sprite, where today they show a blank grey outline.">
+  <div class="world" data-scene="oasis" data-labels="none"></div>
+  <div class="dlg panel">
+    <div><div class="portrait"><img src="assets/npc-guide-amira.png"></div><div class="who"><span class="ar">المُرْشِدَةُ أَمِيرَة</span>Guide Amira</div></div>
+    <div>
+      <div class="ar line-ar"><span class="w">مَرْحَبًا</span>! <span class="w">أَهْلًا</span> بِكَ فِي قَرْيَةِ الوَاحَةِ.</div>
+      <div class="line-tr">marḥaban! ahlan bika fī qaryati l-wāḥah</div>
+      <div class="line-en">Hello! Welcome to the Oasis Village.</div>
+      <div class="next"><span class="kchip">SPACE</span> &nbsp;<span style="font-size:11px;color:var(--ink-muted)">continue ▼</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="In the world" data-title="New word learned" data-note="<b>Every new word gets its own moment.</b> A card slides in with the word, how to say it, a play button for the sound, and where it comes from. The word goes straight into your review deck.">
+  <div class="world" data-scene="oasis" data-labels="none"></div>
+  <div class="dim" style="background:rgba(20,10,8,.45)"></div>
+  <div class="panel center" style="width:520px;padding:26px 30px;text-align:center">
+    <div style="font:11px var(--font-title);color:var(--good);letter-spacing:2px">NEW WORD</div>
+    <div class="ar" style="font-size:96px;font-weight:700;line-height:1.35;margin-top:6px">مَرْحَبًا</div>
+    <div style="font-size:14px;color:var(--ink-muted)">marḥaban</div>
+    <div class="title" style="font-size:18px;margin:12px 0 16px">hello</div>
+    <div class="row" style="justify-content:center;margin-bottom:16px"><span class="pill">greeting</span><span class="pill">everyday word</span><span class="pill">root: ر ح ب</span></div>
+    <div class="row" style="justify-content:center"><div class="btn">▶ HEAR IT</div><div class="btn primary">GOT IT</div></div>
+    <div style="font-size:11px;color:var(--ink-muted);margin-top:14px">+25 XP · added to your review deck</div>
+  </div>
+</section>
+
+<section class="screen" data-group="In the world" data-title="Inside a house" data-note="<b>Interiors become real rooms.</b> Today, walking into a house shows a patch of grass floating in a dark void. Rooms get floors, walls, furniture and a clear way out.">
+  <div class="world" data-scene="interior"></div>
+</section>
+
+<section class="screen" data-group="In the world" data-title="Quick check while exploring" data-note="<b>Short reviews happen inside the world.</b> Words you are about to forget pop up as a one-question check, then you keep walking. No separate screen and no break in the game.">
+  <div class="world" data-scene="oasis" data-labels="none"></div>
+  <div class="dim" style="background:rgba(20,10,8,.35)"></div>
+  <div class="panel" style="position:absolute;right:40px;top:110px;width:420px;padding:20px 22px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><div style="font:11px var(--font-title)">QUICK CHECK</div><div style="font-size:11px;color:var(--ink-muted)">fading word</div></div>
+    <div class="ar" style="font-size:64px;font-weight:700;text-align:center;margin:10px 0">مَاء</div>
+    <div style="display:grid;gap:10px">
+      <div class="opt"><span class="n">1</span>tree</div>
+      <div class="opt right"><span class="n">2</span>water</div>
+      <div class="opt"><span class="n">3</span>house</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== LEARNING ===================== -->
+
+<section class="screen" data-group="Learning" data-title="Daily review" data-note="<b>The spaced repetition deck, made friendly.</b> See the word, think of the meaning, flip it, and say how well you knew it. The buttons show when you will see the word again. It is short every day, so you never face a mountain of reviews.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="center" style="width:720px;text-align:center">
+    <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--ink-on-dark-muted);margin-bottom:12px"><span>Daily review</span><span>6 of 14</span></div>
+    <div class="bar" style="margin-bottom:24px"><i style="width:43%"></i></div>
+    <div class="panel" style="padding:30px;min-height:330px">
+      <div class="ar" style="font-size:110px;font-weight:700;line-height:1.3">كِتَاب</div>
+      <div style="font-size:14px;color:var(--ink-muted)">kitāb</div>
+      <div style="height:3px;background:var(--surface-panel-shade);margin:18px 0"></div>
+      <div class="title" style="font-size:20px">book</div>
+      <div class="ar" style="font-size:24px;margin-top:14px">هٰذَا كِتَابٌ جَمِيلٌ</div>
+      <div style="font-size:12px;color:var(--ink-muted)">This is a beautiful book.</div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px">
+      <div class="btn" style="flex-direction:column;gap:2px;background:var(--bad)">AGAIN<small style="font-size:10px">1 min</small></div>
+      <div class="btn" style="flex-direction:column;gap:2px">HARD<small style="font-size:10px">6 min</small></div>
+      <div class="btn primary" style="flex-direction:column;gap:2px">GOOD<small style="font-size:10px">1 day</small></div>
+      <div class="btn" style="flex-direction:column;gap:2px;background:var(--good)">EASY<small style="font-size:10px">4 days</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Learning" data-title="Word journal (your memory)" data-note="<b>See how strong each word is in your memory.</b> Every word you have met, how well you know it and when it comes back. Words that are fading are the ones characters will use in conversation, so the story itself helps you review.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:1000px;padding:24px 30px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><div class="title" style="font-size:15px">Word journal</div><div class="row"><span class="pill" style="background:var(--accent)">All 42</span><span class="pill">Fading 5</span><span class="pill">Quran 18</span><span class="pill">Poetry 3</span></div></div>
+    <table class="tbl">
+      <tr><th>WORD</th><th>MEANING</th><th>MEMORY</th><th>COMES BACK</th><th>MET</th></tr>
+      <tr><td class="ar">مَرْحَبًا</td><td>hello</td><td><div class="bar good" style="width:180px"><i style="width:92%"></i></div></td><td>in 12 days</td><td>Guide Amira</td></tr>
+      <tr><td class="ar">كِتَاب</td><td>book</td><td><div class="bar good" style="width:180px"><i style="width:74%"></i></div></td><td>in 4 days</td><td>Oasis, first word</td></tr>
+      <tr><td class="ar">رَبّ</td><td>Lord</td><td><div class="bar" style="width:180px"><i style="width:55%"></i></div></td><td>tomorrow</td><td>Al-Fatiha 1:2</td></tr>
+      <tr><td class="ar">مَاء</td><td>water</td><td><div class="bar" style="width:180px"><i style="width:30%;background:#d9822b"></i></div></td><td>today · fading</td><td>The oasis pool</td></tr>
+      <tr><td class="ar">نَخْلَة</td><td>palm tree</td><td><div class="bar" style="width:180px"><i style="width:22%;background:#d9822b"></i></div></td><td>today · fading</td><td>Oasis palms</td></tr>
+      <tr><td class="ar">بِئْر</td><td>well</td><td><div class="bar" style="width:180px"><i style="width:48%"></i></div></td><td>in 2 days</td><td>Village well</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===================== STORY & CHALLENGES ===================== -->
+
+<section class="screen" data-group="Story and challenges" data-title="Master challenge: the face-off" data-note="<b>Like a Pokemon gym leader.</b> Each world has a master scholar. Beat them in an Arabic challenge to earn that world's manuscript page. Elder Tariq is the first master, and he tests letters and greetings. <b>Honest gap:</b> these are today's character sprites. Shown this big, their block-shaped hats and blank faces look crude, so the characters need redrawing (still faceless) before this screen looks right.">
+  <div class="vs"></div>
+  <img src="assets/npc-elder-tariq.png" class="spr" style="height:420px;left:120px;top:150px;filter:drop-shadow(10px 10px 0 rgba(0,0,0,.35))">
+  <img src="assets/player.png" class="spr" style="height:420px;right:130px;top:150px;filter:drop-shadow(10px 10px 0 rgba(0,0,0,.35))">
+  <div style="position:absolute;left:70px;top:60px"><div class="ar" style="font-family:var(--font-ar-title);font-size:52px;color:#ffe6b0;font-weight:700;text-shadow:4px 4px 0 #3a120a">الشَّيْخُ طَارِق</div><div class="title" style="font-size:14px;color:#fff">MASTER OF THE OASIS</div></div>
+  <div style="position:absolute;right:70px;bottom:70px;text-align:right"><div class="title" style="font-size:22px;color:#fff;text-shadow:3px 3px 0 #0b2344">YUSUF</div><div style="font-size:13px;color:#cfe0ff;margin-top:6px">Level 2 · 42 words</div></div>
+  <div class="title center" style="font-size:80px;color:#fff;text-shadow:6px 6px 0 #241310">VS</div>
+  <div class="panel" style="position:absolute;left:50%;bottom:30px;transform:translateX(-50%);padding:12px 20px;font-size:13px;text-align:center;white-space:nowrap">Prize: <b>Page of Letters</b> · a treasure chest · 300 XP</div>
+</section>
+
+<section class="screen" data-group="Story and challenges" data-title="Master challenge: the battle" data-note="<b>Battles are Arabic questions.</b> A right answer hits, a streak builds a combo, and a wrong answer costs you. The questions come from your own weak words and the master's topic, so every player's battle is different.">
+  <div class="battle"></div>
+  <div class="plat" style="right:150px;top:250px"></div>
+  <img src="assets/npc-elder-tariq.png" class="spr" style="height:190px;right:245px;top:90px">
+  <div class="plat" style="left:120px;top:440px;width:360px;height:80px"></div>
+  <img src="assets/player-back.png" class="spr" style="height:230px;left:230px;top:250px">
+  <div class="hpbox panel" style="left:60px;top:60px"><div class="nm"><span class="ar">الشَّيْخُ طَارِق</span><small>Master · Oasis</small></div><div class="hp low"><i style="width:38%"></i></div><div style="font-size:10px;color:var(--ink-muted);margin-top:5px">RESOLVE</div></div>
+  <div class="hpbox panel" style="right:60px;top:330px"><div class="nm"><span class="title" style="font-size:13px">YUSUF</span><small>Combo ×3</small></div><div class="hp"><i style="width:80%"></i></div><div style="display:flex;justify-content:space-between;font-size:10px;color:var(--ink-muted);margin-top:5px"><span>FOCUS</span><span>16 / 20</span></div></div>
+  <div class="panel" style="position:absolute;left:30px;right:30px;bottom:24px;height:190px;padding:18px 24px;display:grid;grid-template-columns:1fr 1.25fr;gap:24px">
+    <div><div style="font-size:12px;color:var(--ink-muted)">Elder Tariq asks:</div><div style="font-size:19px;line-height:1.5;margin-top:6px">Which letter makes the sound <b>"b"</b>?</div><div style="font-size:11px;color:var(--ink-muted);margin-top:10px">Answer in 8 seconds for a speed bonus.</div></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+      <div class="opt" style="justify-content:center"><span class="ar" style="font-size:44px;font-weight:700;line-height:1">ت</span></div>
+      <div class="opt right" style="justify-content:center"><span class="ar" style="font-size:44px;font-weight:700;line-height:1">ب</span></div>
+      <div class="opt" style="justify-content:center"><span class="ar" style="font-size:44px;font-weight:700;line-height:1">ث</span></div>
+      <div class="opt" style="justify-content:center"><span class="ar" style="font-size:44px;font-weight:700;line-height:1">ن</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Story and challenges" data-title="Manuscript page earned" data-note="<b>The badge moment.</b> The page flies in, gets sealed and goes into your manuscript book. Each page unlocks the next world and a new part of the story.">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 45%, #4a2a1c, #140d1d 75%)"></div>
+  <div class="glow center"></div>
+  <div class="center" style="text-align:center">
+    <div class="title" style="font-size:18px;color:var(--accent-light);margin-bottom:22px">PAGE EARNED</div>
+    <div class="page-art" style="margin:0 auto">
+      <div style="font:10px var(--font-title);color:var(--ink-muted)">PAGE 1 OF 8</div>
+      <div class="orn"></div>
+      <div class="ar ar-big">صَفْحَةُ الحُرُوفِ</div>
+      <div class="orn"></div>
+      <div class="ar" style="font-family:var(--font-ar-title);font-size:40px;color:#5b2a14;letter-spacing:6px">أ ب ت ث ج</div>
+      <div style="font-size:13px;margin-top:18px;line-height:1.6">The Page of Letters<br><span style="color:var(--ink-muted)">Won from Elder Tariq, Oasis Village</span></div>
+      <div class="seal">GOGO</div>
+    </div>
+    <div style="color:var(--ink-on-dark);font-size:14px;margin-top:40px">New world unlocked: <b style="color:var(--accent-light)">The Ancient Library</b></div>
+  </div>
+</section>
+
+<section class="screen" data-group="Story and challenges" data-title="The manuscript book" data-note="<b>Your badge case.</b> Eight pages, one per world. Earned pages glow and can be reread. Locked pages show who holds them and where.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:1120px;padding:26px 32px">
+    <div style="display:flex;justify-content:space-between;align-items:baseline"><div class="title" style="font-size:16px">The Oasis Manuscript</div><div style="font-size:13px;color:var(--ink-muted)">1 of 8 pages</div></div>
+    <div class="ar" style="font-family:var(--font-ar-title);font-size:30px;margin:4px 0 18px;text-align:left;direction:rtl">مَخْطُوطَةُ الوَاحَةِ</div>
+    <div id="book" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px"></div>
+  </div>
+</section>
+
+<!-- ===================== REWARDS ===================== -->
+
+<section class="screen" data-group="Rewards" data-title="Treasure chest" data-note="<b>Chests, since you are fine with loot boxes.</b> You earn them by beating masters, keeping streaks and finishing side stories. Each item has an Arabic name you learn when you open it. Rarity is shown by colour.">
+  <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%, #5a3620, #140d1d 75%);overflow:hidden"><div class="rays"></div></div>
+  <img src="assets/chest-open.png" class="spr" style="width:224px;left:528px;top:70px">
+  <div class="title" style="position:absolute;left:0;right:0;top:300px;text-align:center;font-size:16px;color:var(--accent-light)">MASTER'S CHEST</div>
+  <div style="position:absolute;left:0;right:0;top:350px;display:flex;justify-content:center;gap:22px">
+    <div class="loot panel"><div class="ic"><img src="assets/gold-pot.png"></div><span class="ar">كَأْس</span><div class="en">golden cup</div><span class="rar" style="background:var(--rarity-epic)">EPIC</span></div>
+    <div class="loot panel"><div class="ic"><img src="assets/rug-blue.png" style="height:44px"></div><span class="ar">سَجَّادَة</span><div class="en">blue rug for your house</div><span class="rar" style="background:var(--rarity-rare)">RARE</span></div>
+    <div class="loot panel"><div class="ic"><img src="assets/sack.png"></div><span class="ar">تَمْر</span><div class="en">dates ×5</div><span class="rar" style="background:var(--ink-muted)">COMMON</span></div>
+    <div class="loot panel"><div class="ic" style="font:34px var(--font-title);color:var(--accent-dark)">XP</div><span class="ar">خِبْرَة</span><div class="en">+150 XP</div><span class="rar" style="background:var(--ink-muted)">COMMON</span></div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:40px;text-align:center"><div class="btn primary">TAKE ALL</div></div>
+</section>
+
+<section class="screen" data-group="Rewards" data-title="Bag" data-note="<b>Everything you carry has an Arabic name.</b> Selecting an item shows the word large, with its sound and meaning, so the bag is a vocabulary list you actually use.">
+  <div class="world" data-scene="oasis" data-labels="none"></div>
+  <div class="dim"></div>
+  <div class="panel center" style="width:960px;padding:24px 28px;display:grid;grid-template-columns:1fr 290px;gap:24px">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px"><div class="title" style="font-size:15px">Bag · <span class="ar" style="font-size:24px">الحَقِيبَة</span></div><div style="font-size:12px;color:var(--ink-muted)">30 dirhams</div></div>
+      <div id="bag" style="display:grid;grid-template-columns:repeat(5,104px);gap:12px"></div>
+    </div>
+    <div style="background:var(--surface-panel-light);border:3px solid var(--surface-frame-deep);padding:18px;text-align:center">
+      <img src="assets/gold-pot.png" style="height:90px;margin-top:6px">
+      <div class="ar" style="font-size:64px;font-weight:700;line-height:1.3">كَأْس</div>
+      <div style="font-size:13px;color:var(--ink-muted)">kaʾs</div>
+      <div class="title" style="font-size:14px;margin:10px 0">golden cup</div>
+      <div style="font-size:12px;color:var(--ink-muted);line-height:1.5">Epic. Won from Elder Tariq. Place it in your house.</div>
+      <div class="row" style="justify-content:center;margin-top:14px"><div class="btn">▶</div><div class="btn primary">USE</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WORLDS ===================== -->
+
+<section class="screen" data-group="Worlds" data-title="World map" data-note="<b>The eight worlds on one map.</b> Your current world is outlined in gold. Worlds you can't enter yet are greyed, and each shows the page it holds. Your route decides the order the worlds unlock.">
+  <div class="map"></div>
+  <div class="mapsheet" id="mapsheet"></div>
+</section>
+
+<section class="screen" data-group="Worlds" data-title="World 1 · Oasis Village" data-note="<b>Letters and greetings.</b> Master: Elder Tariq. A pool with real banks, palms that throw shade, a small market and the village well.">
+  <div class="world" data-scene="oasis" data-labels="none"></div>
+  <div class="banner panel"><div class="ar">قَرْيَةُ الوَاحَةِ</div><div class="en">OASIS VILLAGE</div><div class="meta">Master: Elder Tariq · Page of Letters</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 2 · The Ancient Library" data-note="<b>Reading and the script.</b> Master: Librarian Ibrahim. A stone plaza around the great library, with obelisks and scribes working outside.">
+  <div class="world" data-scene="library"></div>
+  <div class="banner panel"><div class="ar">المَكْتَبَةُ القَدِيمَةُ</div><div class="en">THE ANCIENT LIBRARY</div><div class="meta">Master: Librarian Ibrahim · Page of Script</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 3 · Desert Marketplace" data-note="<b>Numbers, prices and buying.</b> Master: Trader Hassan. Rows of striped stalls, rugs, sacks of spice and camels waiting to be loaded.">
+  <div class="world" data-scene="market"></div>
+  <div class="banner panel"><div class="ar">سُوقُ الصَّحْرَاءِ</div><div class="en">DESERT MARKETPLACE</div><div class="meta">Master: Trader Hassan · Page of Numbers</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 4 · Farmland" data-note="<b>Nature and everyday verbs.</b> Master: Farmer Omar. The first green world: fields of wheat and corn, a windmill, sheep and a scarecrow.">
+  <div class="world" data-scene="farm"></div>
+  <div class="banner panel"><div class="ar">الحُقُولُ</div><div class="en">THE FARMLANDS</div><div class="meta">Master: Farmer Omar · Page of the Harvest</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 5 · Bedouin Camp" data-note="<b>Poetry and description.</b> Master: Wanderer Ali. Tents around a fire at dusk, with camels resting. Players with the poetry focus arrive here early for poetry duels.">
+  <div class="world" data-scene="camp"></div>
+  <div class="banner panel"><div class="ar">مُخَيَّمُ البَدْوِ</div><div class="en">THE BEDOUIN CAMP</div><div class="meta">Master: Wanderer Ali · Page of Poetry</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 6 · Mountain Village" data-note="<b>The body, health and the weather.</b> Master: Healer Khadija. Pine forest, stone houses and a cool village fountain.">
+  <div class="world" data-scene="mountain"></div>
+  <div class="banner panel"><div class="ar">قَرْيَةُ الجَبَلِ</div><div class="en">MOUNTAIN VILLAGE</div><div class="meta">Master: Healer Khadija · Page of Healing</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 7 · Coastal Port" data-note="<b>Travel, directions and the past tense.</b> Master: Captain Rashid. The sea, a wooden pier, boats and the fisherman's house.">
+  <div class="world" data-scene="port"></div>
+  <div class="banner panel"><div class="ar">المِينَاءُ</div><div class="en">THE COASTAL PORT</div><div class="meta">Master: Captain Rashid · Page of the Sea</div></div>
+</section>
+<section class="screen" data-group="Worlds" data-title="World 8 · Royal Palace" data-note="<b>Formal and Classical Arabic.</b> Master: Vizier Abbas. Gardens, a fountain courtyard and the palace. <b>Honest gap:</b> the art we own has no real palace building, so this needs one bought or made before it can look right.">
+  <div class="world" data-scene="palace"></div>
+  <div class="banner panel"><div class="ar">القَصْرُ المَلَكِيُّ</div><div class="en">THE ROYAL PALACE</div><div class="meta">Master: Vizier Abbas · Page of Eloquence</div></div>
+</section>
+
+<!-- ===================== MENUS ===================== -->
+
+<section class="screen" data-group="Menus" data-title="Pause menu" data-note="<b>One tidy menu instead of scattered buttons.</b> Everything reachable in one press, with its keyboard key beside it.">
+  <div class="world" data-scene="oasis" data-labels="none"></div>
+  <div class="dim"></div>
+  <div class="panel" style="position:absolute;left:80px;top:80px;bottom:80px;width:380px;padding:24px">
+    <div class="title" style="font-size:16px;margin-bottom:18px">Paused</div>
+    <div style="display:grid;gap:10px" id="pause"></div>
+  </div>
+  <div class="panel" style="position:absolute;left:500px;top:80px;width:420px;padding:20px 24px">
+    <div style="font-size:11px;letter-spacing:1px;color:var(--ink-muted)">RIGHT NOW</div>
+    <div style="font-size:16px;margin:8px 0 4px">Talk to Guide Amira</div>
+    <div style="font-size:12px;color:var(--ink-muted)">Chapter 1 · The Newcomer · Oasis Village</div>
+    <div style="height:3px;background:var(--surface-panel-shade);margin:14px 0"></div>
+    <div style="font-size:13px">Today: <b>9 of 15 minutes</b> · 3 reviews due</div>
+    <div class="bar" style="margin-top:8px"><i style="width:60%"></i></div>
+  </div>
+</section>
+
+<section class="screen" data-group="Menus" data-title="Profile and level" data-note="<b>Your level, shown on the scales people recognise.</b> The rough CEFR, ACTFL and ILR matches sit beside the Gogo level (to be checked by a teacher). The skill bars show exactly what to work on next.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:1060px;padding:28px 32px;display:grid;grid-template-columns:300px 1fr;gap:32px">
+    <div style="text-align:center">
+      <div style="height:200px;background:var(--surface-panel-shade);border:3px solid var(--surface-frame-deep);display:grid;place-items:end center;overflow:hidden"><img src="assets/player.png" style="height:170px;margin-bottom:10px"></div>
+      <div class="title" style="font-size:16px;margin-top:14px">Yusuf</div>
+      <div style="font-size:12px;color:var(--ink-muted);margin-top:6px">Focus: Quran + Poetry</div>
+      <div class="row" style="justify-content:center;margin-top:14px"><span class="pill">14 day streak</span><span class="pill">1 / 8 pages</span></div>
+    </div>
+    <div>
+      <div style="display:flex;align-items:center;gap:18px;margin-bottom:18px">
+        <div class="ar" style="font-family:var(--font-ar-title);font-size:90px;line-height:1;color:#5b2a14">ب</div>
+        <div><div class="title" style="font-size:18px">Level 2 · Ba</div><div style="font-size:13px;color:var(--ink-muted);margin-top:8px">About CEFR A2 · ACTFL Novice High · ILR 1</div><div class="bar" style="width:380px;margin-top:10px"><i style="width:64%"></i></div><div style="font-size:11px;color:var(--ink-muted);margin-top:5px">64% of the way to Level 3 · Jim</div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 26px">
+        <div><div style="font-size:13px;margin-bottom:5px">Reading</div><div class="bar good"><i style="width:84%"></i></div></div>
+        <div><div style="font-size:13px;margin-bottom:5px">Words · 42 known</div><div class="bar"><i style="width:46%"></i></div></div>
+        <div><div style="font-size:13px;margin-bottom:5px">Grammar</div><div class="bar"><i style="width:31%"></i></div></div>
+        <div><div style="font-size:13px;margin-bottom:5px">Listening</div><div class="bar"><i style="width:47%"></i></div></div>
+      </div>
+      <div style="background:var(--surface-panel-light);border:3px solid var(--surface-frame-deep);padding:12px 14px;font-size:13px;margin-top:20px">Next best step: <b>grammar</b>. Librarian Ibrahim's side story teaches it, and it is on your route next.</div>
+    </div>
+  </div>
+</section>
+
+<section class="screen" data-group="Menus" data-title="Settings" data-note="<b>Learning settings up front.</b> Change your focus, turn vowel marks and pronunciation help on or off, and make the Arabic bigger. Help fades out as your level rises unless you keep it on.">
+  <div style="position:absolute;inset:0;background:linear-gradient(#2a1a22,#140d1d)"></div>
+  <div class="panel center" style="width:820px;padding:26px 32px">
+    <div class="title" style="font-size:16px;margin-bottom:18px">Settings</div>
+    <div id="settings" style="display:grid;gap:4px"></div>
+  </div>
+</section>
+
+    </div></div>
+    <div class="caption"><div class="t" id="ct"></div><div class="d" id="cd"></div><div class="keys">← → to move</div></div>
+  </div>
+</div>
+
+<script>
+const A = n => `assets/${n}.png`;
+const Z = 2;
+const NATIVE = {palm:[48,64],'palm-small':[32,48],acacia:[80,64],'house-big':[144,128],'house-tall':[96,128],'house-blue':[80,80],'house-arch':[128,112],pergola:[32,64],'rug-red':[48,32],'rug-blue':[48,32],'rug-green':[48,32],sack:[16,16],pot:[16,16],jar:[16,16],'gold-pot':[16,16],obelisk:[32,80],temple:[128,128],camel:[48,32],'camel-rest':[48,32],well:[32,48],fountain:[32,40],boat:[48,48],chest:[32,32],rock:[16,16],'rock-big':[32,16],tuft:[16,16],tuft2:[16,16],oak:[64,80],spruce:[32,48],scarecrow:[32,32],windmill:[80,112],'fisher-house':[96,112],'stall-blue':[48,48],'stall-red':[48,48],'stall-orange':[48,48],'stall-green':[48,48],'house-lime':[144,128],'house-stone':[144,128],tent:[80,96],wheat:[16,32],corn:[16,32],carrot:[16,32],sheep:[32,32],flower:[16,16],flower2:[16,16]};
+const NPC_H = 60;
+
+function rng(seed) { return () => (seed = (seed * 16807) % 2147483647) / 2147483647; }
+
+const SCENES = {
+  oasis: {
+    ground: 'g-sand', tufts: 40, seed: 7,
+    patches: [['path', 0, 452, 1280, 60], ['path', 596, 0, 60, 470], ['path', 596, 500, 60, 220]],
+    grass9: [[764, 104, 480, 336]],
+    ponds: [[800, 140, 400, 256]],
+    items: [['house-big', 24, 40], ['house-tall', 330, 24], ['stall-blue', 70, 330], ['stall-red', 176, 330], ['rug-red', 296, 372], ['sack', 300, 336], ['pot', 336, 336], ['jar', 382, 380],
+      ['well', 470, 330], ['house-blue', 36, 540], ['house-arch', 240, 548], ['palm', 700, 40], ['palm', 1186, 70], ['palm', 736, 330], ['palm', 1140, 360], ['palm-small', 980, 400], ['palm-small', 1236, 300],
+      ['acacia', 1040, 548], ['pergola', 880, 560], ['rug-blue', 790, 632], ['camel-rest', 690, 590], ['obelisk', 540, 560], ['rock', 470, 640]],
+    npcs: [['guide-amira', 690, 440], ['merchant-fatima', 226, 440], ['elder-tariq', 900, 600]],
+    player: [652, 520, 'back'],
+    labels: {
+      default: [['npc', 'المُرْشِدَةُ أَمِيرَة', 'Guide Amira', 690, 372, 'SPACE talk'], ['mark', 226, 372], ['mark', 900, 532]],
+      rules: [['npc', 'المُرْشِدَةُ أَمِيرَة', 'Guide Amira', 690, 372, 'SPACE talk'], ['mark', 226, 372], ['mark', 900, 532], ['obj', 'مِسَلَّة', 'obelisk', 572, 552, 'E look'],
+        ['num', '1', 244, 318], ['num', '2', 752, 300], ['num', '3', 488, 470]],
+      none: [],
+    },
+    goal: ['CHAPTER 1 · THE NEWCOMER', 'Talk to Guide Amira'],
+  },
+  library: {
+    ground: 'g-sand', tufts: 26, seed: 3,
+    patches: [['pave', 300, 300, 680, 420], ['pave', 580, 0, 120, 320]],
+    items: [['temple', 512, 36], ['obelisk', 420, 170], ['obelisk', 796, 170], ['palm', 250, 120], ['palm', 930, 120], ['palm', 150, 420], ['palm', 1060, 420], ['rug-green', 360, 520], ['rug-red', 820, 520], ['jar', 370, 490], ['pot', 900, 490], ['house-tall', 20, 60], ['house-arch', 1120, 60], ['acacia', 30, 560], ['palm-small', 1180, 560]],
+    npcs: [['librarian-ibrahim', 640, 360], ['scribe-amina', 420, 560], ['poet-rumi', 880, 560]],
+    player: [640, 620, 'back'],
+    labels: { default: [['npc', 'أَمِينُ المَكْتَبَةِ إِبْرَاهِيم', 'Librarian Ibrahim', 640, 294, 'SPACE talk'], ['mark', 420, 494]] },
+    goal: ['CHAPTER 2 · THE SCRIPT', 'Help Scribe Amina copy the lost verse'],
+  },
+  market: {
+    ground: 'g-sand', tufts: 24, seed: 11,
+    patches: [['pave', 0, 300, 1280, 150]],
+    items: [['house-arch', 30, 40], ['house-tall', 200, 20], ['house-big', 820, 40], ['house-blue', 1140, 120], ['stall-red', 330, 200], ['stall-blue', 440, 200], ['stall-orange', 550, 200], ['stall-green', 660, 200],
+      ['stall-blue', 330, 470], ['stall-orange', 440, 470], ['stall-red', 550, 470], ['rug-red', 780, 480], ['rug-blue', 880, 480], ['sack', 800, 450], ['sack', 830, 450], ['pot', 900, 450], ['gold-pot', 940, 450], ['camel', 1020, 470], ['camel', 1090, 520], ['palm', 60, 470], ['palm', 1180, 470], ['palm-small', 240, 560]],
+    npcs: [['trader-hassan', 500, 390], ['merchant-fatima', 700, 610]],
+    player: [620, 430, 'back'],
+    labels: { default: [['npc', 'التَّاجِرُ حَسَن', 'Trader Hassan', 500, 324, 'SPACE talk'], ['obj', 'جَمَل', 'camel', 1068, 460, 'E look']] },
+    goal: ['CHAPTER 3 · THE MARKETPLACE', 'Buy three things using Arabic numbers'],
+  },
+  farm: {
+    ground: 'g-grass', tufts: 0, seed: 5,
+    patches: [['path', 0, 330, 1280, 56], ['path', 560, 0, 56, 340], ['soil', 80, 420, 420, 220], ['soil', 700, 420, 460, 220]],
+    items: [['windmill', 740, 40], ['house-lime', 180, 60], ['oak', 20, 120], ['oak', 1130, 90], ['oak', 1000, 180], ['scarecrow', 280, 480], ['sheep', 960, 240], ['sheep', 1040, 270], ['sheep', 900, 280], ['flower', 520, 260], ['flower2', 640, 300], ['flower', 60, 660], ['flower2', 1210, 660]],
+    crops: [[100, 430, 12, 3, 'wheat'], [720, 430, 13, 3, 'corn']],
+    npcs: [['farmer-omar', 540, 450]],
+    player: [590, 560, 'back'],
+    labels: { default: [['npc', 'الفَلَّاحُ عُمَر', 'Farmer Omar', 540, 384, 'SPACE talk'], ['obj', 'قَمْح', 'wheat', 330, 424, 'E look'], ['obj', 'خَرُوف', 'sheep', 990, 224, '']] },
+    goal: ['SIDE STORY', 'Help Farmer Omar bring in the harvest'],
+  },
+  camp: {
+    ground: 'g-sand', tufts: 30, seed: 9, night: true,
+    patches: [],
+    items: [['tent', 200, 90], ['tent', 540, 40], ['tent', 900, 110], ['rug-red', 520, 370], ['rug-blue', 640, 460], ['rug-green', 470, 470], ['camel-rest', 1020, 420], ['camel', 1100, 520], ['camel-rest', 120, 470], ['acacia', 20, 180], ['acacia', 1080, 230], ['sack', 330, 330], ['pot', 360, 340], ['jar', 850, 330], ['palm-small', 1200, 60]],
+    fires: [[600, 404]],
+    npcs: [['wanderer-ali', 700, 430], ['poet-rumi', 500, 420]],
+    player: [620, 560, 'back'],
+    labels: { default: [['npc', 'الرَّحَّالَةُ عَلِيّ', 'Wanderer Ali', 700, 364, 'SPACE talk'], ['obj', 'نَار', 'fire', 624, 404, '']] },
+    goal: ['CHAPTER 2 · THE DESERT', 'Win the poetry duel at the fire'],
+  },
+  mountain: {
+    ground: 'g-grass', tufts: 0, seed: 13, filter: 'saturate(.8) hue-rotate(-8deg) brightness(.95)',
+    patches: [['path', 0, 360, 1280, 56], ['pave', 520, 250, 240, 240]],
+    items: [['house-stone', 180, 90], ['house-stone', 820, 90], ['fountain', 608, 318], ['spruce', 20, 40], ['spruce', 80, 120], ['spruce', 1150, 40], ['spruce', 1210, 140], ['spruce', 40, 460], ['spruce', 110, 540], ['spruce', 1140, 470], ['spruce', 1190, 560], ['spruce', 400, 560], ['spruce', 820, 580], ['rock', 960, 480], ['flower2', 520, 520], ['flower', 760, 520]],
+    npcs: [['healer-khadija', 700, 430]],
+    player: [620, 520, 'back'],
+    labels: { default: [['npc', 'الطَّبِيبَةُ خَدِيجَة', 'Healer Khadija', 700, 364, 'SPACE talk'], ] },
+    goal: ['CHAPTER 3 · THE PASS', 'Bring Healer Khadija three herbs'],
+    sky: true,
+  },
+  port: {
+    ground: 'g-sand', tufts: 18, seed: 17,
+    patches: [['sea', 0, 0, 1280, 300], ['foam', 0, 294, 1280, 8], ['deck', 560, 120, 96, 300], ['deck', 460, 120, 300, 64]],
+    items: [['boat', 360, 170], ['boat', 820, 150], ['fisher-house', 140, 330], ['fisher-house', 960, 330], ['palm', 40, 520], ['palm', 1190, 500], ['sack', 700, 440], ['jar', 730, 460], ['rug-blue', 440, 560]],
+    npcs: [['captain-rashid', 610, 360]],
+    player: [620, 520, 'back'],
+    labels: { default: [['npc', 'الرُّبَّانُ رَاشِد', 'Captain Rashid', 610, 294, 'SPACE talk'], ['obj', 'سَفِينَة', 'ship', 408, 164, 'E look'], ['obj', 'بَحْر', 'sea', 1060, 250, '']] },
+    goal: ['CHAPTER 4 · THE VOYAGE', 'Find Captain Rashid a crew'],
+  },
+  palace: {
+    ground: 'g-pave', tufts: 0, seed: 19,
+    patches: [],
+    grass9: [[40, 360, 400, 300], [840, 360, 400, 300]],
+    items: [['house-big', 400, 20], ['house-big', 736, 20], ['obelisk', 360, 170], ['obelisk', 1020, 170], ['fountain', 608, 400], ['palm', 80, 380], ['palm', 330, 420], ['palm', 880, 380], ['palm', 1130, 420], ['flower', 180, 520], ['flower2', 240, 560], ['flower', 1000, 520], ['flower2', 1060, 560], ['rug-red', 590, 560]],
+    npcs: [['vizier-abbas', 640, 360]],
+    player: [640, 640, 'back'],
+    labels: { default: [['npc', 'الوَزِيرُ عَبَّاس', 'Vizier Abbas', 640, 294, 'SPACE talk']] },
+    goal: ['CHAPTER 5 · THE COURT', 'Earn an audience with the Vizier'],
+  },
+  interior: { interior: true },
+};
+
+function img(name, x, y, z = Z) {
+  const [w, h] = NATIVE[name];
+  const flat = name.startsWith('rug') || name.startsWith('tuft');
+  return `<img class="spr ${flat ? '' : 'shadow'}" src="${A(name)}" style="left:${x}px;top:${y}px;width:${w * z}px;height:${h * z}px;z-index:${flat ? 5 : Math.round(y + h * z)}">`;
+}
+function npc(id, x, y, file = 'npc-' + id) {
+  return `<img class="spr" src="${A(file)}" style="left:${x - 17}px;top:${y - NPC_H}px;height:${NPC_H}px;z-index:${y};filter:drop-shadow(0 4px 0 rgba(70,35,20,.28))">`;
+}
+function tag(t) {
+  if (t[0] === 'mark') return `<div class="mark" style="left:${t[1]}px;top:${t[2]}px">!</div>`;
+  if (t[0] === 'num') return `<div style="position:absolute;left:${t[2]}px;top:${t[3]}px;z-index:995;width:30px;height:30px;border-radius:50%;background:#fff;color:#241310;border:3px solid #241310;display:grid;place-items:center;font:12px var(--font-title)">${t[1]}</div>`;
+  const [kind, ar, en, x, y, act] = t;
+  return `<div class="tag ${kind === 'obj' ? 'obj' : ''}" style="left:${x}px;top:${y}px"><div class="plate"><span class="ar">${ar}</span><span class="en">${en}</span></div><div class="tail"></div>${act ? `<span class="kchip act">${act}</span>` : ''}</div>`;
+}
+function hud(goal) {
+  return `<div class="hud-tl panel-dark"><div class="lvl"><b>2</b><small>LEVEL</small></div><div class="hud-stats"><div class="xpbar"><i style="width:64%"></i></div><div class="hud-nums"><span><b>42</b> words</span><span><b>30</b> dirhams</span><span><b>1</b>/8 pages</span></div></div></div>
+  <div class="hud-tr"><div class="hbtn"><span class="ic"><img src="${A('sack')}"></span>BAG<span class="k">B</span></div><div class="hbtn"><span class="ic" style="font:18px var(--font-title);color:var(--accent-light);line-height:26px">▤</span>PAGES<span class="k">P</span></div><div class="hbtn"><span class="ic" style="font:18px var(--font-title);color:var(--accent-light);line-height:26px">≡</span>MENU<span class="k">ESC</span></div></div>
+  ${goal ? `<div class="goal panel-dark"><div class="arrow">▲</div><div class="txt"><small>${goal[0]}</small>${goal[1]}</div></div>` : ''}`;
+}
+
+function buildInterior() {
+  return `<div class="world" style="background:#140d1d">
+    <div style="position:absolute;left:240px;top:60px;width:800px;height:120px;background:linear-gradient(#6b3a2a,#4a2920);border:4px solid #241310;border-bottom:0"></div>
+    <div style="position:absolute;left:300px;top:80px;width:70px;height:60px;background:#7fc8e8;border:6px solid #241310;box-shadow:inset 0 -20px 0 #5aaed0"></div>
+    <div style="position:absolute;left:910px;top:80px;width:70px;height:60px;background:#7fc8e8;border:6px solid #241310;box-shadow:inset 0 -20px 0 #5aaed0"></div>
+    <div class="planks" style="position:absolute;left:240px;top:180px;width:800px;height:460px;border:4px solid #241310;border-top:0;box-shadow:inset 0 14px 0 rgba(0,0,0,.25)"></div>
+    <div style="position:absolute;left:420px;top:140px;width:200px;height:12px;background:#6a3d2e;border:3px solid #241310;z-index:150"></div>
+    <div style="position:absolute;left:700px;top:140px;width:160px;height:12px;background:#6a3d2e;border:3px solid #241310;z-index:150"></div>
+    ${img('rug-red', 568, 360, 3)}${img('rug-green', 280, 470)}
+    ${img('pot', 440, 110)}${img('jar', 480, 110)}${img('gold-pot', 530, 110)}${img('jar', 570, 110)}${img('sack', 720, 110)}${img('pot', 760, 110)}${img('gold-pot', 810, 110)}
+    ${img('sack', 270, 200)}${img('sack', 300, 212)}${img('pot', 950, 200)}${img('jar', 980, 212)}${img('jar', 300, 560)}
+    ${img('chest', 960, 440)}
+    ${npc('merchant-fatima', 640, 330)}
+    ${npc('player', 640, 560, 'player-back')}
+    <div style="position:absolute;left:600px;top:636px;width:80px;height:24px;background:#8b5b24;border:3px solid #241310"></div>
+    ${tag(['npc', 'التَّاجِرَةُ فَاطِمَة', 'Merchant Fatima', 640, 262, 'SPACE talk'])}
+    ${tag(['obj', 'بَاب', 'door · exit', 640, 628, ''])}
+    ${hud(['FATIMA\u2019S HOUSE', 'Ask Fatima what she sells'])}
+  </div>`;
+}
+
+function buildScene(el) {
+  const s = SCENES[el.dataset.scene];
+  if (s.interior) { el.outerHTML = buildInterior(); return; }
+  const r = rng(s.seed);
+  let h = '';
+  if (s.sky) h += `<div class="patch" style="left:0;top:0;width:1280px;height:70px;background:linear-gradient(#9aa7b8,#7c8b73);z-index:1"></div>`;
+  for (const [k, x, y, w, hh] of s.patches) h += `<div class="patch ${k === 'pave' ? 'pave' : k === 'sea' ? 'sea' : k}" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;z-index:2"></div>`;
+  for (const [x, y, w, hh] of s.grass9 || []) h += `<div class="grass9" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;z-index:2"></div>`;
+  for (const [x, y, w, hh] of s.ponds || []) h += `<div class="pond" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;z-index:3"></div>`;
+  for (let i = 0; i < s.tufts; i++) h += img(r() > .5 ? 'tuft' : 'tuft2', Math.floor(r() * 1240), Math.floor(r() * 690)).replace(/z-index:\d+/, 'z-index:4');
+  for (const [x, y, cols, rows, crop] of s.crops || []) for (let c = 0; c < cols; c++) for (let rr = 0; rr < rows; rr++) h += img(crop, x + c * 32, y + rr * 66);
+  for (const [n, x, y] of s.items) h += img(n, x, y);
+  for (const [x, y] of s.fires || []) h += `<div class="fire" style="left:${x}px;top:${y}px;z-index:${y + 32}"></div>`;
+  for (const [id, x, y] of s.npcs) h += npc(id, x, y);
+  if (s.player) h += npc('player', s.player[0], s.player[1], s.player[2] === 'back' ? 'player-back' : 'player');
+  const inner = `<div style="position:absolute;inset:0;${s.filter ? 'filter:' + s.filter : ''}">${h}</div>`;
+  const labels = (s.labels[el.dataset.labels || 'default'] || []).map(tag).join('');
+  el.classList.add(s.ground);
+  el.innerHTML = inner + (s.night ? '<div class="night"></div>' : '') + labels + (el.dataset.hud === 'off' ? '' : hud(el.dataset.labels === 'none' ? null : s.goal));
+}
+
+document.querySelectorAll('.world[data-scene]').forEach(buildScene);
+
+/* route list */
+const ROUTE = [['قَرْيَةُ الوَاحَةِ', 'Oasis Village', 'Elder Tariq', 'Letters and greetings', 'here'], ['المَكْتَبَةُ القَدِيمَةُ', 'Ancient Library', 'Librarian Ibrahim', 'Reading · Quran words first', 'next'], ['مُخَيَّمُ البَدْوِ', 'Bedouin Camp', 'Wanderer Ali', 'Poetry (your extra focus), moved earlier', ''], ['سُوقُ الصَّحْرَاءِ', 'Desert Marketplace', 'Trader Hassan', 'Numbers and buying', ''], ['الحُقُولُ', 'Farmlands', 'Farmer Omar', 'Nature and verbs', ''], ['قَرْيَةُ الجَبَلِ', 'Mountain Village', 'Healer Khadija', 'Body and health', ''], ['المِينَاءُ', 'Coastal Port', 'Captain Rashid', 'Travel and the past', ''], ['القَصْرُ المَلَكِيُّ', 'Royal Palace', 'Vizier Abbas', 'Formal and Classical', '']];
+document.getElementById('route').innerHTML = ROUTE.map((w, i) => `<div style="display:grid;grid-template-columns:34px 1fr 200px;align-items:center;gap:12px;padding:6px 10px;background:${w[4] === 'here' ? '#ffe7a6' : 'var(--surface-panel-light)'};border:2px solid var(--surface-frame-deep)"><span class="title" style="font-size:12px">${i + 1}</span><span><span class="ar" style="font-size:20px;font-weight:700">${w[0]}</span> &nbsp;<span style="font-size:12px">${w[1]}</span></span><span style="font-size:11px;color:var(--ink-muted)">${w[3]}</span></div>`).join('');
+
+/* manuscript book */
+document.getElementById('book').innerHTML = ROUTE.map((w, i) => i === 0
+  ? `<div style="height:190px;background:radial-gradient(ellipse at 50% 40%,#fbe9c0,#e7c386 80%);border:3px solid var(--surface-frame);padding:14px;text-align:center;box-shadow:0 0 0 4px var(--accent-light)"><div style="font:9px var(--font-title);color:var(--ink-muted)">PAGE 1</div><div class="ar" style="font-family:var(--font-ar-title);font-size:34px;color:#5b2a14;margin:10px 0">صَفْحَةُ الحُرُوفِ</div><div style="font-size:12px">Page of Letters</div><div style="font-size:10px;color:var(--ink-muted);margin-top:6px">Elder Tariq · Oasis</div></div>`
+  : `<div style="height:190px;background:var(--surface-panel-shade);border:3px dashed var(--surface-frame-soft);padding:14px;text-align:center;opacity:.8"><div style="font:9px var(--font-title);color:var(--ink-muted)">PAGE ${i + 1}</div><div style="font:34px var(--font-title);color:var(--surface-frame-soft);margin:22px 0 14px">?</div><div style="font-size:12px">${w[2]}</div><div style="font-size:10px;color:var(--ink-muted);margin-top:6px">${w[1]}</div></div>`).join('');
+
+/* bag */
+const BAG = [['gold-pot', 'كَأْس', 'cup', 1, true], ['sack', 'تَمْر', 'dates', 5], ['jar', 'جَرَّة', 'jar', 2], ['rug-blue', 'سَجَّادَة', 'rug', 1], ['wheat', 'قَمْح', 'wheat', 3], ['carrot', 'جَزَر', 'carrot', 4], ['flower', 'زَهْرَة', 'flower', 2], ['chest', 'صُنْدُوق', 'box', 1], ['pot', 'قِدْر', 'pot', 1], ['rock', 'حَجَر', 'stone', 6]];
+document.getElementById('bag').innerHTML = BAG.map(b => `<div class="slot ${b[4] ? 'sel' : ''}"><div><img src="${A(b[0])}"><span class="ar">${b[1]}</span><span class="en">${b[2]} ×${b[3]}</span></div></div>`).join('');
+
+/* world map */
+const LOCS = [['قَرْيَةُ الوَاحَةِ', 'Oasis Village', 50, 62, 'palm', 'here', 'I'], ['المَكْتَبَةُ القَدِيمَةُ', 'Ancient Library', 36, 42, 'temple', '', 'II'], ['سُوقُ الصَّحْرَاءِ', 'Marketplace', 64, 44, 'stall-orange', 'lock', 'III'], ['مُخَيَّمُ البَدْوِ', 'Bedouin Camp', 24, 70, 'tent', 'lock', 'IV'], ['الحُقُولُ', 'Farmlands', 74, 72, 'windmill', 'lock', 'V'], ['قَرْيَةُ الجَبَلِ', 'Mountain Village', 18, 24, 'spruce', 'lock', 'VI'], ['المِينَاءُ', 'Coastal Port', 86, 30, 'boat', 'lock', 'VII'], ['القَصْرُ المَلَكِيُّ', 'Royal Palace', 52, 18, 'house-big', 'lock', 'VIII']];
+const sheet = document.getElementById('mapsheet');
+const paths = [[0, 1], [0, 2], [0, 3], [2, 4], [1, 5], [2, 6], [1, 7], [2, 7]];
+sheet.innerHTML = `<svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%">${paths.map(([a, b]) => `<line x1="${LOCS[a][2]}" y1="${LOCS[a][3]}" x2="${LOCS[b][2]}" y2="${LOCS[b][3]}" stroke="#8b5b24" stroke-width=".5" stroke-dasharray="1.2 1" vector-effect="non-scaling-stroke" style="stroke-width:4px"/>`).join('')}</svg>
+  <div style="position:absolute;right:30px;top:14px;text-align:right"><div class="title" style="font-size:14px;color:var(--ink)">The Land of the Manuscript</div><div style="font-size:11px;color:var(--ink-muted);margin-top:6px">Gold outline: you are here · grey: locked</div></div>
+  <div style="position:absolute;left:30px;bottom:18px;width:120px;height:120px;border-radius:50%;border:3px solid #8b5b24;display:grid;place-items:center;font:11px var(--font-title);color:#8b5b24">N<br>▲</div>` +
+  LOCS.map(l => `<div class="loc ${l[5]}" style="left:${l[2]}%;top:${l[3]}%"><div class="pin"><img src="${A(l[4])}"></div><span class="page">${l[6]}</span><span class="ar">${l[0]}</span><span class="en">${l[1]}</span></div>`).join('');
+
+/* pause */
+document.getElementById('pause').innerHTML = [['Continue', 'ESC'], ['Manuscript pages', 'P'], ['Word journal', 'J'], ['Daily review · 3 due', 'R'], ['Bag', 'B'], ['World map', 'M'], ['Save game', ''], ['Settings', ''], ['Main menu', '']].map((p, i) => `<div class="btn ${i === 0 ? 'primary' : ''}" style="justify-content:space-between">${p[0]}${p[1] ? `<span class="k">${p[1]}</span>` : ''}</div>`).join('');
+
+/* settings */
+document.getElementById('settings').innerHTML = [['Main focus', 'The Quran', 'pick'], ['Extra focus', 'Poetry', 'pick'], ['Show vowel marks (tashkeel)', '', 'on'], ['Show how to say it (transliteration)', 'fades out after Level 3', 'on'], ['Show English under Arabic', '', 'on'], ['Arabic text size', 'Large', 'pick'], ['Daily goal', '15 minutes', 'pick'], ['Voice speed', 'Normal', 'pick'], ['Sound effects and ambience', 'No music, as always', 'on']].map(s => `<div style="display:flex;justify-content:space-between;align-items:center;padding:11px 4px;border-bottom:2px solid var(--surface-panel-shade)"><div><div style="font-size:14px">${s[0]}</div>${s[1] && s[2] === 'on' ? `<div style="font-size:11px;color:var(--ink-muted);margin-top:3px">${s[1]}</div>` : ''}</div>${s[2] === 'on' ? '<div class="toggle on"></div>' : `<span class="pill">◀ ${s[1]} ▶</span>`}</div>`).join('');
+
+/* viewer */
+const screens = [...document.querySelectorAll('.screen')];
+const nav = document.getElementById('nav');
+let lastGroup = '';
+screens.forEach((s, i) => {
+  if (s.dataset.group !== lastGroup) { lastGroup = s.dataset.group; nav.insertAdjacentHTML('beforeend', `<div class="grp">${lastGroup}</div>`); }
+  const b = document.createElement('button');
+  b.innerHTML = `<span class="n">${i + 1}</span>${s.dataset.title}`;
+  b.onclick = () => show(i);
+  nav.appendChild(b);
+});
+const btns = [...nav.querySelectorAll('button')];
+let cur = 0;
+function show(i) {
+  cur = (i + screens.length) % screens.length;
+  screens.forEach((s, j) => s.classList.toggle('on', j === cur));
+  btns.forEach((b, j) => b.classList.toggle('on', j === cur));
+  document.getElementById('ct').textContent = `${cur + 1} / ${screens.length}`;
+  document.getElementById('cd').innerHTML = `<b>${screens[cur].dataset.title}.</b> ${screens[cur].dataset.note}`;
+  btns[cur].scrollIntoView({ block: 'nearest' });
+  history.replaceState(null, '', '#' + (cur + 1));
+}
+function fit() {
+  const w = document.getElementById('wrap'), st = document.getElementById('stage');
+  const sc = Math.min((w.clientWidth - 40) / 1280, (w.clientHeight - 40) / 720);
+  st.style.transform = `scale(${sc})`;
+  st.style.left = (w.clientWidth - 1280 * sc) / 2 + 'px';
+  st.style.top = (w.clientHeight - 720 * sc) / 2 + 'px';
+}
+addEventListener('resize', fit);
+addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { show(cur + 1); e.preventDefault(); } if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { show(cur - 1); e.preventDefault(); } });
+fit();
+show(Math.max(0, (parseInt(location.hash.slice(1)) || 1) - 1));
+</script>
+</body>
+</html>
