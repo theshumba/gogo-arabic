@@ -92,4 +92,8 @@ headb = Image.open(os.path.join(PUB, 'sprites', 'player', 'heads', 'kufi.png')).
 bodyb.alpha_composite(headb)
 bbox_crop(bodyb).save(os.path.join(OUT, 'player-back.png'))
 
+import shutil
+shutil.copy(os.path.join(PUB, 'backgrounds', 'pixel-fishes.gif'), os.path.join(OUT, 'pixel-fishes.gif'))
+shutil.copy(os.path.join(PUB, 'fonts', 'PixeloidSans.ttf'), os.path.join(OUT, 'PixeloidSans.ttf'))
+
 print('wrote', len(os.listdir(OUT)), 'files to', OUT)
