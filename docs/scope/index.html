@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · the full scope</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('../mockups/assets/PixeloidSans.ttf') format('truetype'); }
+:root {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-light: #f0ce78; --p-gold-dark: #8b5b24;
+  --p-green: #477947; --p-blue: #2f6f9e; --p-purple: #6b4aa3; --p-red: #a64232; --p-night: #16121c;
+
+  --bg: var(--p-night); --bg-soft: #1d1823; --bg-line: #2d2535;
+  --surface: var(--p-parch); --surface-light: var(--p-parch-light); --surface-shade: var(--p-parch-shade);
+  --frame: var(--p-wood-deep); --ink: var(--p-ink); --ink-muted: var(--p-ink-muted);
+  --ink-on-dark: #efe4f5; --ink-on-dark-muted: #a896b8;
+  --accent: var(--p-gold); --accent-light: var(--p-gold-light); --accent-dark: var(--p-gold-dark);
+  --status-have: var(--p-green); --status-part: var(--p-blue); --status-new: var(--p-purple); --status-you: var(--p-red);
+  --font-title: 'Press Start 2P', monospace; --font-ui: 'Pixeloid', system-ui, sans-serif; --font-ar: 'Noto Naskh Arabic', 'Amiri', serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--ink-on-dark); font: 15px/1.6 var(--font-ui); }
+img { image-rendering: pixelated; }
+.layout { display: grid; grid-template-columns: 250px 1fr; min-height: 100vh; }
+nav { position: sticky; top: 0; height: 100vh; overflow-y: auto; background: var(--bg-soft); border-right: 2px solid var(--bg-line); padding: 22px 16px; }
+nav h1 { font: 12px/1.7 var(--font-title); color: var(--accent-light); margin-bottom: 14px; }
+nav a { display: block; color: #d9cde3; text-decoration: none; font-size: 13px; padding: 6px 8px; border-radius: 4px; }
+nav a:hover { background: #2a2331; }
+nav .n { color: #7d6d8c; display: inline-block; width: 24px; }
+main { padding: 40px 56px 120px; max-width: 1240px; }
+section { margin-bottom: 70px; scroll-margin-top: 20px; }
+h2 { font: 18px/1.6 var(--font-title); color: var(--accent-light); margin-bottom: 8px; }
+h3 { font: 12px/1.6 var(--font-title); color: var(--accent-light); margin: 30px 0 12px; }
+.lead { font-size: 17px; color: var(--ink-on-dark); max-width: 860px; margin-bottom: 20px; }
+p { max-width: 860px; margin-bottom: 12px; color: #d9cde3; }
+.ar { font-family: var(--font-ar); direction: rtl; unicode-bidi: isolate; }
+.hero { background: radial-gradient(ellipse at 30% 0%, #3b2440, var(--bg) 70%); border: 2px solid var(--bg-line); padding: 40px; margin-bottom: 50px; }
+.hero .ar { font-size: 46px; color: var(--accent-light); line-height: 1.4; }
+.hero h2 { font-size: 22px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; margin: 22px 0; }
+.stat { background: var(--surface); color: var(--ink); border: 3px solid var(--accent); box-shadow: 0 0 0 3px var(--frame); padding: 14px 16px; }
+.stat b { display: block; font: 20px var(--font-title); margin-bottom: 6px; }
+.stat span { font-size: 13px; color: var(--ink-muted); }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 14px 0 24px; font-size: 13px; }
+.chip { display: inline-block; font-size: 11px; padding: 2px 8px; color: #fff; border: 2px solid var(--frame); white-space: nowrap; }
+.chip.have { background: var(--status-have); } .chip.part { background: var(--status-part); } .chip.new { background: var(--status-new); } .chip.you { background: var(--status-you); }
+.chip.size { background: var(--surface-light); color: var(--ink); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+.card { background: var(--surface); color: var(--ink); border: 3px solid var(--frame); padding: 14px 16px; box-shadow: 4px 4px 0 rgba(0,0,0,.35); }
+.card h4 { font-size: 15px; margin-bottom: 4px; }
+.card p { color: var(--ink-muted); font-size: 13.5px; margin: 0 0 10px; }
+.card .chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.worlds { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+.world { background: var(--surface); color: var(--ink); border: 3px solid var(--frame); overflow: hidden; }
+.world .top { background: var(--p-wood); color: var(--ink-on-dark); padding: 10px 14px; }
+.world .top .ar { font-size: 26px; font-weight: 700; display: block; line-height: 1.4; }
+.world .top small { color: var(--accent-light); font-size: 11px; }
+.world ul { list-style: none; padding: 12px 14px; font-size: 13px; }
+.world li { padding: 3px 0; border-bottom: 1px dashed var(--surface-shade); }
+.world li b { color: var(--ink); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 14px; }
+.pack { background: var(--bg-soft); border: 2px solid var(--bg-line); }
+.pack img { display: block; width: 100%; height: 130px; object-fit: cover; object-position: left top; background: #282030; }
+.pack div { padding: 8px 10px; font-size: 12px; display: flex; justify-content: space-between; gap: 10px; }
+.pack div b { color: var(--accent-light); font-weight: normal; }
+.pack div span { color: var(--ink-on-dark-muted); white-space: nowrap; }
+table { width: 100%; border-collapse: collapse; background: var(--surface); color: var(--ink); border: 3px solid var(--frame); }
+td, th { padding: 10px 12px; text-align: left; border-bottom: 2px solid var(--surface-shade); font-size: 13.5px; vertical-align: top; }
+th { font-size: 11px; letter-spacing: 1px; color: var(--ink-muted); font-weight: normal; background: var(--surface-light); }
+.phase { display: grid; grid-template-columns: 70px 1fr; gap: 18px; background: var(--surface); color: var(--ink); border: 3px solid var(--frame); padding: 16px 18px; margin-bottom: 12px; }
+.phase .num { font: 26px var(--font-title); color: var(--accent-dark); }
+.phase h4 { font-size: 16px; margin-bottom: 4px; }
+.phase p { color: var(--ink-muted); margin: 0 0 6px; font-size: 13.5px; }
+.phase .gate { font-size: 12px; color: var(--p-red); }
+.callout { background: #2a1d24; border-left: 5px solid var(--accent); padding: 14px 18px; margin: 16px 0; max-width: 900px; color: #eadbd0; }
+.phone { display: grid; grid-template-columns: 260px 1fr; gap: 30px; align-items: start; }
+.device { width: 250px; height: 500px; border-radius: 30px; background: #0d0a14; border: 8px solid #3a3043; padding: 18px 14px; position: relative; }
+.device .scr { background: var(--surface); height: 100%; border-radius: 14px; padding: 16px 12px; color: var(--ink); text-align: center; }
+.device .ar { font-size: 48px; font-weight: 700; line-height: 1.4; }
+.device .opt { background: var(--surface-light); border: 2px solid var(--frame); padding: 8px; margin: 8px 0; font-size: 13px; }
+.device .opt.ok { background: #dce6c7; border-color: var(--p-green); }
+.sync { font-size: 11px; background: var(--p-wood); color: var(--accent-light); padding: 6px; margin-top: 12px; border-radius: 6px; }
+</style>
+</head>
+<body>
+<div class="layout">
+<nav id="nav"><h1>Gogo Arabic<br>full scope</h1></nav>
+<main>
+
+<div class="hero">
+  <div class="ar">يَلَّا عَرَبِي</div>
+  <h2>Everything that will be built</h2>
+  <p class="lead">This page covers the whole job. The asset library now on your computer comes first, then every part of the game that gets built, then the phone companion, what needs your hands, and the order of work. The look and the screens are already approved in the mockups. This page is about everything behind them.</p>
+  <div class="stats" id="stats"></div>
+  <div class="legend"><span><span class="chip have">Already in the code</span> exists, needs connecting and polish</span><span><span class="chip part">Partly there</span> some pieces exist</span><span><span class="chip new">New</span> built from scratch</span><span><span class="chip you">Needs you</span> I can't do it without you</span></div>
+</div>
+
+<section id="s-goal" data-nav="The goal">
+  <h2>1 · The goal</h2>
+  <p class="lead">An Arabic RPG that plays like Pokemon Black, White or Platinum and feels as deep as a big open-world game. Each world is packed with life and sound, with something to do on every screen. Every player's story is shaped by their level, their focus and their own memory, and they learn real Classical and Modern Standard Arabic without it ever feeling like a lesson.</p>
+  <p>It plays on a computer, online and offline. A phone companion app, in the style of Duolingo, feeds progress back into the computer game. There's no music, no faces, no deity characters and no romance. Chests are earned and never sold.</p>
+</section>
+
+<section id="s-assets" data-nav="The asset library">
+  <h2>2 · The asset library</h2>
+  <p class="lead">Everything I could find that is free to use has been downloaded into <code>asset-library/</code> in the game folder. It stays on your computer and is kept out of GitHub.</p>
+  <table>
+    <tr><th>WHAT</th><th>AMOUNT</th><th>WHERE IT CAME FROM</th></tr>
+    <tr><td><b>Art you already own</b> (Kenmi packs, Pipoya characters, faceless NPCs, older tilesets)</td><td>1,486 images</td><td>Already in the game. The Desktop art handoff and the <code>arabic-game-clean-room</code> repo hold the same files, so nothing new was there.</td></tr>
+    <tr><td><b>New free art packs</b> (desert, interiors, nature, coast, characters, effects, icons)</td><td id="t-newart"></td><td>itch.io, OpenGameArt and Kenney. Only packs that are free for commercial use were downloaded. Each pack folder has a SOURCE.txt with its link.</td></tr>
+    <tr><td><b>Ambience and sound effects</b></td><td>731 sounds</td><td>BigSoundBank (all free, CC0), Kenney audio packs, OpenGameArt</td></tr>
+    <tr><td><b>Quran recitation, verse by verse</b></td><td>1,179 verses, 2 reciters</td><td>EveryAyah: Husary teaching recitation (repeats each verse for learners) and Alafasy. Al-Fatiha and Juz Amma for now.</td></tr>
+    <tr><td><b>Quran word by word</b></td><td>2,337 words (downloading)</td><td>Quran.com word audio for Al-Fatiha and Juz Amma. Each word is spoken on its own.</td></tr>
+    <tr><td><b>Quran text and word meanings</b></td><td>All 114 surahs</td><td>Quran.com (Arabic, English meaning and transliteration for every word) and Tanzil text</td></tr>
+    <tr><td><b>Arabic word pronunciations</b></td><td>13,756 recordings (downloading)</td><td>Lingua Libre (Wikimedia), real speakers saying single words. Wikimedia limits the speed, so this takes a few hours.</td></tr>
+  </table>
+  <div class="callout"><b>Your disk is almost full.</b> About 3 GB is free, so I only downloaded Juz Amma for the Quran audio. The full Quran for both reciters is roughly 2 to 3 GB more, and the scripts are ready to fetch it (<code>FULL=1</code>) once you clear space.</div>
+  <h3>Every art pack, at a glance</h3>
+  <div class="gallery" id="gallery"></div>
+  <h3>Art that is still missing</h3>
+  <div class="cards">
+    <div class="card"><h4>Kenmi's newest updates (interiors part 1 and 2)</h4><p>Kenmi keeps adding to the Cute Fantasy pack. Updates 13 and 14 added full house interiors, and your copy predates them. As the owner you can download the latest version free from your itch.io library.</p><div class="chips"><span class="chip you">Needs you</span></div></div>
+    <div class="card"><h4>A real palace building</h4><p>None of the packs has one. I'll build one from pieces (walls, arches, domes, towers) and draw what's missing.</p><div class="chips"><span class="chip new">New</span><span class="chip size">Medium</span></div></div>
+    <div class="card"><h4>A camel you can ride</h4><p>Built from the camel sheet and the horse-riding pose, animated in four directions.</p><div class="chips"><span class="chip new">New</span><span class="chip size">Medium</span></div></div>
+    <div class="card"><h4>Characters redrawn</h4><p>The current NPCs have blocky hats and look crude up close. They need a matching faceless set. I can edit and recolour the new character packs, but a top-quality set needs a pixel artist.</p><div class="chips"><span class="chip part">Partly there</span><span class="chip you">Artist is your call</span></div></div>
+    <div class="card"><h4>Arabic details</h4><p>Lanterns, mashrabiya screens, mosaic tiles, arches, brass trays, dallah coffee pots, sacks of spice and awnings. Drawn by me at 16 pixels to match.</p><div class="chips"><span class="chip new">New</span><span class="chip size">Medium</span></div></div>
+    <div class="card"><h4>Sixty more sounds from Freesound</h4><p>The best bazaar, camel and oasis recordings are on Freesound, and it needs a free account to download. If you make one, I'll fetch them all.</p><div class="chips"><span class="chip you">Needs you</span></div></div>
+  </div>
+</section>
+
+<section id="s-foundations" data-nav="Foundations">
+  <h2>3 · Foundations</h2>
+  <p class="lead">You won't see these, but everything else rests on them.</p>
+  <div class="cards" data-cards="foundations"></div>
+</section>
+
+<section id="s-start" data-nav="The first 15 minutes">
+  <h2>4 · The first 15 minutes</h2>
+  <p class="lead">Exactly as in the approved mockups.</p>
+  <div class="cards" data-cards="start"></div>
+</section>
+
+<section id="s-worlds" data-nav="The eight worlds">
+  <h2>5 · The eight worlds, made big</h2>
+  <p class="lead">Each world grows from one screen to between four and six, split into districts, with interiors you can enter and life everywhere. The game only loads the part you're in, so it stays fast.</p>
+  <div class="worlds" id="worlds"></div>
+  <h3>What fills every world</h3>
+  <div class="cards" data-cards="life"></div>
+</section>
+
+<section id="s-story" data-nav="Story and masters">
+  <h2>6 · Story, masters and your own path</h2>
+  <div class="cards" data-cards="story"></div>
+</section>
+
+<section id="s-learning" data-nav="The learning engine">
+  <h2>7 · The learning engine</h2>
+  <p class="lead">It follows each player's memory, so no two players get the same words at the same time.</p>
+  <div class="cards" data-cards="learning"></div>
+  <h3>The five focus paths</h3>
+  <table>
+    <tr><th>FOCUS</th><th>WHAT CHANGES</th><th>AUDIO AND TEXT</th></tr>
+    <tr><td><span class="ar" style="font-size:22px">القُرْآن</span> The Quran</td><td>Quran words come first, and masters use short verses. Imam Muhammad becomes your extra mentor. There's recitation practice with the teaching recitation, and the word journal filters by surah.</td><td>Husary teaching recitation, Alafasy, word-by-word audio, Quran.com word meanings</td></tr>
+    <tr><td><span class="ar" style="font-size:22px">الشِّعْر</span> Poetry</td><td>The Bedouin camp comes earlier in your route. There are poetry duels, rhythm and rhyme games, and Poet Rumi as your mentor.</td><td>Poems still to be sourced and checked. None will be invented.</td></tr>
+    <tr><td><span class="ar" style="font-size:22px">الفُصْحَى المُعَاصِرَة</span> News and media</td><td>Signs, notices, a town crier with the news, and newspaper reading quests. Scribe Amina is your mentor.</td><td>Lingua Libre recordings plus a computer voice for sentences</td></tr>
+    <tr><td><span class="ar" style="font-size:22px">التُّرَاث</span> Classical texts</td><td>Library quests and old books, with extra grammar. Librarian Ibrahim is your mentor.</td><td>Texts need sourcing and a scholar's check</td></tr>
+    <tr><td><span class="ar" style="font-size:22px">الحَيَاة اليَوْمِيَّة</span> Everyday life</td><td>Food, family, travel and shopping, with more haggling and errands. Merchant Fatima is your mentor.</td><td>Lingua Libre recordings</td></tr>
+  </table>
+</section>
+
+<section id="s-activities" data-nav="Things to do">
+  <h2>8 · Things to do besides the story</h2>
+  <p class="lead">So nobody gets bored. Every activity teaches Arabic.</p>
+  <div class="cards" data-cards="activities"></div>
+</section>
+
+<section id="s-rewards" data-nav="Battles and rewards">
+  <h2>9 · Battles, rewards and events</h2>
+  <div class="cards" data-cards="rewards"></div>
+</section>
+
+<section id="s-phone" data-nav="The phone companion">
+  <h2>10 · The phone companion</h2>
+  <div class="phone">
+    <div class="device"><div class="scr">
+      <div style="font:9px var(--font-title);color:var(--ink-muted)">GOGO POCKET · DAILY</div>
+      <div class="ar">كِتَاب</div>
+      <div style="font-size:12px;color:var(--ink-muted)">What does this mean?</div>
+      <div class="opt">house</div><div class="opt ok">book</div><div class="opt">water</div>
+      <div style="font-size:11px;margin-top:10px">Streak 14 · 6 of 10 today</div>
+      <div class="sync">Synced: +1 chest waiting in your game</div>
+    </div></div>
+    <div>
+      <p class="lead">The full game stays on the computer, where the world has room to breathe. The phone gets its own small app called Gogo Pocket, built for five minutes on the bus.</p>
+      <div class="cards" data-cards="phone" style="grid-template-columns:1fr 1fr"></div>
+      <div class="callout">Checking recitation the way Tarteel does is the hardest item on this page. It needs speech recognition trained on Quranic Arabic, and good results may need a paid service. I would try it last and show you honest results before promising it.</div>
+    </div>
+  </div>
+</section>
+
+<section id="s-sound" data-nav="Sound">
+  <h2>11 · Sound</h2>
+  <div class="cards" data-cards="sound"></div>
+</section>
+
+<section id="s-quality" data-nav="Quality and checks">
+  <h2>12 · Quality and checks</h2>
+  <div class="cards" data-cards="quality"></div>
+</section>
+
+<section id="s-you" data-nav="What needs you">
+  <h2>13 · What needs your hands</h2>
+  <table>
+    <tr><th>WHAT</th><th>WHY</th><th>WHEN</th></tr>
+    <tr><td>Free up disk space (aim for 20 GB)</td><td>Only about 3 GB is free. The full Quran audio, the bigger worlds and phone builds all need room.</td><td>Before the full downloads</td></tr>
+    <tr><td>Download the latest Kenmi packs from your itch.io library</td><td>You get the new interiors and furniture. Put the zips in <code>~/Downloads</code> and I'll take it from there.</td><td>Before the interiors are built</td></tr>
+    <tr><td>Make a free Freesound account and API key</td><td>So I can download the best bazaar, camel and oasis recordings</td><td>Any time</td></tr>
+    <tr><td>Choose a computer voice service (Azure or Google)</td><td>Audio for every sentence and any word Lingua Libre doesn't have. About £15 per million letters, and the first half million a month is free.</td><td>Before the sentence audio</td></tr>
+    <tr><td>Decide on a pixel artist for the characters</td><td>A top-quality faceless cast. Your Upwork brief is already written.</td><td>After the Oasis slice</td></tr>
+    <tr><td>An Arabic teacher and a scholar to review</td><td>The level matches, the Arabic register and how the Quran is used</td><td>Before real players</td></tr>
+    <tr><td>Apple and Google developer accounts</td><td>Only if Gogo Pocket goes into the app stores. It can start as a web app you add to your home screen.</td><td>Phone phase</td></tr>
+    <tr><td>Where it will be hosted</td><td>Accounts and cloud saves need a small server. Firebase is the simplest choice.</td><td>Foundations phase</td></tr>
+  </table>
+</section>
+
+<section id="s-order" data-nav="Order of work">
+  <h2>14 · Order of work</h2>
+  <p class="lead">Each phase ends with you playing it and saying yes or no. Nothing is pushed or published without your approval.</p>
+  <div id="phases"></div>
+</section>
+
+<section id="s-risks" data-nav="Honest risks">
+  <h2>15 · Honest risks</h2>
+  <div class="cards">
+    <div class="card"><h4>Character art is the ceiling</h4><p>The worlds can look great with the packs we have. Up close, the characters will look weaker than everything around them until they're redrawn.</p></div>
+    <div class="card"><h4>Mixing art packs</h4><p>Different artists use different colours. I'll unify them with one shared palette pass, and anything that still clashes stays out.</p></div>
+    <div class="card"><h4>Arabic accuracy</h4><p>Every Quran reference is checked against the downloaded Quran data. Poems and classical quotes are only used from verified sources. Anything unverified is flagged, never invented.</p></div>
+    <div class="card"><h4>Size of the job</h4><p>This is a very large build. The Oasis slice comes first so you can judge the quality before the other seven worlds get the same treatment.</p></div>
+    <div class="card"><h4>Recitation checking</h4><p>Real Tarteel-style checking may not be good enough with free tools. It's tested last, with honest results.</p></div>
+    <div class="card"><h4>Disk space</h4><p>Your computer is 99% full, which can break builds and downloads without warning.</p></div>
+  </div>
+</section>
+
+</main>
+</div>
+<script>
+const PACKS = [{"kind": "new", "category": "characters", "pack": "5yvalia--16x16-character-template-4-direction", "images": 1, "preview": "previews/new-characters-5yvalia--16x16-character-template-4-direction.png"}, {"kind": "new", "category": "characters", "pack": "ertylerex--stock-rpg-style-character", "images": 7, "preview": "previews/new-characters-ertylerex--stock-rpg-style-character.png"}, {"kind": "new", "category": "characters", "pack": "schwarnhild--free-top-down-npc-01-walking-animation-in-4-directions", "images": 1, "preview": "previews/new-characters-schwarnhild--free-top-down-npc-01-walking-animation-in-4-directions.png"}, {"kind": "new", "category": "characters", "pack": "snoblin--pixel-rpg-free-npc", "images": 55, "preview": "previews/new-characters-snoblin--pixel-rpg-free-npc.png"}, {"kind": "new", "category": "characters", "pack": "superdark--16x16-free-npc-pack", "images": 345, "preview": "previews/new-characters-superdark--16x16-free-npc-pack.png"}, {"kind": "new", "category": "coast", "pack": "mutterpixel-studio--free-fishing-boats-pack-animated-pixel-art-assets", "images": 8, "preview": "previews/new-coast-mutterpixel-studio--free-fishing-boats-pack-animated-pixel-art-assets.png"}, {"kind": "new", "category": "coast", "pack": "vryell--tiny-coast-pack", "images": 94, "preview": "previews/new-coast-vryell--tiny-coast-pack.png"}, {"kind": "new", "category": "desert", "pack": "aldrin572--tiny-biomes-desert", "images": 12, "preview": "previews/new-desert-aldrin572--tiny-biomes-desert.png"}, {"kind": "new", "category": "desert", "pack": "beyonderboy--desert-map-tileset-16x16", "images": 5, "preview": "previews/new-desert-beyonderboy--desert-map-tileset-16x16.png"}, {"kind": "new", "category": "desert", "pack": "cuddlyclover--desert-oasis", "images": 1, "preview": "previews/new-desert-cuddlyclover--desert-oasis.png"}, {"kind": "new", "category": "desert", "pack": "gherwit--desert-tiles", "images": 1, "preview": "previews/new-desert-gherwit--desert-tiles.png"}, {"kind": "new", "category": "desert", "pack": "glionox--desert-tileset", "images": 79, "preview": "previews/new-desert-glionox--desert-tileset.png"}, {"kind": "new", "category": "desert", "pack": "gntldragon--compact-wildlife-desert", "images": 1, "preview": "previews/new-desert-gntldragon--compact-wildlife-desert.png"}, {"kind": "new", "category": "desert", "pack": "kamioo--pixel-cactus", "images": 1, "preview": "previews/new-desert-kamioo--pixel-cactus.png"}, {"kind": "new", "category": "desert", "pack": "oga-16x16-desert-tilesets", "images": 2, "preview": "previews/new-desert-oga-16x16-desert-tilesets.png"}, {"kind": "new", "category": "desert", "pack": "oga-desert-level-decorations-pixel-art", "images": 2, "preview": "previews/new-desert-oga-desert-level-decorations-pixel-art.png"}, {"kind": "new", "category": "desert", "pack": "oga-sanddeserttileset16x16", "images": 2, "preview": "previews/new-desert-oga-sanddeserttileset16x16.png"}, {"kind": "new", "category": "desert", "pack": "phantasm-solutions--classic-middle-eastern-buildings", "images": 13, "preview": "previews/new-desert-phantasm-solutions--classic-middle-eastern-buildings.png"}, {"kind": "new", "category": "desert", "pack": "trixelized--desert-ruins", "images": 1, "preview": "previews/new-desert-trixelized--desert-ruins.png"}, {"kind": "new", "category": "effects", "pack": "assetalchemist--animated-sparkles-pixel-art-pack", "images": 30, "preview": "previews/new-effects-assetalchemist--animated-sparkles-pixel-art-pack.png"}, {"kind": "new", "category": "effects", "pack": "dryrainent--ppvfx-general-1", "images": 21, "preview": "previews/new-effects-dryrainent--ppvfx-general-1.png"}, {"kind": "new", "category": "effects", "pack": "midnitepixelated--free-16x16-pixel-art-fx", "images": 1, "preview": "previews/new-effects-midnitepixelated--free-16x16-pixel-art-fx.png"}, {"kind": "new", "category": "effects", "pack": "nerijs--pvfx-foundry", "images": 82, "preview": "previews/new-effects-nerijs--pvfx-foundry.png"}, {"kind": "new", "category": "effects", "pack": "pixelnature--pixel-butterflies", "images": 13, "preview": "previews/new-effects-pixelnature--pixel-butterflies.png"}, {"kind": "new", "category": "effects", "pack": "spooniest--bees-and-butterflies", "images": 1, "preview": "previews/new-effects-spooniest--bees-and-butterflies.png"}, {"kind": "new", "category": "effects", "pack": "xyezawr--free", "images": 183, "preview": "previews/new-effects-xyezawr--free.png"}, {"kind": "new", "category": "icons", "pack": "alexkovacsart--free-pixel-art-foods", "images": 101, "preview": "previews/new-icons-alexkovacsart--free-pixel-art-foods.png"}, {"kind": "new", "category": "icons", "pack": "benjaminkford--16x16-beginner-pixel-art-item-pack", "images": 44, "preview": "previews/new-icons-benjaminkford--16x16-beginner-pixel-art-item-pack.png"}, {"kind": "new", "category": "icons", "pack": "henrysoftware--pixel-food", "images": 66, "preview": "previews/new-icons-henrysoftware--pixel-food.png"}, {"kind": "new", "category": "icons", "pack": "irsilva--foodpack", "images": 1, "preview": "previews/new-icons-irsilva--foodpack.png"}, {"kind": "new", "category": "icons", "pack": "kettoman--pixel-art-icons-rpg-essentials-16x16", "images": 1, "preview": "previews/new-icons-kettoman--pixel-art-icons-rpg-essentials-16x16.png"}, {"kind": "new", "category": "icons", "pack": "marie-pepo--mf-items", "images": 700, "preview": "previews/new-icons-marie-pepo--mf-items.png"}, {"kind": "new", "category": "icons", "pack": "merchant-shade--16x16-mixed-rpg-icons", "images": 16, "preview": "previews/new-icons-merchant-shade--16x16-mixed-rpg-icons.png"}, {"kind": "new", "category": "icons", "pack": "suryanid--16x16-food-icons-variety-pack", "images": 32, "preview": "previews/new-icons-suryanid--16x16-food-icons-variety-pack.png"}, {"kind": "new", "category": "interiors", "pack": "0-mem0ry--camping-furniture-set-free", "images": 3, "preview": "previews/new-interiors-0-mem0ry--camping-furniture-set-free.png"}, {"kind": "new", "category": "interiors", "pack": "0-mem0ry--classic-furniture-set-free", "images": 3, "preview": "previews/new-interiors-0-mem0ry--classic-furniture-set-free.png"}, {"kind": "new", "category": "interiors", "pack": "bitglow--pixelinterior-livingroomkitchen", "images": 6, "preview": "previews/new-interiors-bitglow--pixelinterior-livingroomkitchen.png"}, {"kind": "new", "category": "interiors", "pack": "fenley93--construction-pack-vol-1-16x16-cozy-interior-tileset", "images": 3, "preview": "previews/new-interiors-fenley93--construction-pack-vol-1-16x16-cozy-interior-tileset.png"}, {"kind": "new", "category": "interiors", "pack": "murphysdad--rpg-asset-pack", "images": 48, "preview": "previews/new-interiors-murphysdad--rpg-asset-pack.png"}, {"kind": "new", "category": "interiors", "pack": "synofplay--retro-interior-expansion-pack-1616", "images": 3, "preview": "previews/new-interiors-synofplay--retro-interior-expansion-pack-1616.png"}, {"kind": "new", "category": "interiors", "pack": "zedpxl--pixelart-interior-top-down-rpg-asset-pack", "images": 1, "preview": "previews/new-interiors-zedpxl--pixelart-interior-top-down-rpg-asset-pack.png"}, {"kind": "new", "category": "kenney", "pack": "kenney-assets--tiny-dungeon", "images": 135, "preview": "previews/new-kenney-kenney-assets--tiny-dungeon.png"}, {"kind": "new", "category": "kenney", "pack": "roguelike-characters", "images": 3, "preview": "previews/new-kenney-roguelike-characters.png"}, {"kind": "new", "category": "kenney", "pack": "roguelike-rpg-pack", "images": 4, "preview": "previews/new-kenney-roguelike-rpg-pack.png"}, {"kind": "new", "category": "kenney", "pack": "tiny-town", "images": 135, "preview": "previews/new-kenney-tiny-town.png"}, {"kind": "new", "category": "nature", "pack": "aamatniekss--topdown-fantasy-forest", "images": 3, "preview": "previews/new-nature-aamatniekss--topdown-fantasy-forest.png"}, {"kind": "new", "category": "nature", "pack": "dawntodark--rustic-harvest", "images": 9, "preview": "previews/new-nature-dawntodark--rustic-harvest.png"}, {"kind": "new", "category": "nature", "pack": "jofra--mini-farm", "images": 4, "preview": "previews/new-nature-jofra--mini-farm.png"}, {"kind": "new", "category": "nature", "pack": "kettoman--pixel-farming-base-pack-animals-crops-tileset", "images": 6, "preview": "previews/new-nature-kettoman--pixel-farming-base-pack-animals-crops-tileset.png"}, {"kind": "new", "category": "nature", "pack": "life-in-pixels--the-quiet-village-pack", "images": 3, "preview": "previews/new-nature-life-in-pixels--the-quiet-village-pack.png"}, {"kind": "new", "category": "nature", "pack": "myobln--game-assets", "images": 86, "preview": "previews/new-nature-myobln--game-assets.png"}, {"kind": "new", "category": "nature", "pack": "obssidian-art--sunlit-meadow-free-top-down-nature-tileset", "images": 99, "preview": "previews/new-nature-obssidian-art--sunlit-meadow-free-top-down-nature-tileset.png"}, {"kind": "new", "category": "nature", "pack": "pixeljad--villagetopdown", "images": 150, "preview": "previews/new-nature-pixeljad--villagetopdown.png"}, {"kind": "new", "category": "nature", "pack": "seliel-the-shaper--spring-forest", "images": 3, "preview": "previews/new-nature-seliel-the-shaper--spring-forest.png"}, {"kind": "owned", "category": "kenmi", "pack": "base", "images": 708, "preview": "previews/owned-kenmi-base.png"}, {"kind": "owned", "category": "kenmi", "pack": "characters", "images": 14, "preview": "previews/owned-kenmi-characters.png"}, {"kind": "owned", "category": "kenmi", "pack": "christmas", "images": 9, "preview": "previews/owned-kenmi-christmas.png"}, {"kind": "owned", "category": "kenmi", "pack": "desert", "images": 92, "preview": "previews/owned-kenmi-desert.png"}, {"kind": "owned", "category": "kenmi", "pack": "dungeons", "images": 51, "preview": "previews/owned-kenmi-dungeons.png"}, {"kind": "owned", "category": "kenmi", "pack": "halloween", "images": 15, "preview": "previews/owned-kenmi-halloween.png"}, {"kind": "owned", "category": "kenmi", "pack": "militarycamp", "images": 16, "preview": "previews/owned-kenmi-militarycamp.png"}, {"kind": "owned", "category": "kenmi", "pack": "shroomlands", "images": 33, "preview": "previews/owned-kenmi-shroomlands.png"}, {"kind": "owned", "category": "kenmi", "pack": "ui", "images": 18, "preview": "previews/owned-kenmi-ui.png"}, {"kind": "owned", "category": "kenmi", "pack": "volcano", "images": 13, "preview": "previews/owned-kenmi-volcano.png"}];
+const C = {
+  foundations: [
+    ['Saves that never get lost', 'Progress saves on the device and syncs to your account when you are online. Clearing the browser or changing computer no longer loses anything.', 'part', 'Large'],
+    ['Plays offline', 'Once loaded, the game works with no internet, and it syncs when you reconnect. There is already an offline helper in the code to build on.', 'part', 'Medium'],
+    ['Accounts', 'Sign in with Google, Apple or email. The same account works on the computer and on the phone.', 'new', 'Medium'],
+    ['Big worlds that stay fast', 'Worlds are split into sections that load as you walk, so large maps stay smooth even on older laptops.', 'new', 'Large'],
+    ['Controllers and touch', 'Keyboard, game controller and touch screen all work.', 'part', 'Medium'],
+    ['Accessibility', 'Bigger Arabic text, a dyslexia-friendly font, colour-blind-safe colours, slower voices, less motion, and settings to turn off screen flashes.', 'part', 'Medium'],
+    ['Cleaning up hidden systems', 'Many finished systems sit unused in the code. Each one gets connected properly or hidden until it is polished.', 'part', 'Large'],
+  ],
+  start: [
+    ['Koi menu with word of the day', 'Continue sits on top, so returning players never skip the menu. Each day brings a real word with a checked source.', 'part', 'Small'],
+    ['The opening story crawl', 'Full screen, night desert, gold text. Plays once, and any key skips it.', 'part', 'Small'],
+    ['Character creation', 'Name, skin tone, head covering and outfit, with the large preview.', 'have', 'Small'],
+    ['"How much Arabic do you know?"', 'Start from zero, enter a level you already have, or take the test.', 'new', 'Small'],
+    ['The level ladder, Alif to Waw', 'Six Gogo levels, with rough CEFR, ACTFL and ILR matches to be checked by a teacher.', 'new', 'Small'],
+    ['The placement test', 'About ten minutes and adaptive. It checks reading, words, grammar and listening separately, inside the library.', 'new', 'Large'],
+    ['Your result', 'Your level, each skill shown separately, and what the game will do about it.', 'new', 'Small'],
+    ['Choose your focus', 'A main focus and an extra one. You can change them later.', 'new', 'Small'],
+    ['Your journey', 'Level, focus, daily goal and your route through the eight worlds.', 'new', 'Medium'],
+  ],
+  life: [
+    ['People with routines', 'Traders open their stalls in the morning, children play, the imam walks to the mosque, and fishermen head out at dawn. The code already holds NPC schedules to build on.', 'part', 'Large'],
+    ['Animals everywhere', 'Camels, goats, chickens, cats on walls, doves in courtyards, fish in the water and birds overhead.', 'part', 'Medium'],
+    ['Moving scenery', 'Palms sway, water shimmers, smoke rises from chimneys, awnings flap, and lanterns glow at night.', 'new', 'Medium'],
+    ['Day, night and weather', 'The world changes through the day. Rain, sandstorms and starry desert nights.', 'part', 'Medium'],
+    ['The label rules', 'One clear system on every screen, as approved in the mockups.', 'new', 'Medium'],
+    ['Something on every screen', 'Each screen holds at least one small story, a hidden item or an activity.', 'new', 'Large'],
+    ['Interiors you can enter', 'Homes, shops, the inn, the library and the palace halls, all furnished properly.', 'part', 'Large'],
+  ],
+  story: [
+    ['Five chapters, twenty main quests', 'Already written in the code: The Newcomer, The Marketplace, The Court, The Voyage, The Scholar. They get connected so you always know the next step.', 'have', 'Large'],
+    ['Eight master scholars', 'Like Pokemon gym leaders, one per world, each testing that world\'s topic.', 'part', 'Large'],
+    ['Manuscript pages', 'Your badges. Eight pages, each unlocking the next world and part of the story.', 'new', 'Medium'],
+    ['Six faction paths', 'Already written: 30 faction quests and 48 world variations. Your choices change who helps you and how people greet you.', 'have', 'Medium'],
+    ['Character story arcs', 'Long personal stories for the main characters, already written and waiting to be connected.', 'have', 'Medium'],
+    ['Side stories by focus', 'Quran, poetry, news, classical and everyday players each get their own side stories.', 'new', 'Large'],
+    ['The ending', 'Read the whole manuscript in Arabic, followed by an endgame with harder masters and rare collections.', 'part', 'Medium'],
+  ],
+  learning: [
+    ['Spaced repetition that follows your memory', 'Already in the code. Words come back just before you would forget them.', 'have', 'Small'],
+    ['Fading words turn up in the story', 'Characters use your weakest words in conversation and in battles, so playing counts as review.', 'new', 'Medium'],
+    ['Quick checks while exploring', 'One-question reviews in the world, with no separate screen.', 'part', 'Small'],
+    ['Daily review', 'A short daily deck with clear buttons showing when each word comes back.', 'have', 'Small'],
+    ['Word journal', 'Every word, how strong it is in your memory, and where you met it.', 'part', 'Small'],
+    ['Audio for every word', 'Lingua Libre recordings, the Quran word audio, and a computer voice for the rest.', 'new', 'Medium'],
+    ['Pronunciation practice', 'Say the word and the game listens. A first version already exists in the code.', 'part', 'Medium'],
+    ['Calligraphy', 'Trace letters and words. A calligraphy scene already exists in the code.', 'have', 'Medium'],
+    ['Grammar lessons inside the story', 'The grammar lessons already written get taught by characters, not menus.', 'part', 'Medium'],
+    ['One Arabic register', 'All dialogue rewritten in standard Arabic to remove the mixed dialect.', 'new', 'Large'],
+  ],
+  activities: [
+    ['Camel riding and camel races', 'Ride between districts, then race at the Bedouin camp while calling commands in Arabic.', 'new', 'Large'],
+    ['Horse riding', 'The riding art already exists in the packs.', 'new', 'Medium'],
+    ['Fishing', 'Cast, wait and reel. Every fish has an Arabic name, and rare ones go into your collection.', 'new', 'Large'],
+    ['Farming', 'Plant, water and harvest on the farmland, learning the verbs and plant names.', 'new', 'Large'],
+    ['Haggling in the souk', 'Numbers and polite phrases, with better prices for better Arabic. Already in the code.', 'have', 'Small'],
+    ['Cooking and crafting', 'Recipes written in Arabic. Crafting already exists in the code.', 'have', 'Medium'],
+    ['Poetry duels', 'Match rhymes and meaning at the fire.', 'new', 'Medium'],
+    ['Treasure hunts', 'Arabic riddles and maps that lead to chests.', 'new', 'Medium'],
+    ['Stargazing', 'Many star names come from Arabic. Learn them on desert nights.', 'new', 'Small'],
+    ['Deliveries and errands', 'Read a note in Arabic and deliver the right thing to the right person.', 'new', 'Medium'],
+    ['Your own house', 'Decorate it with rugs, lamps and items from chests.', 'new', 'Large'],
+    ['Collections', 'Like the Pokedex: words, fish, animals, recipes, calligraphy styles and pages.', 'part', 'Medium'],
+    ['Mini-games', 'Crossword, word search, memory match and numbers. They already exist in the code and get put into the world.', 'have', 'Small'],
+    ['Falconry', 'Train a falcon and send it hunting for items. Needs new art.', 'new', 'Large'],
+  ],
+  rewards: [
+    ['Master battles', 'Arabic questions as attacks, with combos, speed bonuses and your own weak words.', 'have', 'Medium'],
+    ['Treasure chests', 'Earned by beating masters, keeping streaks, finishing side stories or finding them in the world. Never sold for money.', 'part', 'Medium'],
+    ['Bag and items', 'Everything has an Arabic name.', 'part', 'Small'],
+    ['Dirhams and shops', 'Earn and spend in-game money in the souk.', 'have', 'Small'],
+    ['Outfits', 'New clothes from chests and quests, still with no faces.', 'part', 'Medium'],
+    ['Ramadan', 'Iftar in the village square, lanterns everywhere, suhoor quests and Ramadan words. There is already a Hijri calendar and seasonal events in the code.', 'part', 'Medium'],
+    ['Eid al-Fitr and Eid al-Adha', 'Decorations, gifts, special chests and Eid greetings to learn.', 'part', 'Medium'],
+    ['Weekly events', 'Rotating traders, a weekly master challenge and a treasure hunt.', 'new', 'Medium'],
+  ],
+  phone: [
+    ['Daily review on the phone', 'The same spaced repetition deck, done in five minutes.', 'new', 'Medium'],
+    ['Word battles', 'Quick battles using the words you know.', 'new', 'Medium'],
+    ['Recitation practice', 'Listen to the teaching recitation, repeat, and see your progress.', 'new', 'Large'],
+    ['Sync to the game', 'Phone practice earns chests, dirhams and progress that appear in the computer game.', 'new', 'Large'],
+  ],
+  sound: [
+    ['Sound by location', 'The bazaar gets louder as you walk into the souk. The fountain is heard in the square and the waves at the port.', 'new', 'Medium'],
+    ['Sound for every action', 'Footsteps on sand, stone and wood, doors, chests, fishing, cooking, coins and pages.', 'part', 'Medium'],
+    ['Animals and weather', 'Camels, goats, doves, crickets at night, rain, thunder and wind.', 'part', 'Small'],
+    ['Voices', 'Characters greet you with short spoken Arabic lines.', 'new', 'Medium'],
+    ['Credits screen', 'Everyone whose art or sound is used gets credited.', 'new', 'Small'],
+  ],
+  quality: [
+    ['Automatic checks', 'Tests that walk through the first 15 minutes, every master and every save, run after each change.', 'part', 'Medium'],
+    ['Real playtesters', 'Five learners at different levels play each phase.', 'new', 'Small'],
+    ['Seeing where players quit', 'Anonymous tracking of where people stop playing, so we fix the right things.', 'new', 'Small'],
+    ['Teacher and scholar review', 'Level matches, register and how the Quran is used.', 'new', 'Small'],
+  ],
+};
+const WORLDS = [
+  ['قَرْيَةُ الوَاحَةِ', 'Oasis Village', 'Elder Tariq · letters and greetings', ['<b>The pool and palm grove</b> · fishing, doves, shade', '<b>The small souk</b> · first shopping and haggling', '<b>Residential lanes</b> · homes you can enter, errands', '<b>The caravan gate</b> · camel stables, first camel ride', '<b>The well square</b> · villagers meet, daily word crier']],
+  ['المَكْتَبَةُ القَدِيمَةُ', 'The Ancient Library', 'Librarian Ibrahim · reading and script', ['<b>The great library</b> · reading halls, placement test', '<b>Scribes\' courtyard</b> · calligraphy', '<b>Stone plaza</b> · obelisks, scholars debating', '<b>The archive</b> · classical texts side stories']],
+  ['سُوقُ الصَّحْرَاءِ', 'Desert Marketplace', 'Trader Hassan · numbers and buying', ['<b>Spice row</b> · haggling, smells and colours', '<b>Cloth and carpet halls</b> · outfits, house items', '<b>Caravanserai</b> · traders from far away, deliveries', '<b>Coppersmiths</b> · crafting, hammering sounds', '<b>Food stalls</b> · cooking, recipes']],
+  ['الحُقُولُ', 'The Farmlands', 'Farmer Omar · nature and everyday verbs', ['<b>Wheat and date fields</b> · farming', '<b>The windmill</b> · grinding flour, a small story', '<b>Pastures</b> · sheep, goats, horses', '<b>The river</b> · fishing, frogs, reeds']],
+  ['مُخَيَّمُ البَدْوِ', 'The Bedouin Camp', 'Wanderer Ali · poetry and description', ['<b>The tents</b> · hospitality, coffee, family words', '<b>The fire circle</b> · poetry duels at night', '<b>Camel pens and race track</b> · camel races', '<b>The open desert</b> · stargazing, falconry']],
+  ['قَرْيَةُ الجَبَلِ', 'Mountain Village', 'Healer Khadija · body, health, weather', ['<b>Stone village</b> · homes, the healer\'s house', '<b>Terraced orchards</b> · herb gathering', '<b>The mountain pass</b> · weather, echoes, lookout', '<b>Waterfall pool</b> · fishing, a hidden cave']],
+  ['المِينَاءُ', 'The Coastal Port', 'Captain Rashid · travel, directions, past tense', ['<b>The harbour</b> · boats, gulls, ropes', '<b>Fish market</b> · selling your catch', '<b>The lighthouse</b> · directions, a view of the map', '<b>The beach</b> · shells, sea fishing', '<b>Shipyard</b> · crafting, sawing, boat building']],
+  ['القَصْرُ المَلَكِيُّ', 'The Royal Palace', 'Vizier Abbas · formal and Classical', ['<b>Palace gardens</b> · fountains, peacocks', '<b>The court</b> · formal speech, audiences', '<b>Palace library</b> · rare manuscripts', '<b>The kitchens</b> · a feast to prepare', '<b>The throne hall</b> · the final master']],
+];
+const PHASES = [
+  ['0', 'Asset library and census', 'Download everything free, preview every pack, list the gaps.', 'Done on this page (Lingua Libre still finishing).', true],
+  ['1', 'Foundations', 'Saves, offline play, accounts, big-world loading, cleaning up hidden systems.', 'You check saves on two devices.'],
+  ['2', 'The Oasis at full quality', 'Five districts, life, sound, the label rules, interiors, camel riding and fishing. This becomes the benchmark.', 'You play it and say yes or no before any other world.'],
+  ['3', 'The first 15 minutes', 'Koi menu, crawl, character creation, level check, placement test, focus, journey.', 'You play a fresh start.'],
+  ['4', 'Story spine and masters', 'Chapters connected, eight masters, manuscript pages, faction paths.', 'You play through the first master.'],
+  ['5', 'The other seven worlds', 'Two at a time, each to the Oasis standard.', 'You approve each pair.'],
+  ['6', 'Activities and events', 'Farming, horses, races, poetry duels, treasure hunts, house, collections, Ramadan and Eid.', 'You try each one.'],
+  ['7', 'Arabic pass and audio', 'One register, voices, word audio everywhere, teacher and scholar review.', 'Reviewers sign off.'],
+  ['8', 'Gogo Pocket for phones', 'Daily review, battles, recitation practice, sync to the game.', 'You use it for a week.'],
+  ['9', 'Polish and playtesting', 'Five real learners, fixes, credits and performance.', 'Ready for players.'],
+];
+const label = { have: 'Already in the code', part: 'Partly there', new: 'New' };
+document.querySelectorAll('[data-cards]').forEach(el => el.innerHTML = C[el.dataset.cards].map(([t, d, s, z]) => `<div class="card"><h4>${t}</h4><p>${d}</p><div class="chips"><span class="chip ${s}">${label[s]}</span>${z ? `<span class="chip size">${z}</span>` : ''}</div></div>`).join(''));
+document.getElementById('worlds').innerHTML = WORLDS.map(([ar, en, m, ds], i) => `<div class="world"><div class="top"><span class="ar">${ar}</span><small>WORLD ${i + 1} · ${en.toUpperCase()}</small><div style="font-size:12px;color:#e8d8c0;margin-top:2px">${m}</div></div><ul>${ds.map(d => `<li>${d}</li>`).join('')}</ul></div>`).join('');
+document.getElementById('phases').innerHTML = PHASES.map(([n, t, d, g, done]) => `<div class="phase"><div class="num">${n}</div><div><h4>${t} ${done ? '<span class="chip have">done</span>' : ''}</h4><p>${d}</p><div class="gate">${g}</div></div></div>`).join('');
+const newPacks = PACKS.filter(p => p.kind === 'new'), newImgs = newPacks.reduce((a, p) => a + p.images, 0);
+document.getElementById('t-newart').textContent = `${newPacks.length} packs · ${newImgs.toLocaleString()} images`;
+document.getElementById('gallery').innerHTML = PACKS.map(p => `<div class="pack"><img src="${p.preview}" loading="lazy" alt=""><div><b>${p.pack.replace('--', ' · ').replace(/-/g, ' ')}</b><span>${p.kind === 'owned' ? 'you own' : p.category} · ${p.images} img</span></div></div>`).join('');
+const total = Object.values(C).flat().length + WORLDS.length;
+document.getElementById('stats').innerHTML = [[`${(1486 + newImgs).toLocaleString()}`, 'images in the art library'], ['731', 'sounds and ambiences'], ['17,000+', 'Arabic and Quran clips (some still downloading)'], ['8 worlds', '36 districts'], [String(total), 'things to build on this page'], ['292,000', 'lines of code already written']].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join('');
+const nav = document.getElementById('nav');
+document.querySelectorAll('section[data-nav]').forEach((s, i) => nav.insertAdjacentHTML('beforeend', `<a href="#${s.id}"><span class="n">${i + 1}</span>${s.dataset.nav}</a>`));
+</script>
+</body>
+</html>
