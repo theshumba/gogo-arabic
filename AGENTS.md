@@ -13,6 +13,9 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 
 ## Asset library
 - `asset-library/` is gitignored and holds downloaded free art, sounds, Quran and Arabic word audio. Scripts that rebuild it live in `scripts/asset-library/`.
+- `scripts/asset-library/licences.json` tags every pack's licence, tile size and world. Non-commercial packs are `non-commercial: swap before release`; Mana Seed / Seliel art is `do not ship` (its licence bans AI-assisted projects). After adding a pack, tag it there, run `python3 scripts/asset-library/make-previews.py`, then re-inline `docs/scope/packs.json` into `docs/scope/index.html` (`const PACKS =`).
+- Paid, login-only and account items live in `docs/MANUAL-DOWNLOADS.md`. The research vault is `~/Desktop/Go-Go-Arabic-Research-Vault` (read-only reference).
+- Playwright's bundled browser is not installed; launch with `chromium.launch({ channel: 'chrome' })`.
 - The disk is nearly full. The Quran audio covers Al-Fatiha and Juz Amma only. Run `FULL=1 scripts/asset-library/fetch-quran-audio.sh` once there is space.
 - 893 word-by-word Quran files return 404 on QuranCDN. The Hugging Face dataset `dev-ahmedhany/quran-wbw-audio` may have them.
 
