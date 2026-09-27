@@ -1,0 +1,22 @@
+# Gogo Arabic, working notes
+
+Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.html` first. The approved look is `docs/mockups/index.html`.
+
+## Commands
+- Dev server: `npx vite --port 3131` (port 3000 is often taken by another project).
+- Unit tests: `npx vitest run`. `WorldSnapshot.test.js > oasis_village` was already failing before 2026-09-25.
+- Build: `npm run build` (runs `scripts/generate-precache.mjs`, which stamps the offline file list into `dist/sw.js`).
+- Save checks in Chrome: with the dev server running, `GOGO_BASE_URL=http://localhost:3131 node scripts/verify-saves.mjs`.
+- Offline check: `npm run build && npx vite preview --port 3132`, then `node scripts/verify-offline.mjs`.
+- Oasis journey: `scripts/verify-oasis-journey.mjs` and `scripts/verify-oasis-return.mjs`.
+- Browser tests use disposable Chrome profiles. Never touch the owner's real saves.
+
+## Asset library
+- `asset-library/` is gitignored and holds downloaded free art, sounds, Quran and Arabic word audio. Scripts that rebuild it live in `scripts/asset-library/`.
+- The disk is nearly full. The Quran audio covers Al-Fatiha and Juz Amma only. Run `FULL=1 scripts/asset-library/fetch-quran-audio.sh` once there is space.
+- 893 word-by-word Quran files return 404 on QuranCDN. The Hugging Face dataset `dev-ahmedhany/quran-wbw-audio` may have them.
+
+## Rules
+- No music, no faces, no deity characters, no romance. Chests are earned and never sold.
+- Never invent a Quran reference, poem or quotation. Check references against `asset-library/data/quran`.
+- Keep work on the local branch. Do not push or deploy without the owner's approval.
