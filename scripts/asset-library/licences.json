@@ -181,11 +181,7 @@
     "voice/piper-ar_JO-kareem": {
       "use": "non-commercial: swap before release",
       "licence": "Training data licence unclear; Piper engine GPL",
-      "note": "Offline Jordanian male voice."
-    },
-    "data/arabic/maknuune": {
-      "licence": "CC BY-SA 4.0",
-      "note": "Palestinian dialect dictionary, 36k entries. Reference only, the game teaches MSA."
+      "note": "Offline male voice. Speaker is Jordanian, so check by ear that it reads fusha cleanly before using it for anything learners copy."
     },
     "data/arabic/ud-arabic-pud": {
       "licence": "CC BY-SA 3.0",
@@ -222,6 +218,71 @@
     },
     "art/coast/vryell--tiny-coast-pack": {
       "tile": 16
+    },
+    "audio/quran/wbw-alafasy-hf": {
+      "licence": "CC0",
+      "note": "Alafasy word-by-word audio for every word of the Quran (parquet). Fills the 893 words missing from QuranCDN."
+    },
+    "data/arabic/kaikki-wiktionary": {
+      "licence": "CC BY-SA 4.0 + GFDL (Wiktionary)",
+      "note": "MSA and Classical dictionary with vowelled forms, roots and conjugations. Filter out entries Wiktionary marks as dialect."
+    },
+    "data/arabic/tashkeela": {
+      "licence": "GPL v2",
+      "note": "About 75 million words of fully vowelled text, mostly Classical books. Source for vowelling and example sentences."
+    },
+    "data/arabic/tatoeba": {
+      "licence": "CC BY 2.0 FR (some CC0)",
+      "note": "Arabic sentences with English. Mixed quality and some dialect, so every sentence needs checking."
+    },
+    "data/arabic/ahcd-handwriting": {
+      "licence": "CC BY 4.0",
+      "note": "16,800 handwritten letters. For checking learners' traced letters."
+    },
+    "data/arabic/ashaar-poetry": {
+      "use": "non-commercial: swap before release",
+      "licence": "Not stated by the dataset; the poems are old but the collection was gathered from aldiwan.net",
+      "note": "Reference for real Classical poems with poet, era and meter. Every poem used in the game gets checked against a printed source."
+    },
+    "voice/arabic-speech-corpus": {
+      "licence": "CC BY 4.0, credit Nawar Halabi",
+      "note": "1,900 MSA sentences by one speaker with vowelled transcripts. Base for a launch-safe fusha voice."
+    },
+    "voice/vosk-ar-mgb2": {
+      "licence": "Apache 2.0",
+      "note": "Offline Arabic speech recogniser trained on Al Jazeera MSA broadcasts. For hearing learners say words."
+    },
+    "art/kenney/tiny-farm": {
+      "tile": 16
+    },
+    "art/kenney/tiny-battle": {
+      "tile": 16
+    },
+    "art/kenney/roguelike-modern-city": {
+      "tile": 16
+    },
+    "art/kenney/ui-pack-pixel-adventure": {
+      "note": "Pixel menus, buttons and frames."
+    },
+    "art/kenney/input-prompts-pixel": {
+      "note": "Keyboard and controller button icons for prompts."
+    },
+    "art/kenney/particle-pack": {
+      "tile": "free size",
+      "note": "Smooth, not pixel art. Only for soft glows."
+    },
+    "art/kenney/pixel-platformer-farm-expansion": {
+      "tile": 16,
+      "note": "Side view, so props only."
+    },
+    "art/lpc/oga-lpc-animated-water": {
+      "licence": "CC-BY-SA 3.0"
+    },
+    "art/lpc/oga-lpc-rain": {
+      "licence": "CC-BY 3.0 / GPL 3.0"
+    },
+    "audio/sfx/oga-footsteps": {
+      "licence": "CC0"
     }
   }
 }

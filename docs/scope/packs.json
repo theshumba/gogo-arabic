@@ -638,6 +638,18 @@
  {
   "kind": "new",
   "category": "kenney",
+  "pack": "input-prompts-pixel",
+  "images": 818,
+  "preview": "previews/new-kenney-input-prompts-pixel.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": "Keyboard and controller button icons for prompts."
+ },
+ {
+  "kind": "new",
+  "category": "kenney",
   "pack": "kenney-assets--tiny-dungeon",
   "images": 135,
   "preview": "previews/new-kenney-kenney-assets--tiny-dungeon.png",
@@ -650,9 +662,45 @@
  {
   "kind": "new",
   "category": "kenney",
+  "pack": "particle-pack",
+  "images": 192,
+  "preview": "previews/new-kenney-particle-pack.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": "free size",
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": "Smooth, not pixel art. Only for soft glows."
+ },
+ {
+  "kind": "new",
+  "category": "kenney",
+  "pack": "pixel-platformer-farm-expansion",
+  "images": 115,
+  "preview": "previews/new-kenney-pixel-platformer-farm-expansion.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": "Side view, so props only."
+ },
+ {
+  "kind": "new",
+  "category": "kenney",
   "pack": "roguelike-characters",
   "images": 3,
   "preview": "previews/new-kenney-roguelike-characters.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": null
+ },
+ {
+  "kind": "new",
+  "category": "kenney",
+  "pack": "roguelike-modern-city",
+  "images": 1039,
+  "preview": "previews/new-kenney-roguelike-modern-city.png",
   "use": "commercial",
   "licence": "CC0",
   "tile": 16,
@@ -674,6 +722,30 @@
  {
   "kind": "new",
   "category": "kenney",
+  "pack": "tiny-battle",
+  "images": 201,
+  "preview": "previews/new-kenney-tiny-battle.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": null
+ },
+ {
+  "kind": "new",
+  "category": "kenney",
+  "pack": "tiny-farm",
+  "images": 135,
+  "preview": "previews/new-kenney-tiny-farm.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": null
+ },
+ {
+  "kind": "new",
+  "category": "kenney",
   "pack": "tiny-town",
   "images": 135,
   "preview": "previews/new-kenney-tiny-town.png",
@@ -685,6 +757,18 @@
  },
  {
   "kind": "new",
+  "category": "kenney",
+  "pack": "ui-pack-pixel-adventure",
+  "images": 513,
+  "preview": "previews/new-kenney-ui-pack-pixel-adventure.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Fallback props and dungeon puzzles",
+  "note": "Pixel menus, buttons and frames."
+ },
+ {
+  "kind": "new",
   "category": "lpc",
   "pack": "oga-lpc-adobe-building-set",
   "images": 2,
@@ -693,6 +777,18 @@
   "licence": "CC-BY 4.0, credit Sharm and the uploader",
   "tile": 32,
   "worlds": "Oasis lanes, Bedouin Camp edge",
+  "note": null
+ },
+ {
+  "kind": "new",
+  "category": "lpc",
+  "pack": "oga-lpc-animated-water",
+  "images": 2,
+  "preview": "previews/new-lpc-oga-lpc-animated-water.png",
+  "use": "commercial",
+  "licence": "CC-BY-SA 3.0",
+  "tile": 32,
+  "worlds": "Palace, Desert Market, workshops",
   "note": null
  },
  {
@@ -717,6 +813,18 @@
   "licence": "CC-BY-SA 3.0 / GPL 3.0, credit in the pack, edits stay share-alike",
   "tile": 32,
   "worlds": "Desert Market stalls",
+  "note": null
+ },
+ {
+  "kind": "new",
+  "category": "lpc",
+  "pack": "oga-lpc-rain",
+  "images": 1,
+  "preview": "previews/new-lpc-oga-lpc-rain.png",
+  "use": "commercial",
+  "licence": "CC-BY 3.0 / GPL 3.0",
+  "tile": 32,
+  "worlds": "Palace, Desert Market, workshops",
   "note": null
  },
  {
