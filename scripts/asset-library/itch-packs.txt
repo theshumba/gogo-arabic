@@ -51,3 +51,19 @@ art/icons https://merchant-shade.itch.io/16x16-mixed-rpg-icons
 art/icons https://alexkovacsart.itch.io/free-pixel-art-foods
 art/kenney https://kenney-assets.itch.io/tiny-dungeon
 audio/sfx https://bockobits.itch.io/pulse-ui-sfx-free
+# added 2026-09-27 (licence tags live in licences.json)
+art/nature https://merchant-shade.itch.io/16x16-puny-world
+art/nature https://cupnooble.itch.io/sprout-lands-asset-pack
+art/nature https://sillypotat0.itch.io/little-town
+art/coast https://life-in-pixels.itch.io/free-100-fishes-pixel-art
+art/coast https://shubibubi.itch.io/cozy-fishing
+art/desert https://vectoraith.itch.io/vectoraiths-medieval-arabian-buildings-tileset-pack
+art/desert https://vectoraith.itch.io/traditional-mediterranean-buildings-tileset-pack
+art/desert https://xsnake133x.itch.io/pixel-desert-32x32
+art/desert https://northsoft-studios.itch.io/islamicassets
+art/animals https://yahallogames.itch.io/pixel-fluffy-birds
+art/animals https://pixel-wanderer.itch.io/free-pixel-animal-pack-16x16-weekly-updates
+art/characters https://caniaeast.itch.io/hijabi-colored-pixel-sprites
+art/effects https://karsiori.itch.io/free-pixel-art-lantern-pack
+art/effects https://multidimensionalsock.itch.io/pixel-art-lantern
+art/effects https://frostwindz.itch.io/pixel-art-vfx-smoke-dust-free-version

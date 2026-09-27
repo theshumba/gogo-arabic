@@ -1,0 +1,227 @@
+{
+  "_read_me": "Licence, tile size and world fit for every folder in asset-library/ and public/assets/kenmi. Keys are paths relative to asset-library/ (or 'kenmi/<pack>'). 'use' is one of: commercial, non-commercial: swap before release, do not ship. Anything not listed falls back to the category default. make-previews.py merges this into docs/scope/packs.json.",
+  "categories": {
+    "desert": {
+      "worlds": "Oasis, Desert Market, Bedouin Camp",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)"
+    },
+    "coast": {
+      "worlds": "Coastal Port",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)"
+    },
+    "interiors": {
+      "worlds": "Interiors in every world",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)"
+    },
+    "nature": {
+      "worlds": "Farmlands, Mountain Village, Oasis palm grove",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)"
+    },
+    "characters": {
+      "worlds": "Every world (needs faces removed)",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)"
+    },
+    "effects": {
+      "worlds": "Every world",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)",
+      "tile": "free size"
+    },
+    "icons": {
+      "worlds": "Bag, shops, word cards",
+      "use": "commercial",
+      "licence": "Free for commercial use (checked on the itch page when downloaded)"
+    },
+    "animals": {
+      "worlds": "Farmlands, Oasis, Bedouin Camp",
+      "use": "commercial",
+      "licence": "Free for commercial use"
+    },
+    "kenney": {
+      "worlds": "Fallback props and dungeon puzzles",
+      "use": "commercial",
+      "licence": "CC0"
+    },
+    "lpc": {
+      "worlds": "Palace, Desert Market, workshops",
+      "use": "commercial",
+      "licence": "CC-BY / GPL, credit required",
+      "tile": 32
+    },
+    "kenmi": {
+      "worlds": "Base look of every world",
+      "use": "commercial",
+      "licence": "Bought on itch.io (keep the receipt; web-game use to confirm)",
+      "tile": 16
+    }
+  },
+  "packs": {
+    "art/nature/seliel-the-shaper--spring-forest": {
+      "use": "do not ship",
+      "licence": "Mana Seed licence bars projects that use AI-generated code, writing or art",
+      "note": "Reference only. The same rule rules out every Seliel / Mana Seed pack, including Desert Sands and Grand Library.",
+      "tile": 16
+    },
+    "art/desert/phantasm-solutions--classic-middle-eastern-buildings": {
+      "licence": "Commercial OK, credit required, no AI training",
+      "note": "19th-century Levant town: houses, market, mosque, school.",
+      "tile": "whole buildings, about 32px scale"
+    },
+    "art/desert/cuddlyclover--desert-oasis": {
+      "licence": "Commercial OK, credit appreciated"
+    },
+    "art/desert/vectoraith--vectoraiths-medieval-arabian-buildings-tileset-pack": {
+      "licence": "Commercial OK, no AI training",
+      "tile": 16,
+      "note": "Free demo only. Full pack is $5 and is the best 16px Arabian town match found (manual list)."
+    },
+    "art/desert/vectoraith--traditional-mediterranean-buildings-tileset-pack": {
+      "licence": "Commercial OK, no AI training",
+      "tile": 16,
+      "note": "Free demo only. Full pack $2.50."
+    },
+    "art/desert/acxaonpixelia--pixel-desert-32x32": {
+      "licence": "Commercial OK, credit appreciated",
+      "tile": 32,
+      "note": "Has a camel with idle and eating animations."
+    },
+    "art/desert/northsoft-studios--islamicassets": {
+      "licence": "CC0",
+      "tile": 32,
+      "note": "Mosque interior tiles and a minaret."
+    },
+    "art/nature/merchant-shade--16x16-puny-world": {
+      "licence": "CC0",
+      "tile": 16
+    },
+    "art/nature/cupnooble--sprout-lands-asset-pack": {
+      "use": "non-commercial: swap before release",
+      "licence": "Free tier non-commercial; paid tier $3.99 allows commercial",
+      "tile": 16
+    },
+    "art/nature/sillypotat0--little-town": {
+      "use": "non-commercial: swap before release",
+      "licence": "Non-commercial, credit SillyPotato",
+      "tile": 16
+    },
+    "art/coast/life-in-pixels--free-100-fishes-pixel-art": {
+      "licence": "Commercial OK, no credit needed",
+      "tile": 16,
+      "worlds": "Fishing in every world, Coastal Port"
+    },
+    "art/coast/shubibubi--cozy-fishing": {
+      "use": "non-commercial: swap before release",
+      "licence": "Free version non-commercial",
+      "tile": 16,
+      "worlds": "Fishing"
+    },
+    "art/animals/yahallogames--pixel-fluffy-birds": {
+      "use": "non-commercial: swap before release",
+      "licence": "Free version non-commercial",
+      "worlds": "Birds overhead, doves in courtyards"
+    },
+    "art/animals/pixel-wanderer--free-pixel-animal-pack-16x16-weekly-updates": {
+      "use": "non-commercial: swap before release",
+      "licence": "Free version non-commercial",
+      "tile": 16,
+      "worlds": "Farmlands pastures, cats on walls"
+    },
+    "art/characters/caniaeast--hijabi-colored-pixel-sprites": {
+      "use": "non-commercial: swap before release",
+      "licence": "CC BY-NC 4.0",
+      "note": "Large sprites (about 100x130) with faces. Reference for hijab shapes only."
+    },
+    "art/effects/karsiori--free-pixel-art-lantern-pack": {
+      "licence": "CC0",
+      "note": "Animated lanterns and lamp posts for night scenes."
+    },
+    "art/effects/multidimensionalsock--pixel-art-lantern": {
+      "licence": "Commercial OK, no credit needed",
+      "tile": 16
+    },
+    "art/effects/frostwindz--pixel-art-vfx-smoke-dust-free-version": {
+      "licence": "Commercial OK, no AI training",
+      "note": "Dust and smoke puffs for footsteps, camels, chimneys."
+    },
+    "art/lpc/oga-lpc-arabic-elements": {
+      "licence": "CC-BY 4.0, credit Sharm and the uploader",
+      "note": "Palace room: mashrabiya windows, arch alcove, tiled floor, rug."
+    },
+    "art/lpc/oga-lpc-adobe-building-set": {
+      "licence": "CC-BY 4.0, credit Sharm and the uploader",
+      "worlds": "Oasis lanes, Bedouin Camp edge"
+    },
+    "art/lpc/oga-lpc-woodshop": {
+      "licence": "OGA-BY / CC-BY 3.0 / GPL 2.0, credit bluecarrot16",
+      "worlds": "Shipyard, Mountain Village"
+    },
+    "art/lpc/oga-lpc-tailor": {
+      "licence": "CC-BY 3.0 / GPL 3.0, credit bluecarrot16, Redshrike, Pierre Vigier",
+      "worlds": "Cloth and carpet halls"
+    },
+    "art/lpc/oga-lpc-bazaar-rework": {
+      "licence": "CC-BY-SA 3.0 / GPL 3.0, credit in the pack, edits stay share-alike",
+      "worlds": "Desert Market stalls"
+    },
+    "art/lpc/oga-lpc-wooden-ship": {
+      "licence": "CC-BY / CC-BY-SA 3.0 / GPL 3.0",
+      "worlds": "Coastal Port",
+      "note": "Never use the sails posted in the page comments."
+    },
+    "voice/mms-tts-ara": {
+      "use": "non-commercial: swap before release",
+      "licence": "CC-BY-NC 4.0 (Meta MMS)",
+      "note": "Offline Arabic computer voice. Needs diacritics on the input."
+    },
+    "voice/piper-ar_JO-kareem": {
+      "use": "non-commercial: swap before release",
+      "licence": "Training data licence unclear; Piper engine GPL",
+      "note": "Offline Jordanian male voice."
+    },
+    "data/arabic/maknuune": {
+      "licence": "CC BY-SA 4.0",
+      "note": "Palestinian dialect dictionary, 36k entries. Reference only, the game teaches MSA."
+    },
+    "data/arabic/ud-arabic-pud": {
+      "licence": "CC BY-SA 3.0",
+      "note": "1,000 parsed news sentences. Research only."
+    },
+    "fonts": {
+      "licence": "SIL OFL 1.1",
+      "note": "Amiri, Noto Naskh Arabic, Noto Sans Arabic, Scheherazade New, Lateef, Aref Ruqaa, Mada."
+    },
+    "audio/sfx/oga-100-cc0-sfx": {
+      "licence": "CC0"
+    },
+    "audio/sfx/oga-fantozzi-footsteps": {
+      "licence": "CC0",
+      "note": "Footsteps on sand, grass and stone."
+    },
+    "audio/sfx/oga-rpg-sound-samples": {
+      "licence": "CC0"
+    },
+    "audio/ambient/oga-bird-chirping": {
+      "licence": "CC0"
+    },
+    "art/kenney/roguelike-characters": {
+      "tile": 16
+    },
+    "art/kenney/roguelike-rpg-pack": {
+      "tile": 16
+    },
+    "art/desert/gherwit--desert-tiles": {
+      "tile": 16
+    },
+    "art/interiors/zedpxl--pixelart-interior-top-down-rpg-asset-pack": {
+      "tile": 16
+    },
+    "art/coast/vryell--tiny-coast-pack": {
+      "tile": 16
+    }
+  }
+}

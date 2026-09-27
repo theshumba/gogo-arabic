@@ -1,11 +1,29 @@
 # Makes one preview strip per downloaded art pack (and per existing Kenmi sub-pack) for docs/scope.
-import os, json
+import os, json, re
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, '..', '..'))
 OUT = os.path.join(REPO, 'docs', 'scope', 'previews')
 os.makedirs(OUT, exist_ok=True)
+LIC = json.load(open(os.path.join(HERE, 'licences.json')))
+
+def tile_size(d, pngs):
+    for s in [d] + [p[1] for p in pngs]:
+        m = re.search(r'(?<!\d)(16|32|48|64)\s*[x*]?\s*\1(?!\d)', os.path.relpath(s, REPO), re.I)
+        if m: return int(m.group(1))
+    sizes = [p[2] for p in pngs]
+    for t in (16, 32):
+        if sum(s == (t, t) for s in sizes) > len(sizes) / 2: return t
+    big = [s for s in sizes if s[0] >= 64 and s[1] >= 64]
+    if big and all(w % 16 == 0 and h % 16 == 0 for w, h in big) and any(w % 32 or h % 32 for w, h in big): return 16
+
+def meta(kind, cat, name, d, pngs):
+    key = f'kenmi/{name}' if kind == 'owned' else f'art/{cat}/{name}'
+    m = {k: v for k, v in LIC['categories'].get(cat, {}).items()}
+    m.update(LIC['packs'].get(key, {}))
+    m.setdefault("tile", None); m["tile"] = m["tile"] or tile_size(d, pngs)
+    return {k: m.get(k) for k in ('use', 'licence', 'tile', 'worlds', 'note')}
 
 def packs():
     lib = os.path.join(REPO, 'asset-library', 'art')
@@ -43,7 +61,7 @@ for kind, cat, name, d in packs():
         canvas.alpha_composite(im.crop((0, 0, min(im.width, canvas.width - x), im.height)), (x, 0)); x += im.width + 10
     fn = f'{kind}-{cat}-{name}.png'.replace(' ', '_')
     canvas.convert('RGB').save(os.path.join(OUT, fn), optimize=True)
-    index.append({'kind': kind, 'category': cat, 'pack': name, 'images': len(pngs), 'preview': 'previews/' + fn})
+    index.append({'kind': kind, 'category': cat, 'pack': name, 'images': len(pngs), 'preview': 'previews/' + fn, **meta(kind, cat, name, d, pngs)})
 
 with open(os.path.join(REPO, 'docs', 'scope', 'packs.json'), 'w') as f:
     json.dump(index, f, indent=1)
