@@ -58,6 +58,12 @@
       "use": "commercial",
       "licence": "Bought on itch.io (keep the receipt; web-game use to confirm)",
       "tile": 16
+    },
+    "kenmi-latest": {
+      "worlds": "Base look of every world",
+      "use": "commercial",
+      "licence": "Bought on itch.io (keep the receipt)",
+      "tile": 16
     }
   },
   "packs": {
@@ -76,9 +82,10 @@
       "licence": "Commercial OK, credit appreciated"
     },
     "art/desert/vectoraith--vectoraiths-medieval-arabian-buildings-tileset-pack": {
-      "licence": "Commercial OK, no AI training",
+      "licence": "Bought 27 Sep 2026. Commercial OK, no AI training",
       "tile": 16,
-      "note": "Free demo only. Full pack is $5 and is the best 16px Arabian town match found (manual list)."
+      "worlds": "Oasis, Desert Market, Royal Palace, Coastal Port",
+      "note": "Full pack: sandstone and white houses, domed palaces, minarets, arches, fountains, market stalls, a harbour dock with boats, each in two colours."
     },
     "art/desert/vectoraith--traditional-mediterranean-buildings-tileset-pack": {
       "licence": "Commercial OK, no AI training",
@@ -324,6 +331,12 @@
       "use": "non-commercial: swap before release",
       "licence": "CC BY-NC-SA 4.0",
       "note": "Classical Arabic books including the great dictionaries. Research and checking only, never shipped."
+    },
+    "art/kenmi-latest/Old_Sprites": {
+      "note": "Kenmi's older versions of houses, walls and the player. Reference only."
+    },
+    "art/kenmi-latest/Cute_Fantasy": {
+      "note": "Latest version, with update 14: kitchens, bathroom, carpets, clocks, fireplaces, house plants, water troughs."
     }
   }
 }

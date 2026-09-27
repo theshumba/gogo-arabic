@@ -12,15 +12,16 @@ Everything free is now downloaded: the library is 19 GB and about 16 GB of disk 
 
 | What | Where | Why |
 |---|---|---|
-| Kenmi Cute Fantasy RPG, latest version | itch.io > My library > Cute Fantasy RPG > `Cute_Fantasy.zip` | Updates 13 and 14 added full house interiors: floors, beds, tables, kitchens, lamps, carpets. Your copy predates them. |
+| Kenmi Cute Fantasy RPG, latest version | Done 27 Sep 2026 | In `asset-library/art/kenmi-latest/`. |
 | Kenmi Cute Fantasy Desert, latest version | itch.io > My library > Cute Fantasy Desert | You own it (it is in the game). Re-download to pick up any newer houses, temple interior and camel frames. |
-| Every other Kenmi pack you own | itch.io > My library | Same reason. Please also keep the itch.io purchase receipts: they are the proof we can use the art in a web game. |
+| Every other Kenmi pack you own | Done 27 Sep 2026 (UI, Dungeons, ShroomLands, Volcano, Military Camp, Christmas, Halloween) | Still wanted: Cute Fantasy Desert, above. Please also keep the itch.io purchase receipts: they are the proof we can use the art in a web game. |
 
 ## 3. Worth buying (all 16px, match the current look)
 
 | What | Price | Link | Why |
 |---|---|---|---|
-| VectoRaith Medieval Arabian Buildings | $5 | https://vectoraith.itch.io/vectoraiths-medieval-arabian-buildings-tileset-pack | The best 16px Arabian town found. The free demo is already in the library and looks right. No AI used. |
+| VectoRaith Medieval Arabian Buildings | Bought 27 Sep 2026 | https://vectoraith.itch.io/vectoraiths-medieval-arabian-buildings-tileset-pack | Full pack is in the library. |
+| Ventilatore Desert Oasis, premium file `The Fan-tasy Tileset - Desert Oasis 1.5.8.zip` | $3.99 | https://ventilatore.itch.io/the-fantasy-tileset-desert-oasis | The only file with the desert art. The free files are a green village set. Optional now that VectoRaith is in. |
 | PixyMoon Cute RPG Harbor | $3.34 | https://pixymoon.itch.io/cute-rpg-harbor | Harbour, docks and boats for the Coastal Port. No AI used. |
 | VectoRaith Traditional Mediterranean Buildings | $2.50 | https://vectoraith.itch.io/traditional-mediterranean-buildings-tileset-pack | Optional. Whitewashed port houses. Demo already in the library. |
 
