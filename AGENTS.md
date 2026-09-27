@@ -16,7 +16,8 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - `scripts/asset-library/licences.json` tags every pack's licence, tile size and world. Non-commercial packs are `non-commercial: swap before release`; Mana Seed / Seliel art is `do not ship` (its licence bans AI-assisted projects). After adding a pack, tag it there, run `python3 scripts/asset-library/make-previews.py`, then re-inline `docs/scope/packs.json` into `docs/scope/index.html` (`const PACKS =`).
 - Paid, login-only and account items live in `docs/MANUAL-DOWNLOADS.md`. The research vault is `~/Desktop/Go-Go-Arabic-Research-Vault` (read-only reference).
 - Playwright's bundled browser is not installed; launch with `chromium.launch({ channel: 'chrome' })`.
-- Quran audio: Alafasy has every verse; Husary Muallim has surahs 1-51 and 78-114. Resume with `FULL=1 SKIP_WBW=1 scripts/asset-library/fetch-quran-audio.sh` (everyayah.com refuses connections, so the script uses the mirrors.quranicaudio.com copy). A download watchdog stopped at 4 GB free.
+- Quran audio: Alafasy and Husary Muallim have every verse of all 114 surahs. `FULL=1 SKIP_WBW=1 scripts/asset-library/fetch-quran-audio.sh` re-fetches anything missing (everyayah.com refuses connections, so it uses the mirrors.quranicaudio.com copy).
+- Large parquet collections (Quran word audio, ClArTTS voice) are read with pyarrow (`pip3 install --user pyarrow`). OpenITI stays zipped (11 GB unzipped) and is non-commercial.
 - Word-by-word audio for the whole Quran (Alafasy, CC0) is in `asset-library/audio/quran/wbw-alafasy-hf/*.parquet` (columns audio, surah, ayah, word; read with pyarrow). 873 of the 893 QuranCDN gaps were filled from it.
 - The game teaches Classical Arabic and fusha only. Never add dialect data (the Palestinian Maknuune dictionary was removed on purpose).
 

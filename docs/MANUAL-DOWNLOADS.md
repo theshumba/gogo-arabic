@@ -6,7 +6,7 @@ For every item, drop the file into `~/Downloads/` and tell me. I unpack it into 
 
 ## 1. Before anything else: disk space
 
-After your clear-out about 10 GB of new material came in, and downloading stopped at the 4 GB safety line. Still waiting on space: Husary surahs 52 to 77 (about 1.5 GB), Common Voice (several GB) and the Sonniss bundles (tens of GB). Aim for 20 GB free.
+Everything free is now downloaded: the library is 19 GB and about 16 GB of disk is free. Common Voice (several GB) and the Sonniss bundles (up to 27 GB per year) still need room, so download them one at a time.
 
 ## 2. Free with your itch.io login (you already own these)
 
@@ -55,11 +55,9 @@ The two offline Arabic computer voices (Meta MMS and Piper "Kareem") are also no
 - **GameTorch Saharan Desert.** AI-generated.
 - **Every dialect resource**, such as the Palestinian Maknuune dictionary (removed from the library) and the Curras, Baladi and Lisan dialect collections. The game teaches Classical Arabic and fusha only.
 
-## 7. Too big for the disk right now
+## 7. Needs your browser
 
-- **Sonniss GameAudioGDC bundles** (https://sonniss.com/gameaudiogdc/): tens of GB of free, launch-safe sound effects per year. You accept their licence on the page, then download one year at a time.
-- **OpenITI** (https://openiti.org): thousands of Classical Arabic books as text. Non-commercial, so research only, and very large.
-- **The rest of Husary's teaching recitation** if the disk ran out before it finished (see the scope page for how far it got).
+- **Sonniss GameAudioGDC bundles** (https://gdc.sonniss.com/): free, launch-safe sound effects, no credit needed. The site blocks automated downloads, so open it in your browser. Start with the 2026 bundle (7.5 GB) and put the zips in `~/Downloads/`. I then keep only the sounds that fit the game.
 
 ## 8. People, not downloads
 

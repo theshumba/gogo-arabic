@@ -67,3 +67,8 @@ art/characters https://caniaeast.itch.io/hijabi-colored-pixel-sprites
 art/effects https://karsiori.itch.io/free-pixel-art-lantern-pack
 art/effects https://multidimensionalsock.itch.io/pixel-art-lantern
 art/effects https://frostwindz.itch.io/pixel-art-vfx-smoke-dust-free-version
+art/desert https://ventilatore.itch.io/the-fantasy-tileset-desert-oasis
+art/desert https://thestarvingartificer.itch.io/market-stalls
+art/nature https://roleymoth.itch.io/farm-assets-c
+art/nature https://shaade.itch.io/pixelplants
+art/interiors https://gfragger.itch.io/the-magic-market

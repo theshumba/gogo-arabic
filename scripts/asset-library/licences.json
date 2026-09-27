@@ -283,6 +283,46 @@
     },
     "audio/sfx/oga-footsteps": {
       "licence": "CC0"
+    },
+    "art/desert/ventilatore--the-fantasy-tileset-desert-oasis": {
+      "use": "non-commercial: swap before release",
+      "licence": "Free version non-commercial; paid version allows commercial",
+      "tile": 16,
+      "note": "Rich 16px desert oasis: clay houses, wells, palms, animated water. Very close to the Oasis look."
+    },
+    "art/desert/thestarvingartificer--market-stalls": {
+      "licence": "Commercial OK",
+      "tile": 16,
+      "worlds": "Desert Market, Oasis souk",
+      "note": "Market stall with awnings and goods."
+    },
+    "art/nature/roleymoth--farm-assets-c": {
+      "licence": "Commercial OK",
+      "tile": 16,
+      "note": "Cozyland exteriors: beach, dock, coconut palms, seasons."
+    },
+    "art/nature/shaade--pixelplants": {
+      "licence": "Commercial OK",
+      "tile": 16
+    },
+    "art/interiors/gfragger--the-magic-market": {
+      "licence": "CC0",
+      "tile": 16,
+      "worlds": "Desert Market props",
+      "note": "Market stalls and 200+ props. Skip the magic items."
+    },
+    "voice/clartts-classical": {
+      "licence": "CC BY 4.0",
+      "note": "About 12 hours of Classical Arabic by one male speaker with vowelled text. Base for a launch-safe Classical voice."
+    },
+    "voice/whisper-base-ar-quran": {
+      "licence": "Apache 2.0",
+      "note": "Tarteel speech model tuned on Quran recitation, for recitation practice."
+    },
+    "data/arabic/openiti": {
+      "use": "non-commercial: swap before release",
+      "licence": "CC BY-NC-SA 4.0",
+      "note": "Classical Arabic books including the great dictionaries. Research and checking only, never shipped."
     }
   }
 }

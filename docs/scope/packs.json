@@ -302,6 +302,18 @@
  {
   "kind": "new",
   "category": "desert",
+  "pack": "thestarvingartificer--market-stalls",
+  "images": 1,
+  "preview": "previews/new-desert-thestarvingartificer--market-stalls.png",
+  "use": "commercial",
+  "licence": "Commercial OK",
+  "tile": 16,
+  "worlds": "Desert Market, Oasis souk",
+  "note": "Market stall with awnings and goods."
+ },
+ {
+  "kind": "new",
+  "category": "desert",
   "pack": "trixelized--desert-ruins",
   "images": 1,
   "preview": "previews/new-desert-trixelized--desert-ruins.png",
@@ -334,6 +346,18 @@
   "tile": 16,
   "worlds": "Oasis, Desert Market, Bedouin Camp",
   "note": "Free demo only. Full pack is $5 and is the best 16px Arabian town match found (manual list)."
+ },
+ {
+  "kind": "new",
+  "category": "desert",
+  "pack": "ventilatore--the-fantasy-tileset-desert-oasis",
+  "images": 133,
+  "preview": "previews/new-desert-ventilatore--the-fantasy-tileset-desert-oasis.png",
+  "use": "non-commercial: swap before release",
+  "licence": "Free version non-commercial; paid version allows commercial",
+  "tile": 16,
+  "worlds": "Oasis, Desert Market, Bedouin Camp",
+  "note": "Rich 16px desert oasis: clay houses, wells, palms, animated water. Very close to the Oasis look."
  },
  {
   "kind": "new",
@@ -598,6 +622,18 @@
   "tile": 16,
   "worlds": "Interiors in every world",
   "note": null
+ },
+ {
+  "kind": "new",
+  "category": "interiors",
+  "pack": "gfragger--the-magic-market",
+  "images": 19,
+  "preview": "previews/new-interiors-gfragger--the-magic-market.png",
+  "use": "commercial",
+  "licence": "CC0",
+  "tile": 16,
+  "worlds": "Desert Market props",
+  "note": "Market stalls and 200+ props. Skip the magic items."
  },
  {
   "kind": "new",
@@ -986,6 +1022,18 @@
  {
   "kind": "new",
   "category": "nature",
+  "pack": "roleymoth--farm-assets-c",
+  "images": 8,
+  "preview": "previews/new-nature-roleymoth--farm-assets-c.png",
+  "use": "commercial",
+  "licence": "Commercial OK",
+  "tile": 16,
+  "worlds": "Farmlands, Mountain Village, Oasis palm grove",
+  "note": "Cozyland exteriors: beach, dock, coconut palms, seasons."
+ },
+ {
+  "kind": "new",
+  "category": "nature",
   "pack": "seliel-the-shaper--spring-forest",
   "images": 3,
   "preview": "previews/new-nature-seliel-the-shaper--spring-forest.png",
@@ -994,6 +1042,18 @@
   "tile": 16,
   "worlds": "Farmlands, Mountain Village, Oasis palm grove",
   "note": "Reference only. The same rule rules out every Seliel / Mana Seed pack, including Desert Sands and Grand Library."
+ },
+ {
+  "kind": "new",
+  "category": "nature",
+  "pack": "shaade--pixelplants",
+  "images": 5,
+  "preview": "previews/new-nature-shaade--pixelplants.png",
+  "use": "commercial",
+  "licence": "Commercial OK",
+  "tile": 16,
+  "worlds": "Farmlands, Mountain Village, Oasis palm grove",
+  "note": null
  },
  {
   "kind": "new",
