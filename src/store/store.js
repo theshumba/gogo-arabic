@@ -110,6 +110,7 @@ import { questTimerMiddleware } from './middleware/questTimerMiddleware.js';
 import deckReducer from './slices/deckSlice.js';
 import indexedDBStorage from '../services/storage/indexedDBAdapter.js';
 import { migrate, CURRENT_VERSION } from '../services/storage/migrations.js';
+import { withLoadSave } from './loadSave.js';
 
 /**
  * HYBRID STORAGE ARCHITECTURE
@@ -341,7 +342,7 @@ const rootReducer = combineReducers({
   devicePerformance: devicePerformanceReducer, // Plan 102-07 (OBS-06)
 });
 
-const persistedReducer = persistReducer(persistConfig, rootReducer);
+const persistedReducer = persistReducer(persistConfig, withLoadSave(rootReducer));
 
 export const store = configureStore({
   reducer: persistedReducer,

@@ -11,6 +11,7 @@ import { updateStreak } from './store/slices/playerSlice.js';
 import { checkDailyReset } from './store/slices/dailyGoalsSlice.js';
 import { initializeSkillTree } from './data/initializeSkillTree.js';
 import { registerSW } from './services/swRegistration.js';
+import { requestPersistentStorage } from './services/applySave.js';
 import { initOfflineSync } from './store/middleware/offlineFsrsMiddleware.js';
 import { useAccessibilitySync } from './hooks/useAccessibilitySync.js';
 import { initPostHog, getPostHog } from './services/posthogClient.js';
@@ -110,6 +111,9 @@ ReactDOM.createRoot(document.getElementById('root')).render(<AppRoot />);
 registerSW(() => {
   if (setUpdateAvailable) setUpdateAvailable(true);
 });
+
+// Ask the browser to protect saved progress from automatic clean-up when the disk is full
+requestPersistentStorage();
 
 // Initialize offline FSRS sync — replays queued reviews when back online
 initOfflineSync(store);

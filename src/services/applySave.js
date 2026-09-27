@@ -1,0 +1,27 @@
+import { store, persistor } from '../store/store.js';
+import { loadSave } from '../store/loadSave.js';
+
+/**
+ * Puts a loaded save into the live game, writes it to storage, then restarts the game screen so
+ * Phaser rebuilds the world from the loaded state instead of the old one.
+ * @param {object} data - decoded, migrated slice data from a slot or backup file
+ */
+export async function applySave(data) {
+  store.dispatch(loadSave(data));
+  await persistor.flush();
+  window.location.assign(`${import.meta.env.BASE_URL}game`);
+}
+
+/**
+ * Asks the browser not to clear this game's storage when the disk gets full.
+ * Browsers may say no; the game works either way.
+ */
+export async function requestPersistentStorage() {
+  try {
+    if (navigator.storage?.persist && !(await navigator.storage.persisted())) {
+      await navigator.storage.persist();
+    }
+  } catch {
+    // Unsupported or refused: saves still work, they are just not protected from eviction.
+  }
+}

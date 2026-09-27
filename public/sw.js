@@ -9,7 +9,9 @@
  * - Stale-while-revalidate: JS/CSS bundles
  */
 
-const CACHE_VERSION = 'gogo-arabic-v1';
+// scripts/generate-precache.mjs stamps the build version and full file list in front of this file.
+const BUILD = self.__GOGO_BUILD__ || { version: 'v1', files: [] };
+const CACHE_VERSION = `gogo-arabic-${BUILD.version}`;
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 
 // Static asset extensions for cache-first strategy
@@ -19,6 +21,10 @@ const STATIC_EXTENSIONS = [
   '.mp3', '.ogg', '.wav', '.m4a',
   '.json',
 ];
+
+// Servers add `Vary: Origin`, and module scripts send an Origin header that the precache did not,
+// so lookups must ignore Vary or nothing precached would ever be found offline.
+const MATCH = { ignoreVary: true };
 
 // API path prefix
 const API_PREFIX = '/api/';
@@ -32,12 +38,18 @@ const PRECACHE_URLS = [
 ];
 
 // ─── INSTALL ───────────────────────────────────────────────────────────────────
+// The shell must cache or install fails; the rest of the game is fetched in small batches so a
+// single missing file never blocks offline play for everything else.
 self.addEventListener('install', (event) => {
-  event.waitUntil(
-    caches.open(STATIC_CACHE)
-      .then((cache) => cache.addAll(PRECACHE_URLS))
-      .then(() => self.skipWaiting())
-  );
+  event.waitUntil((async () => {
+    const cache = await caches.open(STATIC_CACHE);
+    await cache.addAll(PRECACHE_URLS);
+    const files = BUILD.files.filter((f) => !PRECACHE_URLS.includes(f));
+    for (let i = 0; i < files.length; i += 25) {
+      await Promise.all(files.slice(i, i + 25).map((f) => cache.add(f).catch(() => {})));
+    }
+    await self.skipWaiting();
+  })());
 });
 
 // ─── ACTIVATE ──────────────────────────────────────────────────────────────────
@@ -86,7 +98,7 @@ self.addEventListener('fetch', (event) => {
   // Navigation requests: network-first (SPA fallback to index.html)
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request).catch(() => caches.match('./index.html'))
+      fetch(request).catch(() => caches.match('./index.html', MATCH))
     );
     return;
   }
@@ -98,7 +110,7 @@ self.addEventListener('fetch', (event) => {
  * Cache-first: check cache, fall back to network and cache the response
  */
 async function cacheFirst(request, cacheName) {
-  const cached = await caches.match(request);
+  const cached = await caches.match(request, MATCH);
   if (cached) return cached;
 
   try {
@@ -133,7 +145,7 @@ async function networkOnly(request) {
  */
 async function staleWhileRevalidate(request, cacheName) {
   const cache = await caches.open(cacheName);
-  const cached = await cache.match(request);
+  const cached = await cache.match(request, MATCH);
 
   const networkPromise = fetch(request).then((response) => {
     if (response.ok) {

@@ -394,3 +394,13 @@
     padding: 7px 10px;
   }
 }
+
+/* ── Backup row ──────────────────────────────────────────────────────────── */
+
+.backupRow {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  padding: 12px 20px 16px;
+  border-top: 2px solid #222;
+}

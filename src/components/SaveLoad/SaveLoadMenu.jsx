@@ -3,23 +3,23 @@
  *
  * Props:
  *   onClose        — called when the menu should be dismissed
- *   mode           — 'save' | 'load' (controls which primary action is shown)
+ *   onLoad         — optional; receives the loaded slice data. Defaults to applySave, which puts
+ *                    the save into the live store and restarts the game screen.
  *
  * The component reads slot metadata on mount and after every mutating action.
- * It does NOT dispatch Redux actions directly for load — it calls onLoad(state)
- * so the parent can decide how to rehydrate (e.g. dispatch individual slice setters
- * or trigger a full REHYDRATE).
  */
 
-import { useState, useEffect, useCallback } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import {
   saveToSlot,
   loadSlot,
   deleteSlot,
   getSlotMetadata,
   migrateState,
+  buildBackup,
+  readBackup,
 } from '../../services/saveManager.js';
+import { applySave } from '../../services/applySave.js';
 import { store } from '../../store/store.js';
 import styles from './SaveLoadMenu.module.css';
 
@@ -51,8 +51,8 @@ function formatZone(zone) {
 // Component
 // ─────────────────────────────────────────────────────────────────────────────
 
-export default function SaveLoadMenu({ onClose, mode = 'save', onLoad }) {
-  const dispatch = useDispatch();
+export default function SaveLoadMenu({ onClose, onLoad = applySave }) {
+  const fileInput = useRef(null);
   const [slots, setSlots] = useState([]);
   const [selectedSlot, setSelectedSlot] = useState(null);
   const [confirmDelete, setConfirmDelete] = useState(null); // slot number awaiting delete confirm
@@ -91,19 +91,57 @@ export default function SaveLoadMenu({ onClose, mode = 'save', onLoad }) {
   }
 
   // ── Load ──────────────────────────────────────────────────────────────────
-  function handleLoad(slotNumber) {
+  async function handleLoad(slotNumber) {
     if (busy) return;
-    const raw = loadSlot(slotNumber);
-    if (!raw) {
-      showFeedback('error', 'Slot is empty');
-      return;
+    setBusy(true);
+    try {
+      const raw = loadSlot(slotNumber);
+      if (!raw) {
+        showFeedback('error', 'Slot is empty');
+        return;
+      }
+      showFeedback('success', `Loading Slot ${slotNumber}…`);
+      await onLoad(migrateState(raw).data);
+    } catch (err) {
+      console.error('[SaveLoadMenu] load error', err);
+      showFeedback('error', err.message || 'This save could not be loaded');
+    } finally {
+      setBusy(false);
     }
-    const migrated = migrateState(raw);
-    if (typeof onLoad === 'function') {
-      onLoad(migrated.data);
-      showFeedback('success', `Loaded Slot ${slotNumber}`);
-    } else {
-      showFeedback('error', 'onLoad handler not provided');
+  }
+
+  // ── Backup file ───────────────────────────────────────────────────────────
+  function handleBackup() {
+    try {
+      const state = store.getState();
+      const blob = new Blob([buildBackup(state)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      const name = (state.player?.name || 'player').replace(/[^\p{L}\p{N}_-]+/gu, '-');
+      a.href = url;
+      a.download = `gogo-arabic-${name}-${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+      showFeedback('success', 'Backup file saved');
+    } catch (err) {
+      console.error('[SaveLoadMenu] backup error', err);
+      showFeedback('error', 'Backup failed');
+    }
+  }
+
+  async function handleRestore(event) {
+    const file = event.target.files?.[0];
+    event.target.value = '';
+    if (!file || busy) return;
+    setBusy(true);
+    try {
+      const save = readBackup(await file.text());
+      showFeedback('success', `Restoring ${save.playerName || 'your game'}…`);
+      await onLoad(save.data);
+    } catch (err) {
+      showFeedback('error', err.message || 'This file could not be restored');
+    } finally {
+      setBusy(false);
     }
   }
 
@@ -145,14 +183,12 @@ export default function SaveLoadMenu({ onClose, mode = 'save', onLoad }) {
   // Render
   // ─────────────────────────────────────────────────────────────────────────
 
-  const isSaveMode = mode === 'save';
-
   return (
     <div className={styles.overlay} role="dialog" aria-modal="true" aria-label="Save / Load">
       <div className={styles.panel}>
         {/* Header */}
         <div className={styles.header}>
-          <h2 className={styles.title}>{isSaveMode ? 'Save Game' : 'Load Game'}</h2>
+          <h2 className={styles.title}>Save / Load</h2>
           <button className={styles.closeBtn} onClick={onClose} aria-label="Close menu">
             ✕
           </button>
@@ -202,26 +238,25 @@ export default function SaveLoadMenu({ onClose, mode = 'save', onLoad }) {
                 {/* Slot actions (shown when selected) */}
                 {isSelected && (
                   <div className={styles.slotActions}>
-                    {isSaveMode ? (
-                      <button
-                        className={styles.btnSave}
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          if (!slot.empty) {
-                            requestOverwrite(slot.slot);
-                          } else {
-                            handleSave(slot.slot);
-                          }
-                        }}
-                        disabled={busy}
-                      >
-                        {slot.empty ? 'Save Here' : 'Overwrite'}
-                      </button>
-                    ) : (
+                    <button
+                      className={styles.btnSave}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        if (!slot.empty) {
+                          requestOverwrite(slot.slot);
+                        } else {
+                          handleSave(slot.slot);
+                        }
+                      }}
+                      disabled={busy}
+                    >
+                      {slot.empty ? 'Save Here' : 'Overwrite'}
+                    </button>
+                    {!slot.empty && (
                       <button
                         className={styles.btnLoad}
                         onClick={(e) => { e.stopPropagation(); handleLoad(slot.slot); }}
-                        disabled={busy || slot.empty}
+                        disabled={busy}
                       >
                         Load
                       </button>
@@ -242,6 +277,24 @@ export default function SaveLoadMenu({ onClose, mode = 'save', onLoad }) {
             );
           })}
         </ul>
+
+        {/* Backup file: moves a game to another browser or computer */}
+        <div className={styles.backupRow}>
+          <button className={styles.btnLoad} onClick={handleBackup} disabled={busy}>
+            Back up to a file
+          </button>
+          <button className={styles.btnLoad} onClick={() => fileInput.current?.click()} disabled={busy}>
+            Restore from a file
+          </button>
+          <input
+            ref={fileInput}
+            type="file"
+            accept="application/json,.json"
+            onChange={handleRestore}
+            hidden
+            aria-label="Choose a backup file to restore"
+          />
+        </div>
 
         {/* Overwrite confirmation dialog */}
         {confirmOverwrite !== null && (

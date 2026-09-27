@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/generate-precache.mjs",
     "build:analyze": "ANALYZE=true vite build",
     "preview": "vite preview",
     "server": "node server/src/server.js",

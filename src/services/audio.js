@@ -3,6 +3,9 @@ import { Howl, Howler } from 'howler';
 // Maximum number of SFX sounds that may play concurrently.
 export const MAX_CONCURRENT_SFX = 3;
 
+// No music in Gogo Arabic: background-music calls stay in place but never load a track.
+const BGM_ENABLED = false;
+
 /**
  * Simple LRU cache implementation for managing Howl instances.
  * Automatically unloads oldest entries when cache exceeds max size.
@@ -292,7 +295,8 @@ export class AudioManager {
    * @param {string} trackName - e.g. "oasis", "library", "menu"
    */
   playBGM(trackName) {
-    if (!trackName) return;
+    // The game has no music by design; no bgm files ship, so skip the request instead of a 404.
+    if (!trackName || !BGM_ENABLED) return;
 
     // Already playing this track -- skip
     if (this.bgmTrack === trackName && this.bgm && this.bgm.playing()) {

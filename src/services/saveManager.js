@@ -25,6 +25,28 @@ const TRANSIENT_SLICES = new Set([
 export const SAVE_SLOTS = 3;
 export const SAVE_VERSION = 1;
 
+function buildSaveData(state) {
+  // Capture all slices except transient/session-only ones.
+  // This stays in sync automatically as new slices are added to the store.
+  const sliceData = {};
+  for (const key of Object.keys(state)) {
+    if (!TRANSIENT_SLICES.has(key)) {
+      sliceData[key] = state[key];
+    }
+  }
+
+  return {
+    version: SAVE_VERSION,
+    timestamp: Date.now(),
+    playerName: state.player?.name,
+    playerLevel: state.player?.level,
+    currentZone: state.player?.currentZone,
+    playtime: state.stats?.totalPlayTime || 0,
+    // All non-transient slices
+    data: compressState(sliceData),
+  };
+}
+
 /**
  * Save current game state to a slot (1–3).
  *
@@ -46,27 +68,7 @@ export const SAVE_VERSION = 1;
  * @returns {object} The save data object written to storage
  */
 export async function saveToSlot(slotNumber, store) {
-  const state = store.getState();
-
-  // Capture all slices except transient/session-only ones.
-  // This stays in sync automatically as new slices are added to the store.
-  const sliceData = {};
-  for (const key of Object.keys(state)) {
-    if (!TRANSIENT_SLICES.has(key)) {
-      sliceData[key] = state[key];
-    }
-  }
-
-  const saveData = {
-    version: SAVE_VERSION,
-    timestamp: Date.now(),
-    playerName: state.player?.name,
-    playerLevel: state.player?.level,
-    currentZone: state.player?.currentZone,
-    playtime: state.stats?.totalPlayTime || 0,
-    // All non-transient slices
-    data: compressState(sliceData),
-  };
+  const saveData = buildSaveData(store.getState());
 
   const serialized = JSON.stringify(saveData);
 
@@ -168,7 +170,41 @@ export function deleteSlot(slotNumber) {
 function compressState(state) {
   const json = JSON.stringify(state);
   const bytes = new TextEncoder().encode(json);
-  return btoa(String.fromCharCode(...bytes));
+  // Encode in chunks: spreading a multi-megabyte array into one call overflows the call stack.
+  let binary = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) {
+    binary += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+  }
+  return btoa(binary);
+}
+
+const BACKUP_FORMAT = 'gogo-arabic-save';
+
+/**
+ * A backup file holds the same payload as a save slot, so it can move a game between browsers or computers.
+ * @param {object} state - full Redux state
+ * @returns {string} JSON text for the file
+ */
+export function buildBackup(state) {
+  return JSON.stringify({ format: BACKUP_FORMAT, ...buildSaveData(state) });
+}
+
+/**
+ * Parse, decode and migrate a backup file. Throws a readable error for anything that is not a Gogo save.
+ * @param {string} text
+ * @returns {object} migrated save data ({ version, playerName, data, ... })
+ */
+export function readBackup(text) {
+  let parsed;
+  try {
+    parsed = JSON.parse(text);
+  } catch {
+    throw new Error('This file is not a Gogo Arabic save.');
+  }
+  if (parsed?.format !== BACKUP_FORMAT || typeof parsed.data !== 'string') {
+    throw new Error('This file is not a Gogo Arabic save.');
+  }
+  return migrateState({ ...parsed, data: decompressState(parsed.data) });
 }
 
 /**
