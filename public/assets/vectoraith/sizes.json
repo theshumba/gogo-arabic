@@ -1,0 +1,158 @@
+{
+ "house-small": [
+  60,
+  75
+ ],
+ "tavern": [
+  108,
+  112
+ ],
+ "fruit-shop": [
+  78,
+  80
+ ],
+ "big-house": [
+  108,
+  96
+ ],
+ "house-b": [
+  76,
+  77
+ ],
+ "mosque": [
+  80,
+  112
+ ],
+ "minaret": [
+  32,
+  111
+ ],
+ "shop-2story": [
+  92,
+  125
+ ],
+ "house-2story-a": [
+  76,
+  107
+ ],
+ "house-2story-b": [
+  76,
+  123
+ ],
+ "fish-shop": [
+  78,
+  91
+ ],
+ "arch-big": [
+  80,
+  60
+ ],
+ "fountain": [
+  66,
+  61
+ ],
+ "stall-blue": [
+  46,
+  45
+ ],
+ "fruit-stall": [
+  38,
+  18
+ ],
+ "lamp-post": [
+  13,
+  46
+ ],
+ "jars": [
+  32,
+  16
+ ],
+ "banner": [
+  16,
+  61
+ ],
+ "potted-palm": [
+  16,
+  28
+ ],
+ "bench": [
+  32,
+  16
+ ],
+ "signboard": [
+  14,
+  16
+ ],
+ "water-tub": [
+  14,
+  15
+ ],
+ "bucket": [
+  14,
+  15
+ ],
+ "hedge": [
+  31,
+  16
+ ],
+ "crate-fruit-1": [
+  16,
+  16
+ ],
+ "crate-fruit-2": [
+  16,
+  16
+ ],
+ "crate-fruit-3": [
+  16,
+  16
+ ],
+ "crate-fruit-4": [
+  16,
+  16
+ ],
+ "crate-fruit-5": [
+  16,
+  16
+ ],
+ "cart": [
+  45,
+  28
+ ],
+ "cart-covered": [
+  46,
+  31
+ ],
+ "pillar": [
+  14,
+  30
+ ],
+ "signpost": [
+  16,
+  16
+ ],
+ "bunting-1": [
+  46,
+  10
+ ],
+ "bunting-2": [
+  46,
+  10
+ ],
+ "jetty": [
+  28,
+  54
+ ],
+ "boat": [
+  62,
+  26
+ ],
+ "net-rack": [
+  38,
+  29
+ ],
+ "fish-rack": [
+  30,
+  43
+ ]
+}

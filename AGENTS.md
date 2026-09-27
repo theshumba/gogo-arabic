@@ -8,8 +8,14 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Build: `npm run build` (runs `scripts/generate-precache.mjs`, which stamps the offline file list into `dist/sw.js`).
 - Save checks in Chrome: with the dev server running, `GOGO_BASE_URL=http://localhost:3131 node scripts/verify-saves.mjs`.
 - Offline check: `npm run build && npx vite preview --port 3132`, then `node scripts/verify-offline.mjs`.
-- Oasis journey: `scripts/verify-oasis-journey.mjs` and `scripts/verify-oasis-return.mjs`.
+- Oasis journey: `GOGO_BASE_URL=http://localhost:3131 node scripts/verify-oasis-journey.mjs`, then the same for `scripts/verify-oasis-return.mjs` (run in that order; the second reuses the first one's saved profile).
 - Browser tests use disposable Chrome profiles. Never touch the owner's real saves.
+
+## The Oasis layout
+- Every building, prop, animal and gameplay position in the Oasis lives in `src/data/oasisComposition.js` (50x36 tiles, five districts). After editing it, run `node scripts/build-oasis-map.mjs` so the map's ground and collision match, then `npx vitest run src/game/systems/__tests__/oasisVillageMap.validity.test.js` (checks everything is reachable).
+- Buildings and street props are cut from the bought VectoRaith pack by `python3 scripts/asset-library/cut-vectoraith.py` into `public/assets/vectoraith/` (texture keys `vr-<name>`, listed in `VECTORAITH_PIECES` in `src/data/zoneAssetManifests.js`). Art is drawn at 3x.
+- Screenshots with a throwaway profile: `node scripts/capture-oasis-views.mjs '[["full",0,0,0],["souk",10,17,1]]'` (writes to `/tmp/oasis-shots`).
+- The oasis pond colour is the approved mockup's (`docs/mockups/assets/pond9.png`); do not recolour it.
 
 ## Asset library
 - `asset-library/` is gitignored and holds downloaded free art, sounds, Quran and Arabic word audio. Scripts that rebuild it live in `scripts/asset-library/`.

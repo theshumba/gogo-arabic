@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { OASIS_SPAWN } from '../../../data/oasisComposition.js';
 
 /**
  * Regression tests for the cinematic-intro beat chain (2026-07-03).
@@ -119,7 +120,7 @@ describe('CinematicIntroSequencer beat chain', () => {
     // the fade-out tween completes → pan starts
     for (const tw of [...scene._tweens]) tw.onComplete?.();
     expect(scene.cameras.main._panCallback).toBeTypeOf('function');
-    expect(scene.cameras.main._panTarget).toEqual({ x: 20 * 64, y: 18 * 64 });
+    expect(scene.cameras.main._panTarget).toEqual({ x: OASIS_SPAWN.x * 64, y: OASIS_SPAWN.y * 64 });
   });
 
   it('a late skip cannot restart the pan and duplicate the first word', () => {

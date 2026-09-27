@@ -1,0 +1,3 @@
+Cut from VectoRaith Medieval Arabian Buildings v1.06 (bought 27 Sep 2026, commercial use OK, no AI training, no redistribution of the pack files).
+https://vectoraith.itch.io/vectoraiths-medieval-arabian-buildings-tileset-pack
+Regenerate with scripts/asset-library/cut-vectoraith.py

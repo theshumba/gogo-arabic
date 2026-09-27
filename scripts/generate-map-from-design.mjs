@@ -73,7 +73,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { composeOasisTerrain } from '../src/data/oasisComposition.js';
+import { buildOasisTiledMap } from './build-oasis-map.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO = path.resolve(__dirname, '..');
@@ -88,6 +88,14 @@ if (!zoneId) {
 const DESIGN_MD = path.join(REPO, 'docs', 'world-designs', `${zoneId}.md`);
 const CONTRACT_MD = path.join(REPO, 'docs', 'world-design-research', 'contract-and-pipeline.md');
 const OUT = path.join(REPO, 'public', 'assets', 'maps', `${zoneId.replace(/_/g, '-')}.json`);
+
+// The oasis is no longer drawn from its design-doc glyph grid: its layout lives in
+// src/data/oasisComposition.js and scripts/build-oasis-map.mjs writes the map.
+if (zoneId === 'oasis_village') {
+  fs.writeFileSync(OUT, JSON.stringify(buildOasisTiledMap(), null, 2) + '\n', 'utf8');
+  console.log(`wrote ${OUT}`);
+  process.exit(0);
+}
 
 const md = fs.readFileSync(DESIGN_MD, 'utf8');
 const catalogSrc = fs.readFileSync(path.join(REPO, 'src', 'data', 'kenmiCatalog.js'), 'utf8');
@@ -1538,7 +1546,6 @@ const map = {
 map.nextlayerid = layerId;
 map.nextobjectid = nextObjectId;
 
-if (zoneId === 'oasis_village') composeOasisTerrain(map);
 fs.writeFileSync(OUT, JSON.stringify(map, null, 2) + '\n', 'utf8');
 
 const census = {};

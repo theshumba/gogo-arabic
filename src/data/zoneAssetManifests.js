@@ -64,6 +64,24 @@ const npcPortraits = FACELESS_NPCS.map((npcId) => ({
   type: 'image',
 }));
 
+// Single pieces cut from the bought VectoRaith Medieval Arabian pack by
+// scripts/asset-library/cut-vectoraith.py. Texture key: `vr-<name>`.
+export const VECTORAITH_PIECES = [
+  'house-small', 'tavern', 'fruit-shop', 'big-house', 'house-b', 'mosque', 'minaret',
+  'shop-2story', 'house-2story-a', 'house-2story-b', 'fish-shop', 'arch-big',
+  'fountain', 'stall-blue', 'fruit-stall', 'lamp-post', 'jars', 'banner', 'potted-palm',
+  'bench', 'signboard', 'water-tub', 'bucket', 'hedge',
+  'crate-fruit-1', 'crate-fruit-2', 'crate-fruit-3', 'crate-fruit-4', 'crate-fruit-5',
+  'cart', 'cart-covered', 'pillar', 'signpost', 'bunting-1', 'bunting-2',
+  'jetty', 'boat', 'net-rack', 'fish-rack',
+];
+
+const vectoraithAssets = VECTORAITH_PIECES.map((name) => ({
+  key: `vr-${name}`,
+  path: `/assets/vectoraith/${name}.png`,
+  type: 'image',
+}));
+
 /**
  * Assets loaded in BootScene.preload() -- shared across all zones.
  * Always available; no zone-transition delay.
@@ -105,6 +123,7 @@ export const SHARED_ASSETS = [
 
   // NPC portraits (23 silhouettes)
   ...npcPortraits,
+  ...vectoraithAssets,
 
   // Object sprites (exit markers + special)
   { key: 'hospital', path: '/assets/sprites/objects/hospital.png', type: 'image' },

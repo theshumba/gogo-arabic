@@ -96,8 +96,16 @@ export class InteractableManager {
       // Crop the sheet to one item and normalize to ~1 tile when the texture is
       // loaded; fall back to the raw key otherwise so a missing texture degrades
       // to the original behaviour rather than throwing (mirrors GatheringSpotManager).
+      // A zone can give an interactable its own look: { key } draws that whole image
+      // standing on the tile at 3x; 'hidden' keeps the interaction with no marker.
+      const custom = cfg.sprite;
       let sprite;
-      if (mapping && this.scene.textures.exists(mapping.key)) {
+      if (custom === 'hidden') {
+        sprite = this.scene.add.image(px, py, '__DEFAULT').setVisible(false);
+      } else if (custom?.key && this.scene.textures.exists(custom.key)) {
+        sprite = this.scene.add.image(px, py + 28, custom.key).setOrigin(0.5, 1).setScale(custom.scale ?? 3);
+        sprite.setDepth(py + 28);
+      } else if (mapping && this.scene.textures.exists(mapping.key)) {
         const { key, region } = mapping;
         const src = this.scene.textures.get(key).source[0];
         sprite = this.scene.add.image(px, py, key);

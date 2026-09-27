@@ -3,6 +3,7 @@ import { SPRITE_KEY_MAP, BIOME_DECORATION_SETS, BIOME_SCATTER_PROP_SETS, BIOME_A
 import { KENMI_FRAME_TABLES } from '../../data/kenmiFrameTables.js';
 import { KENMI_CATALOG } from '../../data/kenmiCatalog.js';
 import { SHARED_ASSETS } from '../../data/zoneAssetManifests.js';
+import { OASIS_RIPPLES } from '../../data/oasisComposition.js';
 import ReplaceColorPipeline from './ReplaceColorPipeline.js';
 
 // Lazy key→original-path lookup built from the asset manifests.
@@ -1643,7 +1644,7 @@ export class MapLoader {
     if (!this.scene.anims.exists(animation)) {
       this.scene.anims.create({ key: animation, frames, frameRate: 5, repeat: -1 });
     }
-    for (const [x, y, startFrame] of [[24, 14.5, 0], [26.5, 15.5, 3], [24.8, 17, 6]]) {
+    for (const [x, y, startFrame] of OASIS_RIPPLES) {
       const ripple = this.scene.add.sprite(x * TILE, y * TILE, key, frames[startFrame].frame);
       ripple.setScale(1.6).setDepth(0.5).setAlpha(0.3);
       ripple.play({ key: animation, startFrame });
@@ -1662,6 +1663,11 @@ export class MapLoader {
     sortedObjects.forEach((obj) => {
       const px = obj.x * TILE + TILE / 2;
       const py = obj.y * TILE + TILE / 2;
+
+      if (obj.frames || obj.frame) {
+        this._placeFramedObject(obj, px, py);
+        return;
+      }
 
       // Remap old placeholder keys to Kenmi asset keys (backward compatible)
       const kenmiKey = SPRITE_KEY_MAP[obj.key];
@@ -1737,7 +1743,8 @@ export class MapLoader {
           : py + sprite.displayHeight * (obj.footAnchor ? 0 : 0.2);
       }
 
-      sprite.setDepth(depth);
+      if (obj.flipX) sprite.setFlipX(true);
+      sprite.setDepth(obj.depth ?? depth);
 
       this.objectSprites.push(sprite);
 
@@ -1748,6 +1755,38 @@ export class MapLoader {
         collider.refreshBody();
       }
     });
+  }
+
+  /**
+   * Place one picture cut from a sheet whose frames are not 16px tiles: either a
+   * static `frame: [x, y, w, h]`, or an animation `frames: { w, h, row, col?, count,
+   * rate, start? }` (camels, chickens, the fire pit). Frames are registered on the
+   * texture once; the sprite stands on its foot at (px, py).
+   */
+  _placeFramedObject(obj, px, py) {
+    if (!this.scene.textures.exists(obj.key)) return;
+    const texture = this.scene.textures.get(obj.key);
+    const addFrame = (name, x, y, w, h) => {
+      if (!texture.has(name)) texture.add(name, 0, x, y, w, h);
+      return name;
+    };
+    let sprite;
+    if (obj.frame) {
+      const [x, y, w, h] = obj.frame;
+      sprite = this.scene.add.sprite(px, py, obj.key, addFrame(`crop-${x}-${y}-${w}-${h}`, x, y, w, h));
+    } else {
+      const { w, h, row, col = 0, count, rate = 6, start = 0 } = obj.frames;
+      const names = Array.from({ length: count }, (_, i) => addFrame(`${w}x${h}-${row}-${col + i}`, (col + i) * w, row * h, w, h));
+      const animKey = `${obj.key}-${w}x${h}-${row}-${col}-${count}`;
+      if (!this.scene.anims.exists(animKey)) {
+        this.scene.anims.create({ key: animKey, frames: names.map((frame) => ({ key: obj.key, frame })), frameRate: rate, repeat: -1 });
+      }
+      sprite = this.scene.add.sprite(px, py, obj.key, names[start % count]);
+      sprite.play({ key: animKey, startFrame: start % count });
+    }
+    sprite.setOrigin(0.5, 1).setScale(obj.renderScale ?? KENMI_SCALE).setFlipX(!!obj.flipX);
+    sprite.setDepth(obj.depth ?? py);
+    this.objectSprites.push(sprite);
   }
 
   // ================================================================

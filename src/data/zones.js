@@ -3,7 +3,10 @@
  * Each zone provides: map builder, objects, NPCs, interactables, exits, and unlock rules.
  */
 
-import { composeOasisObjects, placeOasisContracts } from './oasisComposition.js';
+import {
+  composeOasisObjects, placeOasisContracts, OASIS_W, OASIS_H, OASIS_SPAWN, OASIS_EXIT_NORTH,
+  OASIS_ENTRIES, OASIS_STEP_TRIGGERS, OASIS_SUB_AREAS, isOasisWater,
+} from './oasisComposition.js';
 
 export const TILE = 64;
 export const SAND = 0;
@@ -14,28 +17,13 @@ export const STONE = 4;
 export const WOOD = 5;
 
 // ============================================================
-// ZONE 1: Oasis Village (40×30)
+// ZONE 1: Oasis Village (50×36)
 // ============================================================
 
+// Procedural fallback only; the authored Tiled map (oasis-village.json) is used in play.
 function buildOasisMap() {
-  const W = 40, H = 30;
-  const m = [];
-  for (let y = 0; y < H; y++) {
-    const row = [];
-    for (let x = 0; x < W; x++) {
-      let tile = SAND;
-      const cx = 20, cy = 14;
-      const dx = (x - cx) / 4, dy = (y - cy) / 2.5;
-      if (dx * dx + dy * dy < 1) tile = WATER;
-      const gx = (x - cx) / 5.5, gy = (y - cy) / 3.5;
-      if (gx * gx + gy * gy < 1 && tile !== WATER) tile = GRASS;
-      if (x >= 7 && x <= 11 && y >= 4 && y <= 7) tile = GRASS;
-      if (x >= 30 && x <= 34 && y >= 22 && y <= 25) tile = GRASS;
-      row.push(tile);
-    }
-    m.push(row);
-  }
-  return m;
+  return Array.from({ length: OASIS_H }, (_, y) =>
+    Array.from({ length: OASIS_W }, (_, x) => (isOasisWater(x, y) ? WATER : SAND)));
 }
 
 const oasis_village = {
@@ -43,99 +31,17 @@ const oasis_village = {
   tilesetTheme: 'desert',
   name: 'Oasis Village',
   nameArabic: 'واحَة الحُروف',
-  mapWidth: 40,
-  mapHeight: 30,
+  mapWidth: OASIS_W,
+  mapHeight: OASIS_H,
   buildMap: buildOasisMap,
-  spawnPoint: { x: 20, y: 18 },
+  spawnPoint: { ...OASIS_SPAWN },
   vocabCategories: ['greetings', 'trade'],
   gatheringSpots: true,
 
   // Rebuilt to the approved design (docs/world-designs/oasis_village.md §3/§7).
   // Ground/collision/exits live in the authored Tiled map; these sprites dress it.
-  // Density note: LAW-31 caps non-flat props at 15 per 20x15 screen and the lint
-  // implements NO palm-belt exemption, so the belt is a sparse framing scatter —
-  // the map's Collision layer already walls every P cell regardless.
-  objects: [
-    // Buildings B1-B5 — assets and footprints per design §3 building table.
-    // Collider boxes are thin base strips (the Tiled Collision layer owns the
-    // real footprint); they must never cover door tiles or door-front rows.
-    { key: 'kenmi-desert-houses-desert-house-2.2', x: 5, y: 19, collide: true, collideW: 180, collideH: 24 },   // B1 Scholar's House (4,17)-(6,20), door (5,20)
-    { key: 'kenmi-desert-houses-desert-house-1.3', x: 10, y: 20, collide: true, collideW: 150, collideH: 24 },  // B2 Merchant's House (9,19)-(11,21), door (10,21)
-    { key: 'kenmi-desert-houses-desert-house-4.1', x: 32, y: 21, collide: true, collideW: 190, collideH: 24 },  // B3 Adventurers' Guild (31,19)-(34,22), door (32,22)
-    { key: 'kenmi-desert-houses-desert-house-3.2', x: 5, y: 11, collide: true, collideW: 190, collideH: 24 },   // B4 Market storehouse (4,8)-(7,11), filler
-    { key: 'kenmi-desert-houses-desert-house-1.1', x: 6, y: 25, collide: true, collideW: 150, collideH: 24 },   // B5 Palm-grove home (5,23)-(7,25), filler
-    // Village well on the pool's far shore, beside Guide Amira (design §3 'W' at
-    // (16,16) — anchored one south so the 1x1.5-tile art stands ON that tile
-    // without its top row touching the wet rim at (16,15)).
-    { key: 'kenmi-base-outdoor-decoration-well', x: 16, y: 17, collide: true, collideW: 40, collideH: 24 },
-    // Palm belt (sparse scatter on P cells) — NW pocket
-    { key: 'kenmi-desert-props-palm-tree-1', x: 4, y: 1, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 8, y: 1, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 5, y: 5, collide: true, collideW: 20, collideH: 16 },
-    // Palm belt — west edge (screenshot review: thickened from a 5-palm scatter into
-    // loose 2-palm clusters so the edge reads as a belt; all on design-grid P cells,
-    // same-key spacing/cluster rules per LINT-4, LAW-31 window cap re-linted)
-    { key: 'kenmi-desert-props-palm-tree-1', x: 1, y: 2, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 0, y: 8, collide: true, collideW: 20, collideH: 16 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 2, y: 14, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 1, y: 20, collide: true, collideW: 20, collideH: 16 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 0, y: 26, collide: true, collideW: 30, collideH: 20 },
-    // Palm belt — south edge, framing the LAW-46 vista gap at x15-19 (thickened the
-    // same way; additions sit on design-grid P cells of rows 27-28)
-    { key: 'kenmi-desert-props-palm-tree-1', x: 3, y: 28, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 9, y: 27, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 12, y: 28, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 20, y: 27, collide: true, collideW: 20, collideH: 16 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 24, y: 28, collide: true, collideW: 20, collideH: 16 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 28, y: 27, collide: true, collideW: 30, collideH: 20 },
-    { key: 'kenmi-desert-props-palm-tree-2', x: 31, y: 28, collide: true, collideW: 20, collideH: 16 },
-    { key: 'kenmi-desert-props-palm-tree-1', x: 35, y: 28, collide: true, collideW: 30, collideH: 20 },
-    // Fallen fronds at the belt's feet
-    { key: 'kenmi-desert-props-fallen-palm-leaves', x: 4, y: 2, collide: false },
-    { key: 'kenmi-desert-props-fallen-palm-leaves', x: 23, y: 26, collide: false },
-    // Rock outcrop 'o' at (35,16) by the iron seam
-    { key: 'kenmi-desert-props-desert-rocks', x: 35, y: 16, collide: true, collideW: 30, collideH: 20 },
-    // Market corner — goods at the storehouse base and stall flank (LAW-32/37)
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 4, y: 13, collide: false },
-    // Rug under Fatima's stall (LAW-38 — flat decor beneath the pergola)
-    { key: 'kenmi-desert-props-desert-rugs', x: 8, y: 12, collide: false },
-    // Residential — merchant-house wall cluster companion
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 12, y: 21, collide: false },
-    // Oasis shore — animated scrub on the grass halo, flies over the water
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-1-anim', x: 12, y: 12, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-3-anim', x: 13, y: 15, collide: false },
-    { key: 'kenmi-desert-props-outdoor-decor-animations-desert-grass-2-anim', x: 22, y: 16, collide: false },
-    { key: 'kenmi-desert-props-flies-anim', x: 19, y: 11, collide: false },
-    // East-road rest-stop vignette (LAW-34): fire, carpet, water sack, goods.
-    // (Design also calls for camel-1 here — deferred, see design doc Review appendix:
-    // animal spritesheets have no correct object-placement render path.)
-    { key: 'kenmi-desert-props-fire-pit', x: 29, y: 12, collide: false },
-    { key: 'kenmi-desert-props-desert-rugs', x: 30, y: 12, collide: false },
-    { key: 'kenmi-desert-props-water-sack-on-stick', x: 28, y: 13, collide: false },
-    { key: 'kenmi-desert-props-desert-pots-sacks', x: 30, y: 13, collide: false },
-    // Open-sand POIs east of the pool
-    { key: 'kenmi-desert-props-acacia-tree', x: 33, y: 10, collide: true, collideW: 40, collideH: 20 },
-    { key: 'kenmi-desert-props-cactus', x: 33, y: 13, collide: false },
-    { key: 'kenmi-desert-props-cactus', x: 28, y: 25, collide: false },
-    { key: 'kenmi-desert-props-desert-bones', x: 31, y: 16, collide: false },
-    // Guild forecourt rug beside the lantern/pot pair
-    { key: 'kenmi-desert-props-desert-rugs', x: 33, y: 24, collide: false },
-    // Ruins pocket — broken columns and rubble stones
-    { key: 'kenmi-desert-temple-desert-obelisk-small-1', x: 29, y: 2, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-temple-desert-obelisk-small-2', x: 33, y: 5, collide: true, collideW: 20, collideH: 20 },
-    { key: 'kenmi-desert-props-desert-rocks', x: 34, y: 2, collide: false },
-    // Quiet corner (LAW-31) — bones near the hidden chest, nothing else
-    { key: 'kenmi-desert-props-desert-bones', x: 3, y: 24, collide: false },
-    // Vista dressing (LAW-46) — bones in the dune gap
-    { key: 'kenmi-desert-props-desert-bones', x: 17, y: 28, collide: false },
-    // Dune tufts on the design's ',' decal cells (LAW-33 — thinned from the map's
-    // 20 Decals-layer hints to respect the LAW-31 window cap)
-    { key: 'kenmi-desert-props-dead-bush', x: 18, y: 1, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 5, y: 3, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 27, y: 10, collide: false },
-    { key: 'kenmi-desert-props-dead-bush', x: 32, y: 14, collide: false },
-    { key: 'kenmi-desert-props-desert-grass-props', x: 21, y: 23, collide: false },
-  ],
+  // Buildings, props and animals come from oasisComposition.js (composeOasisObjects).
+  objects: [],
 
   npcs: [
     { id: 'guide-amira', key: 'npc-guide-amira', name: 'Guide Amira', nameArabic: 'المُرشِدَة أَميرَة', x: 19, y: 16 },
@@ -223,7 +129,7 @@ const oasis_village = {
     {
       id: 'oasis-to-library',
       edge: 'north',
-      tileRange: [19, 21],
+      tileRange: [...OASIS_EXIT_NORTH],
       targetZone: 'ancient_library',
       targetEntry: 'from_oasis',
       label: 'Ancient Library',
@@ -233,9 +139,7 @@ const oasis_village = {
 
   unlock: null, // Starting zone — always unlocked
 
-  entries: {
-    from_library: { x: 20, y: 2 },
-  },
+  entries: { ...OASIS_ENTRIES },
 
   defaultWeather: 'clear',
   battleBackground: 'bg-oasis',
@@ -245,8 +149,7 @@ const oasis_village = {
   stepTriggers: [
     {
       id: 'oasis-welcome',
-      x: 20, y: 17,        // tile coords just north of spawn (spawnPoint is 20,18)
-      width: 2, height: 1, // 2-tile wide, 1-tile tall
+      ...OASIS_STEP_TRIGGERS['oasis-welcome'], // the row just north of spawn
       oneShot: true,        // fires once per session (tracked via in-memory set)
       flagOnFire: 'trigger_oasis_welcome', // flag set when this fires
       actionSets: [
@@ -261,8 +164,7 @@ const oasis_village = {
     },
     {
       id: 'marketplace-hint',
-      x: 11, y: 8,         // tile coords where the market lane leaves the plaza
-      width: 3, height: 1, // 3-tile wide, 1-tile tall
+      ...OASIS_STEP_TRIGGERS['marketplace-hint'], // where the souk street meets the well square
       oneShot: false,
       cooldown: 30000,      // 30 seconds between fires
       actionSets: [
@@ -276,8 +178,7 @@ const oasis_village = {
     },
     {
       id: 'ruins-echo',
-      x: 20, y: 2,         // tile coords on the from_library entry, by the ruins pocket
-      width: 2, height: 1,
+      ...OASIS_STEP_TRIGGERS['ruins-echo'], // the way into the old ruins
       oneShot: true,
       flagOnFire: 'trigger_ruins_echo',
       actionSets: [
@@ -292,12 +193,7 @@ const oasis_village = {
     },
   ],
 
-  subAreas: [
-    { id: 'market-square', name: 'Market Square', nameArabic: 'ساحة السوق', x: 4, y: 8, width: 8, height: 6 },
-    { id: 'oasis-shore', name: 'Oasis Shore', nameArabic: 'شاطئ الواحة', x: 13, y: 8, width: 14, height: 9 },
-    { id: 'residential', name: 'Residential Quarter', nameArabic: 'الحي السكني', x: 3, y: 17, width: 12, height: 10 },
-    { id: 'ruins', name: 'Ancient Ruins', nameArabic: 'الأطلال القديمة', x: 26, y: 1, width: 11, height: 8 },
-  ],
+  subAreas: OASIS_SUB_AREAS,
 };
 
 // ============================================================
@@ -1810,7 +1706,7 @@ const royal_palace = {
 import { realWorldZones } from './zones/realWorldZones.js';
 import { fantasyZones } from './zones/fantasyZones.js';
 
-oasis_village.objects = composeOasisObjects(oasis_village.objects);
+oasis_village.objects = composeOasisObjects();
 oasis_village.npcs = placeOasisContracts(oasis_village.npcs);
 oasis_village.interactables = placeOasisContracts(oasis_village.interactables);
 

@@ -14,7 +14,7 @@ export const CORE_ZONES = [
 ];
 
 export const ZONE_DIMENSIONS = {
-  oasis_village: [40, 30],
+  oasis_village: [50, 36],
   ancient_library: [35, 30],
   desert_marketplace: [45, 35],
   farmland: [45, 35],

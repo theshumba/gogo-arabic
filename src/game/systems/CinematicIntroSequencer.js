@@ -5,6 +5,7 @@ import { FloatingWordObject } from '../objects/FloatingWordObject.js';
 import { store } from '../../store/store.js';
 import { setTutorialPhase } from '../../store/slices/playerSlice.js';
 import { setActiveQuest } from '../../store/slices/questSlice.js';
+import { OASIS_SPAWN, OASIS_WORD_SPAWN, OASIS_POSITIONS } from '../../data/oasisComposition.js';
 
 // ============================================================
 // WORD DATA — first Arabic word the player encounters
@@ -16,10 +17,9 @@ const FIRST_WORD = {
   english: 'book',
 };
 
-// Spawn position: on the grass halo at the oasis pool, 2 tiles north of player
-// spawn (tile 20,16 = world 1280, 1024)
-const WORD_SPAWN_X = 20 * 64; // 1280
-const WORD_SPAWN_Y = 16 * 64; // 1024
+// Spawn position: in the well square, 2 tiles north of the player spawn
+const WORD_SPAWN_X = OASIS_WORD_SPAWN.x * 64;
+const WORD_SPAWN_Y = OASIS_WORD_SPAWN.y * 64;
 
 /**
  * CinematicIntroSequencer — Phase 47 Plan 01
@@ -328,15 +328,15 @@ export class CinematicIntroSequencer {
    * Pan the camera from an offset position to the oasis_village player spawn
    * over 2500ms. Applies the warm dawn feel already set by _applyDawnTint().
    *
-   * Spawn: tile (20, 18) × 64px = world pixel (1280, 1152)
+   * Spawn: OASIS_SPAWN tile × 64px
    */
   _startCameraPan() {
     if (!this._active || this._panStarted) return;
     this._panStarted = true;
 
     const TILE = 64;
-    const spawnX = 20 * TILE; // 1280
-    const spawnY = 18 * TILE; // 1152
+    const spawnX = OASIS_SPAWN.x * TILE;
+    const spawnY = OASIS_SPAWN.y * TILE;
 
     // Start pan from a slightly offset position for cinematic effect
     this.scene.cameras.main.centerOn(spawnX - 200, spawnY - 200);
@@ -455,9 +455,9 @@ export class CinematicIntroSequencer {
     // Freeze player while Amira speaks
     EventBus.emit(EVENTS.PLAYER_FREEZE);
 
-    // Pan camera to Amira's position (tile 19,16 → world 1216, 1024)
-    const amiraWorldX = 19 * 64; // 1216
-    const amiraWorldY = 16 * 64; // 1024
+    // Pan camera to Amira's position
+    const amiraWorldX = OASIS_POSITIONS['guide-amira'][0] * 64;
+    const amiraWorldY = OASIS_POSITIONS['guide-amira'][1] * 64;
     this.scene.cameras.main.pan(amiraWorldX, amiraWorldY, 1000, 'Power2', false, (cam, progress) => {
       if (progress === 1) {
         this._showAmiraDialogue();
