@@ -13,8 +13,8 @@ Everything free is now downloaded: the library is 19 GB and about 16 GB of disk 
 | What | Where | Why |
 |---|---|---|
 | Kenmi Cute Fantasy RPG, latest version | Done 27 Sep 2026 | In `asset-library/art/kenmi-latest/`. |
-| Kenmi Cute Fantasy Desert, latest version | itch.io > My library > Cute Fantasy Desert | You own it (it is in the game). Re-download to pick up any newer houses, temple interior and camel frames. |
-| Every other Kenmi pack you own | Done 27 Sep 2026 (UI, Dungeons, ShroomLands, Volcano, Military Camp, Christmas, Halloween) | Still wanted: Cute Fantasy Desert, above. Please also keep the itch.io purchase receipts: they are the proof we can use the art in a web game. |
+| Kenmi Cute Fantasy Desert, latest version | Done 27 Sep 2026 | Identical to the copy already in the game (all 92 images match). Kept in `asset-library/art/kenmi-latest/`. |
+| Every other Kenmi pack you own | Done 27 Sep 2026 (UI, Dungeons, ShroomLands, Volcano, Military Camp, Christmas, Halloween) | Please also keep the itch.io purchase receipts: they are the proof we can use the art in a web game. |
 
 ## 3. Worth buying (all 16px, match the current look)
 
