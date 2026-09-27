@@ -286,9 +286,10 @@
     },
     "art/desert/ventilatore--the-fantasy-tileset-desert-oasis": {
       "use": "non-commercial: swap before release",
-      "licence": "Free version non-commercial; paid version allows commercial",
+      "licence": "Free file is non-commercial; the $3.99 premium is commercial",
       "tile": 16,
-      "note": "Rich 16px desert oasis: clay houses, wells, palms, animated water. Very close to the Oasis look."
+      "worlds": "Farmlands, Mountain Village",
+      "note": "The free file is only the base green village set (hay-roof houses, grass, rivers). All the desert oasis art is in the $3.99 premium file."
     },
     "art/desert/thestarvingartificer--market-stalls": {
       "licence": "Commercial OK",
