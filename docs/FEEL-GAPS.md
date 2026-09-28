@@ -60,4 +60,30 @@ For comparison, Gogo Arabic now: glides at 200 px/s in any direction, camera ler
 
 **Gemini report (`docs/research/Top Down RPG World Design.md`) checked:** walk 16 and run 8 frames, door 12 to 16 frames, and text 8 / 3-4 / 1-2 frames are right. Wrong: Acro Bike (says 4, is 6), Mach Bike top speed (says 2, is 4), the "5 to 7 frame" turn window (the code plays a fixed 8-frame turn instead), wander timer (says 60 to 180 frames, is 32 to 128), and Castelia City listed as a HeartGold town. Its "Mother 3 decompilation" does not exist, and its town sizes and Animal Crossing acre sizes remain unverified. The Perplexity report (`docs/research/top-down-rpg-world-building.md`) links only to sources that exist (16 checked) and is the one to trust.
 
+## 7. The opening: landing in, not knowing where to start (added 29 Sep 2026)
+
+Melusi's biggest issue. Arriving in the Oasis, text, labels, prompts and panels fill the screen at once, and there is no first step, no sense of where to go and no hint of how to explore. What he remembers from Pokémon (Platinum-style opening): your small bedroom with things to touch, downstairs to mum, out into a tiny town with a couple of houses, a skill (running) taught the moment there is somewhere to use it, the choice of three starters, then the lab, with freedom to poke around at every step. Research: `docs/research/onboarding-repos.md` (Perplexity, 29 Sep).
+
+**Platinum's opening, checked against `pret/pokeplatinum` event files:**
+
+| Space | Things to inspect | People | Doors | Story triggers |
+|---|---|---|---|---|
+| Bedroom | 5 | 1 (rival) | 1 | 4 |
+| Downstairs | 8 | 2 | 2 | 1 |
+| Twinleaf Town | 1 sign | 8 | 4 buildings | 2 |
+| Route 201 | 0 | 13 (some appear later) | 0 | 6 |
+
+Order: bedroom → mum → tiny town → rival's house → Route 201 → starter choice → first battle → home, where mum gives the running shoes → Route 201 again → Sandgem → lab. Running is held back until you have walked the familiar spaces, so it arrives as a reward, not another control.
+
+**Principles the research converges on:** start with control, not a dashboard. A private, safe space comes before a public, busy one. Add one system at a time, and each piece of interface appears only when it becomes useful (no map, journal or panels in the first minutes). Show the need before teaching the fix. Leave room for optional poking around between the required steps. Reuse the same small places later with changed dialogue and a shortcut. Direct the player through characters, the layout and a visible landmark before any floating marker; show a marker only if the player hesitates or goes the wrong way.
+
+**Better than Pokémon (from the research):** HeartGold/SoulSilver turns the first trip into an errand with a mystery and a changed return route. Portal introduces one rule per room. Undertale's tutorial objects show personality. Animal Crossing uses chores to teach the town. Celeste makes retrying instant.
+
+**Platinum numbers, checked in `pret/pokeplatinum`:**
+- Walking one tile takes 8 updates, running 4, a slow scripted walk 16 or 32 (`unk_020655F4.c`). If the DS field runs at 30 updates a second, as is widely reported but not checked here, that is the same 0.27 s step as Emerald.
+- Outdoors the camera is perspective but very long-lens: tilted about 59°, with a narrow 8° view from far away, so the world looks almost flat with a hint of depth. Interiors switch to a flat (orthographic) camera. Some places have their own camera. (`overlay005/field_camera.c`)
+- Text box: bottom of the screen, 27×4 tiles (216×32 px on the 256×192 screen), starting 2 tiles in from the left (`field_message.c`).
+
+**What the research got wrong for us:** it lists MongoDB as our stack; saves are local (IndexedDB). It correctly assumes React plus Phaser, and `inkjs` and `phaser3-rex-plugins`, two of its top picks, are already installed. `grid-engine` (Phaser grid-movement plugin) is not.
+
 Reference material from Melusi (repos, notes) may be used to learn measurements and behaviour (step timing, camera, tile scale, town layout, text boxes). Nothing from Nintendo, Game Freak or The Pokémon Company goes into the game itself: no sprites, tiles, sounds, text or code.
