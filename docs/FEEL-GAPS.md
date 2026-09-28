@@ -60,6 +60,29 @@ For comparison, Gogo Arabic now: glides at 200 px/s in any direction, camera ler
 
 **Gemini report (`docs/research/Top Down RPG World Design.md`) checked:** walk 16 and run 8 frames, door 12 to 16 frames, and text 8 / 3-4 / 1-2 frames are right. Wrong: Acro Bike (says 4, is 6), Mach Bike top speed (says 2, is 4), the "5 to 7 frame" turn window (the code plays a fixed 8-frame turn instead), wander timer (says 60 to 180 frames, is 32 to 128), and Castelia City listed as a HeartGold town. Its "Mother 3 decompilation" does not exist, and its town sizes and Animal Crossing acre sizes remain unverified. The Perplexity report (`docs/research/top-down-rpg-world-building.md`) links only to sources that exist (16 checked) and is the one to trust.
 
+## Town and route sizes, measured from Emerald's map files (29 Sep 2026)
+
+From `pret/pokeemerald` `data/layouts/*/map.bin` and `data/maps/*/map.json`. Size includes the tree and cliff border. "Walkable" counts squares with no collision (it includes some water that needs Surf). "Objects" includes people and visible items.
+
+| Place | Size (squares) | Walkable | Objects | Doors | Signs |
+|---|---|---|---|---|---|
+| Littleroot Town (start) | 20×20 | 268 (67%) | 8 | 3 | 4 |
+| Oldale Town | 20×20 | 239 (60%) | 4 | 4 | 5 |
+| Dewford Town | 20×20 | 247 (62%) | 5 | 5 | 5 |
+| Verdanturf / Fallarbor | 20×20 | 231 / 232 | 4 | 7 / 5 | 8 |
+| Lavaridge Town | 20×20 | 183 (46%) | 9 | 6 | 8 |
+| Petalburg City | 30×30 | 471 (52%) | 9 | 6 | 8 |
+| Mauville / Fortree City | 40×20 | 477 / 254 | 11 / 7 | 7 / 9 | 8 / 6 |
+| Rustboro / Slateport City | 40×60 | 1,304 / 1,499 | 16 / 35 | 12 / 11 | 10 / 13 |
+| Lilycove / Mossdeep City | 80×40 | about 2,100 | 22 / 17 | 14 / 10 | 13 / 8 |
+| Route 101 (first route) | 20×20 | 237 | 6 | 0 | 1 |
+| Route 102 / 103 | 50×20 / 80×22 | 515 / 818 | 9 / 20 | 0 / 1 | 2 / 1 |
+
+What it means for us:
+- Every town is 20×20 squares; only cities are bigger. About 40% of a town is trees, cliffs, water and building walls: that is the fence.
+- A town has roughly 2 objects per 100 walkable squares, 3 to 7 doors and 4 to 8 signs.
+- **The Oasis is 50×36 = 1,800 squares (`src/data/oasisComposition.js`), about 4.5 times a Pokémon starting town and bigger than Rustboro City.** This measures gap 4 directly: the first place a player lands should be closer to 20×20.
+
 ## 7. The opening: landing in, not knowing where to start (added 29 Sep 2026)
 
 Melusi's biggest issue. Arriving in the Oasis, text, labels, prompts and panels fill the screen at once, and there is no first step, no sense of where to go and no hint of how to explore. What he remembers from Pokémon (Platinum-style opening): your small bedroom with things to touch, downstairs to mum, out into a tiny town with a couple of houses, a skill (running) taught the moment there is somewhere to use it, the choice of three starters, then the lab, with freedom to poke around at every step. Research: `docs/research/onboarding-repos.md` (Perplexity, 29 Sep).
