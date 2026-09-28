@@ -36,4 +36,28 @@ Source: `opendpr` (TeamLumi), a hand-made recreation of Brilliant Diamond's code
 
 **Not covered by these repos:** gap 1 (pixel size, the remake is 3D) and gap 4 (town layout, the map data is not included). Those need the DS originals or Melusi's own notes.
 
+## Verified against Pokémon Emerald's code (28 Sep 2026)
+
+Checked directly in `pret/pokeemerald` (files named per line). Emerald runs at 59.73 frames a second (confirmed by TASVideos submission 6616), so 60 frames is about one second. These are the Game Boy Advance numbers; the DS games are built on the same system.
+
+| What | Value | Source file |
+|---|---|---|
+| Tile the player steps across | 16×16 px | `event_object_movement.c` |
+| Walk one tile | 16 frames (0.27 s), 1 px per frame | `sStep1Funcs` |
+| Run one tile | 8 frames (0.13 s), 2 px per frame | `sStep2Funcs` |
+| Acro Bike, water currents | 6 frames per tile | `sStep3Funcs` |
+| Mach Bike top speed | 4 frames per tile | `sStep4Funcs` |
+| Turning to a new direction while standing | Plays an 8-frame turn (0.13 s) and does not move. Keep holding and the walk starts after it. | `field_player_avatar.c` `PlayerTurnInPlace` |
+| Walking into a wall | Wall-hit sound, then a slow walk on the spot lasting 32 frames (0.53 s). No sound if the thing in front is a door. | `PlayerNotOnBikeCollide` |
+| Door opening | 4 frames × 4 steps = 16 frames (0.27 s); closing the same | `field_door.c` |
+| Entering a door | Controls lock, old music fades, exit sound plays, screen fades to black (white for some map pairs), map loads, fades back in | `field_screen_effect.c` |
+| Text speed, frames per letter | Slow 8 (7.5 letters/s), Mid 4 (15/s), Fast 1 (60/s) | `menu.c` `sTextSpeedFrameDelays` |
+| "More text" arrow | Bobs 0, 1, 2, 1 px | `text.c` |
+| People wandering: pause between moves | Random pick of 32, 64, 96 or 128 frames (0.5 to 2.1 s); some types use 32, 48, 64 or 80 | `sMovementDelaysMedium`, `sMovementDelaysShort` |
+| Camera | A hidden camera object moves with the player; no smoothing found | `field_camera.c` |
+
+For comparison, Gogo Arabic now: glides at 200 px/s in any direction, camera lerp 0.09, text at 30 (English) and 80 (Arabic).
+
+**Gemini report (`docs/research/Top Down RPG World Design.md`) checked:** walk 16 and run 8 frames, door 12 to 16 frames, and text 8 / 3-4 / 1-2 frames are right. Wrong: Acro Bike (says 4, is 6), Mach Bike top speed (says 2, is 4), the "5 to 7 frame" turn window (the code plays a fixed 8-frame turn instead), wander timer (says 60 to 180 frames, is 32 to 128), and Castelia City listed as a HeartGold town. Its "Mother 3 decompilation" does not exist, and its town sizes and Animal Crossing acre sizes remain unverified. The Perplexity report (`docs/research/top-down-rpg-world-building.md`) links only to sources that exist (16 checked) and is the one to trust.
+
 Reference material from Melusi (repos, notes) may be used to learn measurements and behaviour (step timing, camera, tile scale, town layout, text boxes). Nothing from Nintendo, Game Freak or The Pokémon Company goes into the game itself: no sprites, tiles, sounds, text or code.
