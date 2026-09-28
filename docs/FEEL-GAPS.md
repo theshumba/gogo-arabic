@@ -4,9 +4,36 @@ Melusi's verdict on the rebuilt Oasis (27 Sep 2026): much better, but not comple
 
 1. **Mixed pixel sizes.** Ground tiles are drawn at 4x, buildings and palms at 3x, tufts at 2x. The player and NPCs are 128px drawings shrunk to 64px (`src/game/sprites/Player.js`, `NPC.js` TARGET_DISPLAY), so their pixels are far finer than the world's. The fix is one pixel size for everything, which means redrawing the characters at the world's pixel size. Show the old look and the new look side by side before switching.
 2. **Free gliding movement.** The player moves by velocity (`Player.js`, speed 200) in any direction. Pokémon moves one tile per step, in four directions, with a bump when blocked.
-3. **Floating camera.** `PlayerController.js` follows with lerp 0.09, so the camera drifts after the player. Pokémon locks it to the player.
+3. **Floating camera.** `PlayerController.js` follows with lerp 0.09, so the camera drifts after the player. The DS games lock it to the player; the Brilliant Diamond remake trails very slightly but catches up about twice as fast as ours (see measurements below).
 4. **Flat, open ground.** One sheet of sand with pieces on it, and too much empty space. Pokémon towns are compact and enclosed by trees, cliffs, fences and ledges, with height changes, flowers, tall grass and paths leading out.
 5. **Cluttered screen.** Floating name tags over characters, "PRESS SPACE" prompts and several HUD panels. Pokémon shows only the world until you talk, then a text box opens at the bottom.
 6. **Nothing moves or reacts.** NPCs stand still. Pokémon NPCs wander, turn to face you and react, and something happens every few steps. This is already step 2 of Phase 2.
+
+## Measurements from reference code (28 Sep 2026)
+
+Source: `opendpr` (TeamLumi), a hand-made recreation of Brilliant Diamond's code, cloned to `~/Documents/reference/opendpr` (outside this repo). `Dialga` (CraftyBoss) turned out to be an evolution randomizer and has nothing on feel. Brilliant Diamond is the 3D Switch remake, so its rules transfer but its distances are in 3D squares, not pixels. The repo ships code only: the game's tuning table (`FieldCommonParam`, walk speed and similar) is deliberately left out, so those values are marked not found.
+
+**Movement (gap 2)**, `FieldPlayerEntity.cs`
+- The world is a grid of 1-unit squares. With the stick you move freely; with the D-pad (the mode that matches our keyboard) movement is square-based.
+- D-pad tap shorter than a set time (`CrossInputMinTime`): you turn to face that way and do not move. Hold longer: you walk, and when you let go you keep walking until you land exactly on the next square. You never stop between squares.
+- Only one of the four directions counts at a time; diagonals are reduced to the stronger direction.
+- Walking into a wall: a separate "pushing against the wall" walk animation plays and you slow down. If you hit it nearly head-on (within 30 degrees), a bump sound plays, then repeats on a timer while you keep pushing.
+- Not found: walk speed, run speed, the tap time, the bump sound interval.
+
+**Camera (gap 3)**, `FieldCamera.cs`
+- Default camera: tilted 45 degrees down, 30 degree view, 30 squares from the player. That frames roughly 16 squares top to bottom and 28 side to side on a 16:9 screen. Areas can override these, and those overrides are in the missing data.
+- Follow: closes the gap to the player at rate 10 per second. At 60 frames a second that halves the gap in about 0.06 s. Ours (0.09 per frame) takes about 0.12 s, so ours lags about twice as long. The DS originals, not in this repo, lock with no lag at all.
+
+**Talking and the text box (gap 5)**, `EvDataManager.cs`, `MsgWindow/`
+- You can only talk to someone you are facing, within an angle limit (value not found).
+- Text appears one letter at a time, with the delay per letter set by a Slow, Normal or Fast option. The speaker's name sits in its own small frame, separate from the text. When a line finishes, the game waits a set number of frames before accepting the next press.
+- Not found: the actual letter delays and the open and close animation timing. For comparison, ours (`DialogueBox.js`) uses 30 for English and 80 for Arabic.
+
+**People (gap 6)**, `FieldObjectMoveCode.cs`, `Dpr/Field/Walking/`
+- Each person is given one movement type: stand still, turn to random directions, wander randomly (optionally only up/down or left/right), always face one way, spin, walk a fixed loop, or (trainers) look around. Each has a limited wander box so they never drift away from their spot.
+- The actual wander and turn logic is empty in opendpr, so timings are not found.
+- The one concrete idle found (Pokémon following you): stop, turn 40 to 90 degrees over 1 to 3 seconds, then do it again.
+
+**Not covered by these repos:** gap 1 (pixel size, the remake is 3D) and gap 4 (town layout, the map data is not included). Those need the DS originals or Melusi's own notes.
 
 Reference material from Melusi (repos, notes) may be used to learn measurements and behaviour (step timing, camera, tile scale, town layout, text boxes). Nothing from Nintendo, Game Freak or The Pokémon Company goes into the game itself: no sprites, tiles, sounds, text or code.
