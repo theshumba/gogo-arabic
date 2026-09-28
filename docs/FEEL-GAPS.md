@@ -84,6 +84,6 @@ Order: bedroom → mum → tiny town → rival's house → Route 201 → starter
 - Outdoors the camera is perspective but very long-lens: tilted about 59°, with a narrow 8° view from far away, so the world looks almost flat with a hint of depth. Interiors switch to a flat (orthographic) camera. Some places have their own camera. (`overlay005/field_camera.c`)
 - Text box: bottom of the screen, 27×4 tiles (216×32 px on the 256×192 screen), starting 2 tiles in from the left (`field_message.c`).
 
-**What the research got wrong for us:** it lists MongoDB as our stack; saves are local (IndexedDB). It correctly assumes React plus Phaser, and `inkjs` and `phaser3-rex-plugins`, two of its top picks, are already installed. `grid-engine` (Phaser grid-movement plugin) is not.
+**Fit with our stack:** it assumes an online database; saves are currently on the device only, and Melusi is happy for online saving to be added. It correctly assumes React plus Phaser, and `inkjs` and `phaser3-rex-plugins`, two of its top picks, are already installed. `grid-engine` (Phaser grid-movement plugin) is not.
 
 Reference material from Melusi (repos, notes) may be used to learn measurements and behaviour (step timing, camera, tile scale, town layout, text boxes). Nothing from Nintendo, Game Freak or The Pokémon Company goes into the game itself: no sprites, tiles, sounds, text or code.
