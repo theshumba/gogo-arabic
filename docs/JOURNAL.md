@@ -4,6 +4,18 @@ How the game is being built, told as it happens. Newest entries at the top. Each
 
 ---
 
+## 29 Sep 2026 (later) · A journal, the skill everywhere, and the gaps
+
+Melusi asked for a journal of how he is building the game that he never has to update himself, and for the `gogo-world-look` skill to reach every AI tool he uses. The written journal (this file) gains an entry at the end of each session; a private full record of every chat and change rebuilds itself. The skill is now linked into Devin, Claude Code and Codex, with a Desktop copy for ChatGPT or Claude projects.
+
+He pointed out that a world must be many districts and maps, not one village. The layout is now world (8 countries, each ending with a master scholar), district (neighbourhoods, each ending with a trial) and map (each street or room); the Oasis is planned as six districts and about 36 maps (`docs/WORLD-STRUCTURE.md`).
+
+Five research agents then hunted the gaps (`docs/research/gaps-research-2026-09-29-part2.md`). Most of what the Oasis needs already exists at 16 px. About $23 of VectoRaith and free packs covers interiors, goats, cats and wild animals. Nothing exists for a 16 px mosque interior, so that becomes one small commission. Looms, bread ovens, donkeys, falcons and similar get drawn in-house. For the word book, accurate Quran counts need root-tagged data whose licence must be cleared first, and hadith need a sunnah.com key and a qualified reviewer.
+
+**Next.** Melusi's purchases and emails; stills of the whole Oasis world.
+
+---
+
 ## 29 Sep 2026 · From "it doesn't feel like Pokémon" to approved stills
 
 **Where it started.** The rebuilt Oasis looked like a Pokémon town in a screenshot but felt jarring to play. Melusi asked why, and asked for the reasons to be kept for later rather than fixed on the spot.
