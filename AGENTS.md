@@ -14,6 +14,7 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 ## Stills (next look, 29 Sep 2026)
 - `docs/stills/index.html` is the viewer; `python3 docs/stills/scenes.py` rebuilds the world images in `docs/stills/out/` (composed at native 16px, scaled 4x as a whole). Characters are drawn in `docs/stills/sprites.py` in two styles (bought Kenmi base, and our own 16x24 cast). Rendered PNGs of every screen are in `docs/stills/png/`.
 - Feel targets and measurements: `docs/FEEL-GAPS.md`; research: `docs/research/`.
+- Melusi approved the stills on 29 Sep 2026 ("exactly what I wanted"). For any look or feel work: measure the reference first, show stills built from real assets at one pixel size, and only then change the game. Characters are hand-authored pixel grids in `sprites.py`, not generated or resized art.
 
 ## The Oasis layout
 - Every building, prop, animal and gameplay position in the Oasis lives in `src/data/oasisComposition.js` (50x36 tiles, five districts). After editing it, run `node scripts/build-oasis-map.mjs` so the map's ground and collision match, then `npx vitest run src/game/systems/__tests__/oasisVillageMap.validity.test.js` (checks everything is reachable).
