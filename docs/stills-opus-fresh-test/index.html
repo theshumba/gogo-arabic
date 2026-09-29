@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · the Oasis world stills (Opus fresh test)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('../mockups/assets/PixeloidSans.ttf') format('truetype'); }
+:root {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-dark: #8b5b24; --p-green: #477947; --p-red: #a64232;
+
+  --surface-panel: var(--p-parch); --surface-panel-light: var(--p-parch-light);
+  --surface-frame: var(--p-wood); --surface-frame-deep: var(--p-wood-deep);
+  --surface-app: #16121c; --surface-nav: #1d1823; --line-nav: #2d2535;
+  --ink: var(--p-ink); --ink-muted: var(--p-ink-muted);
+  --ink-on-dark: #fbeed2; --ink-on-dark-muted: #cdb38c;
+  --accent: var(--p-gold); --accent-dark: var(--p-gold-dark); --good: var(--p-green);
+  --shadow-panel: 0 0 0 3px var(--surface-frame-deep), 6px 6px 0 rgba(31, 15, 11, .45);
+  --font-title: 'Press Start 2P', monospace;
+  --font-ui: 'Pixeloid', 'Press Start 2P', monospace;
+  --font-ar: 'Noto Naskh Arabic', serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: var(--surface-app); color: var(--ink-on-dark); font-family: var(--font-ui); overflow: hidden; }
+img { image-rendering: pixelated; display: block; }
+.shell { display: grid; grid-template-columns: 300px 1fr; height: 100vh; }
+.nav { background: var(--surface-nav); border-right: 2px solid var(--line-nav); overflow-y: auto; padding: 18px 14px 40px; }
+.nav h1 { font-family: var(--font-title); font-size: 11px; line-height: 1.7; color: var(--accent); margin-bottom: 4px; }
+.nav .sub { font-size: 12px; color: var(--ink-on-dark-muted); margin-bottom: 16px; line-height: 1.5; }
+.nav .grp { font-size: 10px; color: var(--ink-on-dark-muted); text-transform: uppercase; letter-spacing: .08em; margin: 16px 0 6px; }
+.nav button { display: flex; gap: 8px; width: 100%; text-align: left; background: none; border: 0; color: var(--ink-on-dark); font: 13px var(--font-ui); padding: 7px 8px; border-radius: 4px; cursor: pointer; }
+.nav button .n { color: var(--ink-on-dark-muted); width: 20px; }
+.nav button.on { background: #2e2638; color: var(--accent); }
+.toggle { display: flex; gap: 6px; margin: 4px 0 10px; }
+.toggle button { flex: 1; justify-content: center; border: 2px solid var(--line-nav); font-size: 11px; }
+.toggle button.on { border-color: var(--accent); }
+.main { display: flex; flex-direction: column; overflow: hidden; }
+.bar { padding: 14px 24px 10px; border-bottom: 2px solid var(--line-nav); }
+.bar h2 { font-family: var(--font-title); font-size: 13px; color: var(--accent); line-height: 1.6; }
+.bar p { font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.55; margin-top: 6px; max-width: 1100px; }
+.stage { flex: 1; display: grid; place-items: center; overflow: auto; padding: 18px; }
+
+/* one game screen: 1280x768 art, scaled to fit */
+.screen { position: relative; width: 1280px; height: 768px; transform-origin: center; flex: none; }
+.screen > img.world { width: 1280px; height: 768px; }
+.scaler { width: 1280px; height: 768px; }
+
+/* the text box, DS style: bottom strip, two lines, Arabic on top */
+.tb { position: absolute; left: 64px; right: 64px; bottom: 28px; background: var(--surface-panel); box-shadow: var(--shadow-panel); border: 4px solid var(--surface-frame); padding: 14px 26px 16px; min-height: 150px; }
+.tb .who { position: absolute; top: -34px; left: 18px; background: var(--surface-frame); color: var(--ink-on-dark); font: 16px var(--font-ui); padding: 7px 14px 6px; box-shadow: 0 0 0 3px var(--surface-frame-deep); }
+.tb .who .ar { font-family: var(--font-ar); font-size: 20px; margin-left: 8px; }
+.tb .ar-line { font-family: var(--font-ar); font-size: 38px; line-height: 1.7; color: var(--ink); direction: rtl; text-align: right; font-weight: 600; }
+.tb .en-line { font-size: 20px; line-height: 1.5; color: var(--ink-muted); }
+.tb .more { position: absolute; right: 18px; bottom: 10px; width: 0; height: 0; border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 12px solid var(--accent-dark); animation: bob 1s steps(4) infinite; }
+.tb .say { position: absolute; left: 18px; bottom: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--surface-frame); display: grid; place-items: center; }
+.tb .say::before { content: ''; width: 0; height: 0; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid var(--ink-on-dark); margin-left: 3px; }
+@keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(4px) } }
+.tb .word { font-family: var(--font-ar); font-size: 64px; line-height: 1.4; text-align: center; color: var(--ink); font-weight: 700; }
+.tb .word-en { text-align: center; font-size: 22px; color: var(--ink-muted); }
+.choices { display: flex; gap: 18px; justify-content: center; margin-top: 10px; }
+.choices span { font-family: var(--font-ar); font-size: 36px; background: var(--surface-panel-light); border: 3px solid var(--surface-frame); padding: 2px 26px 6px; color: var(--ink); box-shadow: 0 4px 0 var(--surface-frame-deep); }
+.choices span.pick { border-color: var(--accent-dark); background: #fbe3a6; }
+.banner { position: absolute; left: 28px; top: 24px; background: var(--surface-frame); box-shadow: 0 0 0 3px var(--surface-frame-deep); padding: 8px 18px 10px; }
+.banner .ar { font-family: var(--font-ar); font-size: 28px; color: var(--ink-on-dark); line-height: 1.5; text-align: right; }
+.banner .en { font-size: 14px; color: var(--ink-on-dark-muted); }
+
+/* touch */
+.tap { position: absolute; width: 64px; height: 64px; border: 4px solid #fff8e8; box-shadow: 0 0 0 3px var(--surface-frame-deep); animation: pulse 1.2s steps(3) infinite; }
+.dots { position: absolute; width: 10px; height: 10px; background: #fff8e8; box-shadow: 0 0 0 2px var(--surface-frame-deep); }
+@keyframes pulse { 50% { transform: scale(.85) } }
+.act { position: absolute; right: 36px; bottom: 36px; width: 120px; height: 120px; border-radius: 50%; background: rgba(74, 41, 32, .82); box-shadow: 0 0 0 4px var(--surface-frame-deep); display: grid; place-items: center; font: 18px var(--font-ui); color: var(--ink-on-dark); }
+.menu-btn { position: absolute; right: 36px; top: 30px; width: 76px; height: 76px; background: rgba(74, 41, 32, .82); box-shadow: 0 0 0 4px var(--surface-frame-deep); display: grid; place-items: center; }
+.menu-btn i { display: block; width: 36px; height: 5px; background: var(--ink-on-dark); box-shadow: 0 12px 0 var(--ink-on-dark), 0 -12px 0 var(--ink-on-dark); }
+.finger { position: absolute; font-size: 15px; background: var(--surface-panel); color: var(--ink); padding: 8px 12px; box-shadow: var(--shadow-panel); line-height: 1.4; max-width: 300px; }
+
+/* layout helpers for info screens */
+.page { width: 1280px; min-height: 768px; background: #221b29; padding: 34px 40px; box-shadow: 0 0 0 2px var(--line-nav); }
+.page h3 { font-family: var(--font-title); font-size: 12px; color: var(--accent); margin: 0 0 14px; line-height: 1.6; }
+.row { display: flex; gap: 22px; }
+.col { flex: 1; }
+.thumb { width: 100%; box-shadow: 0 0 0 2px var(--line-nav); }
+.cap { font-size: 14px; line-height: 1.5; color: var(--ink-on-dark-muted); margin-top: 8px; }
+.cap b { color: var(--ink-on-dark); font-weight: normal; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+td, th { border-bottom: 1px solid var(--line-nav); padding: 9px 10px; text-align: left; vertical-align: top; line-height: 1.45; }
+th { color: var(--accent); font-weight: normal; font-size: 13px; }
+.tag { display: inline-block; font-size: 12px; background: #2e2638; color: var(--ink-on-dark); padding: 3px 7px; margin: 0 4px 4px 0; }
+.demo-box { position: relative; background: #3a2f25; padding: 60px 40px 30px; margin-bottom: 18px; }
+.demo-box .tb { position: relative; left: 0; right: 0; bottom: 0; }
+.label { font-size: 13px; color: var(--ink-on-dark-muted); margin-bottom: 8px; }
+
+.toast { position: absolute; left: 50%; top: 26px; transform: translateX(-50%); background: var(--surface-panel); box-shadow: var(--shadow-panel); padding: 8px 18px 10px; font-size: 16px; color: var(--ink); display: flex; gap: 10px; align-items: center; }
+.toast .ar { font-family: var(--font-ar); font-size: 26px; }
+.toast .plus { color: var(--good); font-size: 20px; }
+.hl { color: #b8431f; }
+.dim { position: absolute; inset: 0; background: rgba(20, 10, 8, .55); }
+.panel { position: absolute; background: var(--surface-panel); box-shadow: var(--shadow-panel); border: 4px solid var(--surface-frame); color: var(--ink); padding: 22px 28px; }
+.panel h4 { font-family: var(--font-title); font-size: 12px; color: var(--accent-dark); margin-bottom: 12px; line-height: 1.6; }
+.panel .ar { font-family: var(--font-ar); }
+.meter { height: 14px; background: #e6c996; box-shadow: inset 0 0 0 2px var(--surface-frame); margin: 6px 0 12px; }
+.meter i { display: block; height: 100%; background: var(--good); }
+.btn { display: inline-block; background: var(--surface-frame); color: var(--ink-on-dark); padding: 10px 18px; font: 16px var(--font-ui); box-shadow: 0 4px 0 var(--surface-frame-deep); margin-right: 10px; }
+.btn.light { background: var(--surface-panel-light); color: var(--ink); box-shadow: 0 4px 0 var(--surface-frame-deep), inset 0 0 0 3px var(--surface-frame); }
+.book { width: 1280px; height: 768px; background: #3a2f25; padding: 28px; display: grid; grid-template-columns: 1.35fr 1fr; gap: 22px; }
+.book .side { background: var(--surface-panel); box-shadow: var(--shadow-panel); border: 4px solid var(--surface-frame); padding: 18px 22px; color: var(--ink); position: relative; }
+.tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+.tabs span { padding: 6px 12px 7px; background: #e6c996; font-size: 14px; }
+.tabs span.on { background: var(--surface-frame); color: var(--ink-on-dark); }
+.tabs .ar { font-family: var(--font-ar); font-size: 18px; margin-left: 6px; }
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+.cell { background: var(--surface-panel-light); box-shadow: inset 0 0 0 3px #e0bf88; height: 128px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; padding-bottom: 8px; position: relative; }
+.cell.sel { box-shadow: inset 0 0 0 4px var(--accent-dark); background: #fbe3a6; }
+.cell img { max-height: 70px; max-width: 90%; margin-bottom: 4px; }
+.cell .ar { font-family: var(--font-ar); font-size: 22px; line-height: 1.3; }
+.cell .en { font-size: 12px; color: var(--ink-muted); }
+.cell .no { position: absolute; top: 6px; left: 8px; font-size: 11px; color: var(--ink-muted); }
+.cell.unk .ar { color: #9b8466; }
+.card { width: 330px; height: 400px; background: var(--surface-panel-light); box-shadow: var(--shadow-panel); border: 4px solid var(--surface-frame); display: flex; flex-direction: column; align-items: center; justify-content: center; color: var(--ink); gap: 12px; }
+.card .ar { font-family: var(--font-ar); font-size: 64px; line-height: 1.3; font-weight: 700; }
+.card .en { font-size: 24px; color: var(--ink-muted); }
+.grade { display: flex; gap: 14px; justify-content: center; margin-top: 26px; }
+.grade span { background: var(--surface-panel); color: var(--ink); box-shadow: 0 4px 0 var(--surface-frame-deep), inset 0 0 0 3px var(--surface-frame); padding: 10px 20px; font-size: 17px; text-align: center; line-height: 1.4; }
+.grade span small { display: block; font-size: 12px; color: var(--ink-muted); }
+.timer { height: 12px; background: #e6c996; box-shadow: inset 0 0 0 2px var(--surface-frame); }
+.timer i { display: block; height: 100%; width: 62%; background: var(--accent); }
+
+.qb { position: absolute; top: 6px; right: 8px; font-size: 10px; background: var(--good); color: #fff8e8; padding: 2px 5px; }
+.st { position: absolute; bottom: 44px; right: 8px; font-size: 10px; padding: 1px 4px; }
+.st.learned { color: var(--good); }
+.st.heard { color: var(--ink-muted); }
+.qref { margin-top: 12px; background: var(--surface-panel-light); box-shadow: inset 0 0 0 3px #e0bf88; padding: 10px 14px; }
+.qref .qh { font-family: var(--font-title); font-size: 10px; color: var(--good); margin-bottom: 6px; }
+.qref .qa { font-family: 'Amiri', var(--font-ar); font-size: 24px; direction: rtl; text-align: right; line-height: 1.8; }
+.qref .qa b { color: var(--good); font-weight: 700; }
+.qref .qk { font-size: 13px; color: var(--ink-muted); text-align: right; }
+.play { width: 56px; height: 56px; border-radius: 50%; background: var(--surface-frame); display: grid; place-items: center; }
+.play::before { content: ''; border-top: 12px solid transparent; border-bottom: 12px solid transparent; border-left: 18px solid var(--ink-on-dark); margin-left: 5px; }
+.toast { left: auto; right: 24px; transform: none; }
+.pin { position: absolute; background: var(--surface-frame); box-shadow: 0 0 0 3px var(--surface-frame-deep), 5px 5px 0 rgba(31, 15, 11, .45); padding: 5px 12px 6px 8px; display: flex; gap: 9px; align-items: center; }
+.pin .no { font-family: var(--font-title); font-size: 15px; color: var(--surface-frame-deep); background: var(--accent); width: 30px; height: 30px; display: grid; place-items: center; }
+.pin .ar { font-family: var(--font-ar); font-size: 22px; color: var(--ink-on-dark); line-height: 1.3; direction: rtl; }
+.pin .en { font-size: 13px; color: var(--ink-on-dark-muted); }
+.key { position: absolute; right: 20px; top: 20px; background: var(--surface-panel); border: 4px solid var(--surface-frame); box-shadow: var(--shadow-panel); padding: 10px 16px; color: var(--ink); font-size: 14px; line-height: 1.8; }
+.key h4 { font-family: var(--font-title); font-size: 10px; color: var(--accent-dark); margin-bottom: 4px; }
+.key b { display: inline-block; width: 24px; height: 20px; background: var(--accent); color: var(--surface-frame-deep); font-family: var(--font-title); font-size: 10px; text-align: center; line-height: 20px; margin-right: 8px; }
+.board { position: absolute; left: 480px; top: 150px; width: 320px; height: 96px; display: flex; justify-content: space-around; align-items: center; direction: rtl; font-family: var(--font-ar); font-size: 58px; color: #f3f0e0; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="nav">
+    <h1>GOGO ARABIC<br>THE OASIS WORLD</h1>
+    <div class="sub">Opus fresh test, 29 Sep 2026. The whole Oasis as stills: one world map, the six districts, three interiors. One pixel size, built from art already on disk.</div>
+    <div id="list"></div>
+  </nav>
+  <main class="main">
+    <div class="bar"><h2 id="title"></h2><p id="desc"></p></div>
+    <div class="stage"><div class="scaler" id="scaler"><div id="view"></div></div></div>
+  </main>
+</div>
+<script>
+const world = (n, inner = '') => `<div class="screen"><img class="world" src="out/${n}.png">${inner}</div>`;
+const tb = ({ who, whoAr, ar, en, more = true, say = false, extra = '' }) => `
+  <div class="tb">${who ? `<div class="who">${who}<span class="ar">${whoAr || ''}</span></div>` : ''}
+  ${ar ? `<div class="ar-line">${ar}</div>` : ''}${en ? `<div class="en-line">${en}</div>` : ''}${extra}
+  ${say ? '<div class="say"></div>' : ''}${more ? '<div class="more"></div>' : ''}</div>`;
+const banner = (ar, en) => `<div class="banner"><div class="ar">${ar}</div><div class="en">${en}</div></div>`;
+const pin = (no, ar, en, x, y) => `<div class="pin" style="left:${x}px;top:${y}px"><div class="no">${no}</div><div><div class="ar">${ar}</div><div class="en">${en}</div></div></div>`;
+
+const SCREENS = [
+  { grp: 'The world', t: 'The Oasis, all six districts', d: 'The whole Oasis world on one map, drawn with the same pieces and the same pixel size as the screens you walk around in. You start in Palm Village at the bottom. Shaykh Tariq stands at the crossroads north of it; pass his trial and the road opens west to the Palm Groves and east to the Spring. Pass both of those and the way north opens to the Souk and the Scholars\' Quarter. Last comes the Caravan Road in the top right, where Captain Rashid guards the way out to the next world. The six people standing on the map are the six who hold the trials, each where theirs is held. The numbers show the order the districts open in.',
+    h: () => world('00-oasis-overview',
+      pin(1, 'قَرْيَةُ النَّخِيلِ', 'Palm Village', 440, 468) +
+      pin(2, 'بَسَاتِينُ النَّخْلِ', 'The Palm Groves', 16, 560) +
+      pin(2, 'الْعَيْنُ', 'The Spring', 1040, 700) +
+      pin(3, 'السُّوقُ', 'The Souk', 230, 396) +
+      pin(3, 'حَيُّ الْعُلَمَاءِ', "The Scholars' Quarter", 580, 290) +
+      pin(4, 'طَرِيقُ الْقَوَافِلِ', 'The Caravan Road', 920, 285) +
+      '') },
+
+  { grp: 'The six districts', t: 'Palm Village', d: 'Where the game starts, and the same small village Melusi approved: two homes, Fatima\'s stall, the well and the pond, fenced by palms, rocks and water. Now it has more of its people in it. Jaddah Salma sits out by the bench, Layla watches the pond, Maryam waits at her door, and Fatima is at her stall. Shaykh Tariq stands on the north road, the one way out, and holds the district\'s trial: home, family, food, greetings and the first letters.',
+    h: () => world('d1-palm-village', banner('قَرْيَةُ النَّخِيلِ', 'Palm Village')) },
+  { t: 'The Palm Groves', d: 'Rows of date palms on dark farm soil, each row with its own irrigation channel fed from one channel coming down from the Spring (in the game the water moves). Maryam holds a ladder while someone picks dates up the palm, Tahir watches the water come down, and in the farm yard on the right Omar the farmer counts the harvest crates while Bilal tries to count them too. Omar holds the trial here: trees, harvest, flowing water, and numbers learned while counting dates.',
+    h: () => world('d2-palm-groves', banner('بَسَاتِينُ النَّخْلِ', 'The Palm Groves')) },
+  { t: 'The Spring', d: 'A rock cliff along the top with a double waterfall pouring into the spring pool, reeds and lilies on the banks, a duck and a frog on the water and a camel drinking on the far side. A line of stepping stones leads out to the base of the falls, which is the way into the cave behind them. Khadija the healer keeps her jars of herbs on the left bank and holds the trial: water, animals, colours, and place words like up, down and behind. Khalid has just spotted the stones.',
+    h: () => world('d3-spring', banner('الْعَيْنُ', 'The Spring')) },
+  { t: 'The Souk', d: 'A paved market square with a fountain in the middle and shopfronts all along the top: the inn on the left, the bakery with its clay oven and a table of loaves outside, the fruit seller and the weaver. Stalls, sacks, jars and a covered cart fill the edges. Salim the baker calls out from beside his loaves while Zahra buys bread, Hind shops at the spice stall, Abbas and Sara wait by the fountain. Hassan the trader stands beside his stall and holds the trial: buying and selling, prices, crafts and polite phrases.',
+    h: () => world('d4-souk', banner('السُّوقُ', 'The Souk')) },
+  { t: "The Scholars' Quarter", d: 'The mosque and its minaret at the top, a paved courtyard with a small fountain and lamps in front, the kuttab (the letters school) on the left and Ibrahim\'s library on the right, with a book left open on its step. Ustadha Aisha is bringing Khalid and Bilal to the kuttab past the school garden, and Idris crosses the courtyard. Ibrahim the librarian waits at his door and holds the trial: letters and reading, and the Quran words met out in the world, like palm, water, house and well. No mosque interior is shown, because that art does not exist yet at our pixel size.',
+    h: () => world('d5-scholars-quarter', banner('حَيُّ الْعُلَمَاءِ', "The Scholars' Quarter")) },
+  { t: 'The Caravan Road', d: 'The road winds up and out of the Oasis past the old fort ruins (broken walls and fallen stones), a fenced camel pen with a trough and a camel asleep, the traders\' tent and their fire, with bones and a scarab in the sand. Hamza the camel driver is in the pen, Mustafa rests by the fire, and a camel walks the road. Captain Rashid stands at the top where the road leaves for the next world. He holds the last district trial (travel, animals, directions, weather), and after him comes the Oasis master scholar.',
+    h: () => world('d6-caravan-road', banner('طَرِيقُ الْقَوَافِلِ', 'The Caravan Road')) },
+
+  { grp: 'Inside', t: 'The bakery (the Souk)', d: 'Inside Salim\'s bakery: two clay ovens glowing against the back wall, fresh loaves cooling on a shelf, a barrel and flour sacks, and Salim behind his counter of bread. Zahra is buying, and Amal has just walked in. This is where the Souk teaches bread, buying and saying please and thank you. The ovens and the counter are drawn in code at the same pixel size, the same way the shop counter in the approved stills was.',
+    h: () => world('i1-bakery', tb({ who: 'Salim', whoAr: 'سَالِم', ar: 'خُبْزٌ سَاخِنٌ! تَفَضَّلِي.', en: 'Hot bread! Here you are.' })) },
+  { grp: '', t: "The kuttab (the Scholars' Quarter)", d: 'The letters school. Ustadha Aisha stands at the board, children sit on rugs behind two low desks with their books open, and bookshelves line the wall. The letters on the board are typeset on top of the picture rather than drawn in pixels, so the Arabic is always correct. Bilal is stuck on something. Amal takes the empty place at the back.',
+    h: () => world('i2-kuttab', `<div class="board"><span>أ</span><span>ب</span><span>ت</span></div>` + tb({ who: 'Ustadha Aisha', whoAr: 'الْأُسْتَاذَةُ عَائِشَة', ar: 'اِقْرَئِي مَعَنَا.', en: 'Read with us.' })) },
+  { grp: '', t: 'The cave behind the waterfall (the Spring)', d: 'Through the falls from the stepping stones: the waterfall seen from behind along the bottom, light coming through it, a rocky back wall with two torches, a still pool with a stone rim, stalagmites, and a chest to earn. The dark arch in the top right leads to the cave\'s second room. Looking around here teaches "behind", which is one of the Spring\'s place words.',
+    h: () => world('i3-cave', tb({ ar: 'الشَّلَّالُ خَلْفَكِ.', en: 'The waterfall is behind you.' })) },
+
+  { grp: 'Pieces', t: 'The cast, with eight new people', d: 'Everyone in the Oasis stills, front, side and back, at the world\'s pixel size, and all without faces. The first eighteen are the approved cast. The last eight are new for these stills: Salim the baker (orange turban), Ustadha Aisha the teacher (navy shayla), Hamza the camel driver (black and white shemagh), Sara (lilac hijab, a child), Idris (grey turban, an elder), Hind (rust wrap, pinned), Tahir (bare head, farm hand) and Mustafa the traveller (sand imamah).',
+    h: () => `<div class="page"><h3>THE CAST · FRONT, SIDE, BACK</h3><img src="out/cast.png" style="width:100%"></div>` },
+];
+
+const list = document.getElementById('list');
+let current = 0;
+function nav() {
+  list.innerHTML = SCREENS.map((s, i) => `${s.grp ? `<div class="grp">${s.grp}</div>` : ''}<button data-i="${i}" class="${i === current ? 'on' : ''}"><span class="n">${i + 1}</span>${s.t}</button>`).join('');
+  list.querySelectorAll('button').forEach(b => b.onclick = () => show(+b.dataset.i));
+}
+function fit() {
+  const st = document.querySelector('.stage'); const v = document.getElementById('view').firstElementChild;
+  if (!v) return; const w = v.offsetWidth, h = v.offsetHeight;
+  const k = Math.min((st.clientWidth - 36) / w, (st.clientHeight - 36) / h, 1);
+  const sc = document.getElementById('scaler'); sc.style.transform = `scale(${k})`; sc.style.width = w + 'px'; sc.style.height = h + 'px';
+}
+function show(i) {
+  current = i; const s = SCREENS[i];
+  document.getElementById('title').textContent = `${i + 1} · ${s.t.toUpperCase()}`;
+  document.getElementById('desc').textContent = s.d;
+  document.getElementById('view').innerHTML = s.h();
+  nav(); requestAnimationFrame(fit);
+  document.querySelectorAll('#view img').forEach(im => im.onload = fit);
+}
+addEventListener('resize', fit);
+addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowRight') show(Math.min(current + 1, SCREENS.length - 1)); if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') show(Math.max(current - 1, 0)); });
+window.__show = show;
+show(+(location.hash.slice(1) || 0));
+</script>
+</body>
+</html>

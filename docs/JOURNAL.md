@@ -4,6 +4,14 @@ How the game is being built, told as it happens. Newest entries at the top. Each
 
 ---
 
+## 29 Sep 2026 (early morning) · A second Opus run, three keepers
+
+Melusi ran Opus 5.5 again on a fresh copy of the Oasis brief, with the Sonnet and first Opus stills hidden, to check the first result was fair. It drew the world map, all six districts, the bakery, the kuttab, the cave behind the waterfall and eight new cast members (`docs/stills-opus-fresh-test/`). He kept three: the Spring, the Scholars' Quarter and the cave. For everything else he still prefers Sonnet's versions. The three he liked are each built around one centrepiece (the waterfall pool, the mosque courtyard, the cave pool), which is the same lesson Sonnet's maps taught. It is now written into the skill.
+
+**Next.** Unchanged: the big-district stills in `docs/stills-v2/`, built from Sonnet's set, with these three as extra references.
+
+---
+
 ## 29 Sep 2026 (night) · Opus vs Sonnet, and the small-screen problem
 
 Sonnet 5.5 came out the day before. Melusi tested it against Opus 5.5 on the same brief, stills of the whole Oasis world, both using the `gogo-world-look` skill. He preferred Sonnet for every district and interior, and Opus only for the world overview map, and was "weirdly shocked" by it. Sonnet's maps each had one strong central idea (a fountain plaza, a grid of channels, a camel pen, a gateway to the road) and far more small story details. From now on Sonnet builds, and the lessons are written into the skill.
