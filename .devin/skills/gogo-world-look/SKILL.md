@@ -1,0 +1,59 @@
+---
+name: gogo-world-look
+description: How to design, change or rebuild anything players see or feel in Gogo Arabic's world (maps, towns, characters, movement, camera, text box, onboarding, learning moments). Melusi-approved method, 29 Sep 2026.
+triggers:
+  - user
+  - model
+---
+
+# Gogo Arabic: the world look and feel
+
+Use this for any work on how Gogo Arabic looks, moves or guides the player. It encodes the method that produced the stills Melusi approved ("exactly what I wanted") after many rounds of polish that missed. Follow it in order. Do not skip to changing the game.
+
+## The target
+
+The feeling of the DS-era Pokémon games he grew up with (Platinum's opening above all), and then better than Pokémon. Any game on any platform may be used as a reference if it helps reach or beat that feeling.
+
+## Method
+
+1. **Turn the feeling into numbers before touching anything.** Measure the reference in public decompilations (`pret/pokeemerald`, `pret/pokeplatinum`), not from memory. Existing measurements live in `docs/FEEL-GAPS.md`: step 16 frames (0.27 s), turn in place 8 frames, wall bump plus 32-frame walk on the spot, door 16 frames, text 8/4/1 frames per letter, wander pauses 32 to 128 frames, towns 20×20 squares, Platinum bedroom 5 things to inspect, downstairs 8, Twinleaf 4 doors and 8 people. Add any new measurement there with its source file.
+2. **Diagnose structure, not polish.** The real problems were never "nicer art": they were mixed pixel sizes, a first space 4.5 times a Pokémon town (Oasis 50×36), a screen full of panels, no guided opening, and collision boxes that let you walk through buildings (`MapLoader.js` default 40×20 box, free gliding movement). Check these first on anything new.
+3. **Show stills before building.** Build scenes in `docs/stills/scenes.py` from real assets at their native 16 px size, then scale the whole scene 4x. Never scale single pieces differently. UI goes on top in `docs/stills/index.html` (semantic tokens, Pixeloid plus Noto Naskh Arabic). Render PNGs to `docs/stills/png/`. Show the old look next to the new look.
+4. **Review every still by eye before showing it.** Look for: trees or props standing in water, people hidden behind stalls, wells or other people, speech balloons cut off by the screen edge or overlapping props, the text box covering the thing the screen is about, and targets or tap markers on solid objects.
+5. **Only then change the game,** following `docs/REBUILD-PLAN.md`.
+
+## Characters
+
+- Hand-author them as pixel grids in `docs/stills/sprites.py` (one letter per pixel, palette per person). Do not resize large drawings or stamp blocks on heads; that caused the mixed pixel sizes.
+- Melusi chose **our own cast** (16×24, style G). Every person must differ: hijab, khimar, shayla, wrapped and pinned, sport hijab, patterned; kufi, ghutra, red shemagh, turban, imamah, bare head; thobe, abaya, dress, jubba, tunic, bisht; five skin tones; children shorter, elders greyer.
+- **No faces, ever.** Feeling is carried by speech balloons (!, ?, ..., heart, talk), posture and movement.
+
+## The world rules
+
+- One pixel size for ground, buildings, props and characters (Kenmi and VectoRaith are both native 16 px art).
+- Square-by-square movement. Buildings, trees, rocks, fences and water are solid squares; doors are the only way in; walking into something bumps.
+- The first place a player lands is small (about 20×12 visible, a Pokémon town is 20×20), fenced by palms, rocks and water, with one visible way out that someone blocks for a story reason.
+- Nothing on screen until it is needed. Bag, word book, journal, map and menu unlock when they become useful.
+- The opening is a sequence of small spaces with one new thing each: bedroom, mum, village, Fatima's shop, the Oasis trial, the road.
+
+## The learning rules
+
+- The same world for everyone; the Arabic inside each moment adapts to the player's level (letters, words, sentences) using the existing placement, difficulty, spaced-repetition and teaching code in `src/services/`. No up-front test and no alphabet wall; level is found quietly in the first moments.
+- Show the thing, then say the word. Anything can be looked at (walk up and press, or tap), and the first look adds it to the word book.
+- Recall is a story action. Wrong answers are gentle and fixable.
+- Each district ends with a trial, like beating a trainer: unlocks at all words found and 97% strong in review; pass needs every word right, no mistakes, within a generous time, with a calm mode without a timer. Both numbers are settings.
+
+## Hard project rules
+
+- No music, no faces, no deity characters, no romance. Recitation is never a reward jingle.
+- Arabic always with full harakat in learning moments; reveal Arabic word by word, never letter by letter. Check every Arabic line; never invent a Quran reference (check `asset-library/data/quran`).
+- Do not use Mana Seed / Seliel art at all (its licence bans any project with AI-assisted work). Check `scripts/asset-library/licences.json` before using any pack.
+- Children play this: online saving needs a parent step, analytics anonymised, no chat.
+- Jev (TypeSafe) only at build time to check our own content (line length for young readers, one new thing per step, word order). Never on players' data.
+- Keep work on the local branch; do not push or deploy without Melusi's approval.
+
+## Commands
+
+- Rebuild world images: `python3 docs/stills/scenes.py`
+- View: open `docs/stills/index.html`
+- Current game screenshot: dev server `npx vite --port 3131`, then a Playwright capture with a seeded throwaway profile (see `scripts/world-capture-helpers.mjs`).
