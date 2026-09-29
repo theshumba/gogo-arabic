@@ -251,7 +251,7 @@ def palms_row(sc, xs, y, small=False):
         sc.add(PALM_S if small else PALM, x, y)
 
 
-def village(style='k', bubbles=True):
+def village(style='k', bubbles=True, amal=(4, 7, 'right'), name=None):
     sc = Scene(SAND)
     # the path: from the gap in the palms at the top, down past the well, out to each door
     sc.rect(144, 0, 32, 140, PATH)
@@ -266,7 +266,7 @@ def village(style='k', bubbles=True):
     sc.add(PALM, -18, 70); sc.add(PALM_S, -8, 140)
     sc.add(PALM, 292, 44); sc.add(ACACIA, 262, 150)
     sc.nine(POND, 176, 152, 96, 48)
-    sc.add(PALM_S, 170, 150); sc.add(PALM_S, 262, 130)
+    sc.add(PALM_S, 140, 146); sc.add(PALM_S, 272, 130)
     desert_rock = trim(load(K / 'desert/props/desert-rocks.png').crop((0, 0, 32, 32)))
     for x, y in [(10, 170), (112, 172)]:
         sc.add(desert_rock, x, y)
@@ -286,8 +286,8 @@ def village(style='k', bubbles=True):
     put_person(sc, 'tariq', 9, 2, 'down', style, bubble='...' if bubbles else None)   # stands in the way out
     put_person(sc, 'fatima', 8, 7, 'down', style)
     put_person(sc, 'hassan', 13, 8, 'left', style, bubble='!' if bubbles else None)
-    put_person(sc, 'amal', 4, 7, 'right', style)
-    return sc.render(f'03-village-{style}')
+    put_person(sc, 'amal', amal[0], amal[1], amal[2], style)
+    return sc.render(name or f'03-village-{style}')
 
 
 def route(style='k'):
@@ -347,7 +347,7 @@ def shop(style='k'):
     put_person(sc, 'amal', 8, 7, 'up', style)
     doormat(sc, ox + 80, oy + 122)
     # Fatima holds up the bread before she names it
-    sc.add(item_bubble(BREAD), 8 * 16 - 3, 4 * 16 - 24, depth=998)
+    sc.add(item_bubble(BREAD), 8 * 16 - 3, 4 * 16 - 44, depth=998)
     return sc.render(f'05-shop-{style}')
 
 
@@ -366,20 +366,59 @@ def lineup():
     img.save(OUT / '09-lineup.png')
 
 
+def cast_lineup():
+    """Our full cast at the world's pixel size, front, side and back, two rows."""
+    keys = list(S.G_CAST)
+    per = 9
+    img = Image.new('RGBA', (8 + per * 54, 2 * 40 + 8), SAND)
+    for i, k in enumerate(keys):
+        x, y = 8 + (i % per) * 54, 8 + (i // per) * 40
+        for j, dirn in enumerate(('down', 'side', 'up')):
+            img.alpha_composite(S.cast_sprite(k, dirn), (x + j * 16, y))
+    img.resize((img.width * 5, img.height * 5), Image.NEAREST).save(OUT / '10-cast.png')
+
+
+ICONS = {
+    'nakhla': (MK / 'palm-small.png'), 'bir': (MK / 'well.png'), 'jarra': (MK / 'jar.png'),
+    'wardah': (MK / 'flower.png'), 'sajjada': (MK / 'rug-red.png'), 'jamal': (MK / 'camel-rest.png'),
+    'sakhra': (MK / 'rock.png'), 'bayt': (MK / 'house-blue.png'), 'luffita': (VR / 'signpost.png'),
+}
+
+
+def icons():
+    (OUT / 'icons').mkdir(exist_ok=True)
+    for name, path in ICONS.items():
+        im = trim(load(path))
+        im.resize((im.width * 4, im.height * 4), Image.NEAREST).save(OUT / 'icons' / f'{name}.png')
+    BREAD.resize((64, 64), Image.NEAREST).save(OUT / 'icons' / 'khubz.png')
+    water = Image.new('RGBA', (16, 16))
+    d = ImageDraw.Draw(water)
+    d.rectangle([4, 3, 11, 14], fill=(26, 166, 181, 255), outline=(44, 24, 21, 255))
+    d.rectangle([5, 4, 7, 8], fill=(150, 220, 230, 255))
+    water.resize((64, 64), Image.NEAREST).save(OUT / 'icons' / 'maa.png')
+    sil = trim(load(MK / 'pot.png'))
+    shadow = Image.new('RGBA', sil.size, (0, 0, 0, 0))
+    shadow.paste((60, 48, 64, 255), mask=sil.split()[3])
+    shadow.resize((sil.width * 4, sil.height * 4), Image.NEAREST).save(OUT / 'icons' / 'unknown.png')
+
+
 def emotes_sheet():
     kinds = ['!', '?', '...', 'heart', 'talk']
     img = Image.new('RGBA', (16 + len(kinds) * 24, 44), SAND)
     for i, k in enumerate(kinds):
         x = 12 + i * 24
         img.alpha_composite(emote(k), (x, 4))
-        img.alpha_composite(S.kenmi_sprite(['hassan', 'fatima', 'tariq', 'umm', 'yusuf'][i], 'down'), (x - 1, 20))
+        img.alpha_composite(S.cast_sprite(['hassan', 'fatima', 'tariq', 'umm', 'yusuf'][i], 'down'), (x - 2, 16))
     img.resize((img.width * 6, img.height * 6), Image.NEAREST).save(OUT / '07-emotes.png')
 
 
 if __name__ == '__main__':
     OUT.mkdir(exist_ok=True)
-    for style in ('k', 'g'):
+    for style in ('g',):
         bedroom(style); downstairs(style); village(style); route(style); shop(style)
-    lineup()
+        village(style, amal=(2, 7, 'left'), name=f'06-village-palm-{style}')
+        village(style, amal=(9, 4, 'up'), name=f'07-village-trial-{style}')
+    cast_lineup()
+    icons()
     emotes_sheet()
     print(sorted(p.name for p in OUT.iterdir()))

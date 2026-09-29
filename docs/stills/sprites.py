@@ -35,8 +35,8 @@ FIXED = {
 
 
 def _colour(ch, pal):
-    if ch in 'hHgG':
-        return tuple(pal[ch]) + (255,)
+    if ch in pal and isinstance(pal[ch], tuple):
+        return tuple(pal[ch][:3]) + (255,)
     return FIXED[ch]
 
 
@@ -567,12 +567,176 @@ _check(G_HEAD, 16)
 _check(G_BODY, 16)
 
 
+SKIN = {
+    'light': ((246, 202, 159), (210, 159, 112)),
+    'medium': ((224, 172, 122), (184, 130, 86)),
+    'tan': ((198, 140, 92), (158, 104, 64)),
+    'deep': ((150, 98, 64), (112, 70, 44)),
+    'dark': ((108, 70, 48), (78, 48, 32)),
+}
+
+G_HEAD[('sport', 'down')] = [
+    ".....aaaaaa.....",
+    "...aahhhhhhaa...",
+    "..appppppppppa..",
+    ".ahhhhhhhhhhhHa.",
+    ".ahhbccccccbhHa.",
+    ".ahhccccccccHHa.",
+    ".ahhccccccccHHa.",
+    ".ahhccccccccHHa.",
+    ".ahhbccccccbHHa.",
+    "..ahhbccccbhHa..",
+    "..ahhhbccbhhHa..",
+    "..ahhhhhhhhhHa..",
+    "...ahhhhhhhHa...",
+    "....aaaaaaaa....",
+]
+G_HEAD[('sport', 'side')] = [
+    ".....aaaaaa.....",
+    "...aahhhhhhaa...",
+    "..apppppppppha..",
+    ".ahhhhhhhhhhbca.",
+    ".ahhhhhhhhhccca.",
+    ".ahhhhhhhhhcccca",
+    ".ahhhhhhhhhccca.",
+    ".ahhhhhhhhhccca.",
+    ".ahhhhhhhhhbcca.",
+    "..ahhhhhhhhhha..",
+    "..ahhhhhhhhhha..",
+    "..ahhhhhhhhhHa..",
+    "...ahhhhhhhHa...",
+    "....aaaaaaaa....",
+]
+G_HEAD[('sport', 'up')] = [
+    ".....aaaaaa.....",
+    "...aahhhhhhaa...",
+    "..appppppppppa..",
+    ".ahhhhhhhhhhhHa.",
+    ".ahhhhhhhhhhhHa.",
+    ".ahhhhhhhhhhhHa.",
+    ".ahhhhhhhhhhhHa.",
+    ".ahhhhhhhhhhhHa.",
+    ".ahhhhhhhhhhhHa.",
+    "..ahhhhhhhhhHa..",
+    "..ahhhhhhhhhHa..",
+    "..ahhhhhhhhhHa..",
+    "...ahhhhhhhHa...",
+    "....aaaaaaaa....",
+]
+for _d in ('down', 'side', 'up'):
+    G_HEAD[('hair', _d)] = G_HEAD[('kufi', _d)]
+    G_HEAD[('shemagh', _d)] = G_HEAD[('ghutra', _d)]
+    G_HEAD[('shayla', _d)] = G_HEAD[('hijab', _d)]
+    G_HEAD[('wrap', _d)] = G_HEAD[('hijab', _d)]
+    G_HEAD[('imamah', _d)] = G_HEAD[('turban', _d)]
+    G_BODY[('jubba', _d)] = G_BODY[('abaya', _d)]
+    G_BODY[('dress', _d)] = G_BODY[('abaya', _d)]
+    G_BODY[('tunic', _d)] = G_BODY[('abaya', _d)]
+_check(G_HEAD, 16)
+
+# Our cast: every person differs in covering, colour, pattern, skin tone, age and clothing.
+G_CAST = {
+    'amal':     dict(name='Amal', note='player · hijab', head='hijab', body='dress', skin='light', child=True,
+                     h=(47, 127, 134), H=(28, 88, 95), g=(196, 106, 74), G=(143, 70, 50), p=(212, 168, 67), extras=['belt']),
+    'yusuf':    dict(name='Yusuf', note='player · kufi', head='kufi', body='thobe', skin='medium', child=True,
+                     h=(243, 237, 224), H=(201, 191, 168), g=(239, 232, 218), G=(200, 189, 166)),
+    'umm':      dict(name='Umm Amal', note='khimar', head='hijab', body='abaya', skin='light',
+                     h=(107, 63, 94), H=(74, 42, 65), g=(70, 61, 78), G=(46, 39, 52), extras=['khimar']),
+    'jaddah':   dict(name='Jaddah Salma', note='khimar · elder', head='hijab', body='abaya', skin='tan',
+                     h=(176, 170, 164), H=(132, 126, 120), g=(44, 38, 44), G=(28, 24, 28), extras=['khimar']),
+    'fatima':   dict(name='Fatima', note='shayla', head='shayla', body='abaya', skin='deep',
+                     h=(212, 168, 67), H=(160, 122, 40), g=(71, 121, 71), G=(51, 90, 51), extras=['tail']),
+    'maryam':   dict(name='Maryam', note='wrapped, pinned', head='wrap', body='dress', skin='medium',
+                     h=(143, 168, 118), H=(104, 128, 84), g=(233, 218, 188), G=(196, 178, 146), p=(166, 66, 50), extras=['pin', 'belt']),
+    'khadija':  dict(name='Khadija', note='khimar', head='hijab', body='abaya', skin='dark',
+                     h=(245, 240, 227), H=(205, 196, 176), g=(44, 62, 104), G=(30, 42, 74), extras=['khimar']),
+    'noor':     dict(name='Noor', note='patterned hijab', head='hijab', body='abaya', skin='tan',
+                     h=(190, 96, 64), H=(142, 66, 42), g=(222, 190, 140), G=(182, 150, 104), p=(245, 222, 160), extras=['pattern']),
+    'zahra':    dict(name='Zahra', note='hijab · trimmed abaya', head='hijab', body='jubba', skin='light',
+                     h=(58, 64, 128), H=(38, 42, 92), g=(120, 60, 90), G=(86, 40, 64), p=(212, 168, 67), extras=['front']),
+    'layla':    dict(name='Layla', note='sport hijab · child', head='sport', body='tunic', skin='medium', child=True,
+                     h=(222, 124, 150), H=(176, 88, 112), g=(150, 120, 190), G=(112, 86, 150), p=(255, 240, 220)),
+    'hassan':   dict(name='Hassan', note='red shemagh', head='shemagh', body='thobe', skin='tan',
+                     h=(239, 232, 218), H=(196, 184, 160), g=(216, 199, 163), G=(170, 150, 112), p=(176, 48, 48), extras=['pattern']),
+    'rashid':   dict(name='Captain Rashid', note='ghutra · jubba', head='ghutra', body='jubba', skin='deep',
+                     h=(245, 240, 227), H=(205, 196, 176), g=(40, 58, 92), G=(26, 38, 62), p=(212, 168, 67), extras=['front']),
+    'tariq':    dict(name='Shaykh Tariq', note='imamah · bisht', head='imamah', body='bisht', skin='medium',
+                     h=(245, 240, 227), H=(205, 196, 176), g=(106, 61, 46), G=(72, 40, 30), extras=['imamah_tail']),
+    'ibrahim':  dict(name='Ibrahim', note='green imamah · jubba', head='imamah', body='jubba', skin='light',
+                     h=(78, 128, 88), H=(54, 94, 62), g=(58, 94, 140), G=(40, 66, 102), p=(233, 218, 188), extras=['front', 'imamah_tail']),
+    'omar':     dict(name='Omar', note='embroidered kufi', head='kufi', body='thobe', skin='dark',
+                     h=(243, 237, 224), H=(201, 191, 168), g=(176, 200, 214), G=(132, 158, 176), p=(166, 66, 50), extras=['pattern']),
+    'bilal':    dict(name='Bilal', note='kufi · child', head='kufi', body='tunic', skin='dark', child=True,
+                     h=(60, 110, 70), H=(42, 80, 50), g=(233, 218, 188), G=(196, 178, 146)),
+    'khalid':   dict(name='Khalid', note='bare head · student', head='hair', body='thobe', skin='light', child=True,
+                     h=(43, 29, 22), H=(30, 20, 16), g=(214, 222, 230), G=(170, 180, 192)),
+    'abbas':    dict(name='Abbas', note='turban · bisht', head='turban', body='bisht', skin='tan',
+                     h=(96, 60, 110), H=(70, 42, 80), g=(40, 30, 30), G=(26, 20, 20), p=(212, 168, 67)),
+}
+for _k, _v in G_CAST.items():
+    CAST.setdefault(_k, _v)
+
+
+def _pal(key):
+    pal = dict(G_CAST.get(key) or CAST[key])
+    c, b = SKIN[pal.get('skin', 'light')]
+    pal.setdefault('c', c); pal.setdefault('b', b)
+    pal.setdefault('p', pal['H'])
+    return pal
+
+
+def _extras(img, pal, direction):
+    ex = pal.get('extras', [])
+    px = img.load()
+    h, H, p = pal['h'] + (255,), pal['H'] + (255,), pal['p'] + (255,)
+    if 'pattern' in ex:
+        rows = range(1, 13) if pal['head'] != 'kufi' else range(1, 4)
+        for y in rows:
+            for x in range(16):
+                if px[x, y] == h and (x + 2 * y) % 4 == 0:
+                    px[x, y] = p
+    if 'khimar' in ex:
+        cape = {'down': (2, 13), 'side': (3, 12), 'up': (2, 13)}[direction]
+        for y in range(13, 19):
+            for x in range(cape[0], cape[1] + 1):
+                if px[x, y][3] and px[x, y] != INK:
+                    px[x, y] = H if x >= cape[1] - 1 else h
+        for x in range(cape[0], cape[1] + 1):
+            if px[x, 19][3]:
+                px[x, 19] = INK
+    if 'tail' in ex and direction != 'up':
+        x0 = 11 if direction == 'down' else 2
+        for y in range(10, 20):
+            px[x0, y] = h; px[x0 + 1, y] = H; px[x0 + 2, y] = INK
+        px[x0, 20] = INK; px[x0 + 1, 20] = INK
+    if 'pin' in ex and direction == 'down':
+        px[10, 10] = p
+    if 'imamah_tail' in ex and direction != 'down':
+        x0 = 2 if direction == 'side' else 11
+        for y in range(4, 14):
+            px[x0, y] = h if y % 3 else H; px[x0 - 1 if direction == 'side' else x0 + 1, y] = INK
+    if 'front' in ex and direction == 'down':
+        for y in range(14, 22):
+            px[7, y] = p; px[8, y] = p
+    if 'belt' in ex:
+        for x in range(16):
+            if px[x, 17][3] and px[x, 17] != INK and px[x, 17] not in (pal['c'] + (255,), pal['b'] + (255,)):
+                px[x, 17] = p
+
+
 def cast_sprite(key, direction):
     """Return a 16x24 RGBA image in our own redrawn style."""
-    pal = CAST[key]
+    pal = _pal(key)
     out = Image.new('RGBA', (16, 24))
     _paint(out, G_BODY[(pal['body'], direction)], pal, oy=13)
     _paint(out, G_HEAD[(pal['head'], direction)], pal)
+    _extras(out, pal, direction)
+    if pal.get('child'):
+        # Children: same head, shorter body. Drop three body rows and stand on the same feet.
+        top, bottom = out.crop((0, 0, 16, 16)), out.crop((0, 19, 16, 24))
+        small = Image.new('RGBA', (16, 24))
+        small.alpha_composite(top, (0, 3)); small.alpha_composite(bottom, (0, 19))
+        out = small
     return out
 
 
