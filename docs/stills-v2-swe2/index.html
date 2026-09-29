@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · stills v2 · the Oasis, bigger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('assets/PixeloidSans.ttf') format('truetype'); }
+:root {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-dark: #8b5b24;
+  --surface-app: #16121c; --surface-nav: #1d1823; --line-nav: #2d2535;
+  --ink-on-dark: #fbeed2; --ink-on-dark-muted: #cdb38c;
+  --accent: var(--p-gold); --accent-dark: var(--p-gold-dark);
+  --font-title: 'Press Start 2P', monospace;
+  --font-ui: 'Pixeloid', 'Press Start 2P', monospace;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: var(--surface-app); color: var(--ink-on-dark); font-family: var(--font-ui); overflow: hidden; }
+img { image-rendering: pixelated; display: block; }
+.shell { display: grid; grid-template-columns: 300px 1fr; height: 100vh; }
+.nav { background: var(--surface-nav); border-right: 2px solid var(--line-nav); overflow-y: auto; padding: 18px 14px 40px; }
+.nav h1 { font-family: var(--font-title); font-size: 11px; line-height: 1.7; color: var(--accent); margin-bottom: 4px; }
+.nav .sub { font-size: 12px; color: var(--ink-on-dark-muted); margin-bottom: 16px; line-height: 1.5; }
+.nav .grp { font-size: 10px; color: var(--ink-on-dark-muted); text-transform: uppercase; letter-spacing: .08em; margin: 16px 0 6px; }
+.nav button { display: flex; gap: 8px; width: 100%; text-align: left; background: none; border: 0; color: var(--ink-on-dark); font: 13px var(--font-ui); padding: 7px 8px; border-radius: 4px; cursor: pointer; }
+.nav button .n { color: var(--ink-on-dark-muted); width: 20px; flex: none; }
+.nav button.on { background: #2e2638; color: var(--accent); }
+.main { display: flex; flex-direction: column; overflow: hidden; min-width: 0; }
+.bar { padding: 14px 24px 10px; border-bottom: 2px solid var(--line-nav); }
+.bar h2 { font-family: var(--font-title); font-size: 13px; color: var(--accent); line-height: 1.6; }
+.bar p { font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.55; margin-top: 6px; max-width: 1100px; }
+.stage { flex: 1; display: grid; place-items: center; overflow: hidden; padding: 18px; min-height: 0; }
+.stage img { background: #1d1823; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="nav">
+    <h1>GOGO ARABIC<br>STILLS V2 · THE OASIS, BIGGER</h1>
+    <div class="sub">Every district as one big map, the same spot on three screen sizes, and a few moments from each place. Everything drawn at one pixel size and scaled up as a whole picture.</div>
+    <div id="list"></div>
+  </nav>
+  <main class="main">
+    <div class="bar"><h2 id="title"></h2><p id="desc"></p></div>
+    <div class="stage"><img id="view" src="" alt=""></div>
+  </main>
+</div>
+<script>
+const pic = (n) => `out/${n}.png`;
+
+const SCREENS = [
+  { grp: 'The whole world', t: 'The Oasis at a glance', src: 'overview',
+    d: 'The whole Oasis on one map, drawn like the town maps in the DS games. Palm Village is where you start, so it carries badge 1. The Groves and the Spring open next together (badge 2), then the Souk and the Scholars\u2019 Quarter (badge 3), and last of all the Caravan Road east to the gate (badge 4). You can see how the roads tie the districts together and where the way on leaves the world.' },
+
+  { grp: '1 · Palm Village', t: 'The whole village', src: 'd1-map',
+    d: 'Palm Village as one big map, about sixty by forty squares. The well and Fatima\u2019s stall hold the middle where the roads cross; houses ring the street; the vegetable garden and the chicken yard sit west, the pond with its little jetty sits south-east, and palms and rocks fence every edge. Shaykh Tariq stands on the north road holding the trial.' },
+  { t: 'The same spot · phone sideways', src: 'd1-phone',
+    d: 'The well plaza as you would see it on a phone turned sideways: about twenty-two squares across. You can see the stall, the well, the signpost and the people around them, and the picture still holds together because everything shares the same pixel size.' },
+  { t: 'The same spot · laptop', src: 'd1-laptop',
+    d: 'The same spot on a laptop, about thirty squares across. More of the village shows: the street, the garden fence, a door or two and the pond coming in at the edge, with the plaza still the clear centre.' },
+  { t: 'The same spot · big monitor', src: 'd1-monitor',
+    d: 'The same spot on a big monitor, about forty squares across. Now you can see most of the village at once, but the well plaza still reads as the heart of it. This is the widest view the game would ever show.' },
+  { t: 'Moment · Fatima\u2019s stall', src: 'd1-moment-stall',
+    d: 'A laptop-size moment at the stall. Fatima greets Amal and the box shows the line in vowelled Arabic with the English beneath, the way every line in the game works. The stall, the sacks and the well behind make it feel like a place, not a menu.' },
+  { t: 'Moment · the road north', src: 'd1-moment-north-road',
+    d: 'Shaykh Tariq on the north road, standing in Amal\u2019s way until she knows the village words. He asks who she is; the "..." balloon is his way of thinking, since nobody in this world has a face.' },
+  { t: 'Moment · the pond', src: 'd1-moment-pond',
+    d: 'The pond with its jetty, reeds, lilies and a duck, and Layla watching it. Quiet corners like this are where looking-at-things lives: walk up, press, and the word for what you see appears.' },
+
+  { grp: '2 · Palm Groves', t: 'The whole groves', src: 'd2-map',
+    d: 'The Palm Groves as one big map, about seventy-two by forty-eight squares. A reservoir pond in the north feeds a main channel that crosses the farm, and two smaller channels run south between the plots, with plank bridges where the roads cross the water. Rows of palms fill the plots, the farmer\u2019s hut and the storehouse stand at the north corners, and Omar holds the harvest-counting trial by the crates of dates.' },
+  { t: 'The same spot · phone sideways', src: 'd2-phone',
+    d: 'The bridge where the north lane crosses the main channel, on a phone. Water, plank, road and the first palm rows all fit in a small screen without crowding.' },
+  { t: 'The same spot · laptop', src: 'd2-laptop',
+    d: 'The same junction on a laptop: you can see the channels running away south, the palm rows either side, and people working between them.' },
+  { t: 'The same spot · big monitor', src: 'd2-monitor',
+    d: 'The same junction on a big monitor, the widest view. The grid of the farm reads at a glance: water lines, palm rows, roads and bridges.' },
+  { t: 'Moment · counting the harvest', src: 'd2-moment-harvest',
+    d: 'Omar\u2019s trial moment by the storehouse: crates of dates waiting to be counted, and he asks how many palms are in the grove. Numbers learned for real, in the place they are used.' },
+  { t: 'Moment · the reservoir', src: 'd2-moment-reservoir',
+    d: 'The reservoir pond that feeds every channel on the farm, with reeds on its banks and palms leaning over it. Maryam holds a picker\u2019s ladder nearby.' },
+  { t: 'Moment · the channels', src: 'd2-moment-channels',
+    d: 'Tahir watching the water come down the west channel, telling Amal that the water feeds the palms. The bridge, the channel and the young palms make the farm\u2019s machinery visible at walking height.' },
+
+  { grp: '2 · The Spring', t: 'The whole spring', src: 'd3-map',
+    d: 'The Spring as one big map, about sixty-four by forty-six squares. A cliff runs the whole top edge with the double waterfall and the cave mouth between the falls pouring into a wide pool; stepping stones lead out to the cave. Khadija\u2019s herb place is on the west bank, sheep graze the east bank, and the way in is from the south.' },
+  { t: 'The same spot · phone sideways', src: 'd3-phone',
+    d: 'The pool under the falls on a phone: the water, the reeds and the first stepping stones fill the screen, with the falls above. Even at this size the centrepiece is unmistakable.' },
+  { t: 'The same spot · laptop', src: 'd3-laptop',
+    d: 'The same spot on a laptop: the falls, the cave mouth, the stones and both banks read together.' },
+  { t: 'The same spot · big monitor', src: 'd3-monitor',
+    d: 'The same spot on a big monitor: the whole pool, the cliff and both banks at once, and you can see Khadija\u2019s herb place and the sheep in the same glance.' },
+  { t: 'Moment · the falls', src: 'd3-moment-falls',
+    d: 'Khadija names the place: this is the oasis spring. The falls and the cave mouth dominate the shot, and the stepping stones are clearly the way in behind the water.' },
+  { t: 'Moment · the herb bank', src: 'd3-moment-herb-bank',
+    d: 'Khadija\u2019s work spot on the west bank: her rug, her jars, the fenced patch of herbs. She tells Amal that water heals, the kind of line that teaches a word and a person at once.' },
+  { t: 'Moment · the stepping stones', src: 'd3-moment-stones',
+    d: 'Amal on the stepping stones halfway out to the cave mouth, with the duck and the lilies around her. The payoff of the district is visible from the moment you arrive.' },
+
+  { grp: '3 · The Souk', t: 'The whole souk', src: 'd4-map',
+    d: 'The Souk as one big map, about seventy-two by forty-four squares. A paved market square with the fountain and lamp posts at its heart, shopfronts along the north side (the inn, the bakery, the fruit seller, the weaver), stalls on all sides, banners and bunting overhead, and lanes out west, east and south. It is the busiest place in the Oasis. Hassan holds the trial beside his stall.' },
+  { t: 'The same spot · phone sideways', src: 'd4-phone',
+    d: 'The fountain square on a phone: the fountain, two stalls and the crowd around them fill the screen. The souk still reads as a market and not a blur.' },
+  { t: 'The same spot · laptop', src: 'd4-laptop',
+    d: 'The same spot on a laptop: the whole square shows, shopfronts above, stalls around, the fountain holding the middle.' },
+  { t: 'The same spot · big monitor', src: 'd4-monitor',
+    d: 'The same spot on a big monitor: nearly the whole souk at once, from the inn in the west to the camel waiting at the east lane.' },
+  { t: 'Moment · at the fountain', src: 'd4-moment-fountain',
+    d: 'Amal at the fountain asking the price of dates: the money question every learner actually needs, in the place it would be asked.' },
+  { t: 'Moment · the bakery front', src: 'd4-moment-bakery',
+    d: 'Outside the bakery: the hanging bread sign, the table of loaves, the clay oven and Salim calling out that the bread is hot. Food words come with the smell of the place.' },
+  { t: 'Moment · the east lane', src: 'd4-moment-east-lane',
+    d: 'The east lane out of the market, where a camel waits with its keeper beside the covered cart. You can feel the souk opening onto the caravan road before you ever get there.' },
+
+  { grp: '3 · The Scholars\u2019 Quarter', t: 'The whole quarter', src: 'd5-map',
+    d: 'The Scholars\u2019 Quarter as one big map, about sixty-eight by forty-four squares. The mosque and its minaret frame the top, a paved courtyard with the fountain holds the middle, the library stands east and the kuttab west, and the school garden and the cloister walk sit south. Ibrahim the librarian holds the trial at the library door.' },
+  { t: 'The same spot · phone sideways', src: 'd5-phone',
+    d: 'The courtyard fountain on a phone: hedges, benches and the mosque dome behind. The quarter feels calm even on the smallest screen.' },
+  { t: 'The same spot · laptop', src: 'd5-laptop',
+    d: 'The same spot on a laptop: the fountain court, the mosque behind, the wudu basins and the lamp posts, the library visible to the east.' },
+  { t: 'The same spot · big monitor', src: 'd5-monitor',
+    d: 'The same spot on a big monitor: the courtyard in full, with the kuttab garden and the cloister walk showing to the south.' },
+  { t: 'Moment · the library door', src: 'd5-moment-library',
+    d: 'Ibrahim at the library door with the book cart beside him. His trial is about reading carefully, and the line says just that.' },
+  { t: 'Moment · the courtyard', src: 'd5-moment-courtyard',
+    d: 'The courtyard between mosque and fountain, with elders crossing and scholars passing. This is where the quarter\u2019s people move through their day.' },
+  { t: 'Moment · the school garden', src: 'd5-moment-garden',
+    d: 'Aisha bringing the children past the school garden, where benches and a shaded lawn wait for lessons outdoors. "Knowledge is light" is the kind of short true line this district trades in.' },
+
+  { grp: '4 · The Caravan Road', t: 'The whole road', src: 'd6-map',
+    d: 'The Caravan Road as one big map, about eighty-four by forty-eight squares. The road comes in from the west through dunes, past the broken walls of the old fort in the north-west and the caravanserai camp with its camel pen in the south, then bends north-east through a waystation to the gate of standing stones. Beyond the stones the ground turns grey: the edge of the world. Captain Rashid holds the last trial at the gate, and the master scholar waits there too.' },
+  { t: 'The same spot · phone sideways', src: 'd6-phone',
+    d: 'The camp bend on a phone: tents, the fire, the camel pen and the road through them. Even the emptiest district keeps something in view.' },
+  { t: 'The same spot · laptop', src: 'd6-laptop',
+    d: 'The same spot on a laptop: the camp, the pen, the waystation cart and the road bending away east, with dunes all around.' },
+  { t: 'The same spot · big monitor', src: 'd6-monitor',
+    d: 'The same spot on a big monitor: the camp and the ruins in one glance, the road clearly climbing toward the gate.' },
+  { t: 'Moment · the gate', src: 'd6-moment-gate',
+    d: 'The gate of standing stones where the road leaves the oasis. Rashid holds the last trial here, and the master scholar waits at his side with the send-off line: the road is long, and knowledge goes with you.' },
+  { t: 'Moment · the camp', src: 'd6-moment-camp',
+    d: 'The caravanserai camp: tents, the fire, a rug and a sleeping mat, camels in their pen. This is where the travellers rest and where road words get learned.' },
+  { t: 'Moment · the old fort', src: 'd6-moment-ruins',
+    d: 'The broken square of the old fort in the north-west, with its one standing gate and fallen columns. Hamza tells Amal what it is: an old fort, a place worth a look on the way out.' },
+
+  { grp: 'Reference', t: 'The cast', src: 'cast',
+    d: 'The whole faceless cast used in these stills, front and side: every district\u2019s people plus the new faces this set adds, the baker, the healer\u2019s helper, the camel driver, the travellers and the master scholar at the gate.' },
+];
+
+const list = document.getElementById('list');
+let current = 0;
+function nav() {
+  list.innerHTML = SCREENS.map((s, i) => `${s.grp ? `<div class="grp">${s.grp}</div>` : ''}<button data-i="${i}" class="${i === current ? 'on' : ''}"><span class="n">${i + 1}</span>${s.t}</button>`).join('');
+  list.querySelectorAll('button').forEach(b => b.onclick = () => show(+b.dataset.i));
+}
+function fit() {
+  const st = document.querySelector('.stage'); const v = document.getElementById('view');
+  if (!v.naturalWidth) return;
+  const k = Math.min((st.clientWidth - 36) / v.naturalWidth, (st.clientHeight - 36) / v.naturalHeight);
+  v.style.width = Math.floor(v.naturalWidth * k) + 'px';
+}
+function show(i) {
+  current = i; const s = SCREENS[i];
+  document.getElementById('title').textContent = `${i + 1} · ${s.t.toUpperCase()}`;
+  document.getElementById('desc').textContent = s.d;
+  const v = document.getElementById('view');
+  v.style.width = 'auto'; v.src = pic(s.src);
+  v.onload = fit; nav();
+}
+addEventListener('resize', fit);
+addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowRight') show(Math.min(current + 1, SCREENS.length - 1)); if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') show(Math.max(current - 1, 0)); });
+show(+(location.hash.slice(1) || 0));
+</script>
+</body>
+</html>
