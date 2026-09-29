@@ -6,7 +6,7 @@
 <title>Gogo Arabic · stills for the next look</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 @font-face { font-family: 'Pixeloid'; src: url('../mockups/assets/PixeloidSans.ttf') format('truetype'); }
 :root {
@@ -128,6 +128,19 @@ th { color: var(--accent); font-weight: normal; font-size: 13px; }
 .grade span small { display: block; font-size: 12px; color: var(--ink-muted); }
 .timer { height: 12px; background: #e6c996; box-shadow: inset 0 0 0 2px var(--surface-frame); }
 .timer i { display: block; height: 100%; width: 62%; background: var(--accent); }
+
+.qb { position: absolute; top: 6px; right: 8px; font-size: 10px; background: var(--good); color: #fff8e8; padding: 2px 5px; }
+.st { position: absolute; bottom: 44px; right: 8px; font-size: 10px; padding: 1px 4px; }
+.st.learned { color: var(--good); }
+.st.heard { color: var(--ink-muted); }
+.qref { margin-top: 12px; background: var(--surface-panel-light); box-shadow: inset 0 0 0 3px #e0bf88; padding: 10px 14px; }
+.qref .qh { font-family: var(--font-title); font-size: 10px; color: var(--good); margin-bottom: 6px; }
+.qref .qa { font-family: 'Amiri', var(--font-ar); font-size: 24px; direction: rtl; text-align: right; line-height: 1.8; }
+.qref .qa b { color: var(--good); font-weight: 700; }
+.qref .qk { font-size: 13px; color: var(--ink-muted); text-align: right; }
+.play { width: 56px; height: 56px; border-radius: 50%; background: var(--surface-frame); display: grid; place-items: center; }
+.play::before { content: ''; border-top: 12px solid transparent; border-bottom: 12px solid transparent; border-left: 18px solid var(--ink-on-dark); margin-left: 5px; }
+.toast { left: auto; right: 24px; transform: none; }
 </style>
 </head>
 <body>
@@ -165,8 +178,10 @@ const SCREENS = [
   { t: 'The way out is blocked, for a reason', d: 'Shaykh Tariq stands on the road north. He tells you what you need first, so the next step is always clear and the village stays safe to explore.',
     h: () => world('03-village', tb({ who: 'Shaykh Tariq', whoAr: 'الشَّيْخُ طَارِق', ar: 'الطَّرِيقُ طَوِيلٌ. خُذِي خُبْزًا مِنْ فَاطِمَةَ أَوَّلًا.', en: 'The road is long. Take bread from Fatima first.' })) },
 
-  { grp: 'Learning in the world', t: 'Look at anything', d: 'Every tree, well, jar, door and rug can be looked at: walk up and press, or tap it and Amal walks over and looks. Its word appears with the sound, and the first time you find it, it goes into your word book.',
+  { grp: 'Learning in the world', t: 'Look at anything: can read', d: 'Every tree, well, jar, door and rug can be looked at: walk up and press, or tap it and Amal walks over and looks. Its word appears with the sound, and the first time you find it, it goes into your word book. This is the version for a player who can already read.',
     h: () => world('06-village-palm', `<div class="tap" style="left:0px;top:448px"></div>` + `<div class="toast"><span class="plus">+</span><span class="ar">نَخْلَةٌ</span> added to your word book</div>` + tb({ extra: '<div class="word">نَخْلَةٌ</div><div class="word-en">palm tree</div>', say: true })) },
+  { t: "Look at anything: can't read yet", d: 'For a player who cannot read Arabic, the sound comes first. The word plays out loud, its sound is written in English letters, and only its first letter is lit up to learn. The word book marks it as heard, not learned, until it has been taught properly.',
+    h: () => world('06-village-palm', `<div class="tap" style="left:0px;top:448px"></div>` + `<div class="toast"><span class="plus">+</span>palm tree added to your word book · heard</div>` + tb({ extra: '<div class="word"><span class="hl">نَ</span>خْلَةٌ</div><div class="word-en">"nakh-la" · palm tree · it starts with the letter nūn</div>', say: true })) },
   { t: 'Fatima shows you the bread', d: 'The word arrives with the thing. Fatima holds the bread up before she names it, and you can press play to hear it. One new word, in its place, at the moment it matters.',
     h: () => world('05-shop', tb({ who: 'Fatima', whoAr: 'فَاطِمَة', extra: '<div class="word">خُبْزٌ</div><div class="word-en">bread</div>', say: true })) },
   { t: 'Asking for it (knows the letters)', d: 'Remembering the word is the story action: you ask for what you need. A wrong pick is not a red cross; Fatima hands you water, and you can ask again. This is the middle level: a player who knows the letters but few words.',
@@ -176,13 +191,16 @@ const SCREENS = [
   { t: 'Same moment: reads well', d: 'For a strong reader Fatima speaks a full sentence with no English line, and you answer in a sentence. Vowel marks stay on unless they are switched off in settings.',
     h: () => world('05-shop', tb({ who: 'Fatima', whoAr: 'فَاطِمَة', ar: 'تَفَضَّلِي، هٰذَا خُبْزٌ طَازَجٌ.', more: false, extra: '<div class="choices"><span class="pick">شُكْرًا جَزِيلًا!</span><span>أُرِيدُ مَاءً</span></div>' })) },
 
-  { grp: 'Your word book', t: 'The word book', d: 'Like a Pokédex for words: every thing you have looked at, by place. Words you have not found yet show as dark shapes, so there is always something to go and find. Choosing one opens its page.',
+  { grp: 'Your word book', t: 'The word book', d: 'Like a Pokédex for words: every thing you have looked at, by place. Each word is marked heard (you have met it) or learned (you have been taught it and practised it). Words found in the Quran carry a mark, and a word\'s page shows the verses, with the word lit up. Words you have not found yet show as dark shapes.',
     h: () => `<div class="book"><div class="side"><div class="tabs"><span>Home<span class="ar">بَيْتِي</span></span><span class="on">The Oasis<span class="ar">الْوَاحَةُ</span></span><span>The Road<span class="ar">الطَّرِيقُ</span></span><span style="margin-left:auto;background:none">9 / 16 found</span></div>
-      <div class="grid">${[['nakhla','نَخْلَةٌ','palm tree',1,1],['bir','بِئْرٌ','well',2],['khubz','خُبْزٌ','bread',3],['maa','مَاءٌ','water',4],['jarra','جَرَّةٌ','jar',5],['wardah','وَرْدَةٌ','flower',6],['sajjada','سَجَّادَةٌ','rug',7],['bayt','بَيْتٌ','house',8],['luffita','لَافِتَةٌ','sign',9],['unknown','؟','',10],['unknown','؟','',11],['unknown','؟','',12]].map(([i,a,e,n,sel])=>`<div class="cell ${sel?'sel':''} ${i==='unknown'?'unk':''}"><span class="no">${String(n).padStart(3,'0')}</span><img src="out/icons/${i}.png"><div class="ar">${a}</div><div class="en">${e||'not found yet'}</div></div>`).join('')}</div></div>
+      <div class="grid">${[['nakhla','نَخْلَةٌ','palm tree',1,1,'learned',1],['bir','بِئْرٌ','well',2,0,'learned',1],['khubz','خُبْزٌ','bread',3,0,'learned',1],['maa','مَاءٌ','water',4,0,'learned',1],['jarra','جَرَّةٌ','jar',5,0,'heard',0],['wardah','وَرْدَةٌ','flower',6,0,'heard',0],['sajjada','سَجَّادَةٌ','rug',7,0,'heard',0],['bayt','بَيْتٌ','house',8,0,'learned',1],['luffita','لَافِتَةٌ','sign',9,0,'heard',0],['unknown','؟','',10],['unknown','؟','',11],['unknown','؟','',12]].map(([i,a,e,n,sel,st,q])=>`<div class="cell ${sel?'sel':''} ${i==='unknown'?'unk':''}"><span class="no">${String(n).padStart(3,'0')}</span>${q?'<span class="qb">Quran</span>':''}${st?`<span class="st ${st}">${st}</span>`:''}<img src="out/icons/${i}.png"><div class="ar">${a}</div><div class="en">${e||'not found yet'}</div></div>`).join('')}</div></div>
       <div class="side"><div style="display:flex;gap:18px;align-items:center"><img src="out/icons/nakhla.png" style="height:150px"><div><div class="ar" style="font-family:var(--font-ar);font-size:64px;font-weight:700;line-height:1.3">نَخْلَةٌ</div><div style="font-size:22px;color:var(--ink-muted)">palm tree</div></div></div>
-      <div style="margin-top:14px;font-size:15px;line-height:1.7">Root <span style="font-family:var(--font-ar);font-size:22px">ن خ ل</span><br>Found: the Oasis, by the pond</div>
-      <div style="font-family:var(--font-ar);font-size:30px;direction:rtl;text-align:right;margin-top:10px">النَّخْلَةُ طَوِيلَةٌ.</div><div style="font-size:15px;color:var(--ink-muted)">The palm tree is tall.</div>
-      <div style="margin-top:18px;font-size:14px">How well you know it</div><div class="meter"><i style="width:72%"></i></div><div style="font-size:14px;color:var(--ink-muted)">Next review in 6 days</div>
+      <div style="margin-top:10px;font-size:15px;line-height:1.7">Root <span style="font-family:var(--font-ar);font-size:22px">ن خ ل</span> · found in the Oasis, by the pond</div>
+      <div class="qref"><div class="qh">IN THE QURAN</div>
+        <div class="qa">وَهُزِّىٓ إِلَيْكِ بِجِذْعِ <b>ٱلنَّخْلَةِ</b> تُسَٰقِطْ عَلَيْكِ رُطَبًا جَنِيًّا</div><div class="qk">Maryam 19:25</div>
+        <div class="qa">فِيهَا فَٰكِهَةٌ وَ<b>ٱلنَّخْلُ</b> ذَاتُ ٱلْأَكْمَامِ</div><div class="qk">Ar-Rahman 55:11</div>
+        <div class="qk" style="margin-top:6px">More verses with palm trees ›</div></div>
+      <div style="margin-top:10px;font-size:14px">How well you know it</div><div class="meter"><i style="width:72%"></i></div><div style="font-size:14px;color:var(--ink-muted)">Next review in 6 days</div>
       <div style="position:absolute;left:22px;bottom:20px"><span class="btn">Hear it</span><span class="btn light">Review now</span></div></div></div>` },
   { t: 'Review cards', d: 'The spaced-repetition system already in the game brings words back just before you would forget them, as flash cards drawn from your word book. You see the word, try to remember, turn the card, and say how it went; that sets when it returns.',
     h: () => `<div class="page" style="background:#3a2f25"><h3 style="text-align:center">REVIEW · 3 OF 8</h3><div class="row" style="justify-content:center;gap:40px">
@@ -195,14 +213,14 @@ const SCREENS = [
       <div style="font-size:17px;line-height:1.6;margin-top:10px">5 words are ready to review, about 2 minutes.</div>
       <div style="margin-top:22px"><span class="btn">Review now</span><span class="btn light">Carry on</span></div></div>`) },
 
-  { grp: 'The district trial', t: 'Ready for the trial?', d: 'Like beating the trainer before the next town: Shaykh Tariq opens the road only when you know the Oasis. The trial unlocks once every Oasis word is found and 97% are strong in review. Both numbers are settings you can change.',
-    h: () => world('07-village-trial', `<div class="panel" style="right:28px;top:24px;width:360px;padding:16px 20px"><h4>THE OASIS TRIAL</h4><div style="font-size:15px">Words found</div><div class="meter"><i style="width:100%"></i></div><div style="font-size:15px">16 / 16</div><div style="font-size:15px;margin-top:8px">Strong in review</div><div class="meter"><i style="width:97%"></i></div><div style="font-size:15px">97% · trial ready</div></div>` + tb({ who: 'Shaykh Tariq', whoAr: 'الشَّيْخُ طَارِق', ar: 'إِذَا عَرَفْتِ كَلِمَاتِ الْوَاحَةِ كُلَّهَا، فَتَحْتُ لَكِ الطَّرِيقَ.', en: 'If you know every word of the Oasis, I will open the road for you.' })) },
-  { t: 'The trial', d: 'Every Oasis word, one after another, with no mistakes and within the time. The time is generous by default, and a calm mode without a timer is in settings, because pressure makes children learn worse.',
+  { grp: 'The district trial', t: 'Ready for the trial?', d: 'Like beating the trainer before the next town: Shaykh Tariq opens the road only when you know the Oasis. The trial only covers words you were actually taught (the see, hear, connect, practise steps), never words you have only glanced at. It unlocks once every Oasis word is learned and 97% are strong in review. Both numbers are settings.',
+    h: () => world('07-village-trial', `<div class="panel" style="right:28px;top:24px;width:360px;padding:16px 20px"><h4>THE OASIS TRIAL</h4><div style="font-size:15px">Words learned</div><div class="meter"><i style="width:100%"></i></div><div style="font-size:15px">16 / 16</div><div style="font-size:15px;margin-top:8px">Strong in review</div><div class="meter"><i style="width:97%"></i></div><div style="font-size:15px">97% · trial ready</div></div>` + tb({ who: 'Shaykh Tariq', whoAr: 'الشَّيْخُ طَارِق', ar: 'إِذَا عَرَفْتِ كَلِمَاتِ الْوَاحَةِ كُلَّهَا، فَتَحْتُ لَكِ الطَّرِيقَ.', en: 'If you know every word of the Oasis, I will open the road for you.' })) },
+  { t: 'The trial', d: 'Every Oasis word you were taught, asked in the same way you learned it (listening, reading or writing), with no mistakes and within the time. The time is generous by default, and a calm mode without a timer is in settings, because pressure makes children learn worse.',
     h: () => world('07-village-trial', `<div class="dim"></div><div class="panel" style="left:240px;top:90px;width:800px;text-align:center">
       <div style="display:flex;justify-content:space-between;font-size:15px;margin-bottom:8px"><span>Word 7 of 16</span><span>Mistakes: 0</span><span>3:10 left</span></div><div class="timer"><i></i></div>
-      <img src="out/icons/jarra.png" style="height:140px;margin:26px auto 10px">
-      <div style="font-size:18px;color:var(--ink-muted)">Which word is this?</div>
-      <div class="choices" style="margin-top:18px"><span>جَمَلٌ</span><span class="pick">جَرَّةٌ</span><span>بِئْرٌ</span></div></div>`) },
+      <div style="margin:26px auto 8px;display:flex;justify-content:center;gap:14px;align-items:center"><span class="play"></span><span style="font-size:22px">Listen, then choose</span></div>
+      <div style="font-size:16px;color:var(--ink-muted)">Asked the way you learned it: this player learned by listening, so the trial is listening too.</div>
+      <div class="choices" style="margin-top:18px"><span style="padding:8px 18px"><img src="out/icons/bir.png" style="height:80px"></span><span class="pick" style="padding:8px 18px"><img src="out/icons/nakhla.png" style="height:80px"></span><span style="padding:8px 18px"><img src="out/icons/khubz.png" style="height:80px"></span></div></div></div>`) },
   { t: 'Passed, or not yet', d: 'Pass and the road opens with a moment from Shaykh Tariq. Miss one and nothing is lost: the words you missed go into your review, and the trial opens again once they are strong.',
     h: () => `<div class="page" style="background:#3a2f25"><div class="row">
       <div class="col" style="position:relative;min-height:600px"><div class="panel" style="position:relative;inset:auto"><h4>PASSED</h4><div style="font-size:34px;font-family:var(--font-title);color:var(--good)">16 / 16</div><div style="font-size:16px;margin:8px 0 14px">No mistakes · 3:12</div>

@@ -40,8 +40,12 @@ The feeling of the DS-era Pokémon games he grew up with (Platinum's opening abo
 
 - The same world for everyone; the Arabic inside each moment adapts to the player's level (letters, words, sentences) using the existing placement, difficulty, spaced-repetition and teaching code in `src/services/`. No up-front test and no alphabet wall; level is found quietly in the first moments.
 - Show the thing, then say the word. Anything can be looked at (walk up and press, or tap), and the first look adds it to the word book.
+- Always design for a player who cannot read Arabic yet: sound first (play button, English-letter pronunciation), only one letter lit up to learn. Never assume reading.
+- The word book separates **heard** (met in the world) from **learned** (taught through the see, hear, connect, practise steps and practised). Only learned words are tested.
+- Words that appear in the Quran carry a mark, and their page shows verses with the word lit up. Take every verse verbatim from `asset-library/data/quran/quran-uthmani.txt` and check it; never write a verse or reference from memory. Do not show a verse count unless it comes from root-tagged morphology data (plain text search misses plural forms and catches look-alikes such as نخلق). Hadith references: later, same rule.
 - Recall is a story action. Wrong answers are gentle and fixable.
-- Each district ends with a trial, like beating a trainer: unlocks at all words found and 97% strong in review; pass needs every word right, no mistakes, within a generous time, with a calm mode without a timer. Both numbers are settings.
+- Each district ends with a trial, like beating a trainer: only words that were taught, asked the same way they were learned (listening, reading or writing); unlocks at all district words learned and 97% strong in review; pass needs every word right, no mistakes, within a generous time, with a calm mode without a timer. Both numbers are settings. Never test a word the player has only glanced at.
+- A district is many maps (village, groves, market, camps, water, interiors), not one screen; the first village is only its opening.
 
 ## Hard project rules
 
