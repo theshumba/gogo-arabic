@@ -19,3 +19,6 @@ public/assets/maps/*.pre-rebuild
 # Agreements and private contractor material stay off the public repository
 contracts/
 /asset-library/
+
+# Automatic build log: built from private AI chats, never commit (repo is public)
+docs/journal/build-log.md

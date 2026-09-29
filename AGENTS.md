@@ -16,6 +16,11 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Feel targets and measurements: `docs/FEEL-GAPS.md`; research: `docs/research/`.
 - Melusi approved the stills on 29 Sep 2026 ("exactly what I wanted"). For any look or feel work: measure the reference first, show stills built from real assets at one pixel size, and only then change the game. Characters are hand-authored pixel grids in `sprites.py`, not generated or resized art.
 
+## Journal (automatic, never manual)
+- Before ending any session that changed Gogo Arabic's direction, design or code, add a dated entry at the top of `docs/JOURNAL.md`: what Melusi asked, what was decided and why, what changed, what is next. Plain language, his words where possible, no em dashes. The repo is public: nothing private.
+- `docs/journal/build-log.md` is rebuilt automatically from every Devin, Codex and Claude Code chat plus every commit (`scripts/journal/update_journal.py`, run by a Devin SessionEnd hook and `.git/hooks/post-commit`). It is gitignored; never commit it.
+- Worlds, districts and maps: `docs/WORLD-STRUCTURE.md`.
+
 ## The Oasis layout
 - Every building, prop, animal and gameplay position in the Oasis lives in `src/data/oasisComposition.js` (50x36 tiles, five districts). After editing it, run `node scripts/build-oasis-map.mjs` so the map's ground and collision match, then `npx vitest run src/game/systems/__tests__/oasisVillageMap.validity.test.js` (checks everything is reachable).
 - Buildings and street props are cut from the bought VectoRaith pack by `python3 scripts/asset-library/cut-vectoraith.py` into `public/assets/vectoraith/` (texture keys `vr-<name>`, listed in `VECTORAITH_PIECES` in `src/data/zoneAssetManifests.js`). Art is drawn at 3x.

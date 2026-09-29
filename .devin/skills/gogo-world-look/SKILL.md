@@ -45,7 +45,7 @@ The feeling of the DS-era Pokémon games he grew up with (Platinum's opening abo
 - Words that appear in the Quran carry a mark, and their page shows verses with the word lit up. Take every verse verbatim from `asset-library/data/quran/quran-uthmani.txt` and check it; never write a verse or reference from memory. Do not show a verse count unless it comes from root-tagged morphology data (plain text search misses plural forms and catches look-alikes such as نخلق). Hadith references: later, same rule.
 - Recall is a story action. Wrong answers are gentle and fixable.
 - Each district ends with a trial, like beating a trainer: only words that were taught, asked the same way they were learned (listening, reading or writing); unlocks at all district words learned and 97% strong in review; pass needs every word right, no mistakes, within a generous time, with a calm mode without a timer. Both numbers are settings. Never test a word the player has only glanced at.
-- A district is many maps (village, groves, market, camps, water, interiors), not one screen; the first village is only its opening.
+- Structure: world (8, each ending with a master scholar) > district (about 6 per world, each ending with a trial) > map (about 30 to 45 per world, outdoor and interiors). See `docs/WORLD-STRUCTURE.md`. Expansive by default: never treat one village as a finished zone.
 
 ## Hard project rules
 
@@ -55,6 +55,10 @@ The feeling of the DS-era Pokémon games he grew up with (Platinum's opening abo
 - Children play this: online saving needs a parent step, analytics anonymised, no chat.
 - Jev (TypeSafe) only at build time to check our own content (line length for young readers, one new thing per step, word order). Never on players' data.
 - Keep work on the local branch; do not push or deploy without Melusi's approval.
+
+## Journal
+
+Before ending a session that changed the game's direction, design or code, add a dated entry at the top of `docs/JOURNAL.md` (plain language, nothing private, the repo is public). The private automatic log `docs/journal/build-log.md` rebuilds itself; never commit it.
 
 ## Commands
 
