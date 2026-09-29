@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · stills for the next look</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('../mockups/assets/PixeloidSans.ttf') format('truetype'); }
+:root {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-dark: #8b5b24; --p-green: #477947; --p-red: #a64232;
+
+  --surface-panel: var(--p-parch); --surface-panel-light: var(--p-parch-light);
+  --surface-frame: var(--p-wood); --surface-frame-deep: var(--p-wood-deep);
+  --surface-app: #16121c; --surface-nav: #1d1823; --line-nav: #2d2535;
+  --ink: var(--p-ink); --ink-muted: var(--p-ink-muted);
+  --ink-on-dark: #fbeed2; --ink-on-dark-muted: #cdb38c;
+  --accent: var(--p-gold); --accent-dark: var(--p-gold-dark); --good: var(--p-green);
+  --shadow-panel: 0 0 0 3px var(--surface-frame-deep), 6px 6px 0 rgba(31, 15, 11, .45);
+  --font-title: 'Press Start 2P', monospace;
+  --font-ui: 'Pixeloid', 'Press Start 2P', monospace;
+  --font-ar: 'Noto Naskh Arabic', serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: var(--surface-app); color: var(--ink-on-dark); font-family: var(--font-ui); overflow: hidden; }
+img { image-rendering: pixelated; display: block; }
+.shell { display: grid; grid-template-columns: 300px 1fr; height: 100vh; }
+.nav { background: var(--surface-nav); border-right: 2px solid var(--line-nav); overflow-y: auto; padding: 18px 14px 40px; }
+.nav h1 { font-family: var(--font-title); font-size: 11px; line-height: 1.7; color: var(--accent); margin-bottom: 4px; }
+.nav .sub { font-size: 12px; color: var(--ink-on-dark-muted); margin-bottom: 16px; line-height: 1.5; }
+.nav .grp { font-size: 10px; color: var(--ink-on-dark-muted); text-transform: uppercase; letter-spacing: .08em; margin: 16px 0 6px; }
+.nav button { display: flex; gap: 8px; width: 100%; text-align: left; background: none; border: 0; color: var(--ink-on-dark); font: 13px var(--font-ui); padding: 7px 8px; border-radius: 4px; cursor: pointer; }
+.nav button .n { color: var(--ink-on-dark-muted); width: 20px; }
+.nav button.on { background: #2e2638; color: var(--accent); }
+.toggle { display: flex; gap: 6px; margin: 4px 0 10px; }
+.toggle button { flex: 1; justify-content: center; border: 2px solid var(--line-nav); font-size: 11px; }
+.toggle button.on { border-color: var(--accent); }
+.main { display: flex; flex-direction: column; overflow: hidden; }
+.bar { padding: 14px 24px 10px; border-bottom: 2px solid var(--line-nav); }
+.bar h2 { font-family: var(--font-title); font-size: 13px; color: var(--accent); line-height: 1.6; }
+.bar p { font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.55; margin-top: 6px; max-width: 1100px; }
+.stage { flex: 1; display: grid; place-items: center; overflow: auto; padding: 18px; }
+
+/* one game screen: 1280x768 art, scaled to fit */
+.screen { position: relative; width: 1280px; height: 768px; transform-origin: center; flex: none; }
+.screen > img.world { width: 1280px; height: 768px; }
+.scaler { width: 1280px; height: 768px; }
+
+/* the text box, DS style: bottom strip, two lines, Arabic on top */
+.tb { position: absolute; left: 64px; right: 64px; bottom: 28px; background: var(--surface-panel); box-shadow: var(--shadow-panel); border: 4px solid var(--surface-frame); padding: 14px 26px 16px; min-height: 150px; }
+.tb .who { position: absolute; top: -34px; left: 18px; background: var(--surface-frame); color: var(--ink-on-dark); font: 16px var(--font-ui); padding: 7px 14px 6px; box-shadow: 0 0 0 3px var(--surface-frame-deep); }
+.tb .who .ar { font-family: var(--font-ar); font-size: 20px; margin-left: 8px; }
+.tb .ar-line { font-family: var(--font-ar); font-size: 38px; line-height: 1.7; color: var(--ink); direction: rtl; text-align: right; font-weight: 600; }
+.tb .en-line { font-size: 20px; line-height: 1.5; color: var(--ink-muted); }
+.tb .more { position: absolute; right: 18px; bottom: 10px; width: 0; height: 0; border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 12px solid var(--accent-dark); animation: bob 1s steps(4) infinite; }
+.tb .say { position: absolute; left: 18px; bottom: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--surface-frame); display: grid; place-items: center; }
+.tb .say::before { content: ''; width: 0; height: 0; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid var(--ink-on-dark); margin-left: 3px; }
+@keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(4px) } }
+.tb .word { font-family: var(--font-ar); font-size: 64px; line-height: 1.4; text-align: center; color: var(--ink); font-weight: 700; }
+.tb .word-en { text-align: center; font-size: 22px; color: var(--ink-muted); }
+.choices { display: flex; gap: 18px; justify-content: center; margin-top: 10px; }
+.choices span { font-family: var(--font-ar); font-size: 36px; background: var(--surface-panel-light); border: 3px solid var(--surface-frame); padding: 2px 26px 6px; color: var(--ink); box-shadow: 0 4px 0 var(--surface-frame-deep); }
+.choices span.pick { border-color: var(--accent-dark); background: #fbe3a6; }
+.banner { position: absolute; left: 28px; top: 24px; background: var(--surface-frame); box-shadow: 0 0 0 3px var(--surface-frame-deep); padding: 8px 18px 10px; }
+.banner .ar { font-family: var(--font-ar); font-size: 28px; color: var(--ink-on-dark); line-height: 1.5; text-align: right; }
+.banner .en { font-size: 14px; color: var(--ink-on-dark-muted); }
+
+/* touch */
+.tap { position: absolute; width: 64px; height: 64px; border: 4px solid #fff8e8; box-shadow: 0 0 0 3px var(--surface-frame-deep); animation: pulse 1.2s steps(3) infinite; }
+.dots { position: absolute; width: 10px; height: 10px; background: #fff8e8; box-shadow: 0 0 0 2px var(--surface-frame-deep); }
+@keyframes pulse { 50% { transform: scale(.85) } }
+.act { position: absolute; right: 36px; bottom: 36px; width: 120px; height: 120px; border-radius: 50%; background: rgba(74, 41, 32, .82); box-shadow: 0 0 0 4px var(--surface-frame-deep); display: grid; place-items: center; font: 18px var(--font-ui); color: var(--ink-on-dark); }
+.menu-btn { position: absolute; right: 36px; top: 30px; width: 76px; height: 76px; background: rgba(74, 41, 32, .82); box-shadow: 0 0 0 4px var(--surface-frame-deep); display: grid; place-items: center; }
+.menu-btn i { display: block; width: 36px; height: 5px; background: var(--ink-on-dark); box-shadow: 0 12px 0 var(--ink-on-dark), 0 -12px 0 var(--ink-on-dark); }
+.finger { position: absolute; font-size: 15px; background: var(--surface-panel); color: var(--ink); padding: 8px 12px; box-shadow: var(--shadow-panel); line-height: 1.4; max-width: 300px; }
+
+/* layout helpers for info screens */
+.page { width: 1280px; min-height: 768px; background: #221b29; padding: 34px 40px; box-shadow: 0 0 0 2px var(--line-nav); }
+.page h3 { font-family: var(--font-title); font-size: 12px; color: var(--accent); margin: 0 0 14px; line-height: 1.6; }
+.row { display: flex; gap: 22px; }
+.col { flex: 1; }
+.thumb { width: 100%; box-shadow: 0 0 0 2px var(--line-nav); }
+.cap { font-size: 14px; line-height: 1.5; color: var(--ink-on-dark-muted); margin-top: 8px; }
+.cap b { color: var(--ink-on-dark); font-weight: normal; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+td, th { border-bottom: 1px solid var(--line-nav); padding: 9px 10px; text-align: left; vertical-align: top; line-height: 1.45; }
+th { color: var(--accent); font-weight: normal; font-size: 13px; }
+.tag { display: inline-block; font-size: 12px; background: #2e2638; color: var(--ink-on-dark); padding: 3px 7px; margin: 0 4px 4px 0; }
+.demo-box { position: relative; background: #3a2f25; padding: 60px 40px 30px; margin-bottom: 18px; }
+.demo-box .tb { position: relative; left: 0; right: 0; bottom: 0; }
+.label { font-size: 13px; color: var(--ink-on-dark-muted); margin-bottom: 8px; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="nav">
+    <h1>GOGO ARABIC<br>STILLS · NEXT LOOK</h1>
+    <div class="sub">One pixel size for everything, small places, a clear first step, and nothing on screen until it is needed.</div>
+    <div class="grp">Characters in scenes</div>
+    <div class="toggle"><button id="st-k" class="on">Bought pack</button><button id="st-g">Our own cast</button></div>
+    <div id="list"></div>
+  </nav>
+  <main class="main">
+    <div class="bar"><h2 id="title"></h2><p id="desc"></p></div>
+    <div class="stage"><div class="scaler" id="scaler"><div id="view"></div></div></div>
+  </main>
+</div>
+<script>
+let style = 'k';
+const img = (n) => `out/${n}-${style}.png`;
+const world = (n, inner = '') => `<div class="screen"><img class="world" src="${img(n)}">${inner}</div>`;
+const tb = ({ who, whoAr, ar, en, more = true, say = false, extra = '' }) => `
+  <div class="tb">${who ? `<div class="who">${who}<span class="ar">${whoAr || ''}</span></div>` : ''}
+  ${ar ? `<div class="ar-line">${ar}</div>` : ''}${en ? `<div class="en-line">${en}</div>` : ''}${extra}
+  ${say ? '<div class="say"></div>' : ''}${more ? '<div class="more"></div>' : ''}</div>`;
+
+const SCREENS = [
+  { grp: 'The opening', t: 'Your room', d: 'The game starts in a small bedroom with nothing on screen but the world. You can walk and press on things; each one answers in a line of its own, with the Arabic word for it. No map, no bag, no quest list yet.',
+    h: () => world('01-bedroom', tb({ ar: 'كُتُبِي', en: 'My books. The blue one is about the stars.' })) },
+  { t: 'Downstairs with mum', d: 'The first person you meet gives you one clear reason to go outside. Her name sits in a small tab; the Arabic line comes first with full vowel marks, the English below it. The arrow means press to continue.',
+    h: () => world('02-downstairs', tb({ who: 'Umm Amal', whoAr: 'أُمُّ أَمَل', ar: 'صَبَاحُ الْخَيْرِ يَا أَمَلُ! الشَّيْخُ طَارِقٌ يَنْتَظِرُكِ.', en: 'Good morning, Amal! Shaykh Tariq is waiting for you.' })) },
+  { t: 'Stepping outside', d: 'A small village you can take in at a glance: two homes, a stall, the well and the pond, fenced by palms, rocks and water. The only thing on screen is the place name, which fades after two seconds. The way out north is visible, with someone standing in it.',
+    h: () => world('03-village', `<div class="banner"><div class="ar">الْوَاحَةُ</div><div class="en">The Oasis</div></div>`) },
+  { t: 'Someone notices you', d: 'People react before you speak to them. Hassan turns and a "!" appears: that is his face, since characters have none. Walking up and pressing opens the box.',
+    h: () => world('03-village', tb({ who: 'Hassan', whoAr: 'حَسَن', ar: 'السَّلَامُ عَلَيْكُمْ!', en: 'Peace be upon you! You must be Amal.', say: true })) },
+  { t: 'The way out is blocked, for a reason', d: 'Shaykh Tariq stands on the road north. He is not a wall: he tells you what you need first, so the next step is always clear and the village stays safe to explore.',
+    h: () => world('03-village', tb({ who: 'Shaykh Tariq', whoAr: 'الشَّيْخُ طَارِق', ar: 'الطَّرِيقُ طَوِيلٌ. خُذِي خُبْزًا مِنْ فَاطِمَةَ أَوَّلًا.', en: 'The road is long. Take bread from Fatima first.' })) },
+  { grp: 'Learning inside the story', t: 'Fatima shows you the bread', d: 'The word arrives with the thing. Fatima holds the bread up before she names it, and you can press the play button to hear it said. One new word, in its place, at the moment it matters.',
+    h: () => world('05-shop', tb({ who: 'Fatima', whoAr: 'فَاطِمَة', extra: '<div class="word">خُبْزٌ</div><div class="word-en">bread</div>', say: true })) },
+  { t: 'Asking for it', d: 'Remembering the word is the story action: you ask for what you need. A wrong pick is not a red cross; Fatima simply hands you water and smiles, and you can ask again.',
+    h: () => world('05-shop', tb({ who: 'Fatima', whoAr: 'فَاطِمَة', ar: 'مَاذَا تُرِيدِينَ؟', en: 'What would you like?', more: false, extra: '<div class="choices"><span class="pick">خُبْزٌ</span><span>مَاءٌ</span></div>' })) },
+  { t: 'The first road', d: 'A narrow path north, fenced by rock and trees, with a low ledge you can hop down but not climb, rustling dry grass, a friend waiting, and something glinting off the path for the curious.',
+    h: () => world('04-route') },
+  { grp: 'Screens and pieces', t: 'The text box', d: 'Two lines at the bottom, Arabic on top with every vowel mark, English beneath. Settings offer three speeds, tap to finish a line, and a no-vowel-marks mode for advanced players, like the kana and kanji choice in Japanese Pokémon.',
+    h: () => `<div class="page"><h3>THE TEXT BOX</h3>
+      <div class="label">Talking, with a name tab</div>
+      <div class="demo-box">${tb({ who: 'Umm Amal', whoAr: 'أُمُّ أَمَل', ar: 'صَبَاحُ الْخَيْرِ يَا أَمَلُ!', en: 'Good morning, Amal!' })}</div>
+      <div class="row"><div class="col"><div class="label">Looking at something (no name tab)</div>
+      <div class="demo-box">${tb({ ar: 'كُتُبِي', en: 'My books.' })}</div></div>
+      <div class="col"><div class="label">Advanced mode: no vowel marks</div>
+      <div class="demo-box">${tb({ who: 'Umm Amal', whoAr: 'أم أمل', ar: 'صباح الخير يا أمل!', en: 'Good morning, Amal!' })}</div></div></div>
+      <table><tr><th>Setting</th><th>Choice</th><th>Why</th></tr>
+      <tr><td>Text speed</td><td>Slow · Normal · Fast, tap finishes the line</td><td>Young readers vary by about 100 words a minute at the same age.</td></tr>
+      <tr><td>Arabic reveal</td><td>Word by word, never letter by letter</td><td>Revealing single letters breaks how Arabic letters join.</td></tr>
+      <tr><td>Vowel marks</td><td>On (default) · Off</td><td>Learners need them; advanced players read faster without.</td></tr>
+      <tr><td>Text size</td><td>Normal · Large</td><td>Adjustable size measurably helps children read.</td></tr></table></div>` },
+  { t: 'Faces, without faces', d: 'Characters have no faces, so balloons carry the feeling, the way Pokémon already does: noticed you, confused, thinking, pleased, wants to talk. Posture and small hops do the rest.',
+    h: () => `<div class="page"><h3>SPEECH BALLOONS</h3><img src="out/07-emotes.png" style="width:100%"><div class="row" style="margin-top:14px">
+      ${['! · noticed you', '? · confused', '... · thinking', 'heart · pleased', 'box · wants to talk'].map(t => `<div class="col cap"><b>${t}</b></div>`).join('')}</div></div>` },
+  { t: 'Playing by touch', d: 'On a tablet or phone you tap where you want to go and the character walks there square by square; tap a person to walk up and talk. One large button to talk or look, one small menu button. No permanent joystick.',
+    h: () => world('03-village', `<div class="dots" style="left:283px;top:540px"></div><div class="dots" style="left:347px;top:540px"></div><div class="dots" style="left:411px;top:540px"></div><div class="dots" style="left:475px;top:540px"></div><div class="dots" style="left:539px;top:540px"></div><div class="dots" style="left:603px;top:540px"></div>
+      <div class="tap" style="left:640px;top:512px"></div>
+      <div class="finger" style="left:470px;top:600px">Tap a square: walk there, one square at a time.</div>
+      <div class="act">TALK</div><div class="menu-btn"><i></i></div>`) },
+  { t: 'The characters, both ways', d: 'Top row: the bought character pack with head coverings and clothes drawn on and its eyes removed. Bottom row: our own cast redrawn to the same pixel size. Both are first drafts; pick the direction and they get finished.',
+    h: () => `<div class="page"><h3>CHARACTER LINE-UP · FRONT, SIDE, BACK</h3><img src="out/09-lineup.png" style="width:100%">
+      <div class="row" style="margin-top:6px">${['Amal · hijab, abaya', 'Umm Amal · khimar', 'Yusuf · kufi, thobe', 'Hassan · ghutra', 'Shaykh Tariq · turban, bisht', 'Fatima · hijab'].map(t => `<div class="col cap">${t}</div>`).join('')}</div>
+      <div class="row" style="margin-top:18px"><div class="col cap"><b>Top: bought pack</b><br>Matches the ground tiles exactly. Rounder, chibi shape.</div><div class="col cap"><b>Bottom: our own cast</b><br>Slightly taller, closer to DS Pokémon proportions. Fully ours.</div></div></div>` },
+  { grp: 'Before and after', t: 'The old look vs the new look', d: 'Left: arriving in the Oasis today, with panels, prompts and name tags everywhere and no obvious first step. Right: the new first village, with only the world on screen.',
+    h: () => `<div class="page"><div class="row"><div class="col"><h3>OLD LOOK</h3><img class="thumb" src="out/00-old-arrival.png"></div>
+      <div class="col"><h3>NEW LOOK</h3><img class="thumb" src="${img('03-village')}"></div></div>
+      <table style="margin-top:18px"><tr><th></th><th>Old</th><th>New</th></tr>
+      <tr><td>Pixel size</td><td>Ground 4x, buildings 3x, characters shrunk from 128px</td><td>Everything at one size</td></tr>
+      <tr><td>First place</td><td>50×36 squares, bigger than a Pokémon city</td><td>A town you can see at a glance</td></tr>
+      <tr><td>On screen</td><td>Clock, level, bag, menu, tutorial banner, quest panel, name tags, map card</td><td>The world, a place name that fades</td></tr>
+      <tr><td>First step</td><td>"Press L" instruction</td><td>Mum tells you where to go; someone blocks the road for a reason</td></tr></table></div>` },
+  { t: 'The first minutes, in order', d: 'Each step is a small space with one new thing. Pieces of screen appear only when they become useful.',
+    h: () => `<div class="page"><h3>THE OPENING, STEP BY STEP</h3><div class="row">
+      ${[['01-bedroom', 'Your room', 'Walk, look at things'], ['02-downstairs', 'Mum', 'Talking, the text box'], ['03-village', 'The village', 'Doors, people who notice you'], ['05-shop', "Fatima's shop", 'First word, asking for it'], ['04-route', 'The road', 'Running, the ledge, finding things']].map(([n, t, s]) => `<div class="col"><img class="thumb" src="${img(n)}"><div class="cap"><b>${t}</b><br>${s}</div></div>`).join('')}</div>
+      <table style="margin-top:22px"><tr><th>When</th><th>What appears on screen</th></tr>
+      <tr><td>Your room</td><td><span class="tag">nothing but the world</span></td></tr>
+      <tr><td>Downstairs</td><td><span class="tag">text box</span></td></tr>
+      <tr><td>Village</td><td><span class="tag">text box</span><span class="tag">place name (fades)</span></td></tr>
+      <tr><td>First word</td><td><span class="tag">word card</span><span class="tag">play sound</span><span class="tag">two-choice answer</span></td></tr>
+      <tr><td>The road</td><td><span class="tag">running (taught here)</span></td></tr>
+      <tr><td>After the first trip</td><td><span class="tag">bag</span><span class="tag">word journal</span><span class="tag">map</span><span class="tag">menu</span></td></tr></table></div>` },
+];
+
+const list = document.getElementById('list');
+let current = 0;
+function nav() {
+  list.innerHTML = SCREENS.map((s, i) => `${s.grp ? `<div class="grp">${s.grp}</div>` : ''}<button data-i="${i}" class="${i === current ? 'on' : ''}"><span class="n">${i + 1}</span>${s.t}</button>`).join('');
+  list.querySelectorAll('button').forEach(b => b.onclick = () => show(+b.dataset.i));
+}
+function fit() {
+  const st = document.querySelector('.stage'); const v = document.getElementById('view').firstElementChild;
+  if (!v) return; const w = v.offsetWidth, h = v.offsetHeight;
+  const k = Math.min((st.clientWidth - 36) / w, (st.clientHeight - 36) / h, 1);
+  const sc = document.getElementById('scaler'); sc.style.transform = `scale(${k})`; sc.style.width = w + 'px'; sc.style.height = h + 'px';
+}
+function show(i) {
+  current = i; const s = SCREENS[i];
+  document.getElementById('title').textContent = `${i + 1} · ${s.t.toUpperCase()}`;
+  document.getElementById('desc').textContent = s.d;
+  document.getElementById('view').innerHTML = s.h();
+  nav(); requestAnimationFrame(fit);
+  document.querySelectorAll('#view img').forEach(im => im.onload = fit);
+}
+for (const k of ['k', 'g']) document.getElementById('st-' + k).onclick = () => {
+  style = k; document.getElementById('st-k').classList.toggle('on', k === 'k'); document.getElementById('st-g').classList.toggle('on', k === 'g'); show(current);
+};
+addEventListener('resize', fit);
+addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowRight') show(Math.min(current + 1, SCREENS.length - 1)); if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') show(Math.max(current - 1, 0)); });
+window.__show = show; window.__setStyle = (k) => document.getElementById('st-' + k).click();
+show(+(location.hash.slice(1) || 0));
+</script>
+</body>
+</html>

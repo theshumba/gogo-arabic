@@ -11,6 +11,10 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Oasis journey: `GOGO_BASE_URL=http://localhost:3131 node scripts/verify-oasis-journey.mjs`, then the same for `scripts/verify-oasis-return.mjs` (run in that order; the second reuses the first one's saved profile).
 - Browser tests use disposable Chrome profiles. Never touch the owner's real saves.
 
+## Stills (next look, 29 Sep 2026)
+- `docs/stills/index.html` is the viewer; `python3 docs/stills/scenes.py` rebuilds the world images in `docs/stills/out/` (composed at native 16px, scaled 4x as a whole). Characters are drawn in `docs/stills/sprites.py` in two styles (bought Kenmi base, and our own 16x24 cast). Rendered PNGs of every screen are in `docs/stills/png/`.
+- Feel targets and measurements: `docs/FEEL-GAPS.md`; research: `docs/research/`.
+
 ## The Oasis layout
 - Every building, prop, animal and gameplay position in the Oasis lives in `src/data/oasisComposition.js` (50x36 tiles, five districts). After editing it, run `node scripts/build-oasis-map.mjs` so the map's ground and collision match, then `npx vitest run src/game/systems/__tests__/oasisVillageMap.validity.test.js` (checks everything is reachable).
 - Buildings and street props are cut from the bought VectoRaith pack by `python3 scripts/asset-library/cut-vectoraith.py` into `public/assets/vectoraith/` (texture keys `vr-<name>`, listed in `VECTORAITH_PIECES` in `src/data/zoneAssetManifests.js`). Art is drawn at 3x.
