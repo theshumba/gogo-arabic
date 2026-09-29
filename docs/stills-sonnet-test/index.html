@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · the whole Oasis world, stills (Sonnet test)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('assets/PixeloidSans.ttf') format('truetype'); }
+:root {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-dark: #8b5b24; --p-green: #477947; --p-red: #a64232;
+
+  --surface-panel: var(--p-parch); --surface-panel-light: var(--p-parch-light);
+  --surface-frame: var(--p-wood); --surface-frame-deep: var(--p-wood-deep);
+  --surface-app: #16121c; --surface-nav: #1d1823; --line-nav: #2d2535; --surface-chip: #2e2638;
+  --ink: var(--p-ink); --ink-muted: var(--p-ink-muted);
+  --ink-on-dark: #fbeed2; --ink-on-dark-muted: #cdb38c;
+  --accent: var(--p-gold); --accent-dark: var(--p-gold-dark); --good: var(--p-green);
+  --shadow-panel: 0 0 0 3px var(--surface-frame-deep), 6px 6px 0 rgba(31, 15, 11, .45);
+  --font-title: 'Press Start 2P', monospace;
+  --font-ui: 'Pixeloid', 'Press Start 2P', monospace;
+  --font-ar: 'Noto Naskh Arabic', 'Amiri', serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: var(--surface-app); color: var(--ink-on-dark); font-family: var(--font-ui); overflow: hidden; }
+img { image-rendering: pixelated; display: block; }
+.shell { display: grid; grid-template-columns: 300px 1fr; height: 100vh; }
+.nav { background: var(--surface-nav); border-right: 2px solid var(--line-nav); overflow-y: auto; padding: 18px 14px 40px; }
+.nav h1 { font-family: var(--font-title); font-size: 11px; line-height: 1.7; color: var(--accent); margin-bottom: 4px; }
+.nav .sub { font-size: 12px; color: var(--ink-on-dark-muted); margin-bottom: 16px; line-height: 1.5; }
+.nav .grp { font-size: 10px; color: var(--ink-on-dark-muted); text-transform: uppercase; letter-spacing: .08em; margin: 16px 0 6px; }
+.nav button { display: flex; gap: 8px; width: 100%; text-align: left; background: none; border: 0; color: var(--ink-on-dark); font: 13px var(--font-ui); padding: 7px 8px; border-radius: 4px; cursor: pointer; }
+.nav button .n { color: var(--ink-on-dark-muted); width: 20px; flex: none; }
+.nav button.on { background: var(--surface-chip); color: var(--accent); }
+.main { display: flex; flex-direction: column; overflow: hidden; }
+.bar { padding: 14px 24px 10px; border-bottom: 2px solid var(--line-nav); }
+.bar h2 { font-family: var(--font-title); font-size: 13px; color: var(--accent); line-height: 1.6; }
+.bar p { font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.55; margin-top: 6px; max-width: 1180px; }
+.stage { flex: 1; display: grid; place-items: center; overflow: auto; padding: 18px; }
+#fitbox { position: relative; }
+#view { width: max-content; }
+.scaler { transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+
+/* one still: 1280x768 art (the overview is 1600x1152), with the place name and a strip of people beneath */
+.frame { width: max-content; }
+.screen { position: relative; }
+.screen > img.world { display: block; }
+.banner { position: absolute; left: 28px; top: 24px; background: var(--surface-frame); box-shadow: 0 0 0 3px var(--surface-frame-deep); padding: 8px 18px 10px; }
+.banner .ar { font-family: var(--font-ar); font-size: 28px; color: var(--ink-on-dark); line-height: 1.5; text-align: right; }
+.banner .en { font-size: 14px; color: var(--ink-on-dark-muted); }
+.people { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.chip { background: var(--surface-chip); padding: 8px 14px 9px; min-width: 190px; }
+.chip .who { font-size: 14px; color: var(--ink-on-dark); }
+.chip .ar { font-family: var(--font-ar); font-size: 22px; line-height: 1.5; color: var(--ink-on-dark); direction: rtl; text-align: right; }
+.chip .role { font-size: 12px; color: var(--ink-on-dark-muted); }
+.chip.trial { box-shadow: inset 0 0 0 3px var(--accent); }
+.chip.trial .role { color: var(--accent); }
+
+/* overview badges and the order they open in */
+.badge { position: absolute; width: 44px; height: 44px; margin: -22px 0 0 -22px; border-radius: 50%; background: var(--accent); color: var(--ink); font: 22px var(--font-ui); display: grid; place-items: center; box-shadow: 0 0 0 4px var(--surface-frame-deep), 0 4px 0 4px var(--surface-frame-deep); }
+.legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 14px; width: 1600px; }
+.legend .chip { min-width: 0; display: grid; grid-template-columns: 34px 1fr; gap: 4px 10px; align-items: center; }
+.legend .chip .num { grid-row: span 3; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--ink); display: grid; place-items: center; font: 18px var(--font-ui); }
+.order { margin-top: 12px; font-size: 16px; color: var(--ink-on-dark-muted); line-height: 1.6; width: 1600px; }
+.order b { color: var(--ink-on-dark); font-weight: normal; }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="nav">
+    <h1>GOGO ARABIC<br>THE OASIS WORLD · STILLS</h1>
+    <div class="sub">All six districts and three interiors, from art already on disk, composed at 16 px and enlarged as a whole so every piece shares one pixel size.</div>
+    <div id="list"></div>
+  </nav>
+  <main class="main">
+    <div class="bar"><h2 id="title"></h2><p id="desc"></p></div>
+    <div class="stage"><div id="fitbox"><div class="scaler" id="scaler"><div id="view"></div></div></div></div>
+  </main>
+</div>
+<script>
+const banner = (ar, en) => `<div class="banner"><div class="ar">${ar}</div><div class="en">${en}</div></div>`;
+const chip = (who, ar, role, trial) => `<div class="chip ${trial ? 'trial' : ''}"><div class="who">${who}</div>${ar ? `<div class="ar">${ar}</div>` : ''}<div class="role">${role}</div></div>`;
+const still = (file, w, h, inner, people) => `<div class="frame" style="width:${w}px"><div class="screen" style="width:${w}px;height:${h}px"><img class="world" src="out/${file}.png" width="${w}" height="${h}">${inner}</div><div class="people">${people}</div></div>`;
+
+const DISTRICTS = [
+  { n: 1, en: 'Palm Village', ar: 'قَرْيَةُ النَّخِيلِ', tx: 'You start here', pos: [66, 402] },
+  { n: 2, en: 'The Palm Groves', ar: 'بَسَاتِينُ النَّخِيلِ', tx: 'Opens with the Spring', pos: [62, 176] },
+  { n: 3, en: 'The Spring', ar: 'الْعَيْنُ', tx: 'Opens with the Groves', pos: [204, 62] },
+  { n: 4, en: 'The Souk', ar: 'السُّوقُ', tx: 'Opens with the Scholars', pos: [318, 384] },
+  { n: 5, en: "The Scholars' Quarter", ar: 'حَيُّ الْعُلَمَاءِ', tx: 'Opens with the Souk', pos: [440, 196] },
+  { n: 6, en: 'The Caravan Road', ar: 'طَرِيقُ الْقَافِلَةِ', tx: 'Opens last', pos: [664, 92] },
+];
+
+const LABEL = ['\u00b7', '1', '2', '3', '4', '5', '6', 'A', 'B', 'C'];
+const SCREENS = [
+  { grp: 'The whole world', t: 'The Oasis, all six districts',
+    d: 'The whole Oasis on one page, at the size of the Oasis in the code (50 by 36 squares), drawn from the same art and enlarged 2x as a whole so it all fits. You start in Palm Village (1) at the bottom left. North of it are the Palm Groves (2) and the Spring (3), which open together, and the stream from the Spring runs south through the Groves. East of the village the Souk (4) and the Scholars\' Quarter (5) open together around their paved squares. Last comes the Caravan Road (6), a long sandy road down the east side that ends at a gate of two standing stones, where the ground turns grey and the next world begins. The small figure with a "!" in each district is the person who holds its trial.',
+    h: () => still('overview-oasis', 1600, 1152,
+      DISTRICTS.map(d => `<div class="badge" style="left:${d.pos[0] * 2}px;top:${d.pos[1] * 2}px">${d.n}</div>`).join(''),
+      '') + `<div class="legend">${DISTRICTS.map(d => `<div class="chip"><span class="num">${d.n}</span><div class="who">${d.en}</div><div class="ar">${d.ar}</div><div class="role">${d.tx}</div></div>`).join('')}</div>
+      <div class="order"><b>Order:</b> 1 Palm Village, then 2 the Groves and 3 the Spring together, then 4 the Souk and 5 the Scholars' Quarter together, then 6 the Caravan Road to the next world. Earlier districts stay open for returning.</div>` },
+
+  { grp: 'The six districts', t: 'Palm Village',
+    d: 'The start, and the same first screen you approved: two homes, a stall, the well and the pond, fenced in by palms, rocks and water. Shaykh Tariq stands in the road north with a "..." balloon: he holds this district\'s trial and will not open the road until you know the village\'s words. Fatima is beside her stall, Hassan the trader has noticed Amal and shows a "!", and Amal, the player, has just walked in from the left. Home, family, food and greetings live here.',
+    h: () => still('district-1-village', 1280, 768, banner('قَرْيَةُ النَّخِيلِ', 'Palm Village · district 1 of 6'),
+      chip('Shaykh Tariq', 'الشَّيْخُ طَارِقٌ', 'Holds the trial · at the north road', true) + chip('Fatima', 'فَاطِمَةُ', 'Merchant · at her stall') + chip('Hassan', 'حَسَنٌ', 'Trader · has noticed Amal') + chip('Amal', 'أَمَلٌ', 'The player')) },
+  { t: 'The Palm Groves',
+    d: 'Rows of date palms on either side of a plank crossing over the main irrigation channel, with narrow feeder channels carrying the water down between the rows. The farmer\'s hut is on the left; the storehouse with its big doors is on the right, with crates of dates stacked outside and a cart nearby. Omar the farmer stands on the path just past the crossing and holds this district\'s trial. Bilal is helping with the harvest and has spotted something in the crates ("!"). Trees, harvest, flowing water and numbers while counting dates live here.',
+    h: () => still('district-2-groves', 1280, 768, banner('بَسَاتِينُ النَّخِيلِ', 'The Palm Groves · district 2 of 6'),
+      chip('Omar', 'الْمُزَارِعُ عُمَرُ', 'Farmer · holds the trial', true) + chip('Bilal', '', 'Child · helping with the harvest') + chip('Zahra', '', 'Passing through') + chip('Amal', 'أَمَلٌ', 'The player')) },
+  { t: 'The Spring',
+    d: 'A wide pool fed by two waterfalls that fall between three rock pillars. In the middle pillar is a dark cave mouth, and a line of flat stepping stones leads across the water to it. Reeds and lily pads grow at the edges, two sheep rest on the east bank, and Khadija the healer, who holds this district\'s trial, has her herbs and jars laid out on a rug on the west bank. Noor is asking Amal something ("?") and Layla waits beside her. Water, animals, colours and places (up, down, behind) live here.',
+    h: () => still('district-3-spring', 1280, 768, banner('الْعَيْنُ', 'The Spring · district 3 of 6'),
+      chip('Khadija', 'الطَّبِيبَةُ خَدِيجَةُ', 'Healer · holds the trial', true) + chip('Noor', '', 'Asking Amal something') + chip('Layla', '', 'Child') + chip('Amal', 'أَمَلٌ', 'The player') + chip('The cave', 'كَهْفُ الشَّلَّالِ', 'Through the middle pillar · see the inside')) },
+  { t: 'The Souk',
+    d: 'The main market square: paved, with a fountain in the middle, the bakery on the left (a bread sign hangs by its door and a table of loaves stands outside), a fruit merchant\'s shop, the inn on the right and stalls of jars and fruit. At the lower right a camel rests on the way east to the caravanserai yard. Hassan the trader stands beside the fruit stall and holds this district\'s trial; around him people shop and talk. Buying and selling, prices, crafts and polite phrases live here.',
+    h: () => still('district-4-souk', 1280, 768, banner('السُّوقُ', 'The Souk · district 4 of 6'),
+      chip('Hassan', 'التَّاجِرُ حَسَنٌ', 'Trader · holds the trial', true) + chip('Maryam', '', 'Baker · at the bakery door') + chip('Nadia', '', 'Shopper') + chip('Suhayb', '', 'Camel keeper') + chip('Amal', 'أَمَلٌ', 'The player')) },
+  { t: "The Scholars' Quarter",
+    d: 'A quiet paved courtyard in front of the mosque and its minaret, with a row of washing basins by the wall, the kuttab (the letters school) on the left and Ibrahim\'s library on the right. On a small lawn behind a hedge, students sit at their lessons and Ustadh Idris stands at the kuttab door. Ibrahim the librarian stands outside the library holding up an open book, because he holds this district\'s trial. Letters and reading, and everyday words that also appear in the Quran (palm, water, house, well), live here.',
+    h: () => still('district-5-scholars', 1280, 768, banner('حَيُّ الْعُلَمَاءِ', "The Scholars' Quarter · district 5 of 6"),
+      chip('Ibrahim', 'أَمِينُ الْمَكْتَبَةِ إِبْرَاهِيمُ', 'Librarian · holds the trial', true) + chip('Ustadh Idris', '', 'Teacher · at the kuttab door') + chip('Khalid, Bilal, Layla', '', 'Students on the lawn') + chip('Amal', 'أَمَلٌ', 'The player')) },
+  { t: 'The Caravan Road',
+    d: 'The last district: a wide sandy road running north to a gate of two standing stones, beyond which the ground turns grey and stony, the edge of the next world. Along the way are the camel pens with their camels resting, a cart and its camel waiting on the road, a camp tent with a small fire, and the ruined gate and walls of an old fort. Captain Rashid stands in the road under the gate and holds this district\'s trial; after it, the road leads on to the Oasis master scholar. Travel, animals, directions and weather live here.',
+    h: () => still('district-6-caravan', 1280, 768, banner('طَرِيقُ الْقَافِلَةِ', 'The Caravan Road · district 6 of 6'),
+      chip('Captain Rashid', 'قَائِدُ الْقَافِلَةِ رَاشِدٌ', 'Caravan captain · holds the trial', true) + chip('Suhayb', '', 'Camel keeper · at the pen') + chip('Amal', 'أَمَلٌ', 'The player')) },
+
+  { grp: 'Inside', t: 'The bakery · the Souk',
+    d: 'Inside the bakery in the Souk: a clay oven with a glowing mouth in the back wall, a counter with fresh loaves set out either side of the baker, a shelf of jars and bread, flour sacks and barrels in the corners. Maryam the baker stands beside the oven, Nadia is waiting to buy bread, and Amal has just come in through the door at the bottom. The loaf is the thing you look at first; then you hear its word.',
+    h: () => still('interior-bakery', 1280, 768, banner('الْمَخْبَزُ', 'The bakery · the Souk'),
+      chip('Maryam', '', 'Baker') + chip('Nadia', '', 'Buying bread') + chip('Amal', 'أَمَلٌ', 'The player')) },
+  { t: 'The kuttab · the Scholars\' Quarter',
+    d: 'Inside the kuttab, the letters school: a green slate on the wall carries three syllables (ba, la and a third letter), each letter with its short vowel mark, written by hand. Ustadh Idris stands beside it. Khalid, Layla and Bilal sit at low desks on woven mats facing the slate; there is a reading stand with an open book, a bookshelf, a lamp and a potted palm. Amal has come in and stands in the aisle. The slate is the only place letters appear, so there is one clear thing to look at.',
+    h: () => still('interior-kuttab', 1280, 768, banner('الْكُتَّابُ', "The kuttab · the Scholars' Quarter"),
+      chip('Ustadh Idris', '', 'Teacher') + chip('Khalid, Layla, Bilal', '', 'Students') + chip('Amal', 'أَمَلٌ', 'The player')) },
+  { t: 'The cave behind the waterfall · the Spring',
+    d: 'Inside the cave at the Spring, looking back at the water from behind: a curtain of falling water fills the opening and a row of small stones sits at its foot, with flecks of light on the floor. There is a still pool, herbs and jars, a lantern, a mat and a chest to find (chests are earned, never sold), and a dark passage on the right leading to the second room. Noor has found something and asks about it ("?"); Amal has stepped in from the ledge.',
+    h: () => still('interior-cave', 1280, 768, banner('كَهْفُ الشَّلَّالِ', 'The cave behind the waterfall · the Spring'),
+      chip('Noor', '', 'Has found something') + chip('Amal', 'أَمَلٌ', 'The player')) },
+];
+
+const list = document.getElementById('list');
+let current = 0;
+function nav() {
+  list.innerHTML = SCREENS.map((s, i) => `${s.grp ? `<div class="grp">${s.grp}</div>` : ''}<button data-i="${i}" class="${i === current ? 'on' : ''}"><span class="n">${LABEL[i]}</span>${s.t}</button>`).join('');
+  list.querySelectorAll('button').forEach(b => b.onclick = () => show(+b.dataset.i));
+}
+function fit() {
+  const st = document.querySelector('.stage'); const v = document.getElementById('view');
+  if (!v) return; const w = v.offsetWidth, h = v.offsetHeight;
+  const k = Math.min((st.clientWidth - 36) / w, (st.clientHeight - 36) / h, 1);
+  const sc = document.getElementById('scaler'); sc.style.transform = `scale(${k})`; sc.style.width = w + 'px'; sc.style.height = h + 'px';
+  const fb = document.getElementById('fitbox'); fb.style.width = w * k + 'px'; fb.style.height = h * k + 'px';
+}
+function show(i) {
+  current = i; const s = SCREENS[i];
+  document.getElementById('title').textContent = `${LABEL[i] === '\u00b7' ? 'THE WORLD' : LABEL[i]} · ${s.t.toUpperCase()}`;
+  document.getElementById('desc').textContent = s.d;
+  document.getElementById('view').innerHTML = s.h();
+  nav(); requestAnimationFrame(fit);
+  document.querySelectorAll('#view img').forEach(im => im.onload = fit);
+}
+addEventListener('resize', fit);
+addEventListener('load', fit);
+if (document.fonts) document.fonts.ready.then(fit);
+addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowRight') show(Math.min(current + 1, SCREENS.length - 1)); if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') show(Math.max(current - 1, 0)); });
+window.__show = show;
+show(+(location.hash.slice(1) || 0));
+</script>
+</body>
+</html>

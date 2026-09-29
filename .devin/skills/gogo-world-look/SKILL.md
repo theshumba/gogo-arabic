@@ -47,6 +47,19 @@ The feeling of the DS-era Pokémon games he grew up with (Platinum's opening abo
 - Each district ends with a trial, like beating a trainer: only words that were taught, asked the same way they were learned (listening, reading or writing); unlocks at all district words learned and 97% strong in review; pass needs every word right, no mistakes, within a generous time, with a calm mode without a timer. Both numbers are settings. Never test a word the player has only glanced at.
 - Structure: world (8, each ending with a master scholar) > district (about 6 per world, each ending with a trial) > map (about 30 to 45 per world, outdoor and interiors). See `docs/WORLD-STRUCTURE.md`. Expansive by default: never treat one village as a finished zone.
 
+## What a good map looks like (Oasis world test, 29 Sep 2026)
+
+Melusi compared Opus 5.5 and Sonnet 5.5 on the same brief (`docs/stills-opus-test/`, `docs/stills-sonnet-test/`) and preferred Sonnet's districts and interiors every time, Opus only for the world overview map. Sonnet's maps won because:
+- Each map is built around one strong idea you read at a glance: a fountain plaza in the souk, a grid of irrigation channels in the groves, a fenced camel pen, a gateway (two tall stones framing the road) where the caravan road leaves.
+- Many small story details: a sleeping camel with a "z", a bread table outside the bakery, a banner, a cart, bones in the sand, sacks and crates grouped where work happens.
+- Ground that varies: paved plazas, soft lighter sand drifts, dashed road centre lines, fences and rock lines that frame the edges.
+- Busy but readable: people grouped around the focal point, each with a reason to be there.
+Water should move (animated channels, ripples) in the game.
+
+## Screen size and district size
+
+A bigger screen sees more world, not a bigger picture: pick a whole-number zoom so a square is about the same real size everywhere (phone about 22x11 squares visible, laptop about 30x19, big monitor about 40x22), never less than 20x12 and never more than about 40x24. The game fills the whole window. Every district's main area must be much bigger than any screen (about 60x40 to 100x60 squares plus connected maps and interiors), with the camera locked on the player. Stills should show the same spot at phone, laptop and monitor size, each district as a full zoomed-out map, and a few laptop-size moments.
+
 ## Hard project rules
 
 - No music, no faces, no deity characters, no romance. Recitation is never a reward jingle.

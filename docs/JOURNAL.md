@@ -4,6 +4,16 @@ How the game is being built, told as it happens. Newest entries at the top. Each
 
 ---
 
+## 29 Sep 2026 (night) · Opus vs Sonnet, and the small-screen problem
+
+Sonnet 5.5 came out the day before. Melusi tested it against Opus 5.5 on the same brief, stills of the whole Oasis world, both using the `gogo-world-look` skill. He preferred Sonnet for every district and interior, and Opus only for the world overview map, and was "weirdly shocked" by it. Sonnet's maps each had one strong central idea (a fountain plaza, a grid of channels, a camel pen, a gateway to the road) and far more small story details. From now on Sonnet builds, and the lessons are written into the skill.
+
+He also noticed that every still felt like looking through a small window. Two causes: the view was zoomed to DS size (20×12 squares) on a big screen, and each district was only one screen. The fix: a bigger screen sees more of the world rather than a bigger picture, the game fills the window, and every district becomes a big map several screens wide that the camera follows.
+
+**Next.** A new session (Sonnet 5.5) makes the stills again: each district as a full big map, the same spot on phone, laptop and monitor, keeping Opus's overview map. Handoff: `docs/handoffs/2026-09-29-big-districts-and-screen-sizes.md`.
+
+---
+
 ## 29 Sep 2026 (later) · A journal, the skill everywhere, and the gaps
 
 Melusi asked for a journal of how he is building the game that he never has to update himself, and for the `gogo-world-look` skill to reach every AI tool he uses. The written journal (this file) gains an entry at the end of each session; a private full record of every chat and change rebuilds itself. The skill is now linked into Devin, Claude Code and Codex, with a Desktop copy for ChatGPT or Claude projects.
