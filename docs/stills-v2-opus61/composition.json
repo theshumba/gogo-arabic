@@ -1,0 +1,742 @@
+[
+  {
+    "key": "village",
+    "title": "Palm Village",
+    "size": [
+      72,
+      48
+    ],
+    "focus": [
+      36,
+      24
+    ],
+    "people": [
+      {
+        "key": "amal",
+        "x": 36,
+        "y": 26,
+        "role": "Arriving at the well",
+        "requested": [
+          36,
+          26
+        ]
+      },
+      {
+        "key": "fatima",
+        "x": 44,
+        "y": 24,
+        "role": "Giving directions from her stall",
+        "requested": [
+          44,
+          24
+        ]
+      },
+      {
+        "key": "umm",
+        "x": 13,
+        "y": 14,
+        "role": "Waiting outside home",
+        "requested": [
+          13,
+          14
+        ]
+      },
+      {
+        "key": "yusuf",
+        "x": 16,
+        "y": 15,
+        "role": "Returning with an errand",
+        "requested": [
+          16,
+          15
+        ]
+      },
+      {
+        "key": "jaddah",
+        "x": 18,
+        "y": 20,
+        "role": "Telling a story beside the rug",
+        "requested": [
+          18,
+          20
+        ]
+      },
+      {
+        "key": "layla",
+        "x": 22,
+        "y": 21,
+        "role": "Listening to Jaddah",
+        "requested": [
+          22,
+          21
+        ]
+      },
+      {
+        "key": "hassan",
+        "x": 40,
+        "y": 27,
+        "role": "Bringing a basket to the well",
+        "requested": [
+          40,
+          27
+        ]
+      },
+      {
+        "key": "nadia",
+        "x": 29,
+        "y": 24,
+        "role": "Meeting Hassan",
+        "requested": [
+          29,
+          24
+        ]
+      },
+      {
+        "key": "maryam",
+        "x": 54,
+        "y": 27,
+        "role": "Collecting water at the landing",
+        "requested": [
+          54,
+          26
+        ]
+      },
+      {
+        "key": "bilal",
+        "x": 13,
+        "y": 42,
+        "role": "Feeding the sheep",
+        "requested": [
+          13,
+          43
+        ]
+      },
+      {
+        "key": "tariq",
+        "x": 35,
+        "y": 10,
+        "role": "Holding the northern district trial",
+        "requested": [
+          35,
+          10
+        ]
+      },
+      {
+        "key": "ranya",
+        "x": 47,
+        "y": 41,
+        "role": "Checking the flowers by her home",
+        "requested": [
+          46,
+          41
+        ]
+      }
+    ],
+    "idea": "A well at the meeting of four home lanes, with a sheltered first neighbourhood."
+  },
+  {
+    "key": "groves",
+    "title": "The Palm Groves",
+    "size": [
+      80,
+      52
+    ],
+    "focus": [
+      39,
+      26
+    ],
+    "people": [
+      {
+        "key": "amal",
+        "x": 39,
+        "y": 28,
+        "role": "Crossing the harvest bridge",
+        "requested": [
+          39,
+          28
+        ]
+      },
+      {
+        "key": "omar",
+        "x": 41,
+        "y": 26,
+        "role": "Explaining how irrigation works",
+        "requested": [
+          41,
+          26
+        ]
+      },
+      {
+        "key": "bilal",
+        "x": 33,
+        "y": 28,
+        "role": "Counting crates",
+        "requested": [
+          33,
+          28
+        ]
+      },
+      {
+        "key": "zahra",
+        "x": 49,
+        "y": 28,
+        "role": "Sorting the harvest beside the cart",
+        "requested": [
+          49,
+          28
+        ]
+      },
+      {
+        "key": "noor",
+        "x": 13,
+        "y": 29,
+        "role": "Checking the feeder channel",
+        "requested": [
+          13,
+          29
+        ]
+      },
+      {
+        "key": "maryam",
+        "x": 27,
+        "y": 29,
+        "role": "Measuring water into jars",
+        "requested": [
+          27,
+          29
+        ]
+      },
+      {
+        "key": "nadia",
+        "x": 64,
+        "y": 21,
+        "role": "Opening the storehouse",
+        "requested": [
+          64,
+          22
+        ]
+      },
+      {
+        "key": "hassan",
+        "x": 68,
+        "y": 42,
+        "role": "Collecting the loaded cart",
+        "requested": [
+          68,
+          42
+        ]
+      },
+      {
+        "key": "yusuf",
+        "x": 20,
+        "y": 15,
+        "role": "Crossing the small bridge",
+        "requested": [
+          20,
+          15
+        ]
+      },
+      {
+        "key": "khadija",
+        "x": 50,
+        "y": 43,
+        "role": "Gathering herbs at the crop beds",
+        "requested": [
+          50,
+          43
+        ]
+      }
+    ],
+    "idea": "Water branches through a working orchard, with bridges connecting harvest yards."
+  },
+  {
+    "key": "spring",
+    "title": "The Spring",
+    "size": [
+      72,
+      52
+    ],
+    "focus": [
+      35,
+      12
+    ],
+    "people": [
+      {
+        "key": "amal",
+        "x": 35,
+        "y": 16,
+        "role": "Approaching the waterfall on the boardwalk",
+        "requested": [
+          35,
+          16
+        ]
+      },
+      {
+        "key": "khadija",
+        "x": 15,
+        "y": 33,
+        "role": "Teaching about the herbs beside the spring",
+        "requested": [
+          15,
+          33
+        ]
+      },
+      {
+        "key": "noor",
+        "x": 19,
+        "y": 33,
+        "role": "Asking Khadija about a plant",
+        "requested": [
+          19,
+          33
+        ]
+      },
+      {
+        "key": "layla",
+        "x": 39,
+        "y": 31,
+        "role": "Watching the falls from the bank",
+        "requested": [
+          39,
+          31
+        ]
+      },
+      {
+        "key": "rashid",
+        "x": 57,
+        "y": 29,
+        "role": "Checking the fishing landing",
+        "requested": [
+          57,
+          29
+        ]
+      },
+      {
+        "key": "suhayb",
+        "x": 28,
+        "y": 44,
+        "role": "Bringing animals to the water tub",
+        "requested": [
+          27,
+          44
+        ]
+      },
+      {
+        "key": "jaddah",
+        "x": 43,
+        "y": 35,
+        "role": "Resting on the bank walk",
+        "requested": [
+          43,
+          35
+        ]
+      },
+      {
+        "key": "bilal",
+        "x": 30,
+        "y": 38,
+        "role": "Following the garden path",
+        "requested": [
+          30,
+          38
+        ]
+      }
+    ],
+    "idea": "Twin waterfalls gather in one large basin, with a stone island and paths around the shore."
+  },
+  {
+    "key": "souk",
+    "title": "The Souk",
+    "size": [
+      72,
+      48
+    ],
+    "focus": [
+      36,
+      23
+    ],
+    "people": [
+      {
+        "key": "amal",
+        "x": 36,
+        "y": 27,
+        "role": "Finding the fountain at the crossing",
+        "requested": [
+          36,
+          27
+        ]
+      },
+      {
+        "key": "hassan",
+        "x": 47,
+        "y": 27,
+        "role": "Leading the market trial beside his counter",
+        "requested": [
+          47,
+          27
+        ]
+      },
+      {
+        "key": "fatima",
+        "x": 31,
+        "y": 27,
+        "role": "Serving the pottery stall",
+        "requested": [
+          31,
+          27
+        ]
+      },
+      {
+        "key": "maryam",
+        "x": 11,
+        "y": 14,
+        "role": "Offering warm bread outside the bakery",
+        "requested": [
+          10,
+          14
+        ]
+      },
+      {
+        "key": "nadia",
+        "x": 8,
+        "y": 16,
+        "role": "Buying bread",
+        "requested": [
+          8,
+          16
+        ]
+      },
+      {
+        "key": "zahra",
+        "x": 56,
+        "y": 22,
+        "role": "Showing cloth on a rug",
+        "requested": [
+          56,
+          22
+        ]
+      },
+      {
+        "key": "noor",
+        "x": 60,
+        "y": 21,
+        "role": "Looking at cloth",
+        "requested": [
+          60,
+          21
+        ]
+      },
+      {
+        "key": "jaddah",
+        "x": 41,
+        "y": 30,
+        "role": "Meeting a neighbour at the fountain",
+        "requested": [
+          41,
+          30
+        ]
+      },
+      {
+        "key": "layla",
+        "x": 38,
+        "y": 32,
+        "role": "Waiting beside Jaddah",
+        "requested": [
+          38,
+          31
+        ]
+      },
+      {
+        "key": "omar",
+        "x": 25,
+        "y": 33,
+        "role": "Delivering dates to the fruit stall",
+        "requested": [
+          25,
+          34
+        ]
+      },
+      {
+        "key": "suhayb",
+        "x": 63,
+        "y": 28,
+        "role": "Checking a resting camel",
+        "requested": [
+          63,
+          28
+        ]
+      },
+      {
+        "key": "rashid",
+        "x": 57,
+        "y": 30,
+        "role": "Preparing the caravan cart",
+        "requested": [
+          57,
+          30
+        ]
+      },
+      {
+        "key": "yusuf",
+        "x": 18,
+        "y": 41,
+        "role": "Completing a small shopping errand",
+        "requested": [
+          18,
+          41
+        ]
+      },
+      {
+        "key": "umm",
+        "x": 45,
+        "y": 41,
+        "role": "Walking home from the fish shop",
+        "requested": [
+          44,
+          40
+        ]
+      }
+    ],
+    "idea": "A fountain square joins three distinct shopping lanes and a caravanserai yard."
+  },
+  {
+    "key": "scholars",
+    "title": "The Scholars' Quarter",
+    "size": [
+      72,
+      48
+    ],
+    "focus": [
+      36,
+      21
+    ],
+    "people": [
+      {
+        "key": "amal",
+        "x": 36,
+        "y": 26,
+        "role": "Arriving between mosque, school and library",
+        "requested": [
+          36,
+          26
+        ]
+      },
+      {
+        "key": "ibrahim",
+        "x": 49,
+        "y": 26,
+        "role": "Welcoming readers outside the library",
+        "requested": [
+          49,
+          26
+        ]
+      },
+      {
+        "key": "idris",
+        "x": 24,
+        "y": 24,
+        "role": "Taking pupils from school to the garden",
+        "requested": [
+          24,
+          24
+        ]
+      },
+      {
+        "key": "khalid",
+        "x": 12,
+        "y": 24,
+        "role": "Showing a word to Bilal",
+        "requested": [
+          12,
+          24
+        ]
+      },
+      {
+        "key": "bilal",
+        "x": 15,
+        "y": 24,
+        "role": "Reading with Khalid",
+        "requested": [
+          15,
+          24
+        ]
+      },
+      {
+        "key": "layla",
+        "x": 19,
+        "y": 27,
+        "role": "Following Idris",
+        "requested": [
+          19,
+          27
+        ]
+      },
+      {
+        "key": "abbas",
+        "x": 44,
+        "y": 29,
+        "role": "Reading at the outdoor table",
+        "requested": [
+          44,
+          29
+        ]
+      },
+      {
+        "key": "zahra",
+        "x": 27,
+        "y": 29,
+        "role": "Practising at the outdoor table",
+        "requested": [
+          27,
+          29
+        ]
+      },
+      {
+        "key": "tariq",
+        "x": 40,
+        "y": 26,
+        "role": "Meeting visitors at the courtyard",
+        "requested": [
+          40,
+          26
+        ]
+      },
+      {
+        "key": "khadija",
+        "x": 46,
+        "y": 40,
+        "role": "Gathering in the quiet garden",
+        "requested": [
+          46,
+          40
+        ]
+      },
+      {
+        "key": "noor",
+        "x": 29,
+        "y": 40,
+        "role": "Reading in the school garden",
+        "requested": [
+          29,
+          40
+        ]
+      },
+      {
+        "key": "jaddah",
+        "x": 57,
+        "y": 25,
+        "role": "Resting near the library",
+        "requested": [
+          57,
+          25
+        ]
+      }
+    ],
+    "idea": "The mosque and minaret frame a fountain courtyard between school and library gardens."
+  },
+  {
+    "key": "caravan",
+    "title": "The Caravan Road",
+    "size": [
+      88,
+      52
+    ],
+    "focus": [
+      43,
+      20
+    ],
+    "people": [
+      {
+        "key": "amal",
+        "x": 43,
+        "y": 24,
+        "role": "Seeing the northern gate for the first time",
+        "requested": [
+          43,
+          24
+        ]
+      },
+      {
+        "key": "rashid",
+        "x": 43,
+        "y": 21,
+        "role": "Holding the final district trial at the gate",
+        "requested": [
+          43,
+          21
+        ]
+      },
+      {
+        "key": "suhayb",
+        "x": 32,
+        "y": 30,
+        "role": "Inspecting the open camel pen",
+        "requested": [
+          32,
+          30
+        ]
+      },
+      {
+        "key": "hassan",
+        "x": 52,
+        "y": 33,
+        "role": "Checking supplies before departure",
+        "requested": [
+          52,
+          33
+        ]
+      },
+      {
+        "key": "omar",
+        "x": 31,
+        "y": 41,
+        "role": "Delivering provisions to the loading yard",
+        "requested": [
+          31,
+          41
+        ]
+      },
+      {
+        "key": "nadia",
+        "x": 18,
+        "y": 20,
+        "role": "Explaining the route beside the campfire",
+        "requested": [
+          18,
+          20
+        ]
+      },
+      {
+        "key": "yusuf",
+        "x": 24,
+        "y": 20,
+        "role": "Listening to the route instructions",
+        "requested": [
+          24,
+          20
+        ]
+      },
+      {
+        "key": "noor",
+        "x": 68,
+        "y": 25,
+        "role": "Finding the old fort entrance",
+        "requested": [
+          68,
+          24
+        ]
+      },
+      {
+        "key": "tariq",
+        "x": 64,
+        "y": 42,
+        "role": "Meeting the caravan at the last tent",
+        "requested": [
+          64,
+          42
+        ]
+      }
+    ],
+    "idea": "Twin standing stones mark the road ahead, between working camel pens and a ruined fort."
+  }
+]

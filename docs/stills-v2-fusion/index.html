@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · the Oasis world, stills v2</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face { font-family: 'Pixeloid'; src: url('assets/PixeloidSans.ttf') format('truetype'); }
+:root {
+  --p-parch: #f3ddb2; --p-parch-light: #fff0ce; --p-parch-shade: #d7ad72;
+  --p-wood: #4a2920; --p-wood-deep: #241310; --p-ink: #2c1815; --p-ink-muted: #6f5140;
+  --p-gold: #d4a843; --p-gold-dark: #8b5b24; --p-green: #477947; --p-red: #a64232;
+
+  --surface-panel: var(--p-parch); --surface-panel-light: var(--p-parch-light);
+  --surface-frame: var(--p-wood); --surface-frame-deep: var(--p-wood-deep);
+  --surface-app: #16121c; --surface-nav: #1d1823; --line-nav: #2d2535; --surface-chip: #2e2638;
+  --ink: var(--p-ink); --ink-muted: var(--p-ink-muted);
+  --ink-on-dark: #fbeed2; --ink-on-dark-muted: #cdb38c;
+  --accent: var(--p-gold); --accent-dark: var(--p-gold-dark); --good: var(--p-green);
+  --shadow-panel: 0 0 0 3px var(--surface-frame-deep), 6px 6px 0 rgba(31, 15, 11, .45);
+  --font-title: 'Press Start 2P', monospace;
+  --font-ui: 'Pixeloid', 'Press Start 2P', monospace;
+  --font-ar: 'Noto Naskh Arabic', 'Amiri', serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: var(--surface-app); color: var(--ink-on-dark); font-family: var(--font-ui); overflow: hidden; }
+img { image-rendering: pixelated; display: block; }
+.shell { display: grid; grid-template-columns: 260px 1fr; height: 100vh; }
+.nav { background: var(--surface-nav); border-right: 2px solid var(--line-nav); overflow-y: auto; padding: 18px 14px 40px; }
+.nav h1 { font-family: var(--font-title); font-size: 11px; line-height: 1.7; color: var(--accent); margin-bottom: 4px; }
+.nav .sub { font-size: 12px; color: var(--ink-on-dark-muted); margin-bottom: 16px; line-height: 1.5; }
+.nav .grp { font-size: 10px; color: var(--ink-on-dark-muted); text-transform: uppercase; letter-spacing: .08em; margin: 16px 0 6px; }
+.nav button { display: flex; gap: 8px; width: 100%; text-align: left; background: none; border: 0; color: var(--ink-on-dark); font: 13px var(--font-ui); padding: 7px 8px; border-radius: 4px; cursor: pointer; }
+.nav button .n { color: var(--ink-on-dark-muted); width: 20px; flex: none; }
+.nav button.on { background: var(--surface-chip); color: var(--accent); }
+.main { display: flex; flex-direction: column; overflow: hidden; }
+.bar { padding: 12px 22px 9px; border-bottom: 2px solid var(--line-nav); flex: none; }
+.bar h2 { font-family: var(--font-title); font-size: 13px; color: var(--accent); line-height: 1.6; }
+.bar p { font-size: 14px; color: var(--ink-on-dark-muted); line-height: 1.5; margin-top: 5px; max-width: 1180px; }
+.stage { flex: 1; position: relative; overflow: hidden; padding: 8px; }
+#fitbox { position: absolute; }
+#view { width: max-content; }
+.scaler { transform-origin: 0 0; position: absolute; left: 0; top: 0; }
+
+/* a still at whatever size it was rendered, no frame around it */
+.screen { position: relative; }
+.screen > img.world { display: block; }
+.banner { position: absolute; left: 28px; top: 24px; background: var(--surface-frame); box-shadow: 0 0 0 3px var(--surface-frame-deep); padding: 8px 18px 10px; }
+.banner .ar { font-family: var(--font-ar); font-size: 28px; color: var(--ink-on-dark); line-height: 1.5; text-align: right; }
+.banner .en { font-size: 14px; color: var(--ink-on-dark-muted); }
+
+/* overview: numbered legend chips beneath the picture */
+.legend { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-top: 14px; }
+.legend .chip { min-width: 0; display: grid; grid-template-columns: 34px 1fr; gap: 4px 10px; align-items: center; background: var(--surface-chip); padding: 8px 14px 9px; }
+.legend .chip .num { grid-row: span 3; width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--ink); display: grid; place-items: center; font: 18px var(--font-ui); }
+.legend .chip .who { font-size: 14px; color: var(--ink-on-dark); }
+.legend .chip .ar { font-family: var(--font-ar); font-size: 22px; line-height: 1.5; color: var(--ink-on-dark); direction: rtl; text-align: right; }
+.legend .chip .role { font-size: 12px; color: var(--ink-on-dark-muted); }
+.order { margin-top: 12px; font-size: 16px; color: var(--ink-on-dark-muted); line-height: 1.6; }
+.order b { color: var(--ink-on-dark); font-weight: normal; }
+
+/* sizes screen: a column of the three renders, each at its own pixel size */
+.sizes { display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.sizes .sz { text-align: center; }
+.sizes .lbl { font-size: 13px; color: var(--ink-on-dark-muted); margin-bottom: 8px; }
+.sizes img { margin: 0 auto; }
+.toggle { display: flex; gap: 6px; justify-content: center; margin-bottom: 14px; }
+.toggle button { background: var(--surface-chip); border: 2px solid var(--line-nav); color: var(--ink-on-dark); font: 12px var(--font-ui); padding: 6px 14px; border-radius: 4px; cursor: pointer; }
+.toggle button.on { border-color: var(--accent); color: var(--accent); }
+
+/* the text box, DS style: bottom strip, Arabic on top */
+.tb { position: absolute; left: 64px; right: 64px; bottom: 28px; background: var(--surface-panel); box-shadow: var(--shadow-panel); border: 4px solid var(--surface-frame); padding: 14px 26px 16px; min-height: 150px; }
+.tb .who { position: absolute; top: -34px; left: 18px; background: var(--surface-frame); color: var(--ink-on-dark); font: 16px var(--font-ui); padding: 7px 14px 6px; box-shadow: 0 0 0 3px var(--surface-frame-deep); }
+.tb .who .ar { font-family: var(--font-ar); font-size: 20px; margin-left: 8px; }
+.tb .ar-line { font-family: var(--font-ar); font-size: 38px; line-height: 1.7; color: var(--ink); direction: rtl; text-align: right; font-weight: 600; }
+.tb .en-line { font-size: 20px; line-height: 1.5; color: var(--ink-muted); }
+.tb .more { position: absolute; right: 18px; bottom: 10px; width: 0; height: 0; border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 12px solid var(--accent-dark); animation: bob 1s steps(4) infinite; }
+.tb .say { position: absolute; left: 18px; bottom: 14px; width: 30px; height: 30px; border-radius: 50%; background: var(--surface-frame); display: grid; place-items: center; }
+.tb .say::before { content: ''; width: 0; height: 0; border-top: 7px solid transparent; border-bottom: 7px solid transparent; border-left: 11px solid var(--ink-on-dark); margin-left: 3px; }
+@keyframes bob { 0%,100% { transform: translateY(0) } 50% { transform: translateY(4px) } }
+.tb .word { font-family: var(--font-ar); font-size: 64px; line-height: 1.4; text-align: center; color: var(--ink); font-weight: 700; }
+.tb .word-en { text-align: center; font-size: 22px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="shell">
+  <nav class="nav">
+    <h1>GOGO ARABIC<br>THE OASIS WORLD · STILLS V2</h1>
+    <div class="sub">Six districts, each bigger than any screen. A full map of each, the same spot at phone, laptop and monitor size, and laptop-size moments.</div>
+    <div id="list"></div>
+  </nav>
+  <main class="main">
+    <div class="bar"><h2 id="title"></h2><p id="desc"></p></div>
+    <div class="stage"><div id="fitbox"><div class="scaler" id="scaler"><div id="view"></div></div></div></div>
+  </main>
+</div>
+<script>
+const DISTRICTS = [
+  { key: 'village',  en: 'Palm Village',          ar: 'قَرْيَةُ النَّخِيلِ' },
+  { key: 'groves',   en: 'The Palm Groves',       ar: 'بَسَاتِينُ النَّخِيلِ' },
+  { key: 'spring',   en: 'The Spring',            ar: 'الْعَيْنُ' },
+  { key: 'souk',     en: 'The Souk',              ar: 'السُّوقُ' },
+  { key: 'scholars', en: "The Scholars' Quarter", ar: 'حَيُّ الْعُلَمَاءِ' },
+  { key: 'caravan',  en: 'The Caravan Road',      ar: 'طَرِيقُ الْقَافِلَةِ' },
+];
+
+const word = (ar, en) => ({ extra: `<div class="word">${ar}</div><div class="word-en">${en}</div>`, say: true });
+const MOMENTS = [
+  { key: 'village', name: 'gap', t: 'The way out is blocked, for a reason', tb: { who: 'Shaykh Tariq', whoAr: 'الشَّيْخُ طَارِق', ar: 'الطَّرِيقُ طَوِيلٌ. خُذِي خُبْزًا مِنْ فَاطِمَةَ أَوَّلًا.', en: 'The road is long. Take bread from Fatima first.' },
+    d: 'Laptop size, standing where the game begins. Shaykh Tariq fills the one gap in the palms at the top of the first pocket, so the whole village is safe to poke around in and the next step is always clear. Above him you can already see the oven and the lane beyond: the village carries on past the first screen.' },
+  { key: 'village', name: 'pond', t: 'Looking at a duck', tb: word('بَطَّةٌ', 'duck'),
+    d: 'The big pond north-east of the well, with the jetty, the boat, lily pads and reeds. Layla is watching the ducks from the jetty and Khalid has a line in the water. Amal has pressed on a duck: its word appears with the play button, and the first look puts it in the word book.' },
+  { key: 'village', name: 'lane', t: 'Bilal and the hens', tb: { who: 'Bilal', whoAr: 'بِلَال', ar: 'الدَّجَاجَةُ تَجْرِي!', en: 'The hen is getting away! Help me catch her.' },
+    d: "The neighbours' lane, north-west of the well: three houses with their doors on the lane, washing on a line, chickens loose, and Bilal chasing them with a \"!\" over his head. Maryam stands at her door. A small errand like this is how a first word gets used." },
+  { key: 'groves', name: 'bridge', t: 'Omar at the crossing', tb: { who: 'Omar', whoAr: 'عُمَر', ar: 'هٰذَا الْمَاءُ يَجْرِي مِنَ الْعَيْنِ إِلَى النَّخِيلِ.', en: 'This water runs from the Spring to the palms.' },
+    d: 'The plank bridge where the road crosses the main channel, in the middle of the Groves. Omar the farmer holds this district\'s trial and stands on the crossing. Left of the road the palm rows and their feeder channels; right of it his farm. The water moves in the game.' },
+  { key: 'groves', name: 'harvest', t: 'Counting crates', tb: { who: 'Bilal', whoAr: 'بِلَال', ar: 'وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ... كَمْ صُنْدُوقًا؟', en: 'One, two, three... how many crates?' },
+    d: 'The farm yard by the storehouse: crates of dates stacked outside the big doors, sacks, the cart, chickens, and Bilal trying to count. Numbers are taught here, while counting dates, because that is where a farmer\'s child would meet them.' },
+  { key: 'groves', name: 'ladder', t: 'Up a palm', tb: word('تَمْرٌ', 'dates'),
+    d: 'Deep in the grove: a ladder up a tall palm, Maryam holding it steady, baskets and a crate waiting at the foot, fallen leaves on the damp soil. Pressing on the crate gives the word for dates.' },
+  { key: 'spring', name: 'stones', t: 'Out to the cave mouth', tb: { who: 'Layla', whoAr: 'لَيْلَى', ar: 'اُنْظُرِي! كَهْفٌ خَلْفَ الشَّلَّالِ!', en: 'Look! A cave behind the waterfall!' },
+    d: 'The centrepiece of the Spring: two falls between three rock pillars, the pool below, and stepping stones leading out over the water to the dark cave mouth in the middle pillar. Layla is already out on the stones. Khalid watches from the bank; a camel drinks on the far side.' },
+  { key: 'spring', name: 'herbs', t: "Khadija's garden", tb: { who: 'Khadija', whoAr: 'خَدِيجَة', ar: 'هٰذَا نَعْنَاعٌ. رَائِحَتُهُ طَيِّبَةٌ.', en: 'This is mint. It smells good.' },
+    d: 'The west bank: Khadija the healer\'s hut, two beds of herbs and flowers, a small pool for washing them, jars, a drying table on a rug. Khadija holds this district\'s trial. Noor has come to fill a jar. Smell, colour and place words (up, down, behind) are taught here.' },
+  { key: 'spring', name: 'marsh', t: 'The reed marsh', tb: word('ضِفْدَعٌ', 'frog'),
+    d: 'South of the pool the stream widens into a marsh: reeds, lily pads, ducks, frogs and a plank walk across it. Sara has spotted a frog from the walk and asks what it is; Abbas is crossing behind her. Animal words live here.' },
+  { key: 'souk', name: 'fountain', t: 'Hassan at the fountain', tb: { who: 'Hassan', whoAr: 'حَسَن', ar: 'أَهْلًا وَسَهْلًا فِي السُّوقِ! مَاذَا تُرِيدِينَ؟', en: 'Welcome to the souk! What would you like?' },
+    d: 'The heart of the Souk: the fountain, stalls of jars, fruit, pots and bread round it, goods on rugs on the paving, benches, lamp posts and a lot of people. Hassan the trader holds this district\'s trial and greets Amal by the fruit stall. Buying, prices and polite phrases are taught here.' },
+  { key: 'souk', name: 'bakery', t: 'How much is the bread?', tb: { who: 'Nadia', whoAr: 'نَادِيَة', ar: 'بِكَمْ هٰذَا الْخُبْزُ؟', en: 'How much is this bread?' },
+    d: 'The west lane: the bakery with its hanging bread sign, the table of loaves and the clay oven outside, Salim the baker at the door, Nadia asking a price. Across the lane the weaver has her carpets out on stands. Amal has just walked in from Palm Village.' },
+  { key: 'souk', name: 'yard', t: 'The caravanserai yard', tb: word('جَمَلٌ', 'camel'),
+    d: 'Through the big arch at the east end of the plaza: the caravanserai yard where the traders load up. Covered carts, camels standing and resting, sacks and crates, a fire with rugs round it, the inn behind. Pressing on a camel gives its word. The road east leads on to the Caravan Road.' },
+  { key: 'scholars', name: 'courtyard', t: 'The courtyard', tb: word('مَسْجِدٌ', 'mosque'),
+    d: 'The mosque between its two minarets at the top of the paved courtyard, the fountain in the middle, washing basins along the wall, pillars, lamps and potted palms, people reading on rugs. Shaykh Tariq stands at the mosque door. Looking at the mosque gives its word.' },
+  { key: 'scholars', name: 'library', t: "Ibrahim's library", tb: { who: 'Ibrahim', whoAr: 'إِبْرَاهِيم', ar: 'فِي هٰذِهِ الْكُتُبِ كَلِمَاتٌ مِنَ الْوَاحَةِ: نَخْلَةٌ، مَاءٌ، بَيْتٌ.', en: 'In these books are words from the Oasis: palm, water, house.' },
+    d: 'Ibrahim the librarian at his door, holding up an open book: he holds this district\'s trial. A cart of books outside, a reading corner on rugs under the palms, Mustafa browsing. The everyday words met in the world that also appear in the Quran are found again here, in books.' },
+  { key: 'scholars', name: 'school', t: 'The kuttab garden', tb: { who: 'Ustadha Aisha', whoAr: 'الْأُسْتَاذَة عَائِشَة', ar: 'هٰذَا حَرْفُ الْبَاءِ. قُولُوا: بَ.', en: 'This is the letter bā\u02be. Say: ba.' },
+    d: 'The letters school and its garden: a lawn behind a hedge, low desks with slates on rugs, the children sitting in two rows, Ustadha Aisha teaching, Ustadh Idris at the school door. One letter at a time, said out loud first.' },
+  { key: 'caravan', name: 'gate', t: 'Captain Rashid at the gate', tb: { who: 'Captain Rashid', whoAr: 'الْقَائِد رَاشِد', ar: 'الْقَافِلَةُ لَا تَنْتَظِرُ. هَلْ أَنْتِ مُسْتَعِدَّةٌ؟', en: 'The caravan does not wait. Are you ready?' },
+    d: 'The centrepiece of the last district: two tall standing stones either side of the road where it leaves the Oasis, and grey stony ground beyond. Captain Rashid stands in the gate and holds the trial; the caravan is lined up on the road behind him, carts and camels ready. After this trial comes the Oasis master scholar.' },
+  { key: 'caravan', name: 'camp', t: "The traders' camp", tb: word('خَيْمَةٌ', 'tent'),
+    d: 'North of the road: tents round a fire, rugs and cooking pots, sleeping mats, camels resting, a covered cart. Mustafa is resting by the fire, Noor is cooking. Pressing on a tent gives its word; travel and weather words are taught here.' },
+  { key: 'caravan', name: 'fort', t: 'Inside the old fort', tb: { who: 'Bilal', whoAr: 'بِلَال', ar: 'مَا هٰذَا؟ صُنْدُوقٌ قَدِيمٌ!', en: 'What is this? An old chest!' },
+    d: 'The old fort in the bottom right corner: the keep still standing, its outer walls broken, torches, fallen blocks, bones and cactus, and a chest in the yard. Chests are earned by finding them, never sold. Bilal and Layla have found this one first.' },
+];
+
+const TEXT = {
+  overview: 'The whole Oasis on one page, drawn as a town map in the style of the first Opus overview and updated to match the big district maps. You start in Palm Village at the bottom (1). North of it are the Palm Groves (2) and, above them, the Spring (3), whose stream runs down through the Groves. East of the village is the Souk (4), and north of the Souk the Scholars\u2019 Quarter (5). The Caravan Road (6) runs east of both and turns north to the gate of two standing stones, where the ground turns grey and the next world begins. The numbers are the order the districts open in.',
+  cast: 'Every person in the six maps, front, side and back, at the world\u2019s pixel size. The approved cast plus seven added for the bigger districts: Salim the baker, Ustadha Aisha, Hamza, Sara, Hind, Tahir and Mustafa. No faces; balloons, posture and movement carry the feeling.',
+  'village-map': 'Palm Village, 64 by 40 squares, seen all at once. The approved first screen sits in the middle as a fenced pocket (two homes, Fatima\u2019s stall, the well, the pond), with Shaykh Tariq in its one gap. Around it the rest of the village: the neighbours\u2019 lane and the village oven to the north-west, the big pond with its jetty and the carrot garden to the north-east, the elders\u2019 house and the sheep fold to the west, the date-drying yard and the road to the Souk on the east, reed water along the south. The road north leaves at the top.',
+  'village-sizes': 'The same spot, the well plaza, at three screen sizes. The phone sideways sees about 22 by 11 squares at 2x, the laptop about 30 by 19 at 3x, the big monitor about 40 by 22 at 4x. A square is about the same real size on each; a bigger screen just sees more of the village. Never less than 20 by 12, never more than about 40 by 24.',
+  'groves-map': 'The Palm Groves, 80 by 48 squares. Water is the idea: the stream from the Spring comes in at the top into a holding pool, a channel runs along the top of the grove, feeders run down between the palm rows, a main channel crosses the whole district and a collecting channel closes the bottom. Left of the road the date palms in rows on damp soil, pickers on ladders, baskets and fallen leaves. Right of the road Omar\u2019s farm: his hut, the storehouse with crates outside, wheat, corn and carrots, the camel pen, the well, dates drying on mats, sheep, and a resting corner in the shade.',
+  'groves-sizes': 'The same spot, the plank bridge over the main channel, at phone, laptop and monitor size.',
+  'spring-map': 'The Spring, 64 by 44 squares. A cliff runs along the whole top; two waterfalls drop between three rock pillars into the pool, and stepping stones lead out to the cave mouth in the middle pillar. West bank: Khadija\u2019s hut and herb garden. East bank: the sheep meadow, camels drinking, a ladder up to the ledge. The stream leaves the pool south, crosses under a stone bridge on the bank path, widens into a reed marsh with a plank walk, and goes on to the Groves. Bottom left, the beehives and the road in.',
+  'spring-sizes': 'The same spot, the waterfalls and the stepping stones, at phone, laptop and monitor size.',
+  'souk-map': 'The Souk, 80 by 48 squares. A paved plaza with the fountain in the middle and stalls all round it; three paved lanes leave it. West: the bakery and the weaver, on the way to Palm Village, with the animal market and the dyers\u2019 yard behind them. North: the fruit shop and the cloth merchant under banners and bunting, on the way to the Scholars\u2019 Quarter. East: through the big arch into the caravanserai yard with the inn, camels, covered carts and horses, and on to the Caravan Road. The blacksmith works at the south-east corner and the potters at the south-west.',
+  'souk-sizes': 'The same spot, the fountain, at phone, laptop and monitor size.',
+  'scholars-map': 'The Scholars\u2019 Quarter, 64 by 44 squares. The mosque between two minarets at the top, framing a paved courtyard with a fountain, washing basins, pillars, lamps and rugs for reading. West: the kuttab (letters school) and its garden with the children at low desks, the teacher\u2019s house and a well behind. East: Ibrahim\u2019s library with its book cart and reading corner, and the scholar\u2019s walled house. South: a quiet garden with a reflecting pool and flower beds either side of the paved way to the Souk, the students\u2019 house and the calligrapher\u2019s workshop. The road east leads to the Caravan Road.',
+  'scholars-sizes': 'The same spot, the courtyard fountain, at phone, laptop and monitor size.',
+  'caravan-map': 'The Caravan Road, 80 by 40 squares. The road comes in from the Souk on the left, runs east across the dunes and turns north to the gate: two standing stones with grey stony ground beyond, the edge of the next world. Along it: the last well and its pool with palms and rugs for travellers, the camel pens and the keepers\u2019 tent, the traders\u2019 camp of tents round a fire, a smaller nomads\u2019 camp, bones, cactus and rock fields, and the old fort in the bottom right with a chest to find. Captain Rashid waits in the gate with the caravan lined up behind him.',
+  'caravan-sizes': 'The same spot, the traders\u2019 camp beside the road, at phone, laptop and monitor size.',
+};
+
+const SIZE_META = {
+  phone:   { label: 'Phone, sideways · 22x11 squares · 2x', w: 704,  h: 352 },
+  laptop:  { label: 'Laptop · 30x19 squares · 3x',          w: 1440, h: 912 },
+  monitor: { label: 'Big monitor · 40x22 squares · 4x',     w: 2560, h: 1408 },
+};
+let sizesMode = 'all';
+
+const tb = ({ who, whoAr, ar, en, more = true, say = false, extra = '' }) => `
+  <div class="tb">${who ? `<div class="who">${who}<span class="ar">${whoAr || ''}</span></div>` : ''}
+  ${ar ? `<div class="ar-line">${ar}</div>` : ''}${en ? `<div class="en-line">${en}</div>` : ''}${extra}
+  ${say ? '<div class="say"></div>' : ''}${more ? '<div class="more"></div>' : ''}</div>`;
+
+const img = (file, w, h) =>
+  `<img class="world" src="out/${file}.png"${w ? ` width="${w}" height="${h}"` : ''} onerror="this.style.display='none'">`;
+const nat = (file, inner = '') =>
+  `<div class="screen"><img class="world" src="out/${file}.png" onload="const p=this.parentElement;p.style.width=this.naturalWidth+'px';p.style.height=this.naturalHeight+'px'" onerror="this.style.display='none'">${inner}</div>`;
+const banner = (ar, en) => `<div class="banner"><div class="ar">${ar}</div><div class="en">${en}</div></div>`;
+
+const SCREENS = [
+  { kind: 'overview', grp: 'The whole world', t: 'The Oasis, all six districts', d: TEXT.overview,
+    h: () => `<div class="ovwrap"><div class="screen"><img class="world" src="out/overview.png"
+        onload="const p=this.closest('.ovwrap');p.style.width=this.naturalWidth+'px';this.parentElement.style.width=this.naturalWidth+'px';this.parentElement.style.height=this.naturalHeight+'px'"
+        onerror="this.style.display='none'"></div>
+      <div class="legend">${DISTRICTS.map((d, i) => `<div class="chip"><span class="num">${i + 1}</span><div class="who">${d.en}</div><div class="ar">${d.ar}</div><div class="role">${['You start here', 'Opens with the Spring', 'Opens with the Groves', 'Opens with the Scholars', 'Opens with the Souk', 'Opens last'][i]}</div></div>`).join('')}</div>
+      <div class="order"><b>Order:</b> 1 Palm Village, then 2 the Groves and 3 the Spring together, then 4 the Souk and 5 the Scholars' Quarter together, then 6 the Caravan Road.</div></div>` },
+];
+DISTRICTS.forEach((d, i) => {
+  SCREENS.push(
+    { kind: 'map', grp: d.en, t: `${d.en} · the whole map`, d: TEXT[`${d.key}-map`],
+      h: () => nat(`${d.key}-map`, banner(d.ar, `${d.en} · district ${i + 1} of 6`)) },
+    { kind: 'sizes', t: `${d.en} · one spot, three screens`, d: TEXT[`${d.key}-sizes`],
+      h: () => {
+        const tog = `<div class="toggle">${[['all', 'All three'], ['phone', 'Phone'], ['laptop', 'Laptop'], ['monitor', 'Monitor']].map(([m, l]) => `<button class="${sizesMode === m ? 'on' : ''}" onclick="window.__size('${m}')">${l}</button>`).join('')}</div>`;
+        const one = k => `<div class="sz"><div class="lbl">${SIZE_META[k].label}</div>${img(`${d.key}-${k}`, SIZE_META[k].w, SIZE_META[k].h)}</div>`;
+        return `<div class="sizes">${tog}${sizesMode === 'all' ? one('phone') + one('laptop') + one('monitor') : one(sizesMode)}</div>`;
+      } },
+    ...MOMENTS.filter(m => m.key === d.key).map(m => ({
+      kind: 'moment', t: m.t, d: m.d,
+      h: () => `<div class="screen" style="width:1440px;height:912px">${img(`${d.key}-${m.name}`, 1440, 912)}${m.tb ? tb(m.tb) : ''}</div>`,
+    })),
+  );
+});
+SCREENS.push({ kind: 'cast', grp: 'The cast', t: 'Every person, three directions', d: TEXT.cast,
+  h: () => nat('cast') });
+
+const LABEL = ['\u00b7', ...SCREENS.slice(1).map((_, i) => String(i + 1))];
+const list = document.getElementById('list');
+let current = 0;
+function nav() {
+  list.innerHTML = SCREENS.map((s, i) => `${s.grp ? `<div class="grp">${s.grp}</div>` : ''}<button data-i="${i}" class="${i === current ? 'on' : ''}"><span class="n">${LABEL[i]}</span>${s.t}</button>`).join('');
+  list.querySelectorAll('button').forEach(b => b.onclick = () => show(+b.dataset.i));
+}
+function fit() {
+  const st = document.querySelector('.stage'); const v = document.getElementById('view');
+  if (!v) return; const w = v.offsetWidth, h = v.offsetHeight;
+  if (!w || !h) return;
+  const k = Math.min((st.clientWidth - 16) / w, (st.clientHeight - 16) / h, 2);
+  const sc = document.getElementById('scaler'); sc.style.transform = `scale(${k})`; sc.style.width = w + 'px'; sc.style.height = h + 'px';
+  const fb = document.getElementById('fitbox');
+  fb.style.width = w * k + 'px'; fb.style.height = h * k + 'px';
+  fb.style.left = Math.max(8, (st.clientWidth - w * k) / 2) + 'px';
+  fb.style.top = Math.max(8, (st.clientHeight - h * k) / 2) + 'px';
+}
+function show(i) {
+  current = i; const s = SCREENS[i];
+  document.getElementById('title').textContent = `${LABEL[i] === '\u00b7' ? 'THE WORLD' : LABEL[i]} · ${s.t.toUpperCase()}`;
+  document.getElementById('desc').textContent = s.d;
+  document.getElementById('view').innerHTML = s.h();
+  nav();
+  document.querySelectorAll('#view img').forEach(im => { im.addEventListener('load', fit); });
+  requestAnimationFrame(fit); setTimeout(fit, 60);
+}
+window.__size = m => { sizesMode = m; show(current); };
+addEventListener('resize', fit);
+addEventListener('load', fit);
+if (document.fonts) document.fonts.ready.then(fit);
+addEventListener('keydown', e => { if (e.key === 'ArrowDown' || e.key === 'ArrowRight') show(Math.min(current + 1, SCREENS.length - 1)); if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') show(Math.max(current - 1, 0)); });
+window.__show = show;
+show(+(location.hash.slice(1) || 0));
+</script>
+</body>
+</html>

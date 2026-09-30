@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · the larger Oasis</title>
+<style>
+@font-face{font-family:Pixeloid;src:url('assets/PixeloidSans.ttf')}
+@font-face{font-family:'Noto Naskh Arabic';src:url('assets/NotoNaskhArabic.ttf');font-weight:100 900}
+:root{
+ --palette-sand:#e4a066;--palette-parchment:#f3ddb2;--palette-paper:#fff0ce;
+ --palette-wood:#4a2920;--palette-wood-deep:#241310;--palette-ink:#2c1815;
+ --palette-gold:#d4a843;--palette-muted:#6f5140;--palette-night:#16121c;
+ --surface-world:var(--palette-sand);--surface-panel:var(--palette-parchment);
+ --surface-raised:var(--palette-paper);--surface-frame:var(--palette-wood);
+ --surface-frame-deep:var(--palette-wood-deep);--surface-interior:var(--palette-night);
+ --text-primary:var(--palette-ink);--text-muted:var(--palette-muted);
+ --text-on-frame:var(--palette-paper);--accent:var(--palette-gold);
+ --shadow-panel:0 3px 0 var(--surface-frame-deep);
+ --font-ui:Pixeloid,system-ui,sans-serif;--font-ar:'Noto Naskh Arabic',serif;
+}
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--surface-world);color:var(--text-primary);font-family:var(--font-ui)}
+button,select{font:inherit;color:inherit;cursor:pointer}
+button{border:2px solid var(--surface-frame);background:var(--surface-panel);padding:7px 12px;box-shadow:var(--shadow-panel)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button:disabled{opacity:.5;cursor:default}
+.stage{position:absolute;inset:0;background:var(--surface-world)}
+canvas{width:100%;height:100%;display:block;image-rendering:pixelated}
+.bar{position:absolute;z-index:4;left:12px;right:12px;top:12px;display:flex;align-items:center;gap:8px;padding:8px;background:var(--surface-panel);border:2px solid var(--surface-frame);box-shadow:var(--shadow-panel)}
+.identity{font-size:13px;white-space:nowrap;padding:0 6px;color:var(--text-muted)}
+select{border:0;background:var(--surface-raised);min-width:0;max-width:440px;flex:1;padding:8px}
+.count{font-size:12px;white-space:nowrap;color:var(--text-muted)}
+.sizes{display:flex;gap:5px;margin-left:auto}
+.sizes button[aria-pressed=true]{background:var(--surface-frame);color:var(--text-on-frame)}
+.caption{position:absolute;left:14px;bottom:14px;max-width:min(470px,70vw);background:var(--surface-panel);border:2px solid var(--surface-frame);padding:12px 16px;box-shadow:var(--shadow-panel);z-index:3}
+.caption h1{font-size:18px;margin:0 0 6px;font-weight:normal}
+.caption p{font-size:13px;line-height:1.55;margin:0;color:var(--text-muted)}
+.caption .ar{font-family:var(--font-ar);font-size:24px;direction:rtl;margin-bottom:5px}
+.dialogue{position:absolute;z-index:3;left:12%;right:12%;bottom:24px;background:var(--surface-raised);border:4px solid var(--surface-frame);box-shadow:var(--shadow-panel);padding:10px 22px;text-align:center}
+.dialogue .ar{font:600 42px/1.5 var(--font-ar);direction:rtl}
+.dialogue .en{font-size:16px;color:var(--text-muted)}
+.dialogue .sound{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:35px;height:35px;background:var(--surface-frame);display:grid;place-items:center}
+.sound:before{content:'';width:0;height:0;border-top:7px solid transparent;border-bottom:7px solid transparent;border-left:11px solid var(--text-on-frame)}
+.has-dialogue .caption{display:none}
+.labels{position:absolute;inset:0;pointer-events:none;z-index:2}
+.map-label{position:absolute;transform:translate(-50%,-50%);background:var(--surface-panel);border:2px solid var(--surface-frame);padding:6px 10px;text-align:center;box-shadow:var(--shadow-panel);white-space:nowrap;font-size:13px}
+.map-label small{display:block;color:var(--text-muted);font-size:11px;margin-top:3px}
+.cast{position:absolute;inset:80px 24px 16px;display:grid;grid-template-columns:repeat(7,1fr);grid-template-rows:repeat(4,1fr);gap:12px}
+.person{min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--surface-panel);border:2px solid var(--surface-frame);padding:6px;text-align:center}
+.person img{image-rendering:pixelated;width:min(100%,208px);height:auto;max-height:112px;object-fit:contain}
+.person h2{font-size:15px;margin:5px 0;font-weight:normal}
+.person p{font-size:11px;line-height:1.5;color:var(--text-muted);margin:0}
+.help{position:absolute;z-index:5;right:14px;bottom:14px;background:var(--surface-panel);border:2px solid var(--surface-frame);padding:8px 12px;font-size:11px;color:var(--text-muted)}
+.capture .bar,.capture .caption,.capture .help{display:none}
+.capture .cast{inset:16px 24px}
+.clean .bar,.clean .caption,.clean .help{display:none}
+.info-off .caption{display:none}
+@media(max-width:1000px){.identity{display:none}.bar{flex-wrap:wrap}.sizes{margin-left:0}.sizes button{padding:5px 7px;font-size:11px}.caption{max-width:400px}.cast{grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(7,1fr);inset:115px 10px 10px;gap:5px}.person img{max-height:50px}.person h2{font-size:11px}.person p{font-size:9px}.help{display:none}}
+@media(max-width:700px){.bar{left:5px;right:5px;top:5px;padding:5px;gap:5px}.count{display:none}.identity{display:none}.bar button{padding:5px 8px}.sizes button{padding:4px 6px}.caption{left:8px;bottom:8px;max-width:75vw;padding:8px 10px}.caption h1{font-size:14px}.caption p{font-size:11px}.dialogue{left:7%;right:7%;bottom:14px;padding:5px 18px}.dialogue .ar{font-size:30px}.dialogue .en{font-size:12px}.dialogue .sound{width:28px;height:28px;left:10px}.map-label{font-size:10px;padding:4px 6px}.map-label small{font-size:9px}}
+</style>
+</head>
+<body>
+<main class="stage" aria-label="Oasis design still"><canvas id="world"></canvas><div class="labels" id="labels"></div><div id="cast"></div><div id="dialogue"></div></main>
+<nav class="bar" aria-label="Browse design stills">
+ <span class="identity">GOGO ARABIC · OASIS</span>
+ <button id="prev" aria-label="Previous screen">‹</button>
+ <select id="picker" aria-label="Choose a screen"></select>
+ <button id="next" aria-label="Next screen">›</button>
+ <span class="count" id="count"></span>
+ <div class="sizes" id="sizes"><button data-kind="map">Full map</button><button data-device="phone">Phone</button><button data-device="laptop">Laptop</button><button data-device="monitor">Monitor</button></div>
+ <button id="info" aria-label="Toggle description">Info</button>
+</nav>
+<aside class="caption" id="caption"></aside>
+<div class="help">Arrow keys: next screen · F: clear view · Escape: controls</div>
+<script src="manifest.js"></script>
+<script>
+const SCREENS=window.STILLS;
+let current=0,ready=false,image=null,full=null;
+const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
+const picker=document.getElementById('picker');
+for(const group of [...new Set(SCREENS.map(s=>s.group))]){
+ const g=document.createElement('optgroup');g.label=group;
+ SCREENS.forEach((s,i)=>{if(s.group===group){const o=document.createElement('option');o.value=i;o.textContent=String(s.number).padStart(2,'0')+' · '+s.title;g.append(o)}});picker.append(g);
+}
+const escapeHTML=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function loadImage(path){return new Promise((resolve,reject)=>{const im=new Image();im.onload=()=>resolve(im);im.onerror=()=>reject(new Error('Missing image: '+path));im.src=path})}
+function draw(){
+ if(!image)return;
+ const s=SCREENS[current],w=innerWidth,h=innerHeight;
+ canvas.width=w;canvas.height=h;ctx.imageSmoothingEnabled=false;
+ ctx.fillStyle=getComputedStyle(document.documentElement).getPropertyValue('--surface-world');ctx.fillRect(0,0,w,h);
+ const labels=document.getElementById('labels');labels.innerHTML='';
+ if(s.kind==='cast')return;
+ const capture=new URLSearchParams(location.search).has('capture');
+ {
+  const factor=Math.min(w/image.width,h/image.height),iw=image.width*factor,ih=image.height*factor;
+  const x=(w-iw)/2,y=(h-ih)/2;ctx.drawImage(image,x,y,iw,ih);
+  if(s.labels){for(const l of s.labels){const tag=document.createElement('div');tag.className='map-label';tag.style.left=(x+l.x*3*factor)+'px';tag.style.top=(y+l.y*3*factor)+'px';tag.innerHTML=l.n+' · '+escapeHTML(l.title)+'<small>'+l.size+' squares</small>';labels.append(tag)}}
+ }
+}
+async function show(index){
+ current=Math.max(0,Math.min(SCREENS.length-1,index));ready=false;window.__ready=false;
+ const thisIndex=current,s=SCREENS[current];location.hash=String(current+1);picker.value=current;
+ document.title='Gogo Arabic · '+s.title;
+ document.getElementById('count').textContent=s.number+' / '+SCREENS.length;
+ document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===SCREENS.length-1;
+ document.getElementById('caption').innerHTML=(s.ar?'<div class="ar" lang="ar">'+s.ar+'</div>':'')+'<h1>'+escapeHTML(s.title)+'</h1><p>'+escapeHTML(s.description)+'</p>';
+ document.getElementById('sizes').hidden=!s.district;
+ document.querySelectorAll('#sizes button').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.device&&b.dataset.device===s.device)||(b.dataset.kind&&b.dataset.kind===s.kind))));
+ document.body.classList.toggle('has-dialogue',!!s.dialogue);
+ document.getElementById('dialogue').innerHTML=s.dialogue?'<div class="dialogue"><span class="sound" aria-hidden="true"></span><div class="ar" lang="ar">'+s.dialogue.ar+'</div><div class="en">'+escapeHTML(s.dialogue.en)+'</div></div>':'';
+ document.getElementById('cast').innerHTML=s.cards?'<div class="cast">'+s.cards.map(p=>'<article class="person"><img src="out/cast/'+p.key+'.png" alt="'+escapeHTML(p.name)+', front, side and back"><h2>'+escapeHTML(p.name)+'</h2><p>'+escapeHTML(p.note)+'</p></article>').join('')+'</div>':'';
+ const loaded=await Promise.all([loadImage('out/'+s.file),s.native?loadImage('out/'+s.native):Promise.resolve(null)]);
+ if(current!==thisIndex)return;
+ [image,full]=loaded;await document.fonts.ready;
+ await Promise.all([...document.querySelectorAll('#cast img')].map(i=>i.decode()));
+ draw();ready=true;window.__ready=true;
+}
+picker.onchange=()=>show(+picker.value);
+document.getElementById('prev').onclick=()=>show(current-1);document.getElementById('next').onclick=()=>show(current+1);
+document.getElementById('info').onclick=()=>document.body.classList.toggle('info-off');
+document.querySelectorAll('#sizes button').forEach(b=>b.onclick=()=>{const s=SCREENS[current];const i=SCREENS.findIndex(t=>t.district===s.district&&((b.dataset.device&&t.device===b.dataset.device)||(b.dataset.kind&&t.kind===b.dataset.kind)));if(i>=0)show(i)});
+addEventListener('resize',draw);
+addEventListener('keydown',e=>{if(e.target.tagName==='SELECT')return;if(e.key==='ArrowRight'||e.key==='ArrowDown')show(current+1);if(e.key==='ArrowLeft'||e.key==='ArrowUp')show(current-1);if(e.key.toLowerCase()==='f')document.body.classList.toggle('clean');if(e.key==='Escape')document.body.classList.remove('clean')});
+if(new URLSearchParams(location.search).has('capture'))document.body.classList.add('capture');
+window.__show=show;
+show(Math.max(0,(parseInt(location.hash.slice(1),10)||1)-1));
+</script>
+</body>
+</html>
