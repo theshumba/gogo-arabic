@@ -4,6 +4,28 @@ How the game is being built, told as it happens. Newest entries at the top. Each
 
 ---
 
+## 30 Sep 2026 · A review tool: pick, bin and circle what is wrong
+
+Melusi looked back at the Fusion stills (`docs/stills-v2-fusion/`) and was surprised how much he liked them ("I was surprised that I could build that"). He also wanted to try Opus 6.1 on the same big-district brief in Codex, so the prompt for that test was written to `docs/OPUS-61-TEST-PROMPT.md`. Its output goes to `docs/stills-v2-opus61/` so nothing else gets overwritten.
+
+Then he had a bigger idea. Every set of stills, even the ones he loves, has small mistakes: a camel in the wrong place, a tree that does not sit right, a ladder dropped here and there for no reason. Explaining these one prompt at a time does not scale to hundreds of stills. So the next thing to build is a review tool that runs on his own computer:
+
+- One still at a time, filling the window, from every model's folder. Like it or bin it (binning hides it but deletes nothing).
+- Press and drag to draw a circle, like the circle tool in Paint, then type or dictate a few words. Red circles mean "this is wrong", green circles mean "more of this".
+- Zoom in close for mistakes that are only a few pixels wide.
+- One-click labels for common problems (wrong spot, in water, floating, hidden, doesn't belong, too empty, looks broken).
+- Each still saves a list of what stands on every square, so a circle can be matched to the exact thing inside it ("the camel at square 40, 22") instead of guessing from the picture.
+- After a fix, every circle shows before and after, and only Melusi can mark it fixed.
+- The same screen from each model side by side, with a running score of which model makes the fewest mistakes and wins most often.
+
+Mistakes that keep coming back become rules that every new still is checked against automatically, and the rules go into the `gogo-world-look` skill so every model builds with them. His taste stops living in prompts and starts living in a record that grows.
+
+The page itself is plain code with no art judgement in it, so Sonnet 5.5 on high can build it. Fixing the stills from his circles is art work and stays with Sonnet, as the skill already says.
+
+**Next.** Run the Opus 6.1 test in Codex, then build the review tool and load every stills folder into it.
+
+---
+
 ## 29 Sep 2026 (early morning) · A second Opus run, three keepers
 
 Melusi ran Opus 5.5 again on a fresh copy of the Oasis brief, with the Sonnet and first Opus stills hidden, to check the first result was fair. It drew the world map, all six districts, the bakery, the kuttab, the cave behind the waterfall and eight new cast members (`docs/stills-opus-fresh-test/`). He kept three: the Spring, the Scholars' Quarter and the cave. For everything else he still prefers Sonnet's versions. The three he liked are each built around one centrepiece (the waterfall pool, the mosque courtyard, the cave pool), which is the same lesson Sonnet's maps taught. It is now written into the skill.
