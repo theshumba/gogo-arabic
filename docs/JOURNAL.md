@@ -123,4 +123,14 @@ Then came the idea that could end the prompt-by-prompt fight. Every set of still
 
 He also asked, twice, why the journal was not being kept up without reminders. It now fills in as things happen. Then he asked for it to read as a story from the beginning, so that when the game is finished he can read back how it started, what he had to do, what he thought of next and the problem he kept running into. This is that story.
 
-**Where the story stands.** Melusi's verdict on Opus 6.1 against Fusion, then building the review tool and loading every stills folder into it.
+## 17 · The review tool is built (30 Sep, evening)
+
+With the idea settled, Melusi said go, and asked that the journal keep filling in while it was built. The tool now exists in `docs/review-tool/`. He double-clicks `Review Stills.command` (there is a copy on his Desktop) and the tool opens in his browser. Nothing goes online: a small local program saves what he does straight into the project folder, where every AI can read it.
+
+It loads every set of stills automatically, 176 screens from seven sources, from the approved stills to Opus 6.1, and any new stills folder shows up by itself. One still fills the window. L likes it, B bins it (hidden, never deleted, and a filter brings it back). Dragging on the picture draws a circle the way the ellipse tool does in Paint; a note box opens with one-click labels (wrong spot, in water, floating, hidden, doesn't belong, too empty, looks broken), a text box he can type or dictate into, and a red or green choice. Scrolling zooms in on tiny mistakes. When a still is redrawn after he circled it, the tool notices, keeps a copy of how it looked before, and lets him flip between before and after and mark each circle Fixed or Still wrong, so nothing counts as fixed unless he says so. Two models' versions of the same place can sit side by side with a button for which is better, and a scoreboard counts each model's mistakes per screen he has reviewed, plus which problems keep coming back across models.
+
+The part that turns circles into fixes is Export. It writes a fix list naming every open problem with the exact spot in the picture and a cropped, zoomed close-up of what he circled. For the Opus 6.1 stills, which saved where every person stands, it also says which squares of the map the circle covers and which people are inside it. The other sets only have picture coordinates and the crop for now, because they never saved that list. Export also writes his taste record: what he liked, binned and loved, the problems that repeat, and which model won each comparison.
+
+It was tested end to end in Chrome before he saw it: drawing, labelling, zooming, liking, binning, side by side, the scores, export, and before and after.
+
+**Where the story stands.** The review tool is ready for Melusi to use. Next: he reviews the stills, gives his verdict on Opus 6.1 against Fusion, and exports; then the repeated problems become automatic checks in `gogo-world-look` and the stills get fixed from his circles.

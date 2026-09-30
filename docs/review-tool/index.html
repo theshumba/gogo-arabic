@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gogo Arabic · Review stills</title>
+<style>
+:root {
+  --p-ink: #16121c; --p-panel: #1d1823; --p-raised: #2e2638; --p-line: #3a3144;
+  --p-text: #fbeed2; --p-text-muted: #cdb38c; --p-gold: #d4a843;
+  --p-red: #e5524a; --p-green: #4fc46f; --p-blue: #6aa8e8;
+  --surface-app: var(--p-ink); --surface-panel: var(--p-panel); --surface-raised: var(--p-raised);
+  --line: var(--p-line); --ink: var(--p-text); --ink-muted: var(--p-text-muted); --accent: var(--p-gold);
+  --problem: var(--p-red); --love: var(--p-green); --info: var(--p-blue);
+  --on-accent: #241310;
+  --font-ui: system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--surface-app); color: var(--ink); font: 14px/1.4 var(--font-ui); }
+button, select, textarea { font: inherit; color: inherit; }
+.app { display: grid; grid-template-rows: 52px 1fr 78px; height: 100vh; }
+header { display: flex; align-items: center; gap: 8px; padding: 0 12px; background: var(--surface-panel); border-bottom: 1px solid var(--line); min-width: 0; }
+header .title { font-weight: 600; color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 60px; flex: 1; }
+select, .btn { background: var(--surface-raised); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; cursor: pointer; white-space: nowrap; }
+.btn:hover, select:hover { border-color: var(--ink-muted); }
+.btn.on { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.btn.like.on { background: var(--love); border-color: var(--love); }
+.btn.bin.on { background: var(--problem); border-color: var(--problem); color: #fff; }
+.btn.problem.on { background: var(--problem); border-color: var(--problem); color: #fff; }
+.btn.love.on { background: var(--love); border-color: var(--love); color: var(--on-accent); }
+.count { color: var(--ink-muted); min-width: 70px; text-align: center; }
+.sep { width: 1px; height: 24px; background: var(--line); margin: 0 4px; }
+main { display: grid; grid-template-columns: 1fr 330px; min-height: 0; }
+#stage { position: relative; overflow: hidden; background: #0e0b12; cursor: crosshair; touch-action: none; user-select: none; }
+#stage.panning { cursor: grabbing; }
+#wrap { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+#pic { display: block; image-rendering: pixelated; max-width: none; }
+#ov { position: absolute; left: 0; top: 0; overflow: visible; }
+#ov ellipse { vector-effect: non-scaling-stroke; stroke-width: 3; }
+#ov ellipse.problem { stroke: var(--problem); fill: color-mix(in srgb, var(--problem) 14%, transparent); }
+#ov ellipse.love { stroke: var(--love); fill: color-mix(in srgb, var(--love) 14%, transparent); }
+#ov ellipse.fixed { stroke-dasharray: 6 4; opacity: .55; }
+#ov ellipse.sel { stroke-width: 5; }
+#ov text { font-weight: 700; fill: #fff; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+.badge-problem { fill: var(--problem); } .badge-love { fill: var(--love); }
+.overlay-top { position: absolute; top: 10px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; align-items: center; background: color-mix(in srgb, var(--surface-panel) 92%, transparent); border: 1px solid var(--line); border-radius: 8px; padding: 6px 10px; z-index: 5; }
+.zoomctl { position: absolute; left: 10px; bottom: 10px; display: flex; gap: 6px; z-index: 5; }
+.hint { position: absolute; right: 10px; bottom: 10px; color: var(--ink-muted); font-size: 12px; background: color-mix(in srgb, var(--surface-panel) 85%, transparent); padding: 4px 8px; border-radius: 6px; z-index: 5; pointer-events: none; }
+aside { background: var(--surface-panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+aside h3 { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-muted); font-weight: 600; }
+.meta { color: var(--ink-muted); font-size: 12px; }
+.row { display: flex; gap: 6px; flex-wrap: wrap; }
+.circle-item { display: flex; gap: 8px; align-items: flex-start; padding: 8px; border-radius: 8px; border: 1px solid var(--line); cursor: pointer; }
+.circle-item.sel { border-color: var(--accent); background: var(--surface-raised); }
+.dot { flex: none; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; color: #fff; }
+.dot.problem { background: var(--problem); } .dot.love { background: var(--love); color: var(--on-accent); }
+.chip { padding: 4px 9px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface-raised); cursor: pointer; font-size: 12px; }
+.chip.on { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+textarea { width: 100%; min-height: 76px; background: var(--surface-app); border: 1px solid var(--line); border-radius: 8px; padding: 8px; resize: vertical; }
+.editor { border: 1px solid var(--accent); border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+.banner { background: color-mix(in srgb, var(--info) 18%, transparent); border: 1px solid var(--info); border-radius: 8px; padding: 8px; font-size: 12px; }
+.strip { display: flex; gap: 6px; padding: 6px 10px; overflow-x: auto; background: var(--surface-panel); border-top: 1px solid var(--line); }
+.thumb { position: relative; flex: none; width: 96px; height: 64px; border-radius: 6px; border: 2px solid transparent; cursor: pointer; background: #0e0b12; overflow: hidden; }
+.thumb.on { border-color: var(--accent); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; }
+.thumb .tags { position: absolute; right: 2px; top: 2px; display: flex; gap: 2px; font-size: 11px; }
+.tag { padding: 0 4px; border-radius: 4px; color: #fff; font-weight: 700; }
+.tag.l { background: var(--love); color: var(--on-accent); } .tag.b { background: var(--problem); } .tag.p { background: var(--problem); } .tag.g { background: var(--love); color: var(--on-accent); }
+#cmp { position: absolute; inset: 0; display: none; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--line); }
+#cmp.show { display: grid; }
+.pane { background: #0e0b12; display: flex; flex-direction: column; min-height: 0; }
+.pane .cap { padding: 6px 10px; font-size: 12px; color: var(--ink-muted); background: var(--surface-panel); }
+.pane .imgbox { flex: 1; min-height: 0; padding: 8px; display: grid; place-items: center; }
+.pane img { width: 100%; height: 100%; object-fit: contain; image-rendering: pixelated; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,.6); display: none; place-items: center; z-index: 50; }
+.modal.show { display: grid; }
+.modal .card { background: var(--surface-panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px; max-width: min(980px, 94vw); max-height: 88vh; overflow: auto; }
+.modal h2 { font-size: 16px; color: var(--accent); margin-bottom: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--line); }
+th { color: var(--ink-muted); font-weight: 600; font-size: 12px; }
+td.num { text-align: right; font-variant-numeric: tabular-nums; }
+#toast { position: fixed; bottom: 96px; left: 50%; transform: translateX(-50%); background: var(--surface-raised); border: 1px solid var(--accent); border-radius: 8px; padding: 8px 14px; z-index: 60; display: none; max-width: 80vw; }
+#saved { font-size: 12px; color: var(--ink-muted); min-width: 64px; text-align: right; }
+#saved.bad { color: var(--problem); font-weight: 700; }
+kbd { background: var(--surface-raised); border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 6px; font: 12px ui-monospace, monospace; }
+ul.keys { list-style: none; display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; }
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <select id="setSel" title="Which model's stills"></select>
+    <select id="filtSel" title="Which stills to show"></select>
+    <button class="btn" id="prev" title="Previous (left arrow)">&#9664;</button>
+    <span class="count" id="count">0 / 0</span>
+    <button class="btn" id="next" title="Next (right arrow)">&#9654;</button>
+    <span class="title" id="title"></span>
+    <button class="btn like" id="likeBtn" title="Like (L)">Like</button>
+    <button class="btn bin" id="binBtn" title="Bin (B)">Bin</button>
+    <span class="sep"></span>
+    <button class="btn problem on" id="modeP" title="Circles mean a problem (R)">Red: problem</button>
+    <button class="btn love" id="modeL" title="Circles mean more of this (G)">Green: love it</button>
+    <span class="sep"></span>
+    <button class="btn" id="cmpBtn" title="Side by side (C)">Compare</button>
+    <button class="btn" id="scoreBtn" title="Scores (S)">Scores</button>
+    <button class="btn" id="exportBtn" title="Save fix list and taste record (E)">Export</button>
+    <button class="btn" id="helpBtn" title="Help (?)">?</button>
+    <span id="saved">Saved</span>
+  </header>
+  <main>
+    <div id="stage">
+      <div id="wrap"><img id="pic" alt=""><svg id="ov"></svg></div>
+      <div id="cmp">
+        <div class="pane"><div class="cap" id="capL"></div><div class="imgbox"><img id="imgL" alt=""></div></div>
+        <div class="pane"><div class="cap" id="capR"></div><div class="imgbox"><img id="imgR" alt=""></div></div>
+      </div>
+      <div class="overlay-top" id="beforeAfter" style="display:none">
+        <span class="meta">Redrawn since you circled it</span>
+        <button class="btn" id="baBefore">Before</button><button class="btn on" id="baAfter">After</button>
+      </div>
+      <div class="zoomctl" id="zoomctl">
+        <button class="btn" id="zOut">&minus;</button><button class="btn" id="zFit">Fit</button><button class="btn" id="zIn">+</button>
+      </div>
+      <div class="hint" id="hint">Drag to circle &middot; scroll to zoom &middot; hold Space or right-drag to move</div>
+    </div>
+    <aside id="side"></aside>
+  </main>
+  <div class="strip" id="strip"></div>
+</div>
+<div class="modal" id="scoreModal"><div class="card" id="scoreCard"></div></div>
+<div class="modal" id="helpModal"><div class="card">
+  <h2>How this works</h2>
+  <ul class="keys">
+    <li><kbd>&larr;</kbd> <kbd>&rarr;</kbd></li><li>Previous and next still</li>
+    <li><kbd>L</kbd></li><li>Like the still</li>
+    <li><kbd>B</kbd></li><li>Bin the still (it is hidden, never deleted; choose Binned in the filter to bring it back)</li>
+    <li>Drag on the picture</li><li>Draw a circle. A note box opens on the right: pick quick labels, type, or dictate (press Fn twice on your Mac)</li>
+    <li><kbd>R</kbd> <kbd>G</kbd></li><li>Red circle = this is wrong. Green circle = more of this</li>
+    <li>Scroll</li><li>Zoom in on tiny mistakes. Hold <kbd>Space</kbd> and drag, or right-drag, to move around</li>
+    <li><kbd>0</kbd></li><li>Fit the whole picture</li>
+    <li><kbd>Delete</kbd></li><li>Remove the selected circle</li>
+    <li><kbd>T</kbd></li><li>Before and after, when a still has been redrawn since you circled it</li>
+    <li><kbd>C</kbd></li><li>Side by side with another model's version; say which is better</li>
+    <li><kbd>S</kbd></li><li>Scores: which model makes the fewest mistakes, and which problems keep coming back</li>
+    <li><kbd>E</kbd></li><li>Export: writes the fix list and your taste record where the AI can read them</li>
+    <li><kbd>Esc</kbd></li><li>Close this, or deselect</li>
+  </ul>
+</div></div>
+<div id="toast"></div>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const PROBLEM_LABELS = ['wrong spot', 'in water', 'floating', 'hidden', "doesn't belong", 'too empty', 'looks broken'];
+const LOVE_LABELS = ['great centrepiece', 'nice detail', 'good ground', 'good people', 'good mood'];
+const FILTERS = [['active', 'Everything except binned'], ['all', 'Everything'], ['unreviewed', 'Not reviewed yet'], ['liked', 'Liked'], ['binned', 'Binned'], ['circled', 'Has circles'], ['open', 'Has open problems'], ['changed', 'Redrawn since circled']];
+
+let sets = [], imgs = [], review = { version: 1, images: {}, wins: [] };
+const ui = { setFilter: 'all', statusFilter: 'active', list: [], idx: 0, mode: 'problem', sel: null, v: { s: 1, x: 0, y: 0 }, nat: { w: 0, h: 0 }, showBefore: false, compare: false, cmpId: null, space: false, drag: null };
+
+function tagsOf(im) {
+  const f = im.file.toLowerCase();
+  let d = 'other';
+  const num = parseInt(f, 10);
+  if (im.set === 'stills-v2-fusion' && num >= 2 && num <= 31) d = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan'][Math.floor((num - 2) / 5)];
+  else {
+    const m = f.match(/^d([1-6])-/) || f.match(/district-([1-6])-/);
+    if (m) d = ['village', 'groves', 'spring', 'souk', 'scholars', 'caravan'][m[1] - 1];
+    else if (/caravanserai/.test(f)) d = 'souk';
+    else for (const [k, re] of [['village', /village/], ['groves', /grove/], ['spring', /spring|waterfall|cave|marsh|herbs/], ['souk', /souk|bakery|fountain|bread/], ['scholars', /scholar|library|kuttab|courtyard|school/], ['caravan', /caravan|fort|gate|camp|rashid/]]) if (re.test(f)) { d = k; break; }
+  }
+  let v = 'moment';
+  if (/cast|every-person/.test(f)) v = 'cast';
+  else if (/overview|all-six|from-above|world-map|the-world/.test(f)) v = 'overview';
+  else if (/three-screens/.test(f)) v = 'screens';
+  else if (/phone/.test(f)) v = 'phone';
+  else if (/laptop/.test(f)) v = 'laptop';
+  else if (/monitor/.test(f)) v = 'monitor';
+  else if (/whole-map|full-map|-map\.|-map$|the-whole|^d\d-map/.test(f)) v = 'map';
+  else if (/interior|library|bakery|kuttab|cave|school|fort|room|downstairs|bedroom/.test(f)) v = 'interior';
+  return { district: d, view: v };
+}
+const title = (im) => im.file.replace(/\.png$/i, '').replace(/^\d+-?/, '').replace(/[-_]+/g, ' ');
+const setLabel = (id) => sets.find((s) => s.id === id)?.label || id;
+const getRec = (id) => review.images[id] || {};
+const ensure = (id) => (review.images[id] ||= { verdict: null, circles: [] });
+const cur = () => ui.list[ui.idx];
+const src = (im) => `/img/${im.set}/${encodeURIComponent(im.file)}?v=${im.hash}`;
+
+let saveT;
+function save() {
+  $('#saved').textContent = 'Saving...'; $('#saved').classList.remove('bad');
+  clearTimeout(saveT);
+  saveT = setTimeout(async () => {
+    try { const r = await fetch('/api/review', { method: 'POST', body: JSON.stringify(review) }); if (!r.ok) throw 0; $('#saved').textContent = 'Saved'; }
+    catch { $('#saved').textContent = 'NOT SAVED'; $('#saved').classList.add('bad'); }
+  }, 250);
+}
+let toastT;
+function toast(msg, ms = 3500) { const t = $('#toast'); t.textContent = msg; t.style.display = 'block'; clearTimeout(toastT); toastT = setTimeout(() => (t.style.display = 'none'), ms); }
+
+const hasProblems = (r) => (r.circles || []).some((c) => c.kind === 'problem' && c.status !== 'fixed');
+const changed = (im) => { const r = getRec(im.id); return !!(r.baseHash && r.circles?.length && r.baseHash !== im.hash); };
+const passes = (im) => {
+  const r = getRec(im.id);
+  switch (ui.statusFilter) {
+    case 'active': return r.verdict !== 'bin';
+    case 'all': return true;
+    case 'unreviewed': return !r.verdict && !(r.circles || []).length;
+    case 'liked': return r.verdict === 'like';
+    case 'binned': return r.verdict === 'bin';
+    case 'circled': return (r.circles || []).length > 0;
+    case 'open': return hasProblems(r);
+    case 'changed': return changed(im);
+  }
+  return true;
+};
+function rebuildList(keepId) {
+  const id = keepId ?? cur()?.id;
+  ui.list = imgs.filter((im) => (ui.setFilter === 'all' || im.set === ui.setFilter) && passes(im));
+  const i = ui.list.findIndex((x) => x.id === id);
+  ui.idx = i >= 0 ? i : Math.min(ui.idx, Math.max(0, ui.list.length - 1));
+}
+
+function renderHeader() {
+  const im = cur();
+  $('#count').textContent = ui.list.length ? `${ui.idx + 1} / ${ui.list.length}` : '0 / 0';
+  $('#title').textContent = im ? `${setLabel(im.set)} · ${title(im)}` : 'Nothing to show with this filter';
+  const r = im ? getRec(im.id) : {};
+  $('#likeBtn').classList.toggle('on', r.verdict === 'like');
+  $('#binBtn').classList.toggle('on', r.verdict === 'bin');
+  $('#modeP').classList.toggle('on', ui.mode === 'problem');
+  $('#modeL').classList.toggle('on', ui.mode === 'love');
+  $('#cmpBtn').classList.toggle('on', ui.compare);
+}
+
+function renderStrip() {
+  const el = $('#strip');
+  el.innerHTML = ui.list.map((im, i) => {
+    const r = getRec(im.id);
+    const p = (r.circles || []).filter((c) => c.kind === 'problem').length, g = (r.circles || []).filter((c) => c.kind === 'love').length;
+    return `<div class="thumb ${i === ui.idx ? 'on' : ''}" data-i="${i}" title="${esc(setLabel(im.set) + ' · ' + title(im))}"><img loading="lazy" src="${src(im)}"><div class="tags">${r.verdict === 'like' ? '<span class="tag l">&#9829;</span>' : ''}${r.verdict === 'bin' ? '<span class="tag b">&times;</span>' : ''}${p ? `<span class="tag p">${p}</span>` : ''}${g ? `<span class="tag g">${g}</span>` : ''}</div></div>`;
+  }).join('');
+  el.querySelector('.thumb.on')?.scrollIntoView({ inline: 'center', block: 'nearest' });
+}
+$('#strip').addEventListener('click', (e) => { const t = e.target.closest('.thumb'); if (t) go(+t.dataset.i); });
+
+function go(i) {
+  if (!ui.list.length) return;
+  ui.idx = (i + ui.list.length) % ui.list.length;
+  ui.sel = null; ui.showBefore = false; ui.cmpId = null;
+  localStorage.setItem('review-last', cur().id);
+  renderAll(true);
+}
+
+function renderAll(reload) {
+  renderHeader(); renderStrip(); renderSide();
+  if (ui.compare) return renderCompare();
+  $('#cmp').classList.remove('show'); $('#wrap').style.display = '';
+  ['#zoomctl', '#hint'].forEach((s) => ($(s).style.display = ''));
+  const im = cur();
+  if (!im) { $('#pic').removeAttribute('src'); $('#ov').innerHTML = ''; return; }
+  const r = getRec(im.id), isChanged = changed(im);
+  $('#beforeAfter').style.display = isChanged && r.before ? 'flex' : 'none';
+  $('#baBefore').classList.toggle('on', ui.showBefore); $('#baAfter').classList.toggle('on', !ui.showBefore);
+  const url = ui.showBefore && r.before ? `/before/${encodeURIComponent(r.before)}` : src(im);
+  const pic = $('#pic');
+  if (reload || pic.getAttribute('src') !== url) {
+    pic.onload = () => { ui.nat = { w: pic.naturalWidth, h: pic.naturalHeight }; if (reload) fit(); applyView(); renderOverlay(); };
+    pic.src = url;
+  } else renderOverlay();
+}
+
+function fit() {
+  const st = $('#stage').getBoundingClientRect(), { w, h } = ui.nat;
+  if (!w) return;
+  const s = Math.min((st.width - 20) / w, (st.height - 20) / h);
+  ui.v = { s, x: (st.width - w * s) / 2, y: (st.height - h * s) / 2 };
+  applyView();
+}
+function applyView() {
+  const { w, h } = ui.nat, w$ = $('#wrap');
+  w$.style.width = w + 'px'; w$.style.height = h + 'px';
+  w$.style.transform = `translate(${ui.v.x}px,${ui.v.y}px) scale(${ui.v.s})`;
+  $('#pic').style.width = w + 'px'; $('#pic').style.height = h + 'px';
+  const ov = $('#ov'); ov.setAttribute('width', w); ov.setAttribute('height', h); ov.setAttribute('viewBox', `0 0 ${w} ${h}`);
+}
+function zoomAt(f, cx, cy) {
+  const st = $('#stage').getBoundingClientRect();
+  cx ??= st.width / 2; cy ??= st.height / 2;
+  const ns = Math.max(0.05, Math.min(60, ui.v.s * f)), k = ns / ui.v.s;
+  ui.v = { s: ns, x: cx - (cx - ui.v.x) * k, y: cy - (cy - ui.v.y) * k };
+  applyView(); renderOverlay();
+}
+const toImg = (e) => { const st = $('#stage').getBoundingClientRect(); return [(e.clientX - st.left - ui.v.x) / ui.v.s, (e.clientY - st.top - ui.v.y) / ui.v.s]; };
+
+function renderOverlay() {
+  const im = cur(), { w, h } = ui.nat;
+  if (!im || !w) return ($('#ov').innerHTML = '');
+  const r = getRec(im.id), s = ui.v.s;
+  $('#ov').innerHTML = (r.circles || []).map((c) => {
+    const cx = ((c.x0 + c.x1) / 2) * w, cy = ((c.y0 + c.y1) / 2) * h, rx = Math.abs(c.x1 - c.x0) * w / 2, ry = Math.abs(c.y1 - c.y0) * h / 2;
+    const br = 11 / s, bx = c.x0 * w + rx * 0.3, by = c.y0 * h + ry * 0.3;
+    return `<g><ellipse class="${c.kind} ${c.status === 'fixed' ? 'fixed' : ''} ${ui.sel === c.id ? 'sel' : ''}" cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}"/><circle class="badge-${c.kind}" cx="${bx}" cy="${by}" r="${br}"/><text x="${bx}" y="${by}" font-size="${13 / s}">${c.n}</text></g>`;
+  }).join('') + '<ellipse id="draft" style="display:none" fill="none" stroke="#fff" stroke-dasharray="5 4"/>';
+}
+
+/* drawing, selecting, panning, zoom */
+const stage = $('#stage');
+stage.addEventListener('contextmenu', (e) => e.preventDefault());
+stage.addEventListener('wheel', (e) => {
+  if (ui.compare) return;
+  e.preventDefault();
+  const st = stage.getBoundingClientRect();
+  zoomAt(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)), e.clientX - st.left, e.clientY - st.top);
+}, { passive: false });
+stage.addEventListener('pointerdown', (e) => {
+  if (ui.compare || !cur() || e.target.closest('.overlay-top,.zoomctl')) return;
+  stage.setPointerCapture(e.pointerId);
+  if (e.button === 2 || e.button === 1 || ui.space) { ui.drag = { type: 'pan', sx: e.clientX, sy: e.clientY, ox: ui.v.x, oy: ui.v.y }; stage.classList.add('panning'); return; }
+  if (e.button !== 0) return;
+  const [x, y] = toImg(e);
+  ui.drag = { type: 'draw', x0: x, y0: y, sx: e.clientX, sy: e.clientY, moved: false };
+});
+stage.addEventListener('pointermove', (e) => {
+  const d = ui.drag; if (!d) return;
+  if (d.type === 'pan') { ui.v.x = d.ox + e.clientX - d.sx; ui.v.y = d.oy + e.clientY - d.sy; applyView(); return; }
+  if (Math.hypot(e.clientX - d.sx, e.clientY - d.sy) > 5) d.moved = true;
+  if (!d.moved) return;
+  const [x, y] = toImg(e), el = $('#draft'); if (!el) return;
+  el.style.display = ''; el.setAttribute('cx', (x + d.x0) / 2); el.setAttribute('cy', (y + d.y0) / 2); el.setAttribute('rx', Math.abs(x - d.x0) / 2); el.setAttribute('ry', Math.abs(y - d.y0) / 2);
+  el.style.stroke = ui.mode === 'problem' ? 'var(--problem)' : 'var(--love)'; el.style.strokeWidth = 3;
+});
+stage.addEventListener('pointerup', async (e) => {
+  const d = ui.drag; ui.drag = null; stage.classList.remove('panning');
+  if (!d || d.type === 'pan') return;
+  const [x, y] = toImg(e), { w, h } = ui.nat, im = cur();
+  if (!d.moved) { // click: select the smallest circle under the pointer
+    const hits = (getRec(im.id).circles || []).filter((c) => { const cx = ((c.x0 + c.x1) / 2) * w, cy = ((c.y0 + c.y1) / 2) * h, rx = Math.abs(c.x1 - c.x0) * w / 2, ry = Math.abs(c.y1 - c.y0) * h / 2; return ((x - cx) / rx) ** 2 + ((y - cy) / ry) ** 2 <= 1; })
+      .sort((a, b) => Math.abs(a.x1 - a.x0) * Math.abs(a.y1 - a.y0) - Math.abs(b.x1 - b.x0) * Math.abs(b.y1 - b.y0));
+    ui.sel = hits[0]?.id ?? null; renderOverlay(); renderSide(); return;
+  }
+  if (Math.abs(x - d.x0) * ui.v.s < 8 || Math.abs(y - d.y0) * ui.v.s < 8) return renderOverlay();
+  const rec = ensure(im.id);
+  if (!rec.before) {
+    try { const r = await (await fetch('/api/snapshot', { method: 'POST', body: JSON.stringify({ id: im.id }) })).json(); rec.baseHash = r.hash; rec.before = r.before; } catch {}
+  }
+  rec.w = w; rec.h = h;
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const c = { id: 'c' + Date.now().toString(36), n: Math.max(0, ...rec.circles.map((k) => k.n)) + 1, kind: ui.mode, x0: clamp(Math.min(x, d.x0) / w), y0: clamp(Math.min(y, d.y0) / h), x1: clamp(Math.max(x, d.x0) / w), y1: clamp(Math.max(y, d.y0) / h), labels: [], note: '', status: 'open', created: new Date().toISOString() };
+  rec.circles.push(c); ui.sel = c.id; save(); renderOverlay(); renderSide(); renderStrip();
+  setTimeout(() => $('#note')?.focus(), 30);
+});
+window.addEventListener('keydown', (e) => { if (e.code === 'Space' && !/TEXTAREA|INPUT|SELECT/.test(e.target.tagName)) { ui.space = true; e.preventDefault(); stage.style.cursor = 'grab'; } });
+window.addEventListener('keyup', (e) => { if (e.code === 'Space') { ui.space = false; stage.style.cursor = ''; } });
+
+/* sidebar */
+function renderSide() {
+  const side = $('#side'), im = cur();
+  if (ui.compare) return renderCompareSide(side, im);
+  if (!im) return (side.innerHTML = '<div class="meta">No stills match this filter. Try "Everything" in the second menu.</div>');
+  const r = getRec(im.id), t = tagsOf(im), circles = r.circles || [], sel = circles.find((c) => c.id === ui.sel);
+  let html = `<div><h3>${esc(setLabel(im.set))}</h3><div style="font-weight:600;margin-top:2px">${esc(title(im))}</div><div class="meta">${esc(im.file)} &middot; ${t.district} &middot; ${t.view}</div></div>`;
+  if (changed(im)) html += `<div class="banner">This still has been redrawn since you circled it. Press <kbd>T</kbd> to flip between before and after, then mark each circle Fixed or Still wrong.</div>`;
+  html += `<div><h3>Circles (${circles.length})</h3><div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">${circles.map((c) => `<div class="circle-item ${c.id === ui.sel ? 'sel' : ''}" data-c="${c.id}"><span class="dot ${c.kind}">${c.n}</span><div style="min-width:0"><div class="meta">${c.kind === 'problem' ? 'Problem' : 'Love it'}${c.kind === 'problem' && c.status !== 'open' ? ' &middot; ' + (c.status === 'fixed' ? 'fixed' : 'still wrong') : ''}${(c.labels || []).length ? ' &middot; ' + esc(c.labels.join(', ')) : ''}</div><div>${esc(c.note) || '<span class="meta">no note yet</span>'}</div></div></div>`).join('') || '<div class="meta">Drag on the picture to draw your first circle.</div>'}</div></div>`;
+  if (sel) {
+    const labels = sel.kind === 'problem' ? PROBLEM_LABELS : LOVE_LABELS;
+    html += `<div class="editor"><h3>Circle ${sel.n} &middot; ${sel.kind === 'problem' ? 'problem' : 'love it'}</h3>
+      <div class="row">${labels.map((l) => `<span class="chip ${(sel.labels || []).includes(l) ? 'on' : ''}" data-l="${esc(l)}">${esc(l)}</span>`).join('')}</div>
+      <textarea id="note" placeholder="${sel.kind === 'problem' ? 'What is wrong here? Type, or press Fn twice to dictate' : 'What is great here?'}">${esc(sel.note)}</textarea>
+      <div class="row"><button class="btn" data-kind="${sel.kind === 'problem' ? 'love' : 'problem'}">Make it ${sel.kind === 'problem' ? 'green' : 'red'}</button></div>
+      ${sel.kind === 'problem' ? `<div><div class="meta" style="margin-bottom:4px">After a fix, only you decide:</div><div class="row"><button class="btn ${sel.status === 'open' ? 'on' : ''}" data-st="open">Open</button><button class="btn ${sel.status === 'fixed' ? 'on' : ''}" data-st="fixed">Fixed</button><button class="btn ${sel.status === 'still-wrong' ? 'on' : ''}" data-st="still-wrong">Still wrong</button></div></div>` : ''}
+      <button class="btn" data-del="1" style="border-color:var(--problem)">Delete this circle</button></div>`;
+  }
+  side.innerHTML = html;
+}
+$('#side').addEventListener('click', (e) => {
+  if (ui.compare) return;
+  const im = cur(); if (!im) return;
+  const item = e.target.closest('[data-c]'); if (item) { ui.sel = item.dataset.c; renderOverlay(); renderSide(); return; }
+  const c = getRec(im.id).circles?.find((k) => k.id === ui.sel); if (!c) return;
+  const chip = e.target.closest('[data-l]'), st = e.target.closest('[data-st]'), kd = e.target.closest('[data-kind]'), del = e.target.closest('[data-del]');
+  if (chip) { const l = chip.dataset.l; c.labels = c.labels.includes(l) ? c.labels.filter((x) => x !== l) : [...c.labels, l]; }
+  else if (st) c.status = st.dataset.st;
+  else if (kd) { c.kind = kd.dataset.kind; c.labels = []; c.status = 'open'; }
+  else if (del) { rec().circles = rec().circles.filter((k) => k.id !== c.id); ui.sel = null; }
+  else return;
+  function rec() { return review.images[im.id]; }
+  save(); renderOverlay(); renderSide(); renderStrip(); renderHeader();
+});
+$('#side').addEventListener('input', (e) => {
+  if (e.target.id !== 'note') return;
+  const c = getRec(cur().id).circles.find((k) => k.id === ui.sel); c.note = e.target.value; save();
+});
+$('#side').addEventListener('focusout', (e) => { if (e.target.id === 'note') { renderStrip(); renderSide(); } });
+
+/* verdicts */
+function verdict(v) {
+  const im = cur(); if (!im) return;
+  const rec = ensure(im.id); rec.verdict = rec.verdict === v ? null : v;
+  save();
+  if (v === 'bin' && rec.verdict === 'bin' && ui.statusFilter === 'active') { const id = im.id; rebuildList(); if (ui.list.length && ui.list[ui.idx]?.id === id) ui.idx = 0; toast('Binned. It is hidden, not deleted. Choose "Binned" in the second menu to bring it back.'); renderAll(true); }
+  else { rebuildList(im.id); renderAll(false); }
+}
+
+/* compare */
+function candidates(im) {
+  const t = tagsOf(im);
+  return imgs.filter((x) => x.set !== im.set).map((x) => { const u = tagsOf(x); return { x, score: (t.district !== 'other' && u.district === t.district ? 2 : 0) + (u.view === t.view ? 2 : 0) }; })
+    .sort((a, b) => b.score - a.score).map((o) => o.x);
+}
+function renderCompare() {
+  const im = cur();
+  $('#wrap').style.display = 'none'; $('#beforeAfter').style.display = 'none';
+  ['#zoomctl', '#hint'].forEach((s) => ($(s).style.display = 'none'));
+  $('#cmp').classList.add('show');
+  if (!im) return;
+  const cands = candidates(im);
+  if (!cands.find((c) => c.id === ui.cmpId)) ui.cmpId = cands[0]?.id ?? null;
+  const other = imgs.find((x) => x.id === ui.cmpId);
+  $('#imgL').src = src(im); $('#capL').textContent = `Left: ${setLabel(im.set)} · ${title(im)}`;
+  if (other) { $('#imgR').src = src(other); $('#capR').textContent = `Right: ${setLabel(other.set)} · ${title(other)}`; } else { $('#imgR').removeAttribute('src'); $('#capR').textContent = 'Nothing to compare with'; }
+  renderSide();
+}
+function renderCompareSide(side, im) {
+  if (!im) return (side.innerHTML = '');
+  const cands = candidates(im), other = imgs.find((x) => x.id === ui.cmpId);
+  const prior = other && review.wins.find((w) => (w.a === im.id && w.b === other.id) || (w.a === other.id && w.b === im.id));
+  const said = prior ? (prior.winner === 'tie' ? 'Neither' : (prior.winner === 'a' ? prior.a : prior.b) === im.id ? 'Left' : 'Right') : null;
+  side.innerHTML = `<div><h3>Side by side</h3><div class="meta" style="margin-top:4px">The right picture is the closest match from another model (same district and kind of view first). Change it here.</div></div>
+    <select id="cmpSel" style="width:100%">${cands.map((c) => `<option value="${esc(c.id)}" ${c.id === ui.cmpId ? 'selected' : ''}>${esc(setLabel(c.set))} · ${esc(title(c))}</option>`).join('')}</select>
+    <div class="row"><button class="btn" id="cmpPrev">&#9664; Other</button><button class="btn" id="cmpNext">Other &#9654;</button></div>
+    <h3>Which is better?</h3>
+    <div class="row"><button class="btn ${said === 'Left' ? 'on' : ''}" data-w="a">Left is better</button><button class="btn ${said === 'Right' ? 'on' : ''}" data-w="b">Right is better</button><button class="btn ${said === 'Neither' ? 'on' : ''}" data-w="tie">Neither</button></div>
+    <div class="meta">${said ? 'You picked: ' + said : 'Not decided yet'}. Picks feed the scores.</div>`;
+  $('#cmpSel').onchange = (e) => { ui.cmpId = e.target.value; renderCompare(); };
+  const step = (d) => { const i = cands.findIndex((c) => c.id === ui.cmpId); ui.cmpId = cands[(i + d + cands.length) % cands.length].id; renderCompare(); };
+  $('#cmpPrev').onclick = () => step(-1); $('#cmpNext').onclick = () => step(1);
+  side.querySelectorAll('[data-w]').forEach((b) => (b.onclick = () => {
+    if (!other) return;
+    review.wins = review.wins.filter((w) => !((w.a === im.id && w.b === other.id) || (w.a === other.id && w.b === im.id)));
+    review.wins.push({ a: im.id, b: other.id, winner: b.dataset.w, at: new Date().toISOString() });
+    save(); renderCompareSide(side, im); toast('Saved.');
+  }));
+}
+
+/* scores */
+function scores() {
+  const rows = sets.map((s) => {
+    let liked = 0, binned = 0, reviewed = 0, prob = 0, open = 0, love = 0, wins = 0, losses = 0;
+    for (const im of s.images) {
+      const r = getRec(`${s.id}/${im.file}`);
+      if (r.verdict === 'like') liked++; if (r.verdict === 'bin') binned++;
+      const ps = (r.circles || []).filter((c) => c.kind === 'problem'); prob += ps.length; open += ps.filter((c) => c.status !== 'fixed').length; love += (r.circles || []).filter((c) => c.kind === 'love').length;
+      if (r.verdict || (r.circles || []).length) reviewed++;
+    }
+    for (const w of review.wins) { const sa = w.a.split('/')[0], sb = w.b.split('/')[0]; if (w.winner === 'tie') continue; const win = w.winner === 'a' ? sa : sb, lose = w.winner === 'a' ? sb : sa; if (win === s.id) wins++; if (lose === s.id) losses++; }
+    return { s, n: s.images.length, liked, binned, reviewed, prob, open, love, wins, losses };
+  });
+  const labelBy = {}; const total = {};
+  for (const [id, r] of Object.entries(review.images)) for (const c of r.circles || []) if (c.kind === 'problem') for (const l of c.labels || []) { total[l] = (total[l] || 0) + 1; (labelBy[l] ||= {})[id.split('/')[0]] = ((labelBy[l] ||= {})[id.split('/')[0]] || 0) + 1; }
+  const f = (x, d = 1) => (Number.isFinite(x) ? x.toFixed(d) : '-');
+  $('#scoreCard').innerHTML = `<h2>Which model makes the fewest mistakes</h2>
+    <table><tr><th>Model</th><th class="num">Screens</th><th class="num">Reviewed</th><th class="num">Liked</th><th class="num">Binned</th><th class="num">Problems</th><th class="num">Per reviewed screen</th><th class="num">Still open</th><th class="num">Love circles</th><th class="num">Wins</th><th class="num">Losses</th></tr>
+    ${rows.map((r) => `<tr><td>${esc(r.s.label)}</td><td class="num">${r.n}</td><td class="num">${r.reviewed}</td><td class="num">${r.liked}</td><td class="num">${r.binned}</td><td class="num">${r.prob}</td><td class="num">${r.reviewed ? f(r.prob / r.reviewed) : '-'}</td><td class="num">${r.open}</td><td class="num">${r.love}</td><td class="num">${r.wins}</td><td class="num">${r.losses}</td></tr>`).join('')}</table>
+    <div class="meta" style="margin:8px 0 16px">Only screens you have liked, binned or circled count as reviewed, so a model is not scored on screens you have not looked at.</div>
+    <h2>Problems that keep coming back</h2>
+    ${Object.keys(total).length ? `<table><tr><th>Problem</th><th class="num">Total</th>${sets.map((s) => `<th class="num">${esc(s.label)}</th>`).join('')}</tr>${Object.entries(total).sort((a, b) => b[1] - a[1]).map(([l, n]) => `<tr><td>${esc(l)}</td><td class="num">${n}</td>${sets.map((s) => `<td class="num">${labelBy[l][s.id] || ''}</td>`).join('')}</tr>`).join('')}</table>` : '<div class="meta">No labelled problems yet. Labels you click on red circles are counted here; the ones that repeat become rules.</div>'}`;
+  $('#scoreModal').classList.add('show');
+}
+
+/* export */
+async function doExport() {
+  toast('Exporting...');
+  try {
+    const r = await (await fetch('/api/export', { method: 'POST' })).json();
+    toast(`Saved. ${r.open} open problem${r.open === 1 ? '' : 's'}, ${r.liked} liked, ${r.binned} binned. Files: docs/review-tool/data/fix-list.md and taste.md (circle crops in data/crops).`, 7000);
+  } catch { toast('Export failed. Is the tool still running?'); }
+}
+
+/* wiring */
+$('#prev').onclick = () => go(ui.idx - 1); $('#next').onclick = () => go(ui.idx + 1);
+$('#likeBtn').onclick = () => verdict('like'); $('#binBtn').onclick = () => verdict('bin');
+$('#modeP').onclick = () => { ui.mode = 'problem'; renderHeader(); }; $('#modeL').onclick = () => { ui.mode = 'love'; renderHeader(); };
+$('#cmpBtn').onclick = toggleCompare; $('#scoreBtn').onclick = scores; $('#exportBtn').onclick = doExport; $('#helpBtn').onclick = () => $('#helpModal').classList.add('show');
+$('#zIn').onclick = () => zoomAt(1.4); $('#zOut').onclick = () => zoomAt(1 / 1.4); $('#zFit').onclick = fit;
+$('#baBefore').onclick = () => { ui.showBefore = true; renderAll(false); }; $('#baAfter').onclick = () => { ui.showBefore = false; renderAll(false); };
+document.querySelectorAll('.modal').forEach((m) => m.addEventListener('click', (e) => { if (e.target === m) m.classList.remove('show'); }));
+function toggleCompare() { ui.compare = !ui.compare; ui.sel = null; renderAll(true); }
+$('#setSel').onchange = (e) => { ui.setFilter = e.target.value; rebuildList(); ui.idx = Math.min(ui.idx, ui.list.length - 1); renderAll(true); };
+$('#filtSel').onchange = (e) => { ui.statusFilter = e.target.value; rebuildList(); renderAll(true); };
+window.addEventListener('resize', () => { if (!ui.compare) { fit(); renderOverlay(); } });
+window.addEventListener('keydown', (e) => {
+  if (/TEXTAREA|INPUT|SELECT/.test(e.target.tagName) || e.metaKey || e.ctrlKey || e.altKey) { if (e.key === 'Escape') e.target.blur(); return; }
+  const k = e.key.toLowerCase();
+  if (k === 'escape') { document.querySelectorAll('.modal.show').forEach((m) => m.classList.remove('show')); if (ui.sel) { ui.sel = null; renderOverlay(); renderSide(); } }
+  else if (k === 'arrowright') go(ui.idx + 1); else if (k === 'arrowleft') go(ui.idx - 1);
+  else if (k === 'l') verdict('like'); else if (k === 'b') verdict('bin');
+  else if (k === 'r') { ui.mode = 'problem'; renderHeader(); } else if (k === 'g') { ui.mode = 'love'; renderHeader(); }
+  else if (k === 'c') toggleCompare(); else if (k === 's') scores(); else if (k === 'e') doExport();
+  else if (k === '0') fit(); else if (k === '+' || k === '=') zoomAt(1.4); else if (k === '-') zoomAt(1 / 1.4);
+  else if (k === '?' || k === '/') $('#helpModal').classList.add('show');
+  else if (k === 't') { const im = cur(); if (im && changed(im)) { ui.showBefore = !ui.showBefore; renderAll(false); } }
+  else if ((k === 'delete' || k === 'backspace') && ui.sel) { const rec = review.images[cur().id]; rec.circles = rec.circles.filter((c) => c.id !== ui.sel); ui.sel = null; save(); renderOverlay(); renderSide(); renderStrip(); }
+});
+
+async function init() {
+  [sets, review] = await Promise.all([fetch('/api/sets').then((r) => r.json()), fetch('/api/review').then((r) => r.json())]);
+  review.images ||= {}; review.wins ||= [];
+  imgs = sets.flatMap((s) => s.images.map((i) => ({ id: i.id, set: s.id, file: i.file, hash: i.hash })));
+  $('#setSel').innerHTML = `<option value="all">All models (${imgs.length})</option>` + sets.map((s) => `<option value="${esc(s.id)}">${esc(s.label)} (${s.images.length})</option>`).join('');
+  $('#filtSel').innerHTML = FILTERS.map(([v, l]) => `<option value="${v}">${l}</option>`).join('');
+  rebuildList(localStorage.getItem('review-last'));
+  renderAll(true);
+}
+init();
+</script>
+</body>
+</html>

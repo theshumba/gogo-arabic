@@ -22,3 +22,8 @@ contracts/
 
 # Automatic build log: built from private AI chats, never commit (repo is public)
 docs/journal/build-log.md
+
+# Review tool scratch output (circle crops and crop job list); the taste record and before copies are kept
+docs/review-tool/data/crops/
+docs/review-tool/data/crop-jobs.json
+docs/review-tool/data/*.tmp
