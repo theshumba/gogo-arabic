@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Go-Go Arabic · A village made in Blender</title>
+<style>
+:root{--bg:#171c1b;--surface:#232b28;--line:#3e4b43;--text:#f4eedf;--muted:#b9c1b7;--accent:#e4be76;--ink:#252017;--focus:#fff1b9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1376px;margin:auto;padding:36px 32px}header{display:flex;justify-content:space-between;gap:24px;align-items:end;margin-bottom:22px}
+h1{font-size:clamp(25px,3vw,40px);letter-spacing:-.04em;font-weight:600;margin:6px 0}p{color:var(--muted);margin:5px 0;max-width:760px}.eyebrow{color:var(--accent);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 16px}button{font:inherit;color:var(--text);border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:10px 16px;cursor:pointer}
+button[aria-pressed=true]{background:var(--accent);color:var(--ink);border-color:var(--accent)}button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.stage{background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}figure{margin:0}img{display:block;width:100%;height:auto;image-rendering:pixelated}#model{image-rendering:auto}
+.caption{padding:16px 20px;display:flex;gap:24px;justify-content:space-between;align-items:center}.caption p{font-size:14px}.caption strong{font-size:16px;font-weight:500}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line)}.compare figure{background:var(--surface)}figcaption{padding:12px 16px;color:var(--muted);font-size:14px}
+[hidden]{display:none!important}.note{margin-top:20px;font-size:14px}a{color:var(--accent)}
+@media(max-width:650px){main{padding:24px 12px}header{display:block}.compare{grid-template-columns:1fr}.caption{align-items:start;gap:12px}button{font-size:14px;padding:9px 12px}}
+</style>
+<main>
+<header><div><div class="eyebrow">Go-Go Arabic · Blender example</div><h1>A little more depth. A little more life.</h1><p>A village built in 3D, with your hand-drawn cast. Watch the water and palm leaves, then see the same buildings from another angle.</p></div></header>
+<nav aria-label="Choose a view">
+<button data-view="village" aria-pressed="true">Blender village</button>
+<button data-view="compare" aria-pressed="false">Existing look beside it</button>
+<button data-view="model" aria-pressed="false">See the 3D model</button>
+</nav>
+<section class="stage" id="village-view">
+<img id="village" src="{{ANIMATION}}" alt="A small desert village with flat-roofed houses, a dome, a bread stall, well, palms, rippling pool and four faceless characters.">
+<div class="caption"><div><strong>One small corner of the world</strong><p>Moving water, swaying palms, solid buildings and shadows. The characters keep their original pixel size.</p></div><button id="motion" aria-pressed="true">Pause animation</button></div>
+</section>
+<section class="stage" id="compare-view" hidden>
+<div class="compare"><figure><img src="{{BEFORE}}" alt="The existing approved pixel-art village."><figcaption>Existing approved look</figcaption></figure><figure><img id="compare-image" src="{{ANIMATION}}" alt="The new Blender village example."><figcaption>Blender example, a different village layout</figcaption></figure></div>
+<div class="caption"><p>This compares the two art approaches. The Blender example has a taller view and different placement.</p></div>
+</section>
+<section class="stage" id="model-view" hidden>
+<img id="model" src="{{MODEL}}" alt="The same village geometry seen from a second, diagonal camera angle without the flat characters.">
+<div class="caption"><div><strong>The same scene, from another angle</strong><p>These are real 3D objects. We can reuse them, change their colours and light them from a different direction.</p></div></div>
+</section>
+<p class="note">Art experiment only. This is a rendered animation, not a playable 3D world. The current game has not been changed.</p>
+</main>
+<script>
+const animation='{{ANIMATION}}', still='{{STILL}}';
+const buttons=[...document.querySelectorAll('[data-view]')];
+buttons.forEach(button=>button.addEventListener('click',()=>{
+  buttons.forEach(b=>{b.setAttribute('aria-pressed',String(b===button));document.getElementById(b.dataset.view+'-view').hidden=b!==button});
+}));
+const motion=document.getElementById('motion');
+function setMotion(playing){
+  motion.setAttribute('aria-pressed',String(playing));motion.textContent=playing?'Pause animation':'Play animation';
+  for(const id of ['village','compare-image'])document.getElementById(id).src=playing?animation:still;
+}
+motion.addEventListener('click',()=>setMotion(motion.getAttribute('aria-pressed')!=='true'));
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)setMotion(false);
+</script>
+</html>
