@@ -155,4 +155,14 @@ The village became a real Blender scene: two houses, a dome, a bread stall, a we
 
 The Desktop viewer, `Go-Go Arabic - Blender Example.html`, contains everything it needs. It shows the animated village, the existing approved look beside it, and the same 3D scene from another angle. The two village layouts differ, so this compares art approaches rather than identical placements. The still also appears in Stillroom, with a list of the things in the picture for circling. This is an art experiment, not a change to the playable game or an approved replacement look. No Higgsfield subscription or paid generation was used.
 
-**Where the story stands.** The Blender village example is ready for Melusi's verdict. Stillroom continues to collect his preferences across the other still sets; no approval of the Blender look has been assumed.
+## 21 · Keep the look, fill it with life (1 Oct)
+
+The Blender example clarified what Melusi did not mean. He wanted to keep the old pixel look: "i just want it to be more full and fun". The world had improved, but still felt flat and short of details. His request was broader than finding another asset pack: investigate paid and free tools, GitHub projects, open-source resources and downloadable assets beyond itch.io, and show what Codex could actually make itself.
+
+The response kept the current village and made ten small original pixel animations: an oven with fire and smoke, a steaming tea table, a working loom, a moving banner, a lantern, reeds, a faceless fish, dust, water ripples and drying laundry. Selected pieces were placed in the same village as a before-and-after art study. The loom stayed in the gallery because squeezing it into that small screen hid existing scenery. Two other previews showed the fountain and smoke already owned in the Kenmi library, clearly distinguished from the new work.
+
+The research favoured using existing assets and original drawing first, Pixelorama as a free editor, Aseprite as an optional paid editing tool, and PixelLab as a pixel-specific AI service to trial before spending on volume. PixelOver was another candidate for repeated cloth and plant motion. The findings also covered Tiled, LDtk, Piskel, Phaser examples, Kenney, OpenGameArt and a paid GameDev Market desert pack. Sources, prices where verified, limitations and rights notes live beside the examples. Two CC0 water samples and Kenney's RPG sound pack were downloaded; three sound previews can be played in the viewer. No paid service was used.
+
+The Desktop file `Go-Go Arabic - A Fuller World.html` brings together the animations, the existing village with added life, the research and an export of the original animation pack. The game itself has not changed. More beautiful places will need deliberate clusters of work and activity, not just extra objects scattered everywhere.
+
+**Where the story stands.** The approved pixel look stays. Melusi can judge the original animation samples and village study, then choose which details should become part of the playable world. The 3D-rendered village direction is closed.

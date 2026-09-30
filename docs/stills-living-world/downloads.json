@@ -1,0 +1,33 @@
+[
+  {
+    "url": "https://opengameart.org/sites/default/files/Water16x16.png",
+    "path": "asset-library/art/research-2026-10-01/Water16x16.png",
+    "source": "https://opengameart.org/content/water16x16",
+    "author": "GrumpyDiamond",
+    "licence": "CC0",
+    "checked": "2026-10-01",
+    "bytes": 940,
+    "sha256": "c49219a70daed00d480a9452a62f6463d4011a7d31258b6bc6751124b9f686a4"
+  },
+  {
+    "url": "https://opengameart.org/sites/default/files/water_00_strip4.png",
+    "path": "asset-library/art/research-2026-10-01/water_00_strip4.png",
+    "source": "https://opengameart.org/content/animated-water-platformer-16x16",
+    "author": "InThePixel",
+    "licence": "CC0",
+    "checked": "2026-10-01",
+    "bytes": 322,
+    "sha256": "152bc2729ebe3901adde899ab46ce7ee8d8b01071a6d26d80522e58644dcffd3"
+  },
+  {
+    "url": "https://kenney.nl/media/pages/assets/rpg-audio/8e99002d76-1677590336/kenney_rpg-audio.zip",
+    "path": "asset-library/audio/sfx/kenney/rpg-audio/kenney_rpg-audio.zip",
+    "source": "https://kenney.nl/assets/rpg-audio",
+    "author": "Kenney",
+    "licence": "CC0",
+    "checked": "2026-10-01",
+    "bytes": 964837,
+    "sha256": "6dbeaf8544da958d8f2adcb4a4a4b76c1ade34a05f8ab9edccd327da7375f38b",
+    "audio_files": 52
+  }
+]

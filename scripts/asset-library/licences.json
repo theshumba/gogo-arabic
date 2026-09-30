@@ -340,6 +340,26 @@
     },
     "art/kenmi-latest/Cute_Fantasy_Desert": {
       "note": "Latest version, downloaded 27 Sep 2026. Identical to public/assets/kenmi/desert."
+    },
+    "art/research-2026-10-01/Water16x16.png": {
+      "use": "commercial",
+      "licence": "CC0",
+      "tile": 16,
+      "source": "https://opengameart.org/content/water16x16",
+      "note": "GrumpyDiamond. Downloaded 1 Oct 2026; research sample only, not integrated. Preserve the approved pond colour."
+    },
+    "art/research-2026-10-01/water_00_strip4.png": {
+      "use": "commercial",
+      "licence": "CC0",
+      "tile": 16,
+      "source": "https://opengameart.org/content/animated-water-platformer-16x16",
+      "note": "InThePixel. Four-frame side-view strip. Motion reference, not a top-down pond replacement."
+    },
+    "audio/sfx/kenney/rpg-audio": {
+      "use": "commercial",
+      "licence": "CC0, included License.txt verified",
+      "source": "https://kenney.nl/assets/rpg-audio",
+      "note": "Downloaded 1 Oct 2026; 52 OGG files in archive. Door, page and coin samples in the living-world viewer. Not integrated into the game."
     }
   }
 }
