@@ -42,7 +42,7 @@ function scan() {
   for (const name of fs.readdirSync(DOCS).filter((n) => /^stills/.test(n)).sort()) {
     const base = path.join(DOCS, name);
     if (!fs.statSync(base).isDirectory()) continue;
-    const sub = pngs(path.join(base, 'png')).length ? 'png' : 'out';
+    const sub = pngs(path.join(base, 'png')).length ? 'png' : pngs(path.join(base, 'out')).length ? 'out' : '';
     const files = pngs(path.join(base, sub));
     if (!files.length) continue;
     sets.push({ id: name, label: NAMES[name] || name, sub, images: files.map((f) => ({ id: `${name}/${f}`, file: f, hash: sha(path.join(base, sub, f)) })) });
@@ -76,7 +76,22 @@ function loadOpus61() {
   } catch { return null; }
 }
 
+function thingsHere(setId, file, circle, w, h) {
+  try {
+    const d = JSON.parse(fs.readFileSync(path.join(DOCS, setId, 'things.json'), 'utf8'));
+    const e = d.screens?.[file];
+    if (!e) return null;
+    const zoom = e.zoom || 1, sq = e.squarePx || 16, [cx, cy] = e.camera || [0, 0];
+    const t = (px, py) => [(cx + px / zoom) / sq, (cy + py / zoom) / sq];
+    const [tx0, ty0] = t(circle.x0 * w, circle.y0 * h), [tx1, ty1] = t(circle.x1 * w, circle.y1 * h);
+    const inside = (e.things || []).filter((k) => k.x < tx1 && k.x + (k.w || 1) > tx0 && k.y < ty1 && k.y + (k.h || 1) > ty0).map((k) => `${k.name}${k.kind ? ` (${k.kind})` : ''}${k.note ? ` [${k.note}]` : ''} at square ${k.x},${k.y}`);
+    return { district: e.label || '', squares: `${tx0.toFixed(1)},${ty0.toFixed(1)} to ${tx1.toFixed(1)},${ty1.toFixed(1)}`, people: inside, things: true };
+  } catch { return null; }
+}
+
 function whatIsHere(setId, file, circle, w, h) {
+  const g = thingsHere(setId, file, circle, w, h);
+  if (g) return g;
   if (setId !== 'stills-v2-opus61') return null;
   const o = loadOpus61();
   const e = o?.manifest.find((m) => m.file === file);
@@ -93,12 +108,15 @@ function whatIsHere(setId, file, circle, w, h) {
   return { district: dist.title, squares: `${tx0.toFixed(1)},${ty0.toFixed(1)} to ${tx1.toFixed(1)},${ty1.toFixed(1)}`, people };
 }
 
-const pyCrop = (jobs) => new Promise((resolve) => {
+const pyCrop = (all) => new Promise((resolve) => {
+  const jobs = all.filter((j) => !fs.existsSync(j.out));
   if (!jobs.length) return resolve();
   const jf = path.join(DATA, 'crop-jobs.json');
   fs.writeFileSync(jf, JSON.stringify(jobs));
   execFile('python3', [path.join(HERE, 'crop.py'), jf], (err) => { if (err) console.error('crop failed', err.message); resolve(); });
 });
+
+const cropName = (id, c, imgHash) => `${id.replace(/[\\/]/g, '__').replace(/\.png$/i, '')}__${c.id}__${crypto.createHash('sha1').update([c.x0, c.y0, c.x1, c.y1, imgHash].join()).digest('hex').slice(0, 6)}.png`;
 
 async function exportAll() {
   const review = readReview();
@@ -120,6 +138,7 @@ async function exportAll() {
     if (rec.verdict === 'like') liked.push(id);
     if (rec.verdict === 'bin') binned.push(id);
     const dir = path.join(DOCS, set.id, set.sub);
+    const imgHash = set.images.find((i) => i.file === file)?.hash || '';
     const imgPath = safeJoin(dir, file);
     if (!imgPath || !fs.existsSync(imgPath)) continue;
     const w = rec.w || 0, h = rec.h || 0;
@@ -127,17 +146,17 @@ async function exportAll() {
     for (const c of rec.circles || []) {
       for (const l of c.labels || []) labelCount[l] = (labelCount[l] || 0) + (c.kind === 'problem' ? 1 : 0);
       if (c.kind === 'love') love.push({ id, c });
-      jobs.push({ src: imgPath, out: path.join(CROPS, `${id.replace(/[\\/]/g, '__')}__${c.id}.png`), box: [c.x0, c.y0, c.x1, c.y1], kind: c.kind });
+      jobs.push({ src: imgPath, out: path.join(CROPS, cropName(id, c, imgHash)), box: [c.x0, c.y0, c.x1, c.y1], kind: c.kind });
     }
     if (!problems.length) continue;
-    fixLines.push(`## ${set.label} · ${file}`, '', `File: docs/${set.id}/${set.sub}/${file}${rec.baseHash && set.images.find((i) => i.file === file)?.hash !== rec.baseHash ? ' (redrawn since circled)' : ''}`, '');
+    fixLines.push(`## ${set.label} · ${file}`, '', `File: ${['docs', set.id, set.sub, file].filter(Boolean).join('/')}${rec.baseHash && set.images.find((i) => i.file === file)?.hash !== rec.baseHash ? ' (redrawn since circled)' : ''}`, '');
     problems.forEach((c) => {
       open++;
       const here = w && h ? whatIsHere(setId, file, c, w, h) : null;
       fixLines.push(`- **Circle ${c.n}** ${c.status === 'still-wrong' ? '(marked still wrong after a fix) ' : ''}${(c.labels || []).length ? `[${c.labels.join(', ')}] ` : ''}${c.note ? `"${c.note}"` : '(no note)'}`);
       if (w && h) fixLines.push(`  - Pixels ${Math.round(c.x0 * w)},${Math.round(c.y0 * h)} to ${Math.round(c.x1 * w)},${Math.round(c.y1 * h)} of ${w}x${h}`);
-      if (here) fixLines.push(`  - ${here.district}, squares ${here.squares}${here.people.length ? `; people inside: ${here.people.join('; ')}` : '; no people inside (props are not in the composition list, look at the crop)'}`);
-      fixLines.push(`  - Crop: docs/review-tool/data/crops/${id.replace(/[\\/]/g, '__')}__${c.id}.png`);
+      if (here) fixLines.push(`  - ${here.district ? here.district + ', ' : ''}squares ${here.squares}${here.people.length ? `; inside: ${here.people.join('; ')}` : (here.things ? '; nothing from the things list inside, look at the crop' : '; no people inside (props are not in the composition list, look at the crop)')}`);
+      fixLines.push(`  - Crop: docs/review-tool/data/crops/${cropName(id, c, imgHash)}`);
     });
     fixLines.push('');
   }
@@ -169,7 +188,7 @@ const server = http.createServer(async (req, res) => {
     if (p === '/favicon.ico') return send(res, 204, '', 'image/x-icon');
     if (p === '/api/sets') return send(res, 200, JSON.stringify(scan()));
     if (p === '/api/review' && req.method === 'GET') return send(res, 200, JSON.stringify(readReview()));
-    if (p === '/api/review' && req.method === 'POST') { writeReview(JSON.parse(await body(req))); return send(res, 200, '{"ok":true}'); }
+    if (p === '/api/review' && req.method === 'POST') { writeReview(JSON.parse(await body(req))); send(res, 200, '{"ok":true}'); exportAll().catch((e) => console.error('auto-export failed', e.message)); return; }
     if (p === '/api/snapshot' && req.method === 'POST') {
       const { id } = JSON.parse(await body(req));
       const [setId, ...rest] = id.split('/');

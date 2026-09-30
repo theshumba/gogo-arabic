@@ -60,6 +60,19 @@ A second, fresh Opus run on the same brief (`docs/stills-opus-fresh-test/`) conf
 
 SWE-2 (Devin's free model) was also tried on the big-district brief (`docs/stills-v2-swe2/`) and Melusi rejected it outright. Do not use or suggest SWE-2 for look and feel work; Sonnet 5.5 builds.
 
+## Melusi's taste record and the review tool
+
+Melusi reviews stills in a local tool (`docs/review-tool/`, double-click `Review Stills.command`). He likes or bins whole screens, circles problems in red, circles things he loves in green, compares models side by side, and marks fixes Fixed or Still wrong himself. The tool rewrites these files on every save:
+- `docs/review-tool/data/taste.md`: liked and binned screens, green circles, problems that repeat, which model won each comparison.
+- `docs/review-tool/data/fix-list.md`: every open red circle with its position, a zoomed crop in `data/crops/`, and the squares and things inside it.
+
+Before drawing any new stills or changing any look, read both files if they exist and open the pictures they name. Build toward the liked and the green, away from the binned, and never repeat a mistake on the fix list. Stills he puts in any `docs/stills*` folder (PNGs in `png/`, `out/` or the folder itself) appear in the tool automatically, so consider those too.
+
+Rules for working with it:
+- Never edit `review.json` and never mark a circle fixed. Redraw the still and leave its circles open; the tool notices the redraw and offers him before and after.
+- Every new stills builder writes `things.json` next to its stills, generated from the same placement data it draws with, so a circle can be matched to the exact thing inside it. Format: `{ "screens": { "<file.png>": { "label", "squarePx": 16, "zoom", "camera": [x, y] (top-left of the view in native px of the full map), "things": [ { "name", "kind", "x", "y", "w", "h", "note" } ] } } }`, with squares as units.
+- A problem label that keeps repeating across screens or models becomes a rule here and a check in the builder.
+
 ## Screen size and district size
 
 A bigger screen sees more world, not a bigger picture: pick a whole-number zoom so a square is about the same real size everywhere (phone about 22x11 squares visible, laptop about 30x19, big monitor about 40x22), never less than 20x12 and never more than about 40x24. The game fills the whole window. Every district's main area must be much bigger than any screen (about 60x40 to 100x60 squares plus connected maps and interiors), with the camera locked on the player. Stills should show the same spot at phone, laptop and monitor size, each district as a full zoomed-out map, and a few laptop-size moments.

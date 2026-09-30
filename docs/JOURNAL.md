@@ -133,4 +133,12 @@ The part that turns circles into fixes is Export. It writes a fix list naming ev
 
 It was tested end to end in Chrome before he saw it: drawing, labelling, zooming, liking, binning, side by side, the scores, export, and before and after.
 
-**Where the story stands.** The review tool is ready for Melusi to use. Next: he reviews the stills, gives his verdict on Opus 6.1 against Fusion, and exports; then the repeated problems become automatic checks in `gogo-world-look` and the stills get fixed from his circles.
+## 18 · Taking it to Codex, and Astra (30 Sep, night)
+
+Melusi decided to carry on in his Codex CLI and wanted it to know everything, to use any stills he adds in future, and to get a prompt to try a new model, Astra, on the same big-district brief. Three things followed.
+
+First, the tool stopped waiting for him to press Export: every time he likes, bins or circles something, it rewrites his fix list and his taste record by itself, so they are always current. Second, anything he drops into a `docs/stills...` folder shows up in the tool on its own, even loose PNGs without a special subfolder, and the taste record tells every AI to look at it. Third, every new set of stills must now save a list of everything it placed on each square, in a simple agreed format, so a circle on a camel, a ladder or a tree can be matched to that exact thing. Until now only Opus 6.1 had a list, and it only held people.
+
+Codex reads the project notes whenever it starts in the repo, and the skill is linked into it, so both were updated: read the taste record and fix list before drawing anything, never mark a circle fixed, and always write the things list. A handoff file (`docs/handoffs/2026-09-30-review-tool-and-stills.md`) gives a fresh Codex session the whole state in one place. The Astra prompt (`docs/ASTRA-TEST-PROMPT.md`) asks for the same six districts, three screen sizes, story moments, overview and cast as the Opus 6.1 test, into `docs/stills-v2-astra/`, and tells Astra to read his taste record first, to save the things list, and to report whether it found his record.
+
+**Where the story stands.** The review tool is ready for Melusi to use and Codex knows the whole picture. Astra is about to draw its version of the stills. Next: he reviews the stills, gives his verdict on Opus 6.1 against Fusion (and Astra when it lands); then the repeated problems become automatic checks in `gogo-world-look` and the stills get fixed from his circles.

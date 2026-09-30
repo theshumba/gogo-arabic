@@ -17,9 +17,12 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Melusi approved the stills on 29 Sep 2026 ("exactly what I wanted"). For any look or feel work: measure the reference first, show stills built from real assets at one pixel size, and only then change the game. Characters are hand-authored pixel grids in `sprites.py`, not generated or resized art.
 
 ## Review tool (Melusi circles what is wrong in the stills)
-- `docs/review-tool/`: double-click `Review Stills.command` (or `node docs/review-tool/server.mjs`, port 3171, `NO_OPEN=1` to skip opening a browser). It lists every `docs/stills*` folder (`png/` if present, else `out/`), so a new stills folder appears by itself.
-- His work is saved in `docs/review-tool/data/review.json` (verdicts, circles, notes, statuses, model comparisons). Export (the E key or button) writes `data/fix-list.md` (open red circles with pixel position, circled crops in `data/crops/`, and for `stills-v2-opus61` the map squares and people inside), and `data/taste.md` (liked, binned, green circles, repeated problem labels, comparison wins).
-- When asked to fix stills, read `data/fix-list.md` first and look at each crop. Redraw the still, then leave every circle open: only Melusi marks a circle Fixed. Never edit `review.json` status fields yourself. Build new stills so each one also saves a list of what stands on every square (see `stills-v2-opus61/composition.json`), so circles can be matched to things.
+- `docs/review-tool/`: double-click `Review Stills.command` (or `node docs/review-tool/server.mjs`, port 3171, `NO_OPEN=1` to skip opening a browser). It lists every `docs/stills*` folder, so a new stills folder appears by itself.
+- Folders may hold PNGs in `png/`, `out/` or the folder itself. His work is saved in `docs/review-tool/data/review.json` (verdicts, circles, notes, statuses, model comparisons). Every save also rewrites `data/fix-list.md` (open red circles with pixel position, circled crops in `data/crops/`, and the map squares and things inside) and `data/taste.md` (liked, binned, green circles, repeated problem labels, comparison wins).
+- **Before drawing any new stills or changing any look, read `data/taste.md` and `data/fix-list.md` if they exist and open the pictures they name.** Build toward the liked and green, away from the binned, never repeat a fix-list mistake.
+- When asked to fix stills, read `data/fix-list.md` first and look at each crop. Redraw the still, then leave every circle open: only Melusi marks a circle Fixed. Never edit `review.json` yourself.
+- Every new stills builder writes `things.json` next to its stills, generated from its own placement data (format in `docs/ASTRA-TEST-PROMPT.md`), so circles can be matched to things. Older sets without it only get pixel positions and crops (`stills-v2-opus61` uses its manifest and composition list).
+- Latest state and next steps: `docs/handoffs/2026-09-30-review-tool-and-stills.md`.
 - Problems that repeat in `taste.md` become rules: add them to the `gogo-world-look` skill and to the checks in the stills builder.
 
 ## Journal (automatic, never manual)
