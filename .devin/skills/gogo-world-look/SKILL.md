@@ -62,7 +62,7 @@ SWE-2 (Devin's free model) was also tried on the big-district brief (`docs/still
 
 ## Melusi's taste record and the review tool
 
-Melusi reviews stills in a local tool (`docs/review-tool/`, double-click `Review Stills.command`). He likes or bins whole screens, circles problems in red, circles things he loves in green, compares models side by side, and marks fixes Fixed or Still wrong himself. The tool rewrites these files on every save:
+Melusi reviews stills in a local tool (`docs/review-tool/`, double-click `Stillroom.command`). He likes or bins whole screens, circles problems in red, circles things he loves in green, compares models side by side, and marks fixes Fixed or Still wrong himself. The tool rewrites these files on every save:
 - `docs/review-tool/data/taste.md`: liked and binned screens, green circles, problems that repeat, which model won each comparison.
 - `docs/review-tool/data/fix-list.md`: every open red circle with its position, a zoomed crop in `data/crops/`, and the squares and things inside it.
 
