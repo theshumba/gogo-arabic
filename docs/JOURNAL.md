@@ -1,169 +1,126 @@
-# Gogo Arabic: the build journal
+# Gogo Arabic: the story of how it was built
 
-How the game is being built, told as it happens. Newest entries at the top. Each AI session that changes the game's direction, design or code adds an entry here before it ends (rule in `AGENTS.md` and the `gogo-world-look` skill), so Melusi never writes it himself. The complete automatic record of every chat and every change is `docs/journal/build-log.md` (private, rebuilt by itself after every Devin session and every commit).
+This is the story of how Melusi built Gogo Arabic, told from the beginning so it can be read straight through, and one day turned into an animation or a talk. Each AI session that moves the game forward adds to it as things happen: a new chapter at the end, or more detail in the latest one (rule in `AGENTS.md` and the `gogo-world-look` skill). Melusi never writes it himself. The complete raw record of every chat and every saved change is `docs/journal/build-log.md` (private, rebuilt by itself).
 
----
+## The threads that run through the story
 
-## 30 Sep 2026 · A review tool: pick, bin and circle what is wrong
-
-Melusi looked back at the Fusion stills (`docs/stills-v2-fusion/`) and was surprised how much he liked them ("I was surprised that I could build that"). He also wanted to try Opus 6.1 on the same big-district brief in Codex, so the prompt for that test was written to `docs/OPUS-61-TEST-PROMPT.md`. Its output goes to `docs/stills-v2-opus61/` so nothing else gets overwritten.
-
-Then he had a bigger idea. Every set of stills, even the ones he loves, has small mistakes: a camel in the wrong place, a tree that does not sit right, a ladder dropped here and there for no reason. Explaining these one prompt at a time does not scale to hundreds of stills. So the next thing to build is a review tool that runs on his own computer:
-
-- One still at a time, filling the window, from every model's folder. Like it or bin it (binning hides it but deletes nothing).
-- Press and drag to draw a circle, like the circle tool in Paint, then type or dictate a few words. Red circles mean "this is wrong", green circles mean "more of this".
-- Zoom in close for mistakes that are only a few pixels wide.
-- One-click labels for common problems (wrong spot, in water, floating, hidden, doesn't belong, too empty, looks broken).
-- Each still saves a list of what stands on every square, so a circle can be matched to the exact thing inside it ("the camel at square 40, 22") instead of guessing from the picture.
-- After a fix, every circle shows before and after, and only Melusi can mark it fixed.
-- The same screen from each model side by side, with a running score of which model makes the fewest mistakes and wins most often.
-
-Mistakes that keep coming back become rules that every new still is checked against automatically, and the rules go into the `gogo-world-look` skill so every model builds with them. His taste stops living in prompts and starts living in a record that grows.
-
-The page itself is plain code with no art judgement in it, so Sonnet 5.5 on high can build it. Fixing the stills from his circles is art work and stays with Sonnet, as the skill already says.
-
-**Opus 6.1 result (same afternoon).** Melusi ran the prompt in Codex and Opus 6.1 finished it: 44 screens in `docs/stills-v2-opus61/` (a world overview, six full district maps from 72×48 to 88×52 squares, each district on phone, laptop and monitor, twelve story moments, six interiors and a 28-person cast sheet, seven of them new). It also saved where every person stands and what each camera sees in `composition.json`, which is exactly the kind of list the review tool needs to match a circle to a thing. Melusi has not given his verdict yet.
-
-**Next.** Melusi's verdict on Opus 6.1 against Fusion, then build the review tool and load every stills folder into it.
+- **The look that never felt right.** From March onwards the game's systems grew fast, but the world never looked or felt the way Melusi pictured it. It was declared fixed in March, rebuilt in April, closed out in July, rebuilt again in July and August, and questioned again in September. It only turned when the method changed: measure the games he loves, draw stills first, build the game last.
+- **Pokémon, and better.** The feeling he is chasing is the DS Pokémon games he grew up with, Platinum's opening above all. Not a copy: that feeling, and then better.
+- **Rules that never moved.** From the very first document: no faces on any living thing, for Islamic art reasons; no music; Arabic large, beautiful and correct. Later: Classical Arabic and fusha only, never dialect, and never a Quran reference that has not been checked.
+- **Asking AI for quality.** Melusi is not an engineer. In February he wrote that he gets frustrated when AI builds low-quality work, so the instructions had to leave no room for guessing. The same fight runs through every chapter, and it ends with him testing models against each other and building tools so his taste lives in a record rather than in his head.
 
 ---
 
-## 29 Sep 2026 (afternoon) · Fusion draws the bigger Oasis
+# Part One · A game that grew very fast
 
-With SWE-2 ruled out, Melusi tried one more model, Fusion. As he understood it, Fusion uses a Claude model to plan and SWE-2 to do the work. He asked for the exact thing to paste into a new terminal, not a debate about whether to try it. It drew the whole big-district brief in `docs/stills-v2-fusion/`: 32 screens covering the world overview, each of the six districts as a whole map, the same spot on phone, laptop and monitor, three story moments per district (Bilal and the hens, Omar at the crossing, counting crates, Khadija's garden, Hassan at the fountain, how much is the bread, Captain Rashid at the gate, inside the old fort and more) and every person seen from three directions. The next day he said he really liked it and was surprised he could build that.
+## 1 · The koi fish (before 7 Feb 2026)
 
----
+Before there was a repository there was a first attempt, built by Claude Code. The world, the panels and the quizzes worked, but the quality was poor. One thing was beautiful: the main menu, with animated koi fish that swim but have no faces. That menu became the example for the rule that would never change.
 
-## 29 Sep 2026 (morning) · SWE-2 tried and rejected
+Melusi sat down with Claude to write a proper plan first. His one-line pitch: "a web-based pixel-art RPG where you learn Arabic by exploring a world, talking to NPCs, and doing quizzes, like Pokémon meets Duolingo, but for Arabic." He had collected other people's open-source games to learn from, a Pokémon-style adventure and a Japanese learning game with a warm, cosy look. His three non-negotiables were written on the first page: every character faceless, no music at all, and Arabic that is never an afterthought.
 
-The handoff for the bigger districts was written (`docs/handoffs/2026-09-29-big-districts-and-screen-sizes.md`): every district as a big map several screens wide, the same spot on three screen sizes, story moments, Opus's overview style and a viewer that fills the window. Melusi first tried it on SWE-2, Devin's free model. The result is in `docs/stills-v2-swe2/` and his verdict was blunt: "absolute ass, it was so bad". The skill now says never to use SWE-2 for look and feel work.
+## 2 · Six milestones in two weeks (7 to 18 Feb)
 
-The same morning he had some old recovery folders on his computer checked for anything useful to the game. Nothing was, so they were deleted.
+The first version was saved on 7 February 2026, co-written with Claude Opus 4.6: a data pipeline, characters, and one zone with people to talk to, quizzes, quests and spaced-repetition vocabulary. From there it went at a sprint. In twelve days it passed through milestones for a full overhaul of how it feels to use, the plumbing underneath, "Game Soul and Polish", "The Real Game", combat and RPG systems, then crafting and advanced combat. On the second day, vowel marks (harakat) could already be switched on everywhere Arabic appeared. More than 300 changes landed that month.
 
----
+Before long the project described itself as 8 zones, 140 people, 52 quests, 1,220 words, all 28 letters, six quiz types, grammar lessons, word duels against bosses, and a magic system where three-letter Arabic roots become spells. The goal written at the top of the project was simple: players should never wonder "what should I do next?"
 
-## 29 Sep 2026 (early morning) · A second Opus run, three keepers
+## 3 · The first time the look went wrong (16 to 24 Mar)
 
-Melusi ran Opus 5.5 again on a fresh copy of the Oasis brief, with the Sonnet and first Opus stills hidden, to check the first result was fair. It drew the world map, all six districts, the bakery, the kuttab, the cave behind the waterfall and eight new cast members (`docs/stills-opus-fresh-test/`). He kept three: the Spring, the Scholars' Quarter and the cave. For everything else he still prefers Sonnet's versions. The three he liked are each built around one centrepiece (the waterfall pool, the mosque courtyard, the cave pool), which is the same lesson Sonnet's maps taught. It is now written into the skill.
+March was the busiest month of all, with more than 450 changes. Six milestones shipped in nine days: World and Content, Visual Overhaul, Content Depth, Onboarding and the First Five Minutes, Deep Systems and Content Engine, and Learning Systems. The game learned to work offline as an installable app, gained keyboard and screen reader support and a dyslexia-friendly font, and began spaced repetition for grammar as well as words.
 
-**Next.** Unchanged: the big-district stills in `docs/stills-v2/`, built from Sonnet's set, with these three as extra references.
+But this is also where the thread starts. The Visual Overhaul was marked finished on 18 March, and the same day the world filled with black squares where tiles should be. Three fixes were tried. The work was paused with a note: "visual rebuild needed, 3 fix attempts failed." The systems kept growing; the look did not follow.
 
----
+## 4 · The growth engine (5 to 18 Apr)
 
-## 29 Sep 2026 (night) · Opus vs Sonnet, and the small-screen problem
+In two weeks about ninety more features were added. For learning: the root system taught properly, the 100 most common words with real teaching, alphabet mastery, vowel marks that fade as the player gets stronger, teaching before each zone, grammar tied to places, and a progress dashboard. For the world: people with daily routines and relationships, quest chains with branches and failure, companions who talk, factions, weather and time of day, zone bosses, Islamic calendar events (Ramadan, both Eids, the Islamic New Year, Arabic Language Day) and 200 cultural facts.
 
-Sonnet 5.5 came out the day before. Melusi tested it against Opus 5.5 on the same brief, stills of the whole Oasis world, both using the `gogo-world-look` skill. He preferred Sonnet for every district and interior, and Opus only for the world overview map, and was "weirdly shocked" by it. Sonnet's maps each had one strong central idea (a fountain plaza, a grid of channels, a camel pen, a gateway to the road) and far more small story details. From now on Sonnet builds, and the lessons are written into the skill.
+On 17 and 18 April a second visual rebuild began. It made every character faceless by rule in the code itself, so no art could slip through with a face.
 
-He also noticed that every still felt like looking through a small window. Two causes: the view was zoomed to DS size (20×12 squares) on a big screen, and each district was only one screen. The fix: a bigger screen sees more of the world rather than a bigger picture, the game fills the window, and every district becomes a big map several screens wide that the camera follows.
+## 5 · The deep check (15 to 29 May)
 
-**Next.** A new session (Sonnet 5.5) makes the stills again: each district as a full big map, the same spot on phone, laptop and monitor, keeping Opus's overview map. Handoff: `docs/handoffs/2026-09-29-big-districts-and-screen-sizes.md`.
-
----
-
-## 29 Sep 2026 (later) · A journal, the skill everywhere, and the gaps
-
-Melusi asked for a journal of how he is building the game that he never has to update himself, and for the `gogo-world-look` skill to reach every AI tool he uses. The written journal (this file) gains an entry at the end of each session; a private full record of every chat and change rebuilds itself. The skill is now linked into Devin, Claude Code and Codex, with a Desktop copy for ChatGPT or Claude projects.
-
-He pointed out that a world must be many districts and maps, not one village. The layout is now world (8 countries, each ending with a master scholar), district (neighbourhoods, each ending with a trial) and map (each street or room); the Oasis is planned as six districts and about 36 maps (`docs/WORLD-STRUCTURE.md`).
-
-Five research agents then hunted the gaps (`docs/research/gaps-research-2026-09-29-part2.md`). Most of what the Oasis needs already exists at 16 px. About $23 of VectoRaith and free packs covers interiors, goats, cats and wild animals. Nothing exists for a 16 px mosque interior, so that becomes one small commission. Looms, bread ovens, donkeys, falcons and similar get drawn in-house. For the word book, accurate Quran counts need root-tagged data whose licence must be cleared first, and hadith need a sunnah.com key and a qualified reviewer.
-
-**Next.** Melusi's purchases and emails; stills of the whole Oasis world.
+A review of the whole codebase found serious bugs hiding under all that growth, and they were fixed in waves. Grammar quiz answers were always marked wrong. Some quizzes moved on after a wrong answer. Saves could lose data. A battle formula ran backwards. Some rewards could be claimed twice. Then came the groundwork for real players: anonymous analytics that can be switched off and never capture Arabic typed by the player, error screens that recover, touch controls with a joystick for phones, and fitting the game to an iPhone screen.
 
 ---
 
-## 29 Sep 2026 · From "it doesn't feel like Pokémon" to approved stills
+# Part Two · The problem that kept coming back
 
-**Where it started.** The rebuilt Oasis looked like a Pokémon town in a screenshot but felt jarring to play. Melusi asked why, and asked for the reasons to be kept for later rather than fixed on the spot.
+## 6 · Four mistakes in one scene (30 Jun to 2 Jul)
 
-**What we found.** Six reasons, saved in `docs/FEEL-GAPS.md`: ground, buildings and characters drawn at different pixel sizes; gliding instead of stepping square by square; a camera that drifts; one huge flat open space; a screen full of panels and prompts; and characters who never move. Later he added the worst one: you could walk through buildings. The cause was in the code: every object only blocked a small 40×20 box at its base, and the player glided freely.
+By the summer the look was the problem. A ten-agent research pass on 30 June found four separate mistakes all happening in the same scene. The desert floor was a patchwork of three slightly different sand colours, which read as a checkerboard. Rugs were blown up four times and dwarfed everything. The player, the villagers and the buildings each followed a different sizing rule, so nothing matched. And every word label floated over every object at once, permanently.
 
-**Turning the feeling into numbers.** Instead of guessing, we measured the real games from public reconstructions of their code. Pokémon Emerald: a step takes 16 frames (a quarter of a second), turning on the spot 8, walking into a wall plays a bump and a slow walk on the spot, a door opens in 16 frames, text shows 8, 4 or 1 frames per letter, people pause half a second to two seconds between moves. Towns are 20×20 squares. Platinum: the bedroom has 5 things to look at, downstairs 8, the first town 4 doors and 8 people. The Oasis turned out to be 50×36 squares, bigger than a Pokémon city.
+They were fixed one by one, along with props from one zone leaking into another, Arabic drawn backwards, buildings at four times their size, a pond that did not close, teal rocks and a stray ladder. The Oasis Village became a proper map with edges and solid objects the player bumps into. On 2 July the visual layer was recorded as closed.
 
-**Research.** Two Perplexity reports and a Gemini report were checked line by line; Perplexity's held up, Gemini's had several wrong numbers and one invented project. Five further research passes covered Arabic in small text boxes (keep every vowel mark, use a clean Arabic font, reveal word by word), learning inside a game world (show the thing, then say the word; an Arabic literacy game called Antura has proven results with children), designing for children (reading speeds by age, short openings, touch targets, privacy law for online saving), atmosphere without music and characters without faces (place sounds and footsteps; speech balloons and posture, as in Islamic children's books), and the character art on disk.
+## 7 · Rebuilding every world (3 Jul to 13 Aug)
 
-**The key moment.** Melusi described the opening of the Pokémon game he remembers: your bedroom with things to touch, mum downstairs, a tiny town, running taught at the right moment, choosing your first partner, then the lab. That turned a vague feeling into a sequence that could be drawn.
+The next day a full world rebuild started anyway: a design bible, written layouts for all eight zones and how they connect, then new builds of the Oasis Village, the desert marketplace and the royal palace. The opening cinematic, which had stopped working for new players, was brought back.
 
-**Stills, not code.** Rather than changing the game again, we made still images of how everything should look, built from his own art at one pixel size. He approved them: "This is exactly what I mean. This is perfect." The characters were hand-drawn pixel by pixel; he chose our own cast over the bought pack and asked for variety, so the cast became 18 people with seven head-covering styles, patterns, five skin tones, children and elders.
+In August Melusi corrected a big misunderstanding. Gogo Arabic is not one continuous desert: the world map has different worlds, each with its own tiles and textures. He tested Codex by asking it to describe what he wanted the game to look and feel like; it got the look, the feel and the size right, but only for the first map. The farmland with its falaj water channels, the Mountain Village, the Coastal Port, the Bedouin Camp and the Ancient Library were rebuilt one after another. He even tried letting Devin build a version of the game from scratch, making every decision itself, in a separate repository.
 
-**Ideas he added along the way.**
-- The same world for everyone, but the Arabic inside each moment adapts to the player's level, from never having seen the letters to reading full sentences.
-- Look at anything in the world to learn its word, collected in a Pokédex-style word book, with review cards from the existing spaced-repetition system.
-- A trial at the end of each district, like beating a trainer: every taught word, no mistakes, within the time.
-- Words that appear in the Quran show the verses, taken word for word from the Quran text in the project.
+## 8 · "Why can I never fix the visual layer?" (5 to 20 Sep)
 
-**Corrections he made.** Players who cannot read Arabic must be served by sound first. The trial must only test words that were actually taught, asked the way they were learned. And the Oasis must be a whole world of districts and maps, not one village.
+In early September Codex wrote a read-only audit of the whole codebase so other AIs could understand it. On 18 September Melusi asked Codex the question that had been building for six months: after so many rebuilds, why can he never fix the look? Be completely honest. Instead of building, he asked to see it: "just give me as many different static visual mockups that you can make, the more the merrier." Seeing screens before code felt different. A world sandbox followed, then a playable Oasis that kept every bit of learning and saved progress.
 
-**What exists now.** 25 stills in `docs/stills/`, the measurements in `docs/FEEL-GAPS.md`, the research in `docs/research/`, the build plan in `docs/REBUILD-PLAN.md`, the world layout in `docs/WORLD-STRUCTURE.md`, and the `gogo-world-look` skill, which now reaches every AI tool he uses.
+## 9 · Mockups of every screen (25 Sep)
 
-**Next.** Stills of the whole Oasis world, then building the game from the stills.
+He came to Devin saying the game was "still so broken" but "way better than before", and asked what it would take to make it perfect. The Arabic labels on trees and houses were hard to read, with no structure. And the most important thing: the game had to find each player's level of Arabic at the start, even though it is made for beginners. Every screen was drawn as a mockup. His answer: "This is actually perfect. This is exactly what I meant." The vision was written down (eight worlds, a master scholar in each, no faces, no music), with a plan and a page listing every art pack he owned.
 
----
+## 10 · Gathering everything (27 Sep)
 
-## 28 Sep 2026 · Why it doesn't feel like Pokémon, and hunting for references
+He handed over a research vault and asked for everything to be downloaded before any more building. He reminded the session that the game teaches Classical Arabic and fusha, so a dialect dictionary was removed on purpose. He cleared space on his computer and bought the full VectoRaith Arabian buildings pack. The library filled: the full Quran with two reciters for every verse, word-by-word audio, Classical Arabic voice and text data, about 1,600 sounds, every licence tagged. Saves became reliable and the game learned to run offline.
 
-Melusi's Devin session crashed mid-answer, so he carried the reply into a new one. The question was why the Oasis looks like a Pokémon town in a screenshot but does not behave like one. The reasons were written down to fix later (`docs/FEEL-GAPS.md`), and the feel numbers were measured from public reconstructions of the Pokémon code rather than from memory.
-
-He then asked for a very detailed Perplexity prompt to find every useful source, including little-known ones, and pushed it wider than the games he had named: design systems, and how games like this are built. Two reports came back, one from Perplexity and one from Gemini; the Perplexity one held up. He also explained what he means by "feel like": not the DS itself, but the game he remembers, and then better. The biggest thing he wanted was guidance through the story. Too often a screen loads with everything on it at once and no sense of where to start; in the Pokémon opening you always know where to go next without being told. That became the sequence of small spaces in the opening.
+Then the Oasis was rebuilt as five lived-in districts. His reaction set up everything that followed: "there are aspects of this I love but it still doesn't feel complete." It lacked the feeling of Diamond, Pearl, Platinum and HeartGold. He did not want it fixed on the spot. He wanted to understand why first.
 
 ---
 
-## 27 Sep 2026 · Every asset gathered, the Oasis in five districts
+# Part Three · Stills before code
 
-Melusi handed over a research vault and asked for everything downloadable to be downloaded before building. He reminded the session that the game teaches Classical Arabic and fusha, so the Palestinian dialect dictionary was removed on purpose. He cleared space on his computer, bought the full VectoRaith Arabian buildings pack and the Kenmi updates, and the library filled up: the full Quran text with two reciters' audio for every verse, word-by-word audio, Classical Arabic voice and text data, and about 1,600 sounds. Every pack's licence and tile size is tagged. Saves were made reliable and portable, and the game now runs offline.
+## 11 · Turning a feeling into numbers (28 Sep)
 
-The Oasis was then rebuilt as five lived-in districts. His reaction: "there are aspects of this I love but it still doesn't feel complete". It was far better than before, but it lacked the feeling of Pokémon Diamond, Pearl, Platinum and HeartGold. He asked for the reasons to be kept for later rather than fixed on the spot, which started the 28 Sep work.
+His Devin session crashed mid-answer, so he carried the reply into a new one. The question was why the Oasis looked like a Pokémon town in a screenshot but did not behave like one. Six reasons were found: ground, buildings and characters drawn at different pixel sizes; gliding instead of stepping square by square; a camera that drifts; one huge flat open space; a screen full of panels and prompts; and characters who never move. Later he added the worst one: you could walk straight through buildings, because every object only blocked a small box at its base.
 
----
+Instead of guessing, the real games were measured from public reconstructions of their code. In Pokémon Emerald a step takes 16 frames, a quarter of a second. Turning on the spot takes 8. Walking into a wall plays a bump. Towns are 20 by 20 squares. In Platinum the bedroom has 5 things to look at and the first town 4 doors and 8 people. The Oasis was 50 by 36 squares, bigger than a Pokémon city.
 
-## 25 Sep 2026 · Mockups of every screen, and the vision agreed
+He asked for a huge Perplexity prompt to find every source that could help, and pushed it wider than games: design systems, and how games like this are built. Perplexity's report held up; Gemini's had wrong numbers and one invented project. He explained what "feel like Pokémon" means to him: not the DS itself, but the game he remembers, and then better. Above all, guidance: too often a screen loads with everything on it at once and no sense of where to start, while in the Pokémon opening you always know where to go next without being told.
 
-Melusi said the game was "still so broken" after his latest changes but "way better than before", and asked what it would take to make it perfect. He added that the Arabic labels on trees and houses were hard to read, with no structure. The most important thing he wanted was for the game to find each player's level of Arabic at the start, even though it is meant for beginners. Every screen was drawn as a mockup (`docs/mockups/`) and he said: "This is actually perfect. This is exactly what I meant." The vision was written into `docs/GAME-VISION.md` (eight worlds, a master scholar in each, no faces, no music) and the plan into `docs/PERFECT-GAME-PLAN.md`, with a scope page of every asset pack (`docs/scope/`).
+## 12 · "This is exactly what I mean" (29 Sep, just after midnight)
 
----
+He described the opening he remembers: your bedroom with things to touch, mum downstairs, a tiny town, running taught at the right moment, choosing your first partner, then the lab. A vague feeling became a sequence that could be drawn.
 
-## 18 to 20 Sep 2026 · "Why can I never fix the visual layer?"
+So instead of changing the game again, still images were drawn of how everything should look, built from his own art at one pixel size. Twenty-five of them. The characters were drawn by hand, pixel by pixel. He had not thought that was possible: "This is exactly what I mean. This is perfect. Did you build those sprites yourself?" He chose the project's own cast over the bought pack and asked for variety: 18 people, seven head-covering styles, patterns, five skin tones, children and elders.
 
-In Codex, Melusi asked for an honest answer to why the game's look never came right after so many rebuilds. He asked to see possible screens before anything was built, "the more the merrier", and then whether the whole game, with all its learning code, could be rebuilt that way. A world sandbox followed, then a playable Oasis direction that kept every bit of learning and saved progress.
+Ideas kept coming. The same world for everyone, with the Arabic inside each moment adapting to the player's level. Look at anything to learn its word, collected in a word book like a Pokédex. A trial at the end of each district, like beating a trainer. Words from the Quran showing their verses, copied word for word. And he corrected what was missing: a player who cannot read Arabic must be served by sound first, and a trial must only test words that were actually taught.
 
----
+The method that finally worked was written into a skill, `gogo-world-look`: measure the reference, show stills from real assets, and only then change the game.
 
-## 5 Sep 2026 · A full audit for other AIs
+## 13 · A journal, and a world of districts (29 Sep, early hours)
 
-Perplexity could not open the repository, so Codex wrote a read-only audit of the whole codebase for other AI assistants, with no secrets in it, saved to his Desktop.
+He realised the way he was building was worth remembering: "I just want a journal of how I'm building it, but something that I never have to update manually myself." This journal began that night, with a private automatic record behind it. The skill was linked into every AI tool he uses.
 
----
-
-## 11 to 13 Aug 2026 · Many worlds, not one desert
-
-Melusi corrected a big misunderstanding: Gogo Arabic is not one continuous desert. The world map has different worlds, each built from its own tiles and textures. That went into the handoff for Devin along with every known visual problem. The farmland (with its falaj water channels), Mountain Village, Coastal Port, Bedouin Camp and Ancient Library were then rebuilt one by one. He also tested Devin building a version of the game from scratch, making every decision itself, in a separate repository (`arabic-game-clean-room`).
+He pointed out that a world must be many places, not one village. The shape became worlds (eight, each ending with a master scholar), districts (each ending with a trial) and maps (each street or room). Research agents then hunted the gaps. Most of what the Oasis needs already exists. About $23 of art covers interiors and animals; nothing exists for a small mosque interior, so that becomes a commission.
 
 ---
 
-## 30 Jun to 3 Jul 2026 · The first visual close-out, then a full world rebuild
+# Part Four · Which AI draws best
 
-The Oasis Village became a proper map with edges and solid objects the player and villagers bump into. A long list of visual faults was fixed: props from one zone leaking into another, Arabic drawn backwards, buildings at four times their size, a pond that did not close, teal rocks and a stray ladder. The visual layer was recorded as closed on 2 July. The next day a full world rebuild started: a design bible, written layouts for all eight zones and how they connect, and new builds of the Oasis Village, the desert marketplace and the royal palace. The opening cinematic, which had stopped working for new players, was fixed.
+## 14 · Opus against Sonnet (29 Sep, night)
 
----
+Sonnet 5.5 had come out the day before. Melusi asked for brutal honesty about whether it could do what Opus 5.5 does, then tested it: the same brief, the whole Oasis world as stills, both models using the same skill. He preferred Sonnet for every district and interior, and Opus only for the world overview map, and was "weirdly shocked". Sonnet's maps each had one strong idea at the centre (a fountain plaza, a grid of water channels, a camel pen, a gateway to the road) and far more small story details, like a sleeping camel with a "z" and a bread table outside the bakery.
 
-## 15 to 29 May 2026 · A deep check of the whole game
+He also noticed that every still felt like looking through a small window. He had never thought about it before: on a bigger screen the game should show more of the world, not a bigger picture. So the game should fill the window, and every district should become a big map several screens wide that the camera follows.
 
-A review of the entire codebase found serious bugs and they were fixed in waves. Among them: grammar quiz answers always marked wrong, quizzes moving on after a wrong answer, saves that lost data, an inverted defence formula in battles, and rewards that could be claimed twice. Then came the groundwork for real players: anonymous analytics with opt-out and Arabic text kept private, error screens that recover, a performance overlay, phone touch controls with a joystick, and iPhone screen fitting.
+## 15 · A second Opus, a free model, and Fusion (29 Sep, morning and afternoon)
 
----
+To be fair, he ran Opus 5.5 again on a fresh copy of the brief with the earlier results hidden. He kept three of its screens, the Spring, the Scholars' Quarter and the cave behind the waterfall, each built around one centrepiece. Everything else he still preferred in Sonnet's version. The lesson went into the skill: one focal point wins; detail spread evenly loses.
 
-## 5 Apr to 18 Apr 2026 · The growth engine
+The bigger-districts brief was written next. He tried it first on SWE-2, Devin's free model, and his verdict was blunt: "absolute ass, it was so bad." Then he tried Fusion, which as he understood it plans with a Claude model and builds with SWE-2. He told the session to stop arguing and just give him what to paste. Fusion drew 32 screens: the world, six big districts, the same spot on phone, laptop and monitor, and story moments such as Bilal and the hens, Omar at the crossing, Khadija's garden, Hassan at the fountain, "how much is the bread?", Captain Rashid at the gate and inside the old fort. The next day, looking back at it, he said: "I was surprised that I could build that."
 
-About ninety features were added over two weeks. On the learning side: the three-letter root system, the core 100 most common words with proper teaching, alphabet mastery, vowel marks that fade as the player improves, teaching before each zone, grammar tied to places, and a progress dashboard. On the world side: NPC daily schedules and relationships, quest chains with branches and failure, companion dialogue, factions, weather and time of day, zone bosses, Islamic calendar events (Ramadan, both Eids, the Islamic New Year, Arabic Language Day), and a 200-fact cultural trivia set. A world-layer rebuild on 17 and 18 April made every NPC faceless by rule.
+## 16 · Opus 6.1, and a tool for his taste (30 Sep)
 
----
+He had Opus 6.1 run the same brief in Codex. It drew 44 screens: the world, six districts from 72 by 48 to 88 by 52 squares, each on three screen sizes, twelve story moments, six interiors and a cast of 28. It also saved a list of where every person stands and what each camera sees.
 
-## 16 to 24 Mar 2026 · Six milestones in nine days
+Then came the idea that could end the prompt-by-prompt fight. Every set of stills, even the ones he loves, has small mistakes: a camel in the wrong place, a tree that does not sit right, "why is a ladder randomly placed here and here and here?" Explaining each one in a prompt does not scale to hundreds of stills. So he asked for a review tool on his own computer. One still at a time, filling the window, from every model's attempt. Like it or bin it. Press and drag to draw a circle, like the circle tool in Paint, and say or type what is wrong. Red circles for problems, green circles for "more of this". Zoom for tiny mistakes, one-click labels for the common ones, before and after for every fix, and a score for which model makes the fewest mistakes. Because every still records what stands on each square, a circle can be matched to the exact thing inside it. Mistakes that keep coming back become rules checked automatically on every new still, and those rules go into the skill so every AI builds with them. His taste would stop living in prompts and start living in a record that grows.
 
-World and Content, Visual Overhaul, Content Depth, Onboarding and the First Five Minutes, Deep Systems and Content Engine, and Learning Systems all shipped, and Systems Polish and Immersion was well under way. By the end the game worked offline as an installable app, had keyboard and screen reader support, a dyslexia-friendly font, CEFR progress reports, and spaced repetition for grammar as well as words.
+He also asked, twice, why the journal was not being kept up without reminders. It now fills in as things happen. Then he asked for it to read as a story from the beginning, so that when the game is finished he can read back how it started, what he had to do, what he thought of next and the problem he kept running into. This is that story.
 
----
-
-## 7 Feb to 18 Feb 2026 · The beginning
-
-Gogo Arabic started on 7 February as an Arabic learning RPG, and over 300 changes landed that month. In the first two weeks it went through milestones for a full UX overhaul, infrastructure, "Game Soul and Polish", "The Real Game", combat and RPG systems, then crafting and advanced combat. Vowel marks (harakat) could be switched on everywhere from the second day. Over 1,200 changes have been saved since.
+**Where the story stands.** Melusi's verdict on Opus 6.1 against Fusion, then building the review tool and loading every stills folder into it.

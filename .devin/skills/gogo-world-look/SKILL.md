@@ -75,7 +75,7 @@ A bigger screen sees more world, not a bigger picture: pick a whole-number zoom 
 
 ## Journal
 
-Write the journal as you go, without being asked: whenever Melusi has a new idea, makes a decision, gives a verdict, or something gets built, add or update the dated entry at the top of `docs/JOURNAL.md` and commit it locally (plain language, nothing private, the repo is public). Fill any gap an earlier session left, using `docs/journal/build-log.md` and git history. The private automatic log `docs/journal/build-log.md` rebuilds itself; never commit it.
+Write the journal as you go, without being asked: whenever Melusi has a new idea, makes a decision, gives a verdict, or something gets built, add to `docs/JOURNAL.md` and commit it locally. It is a story read from the beginning: add a new chapter at the end in narrative form (what he was trying to do, the problem, his idea, the decision, how it turned out, his own words where they matter), keep the threads at the top and the "Where the story stands" line at the end current (plain language, nothing private, the repo is public). Fill any gap an earlier session left, using `docs/journal/build-log.md` and git history. The private automatic log `docs/journal/build-log.md` rebuilds itself; never commit it.
 
 ## Commands
 
