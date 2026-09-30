@@ -17,7 +17,7 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Melusi approved the stills on 29 Sep 2026 ("exactly what I wanted"). For any look or feel work: measure the reference first, show stills built from real assets at one pixel size, and only then change the game. Characters are hand-authored pixel grids in `sprites.py`, not generated or resized art.
 
 ## Journal (automatic, never manual)
-- Before ending any session that changed Gogo Arabic's direction, design or code, add a dated entry at the top of `docs/JOURNAL.md`: what Melusi asked, what was decided and why, what changed, what is next. Plain language, his words where possible, no em dashes. The repo is public: nothing private.
+- Write the journal as you go, never only at the end and never after being asked. The moment Melusi has a new idea, makes a decision, gives a verdict on a model or a still, or something gets built, add or update the dated entry at the top of `docs/JOURNAL.md` and commit it locally: what Melusi asked, what was decided and why, what changed, what is next. Plain language, his words where possible, no em dashes. He has had to remind sessions twice; he should never have to again. If an earlier session left a gap, fill it from `docs/journal/build-log.md`, git history and the files on disk. The repo is public: nothing private.
 - `docs/journal/build-log.md` is rebuilt automatically from every Devin, Codex and Claude Code chat plus every commit (`scripts/journal/update_journal.py`, run by a Devin SessionEnd hook and `.git/hooks/post-commit`). It is gitignored; never commit it.
 - Worlds, districts and maps: `docs/WORLD-STRUCTURE.md`.
 

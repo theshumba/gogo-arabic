@@ -58,6 +58,8 @@ Water should move (animated channels, ripples) in the game.
 
 A second, fresh Opus run on the same brief (`docs/stills-opus-fresh-test/`) confirmed it. Melusi kept only three of its screens: **the Spring** (cliff, double waterfall into the pool, stepping stones out to the falls), **the Scholars' Quarter** (mosque and minaret framing a paved courtyard with a fountain) and **the cave behind the waterfall** (a pool with a stone rim, the falls seen from behind). Each has one centrepiece the whole screen is arranged around. Everything else in that run (overview, Palm Village, Groves, Souk, Caravan Road, bakery, kuttab) he still prefers in Sonnet's version: detail spread evenly with no focal point loses. Reuse those three as references alongside Sonnet's set.
 
+SWE-2 (Devin's free model) was also tried on the big-district brief (`docs/stills-v2-swe2/`) and Melusi rejected it outright. Do not use or suggest SWE-2 for look and feel work; Sonnet 5.5 builds.
+
 ## Screen size and district size
 
 A bigger screen sees more world, not a bigger picture: pick a whole-number zoom so a square is about the same real size everywhere (phone about 22x11 squares visible, laptop about 30x19, big monitor about 40x22), never less than 20x12 and never more than about 40x24. The game fills the whole window. Every district's main area must be much bigger than any screen (about 60x40 to 100x60 squares plus connected maps and interiors), with the camera locked on the player. Stills should show the same spot at phone, laptop and monitor size, each district as a full zoomed-out map, and a few laptop-size moments.
@@ -73,7 +75,7 @@ A bigger screen sees more world, not a bigger picture: pick a whole-number zoom 
 
 ## Journal
 
-Before ending a session that changed the game's direction, design or code, add a dated entry at the top of `docs/JOURNAL.md` (plain language, nothing private, the repo is public). The private automatic log `docs/journal/build-log.md` rebuilds itself; never commit it.
+Write the journal as you go, without being asked: whenever Melusi has a new idea, makes a decision, gives a verdict, or something gets built, add or update the dated entry at the top of `docs/JOURNAL.md` and commit it locally (plain language, nothing private, the repo is public). Fill any gap an earlier session left, using `docs/journal/build-log.md` and git history. The private automatic log `docs/journal/build-log.md` rebuilds itself; never commit it.
 
 ## Commands
 
