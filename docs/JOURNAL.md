@@ -269,4 +269,12 @@ The brief preserves the established 44-screen Oasis comparison: an overview, six
 
 The prompt is saved in `docs/ASTRA-MAX-MEGA-STILLS-PROMPT.md` and copied to the Desktop for the new session. No stills were generated and no game code changed in preparing it. Astra's output and Melusi's verdict are still to come.
 
-**Where the story stands.** Melusi is preparing a fresh Astra Max stills test with the full project context. The prompt is ready; the 44-screen set has not been run or reviewed. The approved pixel look remains the target, informed by the wider world references and the latest scale and placement criticism.
+## 33 · Looking inside the games on the list (1 Oct)
+
+Melusi brought a much larger list of farming games, sandbox worlds, adventures and simulations, saying that there seemed to be a lot here that could help Gogo. He asked for a deep look at every entry. The review traced 101 named game and project entries, counting GearHead and GearHead 2 separately, plus six discovery resources. Selected implementation or content was inspected for 98 projects. Farmulty had closed its public game source, Hortica Botanica could not be recovered, and Kaetram's gameplay source was excluded after its AI-use restriction was found.
+
+The clearest contribution was a way to make places explain their own activity. Exult's baker works between real stations; Stendhal gives its chef a specific route; Widelands and Mindustry connect supplies to work and output; CorsixTH separates queues and access. Paradise Isle and TinyFarm provide useful spatial and grounding examples. These findings inform original Gogo scenes, not an engine change or permission to copy another game's art.
+
+A searchable review records every entry, the inspected files, rights concerns and its practical value for Gogo. Nine references are priorities for the current stills; the rest are marked for later, low fit, excluded, unavailable or discovery. An addition to the existing Astra prompt applies the findings within the same 44-screen scope. No games were run or installed, no source or art was imported into Gogo, and no purchases were needed. The report is source research, not a claim of complete code or asset-rights clearance.
+
+**Where the story stands.** The 107-entry source review and expanded Astra research brief are saved in `docs/research/open-game-repositories-2026-10-01/`. The separate Astra stills run is in progress; its pictures still need Melusi's judgement.
