@@ -1,0 +1,20 @@
+{
+  "checked": "2026-10-01",
+  "purpose": "Published reference imagery for local research, not licensed game assets. Local cache is excluded from git. The report falls back to publisher-hosted URLs.",
+  "files": {
+    "community-town.jpg": "https://a.storyblok.com/f/314606/2560x1440/7cc500348a/community_town.jpg",
+    "desert-town-two.jpg": "https://a.storyblok.com/f/314606/2560x1440/291d716857/desert_town_2.jpg",
+    "forest-night.png": "https://a.storyblok.com/f/314606/2560x1440/dd6c8a67ff/forest_raid.png",
+    "engine.png": "https://beartwigs.com/static/738bc806176502d9b195e316dda91419/64b74/engine_screenie_1.png",
+    "kenmi-animals.gif": "https://img.itch.zone/aW1nLzE2NDA5MTcyLmdpZg==/original/QgTRpK.gif",
+    "physical-resources.mp4": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1805320/extras/9a512d55f758d268d3cd8b45b15acb65.mp4",
+    "working-town.mp4": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1805320/extras/ef9e6f258a69b0c72fd1e7b808027ba9.mp4",
+    "exploration.mp4": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1805320/extras/31989e2e755a4004590e435aadc795b6.mp4",
+    "core-keeper.jpg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/632a42b91e005b2d2daf99fee946732c95a9737c/ss_632a42b91e005b2d2daf99fee946732c95a9737c.1920x1080.jpg?t=1790701590",
+    "eastward.jpg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/977880/ss_5d50545b49db3a8502666b4195d2fabd0e31a29d.1920x1080.jpg?t=1782290198",
+    "necesse.jpg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1169040/8e73418f3635e6f80474a64080553123cc787eb1/ss_8e73418f3635e6f80474a64080553123cc787eb1.1920x1080.jpg?t=1790679641",
+    "sea-of-stars.jpg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/ss_f756ff477590284c7192ffcef99237de056e4aeb.1920x1080.jpg?t=1780931183",
+    "kynseed.jpg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/758870/babaaa664bdff2b899c3b05e302aaf96e4b2815c/ss_babaaa664bdff2b899c3b05e302aaf96e4b2815c.1920x1080.jpg?t=1784301962",
+    "mistria.jpg": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2142790/da8367fe734a77cc4d400199a9661eeea84170b1/ss_da8367fe734a77cc4d400199a9661eeea84170b1.1920x1080.jpg?t=1785944891"
+  }
+}
