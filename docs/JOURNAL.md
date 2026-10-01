@@ -185,4 +185,10 @@ The batch's simple drawn animal shapes did not meet his expected Kenmi look and 
 
 All 52 new animal designs were removed, including land animals, birds, aquatic creatures and insect effects. Their files, contact sheets, catalogue cards, download contents and scene placements were removed, and the builders no longer include them. The existing Kenmi animals and the previously approved sample collection remain. The rest of the batch is retained with a mixed verdict, not blanket approval: 448 designs, including 98 animated. No replacement animals were made.
 
-**Where the story stands.** The new animals were rejected and deleted. Kenmi is the expected animal-art reference. The remaining originals need selective judgement; quantity and technical checks must not be presented as evidence that the art meets Melusi's standard.
+## 24 · Romestead makes the ambition concrete (1 Oct)
+
+After rejecting the new animals, Melusi asked how we could make art as good as Kenmi’s and whether Higgsfield could generate it. He named Romestead as the reference: "thats exactly the feel and level of depth i want", and asked for as much research as possible. The question widened from producing more objects to understanding how a convincing world is made: the art, its movement, the light and the activities that connect one place to another.
+
+Melusi then asked to broaden the research to other sources and other games like Romestead. Research is examining the developers’ own descriptions, published pictures, production methods and current tools, with comparisons across other detailed pixel worlds. Romestead is the reference for feel and depth; Kenmi remains the animal-art quality reference. The existing pixel look and the project’s content rules remain in place. This is research, with no new animals or playable changes requested.
+
+**Where the story stands.** Romestead is now an explicit reference for feel and depth. Research is establishing what creates that feeling and which tools can help us make art that meets the expected standard.
