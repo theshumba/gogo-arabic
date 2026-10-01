@@ -235,4 +235,10 @@ Melusi brought a new game-development toolkit and asked whether it would help, a
 
 The review found useful references, especially the apparently new Helbreath base game, while distinguishing recorded links from proof that every source had been properly applied. Helbreath's own documentation separates its MIT code from proprietary game artwork. The toolkit offers concrete systems to study, but does not itself solve the coherent art, scale and world composition Melusi is asking for. The comparison and evidence are saved in `docs/research/game-toolkit-assessment-2026-10-01.md`. This was research only; the toolkit was not adopted as a new implementation plan.
 
+## 28 · A search for help with the visual work (1 Oct)
+
+Melusi believed there could be tools, sources and learning material that would help Codex improve the visuals, and asked for a Perplexity prompt that excluded the repositories already encountered. The prompt focuses on composition, pixel-art construction, supported and correctly scaled objects, animation, atmosphere and tools Codex can actually operate. It asks for demonstrated examples and small visible trials, rather than another general development stack.
+
+The exclusion inventory expanded to 331 historical repository identifiers after including the older Word documents, research catalogues and shorthand references in memory. It records prior exposure, not proof that every link is valid or every source was applied. The prompt and its source inventory are saved in `docs/research/`; no new tools or visual changes were introduced.
+
 **Where the story stands.** The rejected courtyard's construction faults have a first local correction. It is not an approved visual benchmark or a Romestead-quality game. The working priority is one convincing short experience before expansion, with Codex carrying implementation and inspection rather than asking Melusi to keep finding basic mistakes.

@@ -1,0 +1,1690 @@
+{
+  "scope": "Historical repository identifiers from saved Gogo records; not a current validity or licence audit. Includes the toolkit supplied 1 October 2026.",
+  "repositories": {
+    "16patsle/phaser3-lightning-plugin": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "4ian/gdevelop": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "a16z-infra/ai-town": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "aaron5670/simple-realtime-phaser-3-platformer": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "abetusk/noixer": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "acquati/touchscreen-joystick-for-phaser-3": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "acreteam/ac-decomp": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "ajv-validator/ajv": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008039.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json"
+    ],
+    "akash-coded/mern": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "akshitireddy/interactive-llm-powered-npcs": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "alimokhammad/arabicttstrain": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002063.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json"
+    ],
+    "alirezarezvani/claude-code-skill-factory": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "alirezarezvani/claude-skills": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "andrigamerita/acnlwa-decomp": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "andygbannister/qurantools": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "annoraaq/grid-engine": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/game-toolkit-assessment-2026-10-01.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "anthropics/claude-code": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "anuken/mindustry": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "appsbu-de/phaser_plugin_pathfinding": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "appy-one/acebase": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "arbml/calliar": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "arbml/masader": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "aresmush/ares-weather-plugin": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "arielchen07/city-builder-game": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "arkyris/blazinwfc": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/VISUAL-FIX-OPTIONS.md"
+    ],
+    "aseprite/aseprite": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "atravita-mods/ginger-island-mainland-adjustments": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "audacity/audacity": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002036.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002067.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json"
+    ],
+    "austinshelby/simple-ts-fsrs": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "awweather/inventory-tutorial": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "basxto/lpc-spritesheet-collection": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "binarylip/scheduleviewer": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "birdman1104/phaser3-js-boilerplate": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "bnjasim/quranic-corpus": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "bpkennedy/simple-dialogue": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "bradtraversy/ambient-sound-mixer": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "browndragon/phaser3-autotile": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "btd/rollup-plugin-visualizer": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/04-onboarding-hud/04-RESEARCH.md"
+    ],
+    "bubkoo/html-to-image": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/64-cefr-reports-social-sharing/64-RESEARCH.md"
+    ],
+    "caerind/awesomecppgamedev": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "camel-lab/camel_arabic_frequency_lists": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "camel-lab/camel_morph": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004002.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004202.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "camel-lab/camel_tools": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004001.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004201.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "choudel/choudel_pixelart_public": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "chromedevtools/devtools-frontend": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008046.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json"
+    ],
+    "citybound/citybound": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "clavixdev/clavix": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "clduab11/thinkrank": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "code-charity/wish-factory": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "colinhacks/zod": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "colyseus/colyseus": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "cookandy/stardew-mods": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "craigbeswetherick/typescript-phaser3-react-redux-boilerplate": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "css-modules/css-modules": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/11-architecture-cleanup/11-RESEARCH.md"
+    ],
+    "cuyler36/acse": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "cypress-visual-regression/cypress-visual-regression": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "danielart/phaser-rpg-template": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "deanljohnson/questify": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "deepnight/ldtk": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008037.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/research.html"
+    ],
+    "deijin27/ranseilink": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "devloos/monster-quest": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "devshareacademy/monster-tamer": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "dexie/dexie.js": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "dhlab-basel/arabic-shaping": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "dinasor/arabic_reshaper_lua": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "djtanner/stardew-schedules": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ds-pokemon-hacking/ctrmap-ce": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "ds-pokemon-hacking/ctrmapv": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ds-pokemon-hacking/pmc": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ds-pokemon-hacking/pokescript": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ds-pokemon-hacking/swan": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ds-pokemon-rom-editor/dspre": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/journal/build-log.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "ds-pokemon-rom-editor/scrcmd-database": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "electron/electron": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "elizawy/lpc": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "erkoknoll/helbreath-base-game": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/game-toolkit-assessment-2026-10-01.md"
+    ],
+    "exqt/pixel-font-maker": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "fahad0samara/node-advanced-real-time-game": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "fimeg/networkchronicles": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "flareteam/flare-engine": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-ANALYSIS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-LIBRARY.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006018.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json"
+    ],
+    "flareteam/flare-game": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-ANALYSIS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006042.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json"
+    ],
+    "florianvazelle/phaser3-vjoy-plugin": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "flyngmt/acgc-pc-port": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "foliojs/pdfkit": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "frostfalcon/frostsbw2editor": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "frostfalcon/frostsgen5editor": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "garystanton/phaser3-merged-input": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "gecko0307/phaser-rpg": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ghostty-org/ghostty": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "ghrabla/express-js-mongodb-mvc-rest-api": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "github/github-mcp-server": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "gitzain/quran101": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "globalquran/assets": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "goldbergyoni/nodebestpractices": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "goldfire/howler.js": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "google/fonts": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/09-licensing-provenance-and-privacy/ATTRIBUTION-DRAFT.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/DOWNLOAD-MANIFEST.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/DOWNLOAD-MANIFEST.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004040.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004041.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004042.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004043.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004044.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004045.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004046.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/download-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "googlechrome/lighthouse-ci": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "grovegs/behaviourtree": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "grunt-lucas/porytiles": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "h9-tect/arabic_nlp_preprocessing": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "hajimehoshi/bitmapfont": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "harbourmasters/shipwright": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "harfbuzz/harfbuzz": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "harfbuzz/harfbuzzjs": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "hawkins/phaser-dialogue": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/20-dialogue-system/20-RESEARCH.md"
+    ],
+    "heroiclabs/nakama": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "higgsfield-ai/skills": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html"
+    ],
+    "hossambalaha/hmbd-v1": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007026.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "htdt/godogen": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "huderlem/porymap": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "huderlem/poryscript": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "huderlem/poryscript-pls": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "i18next/i18next": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "i18next/i18next-cli": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "i18next/react-i18next": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ial32/pokemonndstools": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "ikraamg/forestrpg": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "imcynic/acgc-deluxe-pc-port": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "informalpenguins/phaser-vjoy-plugin": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "inkle/ink": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/05-characters-dialogue-and-quests/NARRATIVE-AND-QUESTS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-LIBRARY.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006013.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "inkle/ink-library": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "inkle/inkjs": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "inkle/inky": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006033.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "israksu/hijja2": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007019.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "isrish/hijja": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/handwriting-search-log.json"
+    ],
+    "jackachulian/gmtkgamejam2023": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "jakearchibald/idb": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/27-indexeddb-migration/27.1-RESEARCH.md"
+    ],
+    "jamalamch/arabic-bitmap-font": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "janl/mustache.js": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "javierhimura/andt": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "jeremyckahn/farmhand": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/game-toolkit-assessment-2026-10-01.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "jgordon510/16px-rpg-engine": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "jimimimi/economia": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "jimp-dev/jimp": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "jisphording/simplescifirpg": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "jojoee/phaser-examples": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "jsx-eslint/eslint-plugin-react": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/11-architecture-cleanup/11-RESEARCH.md"
+    ],
+    "kentonmurray/buckwalter": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "klembot/twinejs": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006037.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json"
+    ],
+    "konato-debug/pokemon-phaser": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "koreezgames/phaser3-particle-editor": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "kyegomez/ai-civilization": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "levnikolaevich/claude-code-skills": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "liberatedpixelcup/universal-lpc-spritesheet-character-generator": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "libresprite/libresprite": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "linuxscout/mishkal": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004016.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004034.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "linuxscout/pyarabic": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004003.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004203.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "linuxscout/qalsadi": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004005.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "linuxscout/qutrub": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004006.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "linuxscout/tashaphyne": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004004.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004204.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "loppansson/kenney-pixel-platformer": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "louy/javascript-arabic-reshaper": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "makrohn/universal-lpc-spritesheet": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "mapbox/mapbox-gl-rtl-text": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "mapeditor/tiled": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008033.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008034.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/research.html",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "markusmoenig/eldiron": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "maruno17/pokemon-essentials": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "mdarvishi5124/sorena": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "mdarvishi5124/unixel": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "mehdisadeghi/noqte": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "mehreenmehreen/muharaf": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007041.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "michaelsboost/arabengo": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "minenice55/snowdon-engine": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "mittagessen/kraken": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007016.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "modelcontextprotocol/servers": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "mohamaddarvishi/hayyan": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "mohamaddarvishi/rooyin": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "mohanchandrass/sentient_npc---lightweight-offline-voice-interactive-npc-dialogue-framework": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "montrealcorpustools/montreal-forced-aligner": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002022.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002023.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json"
+    ],
+    "mozilla/pontoon": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008042.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008043.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json"
+    ],
+    "mubarakhalketbi/game-asset-mcp": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "mubasharunity/onscreenpointer": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/02-player-guidance/02-RESEARCH.md"
+    ],
+    "mugen87/yuka": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html"
+    ],
+    "muges/ambientsounds": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "mxgmn/wavefunctioncollapse": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/VISUAL-FIX-OPTIONS.md"
+    ],
+    "myflashlab/rtl-bitmapfont": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "nemesis567/node-phaser-rtms": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "nicolo-ribaudo/harfbuzzjs": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md"
+    ],
+    "nikkorn/mistreevous": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "niklasvh/html2canvas": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/research/PITFALLS.md"
+    ],
+    "nkholski/phaser-animated-tiles": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "nnlp-il/arabic-resources": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "nodemailer/nodemailer": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-05-PLAN.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-RESEARCH.md"
+    ],
+    "notofonts/arabic": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-v2-opus61/assets/NotoNaskhArabic-OFL.txt"
+    ],
+    "nouran-khallaf/arabic_cefr_classified-list": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "odrick/free-tex-packer-core": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-01-PLAN.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "ohf-voice/piper1-gpl": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002032.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json"
+    ],
+    "olawalejoseph/rpg-game": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "ondras/rot.js": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/VISUAL-FIX-OPTIONS.md"
+    ],
+    "open-spaced-repetition/awesome-fsrs": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/28-root-magic-elemental-affinity/28-RESEARCH.md"
+    ],
+    "open-spaced-repetition/free-spaced-repetition-scheduler": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "open-spaced-repetition/fsrs-rs": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "open-spaced-repetition/fsrs.js": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "open-spaced-repetition/fsrs4anki": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/RESEARCH-REPORT-EXPANDED.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/RESEARCH-REPORT.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "open-spaced-repetition/r-fsrs": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "open-spaced-repetition/ts-fsrs": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002057.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002058.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "openai/whisper": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/02-speaking-listening-and-voice/SPEAKING-AND-LISTENING.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002020.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002021.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002061.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002062.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json"
+    ],
+    "opencv/opencv": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007032.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "opengameart/liberatedpixelcup": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "opmonteam/opmon": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "orama-interactive/pixelorama": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/research.html",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "paddlepaddle/paddleocr": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007009.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007012.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "phaserjs/custom-build": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "phaserjs/editor-mcp-server": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "phaserjs/examples": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/research.html",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "phaserjs/phaser": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-RESEARCH.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/97-visual-world-layer-rebuild/97-RESEARCH.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "phaserjs/template-react": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "phaserjs/template-svelte": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "phaserjs/template-vite": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "photonstorm/phaser": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "photonstorm/phaser3-examples": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "pierpo/phaser3-simple-rpg": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "piskelapp/piskel": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/stills-living-world/research.html"
+    ],
+    "platinummaster/swissarmyknife": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pokeapi/api-data": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pokeapi/pokeapi": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pokeapi/sprites": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pokemodding/pokeblack": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pokemon-essentials/pokemon-essentials": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pokemon-essentials/pokemongodotessentials": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "posthog/posthog-js": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/102-observability-test-coverage/102-RESEARCH.md"
+    ],
+    "pret/ds_disassembly_tools": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pret/pmd-red": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "pret/pmd-sky": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokecrystal": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokediamond": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokeemerald": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokefirered": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokegold": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "pret/pokeheartgold": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokeplatinum": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokered": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "pret/pokeruby": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "pret/pokeyellow": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "pret/pret.github.io": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "prettymuchbryce/easystarjs": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "projectfluent/fluent.js": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008041.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json"
+    ],
+    "protectwise/troika": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "punkpeye/awesome-mcp-servers": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "pythonarcade/community-rpg": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "qazasaz/quranwbw": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "qcri/arabic-handwritten-characters-dataset": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/handwriting-search-log.json"
+    ],
+    "qiao/pathfinding.js": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "quillraven/quilly-crawler": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "raiper34/awesome-phaser": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "recharts/recharts": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/64-cefr-reports-social-sharing/64-RESEARCH.md"
+    ],
+    "relative-ci/bundle-stats": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "remarkablegames/phaser-rpg": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "resend/resend-node": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-05-PLAN.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-RESEARCH.md"
+    ],
+    "rexrainbow/phaser3-rex-notes": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-03-PLAN.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/103-mobile-cloud-sync/103-RESEARCH.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "rh-hideout/pokeemerald-expansion": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "rickcarlino/femto-fsrs": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "risan/quran-json": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "rockykev/phaser3-rpg": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "rt2zz/redux-persist": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/27-indexeddb-migration/27.1-RESEARCH.md"
+    ],
+    "saint11/saint11tutorials": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html"
+    ],
+    "salah-sal/arabic-wordnet-v4": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004029.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004033.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "saltygrandpa/salty_crafting": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "samidyfr/game-decompilations": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/journal/build-log.md"
+    ],
+    "samme/phaser-plugin-advanced-timing": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "selmetwa/arabic-virtual-keyboard": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "shawnhymel/phaser-plugin-virtual-gamepad": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "sheerst/pokewilds": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "shomykohai/advanced-quest-system-example": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "simpleluke/japanese-learning-rpg": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "skytemple/c-of-time": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "skytemple/explorerscript": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "skytemple/skytemple": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "skytemple/skytemple-files": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "skytemple/skytemple-ssb-debugger": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "slattz/acnl_reditor": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "slattz/acnl_research": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "smenigat/thousand-most-common-words": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md"
+    ],
+    "smogon/pokemon-showdown": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "snakers4/silero-vad": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002024.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002025.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-acquisition-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json"
+    ],
+    "socketio/socket.io": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "soimy/maxrects-packer": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "solarus-games/solarus": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "solidzoro/zpix-pixel-font": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md"
+    ],
+    "sporadic-labs/phaser-lifecycle-plugin": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "sporadic-labs/phaser-navmesh": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "springload/react-accessible-accordion": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/04-onboarding-hud/04-RESEARCH.md"
+    ],
+    "statelyai/xstate": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "stephanvermeire/phaser-bitmapfont-generator": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx"
+    ],
+    "straker/tiled-automap-example": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "subzerox9/tiled-mcp-server": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "t-affeldt/regional_weather": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "tapio/7drl-2016": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "tarteelai/quranic-universal-library": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/gaps-research-2026-09-29-part2.md"
+    ],
+    "tauri-apps/tauri": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "teamaquashideout/team-aquas-asset-repo": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "techbot/jigs-rpg-engine": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "tesseract-ocr/tesseract": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/handwriting/SRC-007013.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/handwriting-sources.json"
+    ],
+    "theshumba/arabic-game-clean-room": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/journal/build-log.md"
+    ],
+    "theshumba/gogo-arabic-visual-fix": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-v16-phase97-hire.md",
+      "/Users/theshumba/Desktop/Projects/Gogo-Arabic/lucas-upwork-brief.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/code-review/lucas-pr-1-review.md"
+    ],
+    "thyagoluciano/sm2": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "tmedwards/tweego": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "tresor11/phaser-rpg-game": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "trifindo/pokemon-ds-map-studio": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "tuxemon/tuxemon": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/game-toolkit-assessment-2026-10-01.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/superpowers/plans/2026-06-30-oasis-village-tiled-rebuild.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "tylerlong/liberated-pixel-cup": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "uimarshall/phaser3-tb-rpg-games": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "universal-team/wildedit": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/top-down-rpg-world-building.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/top-down-rpg-world-building.md"
+    ],
+    "universaldependencies/ud_arabic-nyuad": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004009.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004209.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "universaldependencies/ud_arabic-padt": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/PURCHASE-AND-PERMISSION-QUEUE.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004007.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004207.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "universaldependencies/ud_arabic-pud": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/09-licensing-provenance-and-privacy/ATTRIBUTION-DRAFT.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/DOWNLOAD-MANIFEST.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/DOWNLOAD-MANIFEST.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004008.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004053.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004054.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-004208.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/download-queue.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json"
+    ],
+    "unknown-horizons/unknown-horizons": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "upstash/context7": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "vincentdouchin/dungeon-survivors": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "visual-regression-tracker/visual-regression-tracker": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "vitejs/vite": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008049.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-08-PLAN.md",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "vitest-dev/vitest": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "w3c/alreq": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/29-equipment-inventory-economy/29-RESEARCH.md"
+    ],
+    "wesnoth/wesnoth": [
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-ANALYSIS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-LIBRARY.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006019.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html"
+    ],
+    "wetheinternet/lpc-generator": [
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx"
+    ],
+    "widelands/widelands": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "xeuorux/pokemon-tectonic": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "xxmichibxx/batch-cia-3ds-decryptor-redux": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/journal/build-log.md"
+    ],
+    "y-lohse/inkjs": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006034.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/51-dialogue-foundation-learning-paths/51-RESEARCH.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "yamadashy/repomix": [
+      "/Users/theshumba/Downloads/game-development-toolkit.md"
+    ],
+    "yantra-core/sutra": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx"
+    ],
+    "yarnspinnertool/yarneditor": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "yarnspinnertool/yarnspinner": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/05-characters-dialogue-and-quests/NARRATIVE-AND-QUESTS.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-LIBRARY.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006014.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006036.md",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+      "/Users/theshumba/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "yarnspinnertool/ysdocs": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/onboarding-repos.md",
+      "/Users/theshumba/Downloads/onboarding-repos.md"
+    ],
+    "yt-dlp/yt-dlp": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.planning/phases/104-dev-infrastructure/104-RESEARCH.md"
+    ],
+    "zachtaylor/jpokemon": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "zbyron/phaser-rpg-battlesystem": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md"
+    ],
+    "zeldaret/mm": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "zeldaret/oot": [
+      "/Users/theshumba/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md"
+    ],
+    "zeldaret/ph": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ],
+    "zeldaret/tmc": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/docs/research/complete-world-building-research.md",
+      "/Users/theshumba/Downloads/complete-world-building-research.md"
+    ]
+  }
+}
