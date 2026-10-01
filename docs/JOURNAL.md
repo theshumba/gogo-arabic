@@ -7,7 +7,7 @@ This is the story of how Melusi built Gogo Arabic, told from the beginning so it
 - **The look that never felt right.** From March onwards the game's systems grew fast, but the world never looked or felt the way Melusi pictured it. It was declared fixed in March, rebuilt in April, closed out in July, rebuilt again in July and August, and questioned again in September. It only turned when the method changed: measure the games he loves, draw stills first, build the game last. On 1 October he approved the original pixel animations and asked for a much larger library in that same look.
 - **Pokémon, and better.** The feeling he is chasing is the DS Pokémon games he grew up with, Platinum's opening above all. Not a copy: that feeling, and then better.
 - **Rules that never moved.** From the very first document: no faces on any living thing, for Islamic art reasons; no music; Arabic large, beautiful and correct. Later: Classical Arabic and fusha only, never dialect, and never a Quran reference that has not been checked.
-- **Asking AI for quality.** Melusi is not an engineer. In February he wrote that he gets frustrated when AI builds low-quality work, so the instructions had to leave no room for guessing. The same fight runs through every chapter, and it ends with him testing models against each other and building tools so his taste lives in a record rather than in his head.
+- **Asking AI for quality.** Melusi is not an engineer. In February he wrote that he gets frustrated when AI builds low-quality work, so the instructions had to leave no room for guessing. The same fight runs through every chapter, and it ends with him testing models against each other and building tools so his taste lives in a record rather than in his head. On 1 October he also challenged whether the collected repositories were actually being used and insisted that the next test cover the whole look.
 
 ---
 
@@ -241,4 +241,24 @@ Melusi believed there could be tools, sources and learning material that would h
 
 The exclusion inventory expanded to 331 historical repository identifiers after including the older Word documents, research catalogues and shorthand references in memory. It records prior exposure, not proof that every link is valid or every source was applied. The prompt and its source inventory are saved in `docs/research/`; no new tools or visual changes were introduced.
 
-**Where the story stands.** The rejected courtyard's construction faults have a first local correction. It is not an approved visual benchmark or a Romestead-quality game. The working priority is one convincing short experience before expansion, with Codex carrying implementation and inspection rather than asking Melusi to keep finding basic mistakes.
+## 29 · Research that Codex can actually use (1 Oct)
+
+Three Perplexity reports sharpened the search from a broad tool catalogue to practical editing and specific animation references. The first proposed PhysicsEditor, animation teaching, lighting and conversion tools. The follow-up made a stronger case for the existing scene scripts, explicit object relationships and Aseprite's scriptable drawing and animation tools. The Aseprite connector has documented capabilities but has not been run locally. Neither tooling nor numeric checks establish the artistic result.
+
+Melusi asked for another prompt that would avoid everything already received. Saved research catalogues, Word documents, memories, local pack records and both reports were consolidated into one exclusion appendix. The resulting search brought back PixelGnome's editable pick-up and carrying pack, Town Folk's occupation loops and several other references. Their downloadable animation quality remains unproven. PixelGnome's source tier became a possible small purchase; incomplete clothing coverage made Pixeline a poor immediate fit.
+
+A Desktop purchase guide listed Aseprite at $19.99 and the optional PixelGnome source tier at $10, using the sellers' displayed USD prices. No purchases were made. The guide provides seller links and a local checklist, with optional tools kept out of the total. Existing scenery, animals, sound and scene-building tools can support an initial comparison without spending.
+
+## 30 · The test must cover the whole look (1 Oct)
+
+Melusi corrected the scope: "it shouldn't just be for the bakery test". He wanted the overall test and everything needed for it to be good. He also asked whether the GitHub sources had really been understood and used, and whether he should first make the red-circle review in Stillroom.
+
+The guide was expanded to cover contrasting outdoor and interior places, nature and water, the faceless cast, existing Kenmi animals, work actions, sound, lighting, movement and readable learning moments across screen sizes. The bakery can supply one action within that larger comparison. Broadening the test does not itself justify buying every researched tool.
+
+The repository explanation now separates libraries present in Gogo, earlier code studies, candidate tools and untested integration. Current source checks find Rex touch controls, Ink dialogue, Howler audio and Zod validation. The project's earlier measurements and handoff record studies of Pokemon, Widelands and Mindustry; those are references, not imported game code. The full historical repository list has not been individually studied or integrated.
+
+The recommendation is a representative Stillroom pass first, covering four to six contrasting screens with red problems and green details to preserve. Codex should investigate the repeated causes across the collection rather than require Melusi to circle every instance. Corrected stills then direct the broader moving and playable test. The saved review files currently contain no open circles; that is not visual approval. Melusi has not yet given a verdict on this proposed order.
+
+The expanded guide is saved in project research and mirrored to the existing Desktop purchase page. No game visuals, owner review records or saves were changed.
+
+**Where the story stands.** The next visual test must cover the overall look and feel across representative places and activities, rather than define quality through the bakery alone. A focused Stillroom review is the recommended first step. The existing library can support the initial comparisons; paid editing tools and action references remain optional additions, with local integration and artistic quality still to prove.
