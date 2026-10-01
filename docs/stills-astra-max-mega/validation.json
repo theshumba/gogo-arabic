@@ -1,0 +1,204 @@
+{
+  "finalPngCount": 44,
+  "exactScreenSizes": true,
+  "onePixelScale": true,
+  "cameraAgreement": true,
+  "playerVisibleInEveryScreenSize": true,
+  "placementIssues": [],
+  "routeChecks": {
+    "village": [
+      {
+        "name": "Amal\u2019s home threshold",
+        "reachable": true
+      },
+      {
+        "name": "Fatima\u2019s shop threshold",
+        "reachable": true
+      },
+      {
+        "name": "Terrace house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Back-lane family house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Salma\u2019s home threshold",
+        "reachable": true
+      },
+      {
+        "name": "Neighbour\u2019s blue house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Pond keeper\u2019s house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Northern family house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Garden house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Pond-side home threshold",
+        "reachable": true
+      },
+      {
+        "name": "Well drawing position",
+        "reachable": true
+      },
+      {
+        "name": "Fatima display",
+        "reachable": true
+      },
+      {
+        "name": "Upper lane house threshold",
+        "reachable": true
+      }
+    ],
+    "groves": [
+      {
+        "name": "Farmer\u2019s store threshold",
+        "reachable": true
+      },
+      {
+        "name": "Omar\u2019s hut threshold",
+        "reachable": true
+      },
+      {
+        "name": "Harvest store threshold",
+        "reachable": true
+      },
+      {
+        "name": "Sluice handle",
+        "reachable": true
+      },
+      {
+        "name": "Harvest table",
+        "reachable": true
+      }
+    ],
+    "spring": [
+      {
+        "name": "Khadija\u2019s refuge threshold",
+        "reachable": true
+      },
+      {
+        "name": "Dry cave approach",
+        "reachable": true
+      },
+      {
+        "name": "Pool viewing edge",
+        "reachable": true
+      }
+    ],
+    "souk": [
+      {
+        "name": "Hassan\u2019s fruit shop threshold",
+        "reachable": true
+      },
+      {
+        "name": "Textile merchants threshold",
+        "reachable": true
+      },
+      {
+        "name": "Noor\u2019s bakery threshold",
+        "reachable": true
+      },
+      {
+        "name": "Merchants\u2019 inn threshold",
+        "reachable": true
+      },
+      {
+        "name": "Grain warehouse threshold",
+        "reachable": true
+      },
+      {
+        "name": "Potter\u2019s house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Weavers\u2019 house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Market family house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Bakery customer place",
+        "reachable": true
+      },
+      {
+        "name": "Loom side",
+        "reachable": true
+      },
+      {
+        "name": "Scribes\u2019 shop threshold",
+        "reachable": true
+      }
+    ],
+    "scholars": [
+      {
+        "name": "Courtyard mosque threshold",
+        "reachable": true
+      },
+      {
+        "name": "The kuttab threshold",
+        "reachable": true
+      },
+      {
+        "name": "Ibrahim\u2019s library threshold",
+        "reachable": true
+      },
+      {
+        "name": "Teacher\u2019s house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Visiting scholars\u2019 house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Bookbinder\u2019s house threshold",
+        "reachable": true
+      },
+      {
+        "name": "Library greeting place",
+        "reachable": true
+      },
+      {
+        "name": "Outdoor lesson",
+        "reachable": true
+      }
+    ],
+    "caravan": [
+      {
+        "name": "Captain Rashid\u2019s tent threshold",
+        "reachable": true
+      },
+      {
+        "name": "Travellers\u2019 tent threshold",
+        "reachable": true
+      },
+      {
+        "name": "Gate opening",
+        "reachable": true
+      },
+      {
+        "name": "Camel care place",
+        "reachable": true
+      },
+      {
+        "name": "Cellar approach",
+        "reachable": true
+      }
+    ]
+  },
+  "stillroomTransforms": 3435,
+  "artisticApproval": false
+}

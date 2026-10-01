@@ -269,6 +269,14 @@ The brief preserves the established 44-screen Oasis comparison: an overview, six
 
 The prompt is saved in `docs/ASTRA-MAX-MEGA-STILLS-PROMPT.md` and copied to the Desktop for the new session. No stills were generated and no game code changed in preparing it. Astra's output and Melusi's verdict are still to come.
 
+## 32 · Executing the complete Astra Max test (1 Oct)
+
+Melusi supplied the saved mega prompt and asked for it to be executed. The complete collection is in `docs/stills-astra-max-mega/`: exactly 44 static PNGs, an offline viewer, a contact sheet, rebuildable scene source and placement-derived Stillroom records. It covers all six districts, their interiors and activities, matching phone/laptop/monitor cameras, three Arabic learning presentations and the 18 approved people used.
+
+Individual-picture inspection led to corrections in crops, framing, worker visibility, furniture depth, object supports, access routes and the cave water curtain. The browser loaded all 44 images from disk, with navigation and native-pixel viewing working at desktop and narrow widths. The existing Stillroom readers discover all 44 screens and their metadata. The learning pictures are explicitly static and offer no audio playback.
+
+The game, earlier comparison sets, source art, dependencies, saves and owner verdicts were preserved. No purchases, new animal batch, push or deployment were part of this run. The local checks measure sizes, placement and viewer behaviour; Melusi's judgement of the new art remains outstanding.
+
 ## 33 · Looking inside the games on the list (1 Oct)
 
 Melusi brought a much larger list of farming games, sandbox worlds, adventures and simulations, saying that there seemed to be a lot here that could help Gogo. He asked for a deep look at every entry. The review traced 101 named game and project entries, counting GearHead and GearHead 2 separately, plus six discovery resources. Selected implementation or content was inspected for 98 projects. Farmulty had closed its public game source, Hortica Botanica could not be recovered, and Kaetram's gameplay source was excluded after its AI-use restriction was found.
@@ -277,4 +285,4 @@ The clearest contribution was a way to make places explain their own activity. E
 
 A searchable review records every entry, the inspected files, rights concerns and its practical value for Gogo. Nine references are priorities for the current stills; the rest are marked for later, low fit, excluded, unavailable or discovery. An addition to the existing Astra prompt applies the findings within the same 44-screen scope. No games were run or installed, no source or art was imported into Gogo, and no purchases were needed. The report is source research, not a claim of complete code or asset-rights clearance.
 
-**Where the story stands.** The 107-entry source review and expanded Astra research brief are saved in `docs/research/open-game-repositories-2026-10-01/`. The separate Astra stills run is in progress; its pictures still need Melusi's judgement.
+**Where the story stands.** The 107-entry source review and expanded Astra research brief are saved in `docs/research/open-game-repositories-2026-10-01/`. The complete 44-picture Astra collection is available in its local viewer and Stillroom; its pictures still need Melusi's judgement.
