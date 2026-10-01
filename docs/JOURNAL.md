@@ -285,4 +285,10 @@ The clearest contribution was a way to make places explain their own activity. E
 
 A searchable review records every entry, the inspected files, rights concerns and its practical value for Gogo. Nine references are priorities for the current stills; the rest are marked for later, low fit, excluded, unavailable or discovery. An addition to the existing Astra prompt applies the findings within the same 44-screen scope. No games were run or installed, no source or art was imported into Gogo, and no purchases were needed. The report is source research, not a claim of complete code or asset-rights clearance.
 
-**Where the story stands.** The 107-entry source review and expanded Astra research brief are saved in `docs/research/open-game-repositories-2026-10-01/`. The complete 44-picture Astra collection is available in its local viewer and Stillroom; its pictures still need Melusi's judgement.
+## 34 · Making the research understandable (1 Oct)
+
+Melusi asked for an HTML explanation of what had been found, why it was interesting and how it could help Gogo. The detailed repository inventory became a separate plain-language guide with twelve themes: purposeful people, visible work, queues, grounding, crops, nature, exploration, contextual learning, connected requests, remembered actions, atmosphere and reliable behaviour.
+
+The guide shows proposed uses in all six Oasis districts and includes a clickable comparison of scattered and purposeful activity. It distinguishes improvements visible in stills from behaviour that would need building later. The full 107-entry list remains available inside the same file, with search and source links. It works directly from disk, and its interactive examples and narrow-screen layout were checked in Chrome. The Desktop copy is named `Gogo - What These Games Can Teach Us.html`; its source and rebuild script are saved with the research. This explains the findings without importing game code, changing Gogo or buying anything.
+
+**Where the story stands.** The source review now has a plain-language visual guide explaining its value for the whole Oasis. The complete 44-picture Astra collection remains available in its local viewer and Stillroom; its pictures still need Melusi's judgement.
