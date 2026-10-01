@@ -177,4 +177,12 @@ The original expansion reached 500 named designs across 20 families, including 1
 
 The warm HTML presentation now has search, filters, individual animation controls, sound previews, licence details and an original-only download. Six corners show the new work in a pottery courtyard, irrigation garden, fishing quay, bakery, scholar's study and caravan yard. Each has placement-derived metadata and appears in Stillroom, without changing any owner verdicts. The Desktop launcher is `Go-Go Arabic - The Whole Library.html`. Chrome exercised the gallery and download in a disposable profile; no playable game or save data changed.
 
-**Where the story stands.** The first 500-design expansion and the complete local file catalogue are available to browse. Unmapped sheets and source restrictions are visible, and future designs still need Melusi's judgement. Higgsfield has a concrete test brief but cannot run the quoted image test until its account has credits. The 3D replacement direction remains closed.
+## 23 · The animals missed the standard (1 Oct)
+
+Melusi opened the expanded catalogue and gave a mixed verdict: "some of these are shit some of them are good". His reaction to the new animals was unequivocal: "the animals are awful" and "im shocked at how bad the animals are". He explained the expectation that the work had missed: "i thought they weould look like the kenmi art ones". He instructed that all the new animals be deleted and this verdict kept in the journal.
+
+The batch's simple drawn animal shapes did not meet his expected Kenmi look and quality. The numeric checks on counts, frames, scale and recolours did not establish visual quality. Approval of the earlier ten samples was not approval of the later 500-design batch.
+
+All 52 new animal designs were removed, including land animals, birds, aquatic creatures and insect effects. Their files, contact sheets, catalogue cards, download contents and scene placements were removed, and the builders no longer include them. The existing Kenmi animals and the previously approved sample collection remain. The rest of the batch is retained with a mixed verdict, not blanket approval: 448 designs, including 98 animated. No replacement animals were made.
+
+**Where the story stands.** The new animals were rejected and deleted. Kenmi is the expected animal-art reference. The remaining originals need selective judgement; quantity and technical checks must not be presented as evidence that the art meets Melusi's standard.

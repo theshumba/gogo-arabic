@@ -77,9 +77,6 @@ def refine(d,im,f):
    for y in (16,12,8):a.poly([(3,y+4),(13,y-2),(22,y+4)],'paper');a.line([(6,y+3),(18,y+3)],'gold')
  elif family=='textile' and i==18:
   a=fresh();a.plank(1,2,29,2);a.line([(15,4),(15,7),(6,11),(26,11)],'wood');a.poly([(11,10),(6,12),(2,24),(7,26),(11,17),(7,30),(26,30),(22,17),(26,26),(30,24),(25,12),(20,10)],'purple');a.line([(16,12),(16,29)],'gold');a.line([(9,28),(24,28)],'gold');a.poly([(12,9),(19,9),(21,16),(15,19),(10,16)],'paper')
- elif family=='animal' and i==11:
-  # Ibex swept horns curl behind the head; oryx has straight upright horns.
-  a.rect((38,0,60,11),(0,0,0,0),None);a.line([(45,13),(43,7),(35,4),(29,6)],'gold',2);a.line([(49,13),(46,5),(38,1),(33,2)],'stone',2);a.line([(44,23),(42,27)],'wooddark',2)
  elif family=='plant' and i in (0,1,2,3,5,7,8,9,10,13,14,15,16,17):
   a=fresh();a.shadow(16,37,24);s=round(math.sin(f*math.tau/12))
   if i in (13,14):a.pot(16,38,17,12,0,'clay')

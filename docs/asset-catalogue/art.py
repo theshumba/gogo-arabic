@@ -564,117 +564,6 @@ def plant(i,f):
  # Leaves change one pixel at tips while soil and roots remain fixed.
  return a.im
 
-def animal(i,f):
- # Faceless profiles. Animated appendages only, feet keep an explicit baseline.
- w,h=(64,56) if i in (0,1,3,7,8) else (64,40) if i<12 else (32,32)
- a=Art(w,h);cx=w//2;ground=h-3;a.shadow(cx,ground,w-7);s=round(math.sin(f*math.tau/12));col='gold' if i in (0,1,9,10,13,17) else 'paper' if i in (5,6,10,22) else 'wood'
- if i<20:
-  if i<12:
-   by=ground-14 if i<9 else ground-18
-   for x,off in [(cx-13,0),(cx-8,2),(cx+7,0),(cx+12,2)]:a.line([(x,by),(x+off,ground-1)],'dark',3);a.line([(x+off-1,ground),(x+off+2,ground)],'ink')
-   a.oval((cx-19,by-13,cx+13,by+3),col);a.line([(cx-15,by-9),(cx+7,by-10)],'light')
-   neck=16 if i in (0,1) else 8 if i in (2,3,9,10,11) else 3
-   a.poly([(cx+7,by-5),(cx+10,by-neck-7),(cx+15,by-neck-6),(cx+17,by),(cx+9,by+2)],col)
-   a.oval((cx+9,by-neck-10,cx+24,by-neck-3),col);a.poly([(cx+12,by-neck-9),(cx+11+s,by-neck-15),(cx+15,by-neck-11)],col)
-   a.line([(cx-18,by-8),(cx-23,by-6+s),(cx-22,by+1+s)],'dark',2)
-   if i in (0,1):
-    for x in ([cx-3] if i==0 else [cx-10,cx+2]):a.oval((x-7,by-21,x+7,by-5),col);a.line([(x-3,by-17),(x,by-18)],'light')
-   if i in (2,3):a.line([(cx+10,by-neck-7),(cx+6,by-5)],'ink',2);a.line([(cx+17,by-neck-8),(cx+23,by-neck-7)],'gold')
-   if i in (4,5,8,9,10,11):
-    if i==5:a.d.arc((cx+7,by-16,cx+20,by-3),30,340,fill=P['gold'],width=2)
-    else:
-     leng=14 if i in (10,11) else 7
-     for x in (cx+13,cx+17):a.line([(x,by-neck-9),(x-3,by-neck-leng),(x-2,by-neck-leng-3)],'stone',2)
-   if i in (5,6):
-    for x,y in [(cx-13,by-10),(cx-4,by-13),(cx+4,by-9)]:a.oval((x-4,y-3,x+4,y+3),'paper');a.line([(x,y-2),(x+2,y-2)],'stone')
-   if i==5:a.d.arc((cx+7,by-18,cx+22,by-2),15,350,fill=P['gold'],width=3);a.d.arc((cx+10,by-14,cx+19,by-5),20,325,fill=P['dark'])
-   if i==3:
-    a.line([(cx+9,by-neck-7),(cx+5,by-2)],'ink',3);a.line([(cx-18,by-9),(cx-23,by+5+s)],'ink',3)
-   if i in (7,8):
-    a.line([(cx+10,by-neck-8),(cx+5,by-neck-13),(cx+4,by-neck-17)],'paper' if i==7 else 'stone',2);a.line([(cx+18,by-neck-8),(cx+23,by-neck-13),(cx+23,by-neck-16)],'paper' if i==7 else 'stone',2)
-   if i in (7,8):a.oval((cx-12,by-10,cx-4,by-2),'ink' if i==7 else 'wooddark',None)
-  elif i<19:
-   a.oval((7,14,24,27),col);a.oval((18,8,29,19),col);a.line([(11,25),(9,28),(15,28)],'dark',2);a.line([(22,23),(24,28),(28,28)],'dark',2)
-   ears=15 if i==16 else 11 if i in (15,17) else 7 if i==13 else 4
-   for x in (20,25):a.poly([(x,11),(x-1+s,11-ears),(x+3+s,12-ears),(x+3,12)],col)
-   if i in (12,13):a.poly([(8,18),(1,13+s),(1,23+s),(10,26)],col);a.line([(2,17+s),(2,21+s)],'paper',2)
-   elif i in (14,17):a.line([(8,23),(2,24),(1,18+s)],'dark',2)
-   elif i==18:
-    a.oval((5,13,23,27),'wooddark');a.oval((20,17,30,24),'clay')
-    for x in range(7,22,3):a.line([(x,16),(x-3,11+s)],'ink')
-  else:
-   for x in (7,24):a.oval((x-2,24,x+2,29),'gold')
-   a.oval((4,11,27,27),'deep');a.oval((8,10,23,23),'green');a.line([(9,16),(22,16)],'gold');a.line([(15,11),(15,23)],'gold');a.oval((25,17+s,31,23+s),'gold')
- else:
-  a.line([(8,30),(25,30)],'wood',2)
-  for x in (14,20):a.line([(x,23),(x,29)],'gold')
-  a.oval((8,12,24,26),'paper' if i==22 else 'wood');a.oval((17,6,27,16),'paper' if i==22 else 'gold');a.poly([(26,11),(31,13),(26,14)],'gold');a.poly([(11,17),(2,24+s),(13,23)],'wooddark');a.line([(14,15),(19+s,23)],'dark',2)
-  if i==20:a.rect((4,28,29,30),'wood');a.line([(16,30),(16,32)],'wood')
-  if i==21:
-   for x,y in [(18,5),(21,3),(24,4)]:a.line([(21,8),(x+s,y)],'clay',2)
-   a.line([(13,17),(18+s,22)],'paper');a.line([(12,20),(17+s,25)],'paper')
-  if i==23:a.poly([(18,8),(18,3),(21,5),(23,2),(26,7)],'red');a.line([(25,15),(24,18)],'red',2)
-  if i==24:
-   a.oval((0,1,18,27),'green');a.oval((3,4,14,23),'teal');
-   for x,y in [(5,8),(10,5),(4,17),(11,16)]:a.oval((x+s,y,x+3+s,y+4),'gold');a.dot(x+1+s,y+2,'deep')
-   a.oval((16,17,27,27),'teal');a.line([(24,21),(24,9),(28,7)],'teal',3)
- return a.im
-
-def marine(i,f):
- a=Art(32,32);s=round(math.sin(f*math.tau/12)*2)
- if i in (0,2,3,4,5,7):
-  top=8 if i in (2,3,4) else 11;bottom=24 if i in (2,3,4) else 21
-  a.poly([(6,16),(13,top),(23,top+2),(29,16),(23,bottom-2),(13,bottom)],'teal' if i!=5 else 'clay');a.poly([(8,16),(1,10+s),(2,22+s)],'blue');a.line([(13,top+2),(23,top+3)],'leaf');a.poly([(16,top),(18,top-4),(22,top+1)],'deep')
-  if i==2:
-   a.poly([(17,9),(22,4),(21,10)],'deep');a.poly([(18,23),(23,28),(22,21)],'deep');a.line([(10,17),(26,17)],'metal')
-  if i==3:
-   for x,y in [(14,14),(19,18),(24,16)]:a.dot(x,y,'gold')
-  if i==5:
-   for x in range(12,25,4):a.line([(x,top+2),(x-4,2+s)],'paper');a.line([(x,20),(x-3,29+s)],'paper')
-  if i==7:a.rect((25,9,29,23),'teal');a.line([(28,10),(28,22)],'leaf')
- elif i==1:
-  for x,y in [(5,9),(17,7),(9,20),(21,19)]:a.poly([(x,y),(x+6,y-2),(x+10,y),(x+6,y+2)],'blue');a.poly([(x+1,y),(x-2,y-2+s),(x-2,y+2+s)],'teal')
- elif i==6:a.poly([(3,16),(14,7),(26,16),(18,21),(16,29),(13,21)],'teal');a.line([(15,8),(15,20)],'blue');a.line([(16,24),(19+s,31)],'deep')
- elif i==8:
-  pts=[(2+x,16+round(math.sin((x+f)*.3)*5)) for x in range(28)];a.line(pts,'teal',4);a.line(pts,'blue');a.oval((24,pts[-1][1]-2,31,pts[-1][1]+3),'teal')
- elif i==9:a.line([(14,23),(18,28),(24,25),(23,21),(19,22),(19,14),(14,9),(15,5),(23,5)],'gold',3);a.line([(13,11),(10+s,15),(14,17)],'clay');a.dot(22,5,'light')
- elif i in (10,11,12):
-  if i==11:a.poly([(9,15),(16,2),(24,15),(21,19),(11,19)],'paper');a.line([(15,6),(13,12)],'clay')
-  else:a.oval((5,4,27,20),'purple' if i==10 else (111,174,183,200));a.line([(9,8),(14,6)],'light')
-  for n in range(5):a.line([(8+n*4,18),(7+n*4+s,23),(9+n*4-s,29)],'purple' if i==10 else 'paper',2 if i==10 else 1)
- elif i in (13,14,15,22):
-  for side in (-1,1):
-   for n in range(3):a.line([(16+side*6,16+n*2),(16+side*12,14+n*5+s)],'clay')
-  a.oval((8,12,24,23),'clay');a.line([(11,14),(18,13)],'gold')
-  if i in (13,14):
-   for x in (4,27):a.line([(x,17),(x,9+s)],'clay',2);a.oval((x-3,3+s,x+3,10+s),'red');a.line([(x,3+s),(x,7+s)],'ink')
-  if i in (14,15):a.poly([(11,21),(22,21),(20,27),(16,31),(12,27)],'clay');a.line([(13,25),(20,25)],'gold')
-  if i==22:a.oval((9,7,25,24),'paper');a.d.arc((12,10,23,21),0,315,fill=P['wood'],width=2)
- elif i==16:
-  a.oval((7,9,24,25),'green');a.oval((10,11,22,22),'deep');a.line([(16,12),(16,22)],'gold');a.line([(11,17),(21,17)],'gold')
-  for x,y,dx,dy in [(9,13,-6,-5+s),(23,13,6,-5+s),(10,23,-5,5-s),(23,23,5,5-s)]:a.leaf(x,y,dx,dy,'leaf')
-  a.oval((25,14,31,20),'leaf')
- elif i in (17,18):
-  if i==17:
-   pts=[]
-   for n in range(10):r=12 if n%2==0 else 5;t=n*math.tau/10-math.pi/2;pts.append((16+math.cos(t)*r,16+math.sin(t)*r))
-   a.poly(pts,'clay');a.oval((14,14,18,18),'gold')
-   for dx,dy in [(0,-7),(6,-2),(-6,-2),(4,6),(-4,6)]:a.dot(16+dx+s//2,16+dy,'paper')
-  else:
-   for n in range(14):t=n*math.tau/14;a.line([(16,16),(16+math.cos(t)*(12+s//2),16+math.sin(t)*(12+s//2))],'purple')
-   a.oval((9,9,23,23),'purple');a.dot(14,12,'clay')
- elif i in (19,20,21):
-  if i==21:a.poly([(5,25),(8,19),(8,11),(14,3),(21,9),(26,24),(21,28)],'paper');a.d.arc((10,10,23,25),0,310,fill=P['clay'],width=2);a.line([(9,26),(23+s,26)],'gold')
-  else:
-   a.oval((4,16,28,29),'stone');a.oval((5,4+s,27,21+s),'paper');
-   for x in (8,13,18,23):a.line([(16,21+s),(x,8+s)],'clay')
-   if i==20:a.oval((12,21,18,26),'white');a.dot(14,22,'light')
- elif i==23:a.oval((7,13,25,25),'green');a.oval((8,9,24,19),'leaf');a.line([(8,23),(3,27),(9,28)],'deep',2);a.line([(24,23),(29,27),(23,28)],'deep',2);a.line([(7,27),(4+s,29)],'green',2)
- else:
-  for x,dx in [(15,-12),(17,12)]:a.leaf(x,13,dx,-5-s,'paper');a.leaf(x,15,dx,7+s,'blue')
-  a.line([(16,6),(16,27)],'teal',2);a.oval((14,4,18,9),'green')
- return a.im
-
 def architecture(i):
  w,h=(64,64) if i in (0,1,2,3,12,13,14,17) else (32,48)
  a=Art(w,h);m=w//2;a.shadow(m,h-3,w-3)
@@ -1006,7 +895,7 @@ def effect(i,f):
   wing=2+round((s+1)*3);a.oval((15-wing,10,16,23),'gold');a.oval((17,10,18+wing,23),'clay');a.line([(16,12),(17,23)],'ink');a.line([(16,13),(13,9)],'wood');a.line([(17,13),(20,9)],'wood')
  return a.im
 
-DRAW={'fruit':lambda i,f:still_small('fruit',i),'vegetable':lambda i,f:still_small('vegetable',i),'food':lambda i,f:prepared(i),'bakery':lambda i,f:bakery(i),'vessel':lambda i,f:vessels(i),'kitchen':lambda i,f:implements(i,'kitchen'),'tool':lambda i,f:implements(i,'tool'),'study':lambda i,f:study(i),'furniture':lambda i,f:furniture(i),'textile':lambda i,f:textiles(i),'plant':plant,'tree':lambda i,f:__import__('trees').tree(i,f),'animal':animal,'waterlife':marine,'architecture':lambda i,f:architecture(i),'street':lambda i,f:street(i),'workshop':workshop,'transport':lambda i,f:transport(i),'coast':lambda i,f:coast(i),'effect':effect}
+DRAW={'fruit':lambda i,f:still_small('fruit',i),'vegetable':lambda i,f:still_small('vegetable',i),'food':lambda i,f:prepared(i),'bakery':lambda i,f:bakery(i),'vessel':lambda i,f:vessels(i),'kitchen':lambda i,f:implements(i,'kitchen'),'tool':lambda i,f:implements(i,'tool'),'study':lambda i,f:study(i),'furniture':lambda i,f:furniture(i),'textile':lambda i,f:textiles(i),'plant':plant,'tree':lambda i,f:__import__('trees').tree(i,f),'architecture':lambda i,f:architecture(i),'street':lambda i,f:street(i),'workshop':workshop,'transport':lambda i,f:transport(i),'coast':lambda i,f:coast(i),'effect':effect}
 def draw(design,frame=0):
  from refinements import refine
  return refine(design,DRAW[design['family']](design['index'],frame),frame)

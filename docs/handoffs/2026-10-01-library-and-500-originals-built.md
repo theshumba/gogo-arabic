@@ -1,5 +1,7 @@
 # The local library and first 500-design expansion
 
+**Superseded by owner review, 1 Oct:** Melusi emphatically rejected the new animals and expected Kenmi-quality art. All 52 new animals, aquatic creatures and insect effects are deleted; 448 designs remain, 98 animated. The rest received a mixed verdict and is not blanket-approved. Existing Kenmi animals remain. Counts below describe the original delivery before that deletion. See journal chapter 23.
+
 Open `/Users/theshumba/Desktop/Go-Go Arabic - The Whole Library.html`. The original `A Fuller World.html` is untouched. Work remains on `feat/oasis-visual-direction`; no playable integration or deployment was performed.
 
 Delivered:

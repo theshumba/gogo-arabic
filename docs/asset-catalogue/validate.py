@@ -4,9 +4,10 @@ from collections import Counter
 import json,hashlib,zipfile
 from PIL import Image
 HERE=Path(__file__).resolve().parent;ROOT=HERE.parents[1];OUT=HERE/'out'
-rows=json.loads((OUT/'original-manifest.json').read_text());assert len(rows)==500
-assert sum(d['animated'] for d in rows)==150
-assert len({d['id'] for d in rows})==500
+rows=json.loads((OUT/'original-manifest.json').read_text());assert len(rows)==448
+assert sum(d['animated'] for d in rows)==98
+assert len({d['id'] for d in rows})==448
+assert all(d['family'] not in ('animal','waterlife') and d['id'] not in ('effect-fireflies','effect-butterfly-flutter') for d in rows)
 seen={};structural={};frame_count=0
 for d in rows:
  w,h=d['nativeSize'];p=OUT/'originals'/(d['id']+'.png');im=Image.open(p);assert im.mode=='RGBA';assert im.size==(w*d['frameCount'],h)
@@ -26,9 +27,9 @@ for d in rows:
   px=px if px[3] else (0,0,0,0);palette.setdefault(px,len(palette));code.append(palette[px])
  key=(w,h,hashlib.sha256(bytes(code)).hexdigest());assert key not in structural,(d['id'],structural.get(key));structural[key]=d['id']
  key=(w,h,hashlib.sha256(fs[0].tobytes()).hexdigest());assert key not in seen;seen[key]=d['id'];frame_count+=len(fs)
-with zipfile.ZipFile(OUT/'gogo-original-500.zip') as z:
- assert len(z.namelist())==2001
- assert all(name.startswith('gogo-original-500/') for name in z.namelist())
+with zipfile.ZipFile(OUT/'gogo-original-assets.zip') as z:
+ assert len(z.namelist())==1793
+ assert all(name.startswith('gogo-original-assets/') for name in z.namelist())
  assert z.testzip() is None
 inventory=json.loads((OUT/'file-inventory.json').read_text());catalogue=json.loads((OUT/'catalogue.json').read_text());paths={x['path'] for x in inventory};represented=set()
 for e in catalogue['entries']:
@@ -36,7 +37,7 @@ for e in catalogue['entries']:
  if e['licenceStatus'] in ('prohibited','non-commercial','unverified'):assert e['fit']!='usable'
 assert paths==represented,(len(paths-represented),len(represented-paths))
 assert len({e['id'] for e in catalogue['entries']})==len(catalogue['entries'])
-assert sum(e['era']=='new' for e in catalogue['entries'])==500
+assert sum(e['era']=='new' for e in catalogue['entries'])==448
 for e in catalogue['entries']:
  if e['era']=='new':assert e['nativeSize']==list(Image.open(OUT/'originals'/(e['id']+'-still.png')).size)
 # Scene metadata must name exactly the placements used by each study.
@@ -44,5 +45,5 @@ things=json.loads((OUT/'scenes/things.json').read_text())['screens'];assert len(
 for name,data in things.items():
  w,h=Image.open(OUT/'scenes'/name).size
  for p in data['things']:assert p['x']>=0 and p['y']>=0 and (p['x']+p['w'])*16<=w and (p['y']+p['h'])*16<=h,(name,p)
-result=dict(designs=len(rows),animated=150,frames=frame_count,uniqueColourIndependentDrawings=len(structural),sourceFilesCovered=len(paths),catalogueEntries=len(catalogue['entries']),archiveFiles=2001,scenes=6)
+result=dict(designs=len(rows),animated=98,frames=frame_count,uniqueColourIndependentDrawings=len(structural),sourceFilesCovered=len(paths),catalogueEntries=len(catalogue['entries']),archiveFiles=1793,scenes=6)
 (OUT/'validation.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps(result))

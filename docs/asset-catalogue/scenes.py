@@ -19,7 +19,7 @@ SCENES=[
 ('05-scholar-study','The scholar’s study','Books, measuring instruments and a writing desk surround a quiet reading space.',[
 ('furniture-arched-bookcase',14,12),('furniture-arched-bookcase',53,12),('study-scroll-pigeonholes',275,19),('furniture-writing-desk',213,82),('study-open-book',214,87),('vessel-ink-bottle',241,85),('study-armillary-sphere',280,86),('textile-diamond-rug',120,158),('furniture-floor-cushion',107,118),('study-folding-bookstand',146,119),('plant-mint-pot',21,152),('furniture-low-stool',254,139),('study-map-case',306,147)],[(195,171,'amal'),(118,112,'tariq')]),
 ('06-caravan-yard','The caravan yard','A resting caravan, loading area and animal trough grouped around an open route.',[
-('tree-acacia-umbrella',267,15),('street-hitching-rail',215,69),('street-hitching-rail',264,69),('animal-dromedary-camel',216,116),('animal-donkey',98,125),('street-stone-trough',265,173),('transport-covered-wagon',13,38),('transport-hay-wagon',90,35),('street-grain-sacks',24,100),('transport-travellers-trunk',30,157),('transport-donkey-panniers',86,186),('street-wayfinding-post',166,1)],[(162,127,'amal'),(78,99,'hassan')])]
+('tree-acacia-umbrella',267,15),('street-hitching-rail',215,69),('street-hitching-rail',264,69),('street-stone-trough',265,173),('transport-covered-wagon',13,38),('transport-hay-wagon',90,35),('street-grain-sacks',24,100),('transport-travellers-trunk',30,157),('transport-donkey-panniers',86,186),('street-wayfinding-post',166,1)],[(162,127,'amal'),(78,99,'hassan')])]
 assert all(name in BY for _,_,_,placements,_ in SCENES for name,_,_ in placements), 'Unknown placed design'
 def floor(key):
  im=Image.new('RGBA',(352,256),'#e4a066');d=ImageDraw.Draw(im);rng=random.Random(47)

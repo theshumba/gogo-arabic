@@ -38,8 +38,10 @@ def main():
    sprite=draw(d);scale=min(3,110//sprite.height,155//sprite.width);sprite=sprite.resize((sprite.width*scale,sprite.height*scale),Image.Resampling.NEAREST);im.paste(sprite,(x+12,y+118-sprite.height),sprite)
    person=cast_sprite('amal','down').resize((16*scale,24*scale),Image.Resampling.NEAREST);im.paste(person,(x+166-person.width,y+118-person.height),person);p.text((x+9,y+124),d['name'][:29],fill=P['ink'])
   im.save(OUT/'contacts'/f'{family}.png')
- with zipfile.ZipFile(OUT/'gogo-original-500.zip','w',zipfile.ZIP_DEFLATED) as z:
-  for p in sorted(PACK.iterdir()):z.write(p,'gogo-original-500/'+p.name)
-  z.write(OUT/'original-manifest.json','gogo-original-500/manifest.json')
+ with zipfile.ZipFile(OUT/'gogo-original-assets.zip','w',zipfile.ZIP_DEFLATED) as z:
+  for d in entries:
+   for suffix in ('.png','-still.png','.webp','.json'):
+    p=PACK/(d['id']+suffix);z.write(p,'gogo-original-assets/'+p.name)
+  z.write(OUT/'original-manifest.json','gogo-original-assets/manifest.json')
  print(json.dumps({'designs':len(entries),'animated':sum(e['animated'] for e in entries),'intended_but_static':issues,'frames':sum(e['frameCount'] for e in entries),'distinct_first_frames':len(hashes)}))
 if __name__=='__main__':main()
