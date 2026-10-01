@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reference room · Go Go Arabic</title><link rel="stylesheet" href="/references/style.css"></head>
+<body>
+<header><a class="brand" href="/references/">Go Go Arabic <span>Reference room</span></a><nav><a href="/">Your Go Go stills</a><a href="/api/references/export" download>Export choices</a><span id="saved" role="status">Loading…</span></nav></header>
+<main>
+<section class="intro"><div><p class="eyebrow">500 visual references</p><h1>Find the feeling.</h1><p>Keep what belongs in Go Go Arabic. Mark favourites when something feels exactly right.</p></div><button class="primary" id="start">Start reviewing</button></section>
+<section class="stats" aria-label="Your progress"><span id="total">Loading pictures…</span><span id="progress"></span><button id="favourites">Your favourites <b id="favCount">0</b></button></section>
+<section class="filters" aria-label="Filter references">
+<label class="search">Find a game or detail<input id="search" type="search" placeholder="Try forest, market, kitchen, water…"></label>
+<label>Game<select id="game"><option value="">All games</option></select></label>
+<label>Type of game<select id="family"><option value="">All types</option></select></label>
+<label>Scene<select id="scene"><option value="">Every scene</option></select></label>
+<label>Your choices<select id="verdict"><option value="">All pictures</option><option value="unreviewed">Not reviewed</option><option value="kept">Yes and favourites</option><option value="favourite">Favourites</option><option value="yes">Yes</option><option value="no">No</option></select></label>
+</section>
+<div class="results"><span id="results" aria-live="polite"></span><div><button id="clear">Clear filters</button><button id="bulk">Keep all matching pictures</button><button id="undo" disabled>Undo last choice</button></div></div>
+<section id="grid" class="grid" aria-label="Reference pictures"></section>
+<div id="empty" hidden><h2>No pictures match.</h2><p>Try a different game or clear the filters.</p></div>
+<div class="paging"><button id="back">Previous page</button><span id="pageNo"></span><button id="more">Next page</button></div>
+<footer>Published game screenshots, collected for visual reference. Each picture links to its publisher’s page. References do not change Go Go Arabic’s content rules or grant permission to reuse the artwork.</footer>
+</main>
+<dialog id="review">
+<div class="review-top"><button id="close">Back to library</button><span id="position"></span><span id="decision"></span></div>
+<div class="review-body"><div class="picture"><img id="picture" alt=""><div id="imageError" hidden>This picture could not load. Use its source link or move to the next picture.</div><a id="original" target="_blank" rel="noopener">Open full size</a></div><aside><p class="eyebrow" id="gameType"></p><h2 id="gameName"></h2><p id="sceneName"></p><div id="tags" class="tags"></div><a id="source" target="_blank" rel="noopener">Publisher’s source</a><hr><h3>What stands out?</h3><p class="muted">Optional. Pick a detail you want us to remember.</p><div id="qualities" class="qualities"></div><label>Your note<textarea id="note" maxlength="2000" placeholder="For example: the trees make this corner feel sheltered."></textarea></label><button id="saveNote">Save note and details</button><p class="muted" id="detailsStatus"></p></aside></div>
+<div class="review-bottom"><div class="arrows"><button id="previous" aria-label="Previous picture">←</button><button id="next" aria-label="Next picture">→</button></div><div class="choices"><button data-choice="no" class="no">No <kbd>N</kbd></button><button data-choice="yes" class="yes">Yes <kbd>Y</kbd></button><button data-choice="favourite" class="favourite">Favourite <kbd>F</kbd></button><button id="skip">Skip</button></div><label class="autonext"><input type="checkbox" id="auto" checked> Next after choosing</label></div>
+</dialog>
+<div id="message" role="status" hidden></div>
+<script src="/references/app.js"></script>
+</body></html>

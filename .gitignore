@@ -33,3 +33,7 @@ docs/reference-library/media/
 docs/reference-library/cache/
 docs/reference-library/contact-sheets/
 docs/reference-library/data/
+docs/reference-library/candidates.json
+docs/reference-library/sources.json
+docs/reference-library/annotations.tsv
+docs/reference-library/__pycache__/

@@ -1,0 +1,5834 @@
+{
+  "1805320-000": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Paths",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1805320-002": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Workplaces",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-003": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Desert",
+      "Overview"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-004": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-005": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Desert",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-006": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Interiors",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-007": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1805320-008": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1805320-009": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1805320-010": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1805320-011": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1805320-012": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1805320-013": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "977880-000": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Streets",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-001": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-003": {
+    "include": true,
+    "tags": [
+      "Markets",
+      "Town",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-004": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-005": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-006": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-007": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Landmarks",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-008": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "977880-009": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Courtyards",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "977880-010": {
+    "include": true,
+    "tags": [
+      "Overview",
+      "Buildings",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-000": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Water",
+      "Autumn"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-002": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Winter",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-004": {
+    "include": false,
+    "tags": [],
+    "reason": "creature portrait dominates"
+  },
+  "2142790-005": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-006": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-007": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-008": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-009": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Festivals",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-010": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Nature",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-011": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Water",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-012": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "2142790-013": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-014": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Autumn",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-015": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Farms",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-016": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Winter",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-017": {
+    "include": false,
+    "tags": [],
+    "reason": "wedding scene outside reference focus"
+  },
+  "2142790-018": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2142790-019": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Gardens",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-001": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Forest",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-002": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-003": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Farms",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-004": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Homes"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "758870-007": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Winter",
+      "Bridges"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-008": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-009": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "758870-010": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Lighting",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-011": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Animals",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-012": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "758870-013": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-014": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Homes"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-015": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-016": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Gardens",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-017": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "758870-018": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "758870-019": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "413150-000": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Animals",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-001": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Workplaces",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-002": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Paths",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-003": {
+    "include": true,
+    "tags": [
+      "Night",
+      "Gardens",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-004": {
+    "include": true,
+    "tags": [
+      "Festivals",
+      "People",
+      "Town"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-006": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-008": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Water",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-010": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-011": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Nature",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-012": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Autumn",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-013": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Buildings",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-014": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "413150-015": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Transport",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-000": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Caves",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-001": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Farms",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-002": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-003": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Interiors",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-004": {
+    "include": false,
+    "tags": [],
+    "reason": "mostly darkness"
+  },
+  "1621690-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-006": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-007": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Workplaces",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-008": {
+    "include": false,
+    "tags": [],
+    "reason": "creature dominates"
+  },
+  "1621690-009": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Nature",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-010": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Lighting",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-011": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Workplaces",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-012": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Nature",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1621690-013": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1621690-014": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1621690-015": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Lighting",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-000": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Winter",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-001": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1169040-002": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Animals",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-003": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1169040-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1169040-005": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1169040-007": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1169040-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1169040-009": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Paths",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-010": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-011": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-012": {
+    "include": true,
+    "tags": [
+      "Overview",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-013": {
+    "include": true,
+    "tags": [
+      "Overview",
+      "Paths",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-014": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Farms",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1169040-015": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1244090-000": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Forest",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-001": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Water",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-002": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1244090-003": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "1244090-004": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-005": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1244090-006": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "People",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-007": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Cliffs",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-008": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Paths",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-009": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-010": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Coast",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-011": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Night",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-012": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Landmarks",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-013": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1244090-014": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Fishing",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-015": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1244090-016": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-017": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Night",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-018": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Paths",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1244090-019": {
+    "include": false,
+    "tags": [],
+    "reason": "minigame screen"
+  },
+  "1229240-000": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1229240-001": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "1229240-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1229240-003": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1229240-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Landmarks",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1229240-005": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1229240-006": {
+    "include": true,
+    "tags": [
+      "Paths",
+      "Nature",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1229240-007": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1229240-008": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1229240-009": {
+    "include": true,
+    "tags": [
+      "Markets",
+      "Storage",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1229240-010": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Bridges"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-000": {
+    "include": false,
+    "tags": [],
+    "reason": "title screen"
+  },
+  "368340-001": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "368340-002": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-003": {
+    "include": true,
+    "tags": [
+      "Night",
+      "Lighting",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-004": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Paths",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-005": {
+    "include": true,
+    "tags": [
+      "Streets",
+      "Town",
+      "Rain"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-006": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Cliffs",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-007": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Cliffs",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-008": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "368340-009": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Landmarks",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-010": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-011": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated transition"
+  },
+  "368340-012": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Conversation",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-013": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Paths",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-014": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Water",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-015": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-016": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Winter",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-017": {
+    "include": false,
+    "tags": [
+      "Panorama",
+      "Nature",
+      "Night"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "368340-018": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Conversation",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "368340-019": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "894940-000": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Farms",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "894940-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "894940-002": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Autumn",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "894940-003": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Winter",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "894940-004": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Conversation",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "894940-005": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "894940-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "894940-007": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1432860-000": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Water",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-001": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-002": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Winter",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-003": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Lighting",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-004": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1432860-005": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-006": {
+    "include": true,
+    "tags": [
+      "Festivals",
+      "Night",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-008": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Depth",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-009": {
+    "include": false,
+    "tags": [],
+    "reason": "creature illustration dominates"
+  },
+  "1432860-010": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-011": {
+    "include": false,
+    "tags": [],
+    "reason": "portrait and dialogue dominate"
+  },
+  "1432860-012": {
+    "include": false,
+    "tags": [],
+    "reason": "wedding scene outside reference focus"
+  },
+  "1432860-013": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Water",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-014": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-015": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Autumn",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-016": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1432860-017": {
+    "include": false,
+    "tags": [],
+    "reason": "creature illustration dominates"
+  },
+  "1432860-018": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Water",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1432860-019": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Water",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-000": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu and map"
+  },
+  "1245560-002": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Conversation",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-003": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Animals",
+      "Autumn"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-004": {
+    "include": false,
+    "tags": [],
+    "reason": "wedding scene outside reference focus"
+  },
+  "1245560-005": {
+    "include": true,
+    "tags": [
+      "Animals",
+      "Nature",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-006": {
+    "include": false,
+    "tags": [],
+    "reason": "minigame screen"
+  },
+  "1245560-007": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Forest",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-008": {
+    "include": true,
+    "tags": [
+      "Festivals",
+      "People",
+      "Desert"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-009": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Interiors",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-010": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Farms",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-011": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-012": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Nature",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-013": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-014": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Festivals",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-015": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-016": {
+    "include": true,
+    "tags": [
+      "Animals",
+      "Interiors",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-017": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Festivals",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-018": {
+    "include": true,
+    "tags": [
+      "Village",
+      "People",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1245560-019": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Gardens",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-000": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Buildings",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-001": {
+    "include": true,
+    "tags": [
+      "Festivals",
+      "Village",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-002": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-003": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-004": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-005": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-006": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Storage",
+      "Interiors"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-007": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1139980-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-010": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-011": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1139980-012": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Storage",
+      "Interiors"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-013": {
+    "include": true,
+    "tags": [
+      "Markets",
+      "Courtyards",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-014": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1139980-015": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1139980-016": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1139980-017": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Forest",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-001": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-002": {
+    "include": false,
+    "tags": [],
+    "reason": "minigame screen"
+  },
+  "1337760-003": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1337760-004": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Nature",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-005": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Night",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-006": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Fishing",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-007": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1337760-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Water",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1337760-011": {
+    "include": false,
+    "tags": [],
+    "reason": "title screen"
+  },
+  "1796790-000": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Buildings",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-001": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-002": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Shops",
+      "Streets"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Kitchens",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-004": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Cliffs",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-005": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1796790-006": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-007": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Buildings",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1796790-008": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Autumn",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-000": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-001": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Farms",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-002": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "599140-003": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Workplaces",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-004": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Fishing",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-005": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "599140-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-008": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Interiors",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-009": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "599140-010": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Rain",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-000": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Buildings",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-001": {
+    "include": false,
+    "tags": [],
+    "reason": "creature line-up"
+  },
+  "1658150-002": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1658150-003": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Coast",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-004": {
+    "include": false,
+    "tags": [
+      "Panorama",
+      "Water",
+      "Night"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1658150-005": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Landmarks",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-006": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Winter",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-007": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Water",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-008": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Storage",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Festivals",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1658150-010": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1062140-000": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Water",
+      "Bridges"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1062140-001": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1062140-002": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1062140-003": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Winter",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1062140-004": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1062140-005": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-000": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Autumn",
+      "Ruins"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Courtyards"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-002": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-003": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Water",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1393750-005": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Buildings",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-006": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Water",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-007": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1393750-009": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Boats",
+      "Rain"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393750-011": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "446810-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "446810-001": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "446810-002": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Landmarks",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "446810-003": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "446810-004": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Forest",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "446810-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "446810-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-001": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Boats",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-002": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Interiors",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-003": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-004": {
+    "include": true,
+    "tags": [
+      "Markets",
+      "People",
+      "Festivals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-006": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Landmarks",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1747830-008": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Buildings",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-000": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Cliffs",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-001": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-003": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Cliffs",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-005": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Workplaces",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-006": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-008": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Cliffs",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-009": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Forest",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1493940-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-000": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Nature",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Autumn",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-002": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "People",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-003": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Markets",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-004": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Nature",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-005": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "269770-006": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Forest",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-008": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-009": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-010": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "269770-011": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "440540-000": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Cliffs",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "440540-001": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "440540-002": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "440540-003": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Nature",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "440540-004": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "440540-005": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "440540-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "440540-007": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "698700-000": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "698700-001": {
+    "include": true,
+    "tags": [
+      "Boats",
+      "Water",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-002": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "698700-003": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Water",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-004": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "698700-005": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Shops",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "698700-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-008": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Forest",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-009": {
+    "include": true,
+    "tags": [
+      "Overview",
+      "Coast",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-010": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "698700-011": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Coast",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "698700-012": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated world map"
+  },
+  "559210-000": {
+    "include": false,
+    "tags": [
+      "Gardens",
+      "Landmarks",
+      "Lighting"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "559210-001": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Water",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-003": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "559210-004": {
+    "include": false,
+    "tags": [],
+    "reason": "portrait dominates"
+  },
+  "559210-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-007": {
+    "include": false,
+    "tags": [],
+    "reason": "portrait dominates"
+  },
+  "559210-008": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "559210-009": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Cliffs",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-011": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Paths",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "559210-012": {
+    "include": false,
+    "tags": [],
+    "reason": "portrait dominates"
+  },
+  "559210-013": {
+    "include": false,
+    "tags": [
+      "Cliffs",
+      "Gardens",
+      "Atmosphere"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "206440-000": {
+    "include": false,
+    "tags": [
+      "Panorama",
+      "Water",
+      "Atmosphere"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "206440-001": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "206440-002": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Night",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "206440-003": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "206440-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "206440-005": {
+    "include": false,
+    "tags": [],
+    "reason": "near-repeat lighthouse scene"
+  },
+  "206440-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "206440-007": {
+    "include": false,
+    "tags": [
+      "Cliffs",
+      "Night",
+      "Atmosphere"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "206440-008": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Rain",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "206440-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "206440-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "206440-011": {
+    "include": false,
+    "tags": [],
+    "reason": "object close-up dominates"
+  },
+  "206440-012": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "206440-013": {
+    "include": false,
+    "tags": [],
+    "reason": "title screen"
+  },
+  "337340-000": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated transition"
+  },
+  "337340-001": {
+    "include": false,
+    "tags": [],
+    "reason": "repeated opening room from To the Moon"
+  },
+  "337340-002": {
+    "include": false,
+    "tags": [],
+    "reason": "minigame screen"
+  },
+  "337340-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "337340-004": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "337340-005": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "337340-006": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "337340-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "337340-008": {
+    "include": false,
+    "tags": [],
+    "reason": "title screen"
+  },
+  "420530-000": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-001": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Night",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-002": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated portrait"
+  },
+  "420530-003": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-004": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-005": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "420530-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-008": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated portrait"
+  },
+  "420530-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-010": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-011": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "420530-012": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-013": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "420530-014": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "1882500-000": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Water",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-001": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Nature",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Storage",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-003": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Water",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-006": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-008": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Water",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-009": {
+    "include": true,
+    "tags": [
+      "Autumn",
+      "Nature",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-010": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Animals",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-011": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Forest",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1882500-012": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1882500-013": {
+    "include": false,
+    "tags": [],
+    "reason": "menu and portrait dominate"
+  },
+  "1882500-014": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-000": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Animals",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-001": {
+    "include": true,
+    "tags": [
+      "Autumn",
+      "Animals",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-002": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-003": {
+    "include": false,
+    "tags": [
+      "Nature",
+      "Animals",
+      "Paths"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "634160-004": {
+    "include": true,
+    "tags": [
+      "Festivals",
+      "Autumn",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-005": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Water",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-006": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-007": {
+    "include": false,
+    "tags": [
+      "Nature",
+      "Animals",
+      "Conversation"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "634160-008": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "634160-009": {
+    "include": false,
+    "tags": [
+      "Coast",
+      "Rain",
+      "Nature"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1594940-000": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-001": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Water",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-002": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-003": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-004": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-005": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Autumn"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1594940-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu and portraits dominate"
+  },
+  "1594940-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-010": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1594940-011": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1594940-012": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-013": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1594940-014": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-015": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Night",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-016": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-017": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Buildings",
+      "Bridges"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-018": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1594940-019": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Bridges",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-000": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Kitchens",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-001": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Nature",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-002": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Kitchens",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-003": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1647190-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1647190-005": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Furniture",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-006": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Workplaces",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-007": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1647190-008": {
+    "include": false,
+    "tags": [
+      "Nature",
+      "Night",
+      "Animals"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1647190-009": {
+    "include": false,
+    "tags": [
+      "Nature",
+      "Animals",
+      "Water"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1647190-010": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Gardens",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1647190-011": {
+    "include": false,
+    "tags": [
+      "Nature",
+      "Ruins",
+      "Animals"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1647190-012": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1236900-000": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1236900-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1236900-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Animals",
+      "Workplaces"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1236900-003": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Nature",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1236900-004": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1236900-005": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Autumn",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1236900-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1236900-007": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-000": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Animals",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-001": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Autumn",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-002": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Water",
+      "Cliffs"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-003": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-004": {
+    "include": true,
+    "tags": [
+      "Coast",
+      "Water",
+      "Festivals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-005": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "913720-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "913720-007": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "913720-008": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "913720-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "751780-000": {
+    "include": true,
+    "tags": [
+      "Overview",
+      "Water",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "751780-001": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "People",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "751780-002": {
+    "include": false,
+    "tags": [],
+    "reason": "effects dominate"
+  },
+  "751780-003": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Storage",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "751780-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu and world expansion grid"
+  },
+  "751780-005": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "751780-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "751780-007": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "751780-008": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Gardens",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1934040-000": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1934040-001": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Farms",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1934040-002": {
+    "include": false,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Night"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1934040-003": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1934040-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1934040-005": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Animals",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1934040-006": {
+    "include": false,
+    "tags": [
+      "Farms",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1934040-007": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1934040-008": {
+    "include": false,
+    "tags": [
+      "Village",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1934040-009": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Farms",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1276660-000": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1276660-001": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Night",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1276660-002": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1276660-003": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Night",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1276660-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1276660-005": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1276660-006": {
+    "include": false,
+    "tags": [],
+    "reason": "combat effects dominate"
+  },
+  "1276660-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1276660-008": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1276660-009": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Cliffs",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1390190-000": {
+    "include": false,
+    "tags": [],
+    "reason": "several menus dominate"
+  },
+  "1390190-001": {
+    "include": false,
+    "tags": [],
+    "reason": "dialogue menu dominates"
+  },
+  "1390190-002": {
+    "include": false,
+    "tags": [],
+    "reason": "several menus dominate"
+  },
+  "1390190-003": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1390190-004": {
+    "include": false,
+    "tags": [],
+    "reason": "several menus dominate"
+  },
+  "1390190-005": {
+    "include": false,
+    "tags": [],
+    "reason": "several menus dominate"
+  },
+  "1390190-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1390190-007": {
+    "include": false,
+    "tags": [],
+    "reason": "several menus dominate"
+  },
+  "1390190-008": {
+    "include": false,
+    "tags": [],
+    "reason": "several menus dominate"
+  },
+  "943140-000": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Buildings",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-001": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-002": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "943140-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-004": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Cliffs",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-005": {
+    "include": false,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "943140-006": {
+    "include": true,
+    "tags": [
+      "Shops",
+      "Gardens",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-007": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-008": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-009": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "943140-010": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-011": {
+    "include": true,
+    "tags": [
+      "Nature",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-012": {
+    "include": true,
+    "tags": [
+      "Autumn",
+      "Forest",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-013": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "943140-014": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Paths",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-015": {
+    "include": false,
+    "tags": [
+      "Autumn",
+      "Forest",
+      "Paths"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "943140-016": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-017": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "943140-018": {
+    "include": false,
+    "tags": [],
+    "reason": "near-repeat of 519"
+  },
+  "606150-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-002": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "606150-003": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-005": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Workplaces",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "606150-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "606150-009": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-010": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Workplaces",
+      "Animals"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-011": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-012": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "606150-013": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "606150-014": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "606150-015": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "330020-000": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "330020-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "330020-002": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "330020-003": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "330020-004": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "330020-005": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "330020-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "330020-007": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Lighting",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "330020-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "330020-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Homes",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "330020-010": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Atmosphere",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "330020-011": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "330020-012": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "257850-000": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-001": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Lighting",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-002": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-004": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-005": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Ruins",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-007": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Panorama",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "257850-008": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "257850-009": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1062110-000": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1062110-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1062110-002": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Rain",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1062110-003": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1062110-004": {
+    "include": true,
+    "tags": [
+      "Ruins",
+      "Depth",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1971650-000": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Forest",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1971650-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1971650-002": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1971650-003": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1971650-004": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1971650-005": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Boats",
+      "Water"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-000": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1218210-001": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Gardens",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-002": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Forest",
+      "Bridges"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-003": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-004": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1218210-005": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1218210-006": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Bridges",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-007": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1218210-008": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1218210-009": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Gardens",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-010": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Lighting",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-011": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Camps",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-012": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Caves",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-013": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-014": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Storage",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-015": {
+    "include": true,
+    "tags": [
+      "Autumn",
+      "Cliffs",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-016": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1218210-017": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Winter",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1218210-018": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1218210-019": {
+    "include": true,
+    "tags": [
+      "Desert",
+      "Landmarks",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1321440-000": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1321440-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Water",
+      "Bridges"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1321440-002": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Autumn",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1321440-003": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1321440-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1321440-005": {
+    "include": false,
+    "tags": [],
+    "reason": "portraits dominate"
+  },
+  "1321440-006": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1321440-007": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "830370-000": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Bridges",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "830370-001": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "830370-002": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Streets",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "830370-003": {
+    "include": false,
+    "tags": [],
+    "reason": "creature selection screen"
+  },
+  "830370-004": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "830370-005": {
+    "include": false,
+    "tags": [],
+    "reason": "creature close-up"
+  },
+  "830370-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "830370-007": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Nature",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "830370-008": {
+    "include": false,
+    "tags": [],
+    "reason": "portrait dominates"
+  },
+  "830370-009": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "830370-010": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1846700-004": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Gardens",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-005": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Streets",
+      "Transport"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-008": {
+    "include": true,
+    "tags": [
+      "Markets",
+      "Festivals",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-010": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "People",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1846700-011": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2305370-000": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Buildings",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2305370-001": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2305370-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Kitchens",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2305370-003": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Nature",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2305370-004": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2305370-005": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Animals",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-000": {
+    "include": false,
+    "tags": [],
+    "reason": "promotional review card"
+  },
+  "2445990-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Streets",
+      "Shops"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-003": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "2445990-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-005": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Gardens",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-006": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "2445990-007": {
+    "include": false,
+    "tags": [],
+    "reason": "menu and map"
+  },
+  "2445990-008": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Bridges",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-009": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-010": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "2445990-011": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "2445990-012": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Streets",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-013": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-014": {
+    "include": true,
+    "tags": [
+      "Farms",
+      "Buildings",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-015": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen and menu"
+  },
+  "2445990-016": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Storage",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2445990-017": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Gardens",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-000": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Buildings",
+      "Autumn"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-001": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Courtyards"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-002": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1585180-003": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "People",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-004": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Lighting",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-005": {
+    "include": false,
+    "tags": [],
+    "reason": "combat dominates"
+  },
+  "1585180-006": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-007": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Caves",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-008": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-009": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Lighting",
+      "Landmarks"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-010": {
+    "include": true,
+    "tags": [
+      "Camps",
+      "Forest",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-011": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Ruins",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1585180-012": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Water",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-000": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Buildings",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-001": {
+    "include": true,
+    "tags": [
+      "Water",
+      "Buildings",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-003": {
+    "include": false,
+    "tags": [
+      "Town",
+      "Night",
+      "Water"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "2135150-004": {
+    "include": true,
+    "tags": [
+      "Harbours",
+      "Boats",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-005": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Rain",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-006": {
+    "include": false,
+    "tags": [
+      "Nature",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "2135150-007": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "People",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-008": {
+    "include": true,
+    "tags": [
+      "Winter",
+      "Buildings",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-009": {
+    "include": true,
+    "tags": [
+      "Festivals",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-010": {
+    "include": true,
+    "tags": [
+      "Town",
+      "Gardens",
+      "Night"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "2135150-011": {
+    "include": true,
+    "tags": [
+      "Courtyards",
+      "People",
+      "Buildings"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "854940-000": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Buildings",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "854940-001": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "854940-002": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "854940-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Furniture",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "854940-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Atmosphere"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "854940-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Storage",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393820-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Paths",
+      "Winter"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393820-001": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Paths",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393820-002": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393820-003": {
+    "include": false,
+    "tags": [],
+    "reason": "illustrated cutscene"
+  },
+  "1393820-004": {
+    "include": true,
+    "tags": [
+      "Caves",
+      "Paths",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1393820-005": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Shops",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-000": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1759380-001": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1759380-002": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1759380-003": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Workplaces",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-004": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Landmarks",
+      "People"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-005": {
+    "include": true,
+    "tags": [
+      "Village",
+      "Buildings",
+      "Furniture"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-006": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Buildings",
+      "Storage"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-007": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Water",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-008": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Storage",
+      "Gardens"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1759380-009": {
+    "include": true,
+    "tags": [
+      "Workplaces",
+      "Night",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-000": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-001": {
+    "include": false,
+    "tags": [],
+    "reason": "vehicle close-up"
+  },
+  "613830-002": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Workplaces",
+      "Lighting"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-003": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Coast",
+      "Nature"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "613830-004": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "Lighting",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-005": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Night",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-006": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Paths",
+      "Nature"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-007": {
+    "include": true,
+    "tags": [
+      "Forest",
+      "Autumn",
+      "Paths"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "613830-008": {
+    "include": true,
+    "tags": [
+      "Gardens",
+      "Landmarks",
+      "Symmetry"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1173820-000": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Coast",
+      "Nature"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173820-001": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1173820-002": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1173820-003": {
+    "include": true,
+    "tags": [
+      "Boats",
+      "People",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1173820-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1173820-005": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Desert",
+      "Atmosphere"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173820-006": {
+    "include": true,
+    "tags": [
+      "Buildings",
+      "Night",
+      "Depth"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1173820-007": {
+    "include": false,
+    "tags": [],
+    "reason": "art gallery menu"
+  },
+  "1173820-008": {
+    "include": false,
+    "tags": [],
+    "reason": "music menu"
+  },
+  "1173820-009": {
+    "include": false,
+    "tags": [],
+    "reason": "world navigation menu"
+  },
+  "1173810-000": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Water",
+      "Buildings"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173810-001": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1173810-002": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1173810-003": {
+    "include": true,
+    "tags": [
+      "Cliffs",
+      "Nature",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1173810-004": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1173810-005": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Coast",
+      "Water"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173810-006": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Forest",
+      "Cliffs"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173810-007": {
+    "include": false,
+    "tags": [],
+    "reason": "art gallery menu"
+  },
+  "1173810-008": {
+    "include": false,
+    "tags": [],
+    "reason": "music menu"
+  },
+  "1173810-009": {
+    "include": false,
+    "tags": [],
+    "reason": "world navigation menu"
+  },
+  "1173800-000": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Coast",
+      "Buildings"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173800-001": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1173800-002": {
+    "include": false,
+    "tags": [],
+    "reason": "battle screen"
+  },
+  "1173800-003": {
+    "include": true,
+    "tags": [
+      "Interiors",
+      "People",
+      "Conversation"
+    ],
+    "reason": "Selected after visual inspection."
+  },
+  "1173800-004": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Cliffs",
+      "Atmosphere"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173800-005": {
+    "include": false,
+    "tags": [
+      "Overview",
+      "Water",
+      "Cliffs"
+    ],
+    "reason": "Held in reserve to prioritise more varied, directly useful scenes in the first 500."
+  },
+  "1173800-006": {
+    "include": false,
+    "tags": [],
+    "reason": "menu dominates"
+  },
+  "1173800-007": {
+    "include": false,
+    "tags": [],
+    "reason": "art gallery menu"
+  },
+  "1173800-008": {
+    "include": false,
+    "tags": [],
+    "reason": "music menu"
+  },
+  "1173800-009": {
+    "include": false,
+    "tags": [],
+    "reason": "world navigation menu"
+  }
+}

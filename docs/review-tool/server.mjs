@@ -1,4 +1,5 @@
 import http from 'node:http';
+import { referenceRoutes } from '../reference-library/routes.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
@@ -183,6 +184,7 @@ const body = (req) => new Promise((r) => { const c = []; req.on('data', (d) => c
 
 const server = http.createServer(async (req, res) => {
   try {
+    if (await referenceRoutes(req, res)) return;
     const url = new URL(req.url, 'http://x');
     const p = decodeURIComponent(url.pathname);
     if (p === '/' || p === '/index.html') return send(res, 200, fs.readFileSync(path.join(HERE, 'index.html')), MIME['.html']);
@@ -222,11 +224,18 @@ const server = http.createServer(async (req, res) => {
 });
 
 const start = (port) => {
-  server.once('error', (e) => { if (e.code === 'EADDRINUSE' && port < 3190) start(port + 1); else throw e; });
-  server.listen(port, '127.0.0.1', () => {
-    const url = `http://127.0.0.1:${port}/`;
+  const onError = (e) => {
+    server.removeListener('listening', onListening);
+    if (e.code === 'EADDRINUSE' && port < 3190) start(port + 1); else throw e;
+  };
+  const onListening = () => {
+    server.removeListener('error', onError);
+    const url = `http://127.0.0.1:${port}/${process.env.OPEN_REFERENCES === '1' ? 'references/' : ''}`;
     console.log(`Review tool running at ${url}  (close this window to stop it)`);
     if (process.env.NO_OPEN !== '1') execFile('open', [url]);
-  });
+  };
+  server.once('error', onError);
+  server.once('listening', onListening);
+  server.listen(port, '127.0.0.1');
 };
 start(Number(process.env.PORT) || 3171);
