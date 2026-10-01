@@ -67,6 +67,7 @@ export default defineConfig({
     outDir: 'dist',
     emptyOutDir: true,
     rollupOptions: {
+      input: { main: path.resolve(__dirname, 'index.html'), courtyard: path.resolve(__dirname, 'courtyard.html') },
       output: {
         manualChunks(id) {
           // Core A1-A2 vocabulary (~700KB) — loaded eagerly

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#342d35" />
+    <title>Go-Go Arabic · The bakery courtyard</title>
+  </head>
+  <body>
+    <div id="courtyard-app">
+      <header>
+        <div>
+          <span class="eyebrow">Go-Go Arabic · A living world</span>
+          <h1>The bakery courtyard</h1>
+        </div>
+        <div id="clock" aria-label="World time">Morning</div>
+      </header>
+      <main id="world" aria-label="Walkable bakery courtyard">
+        <p id="loading">Opening the courtyard…</p>
+      </main>
+      <footer>
+        <div>
+          <p id="objective" aria-live="polite">Visit Yasmin at the bakery.</p>
+          <p id="carry">Tap a place to walk there, or use the arrow keys.</p>
+        </div>
+        <button id="interact" disabled>Explore the courtyard</button>
+      </footer>
+      <div id="save-status" role="status"></div>
+      <dialog id="conversation" aria-labelledby="speaker">
+        <span class="eyebrow" id="speaker"></span>
+        <p id="speech"></p>
+        <div id="word" hidden>
+          <strong id="arabic" lang="ar" dir="rtl"></strong><span id="pronunciation"></span
+          ><span id="english"></span>
+        </div>
+        <div id="choices"></div>
+        <button id="continue">Continue</button>
+      </dialog>
+    </div>
+    <script type="module" src="/src/game/living/main.js"></script>
+  </body>
+</html>

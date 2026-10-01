@@ -1,0 +1,246 @@
+@font-face {
+  font-family: NotoCourtyard;
+  src: url('/assets/living-world/NotoNaskhArabic.ttf') format('truetype');
+  font-display: swap;
+}
+:root {
+  --page: #342d35;
+  --paper: #fff5df;
+  --ink: #483127;
+  --muted: #8d7054;
+  --edge: #bc9064;
+  --accent: #2f7f86;
+  --accent-ink: #fff9ed;
+  --shade: rgba(25, 15, 29, 0.65);
+  --danger: #873f34;
+  --font: system-ui, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--page);
+  font: 16px/1.5 var(--font);
+  color: var(--ink);
+  overflow: hidden;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+  background: var(--accent);
+  color: var(--accent-ink);
+  border: 0;
+  border-radius: 5px;
+  padding: 12px 20px;
+  min-height: 46px;
+  font-weight: 650;
+}
+button:disabled {
+  background: var(--edge);
+  cursor: default;
+}
+button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+#courtyard-app {
+  height: 100dvh;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  position: relative;
+}
+header {
+  background: var(--paper);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px;
+  border-bottom: 3px solid var(--edge);
+  gap: 20px;
+}
+.eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+}
+h1 {
+  font:
+    normal 23px/1.2 Georgia,
+    serif;
+  margin: 4px 0 0;
+}
+#clock {
+  font-size: 14px;
+  white-space: nowrap;
+  text-align: right;
+}
+#world {
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+}
+canvas {
+  image-rendering: pixelated;
+  display: block;
+  touch-action: none;
+  outline: none;
+}
+#loading {
+  color: var(--paper);
+  position: absolute;
+  max-width: 80%;
+  text-align: center;
+}
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--paper);
+  padding: 12px 25px max(12px, env(safe-area-inset-bottom));
+  border-top: 3px solid var(--edge);
+}
+footer p {
+  margin: 0;
+}
+#objective {
+  font-size: 15px;
+  font-weight: 600;
+  max-width: 820px;
+}
+#carry {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+#interact {
+  flex-shrink: 0;
+}
+#save-status {
+  position: absolute;
+  top: 86px;
+  right: 15px;
+  background: var(--paper);
+  font-size: 12px;
+  padding: 7px 12px;
+  border-radius: 4px;
+  max-width: 300px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+#save-status.show {
+  opacity: 1;
+}
+#save-status.warning {
+  color: var(--danger);
+  opacity: 1;
+}
+dialog {
+  border: 3px solid var(--edge);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--ink);
+  padding: 25px;
+  max-width: 540px;
+  width: calc(100% - 36px);
+  box-shadow: 0 20px 80px var(--shade);
+}
+dialog::backdrop {
+  background: var(--shade);
+}
+#speech {
+  font-size: 19px;
+  margin: 12px 0 20px;
+}
+#word {
+  border-block: 1px solid var(--edge);
+  padding: 15px 0;
+  margin-bottom: 20px;
+  align-items: center;
+  gap: 8px 22px;
+  grid-template-columns: 1fr 1fr;
+}
+#word:not([hidden]) {
+  display: grid;
+}
+#arabic {
+  font:
+    32px/1.6 NotoCourtyard,
+    serif;
+  grid-row: span 2;
+  text-align: center;
+}
+#pronunciation {
+  font-weight: 650;
+}
+#english {
+  color: var(--muted);
+}
+#choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+#choices:empty {
+  display: none;
+}
+#continue {
+  width: 100%;
+}
+@media (max-width: 600px) {
+  header {
+    padding: 10px 15px;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  .eyebrow {
+    font-size: 9px;
+  }
+  #clock {
+    font-size: 12px;
+  }
+  footer {
+    padding: 10px 12px;
+    gap: 9px;
+    align-items: stretch;
+    flex-direction: column;
+  }
+  #objective {
+    font-size: 13px;
+  }
+  #carry {
+    font-size: 11px;
+  }
+  #interact {
+    padding: 8px 12px;
+    min-height: 42px;
+  }
+  #speech {
+    font-size: 17px;
+  }
+  dialog {
+    padding: 20px;
+  }
+  #save-status {
+    top: 73px;
+    right: 10px;
+    left: 10px;
+    max-width: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    transition: none !important;
+  }
+}

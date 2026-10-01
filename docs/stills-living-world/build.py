@@ -194,61 +194,66 @@ def export(name,frames,folder):
     (folder/(name+'.json')).write_text(json.dumps(meta,indent=2)+'\n')
     return dict(id=name,frames=encode(sheet),still=encode(frames[0]),w=w,h=h,count=N)
 
-cards=[];original={}
-for name,title,fn,description in ASSETS:
-    frames=[fn(f) for f in range(N)];original[name]=frames
-    card=export(name,frames,PACK);card.update(title=title,description=description,source='Made here');cards.append(card)
+def build():
+    cards=[];original={}
+    for name,title,fn,description in ASSETS:
+        frames=[fn(f) for f in range(N)];original[name]=frames
+        card=export(name,frames,PACK);card.update(title=title,description=description,source='Made here');cards.append(card)
 
-# Already-owned animations are previews only, never included in the original pack.
-for name,title,rel,fw,fh in [
- ('owned-fountain','Fountain already in your library','base/outdoor-decoration/outdoor-decor-animations/other-animations/fountain-anim.png',32,48),
- ('owned-smoke','Smoke already in your library','base/buildings/house-decor/chimney-smoke-anim.png',32,32)]:
-    sheet=Image.open(ROOT/'public/assets/kenmi'/rel).convert('RGBA')
-    cards.append(dict(id=name,title=title,description='Kenmi art already on disk. This is not newly drawn.',source='Already owned',frames=encode(sheet),still=encode(sheet.crop((0,0,fw,fh))),w=fw,h=fh,count=sheet.width//fw))
+    # Already-owned animations are previews only, never included in the original pack.
+    for name,title,rel,fw,fh in [
+     ('owned-fountain','Fountain already in your library','base/outdoor-decoration/outdoor-decor-animations/other-animations/fountain-anim.png',32,48),
+     ('owned-smoke','Smoke already in your library','base/buildings/house-decor/chimney-smoke-anim.png',32,32)]:
+        sheet=Image.open(ROOT/'public/assets/kenmi'/rel).convert('RGBA')
+        cards.append(dict(id=name,title=title,description='Kenmi art already on disk. This is not newly drawn.',source='Already owned',frames=encode(sheet),still=encode(sheet.crop((0,0,fw,fh))),w=fw,h=fh,count=sheet.width//fw))
 
-base=Image.open(ROOT/'docs/stills/out/06-village-palm-g.png').convert('RGBA').resize((320,192),Image.Resampling.NEAREST)
-PLACEMENTS=[('bread-oven',43,132),('tea-table',96,136),
- ('market-banner',254,72),('hanging-lantern',28,72),('reeds',179,155),
- ('reeds',250,171),('laundry-line',37,31)]
-base_water=(0,209,224)
-mask=Image.new('L',base.size)
-mask.putdata([255 if p[:3]==base_water else 0 for p in base.getdata()])
-scene_frames=[]
-for f in range(N):
-    scene=base.copy();water=Image.new('RGBA',base.size)
-    for x,y in [(186,168),(222,180),(219,161)]:water.alpha_composite(original['water-ripples'][f],(x,y))
-    water.alpha_composite(original['fish'][f],(204+round(math.sin(f*math.tau/N)*5),174))
-    water.putalpha(ImageChops.multiply(water.getchannel('A'),mask));scene.alpha_composite(water)
-    for name,x,y in sorted(PLACEMENTS,key=lambda v:v[2]+original[v[0]][0].height):
-        scene.alpha_composite(original[name][f],(x,y))
-    scene_frames.append(scene)
-scene_card=export('village',scene_frames,OUT)
-scene_frames[0].resize((1280,768),Image.Resampling.NEAREST).save(PNG/'01-living-village.png')
-base.resize((1280,768),Image.Resampling.NEAREST).save(PNG/'00-existing-village.png')
-things=[dict(name=name,kind='new detail',x=x/16,y=y/16,w=original[name][0].width/16,h=original[name][0].height/16) for name,x,y in PLACEMENTS]
-things+= [dict(name='Pond ripples and faceless fish',kind='water animation',x=11,y=9.5,w=6,h=2.5),
- dict(name='Existing home',kind='building',x=1.5,y=1.875,w=4.5,h=5),
- dict(name='Existing tall house',kind='building',x=12.875,y=0,w=5.5,h=7.5),
- dict(name='Existing bread stall',kind='prop',x=5.5,y=4.375,w=3,h=3),
- dict(name='Existing well',kind='prop',x=10.75,y=4.75,w=2,h=3),
- dict(name='Amal',kind='person',x=2,y=7,w=1,h=1.5),
- dict(name='Fatima',kind='person',x=8,y=7,w=1,h=1.5),
- dict(name='Hassan',kind='person',x=13,y=8,w=1,h=1.5),
- dict(name='Tariq',kind='person',x=9,y=2,w=1,h=1.5)]
-(HERE/'things.json').write_text(json.dumps({'screens':{'01-living-village.png':dict(label='Existing look with original animated details',squarePx=16,zoom=4,camera=[0,0],things=things)}},indent=2)+'\n')
-audio=[]
-for title,name in [('Open a door','doorOpen_1.ogg'),('Turn a page','bookFlip1.ogg'),('Handle coins','handleCoins.ogg')]:
-    p=ROOT/'asset-library/audio/sfx/kenney/rpg-audio/Audio'/name
-    if p.exists():audio.append(dict(title=title,src='data:audio/ogg;base64,'+base64.b64encode(p.read_bytes()).decode()))
-payload=dict(cards=cards,scene=scene_card,before=encode(base),audio=audio)
-(OUT/'preview-data.json').write_text(json.dumps(payload))
-with zipfile.ZipFile(OUT/'gogo-original-pixel-assets.zip','w',zipfile.ZIP_DEFLATED) as z:
-    for p in sorted(PACK.iterdir()):z.write(p,p.name)
-    z.writestr('README.txt','Go-Go Arabic original pixel animation samples, 1 October 2026.\nTen original programmatically authored designs. No third-party imagery in this archive.\nEach PNG is a horizontal sheet with 16 frames. Read its JSON for native dimensions and timing.\nPNG sheets retain transparency. GIF previews have a sand background. WebP previews retain alpha.\nPreview art, not yet integrated with game collision, depth ordering or interactions.\nThe village background, Kenmi previews and downloaded CC0 samples are excluded.\n')
-payload['zip']='data:application/zip;base64,'+base64.b64encode((OUT/'gogo-original-pixel-assets.zip').read_bytes()).decode()
-template=(HERE/'viewer.html').read_text()
-html=template.replace('{{DATA}}',json.dumps(payload))
-html=html.replace('{{RESEARCH}}',(HERE/'research.html').read_text())
-(HERE/'index.html').write_text(html)
-(Path.home()/'Desktop/Go-Go Arabic - A Fuller World.html').write_text(html)
-print('Built 10 original animations, 2 existing-library previews, village comparison and Desktop viewer.')
+    base=Image.open(ROOT/'docs/stills/out/06-village-palm-g.png').convert('RGBA').resize((320,192),Image.Resampling.NEAREST)
+    PLACEMENTS=[('bread-oven',43,132),('tea-table',96,136),
+     ('market-banner',254,72),('hanging-lantern',28,72),('reeds',179,155),
+     ('reeds',250,171),('laundry-line',37,31)]
+    base_water=(0,209,224)
+    mask=Image.new('L',base.size)
+    mask.putdata([255 if p[:3]==base_water else 0 for p in base.getdata()])
+    scene_frames=[]
+    for f in range(N):
+        scene=base.copy();water=Image.new('RGBA',base.size)
+        for x,y in [(186,168),(222,180),(219,161)]:water.alpha_composite(original['water-ripples'][f],(x,y))
+        water.alpha_composite(original['fish'][f],(204+round(math.sin(f*math.tau/N)*5),174))
+        water.putalpha(ImageChops.multiply(water.getchannel('A'),mask));scene.alpha_composite(water)
+        for name,x,y in sorted(PLACEMENTS,key=lambda v:v[2]+original[v[0]][0].height):
+            scene.alpha_composite(original[name][f],(x,y))
+        scene_frames.append(scene)
+    scene_card=export('village',scene_frames,OUT)
+    scene_frames[0].resize((1280,768),Image.Resampling.NEAREST).save(PNG/'01-living-village.png')
+    base.resize((1280,768),Image.Resampling.NEAREST).save(PNG/'00-existing-village.png')
+    things=[dict(name=name,kind='new detail',x=x/16,y=y/16,w=original[name][0].width/16,h=original[name][0].height/16) for name,x,y in PLACEMENTS]
+    things+= [dict(name='Pond ripples and faceless fish',kind='water animation',x=11,y=9.5,w=6,h=2.5),
+     dict(name='Existing home',kind='building',x=1.5,y=1.875,w=4.5,h=5),
+     dict(name='Existing tall house',kind='building',x=12.875,y=0,w=5.5,h=7.5),
+     dict(name='Existing bread stall',kind='prop',x=5.5,y=4.375,w=3,h=3),
+     dict(name='Existing well',kind='prop',x=10.75,y=4.75,w=2,h=3),
+     dict(name='Amal',kind='person',x=2,y=7,w=1,h=1.5),
+     dict(name='Fatima',kind='person',x=8,y=7,w=1,h=1.5),
+     dict(name='Hassan',kind='person',x=13,y=8,w=1,h=1.5),
+     dict(name='Tariq',kind='person',x=9,y=2,w=1,h=1.5)]
+    (HERE/'things.json').write_text(json.dumps({'screens':{'01-living-village.png':dict(label='Existing look with original animated details',squarePx=16,zoom=4,camera=[0,0],things=things)}},indent=2)+'\n')
+    audio=[]
+    for title,name in [('Open a door','doorOpen_1.ogg'),('Turn a page','bookFlip1.ogg'),('Handle coins','handleCoins.ogg')]:
+        p=ROOT/'asset-library/audio/sfx/kenney/rpg-audio/Audio'/name
+        if p.exists():audio.append(dict(title=title,src='data:audio/ogg;base64,'+base64.b64encode(p.read_bytes()).decode()))
+    payload=dict(cards=cards,scene=scene_card,before=encode(base),audio=audio)
+    (OUT/'preview-data.json').write_text(json.dumps(payload))
+    with zipfile.ZipFile(OUT/'gogo-original-pixel-assets.zip','w',zipfile.ZIP_DEFLATED) as z:
+        for p in sorted(PACK.iterdir()):z.write(p,p.name)
+        z.writestr('README.txt','Go-Go Arabic original pixel animation samples, 1 October 2026.\nTen original programmatically authored designs. No third-party imagery in this archive.\nEach PNG is a horizontal sheet with 16 frames. Read its JSON for native dimensions and timing.\nPNG sheets retain transparency. GIF previews have a sand background. WebP previews retain alpha.\nPreview art, not yet integrated with game collision, depth ordering or interactions.\nThe village background, Kenmi previews and downloaded CC0 samples are excluded.\n')
+    payload['zip']='data:application/zip;base64,'+base64.b64encode((OUT/'gogo-original-pixel-assets.zip').read_bytes()).decode()
+    template=(HERE/'viewer.html').read_text()
+    html=template.replace('{{DATA}}',json.dumps(payload))
+    html=html.replace('{{RESEARCH}}',(HERE/'research.html').read_text())
+    (HERE/'index.html').write_text(html)
+    (Path.home()/'Desktop/Go-Go Arabic - A Fuller World.html').write_text(html)
+    print('Built 10 original animations, 2 existing-library previews, village comparison and Desktop viewer.')
+
+
+if __name__ == '__main__':
+    build()

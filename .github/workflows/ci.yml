@@ -54,5 +54,11 @@ jobs:
             test-results/
           retention-days: 7
 
+      - name: Prepare native pixel art tools
+        run: |
+          python3 -m venv /tmp/gogo-art-tools
+          /tmp/gogo-art-tools/bin/python -m pip install -r scripts/requirements-art.txt
+          echo "/tmp/gogo-art-tools/bin" >> "$GITHUB_PATH"
+
       - name: Build
         run: npm run build

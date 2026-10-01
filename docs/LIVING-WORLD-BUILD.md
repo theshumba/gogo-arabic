@@ -20,7 +20,7 @@ A focal bakery and oven face a clear shared courtyard. A well, flour store, gard
 
 The player collects water, supplies the bakery, sees preparation become baking, collects bread and delivers it to the neighbour. Supplies are consumed exactly once, outputs appear only after production, and returning after helping gets a different response. A later batch can run without repeating the first errand after the water supply has been repaired. The neighbour’s stall gains a visible bread display.
 
-Start with two existing words: water and bread, shown with their existing vowel marks, transliteration, English and recorded audio. No unintroduced recall gate. This first chapter introduces words but does not pretend to update the full campaign’s spaced-repetition record.
+Start with two existing words: water and bread, shown with their existing vowel marks, transliteration, English and pronunciation guides. The referenced word recordings were found missing during implementation; add verified recordings before claiming the audio learning moment is complete. No unintroduced recall gate. This first chapter introduces words but does not pretend to update the full campaign’s spaced-repetition record.
 
 The worker loop and player contribution must remain causally linked. Day and night affect work; resting advances simulation consistently. Sleep does not duplicate rewards. Save and reload preserve inventory, production, work stage and memories. Malformed or unavailable browser storage must leave the chapter playable and communicate when saving is unavailable.
 
@@ -62,4 +62,8 @@ A major change to the approved look or engine, spending money, connecting an una
 
 ## Status
 
-First chapter in progress. Research: `docs/research/romestead-and-pixel-worlds-2026-10-01/index.html`. Continue from actual implementation and the latest journal, rather than starting another asset-count exercise.
+First playable chapter implemented locally: production, deliveries, restored supplies, contextual memory, grid walking, tap navigation, day/night light and a separate persistent save. Ten focused tests pass; the desktop journey, reload, next-day delivery and touch interactions were exercised in disposable Chrome. The full production build passes with the existing large-bundle warning. Remote CI has not been run.
+
+Next build: deepen the garden-to-bakery supply chain and characters’ daily behaviour, add the missing verified word recordings, then connect the chapter to the campaign learning and save systems. Current limits: one courtyard, simple authored routines, initial light pools rather than reconstructed 3D lighting, no sound yet, and no full campaign integration. The broader ambition remains active.
+
+Research: `docs/research/romestead-and-pixel-worlds-2026-10-01/index.html`. Continue from actual implementation and the latest journal, rather than starting another asset-count exercise.
