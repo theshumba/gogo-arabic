@@ -317,4 +317,10 @@ All 500 thumbnails loaded through the viewer, and all 500 full-size image routes
 
 The Desktop launcher is `Gogo - Reference Room.command`. Stillroom's occupied-port fallback was also corrected so a second launch opens only its available address. The local media and owner preferences stay out of Git; the catalogue, provenance, tools and handoff are saved in `docs/reference-library/`. No image generation, purchases or game integration were part of this work.
 
-**Where the story stands.** The 500-picture reference room is ready for Melusi to browse and mark favourites. Those choices can now guide reference searches for the next Go Go scenes. The earlier Astra pictures remain available for review.
+## 37 · What if every reference is good? (1 Oct)
+
+Melusi asked what comes next if he likes the entire collection. That removes any need to make him rate 500 pictures before moving forward. It does not yet select one palette or make all the games' perspectives compatible. His question was recorded without manufacturing 500 individual review actions.
+
+The next work is to turn visual examples into explicit, source-linked relationships and apply those relationships to Go Go scenes. The existing tags identify scene contents; they are not yet a detailed account of why each picture works. The proposed sequence covers scale, placement, depth, paths, light and purposeful detail, followed by original comparisons spanning the whole Oasis scope. It keeps the approved look and owned art, and uses six contrasting places as the first comparison within that larger task. The sequence is saved in `docs/reference-library/NEXT.md`. No new Go Go pictures were built in answering this question.
+
+**Where the story stands.** The 500-picture library is available, and individual sorting is optional. The next useful result is a source-linked visual guide applied to better Go Go scenes, which Melusi can judge directly.
