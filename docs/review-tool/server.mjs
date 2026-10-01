@@ -16,6 +16,7 @@ for (const d of [DATA, BEFORE, CROPS]) fs.mkdirSync(d, { recursive: true });
 
 const NAMES = {
   stills: 'Approved stills (29 Sep)',
+  'stills-astra-max-mega': 'Astra Max · Complete Oasis',
   'stills-sonnet-test': 'Sonnet 5.5 (first test)',
   'stills-opus-test': 'Opus 5.5 (first test)',
   'stills-opus-fresh-test': 'Opus 5.5 (fresh run)',

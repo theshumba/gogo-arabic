@@ -277,6 +277,8 @@ Individual-picture inspection led to corrections in crops, framing, worker visib
 
 The game, earlier comparison sets, source art, dependencies, saves and owner verdicts were preserved. No purchases, new animal batch, push or deployment were part of this run. The local checks measure sizes, placement and viewer behaviour; Melusi's judgement of the new art remains outstanding.
 
+After opening the collection, Melusi asked to add it to the existing stills command. The Desktop `Stillroom.command` already discovers its folder. The collection now has the readable name “Astra Max · Complete Oasis”, and its six full-district pictures are recognised as whole-area views in comparisons. Its 44 pictures and object records use the same review tool as the earlier sets.
+
 ## 33 · Looking inside the games on the list (1 Oct)
 
 Melusi brought a much larger list of farming games, sandbox worlds, adventures and simulations, saying that there seemed to be a lot here that could help Gogo. He asked for a deep look at every entry. The review traced 101 named game and project entries, counting GearHead and GearHead 2 separately, plus six discovery resources. Selected implementation or content was inspected for 98 projects. Farmulty had closed its public game source, Hortica Botanica could not be recovered, and Kaetram's gameplay source was excluded after its AI-use restriction was found.

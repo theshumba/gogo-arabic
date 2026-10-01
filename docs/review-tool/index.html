@@ -177,7 +177,7 @@ function tagsOf(im) {
   else if (/phone/.test(f)) v = 'phone';
   else if (/laptop/.test(f)) v = 'laptop';
   else if (/monitor/.test(f)) v = 'monitor';
-  else if (/whole-map|full-map|-map\.|-map$|the-whole|^d\d-map/.test(f)) v = 'map';
+  else if (/whole-map|full-map|-full\.|-map\.|-map$|the-whole|^d\d-map/.test(f)) v = 'map';
   else if (/interior|library|bakery|kuttab|cave|school|fort|room|downstairs|bedroom/.test(f)) v = 'interior';
   return { district: d, view: v };
 }
