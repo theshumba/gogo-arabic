@@ -88,10 +88,12 @@ try {
   await page.waitForFunction(() => window.__COURTYARD__.scene.town.stock.bread === 3, null, {
     timeout: 22000,
   });
+  await page.screenshot({ path: '/tmp/courtyard-bread-on-table.png' });
   await visit('counter');
   assert.equal((await snapshot()).bag.bread, 3);
   assert.equal(await page.locator('#arabic').innerText(), 'خُبْزٌ');
   await close();
+  await page.screenshot({ path: '/tmp/courtyard-carrying-bread.png' });
   await visit('market');
   assert.equal((await snapshot()).deliveries, 1);
   await close();
@@ -129,7 +131,10 @@ try {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.waitForTimeout(300);
   await page.screenshot({ path: '/tmp/courtyard-mobile.png' });
-  assert.equal(await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth), false);
+  assert.equal(
+    await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth),
+    false
+  );
   assert.deepEqual(errors, []);
   console.log(
     JSON.stringify({

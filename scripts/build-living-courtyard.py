@@ -23,11 +23,20 @@ for key in ['palm','palm-small','acacia','rock','rock-big','pot','jar','sack','w
 for key in ['house-b','fruit-shop','fruit-stall','banner']:
     texture(key,load(VR/(key+'.png')))
 texture('table',load(ROOT/'public/assets/kenmi/base/buildings/house-decor/tables.png').crop((0,8,32,32)))
+texture('counter-table',load(ROOT/'public/assets/kenmi/base/buildings/house-decor/tables.png').crop((0,32,48,64)))
+decor=load(ROOT/'public/assets/kenmi/base/buildings/house-decor/placeable-decoration.png')
+def cut_decor(key,box):
+    im=decor.crop(box);return texture(key,im.crop(im.getbbox()))
+# These are world furnishings from the pack, not enlarged outlined inventory icons.
+cut_decor('bread',(0,48,16,64))
+cut_decor('carried-water',(96,0,112,16))
+cut_decor('teapot',(128,48,144,64))
+cut_decor('cup',(96,16,112,32))
+texture('boundary-stone',load(ROOT/'public/assets/kenmi/desert/props/desert-rocks.png').crop((32,0,64,32)))
 dough=Image.new('RGBA',(12,8));ImageDraw.Draw(dough).ellipse((0,1,11,7),fill='#f7d69b',outline='#975c3b');texture('dough',dough)
-texture('bread',load(ROOT/'public/assets/kenmi/base/icons/outline/food-icons-outline.png').crop((48,0,64,16)))
 spec=importlib.util.spec_from_file_location('approved_samples',ROOT/'docs/stills-living-world/build.py')
 samples=importlib.util.module_from_spec(spec);spec.loader.exec_module(samples)
-for key,fn in [('bread-oven',samples.oven),('hanging-lantern',samples.lantern),('laundry-line',samples.laundry),('tea-table',samples.tea),('reeds',samples.reeds)]:
+for key,fn in [('bread-oven',samples.oven),('hanging-lantern',samples.lantern)]:
     frames=[fn(f) for f in range(16)];w,h=frames[0].size;sheet=Image.new('RGBA',(w*16,h))
     for i,im in enumerate(frames):sheet.alpha_composite(im,(i*w,0))
     texture(key,sheet);textures[key].update(frameWidth=w,frameHeight=h,frames=16)
@@ -52,9 +61,32 @@ def block(rect):
     x,y,w,h=rect
     for yy in range(y,y+h):
         for xx in range(x,x+w):blocks.add((xx,yy))
-def add(key,x,y,name=None,solid=None,**extra):
+# Local ground contact rectangles, independent of sprite padding or elevated canopies.
+# Every instance derives its collision from the same placement used to draw it.
+ground_boxes={
+    'house-b':(0,26,76,51), 'fruit-shop':(2,27,76,53),
+    'bread-oven':(2,32,29,11), 'table':(1,10,30,13),
+    'counter-table':(1,15,46,16), 'well':(3,30,25,17),
+    'fruit-stall':(0,7,38,11), 'sack':(2,6,13,10),
+    'jar':(1,5,14,11), 'pot':(3,6,12,10),
+    'palm':(20,48,9,11), 'boundary-stone':(6,18,22,13),
+    'banner':(0,52,5,9),
+}
+def add(key,x,y,name=None,**extra):
     m=textures[key];p={'key':key,'x':x,'y':y,'name':name or key,'w':m.get('frameWidth',m['width']),'h':m.get('frameHeight',m['height']),**extra};props.append(p)
-    if solid:block(solid);p['footprint']=solid
+    if key in ground_boxes:
+        bx,by,bw,bh=ground_boxes[key]
+        p['groundBox']=[x+bx,y+by,bw,bh]
+        tx,ty=(x+bx)//16,(y+by)//16
+        rect=[tx,ty,(x+bx+bw-1)//16-tx+1,(y+by+bh-1)//16-ty+1]
+        block(rect);p['footprint']=rect;p['depth']=y+by+bh
+    else:p['depth']=y+p['h']
+    return p
+def attach(parent,key,dx,dy,**extra):
+    m=textures[key]
+    item={'key':key,'x':parent['x']+dx,'y':parent['y']+dy,'w':m['width'],'h':m['height'],'depth':parent['depth']+.1,**extra}
+    parent.setdefault('attachments',[]).append(item)
+    return item
 # Ground and clear connective lanes.
 ground=Image.new('RGBA',(W,H),palette['sand']);d=ImageDraw.Draw(ground)
 for rect in [(64,184,528,232),(176,112,352,288),(400,176,480,352)]:d.rectangle(rect,fill=palette['path'])
@@ -76,23 +108,34 @@ for y in range(272,338,16):
 block((24,16,8,6))
 d.rectangle((376,253,386,349),fill=palette['rim']);d.rectangle((378,255,384,347),fill=palette['furrow']);block((23,16,1,6))
 # Architecture frames the shared work area.
-add('house-b',216,65,'Yasmin’s bakery',(13,4,6,6))
-add('house-b',64,76,'Flour store',(4,4,5,7))
-add('fruit-shop',410,75,'Hassan’s shop',(25,4,6,6))
-add('bread-oven',312,124,'Working bread oven',(19,9,3,2),role='oven')
-add('table',231,164,'Preparation table',(14,10,2,2),role='worktable')
-add('table',270,233,'Bread counter',(16,14,3,2),role='counter')
-add('well',112,218,'Courtyard well',(7,15,2,2),role='well')
-add('fruit-stall',420,166,'Hassan’s delivery counter',(26,10,3,2),role='market')
-add('tea-table',187,296,'Tea and rest',(11,19,2,2),role='rest')
-add('laundry-line',254,57,'Laundry over the back lane')
-add('banner',367,81,'Courtyard banner')
-for key,x,y,foot in [('sack',80,158,(5,10,1,1)),('sack',96,155,(6,10,1,1)),('sack',285,160,(18,10,1,1)),('jar',294,178,(18,11,1,1)),('pot',375,154,(23,10,1,1)),('jar',478,164,(30,11,1,1)),('pot',355,236,(22,15,1,1))]:add(key,x,y,solid=foot)
-for x,y in [(203,114),(351,202),(466,123)]:add('hanging-lantern',x,y,'Hanging lantern')
+bakery=add('house-b',216,65,'Yasmin’s bakery',role='bakery-building')
+store=add('house-b',64,76,'Flour store')
+shop=add('fruit-shop',410,75,'Hassan’s shop')
+add('bread-oven',312,124,'Working bread oven',role='oven')
+prep=add('table',231,164,'Preparation table',role='worktable',surface=[2,1,28,13])
+attach(prep,'dough',9,2,condition='mixing')
+counter=add('counter-table',264,224,'Bread counter',role='counter',surface=[2,1,44,22])
+for dx in [5,19,33]:attach(counter,'bread',dx,9,condition='bread')
+add('well',112,218,'Courtyard well',role='well')
+market=add('counter-table',416,160,'Hassan’s delivery counter',role='market',surface=[2,1,44,22])
+for dx in [5,19,33]:attach(market,'bread',dx,9,condition='delivery')
+# Tea belongs on a normal table in a furnished nook, never as a giant floor kettle.
+ground.alpha_composite(load(MK/'rug-red.png'),(176,292))
+tea=add('table',184,296,'Tea and rest',role='rest',surface=[2,1,28,13])
+attach(tea,'teapot',6,1)
+attach(tea,'cup',21,3)
+# Supplies sit beside the building that uses them, with a clear front work lane.
+for key,x,y,name in [('sack',116,144,'Flour beside the store'),('sack',128,146,'Flour delivery'),('sack',292,148,'Flour beside the oven'),('jar',306,168,'Baking water beside the oven')]:
+    add(key,x,y,name)
+# Wall brackets visibly begin on the masonry. Depth is inherited from the wall.
+for wall,dx,dy in [(bakery,60,49),(store,60,49),(shop,61,51)]:
+    lamp=add('hanging-lantern',wall['x']+dx,wall['y']+dy,'Wall lantern',support=wall['name'])
+    lamp['depth']=wall['depth']+.2
+add('banner',394,88,'Banner beside Hassan’s doorway')
 for x,y in [(16,10),(80,4),(140,0),(350,4),(480,0),(526,39),(3,113),(16,291),(80,346),(188,365),(306,357),(484,350),(535,288)]:
-    add('palm',x,y,'Palm', (max(0,x//16+1),min(23,y//16+3),1,2))
-for x,y in [(6,370),(111,376),(337,380),(511,362),(3,241),(539,179)]:add('rock',x,y,'Boundary rock',(x//16,y//16+1,2,2))
-for x,y in [(36,187),(168,246),(329,275),(473,228),(161,345),(498,299)]:add('flower',x,y,'Flowers at the edge')
+    add('palm',x,y,'Palm')
+for x,y in [(48,344),(80,355),(318,362),(349,375),(512,301),(527,325)]:add('boundary-stone',x,y,'Stone at the palm grove edge')
+for x,y in [(100,258),(135,254),(171,319),(217,316),(488,343)]:add('flower',x,y,'Flowers beside the well, tea nook and garden')
 # Deliberate edge enclosure and isolated water collision, never rough prop scaling.
 for x in range(W//16):blocks.add((x,0));blocks.add((x,H//16-1))
 for y in range(H//16):blocks.add((0,y));blocks.add((W//16-1,y))
@@ -100,7 +143,7 @@ texture('ground',ground)
 # Projected silhouettes make a consistent ground contact layer.
 shadow=Image.new('RGBA',(W,H))
 for p in props:
-    if p['key'] in ['flower','banner','laundry-line','hanging-lantern']:continue
+    if p['key'] in ['flower','banner','hanging-lantern']:continue
     im=load(OUT/(p['key']+'.png')).crop((0,0,p['w'],p['h']))
     mask=im.getchannel('A');sil=Image.new('RGBA',im.size,palette['shadow']);sil.putalpha(mask.point(lambda a:a*35//255))
     compressed=sil.resize((im.width,max(3,im.height//4)),Image.Resampling.NEAREST)
@@ -108,9 +151,9 @@ for p in props:
 texture('shadows',shadow)
 world={'width':W,'height':H,'tile':16,'textures':textures,'props':props,'blocked':[list(p) for p in sorted(blocks)],'spawn':[16,13],
 'actors':[{'id':'yasmin','name':'Yasmin','tile':[17,12]},{'id':'omar','name':'Omar','tile':[10,12]},{'id':'hassan','name':'Hassan','tile':[27,12]}],
-'stations':[{'id':'well','name':'Draw water','tile':[8,17]},{'id':'bakery','name':'Yasmin’s bakery','tile':[17,12]},{'id':'counter','name':'Bread counter','tile':[18,16]},{'id':'market','name':'Hassan’s stall','tile':[27,12]},{'id':'rest','name':'Rest at the tea table','tile':[12,21]},{'id':'store','name':'Omar’s flour store','tile':[6,12]}],
+'stations':[{'id':'well','name':'Draw water','tile':[8,17]},{'id':'bakery','name':'Yasmin’s bakery','tile':[17,12]},{'id':'counter','name':'Bread counter','tile':[18,16]},{'id':'market','name':'Hassan’s stall','tile':[27,12]},{'id':'rest','name':'Rest at the tea table','tile':[12,20]},{'id':'store','name':'Omar’s flour store','tile':[6,12]}],
 'workplaces':{'mixing':[15,12],'baking':[20,12],'counter':[19,16],'flour':[6,12],'garden':[29,22],'home':[18,12]},
-'lights':[{'x':218,'y':137,'radius':44},{'x':325,'y':160,'radius':53,'oven':True},{'x':362,'y':225,'radius':50},{'x':474,'y':145,'radius':47}], 'palette':palette}
+'lights':[{'x':p['x']+9,'y':p['y']+18,'radius':44} for p in props if p['key']=='hanging-lantern']+[{'x':325,'y':160,'radius':53,'oven':True}], 'palette':palette}
 # Every usable station must be walkable and connected to spawn.
 walk=set();todo=[tuple(world['spawn'])]
 while todo:
@@ -119,16 +162,39 @@ while todo:
     walk.add(p);todo.extend([(p[0]+1,p[1]),(p[0]-1,p[1]),(p[0],p[1]+1),(p[0],p[1]-1)])
 for station in world['stations']:assert tuple(station['tile']) in walk,station
 for name,tile in world['workplaces'].items():assert tuple(tile) in walk,(name,tile)
+# Structural art checks protect the relationships the first build missed.
+for p in props:
+    if 'surface' in p:
+        sx,sy,sw,sh=p['surface']
+        for item in p.get('attachments',[]):
+            assert p['x']+sx <= item['x'] and item['x']+item['w'] <= p['x']+sx+sw,(p['name'],'overhanging item')
+            assert p['y']+sy <= item['y'] and item['y']+item['h'] <= p['y']+sy+sh,(p['name'],'item outside tabletop')
+    if p['key']=='hanging-lantern':
+        support=next(q for q in props if q['name']==p['support'])
+        assert support['x'] <= p['x']+1 < support['x']+support['w']
+        assert support['y']+26 <= p['y']+1 < support['y']+support['h']
+    if 'groundBox' in p:
+        bx,by,bw,bh=p['groundBox']
+        assert p['x']<=bx and bx+bw<=p['x']+p['w']
+        assert p['y']<=by and by+bh<=p['y']+p['h']
+        assert all((xx,yy) in blocks for yy in range(by//16,(by+bh-1)//16+1) for xx in range(bx//16,(bx+bw-1)//16+1))
+assert textures['bread']['width']<=10 and textures['bread']['height']<=8
+assert textures['carried-water']['width']<=8 and textures['carried-water']['height']<=10
 (OUT/'world.json').write_text(json.dumps(world,indent=2)+'\n')
 # Render actual placement data, with people, before the runtime implementation.
 still=ground.copy();still.alpha_composite(shadow)
 items=[]
-for p in props:items.append((p['y']+p['h'],p['x'],p['y'],load(OUT/(p['key']+'.png')).crop((0,0,p['w'],p['h']))))
+for p in props:
+    key='oven-cold' if p.get('role')=='oven' else p['key']
+    items.append((p['depth'],p['x'],p['y'],load(OUT/(key+'.png')).crop((0,0,p['w'],p['h']))))
+    for a in p.get('attachments',[]):
+        if 'condition' not in a:items.append((a['depth'],a['x'],a['y'],load(OUT/(a['key']+'.png'))))
 for a in [{'id':'player','tile':world['spawn']},*world['actors']]:
     x,y=a['tile'];items.append((y*16+16,x*16,y*16-8,load(OUT/(a['id']+'.png')).crop((0,0,16,24))))
 for _,x,y,im in sorted(items,key=lambda v:v[0]):still.alpha_composite(im,(x,y))
 still.resize((W*2,H*2),Image.Resampling.NEAREST).save(STILLS/'01-courtyard.png')
-things=[{'name':p['name'],'kind':'world object','x':p['x']/16,'y':p['y']/16,'w':p['w']/16,'h':p['h']/16} for p in props]
+things=[{'name':p['name'],'kind':'world object','x':p['x']/16,'y':p['y']/16,'w':p['w']/16,'h':p['h']/16,'note':f"Ground contact: {p.get('groundBox','none')}; supported by {p.get('support','ground')}"} for p in props]
+things.extend({'name':a['key'],'kind':'surface object','x':a['x']/16,'y':a['y']/16,'w':a['w']/16,'h':a['h']/16,'note':f"On {p['name']}"} for p in props for a in p.get('attachments',[]))
 things.extend({'name':a['id'],'kind':'person','x':a['tile'][0],'y':a['tile'][1]-.5,'w':1,'h':1.5} for a in [{'id':'player','tile':world['spawn']},*world['actors']])
 (STILLS/'things.json').write_text(json.dumps({'screens':{'01-courtyard.png':{'label':'Working bakery courtyard, initial composition','squarePx':16,'zoom':2,'camera':[0,0],'things':things}}},indent=2)+'\n')
 # Only existing vocabulary is exported. No invented pronunciation recordings.

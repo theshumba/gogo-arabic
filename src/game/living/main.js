@@ -94,11 +94,13 @@ $('conversation').addEventListener('close', () => {
 });
 const host = $('world');
 function dimensions() {
-  const zoom = Math.max(1, Math.floor(Math.min(host.clientWidth / 360, host.clientHeight / 208)));
+  // Keep whole pixels and fill the window. Portrait phones need a narrower view,
+  // not a tiny landscape picture surrounded by empty bands.
+  const zoom = Math.max(2, Math.ceil(host.clientWidth / 576), Math.ceil(host.clientHeight / 416));
   return {
     zoom,
-    width: Math.min(640, Math.floor(host.clientWidth / zoom)),
-    height: Math.min(384, Math.floor(host.clientHeight / zoom)),
+    width: Math.floor(host.clientWidth / zoom),
+    height: Math.floor(host.clientHeight / zoom),
   };
 }
 const initial = dimensions();

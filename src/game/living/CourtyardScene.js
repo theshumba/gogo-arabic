@@ -44,20 +44,15 @@ export class CourtyardScene extends Phaser.Scene {
     this.add.image(0, 0, 'lw-ground').setOrigin(0).setDepth(-100);
     this.add.image(0, 0, 'lw-shadows').setOrigin(0).setDepth(-99);
     this.props = [];
+    this.attachments = [];
     for (const p of this.world.props) {
-      const sprite = this.add
-        .image(p.x, p.y, `lw-${p.key}`, 0)
-        .setOrigin(0)
-        .setDepth(p.y + p.h);
+      const sprite = this.add.image(p.x, p.y, `lw-${p.key}`, 0).setOrigin(0).setDepth(p.depth);
       this.props.push({ ...p, sprite });
+      for (const a of p.attachments || []) {
+        const item = this.add.image(a.x, a.y, `lw-${a.key}`).setOrigin(0).setDepth(a.depth);
+        this.attachments.push({ ...a, sprite: item });
+      }
     }
-    this.bread = [];
-    for (const x of [273, 284, 295])
-      this.bread.push(this.add.image(x, 228, 'lw-bread').setOrigin(0).setDepth(258));
-    this.dough = this.add.image(240, 163, 'lw-dough').setDepth(189);
-    this.marketBread = [];
-    for (const x of [422, 433, 444])
-      this.marketBread.push(this.add.image(x, 162, 'lw-bread').setOrigin(0).setDepth(187));
     this.waterMotion = this.add.graphics().setDepth(-90);
     this.marker = this.add.graphics().setDepth(-80);
     this.player = this.makeActor(
@@ -93,7 +88,7 @@ export class CourtyardScene extends Phaser.Scene {
       // Buildings and counters are also tappable; route to their clear interaction square.
       if (!station) {
         const prop = [...this.props]
-          .reverse()
+          .sort((a, b) => b.depth - a.depth)
           .find(
             (p) =>
               pointer.worldX >= p.x &&
@@ -108,6 +103,7 @@ export class CourtyardScene extends Phaser.Scene {
           counter: 'counter',
           market: 'market',
           rest: 'rest',
+          'bakery-building': 'bakery',
         };
         if (prop && map[prop.role])
           station = this.world.stations.find((s) => s.id === map[prop.role]);
@@ -134,12 +130,13 @@ export class CourtyardScene extends Phaser.Scene {
   makeActor(id, tile) {
     const sprite = this.add
       .image(tile[0] * 16 + 8, tile[1] * 16 + 16, `lw-${id}`, 0)
-      .setOrigin(0.5, 1);
+      .setOrigin(0.5, 1)
+      .setDepth(tile[1] * 16 + 16);
     const shade = this.add
       .ellipse(sprite.x, sprite.y - 1, 12, 4, C.shadow, 0.18)
       .setDepth(sprite.y - 1);
     const carried = this.add
-      .image(sprite.x + 8, sprite.y - 7, 'lw-jar')
+      .image(sprite.x, sprite.y - 3, 'lw-carried-water')
       .setOrigin(0.5, 1)
       .setVisible(false);
     return {
@@ -260,6 +257,8 @@ export class CourtyardScene extends Phaser.Scene {
         this.path = [];
         this.pendingStation = null;
         this.marker.clear();
+        this.player.direction =
+          direction[0] < 0 ? 'left' : direction[0] > 0 ? 'right' : direction[1] < 0 ? 'up' : 'down';
         const next = [this.player.tile[0] + direction[0], this.player.tile[1] + direction[1]];
         if (walkable(this.grid, next)) step = next;
       } else if (this.path.length) step = this.path.shift();
@@ -294,6 +293,8 @@ export class CourtyardScene extends Phaser.Scene {
       actor.sprite.setVisible(!resting);
       actor.shade.setVisible(!resting);
     }
+    // Attachments follow every movement frame, not the slower scenery animation clock.
+    this.updateCarriedItems();
     if (this.pendingStation && !this.player.target && !this.path.length) {
       const id = this.pendingStation;
       this.pendingStation = null;
@@ -382,34 +383,41 @@ export class CourtyardScene extends Phaser.Scene {
     });
   }
   refresh() {
-    this.bread.forEach((b) => b.setVisible(this.town.stock.bread > 0));
-    this.marketBread.forEach((b) => b.setVisible(this.town.lastDeliveryDay === dayOf(this.town)));
+    for (const a of this.attachments) {
+      const visible =
+        a.condition === 'bread'
+          ? this.town.stock.bread > 0
+          : a.condition === 'delivery'
+            ? this.town.lastDeliveryDay === dayOf(this.town)
+            : a.condition === 'mixing'
+              ? this.town.phase === 'mixing'
+              : true;
+      a.sprite.setVisible(visible);
+    }
     this.ui.state(this.town, objective(this.town));
     this.refreshNearby();
     this.renderLight(this.time.now);
     this.animatePlace(this.time.now);
+    this.updateCarriedItems();
   }
-  animatePlace(time) {
-    this.dough.setVisible(this.town.phase === 'mixing');
+  updateCarriedItems() {
     for (const actor of [this.player, ...this.people]) {
       let item = null;
       if (actor.id === 'player')
-        item = this.town.bag.bread ? 'bread' : this.town.bag.water ? 'jar' : null;
-      if (
-        actor.id === 'omar' &&
-        isOpen(this.town) &&
-        this.town.channelRepaired &&
-        this.town.minute % 45 >= 30
-      )
-        item = 'sack';
+        item = this.town.bag.bread ? 'bread' : this.town.bag.water ? 'carried-water' : null;
       if (actor.id === 'yasmin' && this.town.phase === 'cooling') item = 'bread';
       actor.carried.setVisible(!!item && actor.sprite.visible);
-      if (item)
+      if (item) {
+        const side = actor.direction === 'left' ? -5 : actor.direction === 'right' ? 5 : 0;
         actor.carried
           .setTexture(`lw-${item}`)
-          .setPosition(actor.sprite.x + 9, actor.sprite.y - 4)
-          .setDepth(actor.sprite.y + 1);
+          .setFlipX(actor.direction === 'left')
+          .setPosition(actor.sprite.x + side, actor.sprite.y - 3)
+          .setDepth(actor.sprite.y + (actor.direction === 'up' ? -0.5 : 0.5));
+      }
     }
+  }
+  animatePlace(time) {
     for (const p of this.props) {
       const t = this.world.textures[p.key];
       if (p.role === 'oven') {

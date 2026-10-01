@@ -12,6 +12,7 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Browser tests use disposable Chrome profiles. Never touch the owner's real saves.
 
 ## Active direction (1 Oct 2026)
+- **Latest verdict:** Melusi rejected the playable courtyard's scale, placement, carried bread, unsupported lanterns and collision. These examples describe a systemic quality problem. Read `docs/GAME-QUALITY-AND-HIRING.md`. Correct and inspect the whole place before expanding it. Mechanical success is not visual approval. Never reuse an inventory icon as a carried world prop; derive collision and surface attachments from the visible object's placement.
 - Melusi explicitly wants autonomous ongoing implementation towards Romestead-level world depth. Carry routine building, art preparation and testing; ask only for consequential choices, spending, credentials/connections or publishing. Older per-stage approval stops are superseded. No subagents. Read `docs/LIVING-WORLD-BUILD.md` and the latest journal.
 - First chapter: a working bakery courtyard at `/courtyard.html`, built in `src/game/living/` with its own save, then integrated deliberately into the campaign. This is part of the larger build, not the definition of a finished game.
 
