@@ -199,4 +199,10 @@ The tool findings also correct the older Higgsfield conclusion. Its live catalog
 
 The recommendation is one excellent animal beside Kenmi and one complete working courtyard, with coherent materials, movement, local light and a visible result from an activity, before another expansion. That recommendation is not a new owner approval or an implementation already made. The report lives at `docs/research/romestead-and-pixel-worlds-2026-10-01/index.html`; the Desktop launcher is `Go-Go Arabic - Romestead Research.html`.
 
-**Where the story stands.** The animal rejection remains recorded and the rejected designs remain removed. Romestead is the reference for world feel and depth, Kenmi for animal quality. The broader research is saved, and no replacement animals or playable changes were made during it.
+## 25 · Carry the building, not just the research (1 Oct)
+
+Melusi loved the research, calling it "so powerful and so good". He wants the depth shown by Romestead and the other references to become the actual ambition for Go-Go Arabic: visual depth, technical depth, character depth and a beautiful world. He asked Codex to carry the manual production and keep building, bringing him in for a consequential choice or something only he can provide, such as an account connection or API key.
+
+The working direction is saved in `docs/LIVING-WORLD-BUILD.md`. Routine implementation decisions no longer need a new approval at each step. The existing pixel look, content rules and local-only publishing boundary remain. The first chapter is a working bakery courtyard with supplies, production, delivery, character memory and evening light, using the current engine and owned art. It is being built as a direct playable entry in the project, with a separate save while the new systems develop, before campaign integration.
+
+**Where the story stands.** The research has become an active build direction. The first working place is in progress; no claim is made that the whole game already reaches Romestead’s quality.

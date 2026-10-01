@@ -11,6 +11,10 @@ Read `docs/GAME-VISION.md`, `docs/PERFECT-GAME-PLAN.md` and `docs/scope/index.ht
 - Oasis journey: `GOGO_BASE_URL=http://localhost:3131 node scripts/verify-oasis-journey.mjs`, then the same for `scripts/verify-oasis-return.mjs` (run in that order; the second reuses the first one's saved profile).
 - Browser tests use disposable Chrome profiles. Never touch the owner's real saves.
 
+## Active direction (1 Oct 2026)
+- Melusi explicitly wants autonomous ongoing implementation towards Romestead-level world depth. Carry routine building, art preparation and testing; ask only for consequential choices, spending, credentials/connections or publishing. Older per-stage approval stops are superseded. No subagents. Read `docs/LIVING-WORLD-BUILD.md` and the latest journal.
+- First chapter: a working bakery courtyard at `/courtyard.html`, built in `src/game/living/` with its own save, then integrated deliberately into the campaign. This is part of the larger build, not the definition of a finished game.
+
 ## Stills (next look, 29 Sep 2026)
 - **1 Oct reference decision:** Melusi named Romestead as exactly the feel and depth he wants, and requested broad research into comparable games, tools and sources. Keep Kenmi as the animal-art quality reference. This authorizes research, not an engine replacement or another bulk animal batch. Findings: `docs/research/romestead-and-pixel-worlds-2026-10-01/index.html`.
 - **1 Oct review of the expanded batch:** mixed verdict on the collection, emphatic rejection of the new animals. Melusi expected them to look like Kenmi art. All 52 new animals, aquatic creatures and insect effects have been removed. Keep existing Kenmi animals. Do not regenerate this rejected style or treat the retained 448 designs as individually approved. This verdict supersedes any general approval inferred for the large batch.
