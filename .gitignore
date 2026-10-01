@@ -27,3 +27,9 @@ docs/journal/build-log.md
 docs/review-tool/data/crops/
 docs/review-tool/data/crop-jobs.json
 docs/review-tool/data/*.tmp
+
+# Third-party reference images and local preferences stay local
+docs/reference-library/media/
+docs/reference-library/cache/
+docs/reference-library/contact-sheets/
+docs/reference-library/data/

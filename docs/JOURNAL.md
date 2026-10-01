@@ -305,4 +305,8 @@ Codex recommended beginning with roughly 100 varied scenes in one compatible vis
 
 Further possibilities include retrieving relevant examples for each place, comparing original Gogo alternatives against the selected references, and studying short clips for movement, work and atmosphere. The missing connection is from collected references to visible decisions and owner judgement on the resulting screen. These are proposals for discussion. No reference batch was downloaded, no model was trained and no game or review records were changed in this session.
 
-**Where the story stands.** Melusi has proposed a reference library to teach the project his visual taste and the relationships found in finished pixel worlds. Its design is under discussion. The complete 44-picture Astra collection remains available in its local viewer and Stillroom, awaiting his judgement.
+## 36 · Five hundred pictures, start now (1 Oct)
+
+Melusi rejected the suggested starting size of 100 pictures as too small and asked for 500 from different games similar to Go Go Arabic. He authorised gathering the collection and starting the practical reference-and-preference approach. Work began on a source-linked local collection of published screenshots, a fast review viewer, and a saved taste record that future scene work can read. Existing game art and Stillroom verdicts remain separate.
+
+**Where the story stands.** The 500-picture reference collection and review viewer are being assembled. The earlier Astra pictures remain available for review.
