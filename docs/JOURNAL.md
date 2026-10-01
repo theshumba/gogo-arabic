@@ -261,4 +261,12 @@ The recommendation is a representative Stillroom pass first, covering four to si
 
 The expanded guide is saved in project research and mirrored to the existing Desktop purchase page. No game visuals, owner review records or saves were changed.
 
-**Where the story stands.** The next visual test must cover the overall look and feel across representative places and activities, rather than define quality through the bakery alone. A focused Stillroom review is the recommended first step. The existing library can support the initial comparisons; paid editing tools and action references remain optional additions, with local integration and artistic quality still to prove.
+## 31 · One complete prompt for Astra Max (1 Oct)
+
+Melusi decided to try one large prompt in a fresh Astra Max terminal session, with all the existing context available, to see what it could produce for Gogo Arabic's stills. He asked for the prompt first, before moving forward with the test.
+
+The brief preserves the established 44-screen Oasis comparison: an overview, six districts with whole-area views, three screen sizes, two outdoor moments and an interior each, plus the cast. It brings the approved pixel look, model comparisons, owned library, research, learning rules and later courtyard criticism together. The target is the overall world, with coherent scale and purposeful places, rather than another bakery-only exercise. It also specifies a local viewer, placement-derived Stillroom metadata and an isolated output folder that preserves the earlier attempts.
+
+The prompt is saved in `docs/ASTRA-MAX-MEGA-STILLS-PROMPT.md` and copied to the Desktop for the new session. No stills were generated and no game code changed in preparing it. Astra's output and Melusi's verdict are still to come.
+
+**Where the story stands.** Melusi is preparing a fresh Astra Max stills test with the full project context. The prompt is ready; the 44-screen set has not been run or reviewed. The approved pixel look remains the target, informed by the wider world references and the latest scale and placement criticism.
