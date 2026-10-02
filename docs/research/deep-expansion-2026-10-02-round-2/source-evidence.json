@@ -1,0 +1,354 @@
+{
+  "checked_on": "2026-10-02",
+  "scope": "Metadata and hashes, not redistributed source texts or artwork. Primary pages also opened through web browsing; resources.json states inspection depth. External caches and screenshots are temporary local references.",
+  "public_sources": [
+    {
+      "url": "https://grumpygamer.com/puzzle_dependency_charts/",
+      "final_url": "https://grumpygamer.com/puzzle_dependency_charts/",
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "3e66d83fe5c47820c371d921293e62e0b69dee254d6b4f4e4caf5902e29213ae",
+      "bytes": 9872
+    },
+    {
+      "url": "https://earthlingo.io/files/town1.jpg",
+      "final_url": "https://earthlingo.io/files/town1.jpg",
+      "mime": "image/jpeg",
+      "sha256": "e87577451b2c62c1cff4debfeb09289e02e006c024871b301735e5a9ec660a21",
+      "bytes": 291007
+    },
+    {
+      "url": "https://danfessler.com/blogimages/hdindexpaint/rock1.png",
+      "final_url": "https://danfessler.com/blogimages/hdindexpaint/rock1.png",
+      "mime": "image/png",
+      "sha256": "6b9b80c49a37b6c808080476f7244d89060e0012bb6e67d3f16b70eae3b97b89",
+      "bytes": 31446
+    },
+    {
+      "url": "https://huggingface.co/datasets/CAMeL-Lab/BAREC-Corpus-v1.0/raw/main/README.md",
+      "final_url": "https://huggingface.co/datasets/CAMeL-Lab/BAREC-Corpus-v1.0/raw/main/README.md",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "44c69c4ceb7fa7df44a855df0683336238dfa204cf18f3243d338a714779c3fa",
+      "bytes": 6190
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/README.md",
+      "final_url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/README.md",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "f09e65e00c5a1cd4f8081be2d46496151d652ae618b1394662ad3a1738ff4eaf",
+      "bytes": 4595
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Kei18/pibt2/master/LICENCE.txt",
+      "final_url": "https://raw.githubusercontent.com/Kei18/pibt2/master/LICENCE.txt",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "4164eee0f22246f4c6f7c5380a38f092ab77744ca5dd98668281b70962cc0a6f",
+      "bytes": 1055
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/requirements.txt",
+      "final_url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/requirements.txt",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "5289b41cb4acf3f72c07bfd35f441f3dc38316f597a8fd4891bf2e74a125eccf",
+      "bytes": 210
+    },
+    {
+      "url": "https://store.steampowered.com/app/1071240/earthlingo?l=english",
+      "final_url": "https://store.steampowered.com/app/1071240/earthlingo?l=english",
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "94f0b3cde816a381e66b5fda2c7f1faf14a83023622b8eba0514b61b30484147",
+      "bytes": 106111
+    },
+    {
+      "url": "https://earthlingo.io/",
+      "final_url": "https://earthlingo.io/",
+      "mime": "text/html",
+      "sha256": "def23bc624b0f2da773a24ec188dd045ad8c32b833afa759a16885a9926334d2",
+      "bytes": 121093
+    },
+    {
+      "url": "https://danfessler.com/blogimages/hdindexpaint/layers.png",
+      "final_url": "https://danfessler.com/blogimages/hdindexpaint/layers.png",
+      "mime": "image/png",
+      "sha256": "6133d9a5ccb1f33978998f946659a69156f6cdb261e28ea28f8bb283dee039b5",
+      "bytes": 50831
+    },
+    {
+      "url": "https://danfessler.com/blog/hd-index-painting-in-photoshop/",
+      "final_url": "https://danfessler.com/blog/hd-index-painting-in-photoshop/",
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "9a3c60b64e77d3de3be726b6299056a0c5a0b39d36af7a5d33e97de4cc2415df",
+      "bytes": 41422
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/LICENSE.md",
+      "final_url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/LICENSE.md",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "88d7c87b63d7cd7035172fe085c29e3b999890f54696cb6fcc522c686e241743",
+      "bytes": 1108
+    },
+    {
+      "url": "https://grumpygamer.com/rtmi_pdc/",
+      "final_url": "https://grumpygamer.com/rtmi_pdc/",
+      "mime": "text/html; charset=UTF-8",
+      "sha256": "99849456338b7a6aa1182dd0b15be956a086fd5ca4c1f237557ce23bbee0b2f1",
+      "bytes": 2932
+    },
+    {
+      "url": "https://huggingface.co/obadx/muaalem-model-v3_2/raw/main/README.md",
+      "final_url": "https://huggingface.co/obadx/muaalem-model-v3_2/raw/main/README.md",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "7c65f090452a932c4f7ef9d4eb4a725b95e71920434c6263d1110db2a76ab1d9",
+      "bytes": 5465
+    },
+    {
+      "url": "https://barec.camel-lab.com/",
+      "final_url": "https://barec.camel-lab.com/",
+      "mime": "text/html; charset=utf-8",
+      "sha256": "d3ce03bb0d32278b8441a95d3e17a5b015ed6c03a33d86789432d60ff04214e7",
+      "bytes": 221240
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Kei18/pibt2/public/pibt2/src/pibt.cpp",
+      "final_url": "https://raw.githubusercontent.com/Kei18/pibt2/public/pibt2/src/pibt.cpp",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "9a33e6b08eefbdd28d3c32176e164fb266766f28b28bf02d72adcc1a2fc1b0ab",
+      "bytes": 4416
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/README.md",
+      "final_url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/README.md",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "acc357244457814b1fa89a55cb740fdcdb3cd26ce2915f3ea78470d489bd7202",
+      "bytes": 6370
+    },
+    {
+      "url": "https://kei18.github.io/pibt2/",
+      "final_url": "https://kei18.github.io/pibt2/",
+      "mime": "text/html; charset=utf-8",
+      "sha256": "18d6c833fc1a79613fe11ec47ccb51b68c26e36be4346bc2e7f9151e77d926a7",
+      "bytes": 7576
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/canvascycle/palette.js",
+      "final_url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/canvascycle/palette.js",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "93f3352814728afd3bae8e58facd6aa158fe9a8dd5e354bad2207528aa021627",
+      "bytes": 7000
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Kei18/pibt2/public/pibt2/include/pibt.hpp",
+      "final_url": "https://raw.githubusercontent.com/Kei18/pibt2/public/pibt2/include/pibt.hpp",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "5534ecd679c9abc944b1ac11b9ecf926bf13f7b2c9dd9d587162a09a787e1d0e",
+      "bytes": 1256
+    },
+    {
+      "url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf",
+      "final_url": "https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter09_An_Introduction_to_Utility_Theory.pdf",
+      "mime": "application/pdf",
+      "sha256": "0ca8e81f2ba3b63f4e5f4a56b87583feee932767a62931da9b5f7cf09dad4f97",
+      "bytes": 692616
+    },
+    {
+      "url": "https://raw.githubusercontent.com/obadx/quran-muaalem/main/README_EN.md",
+      "final_url": "https://raw.githubusercontent.com/obadx/quran-muaalem/main/README_EN.md",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "4dc14935c7c107485b5c0dc0f6d99f575a53472d4d581a7dcbba29399a76dd2c",
+      "bytes": 35928
+    },
+    {
+      "url": "https://barec.vercel.app/en/analyze",
+      "final_url": "https://barec.vercel.app/en/analyze",
+      "mime": "text/html; charset=utf-8",
+      "sha256": "118deb478a3753d8ce4156ebfcef3b158c2b4a1f29f2550bab2776e8d644400c",
+      "bytes": 26001
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Kei18/pibt2/public/LICENCE.txt",
+      "final_url": "https://raw.githubusercontent.com/Kei18/pibt2/public/LICENCE.txt",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "4164eee0f22246f4c6f7c5380a38f092ab77744ca5dd98668281b70962cc0a6f",
+      "bytes": 1055
+    },
+    {
+      "url": "https://raw.githubusercontent.com/obadx/quran-muaalem/main/LICENSE",
+      "final_url": "https://raw.githubusercontent.com/obadx/quran-muaalem/main/LICENSE",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "8f49ece2d24856e1bc0300702f34c020935f60f16ade2631e9fbbcf006485a09",
+      "bytes": 1065
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/canvascycle/main.js",
+      "final_url": "https://raw.githubusercontent.com/jhuckaby/canvascycle/main/canvascycle/main.js",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "9b6acd7524e9105e8138f3f6277fa1b8f10e2da7f01d34149a159a8b67112b96",
+      "bytes": 16353
+    },
+    {
+      "url": "https://aclanthology.org/2025.law-1.30.pdf",
+      "final_url": "https://aclanthology.org/2025.law-1.30.pdf",
+      "mime": "application/pdf",
+      "sha256": "51c5d5452823830adced7b7f8ea651d51e89fd1456495b1a8f98e15a645f39ad",
+      "bytes": 1055879
+    },
+    {
+      "url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter18_Context_Steering_Behavior-Driven_Steering_at_the_Macro_Scale.pdf",
+      "final_url": "https://www.gameaipro.com/GameAIPro2/GameAIPro2_Chapter18_Context_Steering_Behavior-Driven_Steering_at_the_Macro_Scale.pdf",
+      "mime": "application/pdf",
+      "sha256": "9406fe66aeff674cd4915df01283eea222c7cbf2ff2efe250d87807b663c860a",
+      "bytes": 548109
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/scripts/preprocess.py",
+      "final_url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/scripts/preprocess.py",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "4c402b9c52c332488ebb0dee468339f215f24e10147e5874fb9ddc52efa6b386",
+      "bytes": 4159
+    },
+    {
+      "url": "https://arxiv.org/html/2509.00094v2",
+      "final_url": "https://arxiv.org/html/2509.00094v2",
+      "mime": "text/html; charset=utf-8",
+      "sha256": "a2087a7e845aa6138ff6143497aea7d7fd899d79c3399c14be1f047f525f75da",
+      "bytes": 647479
+    },
+    {
+      "url": "https://api.github.com/repos/jhuckaby/canvascycle/git/trees/main?recursive=1",
+      "final_url": "https://api.github.com/repos/jhuckaby/canvascycle/git/trees/main?recursive=1",
+      "mime": "application/json; charset=utf-8",
+      "sha256": "30e2884dbdede833f7b8e2709ca0dee3a942472368c6c57ec397cf2dd6d9e251",
+      "bytes": 6385
+    },
+    {
+      "url": "https://api.github.com/repos/Kei18/pibt2",
+      "final_url": "https://api.github.com/repos/Kei18/pibt2",
+      "mime": "application/json; charset=utf-8",
+      "sha256": "55ad55cb5cc71dcfb019b5613361476312b10653c5ef02712efaf807c7301b4b",
+      "bytes": 5036
+    },
+    {
+      "url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/LICENSE",
+      "final_url": "https://raw.githubusercontent.com/CAMeL-Lab/barec_analyzer/main/LICENSE",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "e393eb58f81cc1e1eb12a733e795a41f29c3c2318f95895536820f95a6e6d01f",
+      "bytes": 1087
+    },
+    {
+      "url": "https://api.github.com/repos/Kei18/pibt2/git/trees/public?recursive=1",
+      "final_url": "https://api.github.com/repos/Kei18/pibt2/git/trees/public?recursive=1",
+      "mime": "application/json; charset=utf-8",
+      "sha256": "22bf0632d89f75abebe5627f22824211ed5858810c2a2b8d6591cb271633fcba",
+      "bytes": 34566
+    },
+    {
+      "url": "https://raw.githubusercontent.com/obadx/quran-muaalem/main/src/quran_muaalem/engine/settings.py",
+      "final_url": "https://raw.githubusercontent.com/obadx/quran-muaalem/main/src/quran_muaalem/engine/settings.py",
+      "mime": "text/plain; charset=utf-8",
+      "sha256": "0ac59d55494e2fef96119189d711a0a209fe633484673c20741fb1fb58617891",
+      "bytes": 2359
+    },
+    {
+      "url": "https://images-grumpygamer.nyc3.digitaloceanspaces.com/gg_pdc_3.jpg",
+      "final_url": "https://images-grumpygamer.nyc3.digitaloceanspaces.com/gg_pdc_3.jpg",
+      "mime": "image/jpeg",
+      "sha256": "b7fce04e7e86b485930c98132585e7fdffe2c5eb566c59111cf8fffa4f915b80",
+      "bytes": 35989
+    },
+    {
+      "url": "https://aclanthology.org/2025.emnlp-demos.74.pdf",
+      "final_url": "https://aclanthology.org/2025.emnlp-demos.74.pdf",
+      "mime": "application/pdf",
+      "sha256": "69fad431bc23256c5c6364c525bf3b8f92e48bb94d90dcf93f70732975d60f62",
+      "bytes": 1592819
+    },
+    {
+      "url": "https://camel.abudhabi.nyu.edu/samer-readability-lexicon/",
+      "final_url": "https://camel.abudhabi.nyu.edu/samer-readability-lexicon/",
+      "mime": "text/html",
+      "sha256": "73de24ce686966b48351cd8ebe80f376cd91f68288d43d744920e69505c347c9",
+      "bytes": 6787
+    }
+  ],
+  "browser_observations": [
+    {
+      "name": "canvascycle",
+      "url": "https://www.effectgames.com/demos/canvascycle/",
+      "text": "Jungle Waterfall - Morning\nSeascape - Day\nMountain Stream - Morning\nWinter Forest - Snow\nJungle Waterfall - Rain\nMountain Storm - Day\nDeep Forest - Day\nHighland Ruins - Rain\nRough Seas - Day\nCrystal Caves - Day\nHaunted Castle Ruins - Rain\nJungle Waterfall - Night\nMirror Pond - Rain\nMountain Stream - Night\nAquarius - Day\nHarbor Town - Night\nDeep Forest - Rain\nMountain Fortress - Dusk\nWater City Gates - Fog\nSeascape - Sunset\nMirror Pond - Morning\nIsland Fires - Dusk\nForest Edge - Day\nMirror Pond - Afternoon\nJungle Waterfall - Afternoon\nSwamp Cathedral - Day\nHaunted Castle Ruins - Night\nDeep Swamp - Day\nApproaching Storm - Day\nPond Ripples - Dawn\nIce Wind - Day\nMountain Stream - Afternoon\nDesert Heat Wave - Day\nMagic Marsh Cave - Night\nSeascape - Fog\n< PrevNext >\nShow Options »\n×\nNow available on mobile: Living Worlds for iOS and Android!\nSee the original versions of Mark Ferrari's worlds in their full glory!",
+      "canvas": 1,
+      "framesDiffer": true
+    },
+    {
+      "name": "barec",
+      "url": "https://barec.vercel.app/en/analyze",
+      "text": " English\nAbout\n \nSearch\n \nAnalyze\n \nResources\nBAREC Analyzer\n\nBAREC Analyzer determines the readability level of Arabic texts using artificial intelligence.\n\n\nANALYZE",
+      "canvas": 0
+    }
+  ],
+  "local_files": [
+    {
+      "file": "docs/stills/scenes.py",
+      "sha256": "02684d496b7999df36fd348da9972380602240f94508d38552bf68aa3600c0a9",
+      "bytes": 17409
+    },
+    {
+      "file": "src/data/mainQuestline.js",
+      "sha256": "c46e0a9b2bc40adcfbcd55fd33b5f7c16403b1c80a764d9d9d9b6cdc6eb26b08",
+      "bytes": 42041
+    },
+    {
+      "file": "src/data/npc-dialogue/oasis_village.json",
+      "sha256": "98c4945b96a5c97bee10b284327ee521d126e756c290686aea5d00535e837e70",
+      "bytes": 291161
+    },
+    {
+      "file": "src/data/questChains.js",
+      "sha256": "7e11921abf8c053d2b44b792fba22071e556e25cf2df9a828157597d1ed09b99",
+      "bytes": 2507
+    },
+    {
+      "file": "src/game/living/navigation.js",
+      "sha256": "e30b15fd682e2a484a2f8787a09518cc91ffc7711ba07145b2903a003df3250f",
+      "bytes": 1714
+    },
+    {
+      "file": "src/game/living/simulation.js",
+      "sha256": "9cdcece87ed8bf5fc21cbfe1ad961505bf1ef5830eddc461702a9f01c8ac3a52",
+      "bytes": 9539
+    },
+    {
+      "file": "src/game/systems/NPCManager.js",
+      "sha256": "99af9f6c19e3ff943006a3b5aa56dbe982aa90b39ae24522908563b7be9f1f73",
+      "bytes": 10116
+    },
+    {
+      "file": "src/game/systems/ParticleEffectManager.js",
+      "sha256": "0938f89a7ada16764e7699ef2f4fb83937829afff2da2b55ff3c973a05937807",
+      "bytes": 3627
+    },
+    {
+      "file": "src/game/systems/ScheduleEvaluator.js",
+      "sha256": "c1c1349921b47f23748408d608926f2fd4666359b5caffa07f40d8d40e9e3e30",
+      "bytes": 2432
+    },
+    {
+      "file": "src/services/pronunciationService.js",
+      "sha256": "8a4d952fd4568178c12a89e115b62a11f7e79b76222712724e6a7bf248fd6b34",
+      "bytes": 3937
+    },
+    {
+      "file": "src/store/slices/questSlice.js",
+      "sha256": "99ea06602860d1d8e450c703af9f7ec41d89cdf8925d7c1962b3a57977aa316e",
+      "bytes": 12701
+    },
+    {
+      "file": "src/utils/dialogueComplexity.js",
+      "sha256": "0f6c3998ad8173aebd3c1a4da8a7d9a8e501e3bc1f0b5e279007e1a92cb9d790",
+      "bytes": 2383
+    }
+  ],
+  "fetch_notes": [
+    "A guessed master API tree for pibt2 returned 404; repository metadata established public as the branch and that tree and source succeeded.",
+    "BAREC PDF extraction emitted two malformed floating-point warnings; the paper and guidelines were also accessed through the publisher pages.",
+    "No BAREC text submission, speech inference, local solver execution, paid authoring trial or game integration occurred."
+  ]
+}

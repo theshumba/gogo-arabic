@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "date": "2026-10-02",
+  "resources": 9,
+  "priority_explorations": 4,
+  "widths": [
+    1280,
+    390
+  ],
+  "local_links": 8,
+  "page_errors": [],
+  "checks": [
+    "Search and combined filters",
+    "Empty result and reset",
+    "Evidence disclosure",
+    "All six task completion orders",
+    "Undo and reset task illustration",
+    "Local links exist",
+    "No horizontal overflow on desktop or narrow viewport",
+    "Disposable Chrome profile"
+  ],
+  "not_tested": [
+    "Game tests or build, because gameplay was unchanged",
+    "Physical phone performance",
+    "Proposed gameplay or art trials",
+    "Model inference and external tool installation"
+  ]
+}

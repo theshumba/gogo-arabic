@@ -1,0 +1,148 @@
+{
+  "checked_on": "2026-10-02",
+  "baseline_records": 1279,
+  "first_batch_files": [
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/baseline.md",
+      "sha256": "0b694f17db0370e96ad28d996afa906794d0ce888e63edd03a1f9d6268199962"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/guide-checks.json",
+      "sha256": "0a9073c0b6b14e17a305d580cb1ab1b4e284164b1193df5ab85d53e56614ee0f"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/index.html",
+      "sha256": "baa3b910dcffe70de3d4d0ed4f32c113ee47ddfb9540604e29f758b067538cb7"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/integration-plan.md",
+      "sha256": "3c496b59d1607f4699ade6f2f4856ba974ba94dab5997d1750b1605ce369108f"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/novelty-checks.json",
+      "sha256": "3bbbaee6144c070528fa72099d65bea28bc7846c1a4f592cc8f059a2e97a9709"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/prior-inventory.json",
+      "sha256": "2f76d5e04166809b70a44b4667aada56a2a02240c2436933ae6aebd97d2d4adc"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/report.md",
+      "sha256": "180664de9c5d65f4fb46c3a550938540cac40b009278db599db07e5f68a8756b"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/resources.json",
+      "sha256": "a46ee217ae3c796bc6fa8932c98062f24a7bd8910dea7184512b7f49c5c3255f"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/search-record.md",
+      "sha256": "b92eac4ea6e4e9aa04abb6384b8719a257be07f1d02b44e2ba4f6469a1b5c0d4"
+    },
+    {
+      "file": "docs/research/deep-expansion-2026-10-02/source-evidence.json",
+      "sha256": "b70a0dbaed2d6d2a050c0e384049732031e50db8941c712b86e9290f33e8cde5"
+    }
+  ],
+  "prior_inventory": "../deep-expansion-2026-10-02/prior-inventory.json",
+  "method": "Case-insensitive substring checks of exact resource names, distinct aliases and URLs against extracted prior records plus the completed first batch. Generic words are not used as identity evidence.",
+  "caveat": "Novelty is relative to accessible records, not exhaustive private chat history. CAMeL-Lab was already known; BAREC is a new distinct resource. Arabic بارق matches within place-name audio filenames were excluded as unrelated.",
+  "resources": {
+    "canvascycle": {
+      "aliases_and_urls": [
+        "canvascycle",
+        "jhuckaby/canvascycle",
+        "mark ferrari",
+        "github.com/jhuckaby/canvascycle",
+        "www.effectgames.com/demos/canvascycle",
+        "github.com/jhuckaby/canvascycle/blob/main/canvascycle/palette.js"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "puzzle": {
+      "aliases_and_urls": [
+        "ron gilbert",
+        "grumpygamer",
+        "puzzle dependency",
+        "grumpygamer.com/puzzle_dependency_charts",
+        "grumpygamer.com/rtmi_pdc"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "barec": {
+      "aliases_and_urls": [
+        "barec",
+        "balanced arabic readability evaluation",
+        "barec.camel-lab.com",
+        "aclanthology.org/2025.emnlp-demos.74",
+        "aclanthology.org/2025.law-1.30",
+        "github.com/camel-lab/barec_analyzer",
+        "huggingface.co/datasets/camel-lab/barec-corpus-v1.0"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "utility": {
+      "aliases_and_urls": [
+        "david “rez” graham",
+        "david graham",
+        "utility theory",
+        "www.gameaipro.com/gameaipro/gameaipro_chapter09_an_introduction_to_utility_theory.pdf"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "pibt": {
+      "aliases_and_urls": [
+        "pibt",
+        "priority inheritance with backtracking",
+        "kei18/pibt2",
+        "kei18.github.io/pibt2",
+        "github.com/kei18/pibt2",
+        "github.com/kei18/pibt2/blob/public/pibt2/src/pibt.cpp"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "hdindex": {
+      "aliases_and_urls": [
+        "dan fessler",
+        "danfessler",
+        "hd index painting",
+        "danfessler.com/blog/hd-index-painting-in-photoshop"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "context": {
+      "aliases_and_urls": [
+        "context steering",
+        "andrew fray",
+        "www.gameaipro.com/gameaipro2/gameaipro2_chapter18_context_steering_behavior-driven_steering_at_the_macro_scale.pdf"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "earthlingo": {
+      "aliases_and_urls": [
+        "earthlingo",
+        "earthlingo.io",
+        "store.steampowered.com/app/1071240/earthlingo?l=english"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    },
+    "muaalem": {
+      "aliases_and_urls": [
+        "muaalem",
+        "obadx/quran-muaalem",
+        "github.com/obadx/quran-muaalem",
+        "arxiv.org/abs/2509.00094v2",
+        "huggingface.co/obadx/muaalem-model-v3_2"
+      ],
+      "matching_record_count": 0,
+      "matches": []
+    }
+  }
+}
