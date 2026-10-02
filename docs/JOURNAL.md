@@ -340,4 +340,10 @@ Current source inspection also changed the learning plan. Some checks treat the 
 
 The saved report, evidence catalogue, local guide and integration plan cover the souk, home or school, groves, spring or cave, road or port, and scholar encounter, then carry those methods through all eight worlds. The first proposed build is six paired visual comparisons using current assets and shared placement definitions, followed by motion and a connected Oasis journey. This research does not generate those scenes or claim their artistic approval. External source material remains reference, with code and asset rights kept separate. No game code, dependencies, owner review records or saves were changed; no purchases, push or deployment occurred.
 
-**Where the story stands.** The whole-game research is saved in `docs/research/deep-expansion-2026-10-02/`. It supplies a concrete route from better placement and purposeful places to connected stories and Arabic progression. The proposed gameplay and paid-tool trials remain unrun, and the owner has not given a verdict on new art from this investigation because none was generated.
+## 40 · Keep looking beyond the first discoveries (2 Oct)
+
+“Okay, continue going to find and search and explore for new things,” Melusi said after the whole-game catalogue was complete. The next search used that catalogue as part of the baseline, so familiar resources would not be presented as fresh discoveries. It stayed within research and the approved pixel world.
+
+Early leads brought together gently animated water, more controllable pixel materials, villagers choosing and finishing useful jobs, adventure tasks with several paths forward, and Arabic sentences checked for reading difficulty. These were investigated through their creators’ writing, papers and source files. The second batch is being recorded separately so the first report remains intact.
+
+**Where the story stands.** Continued research is underway in `docs/research/deep-expansion-2026-10-02-round-2/`. Its findings and application plan are not yet complete. The game and owner review records remain unchanged.
