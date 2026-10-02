@@ -323,4 +323,10 @@ Melusi asked what comes next if he likes the entire collection. That removes any
 
 The next work is to turn visual examples into explicit, source-linked relationships and apply those relationships to Go Go scenes. The existing tags identify scene contents; they are not yet a detailed account of why each picture works. The proposed sequence covers scale, placement, depth, paths, light and purposeful detail, followed by original comparisons spanning the whole Oasis scope. It keeps the approved look and owned art, and uses six contrasting places as the first comparison within that larger task. The sequence is saved in `docs/reference-library/NEXT.md`. No new Go Go pictures were built in answering this question.
 
-**Where the story stands.** The 500-picture library is available, and individual sorting is optional. The next useful result is a source-linked visual guide applied to better Go Go scenes, which Melusi can judge directly.
+## 38 · A wider search for what the whole game could become (2 Oct)
+
+Melusi asked for a prompt that would drive deep, expansive discovery across GoGo Arabic: useful resources for the visuals, the build, the engine and the whole game, including things the project had never found before. The brief expands beyond the earlier visual-resource search and the bakery example, while keeping the approved pixel-art direction and the ambition for living, connected worlds.
+
+The prompt asks a research agent with web and project access to compare discoveries against the saved catalogues and newer reports, inspect primary evidence, and distinguish new resources from new capabilities in familiar tools. It connects visual craft, engine systems, world activities and Arabic learning into one practical application plan across contrasting places. The deliverables include a source catalogue, a readable visual guide and an ordered integration plan. The prompt is saved in `docs/research/deep-expansion-discovery-prompt-2026-10-02.md`. This session prepared the prompt; the new investigation has not been run.
+
+**Where the story stands.** The reference library is available, and a broader discovery prompt is ready to find new resources and explain how they could improve the whole game. No new tools or game changes have been adopted through this prompt-writing work.
