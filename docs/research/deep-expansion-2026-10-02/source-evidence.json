@@ -1,0 +1,789 @@
+{
+  "date": "2026-10-02",
+  "note": "Source pointers, checksums where retained, and inspection scope. Copyrighted source bodies and external images are not redistributed in this folder. Availability and prices may change.",
+  "sources": [
+    {
+      "url": "https://aleksandrbazhin.itch.io/tilepipe2",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tilepipe"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09692",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "normal"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2212.09692",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://arxiv.org/pdf/2212.09692",
+        "final_url": "https://arxiv.org/pdf/2212.09692",
+        "mime": "application/pdf",
+        "sha256": "55ce345e5348a4b920dff67b8cc598b8b47a91adfe15e8b5df9bb15ccc52ff94",
+        "bytes": 1167895
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "normal"
+      ]
+    },
+    {
+      "url": "https://cyangmou.itch.io/isometric-games-dont-exist",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://cyangmou.itch.io/isometric-games-dont-exist",
+        "final_url": "https://cyangmou.itch.io/isometric-games-dont-exist",
+        "mime": "text/html",
+        "sha256": "41225da9e38ca8866d02343bfba1347bdab31121253860b5a8b7da2d93055a35",
+        "bytes": 60787
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "cyangmou"
+      ]
+    },
+    {
+      "url": "https://cyangmou.itch.io/vienna-renaissance",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://cyangmou.itch.io/vienna-renaissance",
+        "final_url": "https://cyangmou.itch.io/vienna-renaissance",
+        "mime": "text/html",
+        "sha256": "d42e4b385f43bd4b31ae141bc0164a85a5e17e6c6cbfc91495bf58927896ca20",
+        "bytes": 66167
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "vienna"
+      ]
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/Storage_API/Storage_quotas_and_eviction_criteria",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "storage"
+      ]
+    },
+    {
+      "url": "https://doc.mapeditor.org/en/latest/manual/custom-properties/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tiled"
+      ]
+    },
+    {
+      "url": "https://docs.mapeditor.org/en/stable/manual/automapping/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tiled"
+      ]
+    },
+    {
+      "url": "https://docs.mapeditor.org/en/stable/manual/using-templates/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tiled"
+      ]
+    },
+    {
+      "url": "https://docs.pixel-composer.com/misc/command_line.html",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://docs.pixel-composer.com/misc/command_line.html",
+        "final_url": "https://docs.pixel-composer.com/misc/command_line.html",
+        "mime": "text/html; charset=utf-8",
+        "sha256": "7074b309a1b73ac6f9c841fc2169551559a180810757553078cc69a25e022a63",
+        "bytes": 402767
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "composer"
+      ]
+    },
+    {
+      "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+        "final_url": "https://emshort.blog/2016/04/12/beyond-branching-quality-based-and-salience-based-narrative-structures/",
+        "mime": "text/html; charset=UTF-8",
+        "sha256": "4d48d38f2791db4ab2d3eb7e6e168091d56b91d5e706edca772ad18c63ba2702",
+        "bytes": 220015
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "emily"
+      ]
+    },
+    {
+      "url": "https://fci.stafpu.bu.edu.eg/Computer%20Science/4887/publications/mohamed%20loae%20ramadan_Arab%20Kids%20Tutor%20AKT%20System%20For%20Handwriting%20Stroke%20Errors%20Detection.pdf",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://fci.stafpu.bu.edu.eg/Computer%20Science/4887/publications/mohamed%20loae%20ramadan_Arab%20Kids%20Tutor%20AKT%20System%20For%20Handwriting%20Stroke%20Errors%20Detection.pdf",
+        "final_url": "https://fci.stafpu.bu.edu.eg/Computer%20Science/4887/publications/mohamed%20loae%20ramadan_Arab%20Kids%20Tutor%20AKT%20System%20For%20Handwriting%20Stroke%20Errors%20Detection.pdf",
+        "mime": "application/pdf",
+        "sha256": "329b0ac3caeccf0f34c5c7003ba9aa524c4a423b322abddbf2cb343e07d1272a",
+        "bytes": 1000181
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "akt"
+      ]
+    },
+    {
+      "url": "https://gafferongames.com/post/fix_your_timestep/",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://gafferongames.com/post/fix_your_timestep/",
+        "final_url": "https://gafferongames.com/post/fix_your_timestep/",
+        "mime": "text/html",
+        "sha256": "b9a48f4b84a6343bf294e2e2259afa7e8326083c842536308067d9089c67bcf4",
+        "bytes": 24673
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "gaffer"
+      ]
+    },
+    {
+      "url": "https://gameaccessibilityguidelines.com/avoid-repeated-inputs-button-mashing-quick-time-events/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "gag"
+      ]
+    },
+    {
+      "url": "https://gameaccessibilityguidelines.com/full-list/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "gag"
+      ]
+    },
+    {
+      "url": "https://github.com/Retro-Diffusion/api-examples",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "retro"
+      ]
+    },
+    {
+      "url": "https://github.com/Ttanasart-pt/Pixel-Composer",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "composer"
+      ]
+    },
+    {
+      "url": "https://github.com/Ttanasart-pt/Pixel-Composer/blob/main/datasrc/Welcome%20files/Getting%20started/800%20Simulation/200%20Smokesim.pxc",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "composer"
+      ]
+    },
+    {
+      "url": "https://github.com/aleksandrbazhin/TilePipe",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tilepipe"
+      ]
+    },
+    {
+      "url": "https://github.com/aleksandrbazhin/TilePipe/blob/master/docs/Rulesets.md",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tilepipe"
+      ]
+    },
+    {
+      "url": "https://github.com/goldfire/howler.js",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "howler"
+      ]
+    },
+    {
+      "url": "https://github.com/inkle/ink/blob/master/Documentation/WritingWithInk.md",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "ink"
+      ]
+    },
+    {
+      "url": "https://github.com/inkle/inkjs",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "ink"
+      ]
+    },
+    {
+      "url": "https://github.com/open-spaced-repetition/ts-fsrs",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "fsrs"
+      ]
+    },
+    {
+      "url": "https://github.com/phaserjs/phaser/blob/v3.90.0/src/textures/TextureManager.js",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "phaser"
+      ]
+    },
+    {
+      "url": "https://github.com/phaserjs/phaser/blob/v3.90.0/src/tilemaps/TilemapLayer.js",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "phaser"
+      ]
+    },
+    {
+      "url": "https://makham.itch.io/pixel-composer",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://makham.itch.io/pixel-composer",
+        "final_url": "https://makham.itch.io/pixel-composer",
+        "mime": "text/html",
+        "sha256": "e5d4201e72aed1a24784be2390add3015b16c24d151fcdaadde4d2e26fedca47",
+        "bytes": 43153
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "composer"
+      ]
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/18726/18503",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://ojs.aaai.org/index.php/AIIDE/article/download/18726/18503",
+        "final_url": "https://ojs.aaai.org/index.php/AIIDE/article/download/18726/18503",
+        "mime": "application/pdf",
+        "sha256": "e677360dc7180b852abf9884d56eb0b8d1ac77a11a563dc3a59b1364191ae0cc",
+        "bytes": 848371
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "silver"
+      ]
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AIIDE/article/view/18726",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "silver"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Retro-Diffusion/api-examples/main/llms.txt",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://raw.githubusercontent.com/Retro-Diffusion/api-examples/main/llms.txt",
+        "final_url": "https://raw.githubusercontent.com/Retro-Diffusion/api-examples/main/llms.txt",
+        "mime": "text/plain; charset=utf-8",
+        "sha256": "c8aaed2d08445ca9dbcef4dddd66849dea14a441c3bde0b1f442a7707821d6be",
+        "bytes": 32611
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "retro"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ttanasart-pt/Pixel-Composer/main/LICENSE",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://raw.githubusercontent.com/Ttanasart-pt/Pixel-Composer/main/LICENSE",
+        "final_url": "https://raw.githubusercontent.com/Ttanasart-pt/Pixel-Composer/main/LICENSE",
+        "mime": "text/plain; charset=utf-8",
+        "sha256": "b772b6b7cb58e3c62b228b1e3ba28abf3750d019a08a2fdd82ac71e0a1a19cc2",
+        "bytes": 1065
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "composer"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ttanasart-pt/Pixel-Composer/main/scripts/node_export/node_export.gml",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://raw.githubusercontent.com/Ttanasart-pt/Pixel-Composer/main/scripts/node_export/node_export.gml",
+        "final_url": "https://raw.githubusercontent.com/Ttanasart-pt/Pixel-Composer/main/scripts/node_export/node_export.gml",
+        "mime": "text/plain; charset=utf-8",
+        "sha256": "9c64bc3cb1e066fc786b17af9b4f5487a50f0f9561a05cbd8c06990a1f4408c0",
+        "bytes": 42364
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "composer"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aleksandrbazhin/TilePipe/master/LICENSE",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "tilepipe"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/aleksandrbazhin/TilePipe/master/examples/rulesets/13_part_no_symmetry.json",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://raw.githubusercontent.com/aleksandrbazhin/TilePipe/master/examples/rulesets/13_part_no_symmetry.json",
+        "final_url": "https://raw.githubusercontent.com/aleksandrbazhin/TilePipe/master/examples/rulesets/13_part_no_symmetry.json",
+        "mime": "text/plain; charset=utf-8",
+        "sha256": "d0c4821cc49b9f162b8bead04cbecbdfaad9abf94d2247be8ab4e3ab2d0b8505",
+        "bytes": 17579
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "tilepipe"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mapeditor/tiled/v1.12.0/COPYING",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://raw.githubusercontent.com/mapeditor/tiled/v1.12.0/COPYING",
+        "final_url": "https://raw.githubusercontent.com/mapeditor/tiled/v1.12.0/COPYING",
+        "mime": "text/plain; charset=utf-8",
+        "sha256": "e18e839116ec0da1d50bd71a942509b31a07d00bd25529e9f8340c43b83a636f",
+        "bytes": 941
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "tiled"
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mapeditor/tiled/v1.12.0/docs/manual/using-templates.rst",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://raw.githubusercontent.com/mapeditor/tiled/v1.12.0/docs/manual/using-templates.rst",
+        "final_url": "https://raw.githubusercontent.com/mapeditor/tiled/v1.12.0/docs/manual/using-templates.rst",
+        "mime": "text/plain; charset=utf-8",
+        "sha256": "dc467dff2163425d41d98a3ee9ab929e37cd1d7e358a06cdb7dabd97627920bb",
+        "bytes": 3972
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "tiled"
+      ]
+    },
+    {
+      "url": "https://saint11.art/blog/pixel-art-tutorials/",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://saint11.art/blog/pixel-art-tutorials/",
+        "final_url": "https://saint11.art/blog/pixel-art-tutorials/",
+        "mime": "text/html; charset=utf-8",
+        "sha256": "f60ba27b35dd9dd7ac81bbc083dd04bc58ac079972b37e7d147cba78df969ccb",
+        "bytes": 23860
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "saint11"
+      ]
+    },
+    {
+      "url": "https://saint11.art/img/pixel-tutorials/SmokeSheet.gif",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "saint11"
+      ]
+    },
+    {
+      "url": "https://saint11.art/img/pixel-tutorials/TopDownWalkCycle.gif",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "saint11"
+      ]
+    },
+    {
+      "url": "https://wildermyth.com/wiki/Comic_Editor_Reference",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "wildermyth"
+      ]
+    },
+    {
+      "url": "https://wildermyth.com/wiki/Story_Inputs_and_Outputs",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "wildermyth"
+      ]
+    },
+    {
+      "url": "https://wildermyth.com/wiki/Writer%27s_Guide",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "wildermyth"
+      ]
+    },
+    {
+      "url": "https://www.aseprite.org/docs/cli/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "aseprite"
+      ]
+    },
+    {
+      "url": "https://www.aseprite.org/docs/slices/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "aseprite"
+      ]
+    },
+    {
+      "url": "https://www.aseprite.org/faq/",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://www.aseprite.org/faq/",
+        "final_url": "https://www.aseprite.org/faq/",
+        "mime": "text/html; charset=UTF-8",
+        "sha256": "4fc62bd9ccc903b97e445c5e469549dd5add633566572bb95e6883ac77092497",
+        "bytes": 30094
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "aseprite"
+      ]
+    },
+    {
+      "url": "https://www.cs.cornell.edu/~eland/papers/chi2016.pdf",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://www.cs.cornell.edu/~eland/papers/chi2016.pdf",
+        "final_url": "https://www.cs.cornell.edu/~eland/papers/chi2016.pdf",
+        "mime": "application/pdf",
+        "sha256": "1e0e96a103298be953eff4046dbb3a0d767b3e00a03777a5019c7bc8bdcf6145",
+        "bytes": 9306499
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "crystallize"
+      ]
+    },
+    {
+      "url": "https://www.ludomotion.com/blogs/level-generation/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "place"
+      ]
+    },
+    {
+      "url": "https://www.ludomotion.com/blogs/the-place/",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://www.ludomotion.com/blogs/the-place/",
+        "final_url": "https://www.ludomotion.com/blogs/the-place/",
+        "mime": "text/html; charset=UTF-8",
+        "sha256": "e4fdc715668de087296e0aa9b542704c4b069079fca517114a7e0f7494ab73e2",
+        "bytes": 31837
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "place"
+      ]
+    },
+    {
+      "url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+      "checked_on": "2026-10-02",
+      "capture": {
+        "url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+        "final_url": "https://www.pixellab.ai/docs/tools/animate-with-skeleton",
+        "mime": "text/html; charset=utf-8",
+        "sha256": "b0d341fbfe29d5c84b01df51a57005b83f138952d390a8283df6b929629d5032",
+        "bytes": 177616
+      },
+      "method": "Public read-only request, body checksum retained; source body not bundled",
+      "resource_ids": [
+        "pixellab"
+      ]
+    },
+    {
+      "url": "https://www.w3.org/TR/alreq/",
+      "checked_on": "2026-10-02",
+      "capture": null,
+      "method": "Source pointer; the resource catalogue states the actual inspection. Browser reads have no retained body hash. Pinned upstream pointers may be paired with matching installed source; listing a URL is not a claim that all of its contents were read.",
+      "resource_ids": [
+        "alreq"
+      ]
+    }
+  ],
+  "local_files": [
+    {
+      "file": "docs/WORLD-STRUCTURE.md",
+      "sha256": "0fcf78e64da8d67b7bd38ff990b867de26814ad8785d10c9536bbc18d31d7eb8",
+      "bytes": 4049
+    },
+    {
+      "file": "docs/world-design-research/contract-and-pipeline.md",
+      "sha256": "f2cdb7622b2a28c6b5f5d3725a45a569475ba70d5c27b58d899c1f37a7c05d80",
+      "bytes": 44377
+    },
+    {
+      "file": "node_modules/howler/README.md",
+      "sha256": "10ffa8f5dd8cb447fd7ce5adbbb749ccdbf0f5d7cf22ad91c894d13bb7499643",
+      "bytes": 27064
+    },
+    {
+      "file": "node_modules/inkjs/package.json",
+      "sha256": "bb22dd4025ab5ad3ff6f9ee0fae2a746ebd16e95dd307296b3dbea789377bb6b",
+      "bytes": 2703
+    },
+    {
+      "file": "node_modules/phaser/src/animations/AnimationManager.js",
+      "sha256": "5c2419106ea34dd347e1686a7ae7c481714c8c10c8200fea04dbe0ddea46a33b",
+      "bytes": 35752
+    },
+    {
+      "file": "node_modules/phaser/src/loader/filetypes/AsepriteFile.js",
+      "sha256": "86e23d14ab100cb047a6e6c0dcc4ba9ef06b37a35ecd6ca68de4414d94e54d8f",
+      "bytes": 12053
+    },
+    {
+      "file": "node_modules/phaser/src/textures/TextureManager.js",
+      "sha256": "936321645a8c277757be93628d5d9b6e3eb48017c83a6ad371b715a3567cb4bc",
+      "bytes": 56417
+    },
+    {
+      "file": "node_modules/phaser/src/tilemaps/TilemapLayer.js",
+      "sha256": "452f41681ef6cdc07588d2db322465d09f7ad33573a785d0c6a1130334ba8691",
+      "bytes": 69116
+    },
+    {
+      "file": "node_modules/ts-fsrs/package.json",
+      "sha256": "753c05399ab5df4225e303e8ef0ff3ccc36aece13beabfda9b68947f2f869367",
+      "bytes": 2450
+    },
+    {
+      "file": "scripts/generate-precache.mjs",
+      "sha256": "423f71dd6207e0384ad059400e68a856fd8ea6814e527d69a0c338a9a77e2c65",
+      "bytes": 1586
+    },
+    {
+      "file": "src/components/Crafting/minigames/CalligraphyTracing.jsx",
+      "sha256": "1d13bc7ea2bbd07fe4e8ac96ea9bd5282857b2797db56ebe1fa090a0dd5f516e",
+      "bytes": 10556
+    },
+    {
+      "file": "src/components/NPC/FilteredArabicLine.jsx",
+      "sha256": "e6e64369bdb47fae9143814e58099eb68fcfeeeadbbaf19e3341b9299bee0936",
+      "bytes": 2678
+    },
+    {
+      "file": "src/components/Writing/WritingCanvas.jsx",
+      "sha256": "5e78f3cc5b4e128a2476eb96421e27bb68fee5fa149bf187dafefe541776eed9",
+      "bytes": 10547
+    },
+    {
+      "file": "src/data/ink-source/guide-amira.ink",
+      "sha256": "0d39f31b2d6fe607d625acd8f919033dd0512ced9adb8020ee455edb75d1fcdf",
+      "bytes": 2298
+    },
+    {
+      "file": "src/game/living/CourtyardScene.js",
+      "sha256": "8020c9934c3ec6e42d2d8546da6aaaf6205a4d68c546103d595c449c54d08501",
+      "bytes": 17440
+    },
+    {
+      "file": "src/game/living/main.js",
+      "sha256": "bb56dff116e9616e3389b4390c3a75dc3466b39d423b3d002e770e6a94308c68",
+      "bytes": 4305
+    },
+    {
+      "file": "src/game/living/navigation.js",
+      "sha256": "e30b15fd682e2a484a2f8787a09518cc91ffc7711ba07145b2903a003df3250f",
+      "bytes": 1714
+    },
+    {
+      "file": "src/game/living/simulation.js",
+      "sha256": "9cdcece87ed8bf5fc21cbfe1ad961505bf1ef5830eddc461702a9f01c8ac3a52",
+      "bytes": 9539
+    },
+    {
+      "file": "src/game/scenes/BootScene.js",
+      "sha256": "d22d8fc1a7ebd58d7d46adcb1a1393a799251275ad236719e90c565106e91947",
+      "bytes": 8115
+    },
+    {
+      "file": "src/game/systems/InkDialogueEngine.js",
+      "sha256": "883b74698208ca4711fb94449976d5a7e503b6316adb0fd34c3be0687274c7ca",
+      "bytes": 13051
+    },
+    {
+      "file": "src/game/systems/NPCManager.js",
+      "sha256": "99af9f6c19e3ff943006a3b5aa56dbe982aa90b39ae24522908563b7be9f1f73",
+      "bytes": 10116
+    },
+    {
+      "file": "src/game/systems/TiledMapLoader.js",
+      "sha256": "23ac8ae2c3905e0b3e452ff9afa1527faaca4f748a83f0117e5bdce5a4e04eab",
+      "bytes": 8623
+    },
+    {
+      "file": "src/game/systems/ZoneTransition.js",
+      "sha256": "509b8dfdea1fd808b5043e1f41a94d3b9629a9bf903e1e1ec41ce848442068ea",
+      "bytes": 4073
+    },
+    {
+      "file": "src/services/audio.js",
+      "sha256": "32cdeffc238c4fa283e44ec55cb76b9ae40c7e9a5be7f6d6f4324d7c42db6b3e",
+      "bytes": 22878
+    },
+    {
+      "file": "src/services/fsrs.js",
+      "sha256": "238abe08fc76e4411b0126983a2ad95c11d54aa7026339137bd550e87e58109a",
+      "bytes": 3106
+    },
+    {
+      "file": "src/services/pronunciationService.js",
+      "sha256": "8a4d952fd4568178c12a89e115b62a11f7e79b76222712724e6a7bf248fd6b34",
+      "bytes": 3937
+    },
+    {
+      "file": "src/services/saveManager.js",
+      "sha256": "c5a0e870a6ddfef31a83694208e1203938700517d7e268d4c12527882db2e842",
+      "bytes": 8643
+    },
+    {
+      "file": "src/store/loadSave.js",
+      "sha256": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+      "bytes": 858
+    },
+    {
+      "file": "src/store/selectors/selectQuestVocabMet.js",
+      "sha256": "50d0a8e03aa0aa22786fb3f069f1c901992afcab1fa9eb13d209ebca44817af5",
+      "bytes": 1498
+    },
+    {
+      "file": "src/store/store.js",
+      "sha256": "3e7d8e6cef8c33f694214ccf78ded256f25ec930c80d07c1cfde6c71e408e514",
+      "bytes": 16835
+    },
+    {
+      "file": "src/data/zones.js",
+      "sha256": "729034a68caec8b92bc756d704854fcfa31b3151a061b204e0534fb8eceb6277",
+      "bytes": 129205,
+      "inspection": "Core-world exit IDs and chain checked against the integration plan."
+    }
+  ],
+  "visual_inspections": [
+    {
+      "resource": "place",
+      "examples": [
+        "img3_place.png",
+        "img9_implementation.jpg"
+      ],
+      "source": "https://www.ludomotion.com/blogs/the-place/",
+      "inspection": "Images opened; diagram and annotated implemented scene. No game run."
+    },
+    {
+      "resource": "saint11",
+      "examples": [
+        "TopDownWalkCycle.gif",
+        "SmokeSheet.gif"
+      ],
+      "source": "https://saint11.art/blog/pixel-art-tutorials/",
+      "inspection": "Four sampled frames of each original GIF opened, not a realtime gameplay test."
+    },
+    {
+      "resource": "cyangmou",
+      "source": "https://cyangmou.itch.io/isometric-games-dont-exist",
+      "inspection": "Cover and graphical-projection taxonomy preview opened; complete archive not inspected."
+    },
+    {
+      "resource": "vienna",
+      "source": "https://cyangmou.itch.io/vienna-renaissance",
+      "inspection": "Published room preview opened; game not run."
+    },
+    {
+      "resource": "composer",
+      "source": "https://makham.itch.io/pixel-composer",
+      "inspection": "Published node-graph editor screenshot with cheese preview opened; example effects not rendered locally."
+    },
+    {
+      "resource": "normal",
+      "source": "https://arxiv.org/pdf/2212.09692",
+      "inspection": "Paper page 3 rendered and opened, including four-angle and test-case figures."
+    },
+    {
+      "resource": "existing-gogo",
+      "files": [
+        "docs/stills/png/03-downstairs-with-mum.png",
+        "docs/stills-v2-astra/png/26-souk-monitor.png",
+        "docs/stills-v2-astra/png/36-scholars-interior.png"
+      ],
+      "inspection": "Opened full pictures. First belongs to approved direction with an open correction; latter two are unreviewed."
+    },
+    {
+      "resource": "existing-reference",
+      "file": "docs/reference-library/media/1805320-000.jpg",
+      "source": "https://store.steampowered.com/app/1805320/",
+      "inspection": "Existing local publisher screenshot opened. Reference only, not GoGo art or animation evidence."
+    }
+  ]
+}

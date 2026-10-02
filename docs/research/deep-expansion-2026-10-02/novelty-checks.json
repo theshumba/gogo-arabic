@@ -1,0 +1,2128 @@
+{
+  "place": {
+    "aliases": [
+      "ludomotion",
+      "joris dormans",
+      "theory of place"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "silver": {
+    "aliases": [
+      "cooperative pathfinding",
+      "david silver",
+      "whca*"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "wildermyth": {
+    "aliases": [
+      "wildermyth"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "crystallize": {
+    "aliases": [
+      "crystallize",
+      "social situational language"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "tilepipe": {
+    "aliases": [
+      "tilepipe",
+      "aleksandrbazhin"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "composer": {
+    "aliases": [
+      "pixel composer",
+      "pixel-composer",
+      "makham"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "cyangmou": {
+    "aliases": [
+      "cyangmou",
+      "feichtmeir",
+      "isometric games don"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "vienna": {
+    "aliases": [
+      "vienna 1480",
+      "vienna-renaissance"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "normal": {
+    "aliases": [
+      "2212.09692",
+      "normal map generation techniques",
+      "moreira"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "gag": {
+    "aliases": [
+      "gameaccessibilityguidelines"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "gaffer": {
+    "aliases": [
+      "fix your timestep",
+      "gafferongames"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "emily": {
+    "aliases": [
+      "emshort.blog",
+      "emily short",
+      "salience-based"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "akt": {
+    "aliases": [
+      "arab kids tutor",
+      "stroke errors detection"
+    ],
+    "matching_record_count": 0,
+    "records": []
+  },
+  "aseprite": {
+    "aliases": [
+      "aseprite",
+      "meta.slices",
+      "slice properties"
+    ],
+    "matching_record_count": 30,
+    "records": [
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/06-art-animation-and-atmosphere/ART-COMPATIBILITY-MATRIX.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/13-downloads/owner-assets-index/ASSET-FAMILIES.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/13-downloads/owner-assets-index/ASSET-FILES.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/SRC-003037.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/file-metadata-before.csv",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/art-audio-resources.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/art-audio-sources.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/ASTRA-MAX-MEGA-STILLS-PROMPT.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/JOURNAL.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/VISUAL-FIX-OPTIONS.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/asset-catalogue/layouts.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/asset-catalogue/out/catalogue.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/asset-catalogue/out/inventory-report.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/handoffs/2026-10-01-full-asset-catalogue-and-expansion.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/research/game-toolkit-assessment-2026-10-01.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/research/onboarding-repos.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/research/overall-visual-test-guide.html",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/stills-living-world/index.html",
+        "aliases": [
+          "aseprite"
+        ]
+      },
+      {
+        "record": "docs/stills-living-world/research.html",
+        "aliases": [
+          "aseprite"
+        ]
+      }
+    ],
+    "exact_capability_checks": {
+      "meta.slices": 0,
+      "aseprite within 120 characters of slice/pivot": 0,
+      "result": "No exact slice/pivot capability reference found; parent is known."
+    }
+  },
+  "tiled": {
+    "aliases": [
+      "using-templates",
+      "automapping",
+      "custom-properties"
+    ],
+    "matching_record_count": 22,
+    "records": [
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008029.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008031.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "docs/VISUAL-FIX-OPTIONS.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "docs/WORLD-DESIGN-BIBLE.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "docs/WORLD-REBUILD-PROMPT.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "docs/superpowers/plans/2026-06-30-oasis-village-tiled-rebuild.md",
+        "aliases": [
+          "automapping"
+        ]
+      },
+      {
+        "record": "docs/world-design-research/contract-and-pipeline.md",
+        "aliases": [
+          "automapping"
+        ]
+      }
+    ],
+    "exact_capability_checks": {
+      "using-templates URL": 0,
+      "typed class/object support pipeline": "No exact pipeline found. Earlier “Tiled template” references refer to layouts; automapping is known."
+    }
+  },
+  "saint11": {
+    "aliases": [
+      "saint11",
+      "pedro medeiros"
+    ],
+    "matching_record_count": 3,
+    "records": [
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "saint11"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "saint11"
+        ]
+      },
+      {
+        "record": "docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+        "aliases": [
+          "saint11",
+          "pedro medeiros"
+        ]
+      }
+    ]
+  },
+  "pixellab": {
+    "aliases": [
+      "animate-with-skeleton",
+      "skeleton animation",
+      "pixellab"
+    ],
+    "matching_record_count": 8,
+    "records": [
+      {
+        "record": "docs/JOURNAL.md",
+        "aliases": [
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/LIVING-WORLD-BUILD.md",
+        "aliases": [
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/VISUAL-FIX-OPTIONS.md",
+        "aliases": [
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/handoffs/2026-10-01-full-asset-catalogue-and-expansion.md",
+        "aliases": [
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/research/overall-visual-test-guide.html",
+        "aliases": [
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+        "aliases": [
+          "animate-with-skeleton",
+          "skeleton animation",
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/stills-living-world/index.html",
+        "aliases": [
+          "pixellab"
+        ]
+      },
+      {
+        "record": "docs/stills-living-world/research.html",
+        "aliases": [
+          "pixellab"
+        ]
+      }
+    ],
+    "exact_capability_checks": {
+      "animate-with-skeleton URL": "docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+      "result": "Exact capability was previously linked; classified known."
+    }
+  },
+  "retro": {
+    "aliases": [
+      "RetroDiffusion",
+      "Retro Diffusion",
+      "Retro-Diffusion",
+      "return_spritesheet",
+      "frames_duration",
+      "check_cost"
+    ],
+    "matching_record_count": 2,
+    "records": [
+      {
+        "record": "docs/VISUAL-FIX-OPTIONS.md",
+        "aliases": [
+          "RetroDiffusion",
+          "Retro Diffusion"
+        ]
+      },
+      {
+        "record": "docs/research/overall-visual-test-guide.html",
+        "aliases": [
+          "Retro Diffusion"
+        ]
+      }
+    ]
+  },
+  "fsrs": {
+    "aliases": [
+      "fsrs"
+    ],
+    "matching_record_count": 68,
+    "records": [
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-decisions.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-resources.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-v16-phase97-hire.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba-Documents-GitHub-gogo-arabic/memory/expansion-plan.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/CURRENT-STATE.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/PACKAGE-VERSIONS.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/REUSE-AND-GAPS.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/TECHNICAL-INVENTORY.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/01-learning-and-curriculum/CURRICULUM-AND-ASSESSMENT.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/AI-CAPABILITY-MAP.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/AI-CAPABILITY-MAP.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/AI-CHOICES-AND-DEPENDENCIES.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TYPESAFE-RESEARCH.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/FUTURE-BUILD-BACKLOG.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/FUTURE-BUILD-BACKLOG.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/REFERENCE-ONLY.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/SRC-001004.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/SRC-001010.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/file-metadata-before.csv",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002057.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002058.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/learning-speech/SRC-002065.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/baseline-sources.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-features.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-handoff.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-resources.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/learning-speech-sources.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/visual-guide/guide-template.html",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/ARCHITECTURE-V6-INTEGRATION.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/ARCHITECTURE.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/BACKEND-ARCHITECTURE-V2.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/BATTLE-SYSTEM-ARCHITECTURE.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-COMBAT-RPG.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-CURRICULUM-ARABIC.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-INFRASTRUCTURE.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-LEARNING-PROGRESSION.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-NARRATIVE-SOCIAL.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-PEDAGOGY-SLA.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-SUMMARY.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-WORLD-CONTENT.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/FEATURES.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/PITFALLS.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/STACK.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/SUMMARY.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/TECHNICAL-DEBT-AUDIT.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": ".planning/research/UI-UX-DESIGN-SYSTEM.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/OASIS-VISUAL-PROGRESS.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/VISUAL-FIX-OPTIONS.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/WORLD-REBUILD-INLINE-PROMPT.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/WORLD-REBUILD-PROMPT.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/research/gaps-research-2026-09-29.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/PRD/GOGO_ARABIC_PRD_FINAL.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/PRD/GOGO_ARABIC_PRD_FINAL1.md",
+        "aliases": [
+          "fsrs"
+        ]
+      },
+      {
+        "record": "docs/journal/build-log.md",
+        "aliases": [
+          "fsrs"
+        ]
+      }
+    ]
+  },
+  "ink": {
+    "aliases": [
+      "inkjs"
+    ],
+    "matching_record_count": 35,
+    "records": [
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/CURRENT-STATE.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/PACKAGE-VERSIONS.csv",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/05-characters-dialogue-and-quests/NARRATIVE-AND-QUESTS.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-LIBRARY.csv",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/SRC-001010.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006013.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006034.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/SRC-006035.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/worlds/access-windows.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/baseline-sources.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-checkpoint.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-handoff.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-sources.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/ORIGINAL-ASSIGNMENT.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": ".planning/research/FEATURES.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": ".planning/research/STACK.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": ".planning/research/SUMMARY.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/FEEL-GAPS.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/REBUILD-PLAN.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/research/game-toolkit-assessment-2026-10-01.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/research/onboarding-repos.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+        "aliases": [
+          "inkjs"
+        ]
+      },
+      {
+        "record": "docs/journal/build-log.md",
+        "aliases": [
+          "inkjs"
+        ]
+      }
+    ]
+  },
+  "phaser": {
+    "aliases": [
+      "phaser"
+    ],
+    "matching_record_count": 98,
+    "records": [
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-decisions.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-docx-resources.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-game-patterns.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-improvements.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-plugins-resources.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-v16-phase97-hire.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-loop.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-visual-overhaul.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba/memory/gogo-arabic-world-rebuild-progress.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba-Documents-GitHub-gogo-arabic/memory/MEMORY.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba-Documents-GitHub-gogo-arabic/memory/audit-findings.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba-Documents-GitHub-gogo-arabic/memory/expansion-plan.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/.claude/projects/-Users-theshumba-Documents-GitHub-gogo-arabic/memory/testing.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/CONTENT-INVENTORY.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/CURRENT-STATE.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/PACKAGE-VERSIONS.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/TECHNICAL-INVENTORY.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/05-characters-dialogue-and-quests/NARRATIVE-AND-QUESTS.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/AI-CHOICES-AND-DEPENDENCIES.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/10-production-costs-and-roadmap/FULL-VISION-BLUEPRINT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/INSPIRATION-TO-ORIGINAL-DESIGN.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-ANALYSIS.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/11-reference-games-and-inspiration/REFERENCE-LIBRARY.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/FUTURE-BUILD-BACKLOG.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/FUTURE-BUILD-BACKLOG.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/NONCOMMERCIAL-AND-PERMISSION-OPTIONS.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008001.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008002.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008003.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/SRC-001010.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/baseline/file-metadata-before.csv",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/baseline-sources.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-features.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-handoff.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-handoff.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/worlds-resources.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/ORIGINAL-ASSIGNMENT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/AAA-QUALITY-GAPS.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/ARCHITECTURE-V6-INTEGRATION.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/ARCHITECTURE.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/ASSET-PIPELINE.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/BATTLE-SYSTEM-ARCHITECTURE.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-COMBAT-RPG.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-INFRASTRUCTURE.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-PEDAGOGY-SLA.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/EXPANSION-WORLD-CONTENT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/STACK.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/SUMMARY.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/TECHNICAL-DEBT-AUDIT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": ".planning/research/UI-UX-DESIGN-SYSTEM.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/DEVIN-ASSET-HANDOFF.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/FEEL-GAPS.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/JOURNAL.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/LIVING-WORLD-BUILD.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/REBUILD-PLAN.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/VISUAL-CLOSEOUT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/VISUAL-FIX-OPTIONS.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/WORLD-DESIGN-BIBLE.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/WORLD-REBUILD-INLINE-PROMPT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/WORLD-REBUILD-PROMPT.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/handoffs/2026-10-01-full-asset-catalogue-and-expansion.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/Top Down RPG World Design.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/complete-world-building-research.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/deep-expansion-discovery-prompt-2026-10-02.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/game-toolkit-assessment-2026-10-01.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/gaps-research-2026-09-29.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/onboarding-repos.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/open-game-repositories-2026-10-01/evidence.json",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/open-game-repositories-2026-10-01/index.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/open-game-repositories-2026-10-01/review.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/open-game-repositories-2026-10-01/what-this-means-for-gogo.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/overall-visual-test-guide.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/romestead-and-pixel-worlds-2026-10-01/index.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/research/top-down-rpg-world-building.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/stills-living-world/index.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/stills-living-world/research.html",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/Gogo Arabic RPG Development Resources.docx",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/Open-Source Game Assets & Code.docx",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/PRD/GOGO_ARABIC_PRD_FINAL.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/PRD/GOGO_ARABIC_PRD_FINAL1.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/RPG Game Asset and Technique Search.docx",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/journal/build-log.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/stills-living-courtyard/README.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/superpowers/plans/2026-06-30-oasis-village-tiled-rebuild.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/world-design-research/contract-and-pipeline.md",
+        "aliases": [
+          "phaser"
+        ]
+      },
+      {
+        "record": "docs/world-designs/oasis_village.md",
+        "aliases": [
+          "phaser"
+        ]
+      }
+    ],
+    "exact_capability_checks": {
+      "texture lifecycle": "Explicitly present in the prior vault, including destroy-before-release; classified known."
+    }
+  },
+  "howler": {
+    "aliases": [
+      "howler"
+    ],
+    "matching_record_count": 34,
+    "records": [
+      {
+        "record": "~/.claude/projects/-Users-theshumba-Documents-GitHub-gogo-arabic/memory/testing.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/CURRENT-STATE.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/PACKAGE-VERSIONS.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/00-project-baseline/TECHNICAL-INVENTORY.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/COMMERCIAL-WITH-CONDITIONS.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/EXISTING-LOCAL-RESOURCES.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/FUTURE-BUILD-BACKLOG.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/FUTURE-BUILD-BACKLOG.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/MASTER-RESOURCES.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008001.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008004.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008005.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008027.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-features.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-handoff.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-resources.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": ".planning/research/ASSET-PIPELINE.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": ".planning/research/BATTLE-SYSTEM-ARCHITECTURE.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": ".planning/research/STACK.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/JOURNAL.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/REBUILD-PLAN.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/research/game-toolkit-assessment-2026-10-01.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/research/onboarding-repos.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/research/overall-visual-test-guide.html",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/PRD/GOGO_ARABIC_PRD_FINAL.md",
+        "aliases": [
+          "howler"
+        ]
+      },
+      {
+        "record": "~/Downloads/_Organized/Gogo-Arabic/PRD/GOGO_ARABIC_PRD_FINAL1.md",
+        "aliases": [
+          "howler"
+        ]
+      }
+    ]
+  },
+  "alreq": {
+    "aliases": [
+      "alreq"
+    ],
+    "matching_record_count": 10,
+    "records": [
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/lead/SRC-005045.md",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/lead-sources.json",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/search-log/lead-access-windows.json",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/visual-guide/browser-results.json",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "docs/research/known-repository-exclusions-2026-10-01.json",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "docs/research/perplexity-visual-resources-prompt-2026-10-01.md",
+        "aliases": [
+          "alreq"
+        ]
+      },
+      {
+        "record": "docs/stills-blender-test/index.html",
+        "aliases": [
+          "alreq"
+        ]
+      }
+    ]
+  },
+  "storage": {
+    "aliases": [
+      "storage_quotas_and_eviction",
+      "navigator.storage.persist",
+      "storage api"
+    ],
+    "matching_record_count": 6,
+    "records": [
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/08-ai-tools-and-technical-options/TECHNICAL-OPTIONS.md",
+        "aliases": [
+          "storage_quotas_and_eviction"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.csv",
+        "aliases": [
+          "storage_quotas_and_eviction"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/12-catalogues/SOURCES.json",
+        "aliases": [
+          "storage_quotas_and_eviction"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/14-source-evidence/art-audio/technical/SRC-008047.md",
+        "aliases": [
+          "storage_quotas_and_eviction"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/15-research-operations/agent-reports/technical-sources.json",
+        "aliases": [
+          "storage_quotas_and_eviction"
+        ]
+      },
+      {
+        "record": "~/Desktop/Go-Go-Arabic-Research-Vault/index.html",
+        "aliases": [
+          "storage_quotas_and_eviction"
+        ]
+      }
+    ]
+  }
+}

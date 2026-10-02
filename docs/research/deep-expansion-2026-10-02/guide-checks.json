@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "resources": 24,
+  "new_resources": 13,
+  "new_capabilities": 3,
+  "known": 8,
+  "moments": 6,
+  "worlds": 8,
+  "local_links": 14,
+  "images": 3,
+  "widths": [
+    1280,
+    390
+  ],
+  "page_errors": [],
+  "checks": [
+    "Combined need/novelty filters",
+    "Text search",
+    "No-result state",
+    "Reset",
+    "Resource evidence disclosure",
+    "Six moment controls",
+    "Eight world controls",
+    "Local links and images",
+    "No horizontal overflow",
+    "Disposable Chrome context"
+  ],
+  "not_tested": [
+    "Game build and game test suite",
+    "Physical phone performance",
+    "Proposed gameplay trials",
+    "External tool installation or generated output"
+  ],
+  "checked_on": "2026-10-02",
+  "initial_environment_failure": "Sandboxed Chrome launch aborted with SIGABRT and kill EPERM before page execution. Same disposable-profile checks passed with approved process permission.",
+  "visual_inspection": "Desktop screenshot and fresh 390px browser-context screenshot opened. Fresh mobile capture resolved a stale resize screenshot artefact; DOM contains one header and one h1."
+}
