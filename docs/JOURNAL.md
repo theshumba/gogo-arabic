@@ -358,4 +358,10 @@ The resulting document uses original DS Diamond as a working reference because t
 
 The main proposal connects world composition, collision, movement, menus, event completion and milestone rewards. It builds on the current GoGo systems, notes the separate bakery prototype, and carries forward the approved art direction and Arabic learning records. It includes a prioritized checklist, candidate places to study, browser data contracts and five implementation stages. No artwork or game behaviour changed.
 
-**Where the story stands.** The hypothetical adaptation plan is saved in `docs/POKEMON-TO-GOGO-IMPLEMENTATION-PLAN.md`. The earlier research and current game remain in place. No Pokémon production files were obtained, no import was performed and no gameplay tests, push or deployment were run.
+## 42 · Would a 3D world be easier to get right? (3 Oct)
+
+Melusi reconsidered whether 2D was helping him reach the world he wanted. Tile placement and getting exploration to feel right had taken substantial effort, while impressive AI-built 3D demonstrations made another route look possible. He asked whether 3D could make that particular work easier, despite adding technical complexity. This reopens the question after his earlier choice to keep the pixel look; it does not authorize a conversion.
+
+The distinction is between getting an attractive scene quickly and finishing a consistent, playable learning world. Three-dimensional objects can simplify changes to angle, scale and depth, but placement, movement and interaction still need design. Existing Arabic content and learning rules may carry forward, while world rendering and movement would need adaptation. No prototype or migration was undertaken.
+
+**Where the story stands.** Melusi is considering whether 3D would better serve GoGo's intended feel. No change of engine or art direction has been decided. The current game and earlier research remain in place.
