@@ -366,4 +366,14 @@ The distinction is between getting an attractive scene quickly and finishing a c
 
 Melusi then clarified that access to tools such as Higgsfield and Blender was a major reason for considering 3D. Higgsfield's current documentation describes editable scene generation, 3D models and rigged animation inside Blender, while Blender supports exporting game assets. These documented capabilities strengthen the case for testing the approach, but their output quality and suitability for GoGo have not been tested. The discussion remains open.
 
-**Where the story stands.** Melusi is considering whether 3D would better serve GoGo's intended feel. No change of engine or art direction has been decided. The current game and earlier research remain in place.
+## 43 · One outdoor place, three different 3D looks (3 Oct)
+
+Melusi asked for a maximalist outdoor still to judge the possibilities of 3D, with new ideas and abundant detail. When offered an animated-film look, a handcrafted miniature and a realistic cinematic treatment, he asked for all three. The experiment uses one richly layered oasis souk for a fair comparison. This authorizes isolated visual studies, not a conversion of the live game.
+
+Blender 5.2.2 is already installed, with an Apple M4 GPU available for rendering. The existing rule against unsupported props and aimless floor clutter carries into the new scene. The three studies will keep the project's faceless cast and make their variety come from clothing, posture and work.
+
+The scene became the Spring Souk: an octagonal fountain and canal bridges connect workshops, the bakery, dye yard, rooftop reading room, herb gardens and an observatory. An original Blender builder creates 6,657 objects. Three image-generation treatments then take those landmarks further: an animated-film city, a tactile miniature and a realistic cinematic view. The generated pictures contain additional detail that is not part of the Blender geometry. The comparison viewer states this directly and lets Melusi switch to the actual source renders.
+
+All three artistic studies and all three source views have been rendered. The Desktop delivery includes the editable Blender files, builder and exact prompts. Firefox displayed the comparison locally. The final source images were collected after a studio-backdrop correction. The six image files were opened and inspected, their Desktop copies match, and Firefox successfully switched between the artistic studies and the actual Blender renders. No Higgsfield generation was submitted, no game code or owner review records were changed, and nothing was purchased or published.
+
+**Where the story stands.** The three visual directions, direct renders and editable scene files are complete in the Desktop comparison folder. Melusi has not yet chosen a direction or authorized a game conversion.

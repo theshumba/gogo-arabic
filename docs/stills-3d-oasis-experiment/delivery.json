@@ -1,0 +1,74 @@
+{
+  "art_studies": [
+    {
+      "file": "png/animated-art.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "a4df32a07f1127a00f6d6ed444424292398f85d5a137cac4c4768b3947b5f3b2"
+    },
+    {
+      "file": "png/miniature-art.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "4fa64c77f77096738eeb4d43934b004d6b04a95d30b90635a34a07c468236654"
+    },
+    {
+      "file": "png/cinematic-art.png",
+      "size": [
+        1448,
+        1086
+      ],
+      "sha256": "499764e9920b3ac69f4000c7f05b80074a24cc774e61a7280a4f7b2c3b171570"
+    }
+  ],
+  "source_renders": [
+    {
+      "file": "png/animated.png",
+      "size": [
+        2800,
+        2100
+      ],
+      "sha256": "88ff7134ebed5b3b5e0590ffe05a6ca38899ac4b499be24d971587c42cb8a234"
+    },
+    {
+      "file": "png/miniature.png",
+      "size": [
+        2800,
+        2100
+      ],
+      "sha256": "c84b6ea64d9291427474e0aa890ae0f3d590665ca30db91e2671c1abc2c0ccb4"
+    },
+    {
+      "file": "png/cinematic.png",
+      "size": [
+        2800,
+        2100
+      ],
+      "sha256": "c46b2bece1f2bd43a970785f52548da40efa6e6b90a6bd911357cc75500322ae"
+    }
+  ],
+  "editable_scenes": [
+    {
+      "file": "oasis-animated.blend",
+      "bytes": 2016763,
+      "sha256": "51f5f2dda733d32e89f298468592c19a648b3ac8f475b414d133009fb1ed2bf9"
+    },
+    {
+      "file": "oasis-miniature.blend",
+      "bytes": 2014873,
+      "sha256": "2d458299257ae6ff089f7edde8aefdbf78d73ddb54bc6585c4b0c1fcdc63c755"
+    },
+    {
+      "file": "oasis-cinematic.blend",
+      "bytes": 2013222,
+      "sha256": "30672917e5beb56d1c4f5a748ebdd4b5a2971d3fb26fd0118a662e9bfc22f7b8"
+    }
+  ],
+  "browser": "Firefox",
+  "viewer_observed": "Three-way comparison rendered; actual Blender toggle changed image and download URLs; art toggle restored the comparison.",
+  "final_geometry": "Non-overlapping east bank; continuous studio backdrop. Final six pictures inspected."
+}
