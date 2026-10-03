@@ -364,4 +364,6 @@ Melusi reconsidered whether 2D was helping him reach the world he wanted. Tile p
 
 The distinction is between getting an attractive scene quickly and finishing a consistent, playable learning world. Three-dimensional objects can simplify changes to angle, scale and depth, but placement, movement and interaction still need design. Existing Arabic content and learning rules may carry forward, while world rendering and movement would need adaptation. No prototype or migration was undertaken.
 
+Melusi then clarified that access to tools such as Higgsfield and Blender was a major reason for considering 3D. Higgsfield's current documentation describes editable scene generation, 3D models and rigged animation inside Blender, while Blender supports exporting game assets. These documented capabilities strengthen the case for testing the approach, but their output quality and suitability for GoGo have not been tested. The discussion remains open.
+
 **Where the story stands.** Melusi is considering whether 3D would better serve GoGo's intended feel. No change of engine or art direction has been decided. The current game and earlier research remain in place.
