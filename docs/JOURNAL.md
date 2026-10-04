@@ -412,4 +412,8 @@ The street now runs locally in Firefox. The full bakery journey was played throu
 
 Six checks against the authored world cover the bakery approach, interior, fountain route, garden, solid boundaries, progression order and safe save restoration. The runtime files load and the observed game reports no errors, with approximately 120 frames per second on this Mac. Touch controls have not been tested on a phone. The existing Arabic voice is available in Firefox, and its playback control was invoked. Nothing was published.
 
-**Where the story stands.** Lantern Lane is ready for Melusi to judge by playing. It is a small independent study of his approved street picture. The earlier Astra souk remains rejected, and the separate five-variation discussion remains recorded above; the campaign has not been converted.
+## 48 · Lantern Lane is rejected and deleted (5 Oct)
+
+After playing Lantern Lane, Melusi rejected its appearance and instructed: "Completely delete all of this." The experiment, its launcher, screenshots and generated concept image were removed. The local server was stopped and its Firefox tab closed. This version must not be restored or proposed again unless he explicitly asks.
+
+**Where the story stands.** Lantern Lane is rejected and deleted. Its mechanical checks did not establish visual quality or owner approval. No replacement is authorized by this deletion request.
