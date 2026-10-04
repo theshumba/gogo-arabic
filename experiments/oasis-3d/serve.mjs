@@ -14,4 +14,4 @@ http.createServer(async(req,res)=>{try{
  if(!(await stat(path)).isFile()){res.writeHead(404).end();return;}
  res.writeHead(200,{'Content-Type':types[extname(path)]||'application/octet-stream','Cache-Control':'no-cache'});res.end(await readFile(path));
  }catch{res.writeHead(404).end('Not found');}
-}).listen(3156,'127.0.0.1',()=>console.log('Spring Souk playable: http://127.0.0.1:3156'));
+}).listen(Number(process.env.SOUK_PORT||3156),'127.0.0.1',()=>console.log('Spring Souk playable: http://127.0.0.1:'+(process.env.SOUK_PORT||3156)));

@@ -6,6 +6,17 @@ ROOT=Path(__file__).resolve().parent
 source=ROOT.parents[1]/'docs/stills-3d-oasis-experiment/build.py'
 code=source.read_text().split("print('Lighting and cameras',flush=True)")[0]
 code=code.replace("def person(x,y,z=0,key='teal',pose='walk',angle=0,scale=1):","def person(x,y,z=0,key='teal',pose='walk',angle=0,scale=1):\n    return # Characters are animated in the browser.")
+code=code.replace("print('Building market goods and working moments',flush=True)", """_ground_stall=stall
+def stall(x,y,*args):
+    before=set(bpy.data.objects)
+    _ground_stall(x,y,*args)
+    if y>5.7:
+        for ob in set(bpy.data.objects)-before:ob.location.z+=1.4
+print('Building market goods and working moments',flush=True)""")
+code=code.replace("(3,-5.8,'teal','fruit')","(3,-5.8,'teal','dates')")
+code=code.replace("        elif goods=='bread':", """        elif goods=='dates':
+            for j in range(18):uv('Harvested dates',(xx+random.uniform(-.16,.16),y-.4+random.uniform(-.16,.16),1.16+random.uniform(0,.08)),(.042,.065,.035),'wood')
+        elif goods=='bread':""")
 exec(compile(code,str(source),'exec'),globals())
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'assets';OUT.mkdir(exist_ok=True)
@@ -49,7 +60,6 @@ colliders.append({'type':'circle','id':'spring fountain','x':-2,'n':-.5,'r':2.55
 for ob in bpy.data.objects:
     if ob.name.startswith(('Market counter','Potters shelving','Dye vat','Bakery clay oven','Delivery handcart bed','Raised herb bed')):
         b=bounds(ob)
-        if b[4]>2:continue
         colliders.append({'type':'box','id':ob.name,'x':(b[0]+b[2])/2,'n':(b[1]+b[3])/2,'w':b[2]-b[0],'d':b[3]-b[1],'base':b[4],'top':b[5]})
 for x,n in [(-17.6,-7.7),(17,-13.5),(-17,-13.6),(6.1,7.5),(16,-1),(12,-.9),(-9,5.9)]:colliders.append({'type':'circle','id':'tree trunk','x':x,'n':n,'r':.23,'base':0,'top':7})
 for x,n in [(-7,-5),(-2.3,-6.3),(3,-5.8),(-6.5,3),(3.1,3.2),(14.3,-7.6),(-8,8.1),(-2,9.1)]:

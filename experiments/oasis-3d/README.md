@@ -13,7 +13,7 @@ The buildings, canals, bridges, fountain, market stalls, books, pottery, plants 
 - `game.js`: rendering setup, input, NPCs, conversations, errand and local save.
 - `movement.js`: physical surfaces, collision and pathfinding.
 - `world.js`: runtime geometry, animated characters and environmental motion.
-- `assets/world.glb`: 26 material batches, 523,141 source triangles, 17.9 MB.
+- `assets/world.glb`: 26 material batches, 528,517 source triangles, 18.0 MB.
 - `assets/playable-souk.blend`: editable authored geometry.
 - `export-world.py`: rebuilds the geometry from the earlier original Blender builder in `docs/stills-3d-oasis-experiment/build.py`.
 - `vendor/`: Three.js 0.186.1 and its GLTF loader, locally bundled under the included MIT licence.

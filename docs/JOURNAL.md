@@ -386,4 +386,6 @@ The authored world has been exported into 26 material batches, with more than ha
 
 Five traversal tests pass using the actual exported collision data. They cover the full delivery route, water boundaries, building walls, stairs, and garden access before and after the reward. Browser validation is still pending: the computer-control tool cannot find a Firefox window, and Firefox is not available through its browser connector. Melusi has been asked to open Firefox. No actual game screenshot has been claimed or supplied yet.
 
-**Where the story stands.** The 3D experiment is implemented locally, with movement checks passing. Its visual and interactive browser checks remain unfinished until Firefox is accessible. The main 2D campaign remains intact.
+Firefox became accessible after Melusi confirmed it was open. A missing loader dependency was corrected, and the actual souk appeared in the browser with animated water and characters. The first bridge crossing and word collection were observed. The close view revealed upper stalls sitting inside the terrace; their geometry and collision were raised, and the date seller's generic fruit display was replaced with dates. Guided walking now stops beside a neighbour. A separate browser origin keeps the remaining test run apart from Melusi's own progress.
+
+**Where the story stands.** The 3D souk now renders and can be explored in Firefox. The full delivery and reward playthrough is still being checked. The main 2D campaign remains intact.

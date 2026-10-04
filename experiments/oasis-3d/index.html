@@ -17,5 +17,5 @@
 <section id="journal" class="overlay" hidden><div class="panel"><span class="eyebrow">YOUR WORD JOURNAL</span><h2>Words met in the world</h2><div id="journal-entries"></div><button class="primary" id="journal-close">Back to the souk</button></div></section>
 <section id="pause" class="overlay" hidden><div class="panel"><span class="eyebrow">GOGO ARABIC</span><h2>A moment in the shade</h2><p>Your errand is saved on this browser.</p><button id="resume" class="primary">Keep exploring</button><button id="reset">Start the errand again</button><p class="small">WASD / arrows: walk · Shift: run<br>E / Space: talk · Q / R: turn view<br>V: overview · P: photograph · J: journal</p></div></section>
 <pre id="diagnostics" hidden></pre>
-<script type="module" src="game.js"></script>
+<script type="module">import('./game.js').catch(error=>{document.getElementById('loading').hidden=false;document.getElementById('loading-text').textContent='The souk could not start. Please reload this page.';fetch('/__event',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({error:String(error)})}).catch(()=>{});console.error(error);});</script>
 </body></html>
