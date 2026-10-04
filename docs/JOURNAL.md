@@ -388,4 +388,14 @@ Five traversal tests pass using the actual exported collision data. They cover t
 
 Firefox became accessible after Melusi confirmed it was open. A missing loader dependency was corrected, and the actual souk appeared in the browser with animated water and characters. The first bridge crossing and word collection were observed. The close view revealed upper stalls sitting inside the terrace; their geometry and collision were raised, and the date seller's generic fruit display was replaced with dates. Guided walking now stops beside a neighbour. A separate browser origin keeps the remaining test run apart from Melusi's own progress.
 
-**Where the story stands.** The 3D souk now renders and can be explored in Firefox. The full delivery and reward playthrough is still being checked. The main 2D campaign remains intact.
+## 45 · Start again, and this time in 3D? (4 Oct, night)
+
+Melusi said the 2D game "just never turns out good" and is never what he wants, even though the stills keep getting better. He asked for an honest view on three things: whether the research he gathered on 1 October would change the stills if they were rebuilt, whether Go-Go should be rebuilt from scratch, and whether it should become a 3D game in the spirit of the Pokémon 3DS games. He also asked what he was forgetting.
+
+The research was reread. All of it (the new character and carrying packs, the Aseprite connector, scene data for supports and collision, lighting, the level design method and the wider toolkit) is aimed at making pixel art more consistent and catching the same mistakes automatically. Its own authors say no tool was shown to draw a good working character action at Go-Go's size, and that AI judgement of where things sit is unreliable. The view given was that it would stop floating lanterns and walk-through furniture, but would not remove the real wall: every new action in 2D must be hand drawn in four directions at Kenmi quality, and nobody on the project can draw at that level on demand.
+
+On 3D, the view given was that it removes exactly the problems that kept failing: depth and drawing order, things sitting on tables, one scale for everything, light, moving water, and one character performing any action from any side. It adds new ones: keeping one art style, making faceless people charming (the current souk villagers read as toy pegs), and running well on children's devices. The Arabic learning code and content carry over; the 2D world code would be replaced. The Mint 3D connection, unavailable on 4 October, is now connected but untested and was not used.
+
+The recommendation was not a scratch rebuild, but a replacement of the world layer with the learning layer kept, decided by play rather than pictures: play the existing 3D souk first, then build the Platinum-style opening (bedroom, mum, a small village) in 3D as the deciding comparison. No decision was made and nothing was built.
+
+**Where the story stands.** The 3D souk renders and can be explored in Firefox. Melusi is weighing a move to 3D; his verdict on the playable souk has not yet been given. The main 2D campaign remains intact.
