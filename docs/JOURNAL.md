@@ -402,4 +402,14 @@ The recommendation was not a scratch rebuild, but a replacement of the world lay
 
 Melusi gave his verdict on the playable 3D souk built by Astra: "that 3d version made with astra is shit i dont like it at all". He then handed over complete control. He asked for about five different playable versions of Go-Go, some 2D and some 3D, some using the art he owns and some using art made from scratch, with every design choice left to the builder. He will say which ones he likes. Before anything is built, he asked for his request to be restated so both sides agree on what it means.
 
-**Where the story stands.** The Astra 3D souk is rejected. Five playable variations are proposed and waiting on Melusi's confirmation of scope. The main 2D campaign remains intact.
+## 47 · Walk inside the pixel-like picture (4 Oct)
+
+Melusi returned to the distinction between an art style and a camera. He liked a generated view from behind a character, looking into a warm oasis street with pixel-like textures, and asked: "make me a version of that that i can play and test". This explicitly authorizes a new playable 3D study of that picture. It does not settle a whole-game engine migration.
+
+The Lantern Lane experiment reuses the local Three.js foundation, with newly authored street geometry, a low following camera, solid buildings and a bakery interior. Its small journey teaches the existing bread vocabulary entry, then lets the player carry a loaf to a neighbour at the fountain. The picture remains an artistic target; the playable result must stand on its own.
+
+The street now runs locally in Firefox. The full bakery journey was played through using its visible controls: entering the room, seeing and requesting bread, trying the gentle correction, carrying the loaf outside and sharing it with Amina. Reloading retained completion. A fresh separate playthrough is open for Melusi, with a Desktop launcher. The original picture is not used as a backdrop; downloaded screenshots come from the actual running geometry.
+
+Six checks against the authored world cover the bakery approach, interior, fountain route, garden, solid boundaries, progression order and safe save restoration. The runtime files load and the observed game reports no errors, with approximately 120 frames per second on this Mac. Touch controls have not been tested on a phone. The existing Arabic voice is available in Firefox, and its playback control was invoked. Nothing was published.
+
+**Where the story stands.** Lantern Lane is ready for Melusi to judge by playing. It is a small independent study of his approved street picture. The earlier Astra souk remains rejected, and the separate five-variation discussion remains recorded above; the campaign has not been converted.

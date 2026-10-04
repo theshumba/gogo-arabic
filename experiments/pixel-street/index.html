@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>GoGo · Lantern Lane</title><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"/vendor/three.module.js","three/addons/":"/vendor/addons/"}}</script></head>
+<body>
+<canvas id="world" tabindex="0" aria-label="Lantern Lane. Use WASD or arrows to walk, drag to look around, E to interact."></canvas>
+<div id="loading" role="status"><span class="overline">GOGO ARABIC</span><h1>Lantern Lane</h1><p id="loading-copy">The village is waking up…</p></div>
+<section id="intro" hidden><span class="overline">A LITTLE MOMENT IN GOGO</span><h1>Lantern Lane</h1><p>A warm loaf. A new word.<br>A street waiting to be explored.</p><button id="start" class="primary">Step into the street <span>→</span></button><div class="intro-help">WASD to walk · Drag to look around</div></section>
+<div id="hud" hidden>
+ <section id="objective"><span class="overline" id="place">LANTERN LANE</span><h2 id="task">Follow the smell of bread</h2><button id="guide">Find the bakery <span>↗</span></button></section>
+ <nav id="tools" aria-label="Game controls"><button id="sound" aria-pressed="true">Sound on</button><button id="pause-button">Pause</button></nav>
+ <div id="notice" role="status"></div>
+ <button id="interact" hidden><kbd>E</kbd> <span></span></button>
+ <div id="controls"><span><kbd>WASD</kbd> Walk</span><span><kbd>Shift</kbd> Run</span><span>Drag to look</span><span><kbd>Q R</kbd> Turn</span><span><kbd>E</kbd> Interact</span></div>
+ <div id="touch"><div id="stick" aria-label="Move"><i></i></div><button id="touch-action">Interact</button></div>
+</div>
+<section id="dialog" role="dialog" aria-modal="true" aria-labelledby="dialog-title" hidden><button id="close-dialog" aria-label="Close conversation">×</button><span id="speaker" class="overline"></span><h2 id="dialog-title"></h2><p id="dialog-copy"></p><div id="word" hidden><strong lang="ar" dir="rtl">خُبْزٌ</strong><div><b>khubz</b><span>bread</span><button id="hear">Hear the word</button></div></div><div id="choices"></div></section>
+<section id="pause" role="dialog" aria-modal="true" aria-labelledby="pause-title" hidden><div class="pause-panel"><span class="overline">TAKE YOUR TIME</span><h2 id="pause-title">A moment in the shade</h2><p>Your bread errand is saved in this browser.</p><button class="primary" id="resume">Keep exploring</button><button id="restart">Start this little journey again</button><p class="small">WASD or arrows to walk. Shift to run.<br>Drag or Q / R to turn the camera. E to interact.<br>Click a clear path to walk there.</p></div></section>
+<div id="fade" aria-hidden="true"></div>
+<script type="module">import('./game.js').catch(e=>{document.getElementById('loading').hidden=false;document.getElementById('loading-copy').textContent='The street could not open. Reload to try again.';console.error(e);fetch('/__event',{method:'POST',body:JSON.stringify({error:String(e)})}).catch(()=>{});});</script>
+</body></html>
