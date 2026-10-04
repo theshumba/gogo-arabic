@@ -398,4 +398,8 @@ On 3D, the view given was that it removes exactly the problems that kept failing
 
 The recommendation was not a scratch rebuild, but a replacement of the world layer with the learning layer kept, decided by play rather than pictures: play the existing 3D souk first, then build the Platinum-style opening (bedroom, mum, a small village) in 3D as the deciding comparison. No decision was made and nothing was built.
 
-**Where the story stands.** The 3D souk renders and can be explored in Firefox. Melusi is weighing a move to 3D; his verdict on the playable souk has not yet been given. The main 2D campaign remains intact.
+## 46 · Five games, full control (4 Oct, night)
+
+Melusi gave his verdict on the playable 3D souk built by Astra: "that 3d version made with astra is shit i dont like it at all". He then handed over complete control. He asked for about five different playable versions of Go-Go, some 2D and some 3D, some using the art he owns and some using art made from scratch, with every design choice left to the builder. He will say which ones he likes. Before anything is built, he asked for his request to be restated so both sides agree on what it means.
+
+**Where the story stands.** The Astra 3D souk is rejected. Five playable variations are proposed and waiting on Melusi's confirmation of scope. The main 2D campaign remains intact.
