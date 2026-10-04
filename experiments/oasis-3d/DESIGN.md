@@ -1,0 +1,13 @@
+# The Spring Souk: playable experiment
+
+Walk into a living oasis, collect bread, dates and water for a shared table, then carry the delivery across the canal. The player chooses their route and learns each item's Arabic name from its seller. The final delivery asks them to recognise a word they have already met. A wrong choice offers another try without losing anything. Completing the errand lays the table and opens the garden gate. Optional conversations, the fountain and an observatory lookout give reasons to explore further.
+
+This is one real-time stylised 3D scene, not a promise to reproduce the earlier generated pictures. Start on the canal promenade, cross the bridge into the fountain square, find the vendors, then cross the second bridge to the teahouse. The opening camera shows the arrival route and first contact. The main square is open enough to orient yourself, while canopies, stairways, a working waterwheel and planted terraces make the route feel inhabited.
+
+Controls: WASD or arrows to walk, Shift to run, E or Space to interact, Q/R to turn the camera, wheel to zoom, Escape to pause. Click a clear piece of ground to walk there. Compact touch controls are also included, but the initial validation is desktop Firefox. The interface shows one current objective, nearby interaction and a small journal, leaving the world dominant.
+
+The source world uses Blender metre scale: X east, Y north, Z height. GLB converts this once to Three.js X east, Y height, Z south. Gameplay stores X and north coordinates and queries the same authored surface/collision data for movement, pathfinding, spawning and NPC routes. A fixed 60 Hz step resolves a player circle against building rectangles, trunks and furniture, rejects water and large height discontinuities, and samples ramps and bridges. NPCs do not push the player. The camera follows the committed player position, with an optional overview/photo view.
+
+The prototype uses a separate local save key. No main campaign save, review record or 2D game code is changed. There is no combat, purchase, online account, music or visible facial detail. Arabic words come from the existing project vocabulary. This is an exploration and learning experiment, not a complete campaign.
+
+Art is authored geometry and procedural material detail, with no generated-image backgrounds. The original Blender scene is converted into material batches, with collisions and landmarks exported separately. Runtime characters, foliage, moving water, birds and the waterwheel are real 3D objects. Existing local environmental audio is used without music. No Mint tools are exposed in this session.

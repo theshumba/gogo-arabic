@@ -376,4 +376,14 @@ The scene became the Spring Souk: an octagonal fountain and canal bridges connec
 
 All three artistic studies and all three source views have been rendered. The Desktop delivery includes the editable Blender files, builder and exact prompts. Firefox displayed the comparison locally. The final source images were collected after a studio-backdrop correction. The six image files were opened and inspected, their Desktop copies match, and Firefox successfully switched between the artistic studies and the actual Blender renders. No Higgsfield generation was submitted, no game code or owner review records were changed, and nothing was purchased or published.
 
-**Where the story stands.** The three visual directions, direct renders and editable scene files are complete in the Desktop comparison folder. Melusi has not yet chosen a direction or authorized a game conversion.
+## 44 · The picture must come from the playable world (4 Oct)
+
+Melusi rejected the image experiment: he meant a real game world shown in a still, not an image that could not be explored. He then explicitly asked for a playable version to see what could actually be built. The new work is one outdoor 3D souk with a controllable character, collisions, a following camera, active villagers and a small Arabic delivery task. Every screenshot must come directly from that running world. The earlier generated pictures are not its advertised result.
+
+The experiment is isolated under `experiments/oasis-3d/`. It uses authored Blender geometry and local Three.js rendering, retaining the project's faceless cast and no-music rule. Mint generation tools are unavailable in this session, so the existing editable scene is adapted as actual geometry. No new picture generation is involved.
+
+The authored world has been exported into 26 material batches, with more than half a million triangles of architecture and props. The browser implementation adds a moving character, villagers, a following camera, canal water, fountain streams, a turning waterwheel and an upper wooden bridge. A short errand takes the player to the baker, date seller, spring keeper and host. The three Arabic words enter a journal; a correct final answer lays the travellers' table and opens the garden gate. A separate save and Desktop launcher keep the experiment apart from the campaign.
+
+Five traversal tests pass using the actual exported collision data. They cover the full delivery route, water boundaries, building walls, stairs, and garden access before and after the reward. Browser validation is still pending: the computer-control tool cannot find a Firefox window, and Firefox is not available through its browser connector. Melusi has been asked to open Firefox. No actual game screenshot has been claimed or supplied yet.
+
+**Where the story stands.** The 3D experiment is implemented locally, with movement checks passing. Its visual and interactive browser checks remain unfinished until Firefox is accessible. The main 2D campaign remains intact.

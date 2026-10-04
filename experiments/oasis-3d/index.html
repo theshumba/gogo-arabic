@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>GoGo Arabic · The Spring Souk</title><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body>
+<canvas id="world" aria-label="Playable 3D oasis. Walk with WASD or arrow keys; E to interact." tabindex="0"></canvas>
+<div id="loading"><div class="eyebrow">GOGO ARABIC</div><h1>The Spring Souk</h1><p id="loading-text">Opening the gates…</p><div class="loading-track"><i id="loading-bar"></i></div></div>
+<section id="intro" class="overlay" hidden><div class="intro-copy"><span class="eyebrow">AN OASIS MORNING</span><h1>The Spring Souk</h1><p>Explore the lanes, meet the neighbours, and prepare a table for arriving travellers.</p><button id="start" class="primary">Enter the souk <span>↗</span></button><div class="intro-controls"><kbd>W A S D</kbd> walk · <kbd>E</kbd> talk<br>Or click a clear path to walk there.</div></div></section>
+<div id="hud" hidden>
+  <section id="objective"><span class="eyebrow" id="district">THE CANAL WALK</span><h2 id="objective-title">A table for the travellers</h2><p id="objective-copy">Find the baker across the bridge.</p><div id="bag"><span data-item="bread">Bread</span><span data-item="dates">Dates</span><span data-item="water">Water</span></div><button id="guide">Walk to Samir</button></section>
+  <nav id="tools" aria-label="World controls"><button id="journal-btn" title="Word journal (J)">Journal</button><button id="view-btn" title="Overview (V)">Overview</button><button id="photo-btn" title="Save an actual game screenshot (P)">Photo</button><button id="sound-btn" title="Toggle sound">Sound on</button><button id="pause-btn" title="Pause (Escape)">Ⅱ</button></nav>
+  <div id="destination" hidden></div><div id="near-name" hidden></div>
+  <button id="interact" hidden><kbd>E</kbd><span></span></button>
+  <div id="help"><kbd>WASD</kbd> Walk <span>·</span><kbd>Shift</kbd> Run <span>·</span><kbd>Q R</kbd> Turn view <span>·</span>Scroll to zoom</div>
+  <div id="toast" role="status"></div>
+  <div id="touch"><div id="stick"><i></i></div><button id="touch-e">Talk</button></div>
+</div>
+<section id="dialog" class="dialog" hidden aria-label="Conversation"><div><span class="eyebrow" id="speaker"></span><h2 id="dialog-title"></h2><p id="dialog-copy"></p><div id="word" hidden><strong id="arabic" lang="ar" dir="rtl"></strong><span id="transliteration"></span><span id="translation"></span><button id="hear">Hear the word</button></div><div id="choices"></div></div><button id="dialog-close" class="close" aria-label="Close conversation">×</button></section>
+<section id="journal" class="overlay" hidden><div class="panel"><span class="eyebrow">YOUR WORD JOURNAL</span><h2>Words met in the world</h2><div id="journal-entries"></div><button class="primary" id="journal-close">Back to the souk</button></div></section>
+<section id="pause" class="overlay" hidden><div class="panel"><span class="eyebrow">GOGO ARABIC</span><h2>A moment in the shade</h2><p>Your errand is saved on this browser.</p><button id="resume" class="primary">Keep exploring</button><button id="reset">Start the errand again</button><p class="small">WASD / arrows: walk · Shift: run<br>E / Space: talk · Q / R: turn view<br>V: overview · P: photograph · J: journal</p></div></section>
+<pre id="diagnostics" hidden></pre>
+<script type="module" src="game.js"></script>
+</body></html>
