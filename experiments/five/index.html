@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Go-Go Arabic · Five playable openings</title>
+<link rel="stylesheet" href="shared/ui.css">
+<style>
+  :root { --surface: #fff8ea; --ink: #2c1d18; --ink-soft: #7a6050; --edge: #2c1d18; --accent: #c4623a; --accent-ink: #fff8ea; }
+  html, body { overflow: auto; height: auto; min-height: 100%; background: #f3e4c8; }
+  body { font-family: 'Iowan Old Style', Palatino, Georgia, serif; user-select: text; }
+  main { max-width: 1180px; margin: 0 auto; padding: 40px 24px 60px; }
+  h1 { font-weight: normal; font-size: clamp(28px, 4vw, 44px); margin: 0 0 6px; }
+  .lede { color: var(--ink-soft); font-size: 18px; max-width: 760px; line-height: 1.5; margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 22px; }
+  .v { background: var(--surface); border: 2px solid var(--edge); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 4px 5px 0 rgba(44,29,24,.18); }
+  .v img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; border-bottom: 2px solid var(--edge); background: #d9b27a; }
+  .v .body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .v h2 { margin: 0; font-size: 22px; font-weight: normal; }
+  .v .tag { font-size: 13px; color: var(--ink-soft); letter-spacing: .02em; }
+  .v p { margin: 0; line-height: 1.45; font-size: 15.5px; flex: 1; }
+  .row { display: flex; gap: 10px; align-items: center; margin-top: 6px; }
+  .play-btn { background: var(--accent); color: var(--accent-ink); border: 2px solid var(--edge); border-radius: 10px; padding: 9px 20px; font-size: 16px; text-decoration: none; }
+  .fresh { background: none; border: none; color: var(--ink-soft); text-decoration: underline; font-size: 14px; cursor: pointer; }
+  .how { margin-top: 30px; color: var(--ink-soft); font-size: 15px; line-height: 1.6; }
+  kbd { background: #fff; border: 1px solid #c9b392; border-radius: 4px; padding: 0 6px; font-family: ui-monospace, monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Five ways Go-Go Arabic could look and feel</h1>
+  <p class="lede">The same ten-minute opening five times: wake up, greet Mum, cross the village, learn <span class="ar" lang="ar">خُبْزٌ</span> from Fatima, carry the bread home and earn the road to the Oasis. Same people, same words, same story. Only the look, the camera and the way you move change.</p>
+  <div class="grid" id="grid"></div>
+  <p class="how">Walk with the arrow keys or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (hold <kbd>Shift</kbd> to run), or click the ground to walk there. Face something and press <kbd>E</kbd> or <kbd>Space</kbd> to look or talk, or just click it. <kbd>Tab</kbd> opens the word book once you have heard a word. Each version keeps its own save; "Start fresh" wipes only that one. Arabic is spoken by the Mac's built-in Arabic voice for now, as a stand-in for real recordings.</p>
+</main>
+<script>
+  const V = [
+    ['v1-pixel', 'DS pixel', 'Owned art · square-by-square', 'The approved stills, made playable. Kenmi and VectoRaith art at its native 16 px, one pixel size for everything, a whole-number zoom and Platinum’s exact step timing.'],
+    ['v2-hd2d', 'Diorama', 'Owned art · pixels in a lit 3D world', 'The same pixel people and buildings stand as cut-outs in a real 3D space: sunlight and shadows, a blur at the top and bottom of the screen, warm lamp-lit rooms and moving water.'],
+    ['v3-toon', 'Toon 3D', 'Made from scratch · 3DS Pokémon feel', 'Rounded, faceless characters with ink outlines and cel shading, a fixed tilted camera and square-by-square movement. Every model is built in code.'],
+    ['v4-chunky', 'Chunky 3D', 'Made from scratch · free walking', 'The same village as faceted low-poly models, drawn small and enlarged with hard pixels in late golden light. You walk freely and the camera is turned so buildings show their sides.'],
+    ['v5-storybook', 'Storybook', 'Made from scratch · painted 2D', 'Not pixels at all: a soft picture-book village with wobbly ink lines, watercolour washes and paper grain. You walk freely; tap anywhere to go there.'],
+  ];
+  const grid = document.getElementById('grid');
+  V.forEach(([id, name, tag, text], i) => {
+    const el = document.createElement('div'); el.className = 'v';
+    el.innerHTML = `<img src="previews/${id}.png" alt=""><div class="body"><div class="tag">Variation ${i + 1} · ${tag}</div><h2>${name}</h2><p>${text}</p>
+      <div class="row"><a class="play-btn" href="${id}/index.html">Play</a><button class="fresh">Start fresh</button></div></div>`;
+    el.querySelector('.fresh').onclick = () => { localStorage.removeItem('gogo-five-' + id); location.href = id + '/index.html'; };
+    grid.appendChild(el);
+  });
+</script>
+</body>
+</html>

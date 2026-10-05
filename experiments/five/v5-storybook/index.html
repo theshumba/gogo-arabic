@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Go-Go Arabic · Variation 5 · Storybook</title>
+<link rel="stylesheet" href="../shared/ui.css">
+<style>
+  :root {
+    --surface: #fff8ea; --ink: #4a3428; --ink-soft: #8a6e58; --edge: #4a3428; --accent: #d4644f; --accent-ink: #fff8ea;
+    --heard: #b49a7c; --learned: #5fa278; --veil: rgba(74, 52, 40, .3); --world-bg: #d9b27a;
+    --font-ui: 'Iowan Old Style', 'Palatino', Georgia, serif; --radius: 14px; --edge-w: 2.5px;
+    --shadow: 3px 4px 0 rgba(74,52,40,.22); --text-size: clamp(16px, 2.2vw, 23px); --icon-render: auto;
+  }
+  .textbox, .card { background-image: radial-gradient(circle at 20% 10%, rgba(255,255,255,.7), transparent 60%); }
+  .textbox { border-radius: 18px 22px 16px 20px; }
+  .textbox .speaker { font-style: italic; }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<script type="module">
+  import { boot } from '../shared/boot.js';
+  import { StorybookRenderer } from './render.js';
+  boot({ Renderer: StorybookRenderer, variant: 'v5-storybook', movement: 'free' });
+</script>
+</body>
+</html>

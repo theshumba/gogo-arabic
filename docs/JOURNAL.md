@@ -417,3 +417,13 @@ Six checks against the authored world cover the bakery approach, interior, fount
 After playing Lantern Lane, Melusi rejected its appearance and instructed: "Completely delete all of this." The experiment, its launcher, screenshots and generated concept image were removed. The local server was stopped and its Firefox tab closed. This version must not be restored or proposed again unless he explicitly asks.
 
 **Where the story stands.** Lantern Lane is rejected and deleted. Its mechanical checks did not establish visual quality or owner approval. No replacement is authorized by this deletion request.
+
+## 49 · Five openings, one story (5 Oct)
+
+With full control handed over, the same ten-minute opening was built five times: wake in your room, greet Mum, cross Palm Village, learn خُبْزٌ from Fatima, carry the bread home, and earn the road to the Oasis from Shaykh Tariq. Same people, same words, same story, so the comparison is about look and feel alone. Two use the art Melusi owns: a DS pixel version that makes the approved stills playable, and a diorama where the same pixel people stand in a lit 3D space with shadows and depth blur. Three are made from scratch in code: a cel-shaded toon 3D in the spirit of the 3DS Pokémon games, a chunky low-poly 3D drawn small in golden light with free walking, and a painted picture-book version that is not pixel art at all.
+
+All five share one game underneath: square-by-square movement at Platinum's step timing (free walking in two of them), tap to walk, look at anything to hear its Arabic word, a word book that separates heard from learned, gentle second chances, and a listening check before the road opens. Arabic is voiced by the Mac's built-in Arabic voice as a stand-in for real recordings. While the checks ran, the test browser played sound out loud and Melusi asked for it to stop; every automated run is now silent.
+
+Each version was played start to finish in Firefox by an automated run that used the game's own controls, got every question wrong once to check the gentle retry, and saved screenshots of each moment. All five finished with no page errors, keyboard walking and wall bumps were checked, and the screens were looked at and corrected along the way. Phone touch controls have not been tried on a real phone. Nothing was pushed or published. The Desktop launcher is `GoGo - Five Variations.command`.
+
+**Where the story stands.** Five playable openings wait for Melusi's verdict. The main 2D campaign remains intact.

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Go-Go Arabic · Variation 4 · Chunky 3D</title>
+<script type="importmap">{ "imports": { "three": "../vendor/three.module.js" } }</script>
+<link rel="stylesheet" href="../shared/ui.css">
+<style>
+  :root {
+    --surface: #2a1d2e; --ink: #ffe9c4; --ink-soft: #d9b48a; --edge: #ffb26a; --accent: #ff8a4c; --accent-ink: #2a1d2e;
+    --heard: #8a6a7a; --learned: #6ab07a; --veil: rgba(20, 10, 20, .55); --world-bg: #140d14;
+    --font-ui: 'Pixeloid', ui-monospace, monospace; --radius: 0px; --edge-w: 3px;
+    --shadow: 6px 6px 0 rgba(0,0,0,.45); --text-size: clamp(14px, 2vw, 20px);
+  }
+  .textbox .speaker { color: var(--accent-ink); }
+  .option.sel, .pic.sel { background: rgba(255,138,76,.18); }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<script type="module">
+  import { boot } from '../shared/boot.js';
+  import { ChunkyRenderer } from './render.js';
+  boot({ Renderer: ChunkyRenderer, variant: 'v4-chunky', movement: 'free' });
+</script>
+</body>
+</html>
