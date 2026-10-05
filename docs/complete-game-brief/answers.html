@@ -74,25 +74,34 @@
       </div>
     </div>
 
-    <h3 style="margin-top: 36px; font-size: 22px;">What it costs</h3>
+    <h3 style="margin-top: 36px; font-size: 22px;">What it costs: one month at a time, not forever</h3>
+    <p>Anything made while you're on a paid plan can be used commercially forever, even after you cancel. So you don't keep paying: when a batch of lines is written and checked, take one month of a paid plan, make every line, download them all, and cancel before the renewal date.</p>
     <table class="map prices">
-      <thead><tr><th>Plan</th><th>Per month</th><th>Credits a month</th><th>Sell what it makes?</th></tr></thead>
+      <thead><tr><th>Plan for the month</th><th>Price</th><th>v4 characters (API)</th><th>Notes</th></tr></thead>
       <tbody>
-        <tr><td>Free</td><td>$0</td><td>10,000</td><td>No</td></tr>
-        <tr><td>Starter</td><td>$6</td><td>30,000</td><td>Yes</td></tr>
-        <tr><td>Creator</td><td>$22</td><td>121,000</td><td>Yes</td></tr>
-        <tr><td>Pro</td><td>$99</td><td>600,000</td><td>Yes</td></tr>
+        <tr><td>Free</td><td>$0</td><td>10,000</td><td>Can't be sold. Pay-as-you-go top-ups don't change the plan</td></tr>
+        <tr><td>Starter</td><td>$6</td><td>about 75,000</td><td>Can be sold</td></tr>
+        <tr><td>Creator</td><td>$22</td><td>about 275,000</td><td>Can be sold</td></tr>
+        <tr><td>Pro</td><td>$99</td><td>about 1.24 million</td><td>Can be sold, and the only one here with lossless WAV files</td></tr>
       </tbody>
     </table>
-    <p class="soft" style="margin-top: 14px;">Speech uses about 1 credit per character. A 40-character line is about 40 credits, so Creator covers roughly 3,000 lines a month before retakes. Prices from ElevenLabs' pricing page today.</p>
+    <p class="soft" style="margin-top: 14px;">Made through the API, which is how I'd do it, v4 costs $0.08 per 1,000 characters ($0.022 until 12 October). For example, if the finished game had 15,000 lines of about 40 characters, that's 600,000 characters, about $48, plus retakes. Any plan can top up with pay-as-you-go credits for more. Prices from ElevenLabs' API pricing page today.</p>
+    <div class="card" style="margin-top: 18px;">
+      <span class="tag todo">The catches</span>
+      <ul>
+        <li><strong>The lines have to exist first.</strong> The new script is only written for the opening, and the old campaign's dialogue needs rewriting first (some of it slips into dialect). The rest gets written world by world, so in practice it's one paid month per big batch, not one month ever.</li>
+        <li><strong>Every fix or new line needs another month.</strong> Corrections after the native speaker's check, and anything you add later, use the same voices, so you'd subscribe again for that month. The designed voices stay saved on your account in between.</li>
+        <li><strong>Cancel before the renewal date,</strong> or the next month is charged. Unused credits disappear when you cancel, and pay-as-you-go credits expire after 12 months.</li>
+      </ul>
+    </div>
     <div class="two" style="margin-top: 18px;">
       <div class="card soft-card">
         <h3>What it needs from you</h3>
-        <p>An ElevenLabs account on a paid plan, and its key saved on your Mac. Never paste the key into a chat.</p>
+        <p>An ElevenLabs account (free for the test, then one paid month whenever a batch is ready to ship) and its key saved on your Mac. Never paste the key into a chat.</p>
       </div>
       <div class="card soft-card">
         <h3>A sensible first test</h3>
-        <p>Four voices and 50 fully vowelled lines from the opening, checked by a native fusha speaker. It fits in the cheapest paid plan.</p>
+        <p>Four voices and 50 fully vowelled lines from the opening, checked by a native fusha speaker. It fits in the free plan, because a private test doesn't need to be sold.</p>
       </div>
     </div>
   </div>
@@ -226,7 +235,7 @@
     <p class="kicker">06 · Sources</p>
     <h2>Where these answers come from</h2>
     <ul class="plain">
-      <li>ElevenLabs: <a href="https://elevenlabs.io/docs/overview/models">its models and languages</a>, <a href="https://elevenlabs.io/pricing">pricing</a>, <a href="https://elevenlabs.io/text-to-speech/arabic">its Arabic page</a>, <a href="https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/pronunciation-dictionaries">pronunciation controls</a>.</li>
+      <li>ElevenLabs: <a href="https://elevenlabs.io/docs/overview/models">its models and languages</a>, <a href="https://elevenlabs.io/pricing">plan pricing</a>, <a href="https://elevenlabs.io/pricing/api">API pricing</a>, <a href="https://help.elevenlabs.io/hc/en-us/articles/15993008593297-What-happens-to-my-content-after-my-subscription-ends">what happens to your files after you cancel</a>, <a href="https://elevenlabs.io/docs/overview/administration/pay-as-you-go">pay-as-you-go</a>, <a href="https://elevenlabs.io/text-to-speech/arabic">its Arabic page</a>, <a href="https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/pronunciation-dictionaries">pronunciation controls</a>.</li>
       <li>Pokémon Uranium: <a href="https://www.wired.com/story/fan-made-pokemon-uranium-game/">WIRED on its release</a>, <a href="https://www.wired.com/story/nintendo-takedown-pokemon-uranium/">WIRED on the takedown</a>, <a href="https://www.eurogamer.net/fan-made-pokemon-uranium-pulled-after-1-5m-downloads">Eurogamer</a>, <a href="https://pokemon-uranium.tumblr.com/post/37516788421/what-generation-engine-is-uranium-running-is-it">its makers on how it was built</a>, <a href="https://en.wikipedia.org/wiki/Pokemon_uranium">Wikipedia</a>.</li>
       <li>The DS games' buildings as 3D models and the specialist ROM tools: <code>docs/POKEMON-TO-GOGO-IMPLEMENTATION-PLAN.md</code> and the 3 October notes on your Desktop.</li>
       <li>The history of the 3D attempts: <code>docs/JOURNAL.md</code>, chapters 42 to 49.</li>
