@@ -88,7 +88,12 @@ Full answers with sources: `docs/complete-game-brief/answers.html` (Desktop copy
 - **Re-skinning a DS Pokémon game with Arabic fixed:** it would not solve most of his problems. Of nine problems it solves two (movement feel, menus and pacing), partly solves one (layout, only with Pokémon's own maps), leaves three unsolved (art, content, phones), makes two worse (the learning systems, legible Arabic on a 256×192 screen) and makes selling impossible.
 - **An X and Y style 3D game:** everything except the art can be built to that standard. Every playable 3D attempt so far was built from code shapes with no real 3D art; Mint, now connected, has never been used. Whether it can look as good as X and Y is unproven, and one small opening built with real 3D art would settle it.
 - **Recommended order:** start the learning journey now (it does not depend on 2D or 3D), settle 2D or 3D with one fair test using Mint, voice that test with ElevenLabs, then the look study and stills, and the Tuxemon test only if 2D wins.
+- **pret/pokeplatinum or Tuxemon:** pokeplatinum is better for measuring Platinum and is already used for that; Tuxemon is better for taking a whole game apart and rebuilding it, because pokeplatinum is unfinished, rebuilds the retail game, needs Wine on a Mac and nothing in it can be reused.
+
+## The learning journey (started 5 Oct)
+
+First version: `docs/LEARNING-JOURNEY.md`, readable page `docs/complete-game-brief/learning-journey.html` (Desktop copy: `GoGo - The Learning Journey.html`).
 
 ## Waiting for
 
-His answer on that order, his yes for Mint credits if the 3D test goes ahead, and an ElevenLabs account when the voice test starts.
+His verdict on the learning journey's proposals, his yes for Mint credits if the 3D test goes ahead, and an ElevenLabs account when the voice test starts.

@@ -38,6 +38,7 @@
   --status-done: var(--palm-500);
   --status-todo: var(--sun-400);
   --status-stop: var(--terracotta-500);
+  --lit: var(--terracotta-500);
   --on-status: var(--sand-100);
   --on-accent: var(--brown-900);
 
@@ -161,4 +162,35 @@ table.map.prices td:first-child { width: 28%; color: var(--card-text); font-weig
   table.map.score tr:last-child { border-bottom: 0; }
   table.map.score td, table.map.score td:first-child, table.map.score td:last-child { display: block; width: auto; padding: 0; border: 0; }
   table.map.score td:nth-child(2) { grid-column: 1 / -1; grid-row: 2; color: var(--card-text-soft); }
+}
+
+/* Learning journey page */
+.map td .ar, .card li .ar, .card p .ar, .callout .ar, ul.plain .ar { font-size: 1.2em; }
+.map td .ar, .summary li .ar, .callout .ar, ul.plain .ar { white-space: nowrap; }
+.tracks { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .tracks { grid-template-columns: 1fr; } }
+.milestones { list-style: none; padding: 0; margin: 12px 0 0; }
+.card ul.milestones { padding-left: 0; }
+.milestones li { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--card-bg-deep); padding: 8px 0 0; margin: 8px 0 0; }
+.milestones li span:first-child { color: var(--card-text-soft); }
+.milestones li span:last-child { font-weight: 650; text-align: right; }
+.district-row { margin-top: 24px; }
+.district-row h3 { font-family: var(--font-pixel); font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+.tiles { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
+.tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; background: var(--card-bg); color: var(--card-text); border: var(--frame); border-radius: var(--radius); box-shadow: var(--lift); padding: 10px 8px 12px; text-align: center; }
+.tile-n { position: absolute; top: 6px; left: 8px; font-family: var(--font-pixel); font-size: 11px; color: var(--card-text-soft); }
+.tile-letter { font-size: 44px; line-height: 1.35; color: var(--lit); }
+.tile-word { font-size: 24px; line-height: 1.6; }
+.tile-en { font-size: 13px; color: var(--card-text-soft); }
+.tocheck { font-family: var(--font-pixel); font-size: 10px; background: var(--status-todo); color: var(--on-accent); padding: 1px 5px; border-radius: 3px; margin-left: 2px; }
+.minis { display: grid; gap: 18px; grid-template-columns: repeat(3, 1fr); margin-top: 18px; }
+@media (max-width: 760px) { .minis { grid-template-columns: 1fr; } }
+table.map.stack td:first-child { width: auto; color: var(--card-text); font-weight: 650; white-space: nowrap; }
+@media (max-width: 760px) {
+  table.map.stack, table.map.stack tbody { display: block; }
+  table.map.stack thead { display: none; }
+  table.map.stack tr { display: block; padding: 12px 14px; border-bottom: 1px solid var(--card-bg-deep); }
+  table.map.stack tr:last-child { border-bottom: 0; }
+  table.map.stack td, table.map.stack td:first-child { display: block; width: auto; padding: 3px 0; border: 0; white-space: normal; }
+  table.map.stack td::before { content: attr(data-label); display: block; font-family: var(--font-pixel); font-size: 11px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--card-text-soft); }
 }

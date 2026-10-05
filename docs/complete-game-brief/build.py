@@ -15,6 +15,7 @@ DESKTOP = pathlib.Path.home() / "Desktop"
 PAGES = {
     "index.html": "GoGo - Complete Game Brief.html",
     "answers.html": "GoGo - Your Questions Answered.html",
+    "learning-journey.html": "GoGo - The Learning Journey.html",
 }
 MIME = {".png": "image/png", ".ttf": "font/ttf"}
 STYLESHEET = '<link rel="stylesheet" href="style.css">'

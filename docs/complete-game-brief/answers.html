@@ -33,6 +33,7 @@
     <a href="#uranium">Uranium</a>
     <a href="#reskin">The re-skin</a>
     <a href="#three-d">X and Y in 3D</a>
+    <a href="#platinum">pokeplatinum or Tuxemon</a>
     <a href="#plan">What I'd do</a>
     <a href="#sources">Sources</a>
   </div>
@@ -216,12 +217,31 @@
   </div>
 </section>
 
+<section id="platinum">
+  <div class="wrap">
+    <p class="kicker">05 · pokeplatinum or Tuxemon</p>
+    <h2>Isn't pret/pokeplatinum better than Tuxemon?</h2>
+    <p class="answer">For measuring Platinum, yes, and we already use it. For taking a game apart and rebuilding it as Gogo, no.</p>
+    <table class="map">
+      <thead><tr><th>The job</th><th>pret/pokeplatinum</th><th>Tuxemon</th></tr></thead>
+      <tbody>
+        <tr><td>Showing exactly how Platinum's opening is built</td><td><strong>Better.</strong> Its scripts list every object, person, message and tool, in order. I read them today to shape the learning journey.</td><td>A different game with a different feel.</td></tr>
+        <tr><td>Timing, camera and text-box sizes</td><td><strong>Better.</strong> Already measured from it: 8 updates per step, a camera tilted about 59°, a text box 27 by 4 tiles.</td><td>Not Platinum's numbers.</td></tr>
+        <tr><td>Running it on your Mac</td><td>Building it makes a copy of Pokémon Platinum itself (it rebuilds the retail game, checked by checksum), and on a Mac it needs Wine to run the old DS compiler.</td><td><strong>Better.</strong> It runs with Python, which you already have.</td></tr>
+        <tr><td>Reusing anything in Gogo</td><td>Nothing can be reused: it's Nintendo's code, text and art with no licence, written in C for the DS.</td><td><strong>Better.</strong> Its maps are Tiled files that Gogo's engine can read, its data is JSON, and its code is openly licensed.</td></tr>
+        <tr><td>Finished?</td><td>"A WIP decompilation", in its own words.</td><td><strong>Better.</strong> A complete game you can play.</td></tr>
+      </tbody>
+    </table>
+    <p class="callout">So use both, for different jobs: pokeplatinum as the measuring stick (read it, never build or ship it), and Tuxemon only if the game stays 2D and we want a whole game to take apart.</p>
+  </div>
+</section>
+
 <section id="plan">
   <div class="wrap">
-    <p class="kicker">05 · What I'd do</p>
+    <p class="kicker">06 · What I'd do</p>
     <h2>My recommendation, in order</h2>
     <ol class="steps">
-      <li><span class="step-num">1</span><div><h3>Start the learning journey now</h3><p>It doesn't depend on 2D or 3D, so nothing is wasted whichever look wins.</p></div></li>
+      <li><span class="step-num">1</span><div><span class="tag done">Started 5 October</span><h3>The learning journey</h3><p>It doesn't depend on 2D or 3D, so nothing is wasted whichever look wins. The first version is on <a href="learning-journey.html">its own page</a>.</p></div></li>
       <li><span class="step-num">2</span><div><span class="tag todo">Needs your yes for Mint credits</span><h3>Settle 2D or 3D with one fair test</h3><p>The same small opening, in 3D with real 3D art from Mint, beside the DS pixel version you like. You play both.</p></div></li>
       <li><span class="step-num">3</span><div><span class="tag todo">Needs your ElevenLabs account</span><h3>Put real voices in that test</h3><p>Four ElevenLabs voices on the opening's lines, checked by a native fusha speaker.</p></div></li>
       <li><span class="step-num">4</span><div><h3>Then the look study and the stills</h3><p>For whichever look wins, as set out in the brief.</p></div></li>
@@ -232,7 +252,7 @@
 
 <section id="sources">
   <div class="wrap">
-    <p class="kicker">06 · Sources</p>
+    <p class="kicker">07 · Sources</p>
     <h2>Where these answers come from</h2>
     <ul class="plain">
       <li>ElevenLabs: <a href="https://elevenlabs.io/docs/overview/models">its models and languages</a>, <a href="https://elevenlabs.io/pricing">plan pricing</a>, <a href="https://elevenlabs.io/pricing/api">API pricing</a>, <a href="https://help.elevenlabs.io/hc/en-us/articles/15993008593297-What-happens-to-my-content-after-my-subscription-ends">what happens to your files after you cancel</a>, <a href="https://elevenlabs.io/docs/overview/administration/pay-as-you-go">pay-as-you-go</a>, <a href="https://elevenlabs.io/text-to-speech/arabic">its Arabic page</a>, <a href="https://elevenlabs.io/docs/eleven-api/guides/how-to/text-to-speech/pronunciation-dictionaries">pronunciation controls</a>.</li>
@@ -240,6 +260,7 @@
       <li>The DS games' buildings as 3D models and the specialist ROM tools: <code>docs/POKEMON-TO-GOGO-IMPLEMENTATION-PLAN.md</code> and the 3 October notes on your Desktop.</li>
       <li>The history of the 3D attempts: <code>docs/JOURNAL.md</code>, chapters 42 to 49.</li>
       <li>Mint's abilities: its own tool list, read in this session.</li>
+      <li>pret/pokeplatinum: <a href="https://github.com/pret/pokeplatinum">its README</a> ("a WIP decompilation", the retail game it rebuilds), <a href="https://github.com/pret/pokeplatinum/blob/main/INSTALL.md">its install guide</a> (Wine on macOS), and the earlier measurements in <code>docs/FEEL-GAPS.md</code>.</li>
     </ul>
   </div>
 </section>
