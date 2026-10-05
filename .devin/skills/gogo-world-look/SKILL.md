@@ -82,7 +82,7 @@ A bigger screen sees more world, not a bigger picture: pick a whole-number zoom 
 - No music, no faces, no deity characters, no romance. Recitation is never a reward jingle.
 - Arabic always with full harakat in learning moments; reveal Arabic word by word, never letter by letter. Check every Arabic line; never invent a Quran reference (check `asset-library/data/quran`).
 - Do not use Mana Seed / Seliel art at all (its licence bans any project with AI-assisted work). Check `scripts/asset-library/licences.json` before using any pack.
-- Children play this: online saving needs a parent step, analytics anonymised, no chat.
+- Who plays (Melusi, 5 Oct 2026): everyone 13 and over, built above all for late teens to early thirties. Pitch story, humour and pace at young adults, but never assume the player can read Arabic. Teenagers are minors: no open chat, analytics anonymised, and an age check before online saving with a parent step wherever the law requires one. The complete-game request and its defaults: `docs/COMPLETE-GAME-BRIEF.md`.
 - Jev (TypeSafe) only at build time to check our own content (line length for young readers, one new thing per step, word order). Never on players' data.
 - Keep work on the local branch; do not push or deploy without Melusi's approval.
 

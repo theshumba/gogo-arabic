@@ -1,17 +1,20 @@
 # The complete game: Melusi's request, played back (5 Oct 2026)
 
-Restated from his message of 5 October 2026 so he can confirm or correct it before the research starts. Nothing was built or changed.
+Restated from his messages of 5 October 2026 so he can confirm or correct it before the research starts. The readable version with pictures is `docs/complete-game-brief/index.html` (Desktop copy: `GoGo - Complete Game Brief.html`). Nothing in the game was built or changed.
 
 ## What he asked for
 
 1. **Verdict on the five openings.** The DS pixel version (variation 1) is the favourite, but "it's honestly just like all the other stills I have". It is not the step up in beauty he wants.
 2. **Research and planning at maximum depth,** ending in stills so beautiful they become the blueprint for the whole game: the look, front end and back end, UX, UI and the placement of everything.
-3. **Everything gathered so far, looked at again:** the asset library (19 GB: art packs, sounds, Quran and word audio, Arabic fonts, voice models), the 500-picture reference library, the research vault, the 331 GitHub projects on record (all the Pokémon reconstructions, Pokémon Essentials, Tuxemon, Monster Tamer, Grid Engine and the rest) and the 107 game-source entries reviewed on 1 Oct. Download more where there is a gap.
+3. **Everything gathered so far, looked at again:** the asset library (19 GB: art packs, sounds, Quran and word audio, Arabic fonts, voice models), the 500-picture reference library, the research vault, the 331 GitHub projects on record (the Pokémon reconstructions, Pokémon Essentials, Tuxemon, Monster Tamer, Grid Engine and the rest) and the 107 game-source entries reviewed on 1 Oct. Download more where there is a gap.
 4. **A complete game:** Gogo Arabic as a full 2D game in the style of the DS Pokémon games, as expansive and beautiful as Romestead and the seven others from the 1 Oct research: Eastward, Core Keeper, Necesse, Kynseed, Fields of Mistria, Stardew Valley and Sea of Stars.
 5. **The measure of success:** "when the person finishes the game, they should be able to speak a decent amount of Arabic".
 6. **No end to the world:** the story can finish, the game should not.
 7. **His question:** whether when and how letters, words and the rest are learned changes how the game is built, in UX and UI.
-8. **His fallback:** if this cannot be done, rebuild one of the DS or 3DS Pokémon games themselves into Gogo Arabic, with Gogo's learning systems inside it.
+8. **His first fallback:** rebuild one of the DS or 3DS Pokémon games themselves into Gogo Arabic, with Gogo's learning systems inside it.
+9. **Who it is for (decided 5 Oct):** everyone 13 and over, built above all for late teens to early thirties. He is 25.
+10. **An HTML page** explaining what this brief actually contains, because the written version was hard to follow.
+11. **A capability test:** see what could be built with a complete Pokémon-style game and all its source code, such as Pokémon Uranium. He asked whether copies of the official games from 2006 to 2017 (2D preferred) and of Uranium could be gathered for local experiments only, never published.
 
 ## The answer to his question: yes, for almost everything the player meets
 
@@ -19,45 +22,49 @@ The look does not depend on the teaching order. Art style, colour, light, people
 
 | Learning decision | What it decides in the game |
 |---|---|
-| Who the player is (age, whether they read English) | How much text, voiced instructions, tracing or typing, session length, size of touch targets |
+| Who the player is | How much text, the tone of the story, pace, how much is explained |
 | When letters start, and in what order | Which words each place teaches, so the order of places and what stands in them; whether signs, labels and notes can be read yet |
 | How a word is taught | The look-at moment: play button, word card, one letter lit up, how much English shows |
 | When the player can read alone | How the text box works and when the help fades |
 | How the level is found | The first five minutes: a menu of choices, or straight into the bedroom |
 | When each tool becomes useful | When the bag, word book, map and menu appear |
 | What each trial and scholar tests | Listening, reading, writing or speaking screens |
-| Whether speaking is in | A microphone moment, recording and replay, and a parent step for children |
+| Whether speaking is in | A microphone moment, recording and replay |
 
 ### Why it feels like "you just load in"
 
-Four different answers about letters are on file, and none follows a player through the whole game:
+Four different answers about letters are on file:
 
 - **The main campaign** (`src/data/mainQuestline.js`): the second main quest makes the player learn the first five letters and pass Scholar Yusuf's alphabet quiz.
-- **The approved 25 Sep screens** (`docs/mockups/`): the first question is start from zero, enter your level, or take a short test.
-- **The 29 Sep rules** (`gogo-world-look` skill): no test and no alphabet wall up front; sound first, one letter lit up at a time.
-- **The five openings** (5 Oct): about twenty object words heard, one word (خُبْزٌ) taught, one listening check, no letters at all.
+- **The approved 25 Sep screens** (`docs/mockups/`): before entering the world, choose start from zero, enter your level, or take a short test.
+- **The approved 29 Sep stills** (`docs/stills/png/02`, `10`, `11`, `12`) and the `gogo-world-look` rules: a sign Mum painted in your room quietly asks whether you can read it, and at the bakery the same moment changes with the player. Someone who has never seen the letters gets خ lit up in خُبْزٌ, someone who knows the letters picks the word, someone who reads well gets a full sentence.
+- **The five openings** (5 Oct): none of the 29 Sep learning moments were built in. About twenty object words are heard, one word (خُبْزٌ) is taught, one listening check, no letters at all.
 
-Each world has a theme (letters and greetings in the Oasis, reading in the Library, numbers in the Souk, and so on), but nothing says which letter, word, sentence and screen arrives when, from the first screen to the eighth scholar. That plan comes first, designed together with the stills.
+The 29 Sep stills are the newest approved answer, but they only cover the first minutes. Each world has a theme (letters and greetings in the Oasis, reading in the Library, numbers in the Souk, and so on), but nothing says which letter, word, sentence and screen arrives when, from the first screen to the eighth scholar. That plan comes first, designed together with the stills.
 
-## The Pokémon route
+## The Pokémon question
 
-- **It could never be sold or published.** However much is re-skinned, the code, maps and art remain Nintendo's, and Nintendo acts on it: Pokémon Uranium, nine years in the making, was pulled days after its 2016 release after takedown notices from lawyers for Nintendo of America ([WIRED](https://www.wired.com/story/nintendo-takedown-pokemon-uranium/)). A children's learning product built that way could not go in an app store or a school.
-- **It would be harder, not easier.** The DS games are C code for two 256×192 screens, and their text was never built for joined right-to-left Arabic with vowel marks. Spaced review, the word book, audio, saves and the trials would all be rewritten inside them. The 3DS games are 3D, not the 2D look he loves.
-- **What he wants from Pokémon can be taken another way:** its timings, sizes, structure and pacing, measured and rebuilt, as the step timing and town sizes in `docs/FEEL-GAPS.md` already were. Tuxemon is the closest open whole-game reference to study; its code and art licences must be checked before reusing anything.
+- **What Uranium is:** not a version of an official game. A fan-made PC game built in RPG Maker XP by two fans, JV and Involuntary Twitch, over nine years: its own region (Tandor), 8 gyms, 13 towns, over 150 new creatures and a new Nuclear type. Version 1.0 came out on 6 August 2016 ([official site](https://www.pokemonuranium.org/), [about page](https://pokemonuranium.co/about.html)) and was pulled days later after takedown notices from lawyers for Nintendo of America ([WIRED](https://www.wired.com/story/nintendo-takedown-pokemon-uranium/)).
+- **The official games in his range:** the ones that look 2D are the DS games: Diamond and Pearl (2006), Platinum (2008), HeartGold and SoulSilver (2009), Black and White (2010), Black 2 and White 2 (2012). From X and Y (2013) to Ultra Sun and Ultra Moon (2017), the 3DS games are 3D.
+- **Not being done:** gathering copies of the official games or of Uranium, even for local experiments.
+- **Why re-skinning one would not work anyway:** the code, maps and art remain Nintendo's however much is changed, so the result could never be sold or published. It is also harder, not easier: the DS games are C code for two 256×192 screens and their text was never built for joined right-to-left Arabic with vowel marks, so every learning system would be rewritten inside them.
+- **The same test, done another way: Tuxemon.** A complete, free and open Pokémon-style game whose code is public under the GPL v3 licence: JSON game data, maps made in the Tiled editor, story scripts, NPC scripting, a mod system, 393 monsters, 208 NPC sprites and 223 items ([repository](https://github.com/Tuxemon/Tuxemon)). Proposed test: download it, run it on this Mac, take it apart, then turn its first town into a Gogo version locally with our Palm Village, our people and Arabic words. That is the re-skin idea, done with a game whose insides we are allowed to open. Its art licences are listed separately in its `ATTRIBUTIONS.md` and must be checked before anything leaves the experiment. The Mac already has Python 3.11 and 3.12; it has only about 7 GB of disk free.
+- **Measuring Pokémon itself** continues from the public reconstructions, as the step timing and town sizes in `docs/FEEL-GAPS.md` already were.
 
 ## Defaults picked (veto any)
 
 - **Platform:** a 2D game for the browser and phones, with DS Pokémon's structure. It does not run on a Nintendo console.
+- **Player:** 13 and over, built around late teens to early thirties. The story, humour and stakes are pitched at young adults, the pace can be quicker and short explanations of how Arabic works are welcome, but nobody is assumed to read Arabic on day one. Teenagers are still minors: no open chat, anonymised analytics, and an age check before online saving (the age a teenager can sign up alone is 13 to 16 depending on the European country, 13 in the UK).
 - **Shape of the game:** the story ends after the eighth master scholar, like the eighth gym and the Elite Four. The world carries on: home, work, trades, new people and deeper Arabic through the focus paths (Quran, poetry, classical texts, news, everyday life), the way Stardew Valley and Romestead carry on.
-- **Letters:** from the first minutes, one at a time, inside words already heard (خ lights up in خُبْزٌ). The kuttab later completes the alphabet rather than starting it, and the old five-letter quiz gate goes.
-- **Level:** no test up front; the newer 29 Sep rule wins over the 25 Sep level screens. Players who already know Arabic are found out quietly in the first moments and move ahead. The certificate option can live in settings.
+- **Letters:** from the first minutes, one at a time, inside words already heard, as the 29 Sep stills show (خ lights up in خُبْزٌ). The kuttab later completes the alphabet rather than starting it, and the old five-letter quiz gate goes.
+- **Level:** no test up front; the 29 Sep approach (the sign in your room) wins over the 25 Sep level screens. The certificate option can live in settings.
 - **Speaking:** in. Lines are said aloud to people in the world, recorded and played back beside a native voice. No accent score the game cannot back up (the research vault found no service that grades Arabic learner pronunciation reliably yet), and speaking never blocks the story.
 - **"A decent amount of Arabic":** eight worlds at 100 to 150 words each (`docs/WORLD-STRUCTURE.md`) is about 800 to 1,200 words by the last scholar, with the sentences to use them. A teacher sets the real target; no CEFR claim without testing.
-- **Main player:** asked (below). If the answer is everyone: an 8-year-old who cannot read Arabic yet, which also works for adults, the way Pokémon does.
 - **Spending:** free downloads go ahead; anything paid waits for his yes.
 
-## What the research and planning will produce, in order
+## What happens next, in order
 
+0. **The Tuxemon test (proposed first).** Take a complete open game apart and rebuild its first town as Gogo, locally, to show what can be done with a whole game's insides.
 1. **The learning journey.** Minute by minute for the first hour, then world by world to the eighth scholar and beyond: sounds, letters, words, sentences and speaking; which place teaches what; which screen appears when; what each trial and scholar tests.
 2. **The whole-game plan.** Pokémon's structure mapped onto Gogo (home town, routes, towns, trials, scholars, the word book as the Pokédex, abilities that open new areas, the post-game), plus the life that carries on after the story.
 3. **The look study.** What exactly makes the eight reference games more beautiful than our stills, measured from their pictures and the developers' own accounts (light, ground, focal points, density, motion, colour), turned into rules and builder checks. A fresh pass through everything downloaded and on record, and new downloads where there is a gap.
@@ -70,7 +77,8 @@ Each world has a theme (letters and greetings in the Oasis, reading in the Libra
 - No process can guarantee perfect. The method guarantees every round is checked against his record and never repeats a mistake on it.
 - New character actions drawn in four directions at Kenmi quality remain the hardest art problem (4 Oct). The research must name a specific fix, a pack, an artist or a tool, rather than another bulk batch.
 - On 29 Sep he preferred Sonnet 5.5's districts and interiors to Opus's in both comparisons, which is worth weighing when choosing who draws the stills.
+- The Mac is 99% full (about 7 GB free), which limits large downloads.
 
-## The open question
+## Waiting for
 
-Who is the main player: a young child of about 6 to 9, an older child or teen, or an adult?
+His go-ahead on the Tuxemon test and on this order.
