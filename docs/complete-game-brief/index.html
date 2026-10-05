@@ -4,151 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gogo Arabic · The complete game brief</title>
-<style>
-@font-face { font-family: "Gogo Naskh"; src: url("../../experiments/five/shared/fonts/NotoNaskhArabic.ttf") format("truetype"); font-display: swap; }
-@font-face { font-family: "Gogo Pixel"; src: url("../../experiments/five/shared/fonts/PixeloidSans.ttf") format("truetype"); font-display: swap; }
-
-:root {
-  /* Primitive colours, taken from the approved stills: night backdrop, parchment text box, brown frame */
-  --night-900: #141118;
-  --night-800: #1c1822;
-  --night-700: #26202d;
-  --night-600: #3a3242;
-  --cream-100: #f1e6d2;
-  --cream-300: #bdb09c;
-  --sand-100: #fbf1dc;
-  --sand-200: #f3ddb0;
-  --sand-300: #ead0a0;
-  --brown-600: #6b5546;
-  --brown-800: #4a2f22;
-  --brown-900: #2b1d16;
-  --terracotta-500: #c8462c;
-  --turquoise-400: #36b8c8;
-  --palm-500: #5a9b45;
-  --sun-400: #eaa63c;
-
-  /* Semantic tokens: components only use these */
-  --page-bg: var(--night-900);
-  --page-bg-raised: var(--night-800);
-  --page-bg-hover: var(--night-700);
-  --page-line: var(--night-600);
-  --page-text: var(--cream-100);
-  --page-text-soft: var(--cream-300);
-  --card-bg: var(--sand-200);
-  --card-bg-soft: var(--sand-100);
-  --card-bg-deep: var(--sand-300);
-  --card-edge: var(--brown-800);
-  --card-text: var(--brown-900);
-  --card-text-soft: var(--brown-600);
-  --accent: var(--sun-400);
-  --water: var(--turquoise-400);
-  --status-done: var(--palm-500);
-  --status-todo: var(--sun-400);
-  --status-stop: var(--terracotta-500);
-  --on-status: var(--sand-100);
-  --on-accent: var(--brown-900);
-
-  --font-body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
-  --font-pixel: "Gogo Pixel", ui-monospace, monospace;
-  --font-arabic: "Gogo Naskh", "Geeza Pro", serif;
-  --radius: 6px;
-  --frame: 3px solid var(--card-edge);
-  --lift: 0 4px 0 var(--card-edge);
-}
-
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-body { margin: 0; background: var(--page-bg); color: var(--page-text); font: 17px/1.6 var(--font-body); -webkit-font-smoothing: antialiased; }
-.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-a { color: var(--water); }
-
-.kicker { font-family: var(--font-pixel); font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin: 0; }
-h1 { font-size: clamp(36px, 5.4vw, 58px); line-height: 1.08; margin: 14px 0 18px; letter-spacing: -0.01em; }
-h2 { font-size: clamp(26px, 3.4vw, 36px); line-height: 1.18; margin: 10px 0 14px; letter-spacing: -0.005em; }
-h3 { font-size: 19px; line-height: 1.3; margin: 0 0 8px; }
-p { margin: 0 0 14px; }
-.lead { font-size: 20px; color: var(--page-text-soft); max-width: 760px; }
-.answer { font-size: 22px; line-height: 1.45; max-width: 820px; }
-.soft { color: var(--page-text-soft); }
-
-.ar { font-family: var(--font-arabic); direction: rtl; unicode-bidi: isolate; font-weight: 400; }
-
-header.hero { padding: 72px 0 36px; }
-
-.summary { background: var(--card-bg); color: var(--card-text); border: var(--frame); border-radius: var(--radius); box-shadow: var(--lift); padding: 22px 26px; margin-top: 28px; }
-.summary h3 { font-family: var(--font-pixel); font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--card-text-soft); margin-bottom: 12px; }
-.summary ul { margin: 0; padding-left: 20px; }
-.summary li { margin: 0 0 8px; }
-.summary li:last-child { margin-bottom: 0; }
-
-nav.toc { position: sticky; top: 0; z-index: 5; background: var(--page-bg); border-bottom: 1px solid var(--page-line); }
-nav.toc .wrap { display: flex; flex-wrap: wrap; gap: 4px 6px; padding-top: 10px; padding-bottom: 10px; }
-@media (max-width: 760px) { nav.toc .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } }
-nav.toc a { flex: none; font-family: var(--font-pixel); font-size: 12px; color: var(--page-text-soft); text-decoration: none; padding: 6px 10px; border-radius: 4px; white-space: nowrap; }
-nav.toc a:hover, nav.toc a:focus-visible { background: var(--page-bg-hover); color: var(--page-text); outline: none; }
-
-section { padding: 56px 0 48px; border-top: 1px solid var(--page-line); scroll-margin-top: 52px; }
-section:first-of-type { border-top: 0; }
-
-.card { background: var(--card-bg); color: var(--card-text); border: var(--frame); border-radius: var(--radius); box-shadow: var(--lift); padding: 18px 20px; }
-.card p:last-child, .card ul:last-child { margin-bottom: 0; }
-.card .quote { font-style: italic; color: var(--card-text-soft); margin-bottom: 8px; }
-.card ul { margin: 0 0 12px; padding-left: 20px; }
-.card li { margin-bottom: 6px; }
-.card.soft-card { background: var(--card-bg-soft); }
-
-.grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
-.two { display: grid; gap: 18px; grid-template-columns: 1fr 1fr; }
-@media (max-width: 760px) { .two { grid-template-columns: 1fr; } }
-
-.tag { display: inline-block; font-family: var(--font-pixel); font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; margin-bottom: 10px; color: var(--on-status); }
-.tag.done { background: var(--status-done); }
-.tag.todo { background: var(--status-todo); color: var(--on-accent); }
-.tag.stop { background: var(--status-stop); }
-.tag.info { background: var(--card-edge); }
-
-.num { font-family: var(--font-pixel); font-size: 13px; color: var(--card-text-soft); }
-
-.stills { display: grid; gap: 22px; grid-template-columns: 1fr 1fr; margin-top: 18px; }
-@media (max-width: 760px) { .stills { grid-template-columns: 1fr; } }
-figure { margin: 0; }
-figure img { display: block; width: 100%; height: auto; border: var(--frame); border-radius: var(--radius); background: var(--page-bg-raised); }
-figcaption { font-size: 15px; line-height: 1.5; color: var(--page-text-soft); margin-top: 10px; }
-figcaption strong { color: var(--page-text); }
-figcaption .ar { font-size: 1.3em; line-height: 1; color: var(--page-text); }
-
-.callout { border-left: 4px solid var(--accent); background: var(--page-bg-raised); padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0; margin-top: 26px; font-size: 18px; }
-
-.wide-figure { margin-top: 22px; max-width: 760px; }
-
-.worlds { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin-top: 18px; }
-.world { background: var(--card-bg); color: var(--card-text); border: var(--frame); border-radius: var(--radius); box-shadow: var(--lift); padding: 14px 16px 16px; }
-.world .ar { display: block; font-size: 26px; line-height: 1.7; text-align: right; margin: 2px 0 2px; }
-.world .name { font-weight: 650; }
-.world .theme { color: var(--card-text-soft); font-size: 15px; }
-
-table.map { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--card-bg); color: var(--card-text); border: var(--frame); border-radius: var(--radius); box-shadow: var(--lift); overflow: hidden; margin-top: 18px; }
-table.map th, table.map td { text-align: left; padding: 11px 16px; vertical-align: top; border-bottom: 1px solid var(--card-bg-deep); }
-table.map th { background: var(--card-bg-deep); font-family: var(--font-pixel); font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; }
-table.map tr:last-child td { border-bottom: 0; }
-table.map td:first-child { width: 42%; color: var(--card-text-soft); }
-.proposal { font-family: var(--font-pixel); font-size: 11px; color: var(--card-text-soft); white-space: nowrap; }
-
-.card.feature { border-color: var(--card-edge); background: var(--card-bg-soft); box-shadow: 0 4px 0 var(--card-edge), inset 0 0 0 3px var(--water); }
-
-ol.steps { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 14px; }
-ol.steps li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; align-items: start; background: var(--page-bg-raised); border: 1px solid var(--page-line); border-radius: var(--radius); padding: 16px 18px; }
-ol.steps .step-num { font-family: var(--font-pixel); font-size: 24px; color: var(--accent); text-align: center; line-height: 1.2; }
-ol.steps h3 { margin-bottom: 4px; }
-ol.steps p { margin: 0; color: var(--page-text-soft); }
-
-ul.plain { padding-left: 20px; margin: 0; }
-ul.plain li { margin-bottom: 10px; }
-
-footer { border-top: 1px solid var(--page-line); padding: 32px 0 64px; color: var(--page-text-soft); font-size: 15px; }
-footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 14px; color: var(--page-text); }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -163,10 +19,11 @@ footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
         <li>Yes: when and how we teach Arabic shapes most of what you see on screen. It does not change the look itself.</li>
         <li>You already approved the answer for the first minutes, in the 29 Sep stills. The five openings didn't use it, and the rest of the game has no plan yet. That is why it feels like you "just load in".</li>
         <li>The game is for everyone 13 and over, built above all for late teens to early thirties.</li>
-        <li>For your Pokémon test, I won't gather copies of the Pokémon games. A complete open game called Tuxemon gives you the same answer instead.</li>
-        <li>Next: say go, and I start with the Tuxemon test, then the learning journey.</li>
+        <li>Your Pokémon test can be run with Tuxemon, a complete open Pokémon-style game we can take apart on your Mac.</li>
+        <li>Your later questions (ElevenLabs, Uranium, the re-skin idea, an X and Y style 3D game) are answered on their own page.</li>
       </ul>
     </div>
+    <a class="pagelink" href="answers.html">Your questions, answered</a>
   </div>
 </header>
 
@@ -374,7 +231,7 @@ footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
       <div class="card">
         <h3>What Pokémon Uranium is</h3>
         <p>Not a version of an official game. It is a fan-made PC game, built in RPG Maker XP by two fans, JV and Involuntary Twitch, over nine years. It has its own region (Tandor), 8 gyms, 13 towns, over 150 new creatures and a new Nuclear type.</p>
-        <p>It came out on 6 August 2016 and was pulled days later, after Nintendo's lawyers sent takedown notices. Sources: <a href="https://www.pokemonuranium.org/">its site</a>, <a href="https://www.wired.com/story/nintendo-takedown-pokemon-uranium/">WIRED</a>.</p>
+        <p>It came out on 6 August 2016 and was pulled days later, after Nintendo's lawyers sent takedown notices. Sources: <a href="https://en.wikipedia.org/wiki/Pokemon_uranium">Wikipedia</a>, <a href="https://www.wired.com/story/nintendo-takedown-pokemon-uranium/">WIRED</a>, and the fan-run <a href="https://www.pokemonuranium.org/">pokemonuranium.org</a> and <a href="https://pokemonuranium.co/about.html">pokemonuranium.co</a> for the region and creature counts.</p>
       </div>
       <div class="card">
         <h3>The Pokémon games from 2006 to 2017</h3>
@@ -389,15 +246,9 @@ footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
         <p>From X and Y (2013) to Ultra Sun and Ultra Moon (2017), on the 3DS, the games are 3D.</p>
       </div>
     </div>
-    <div class="two" style="margin-top: 18px;">
-      <div class="card">
-        <span class="tag stop">What I won't do</span>
-        <p>Gather copies of the official games or of Uranium, even just to test on this Mac.</p>
-      </div>
-      <div class="card">
-        <span class="tag info">Why re-skinning one wouldn't work anyway</span>
-        <p>However much you change it, the code, maps and art stay Nintendo's, so it could never be sold or published. It's also harder, not easier: the DS games are old C code for two small screens (256 by 192), their text can't show joined right-to-left Arabic, and every learning system would have to be rewritten inside them.</p>
-      </div>
+    <div class="card" style="margin-top: 18px;">
+      <span class="tag info">Would re-skinning a DS Pokémon game work?</span>
+      <p>However much you change it, the code, maps and art stay Nintendo's, so it could never be sold or published. It's also harder, not easier: the DS games are old C code for two small screens (256 by 192), their text can't show joined right-to-left Arabic, and every learning system would have to be rewritten inside them. The full, problem-by-problem answer is on <a href="answers.html#reskin">the answers page</a>.</p>
     </div>
     <div class="card feature" style="margin-top: 18px;">
       <span class="tag done">What gets you the same answer</span>
@@ -432,6 +283,7 @@ footer code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-
   <div class="wrap">
     <p class="kicker">09 · What happens next</p>
     <h2>In this order, once you say go</h2>
+    <p class="soft">If you are leaning towards an X and Y style 3D game, the order changes: see "What I'd do" on <a href="answers.html#plan">the answers page</a>.</p>
     <ol class="steps">
       <li><span class="step-num">0</span><div><span class="tag todo">Proposed first</span><h3>The Tuxemon test</h3><p>Take a complete open game apart and rebuild its first town as Gogo, on your Mac.</p></div></li>
       <li><span class="step-num">1</span><div><h3>The learning journey</h3><p>Minute by minute for the first hour, then world by world: sounds, letters, words, sentences and speaking; which place teaches what; which screen appears when.</p></div></li>

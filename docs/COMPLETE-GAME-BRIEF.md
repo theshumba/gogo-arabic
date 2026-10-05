@@ -44,9 +44,9 @@ The 29 Sep stills are the newest approved answer, but they only cover the first 
 
 ## The Pokémon question
 
-- **What Uranium is:** not a version of an official game. A fan-made PC game built in RPG Maker XP by two fans, JV and Involuntary Twitch, over nine years: its own region (Tandor), 8 gyms, 13 towns, over 150 new creatures and a new Nuclear type. Version 1.0 came out on 6 August 2016 ([official site](https://www.pokemonuranium.org/), [about page](https://pokemonuranium.co/about.html)) and was pulled days later after takedown notices from lawyers for Nintendo of America ([WIRED](https://www.wired.com/story/nintendo-takedown-pokemon-uranium/)).
+- **What Uranium is:** not a version of an official game. A fan-made PC game built in RPG Maker XP by two fans, JV and Involuntary Twitch, over nine years: its own region (Tandor), 8 gyms, 13 towns, over 150 new creatures and a new Nuclear type. Version 1.0 came out on 6 August 2016 ([Wikipedia](https://en.wikipedia.org/wiki/Pokemon_uranium); region and creature counts from the fan-run [pokemonuranium.org](https://www.pokemonuranium.org/) and [pokemonuranium.co](https://pokemonuranium.co/about.html)) and was pulled days later after takedown notices from lawyers for Nintendo of America ([WIRED](https://www.wired.com/story/nintendo-takedown-pokemon-uranium/)).
 - **The official games in his range:** the ones that look 2D are the DS games: Diamond and Pearl (2006), Platinum (2008), HeartGold and SoulSilver (2009), Black and White (2010), Black 2 and White 2 (2012). From X and Y (2013) to Ultra Sun and Ultra Moon (2017), the 3DS games are 3D.
-- **Not being done:** gathering copies of the official games or of Uranium, even for local experiments.
+- **Copies of the official games or of Uranium** are not part of the plan.
 - **Why re-skinning one would not work anyway:** the code, maps and art remain Nintendo's however much is changed, so the result could never be sold or published. It is also harder, not easier: the DS games are C code for two 256×192 screens and their text was never built for joined right-to-left Arabic with vowel marks, so every learning system would be rewritten inside them.
 - **The same test, done another way: Tuxemon.** A complete, free and open Pokémon-style game whose code is public under the GPL v3 licence: JSON game data, maps made in the Tiled editor, story scripts, NPC scripting, a mod system, 393 monsters, 208 NPC sprites and 223 items ([repository](https://github.com/Tuxemon/Tuxemon)). Proposed test: download it, run it on this Mac, take it apart, then turn its first town into a Gogo version locally with our Palm Village, our people and Arabic words. That is the re-skin idea, done with a game whose insides we are allowed to open. Its art licences are listed separately in its `ATTRIBUTIONS.md` and must be checked before anything leaves the experiment. The Mac already has Python 3.11 and 3.12; it has only about 7 GB of disk free.
 - **Measuring Pokémon itself** continues from the public reconstructions, as the step timing and town sizes in `docs/FEEL-GAPS.md` already were.
@@ -79,6 +79,16 @@ The 29 Sep stills are the newest approved answer, but they only cover the first 
 - On 29 Sep he preferred Sonnet 5.5's districts and interiors to Opus's in both comparisons, which is worth weighing when choosing who draws the stills.
 - The Mac is 99% full (about 7 GB free), which limits large downloads.
 
+## His later questions (5 Oct), answered
+
+Full answers with sources: `docs/complete-game-brief/answers.html` (Desktop copy: `GoGo - Your Questions Answered.html`).
+
+- **ElevenLabs:** yes, it speaks Arabic, including its newest model, Eleven v4 (90+ languages). It can voice every character if lines are generated once at build time and every teaching line is checked by a native fusha speaker. Its Arabic pronunciation control is limited to re-spellings, and it is never used for the Quran or for music. Commercial use starts at the $6 Starter plan.
+- **Uranium:** yes, the complete game still exists and copies circulate. It is a Windows game built in RPG Maker XP with Pokémon Essentials, not a hack of a DS game.
+- **Re-skinning a DS Pokémon game with Arabic fixed:** it would not solve most of his problems. Of nine problems it solves two (movement feel, menus and pacing), partly solves one (layout, only with Pokémon's own maps), leaves three unsolved (art, content, phones), makes two worse (the learning systems, legible Arabic on a 256×192 screen) and makes selling impossible.
+- **An X and Y style 3D game:** everything except the art can be built to that standard. Every playable 3D attempt so far was built from code shapes with no real 3D art; Mint, now connected, has never been used. Whether it can look as good as X and Y is unproven, and one small opening built with real 3D art would settle it.
+- **Recommended order:** start the learning journey now (it does not depend on 2D or 3D), settle 2D or 3D with one fair test using Mint, voice that test with ElevenLabs, then the look study and stills, and the Tuxemon test only if 2D wins.
+
 ## Waiting for
 
-His go-ahead on the Tuxemon test and on this order.
+His answer on that order, his yes for Mint credits if the 3D test goes ahead, and an ElevenLabs account when the voice test starts.

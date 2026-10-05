@@ -1,28 +1,43 @@
 #!/usr/bin/env python3
-"""Writes a self-contained copy of the complete game brief page to the Desktop.
+"""Writes self-contained copies of the complete game brief pages to the Desktop.
 
-The page in this folder loads its stills and fonts from the repo. The Desktop copy
-inlines them, so it opens anywhere: python3 docs/complete-game-brief/build.py
+The pages in this folder load their stylesheet, stills and fonts from the repo. The
+Desktop copies inline all of it, so they open anywhere:
+python3 docs/complete-game-brief/build.py
 """
 import base64
 import pathlib
 import re
+from urllib.parse import quote
 
 HERE = pathlib.Path(__file__).resolve().parent
-DESKTOP_COPY = pathlib.Path.home() / "Desktop" / "GoGo - Complete Game Brief.html"
+DESKTOP = pathlib.Path.home() / "Desktop"
+PAGES = {
+    "index.html": "GoGo - Complete Game Brief.html",
+    "answers.html": "GoGo - Your Questions Answered.html",
+}
 MIME = {".png": "image/png", ".ttf": "font/ttf"}
+STYLESHEET = '<link rel="stylesheet" href="style.css">'
 
 
 def inline(match):
-    prefix, quote, relative = match.groups()
+    prefix, mark, relative = match.groups()
     path = (HERE / relative).resolve()
     data = base64.b64encode(path.read_bytes()).decode("ascii")
-    return f"{prefix}{quote}data:{MIME[path.suffix]};base64,{data}{quote}"
+    return f"{prefix}{mark}data:{MIME[path.suffix]};base64,{data}{mark}"
 
 
-html = (HERE / "index.html").read_text(encoding="utf-8")
-html, count = re.subn(r"""(src=|url\()(["'])(\.\./[^"']+)\2""", inline, html)
-if re.search(r"""(src=|url\()["']\.\./""", html):
-    raise SystemExit("A local file reference was left un-inlined.")
-DESKTOP_COPY.write_text(html, encoding="utf-8")
-print(f"Inlined {count} files into {DESKTOP_COPY} ({DESKTOP_COPY.stat().st_size // 1024} KB)")
+css = (HERE / "style.css").read_text(encoding="utf-8")
+for source, desktop_name in PAGES.items():
+    html = (HERE / source).read_text(encoding="utf-8")
+    if STYLESHEET not in html:
+        raise SystemExit(f"{source} does not link style.css")
+    html = html.replace(STYLESHEET, f"<style>\n{css}</style>")
+    html, count = re.subn(r"""(src=|url\()(["'])(\.\./[^"']+)\2""", inline, html)
+    if re.search(r"""(src=|url\()["']\.\./""", html):
+        raise SystemExit(f"{source}: a local file reference was left un-inlined.")
+    for other_source, other_name in PAGES.items():
+        html = re.sub(rf'href="{re.escape(other_source)}(#[^"]*)?"', lambda m: f'href="{quote(other_name)}{m.group(1) or ""}"', html)
+    out = DESKTOP / desktop_name
+    out.write_text(html, encoding="utf-8")
+    print(f"{out.name}: {count} files inlined, {out.stat().st_size // 1024} KB")
