@@ -1,5 +1,7 @@
 # The learning journey (first version, 5 Oct 2026)
 
+Approved by Melusi on 5 Oct ("Yes, I'm happy with the learning journey page"), with none of its proposals dropped. The first hour is playable in the five openings (`experiments/five/`), all three levels.
+
 When the player learns what, from the first screen to the eighth master scholar and beyond. It follows the opening Melusi approved on 29 Sep (`docs/stills/png/25-the-first-minutes-in-order.png`), the world themes he approved on 25 Sep (`docs/mockups/`), the world plan in `docs/WORLD-STRUCTURE.md` and the rules in the `gogo-world-look` skill. The first hour copies the shape of Platinum's, measured from `pret/pokeplatinum` scripts. It does not depend on 2D or 3D. Readable version: `docs/complete-game-brief/learning-journey.html`. The letter order is data in `docs/learning-journey/letter-path.json`, checked by `python3 docs/learning-journey/check-letter-path.py`.
 
 Player: everyone 13 and over, built around late teens to early thirties, who cannot read Arabic yet. Players who can are found quietly (see "Three players") and skip what they know.

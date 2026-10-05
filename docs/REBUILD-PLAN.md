@@ -37,6 +37,8 @@ Target: the look and flow in `docs/stills/` (approved by Melusi). Feel numbers: 
 
 Jev answers structured questions about a situation with choices, scores and confidence (see Reedr's `src/lib/ai/jev-client.ts`). Recommended use: at build time, as a checker on our own content, never on players' data.
 
+**Decision, 5 Oct 2026: not used for Gogo.** Melusi wanted Jev for visual judgement, and it only reads text. The notes below stay for reference.
+
 Checked 5 Oct 2026: generally available since 20 Sep through `console.typesafe.ai`, text input only, $0.042 per million input tokens with output free (TypeSafe's published rate, as listed by Vercel's AI Gateway and others), so checking the whole game's text costs cents. Untested on Arabic: before trusting it, run a calibration set of known fusha lines against the old campaign's dialect lines and see whether it separates them. Gogo needs its own `TYPESAFE_API_KEY` (an owner step). Highest-value first use: flag dialect in existing dialogue for a person to confirm.
 - Score every dialogue line for young readers (length, simplicity) and flag long ones.
 - Check each opening step introduces only one new thing.
