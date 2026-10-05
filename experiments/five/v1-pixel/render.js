@@ -108,6 +108,10 @@ export class PixelRenderer {
     const bottom = (img, dx = null) => { const i = I[img]; at(img, dx ?? Math.round((w - i.width) / 2), base - i.height); };
     switch (o.kind) {
       case 'window': c.drawImage(I.window, X - 8, 2); return;
+      // hung between the wardrobe and the first window, clear of both
+      case 'mumsign': c.drawImage(I.mumsign, X - 7, 9); return;
+      // in the middle of Noor's counter top, in front of her, drawn after the stall so it sits on it
+      case 'raisins': at('raisins', Math.round((w - I.raisins.width) / 2), base - 21, base + 1); return;
       case 'rug': { const i = I[`rug-${o.colour}`]; c.drawImage(i, X + Math.round((w - i.width) / 2), Y + Math.round((h - i.height) / 2)); return; }
       case 'doormat': c.fillStyle = '#a64232'; c.fillRect(X - 8, Y + 9, 32, 6); c.fillStyle = '#d4a843'; c.fillRect(X - 6, Y + 11, 28, 2); return;
       case 'stairs-down': case 'stairs-up': {
@@ -239,7 +243,7 @@ export class PixelRenderer {
   icon(kind) {
     if (this.icons.has(kind)) return this.icons.get(kind);
     const I = this.img;
-    const map = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'jar', jars: 'pot', door: null, house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread' };
+    const map = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'water-bowl', jars: 'jar', door: null, house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread', raisins: 'raisins', mumsign: 'mumsign' };
     const src = map[kind];
     const cv = document.createElement('canvas');
     const ctx = cv.getContext('2d');

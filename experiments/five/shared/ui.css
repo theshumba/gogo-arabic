@@ -7,6 +7,7 @@
   --heard: #9a7b52; --learned: #3f7a4a; --veil: rgba(20, 12, 10, .45); --world-bg: #16121c;
   --font-ui: 'Pixeloid', ui-monospace, monospace; --font-ar: 'Noto Naskh Arabic', serif;
   --radius: 4px; --edge-w: 3px; --shadow: 0 4px 0 rgba(0, 0, 0, .35); --text-size: clamp(15px, 2.2vw, 22px);
+  --lit: var(--accent); --wash: color-mix(in srgb, var(--accent) 16%, transparent);
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; background: var(--world-bg); overflow: hidden; }
@@ -69,8 +70,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .option .ar { font-size: 1.5em; }
 .option.sel { border-color: var(--edge); background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .pics { display: flex; gap: .8em; justify-content: center; margin-top: .6em; }
-.pic { background: transparent; border: var(--edge-w) solid transparent; border-radius: var(--radius); padding: .3em; flex: 1; }
+.pic { background: transparent; border: var(--edge-w) solid transparent; border-radius: var(--radius); padding: .3em; flex: 1 1 0; min-width: 0; }
 .pic .icon { height: 5em; margin: 0; }
+.pic .icon img { max-width: 100%; }
 .pic.sel { border-color: var(--edge); background: color-mix(in srgb, var(--accent) 16%, transparent); }
 .book-title { font-size: 1.1em; margin-bottom: .6em; }
 .book-title .ar { font-size: 1.3em; margin-right: .4em; }
@@ -94,3 +96,46 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pad-up { grid-area: 1 / 2; } .pad-left { grid-area: 2 / 1; } .pad-right { grid-area: 2 / 3; } .pad-down { grid-area: 3 / 2; }
 .pad-a { position: absolute; right: 24px; bottom: 40px; width: 72px; height: 72px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); border: var(--edge-w) solid var(--edge); font-size: 22px; opacity: .85; }
 .label { position: absolute; bottom: 6px; left: 8px; font-size: 11px; color: #fff8; pointer-events: none; font-family: system-ui, sans-serif; }
+
+/* Learning: lit letters, practice, reviews, the trial and the word book's letters */
+.lit { color: var(--lit); }
+.text-en { margin-top: .35em; font-size: .8em; color: var(--ink-soft); }
+.pill { display: inline-block; margin-bottom: .6em; padding: .15em .8em; border: 2px solid var(--edge); border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-size: .68em; }
+.btns { display: flex; gap: .8em; justify-content: center; }
+.ok.quiet { background: transparent; color: var(--ink); }
+.option.plain { justify-content: center; text-align: center; }
+.opt-label { font-size: .95em; }
+.glyph-line { display: flex; align-items: center; justify-content: center; gap: .7em; margin: .4em 0 .1em; }
+.ar.glyph { font-size: 3.4em; line-height: 1.25; color: var(--lit); }
+.glyph-name { font-size: 1.05em; }
+.letter-pick { display: flex; gap: 1em; justify-content: center; margin-top: .3em; }
+.letter-btn { font-family: var(--font-ar); font-size: 2.4em; line-height: 1.2; min-width: 1.9em; padding: .05em .3em .2em; background: var(--surface); border: var(--edge-w) solid var(--edge); border-radius: var(--radius); }
+.letter-btn.sel, .word-opt.sel { background: var(--wash); }
+.status.note:empty { display: none; }
+.status .ar { font-size: 1.7em; line-height: 1.2; }
+.words { display: flex; gap: .7em; justify-content: center; flex-wrap: wrap; margin-top: .4em; }
+.word-opt { font-size: 1.5em; padding: .1em .7em .25em; background: var(--surface); border: var(--edge-w) solid var(--edge); border-radius: var(--radius); }
+.quiz-head { display: flex; justify-content: space-between; gap: 1em; font-size: .7em; margin-bottom: .5em; }
+.meter { height: .55em; border: 2px solid var(--edge); border-radius: 99px; overflow: hidden; background: var(--surface); margin: .2em 0 .5em; }
+.meter i { display: block; height: 100%; background: var(--learned); }
+.speak-row { display: flex; gap: .8em; justify-content: center; align-items: center; margin-top: .6em; }
+.rec { display: inline-flex; align-items: center; gap: .4em; height: 2.6em; padding: 0 1.1em; background: var(--surface); color: var(--ink); border: var(--edge-w) solid var(--edge); border-radius: 99px; }
+.rec svg { width: 1.1em; height: 1.1em; }
+.rec.on { background: var(--accent); color: var(--accent-ink); animation: bob .7s steps(2) infinite; }
+.rec:disabled { opacity: .45; cursor: default; }
+.result-title { font-weight: normal; margin: .1em 0 .3em; }
+.missed { display: grid; gap: .3em; margin-top: .5em; }
+.missed-row { display: flex; align-items: center; justify-content: center; gap: .6em; }
+.missed-row .ar { font-size: 1.4em; }
+.progress-panel { position: absolute; top: 14px; right: 14px; width: min(300px, 64vw); background: var(--surface); border: var(--edge-w) solid var(--edge); border-radius: var(--radius); box-shadow: var(--shadow); padding: .6em .9em .7em; font-size: calc(var(--text-size) * .68); z-index: 15; }
+.pp-title { color: var(--accent); letter-spacing: .06em; text-transform: uppercase; margin-bottom: .3em; }
+.pp-label { margin-top: .3em; }
+.pp-num { font-size: .9em; color: var(--ink-soft); }
+.book-btn.away { visibility: hidden; }
+.letters-strip { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: .25em .5em; margin: -.2em 0 .5em; }
+.ls-title { font-size: .7em; color: var(--ink-soft); }
+.ls-row { display: inline-flex; gap: .45em; }
+.ls-letter { font-size: 1.6em; line-height: 1.3; color: var(--lit); }
+.book-row .icon img { max-height: 2.5em; }
+.book-progress { margin: 0 0 .6em; }
+.book-row .mini { font-size: .75em; padding: .1em .5em; border: 2px solid var(--edge); border-radius: 99px; background: var(--accent); color: var(--accent-ink); }

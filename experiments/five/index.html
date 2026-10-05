@@ -29,7 +29,7 @@
 <body>
 <main>
   <h1>Five ways Go-Go Arabic could look and feel</h1>
-  <p class="lede">The same ten-minute opening five times: wake up, greet Mum, cross the village, learn <span class="ar" lang="ar">خُبْزٌ</span> from Fatima, carry the bread home and earn the road to the Oasis. Same people, same words, same story. Only the look, the camera and the way you move change.</p>
+  <p class="lede">The same opening five times: wake up, greet Mum, cross the village, learn <span class="ar" lang="ar">خُبْزٌ</span> from Fatima, carry the bread home and earn the road to the Oasis. Same people, same words, same story, and the same first hour of learning: your first letters, the village's sixteen words and Shaykh Tariq's trial. Only the look, the camera and the way you move change.</p>
   <div class="grid" id="grid"></div>
   <p class="how">Walk with the arrow keys or <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> (hold <kbd>Shift</kbd> to run), or click the ground to walk there. Face something and press <kbd>E</kbd> or <kbd>Space</kbd> to look or talk, or just click it. <kbd>Tab</kbd> opens the word book once you have heard a word. Each version keeps its own save; "Start fresh" wipes only that one. Arabic is spoken by the Mac's built-in Arabic voice for now, as a stand-in for real recordings.</p>
 </main>
@@ -46,7 +46,7 @@
     const el = document.createElement('div'); el.className = 'v';
     el.innerHTML = `<img src="previews/${id}.png" alt=""><div class="body"><div class="tag">Variation ${i + 1} · ${tag}</div><h2>${name}</h2><p>${text}</p>
       <div class="row"><a class="play-btn" href="${id}/index.html">Play</a><button class="fresh">Start fresh</button></div></div>`;
-    el.querySelector('.fresh').onclick = () => { localStorage.removeItem('gogo-five-' + id); location.href = id + '/index.html'; };
+    el.querySelector('.fresh').onclick = () => { localStorage.removeItem('gogo-five-learning-' + id); location.href = id + '/index.html'; };
     grid.appendChild(el);
   });
 </script>

@@ -139,10 +139,45 @@ save('dresser', trim(cut(K / 'house-decor/drawers.png', 64, 48, 32, 16)))
 save('rack', trim(cut(K / 'house-decor/bookshelves.png', 144, 0, 16, 32)))
 deco = K / 'house-decor/placeable-decoration.png'
 save('bread', trim(cut(deco, 0, 48, 16, 16)))
-save('dates', trim(cut(deco, 112, 32, 16, 16)))
-for n in ['jar', 'pot', 'sack', 'palm', 'palm-small', 'acacia', 'rock', 'rock-big', 'well', 'flower', 'flower2', 'tuft', 'tuft2',
+# The bowl of dates: Kenmi's wooden plate, with the dates drawn on so the picture shows the word.
+plate = cut(deco, 112, 32, 16, 16)
+DATE = {'D': (70, 28, 18, 255), 'd': (112, 52, 30, 255), 'H': (176, 102, 64, 255)}
+for y, (x0, row) in {6: (6, 'HDD'), 7: (4, 'DDd.HDD'), 8: (5, 'HDD.Dd')}.items():
+    for i, ch in enumerate(row):
+        if ch != '.':
+            plate.putpixel((x0 + i, y), DATE[ch])
+save('dates', trim(plate))
+# Water, for the word card: Kenmi's white bowl filled with water (the jar itself is the word for jar).
+save('water-bowl', trim(cut(deco, 80, 16, 16, 16)))
+
+# Noor's raisins: Kenmi's wooden bowl from the same sheet, heaped by hand with raisins.
+bowl = cut(deco, 96, 32, 16, 16)
+RAISIN = {'R': (61, 33, 51, 255), 'M': (94, 51, 70, 255), 'H': (140, 79, 99, 255)}
+for y, (x0, row) in {5: (6, 'RHR'), 6: (6, 'MRM'), 7: (5, 'RHRMR'), 8: (6, 'MRH')}.items():
+    for i, ch in enumerate(row):
+        bowl.putpixel((x0 + i, y), RAISIN[ch])
+save('raisins', trim(bowl))
+
+# Mum's painted sign for the bedroom wall: a small framed board, its writing a painted suggestion of بيتي.
+sign = Image.new('RGBA', (14, 11))
+d = ImageDraw.Draw(sign)
+FRAME, FRAME_LIT, PAPER, PAINT, ACCENT = (92, 52, 34, 255), (150, 94, 58, 255), (246, 228, 190, 255), (52, 30, 26, 255), (196, 98, 58, 255)
+d.rectangle([0, 0, 13, 9], fill=FRAME)
+d.line([(1, 1), (12, 1)], fill=FRAME_LIT)
+d.rectangle([2, 2, 11, 7], fill=PAPER)
+for x in range(3, 11):
+    sign.putpixel((x, 5), PAINT)
+for p in [(10, 4), (8, 4), (6, 4), (4, 4), (7, 3), (8, 3), (9, 7), (3, 7), (4, 7)]:
+    sign.putpixel(p, PAINT)
+sign.putpixel((3, 3), ACCENT)
+for x in range(1, 14):
+    sign.putpixel((x, 10), (0, 0, 0, 60))
+save('mumsign', sign)
+for n in ['jar', 'pot', 'sack', 'palm', 'palm-small', 'acacia', 'rock-big', 'well', 'flower', 'flower2', 'tuft', 'tuft2',
           'house-blue', 'house-tall', 'house-arch', 'stall-orange', 'camel-rest', 'pond9', 'rug-green', 'rug-red', 'rug-blue']:
     save(n, load(MK / f'{n}.png'))
+# A whole desert rock (the mockup's rock piece was cut through the middle of one).
+save('rock', trim(cut(ROOT / 'public/assets/kenmi/desert/props/desert-rocks.png', 16, 16, 16, 16)))
 save('signpost', load(VR / 'signpost.png'))
 oven = load(LW / 'bread-oven.png')
 save('oven', oven, frames=16, frame=[oven.width // 16, oven.height])

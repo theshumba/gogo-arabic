@@ -23,6 +23,7 @@ export const WORDS = {
   furn: { ar: 'فُرْنٌ', tr: 'furn', en: 'oven', icon: 'oven' },
   daqiq: { ar: 'دَقِيقٌ', tr: 'daqīq', en: 'flour', icon: 'sacks' },
   khubz: { ar: 'خُبْزٌ', tr: 'khubz', en: 'bread', icon: 'bread' },
+  zabib: { ar: 'زَبِيبٌ', tr: 'zabīb', en: 'raisins', icon: 'raisins' },
 };
 
 // Every Arabic line that can be heard. The audio builder makes one file per line.
@@ -36,6 +37,36 @@ export const PHRASES = {
   wantWater: { ar: 'أُرِيدُ مَاءً مِنْ فَضْلِكِ', tr: 'urīdu māʾan min faḍliki', en: 'I would like water, please' },
   tafaddali: { ar: 'تَفَضَّلِي', tr: 'tafaḍḍalī', en: 'Here you are' },
   village: { ar: 'قَرْيَةُ النَّخِيلِ', tr: 'qaryatu n-nakhīl', en: 'Palm Village' },
+  bayti: { ar: 'بَيْتِي', tr: 'baytī', en: 'my home' },
+  maadha: { ar: 'مَاذَا تُرِيدِينَ؟', tr: 'mādhā turīdīna?', en: 'What would you like?' },
+  hadhaKhubz: { ar: 'تَفَضَّلِي، هٰذَا خُبْزٌ طَازَجٌ', tr: 'tafaḍḍalī, hādhā khubzun ṭāzaj', en: 'Here you are, this is fresh bread' },
+  shukranJazilan: { ar: 'شُكْرًا جَزِيلًا', tr: 'shukran jazīlan', en: 'Thank you very much' },
+  tariqTrial: { ar: 'إِذَا عَرَفْتِ كَلِمَاتِ الْقَرْيَةِ كُلَّهَا، فَتَحْتُ لَكِ الطَّرِيقَ', tr: 'idhā ʿarafti kalimāti l-qaryati kullahā, fataḥtu laki ṭ-ṭarīq', en: 'If you know every word of the village, I will open the road for you.' },
+};
+
+// Letter names, spoken when a letter lights up.
+export const LETTER_SOUNDS = {
+  l_kha: { ar: 'خَاء' }, l_ba: { ar: 'بَاء' }, l_zay: { ar: 'زَاي' }, l_alif: { ar: 'أَلِف' }, l_ya: { ar: 'يَاء' }, l_ta: { ar: 'تَاء' },
+};
+
+// The first district's letters, in the order of docs/learning-journey/letter-path.json (steps 1 to 6).
+// After the first word, which Fatima spells, a letter lights up only when it is the one letter
+// in a word the player does not know yet. `twin` is the look-alike offered beside it.
+export const LETTERS = [
+  { letter: 'خ', name: "khā'", sound: 'l_kha', word: 'khubz', twin: 'ح', tip: 'One dot above. Without the dot it is ح.' },
+  { letter: 'ب', name: "bā'", sound: 'l_ba', word: 'khubz', twin: 'ت', tip: 'One dot below. With two dots above it is ت.' },
+  { letter: 'ز', name: 'zāy', sound: 'l_zay', word: 'khubz', twin: 'ر', tip: 'One dot above. Without the dot it is ر.' },
+  { letter: 'ا', name: 'alif', sound: 'l_alif', word: 'bab', twin: 'ل', tip: 'A straight line standing up. ل curves at the bottom.' },
+  { letter: 'ي', name: "yā'", sound: 'l_ya', word: 'zabib', twin: 'ب', tip: 'Two dots below. With one dot below it is ب.' },
+  { letter: 'ت', name: "tā'", sound: 'l_ta', word: 'bayt', twin: 'ث', tip: 'Two dots above. With three dots it is ث.' },
+];
+export const ALPHABET = 'ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي'.split(' ');
+
+// The village's sixteen words. Shaykh Tariq's trial opens when all are learned and 97% are strong in review.
+export const DISTRICT = {
+  trial: 'The Oasis trial',
+  words: ['khubz', 'bab', 'zabib', 'bayt', 'maa', 'tamr', 'tawila', 'jarra', 'bir', 'nakhla', 'birka', 'zahra', 'jamal', 'sakhra', 'furn', 'daqiq'],
+  strong: 0.97,
 };
 
 export const PEOPLE = {
@@ -64,6 +95,7 @@ export const SPACES = {
       { id: 'win1', kind: 'window', x: 4, y: 1, wall: true, word: 'nafidha', look: 'Morning light. You can hear the palms outside.' },
       { id: 'win2', kind: 'window', x: 7, y: 1, wall: true, word: 'nafidha', look: 'The village is waking up.' },
       { id: 'plant', kind: 'plant', x: 1, y: 7, word: 'nabta', look: 'A plant you water every evening.' },
+      { id: 'mumsign', kind: 'mumsign', x: 3, y: 1, wall: true, sign: true, look: 'A sign Mum painted for your wall.' },
       { id: 'rug', kind: 'rug', x: 4, y: 4, w: 2, h: 2, solid: false, colour: 'green' },
       { id: 'stairs', kind: 'stairs-down', x: 8, y: 7, solid: false, warp: { to: 'downstairs', x: 2, y: 2, dir: 'right' } },
     ],
@@ -116,6 +148,7 @@ export const SPACES = {
       { id: 'bakery', kind: 'house-bakery', x: 14, y: 3, w: 7, h: 6, word: 'bayt', look: 'Fatima’s bakery. It smells wonderful.', doors: [{ x: 19, y: 8, to: 'bakery', ax: 6, ay: 6, dir: 'up' }, { x: 16, y: 8, locked: 'The storeroom door. It is locked.' }] },
       { id: 'neighbour', kind: 'house-neighbour', x: 3, y: 10, w: 5, h: 7, word: 'bayt', look: 'Hassan’s house.', doors: [{ x: 3, y: 16, locked: 'The door is shut. Hassan is outside somewhere.' }] },
       { id: 'stall', kind: 'stall', x: 7, y: 5, w: 3, look: 'Noor’s stall: pots, cloth and little brass bells.' },
+      { id: 'raisins', kind: 'raisins', x: 8, y: 5, on: 'stall', word: 'zabib', look: 'A bowl of raisins on Noor’s stall, dried in the sun.' },
       { id: 'jars', kind: 'jars-out', x: 7, y: 6, word: 'jarra', look: 'Clay jars waiting to be sold.' },
       { id: 'well', kind: 'well', x: 9, y: 12, w: 2, word: 'bir', look: 'The village well. The water is deep and cold.' },
       { id: 'oven', kind: 'oven-out', x: 13, y: 6, h: 2, word: 'furn', look: 'Fatima’s outdoor oven. It is hot.' },

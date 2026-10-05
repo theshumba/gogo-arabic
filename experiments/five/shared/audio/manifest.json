@@ -83,6 +83,10 @@
   "file": "khubz.m4a",
   "ar": "خُبْزٌ"
  },
+ "zabib": {
+  "file": "zabib.m4a",
+  "ar": "زَبِيبٌ"
+ },
  "sabah": {
   "file": "sabah.m4a",
   "ar": "صَبَاحُ الْخَيْرِ"
@@ -118,5 +122,49 @@
  "village": {
   "file": "village.m4a",
   "ar": "قَرْيَةُ النَّخِيلِ"
+ },
+ "bayti": {
+  "file": "bayti.m4a",
+  "ar": "بَيْتِي"
+ },
+ "maadha": {
+  "file": "maadha.m4a",
+  "ar": "مَاذَا تُرِيدِينَ؟"
+ },
+ "hadhaKhubz": {
+  "file": "hadhaKhubz.m4a",
+  "ar": "تَفَضَّلِي، هٰذَا خُبْزٌ طَازَجٌ"
+ },
+ "shukranJazilan": {
+  "file": "shukranJazilan.m4a",
+  "ar": "شُكْرًا جَزِيلًا"
+ },
+ "tariqTrial": {
+  "file": "tariqTrial.m4a",
+  "ar": "إِذَا عَرَفْتِ كَلِمَاتِ الْقَرْيَةِ كُلَّهَا، فَتَحْتُ لَكِ الطَّرِيقَ"
+ },
+ "l_kha": {
+  "file": "l_kha.m4a",
+  "ar": "خَاء"
+ },
+ "l_ba": {
+  "file": "l_ba.m4a",
+  "ar": "بَاء"
+ },
+ "l_zay": {
+  "file": "l_zay.m4a",
+  "ar": "زَاي"
+ },
+ "l_alif": {
+  "file": "l_alif.m4a",
+  "ar": "أَلِف"
+ },
+ "l_ya": {
+  "file": "l_ya.m4a",
+  "ar": "يَاء"
+ },
+ "l_ta": {
+  "file": "l_ta.m4a",
+  "ar": "تَاء"
  }
 }

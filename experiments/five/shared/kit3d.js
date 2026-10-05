@@ -12,6 +12,7 @@ export const PAL = {
   stone: '#bfae96', stoneDark: '#9a8a74', clay: '#cf7a44', clayDark: '#a85a30', water: '#3cc4d4',
   red: '#c8443a', orange: '#f08a3a', cream: '#fff4dc', gold: '#e2b23e', camel: '#d9a46a', camelDark: '#b98450',
   bread: '#e3a456', breadDark: '#b8762f', date: '#7a3b22', ink: '#2c1815', dark: '#2a1a14', white: '#fbf6ec',
+  raisin: '#4a2636', raisinLight: '#7a4356',
   rugRed: '#b8423a', rugGreen: '#3f8a5a', rugBlue: '#3a6fb0',
 };
 const C = (hex) => new THREE.Color(hex);
@@ -338,6 +339,21 @@ export class Kit {
     const b = this.P();
     b.lathe([[0, 0], [0.16, 0.01], [0.22, 0.1], [0.23, 0.11]], PAL.trimBlue, {});
     for (let i = 0; i < 9; i++) b.ball(0.05, PAL.date, { p: [Math.cos(i * 2.1) * 0.1 * (i % 3), 0.11 + (i % 2) * 0.03, Math.sin(i * 2.1) * 0.1 * (i % 3)], s: [1.5, 1, 1] }, 6);
+    return this.mesh(b);
+  }
+  raisins() {
+    const b = this.P();
+    b.lathe([[0, 0], [0.13, 0.01], [0.18, 0.08], [0.19, 0.09]], PAL.wood, {});
+    for (let i = 0; i < 16; i++) b.ball(0.032, i % 3 ? PAL.raisin : PAL.raisinLight, { p: [Math.cos(i * 2.4) * 0.11 * ((i % 4) / 3), 0.085 + (i % 3) * 0.018, Math.sin(i * 2.4) * 0.11 * ((i % 4) / 3)] }, 6);
+    return this.mesh(b);
+  }
+  wallSign() {
+    const b = this.P();
+    b.box(0.62, 0.44, 0.06, PAL.woodDark, { p: [0, 0, 0] });
+    b.box(0.52, 0.32, 0.02, PAL.cream, { p: [0, 0, 0.035] });
+    b.box(0.34, 0.03, 0.01, PAL.ink, { p: [0, -0.01, 0.05] });
+    for (const x of [-0.12, -0.04, 0.04, 0.14]) b.box(0.025, 0.06, 0.01, PAL.ink, { p: [x, 0.025, 0.05] });
+    for (const [x, y] of [[0.0, 0.1], [0.04, 0.1], [0.08, -0.08], [-0.14, -0.08], [-0.1, -0.08]]) b.box(0.025, 0.025, 0.01, PAL.ink, { p: [x, y, 0.05] });
     return this.mesh(b);
   }
   dresserJars(w = 2) {
@@ -749,6 +765,8 @@ export function buildSpace(kit, sp, { soft = true, px = 32 } = {}) {
       case 'doormat': g = put(kit.doormat(), cx, cz + 0.2); break;
       case 'rug': g = put(kit.rug(w, h, o.colour), cx, cz); break;
       case 'window': g = put(kit.wallWindow(), o.x + 0.5, 2.02); g.position.y = 1.35; lights.push({ window: true, x: o.x + 0.5, z: 2.1 }); break;
+      case 'mumsign': g = put(kit.wallSign(), o.x + 0.5, 2.03); g.position.y = 1.25; break;
+      case 'raisins': g = put(kit.raisins(), cx, cz - 0.2); g.position.y = 0.8; break;
       default: break;
     }
   }
@@ -763,10 +781,13 @@ export function iconMaker(kit) {
   const cache = new Map();
   const build = {
     bed: () => kit.bed(), bookshelf: () => kit.bookshelf(), window: () => kit.wallWindow(), lamp: () => kit.lamp(), wardrobe: () => kit.wardrobe(),
-    plant: () => kit.plant(), table: () => kit.table(2), dates: () => kit.dates(), waterjar: () => kit.waterjar(), jars: () => kit.jars(),
+    plant: () => kit.plant(), table: () => kit.table(2), dates: () => kit.dates(), jars: () => kit.waterjar(),
+    // water is shown as a bowl of water; the jar picture belongs to the word for jar
+    waterjar: () => { const p = kit.P(); p.lathe([[0, 0], [0.3, 0.02], [0.42, 0.2], [0.44, 0.22]], PAL.cream, {}); p.cyl(0.4, 0.4, 0.02, PAL.water, { p: [0, 0.19, 0] }); return kit.mesh(p); },
     house: () => kit.house('house-home', { x: -2, y: -2, w: 4, h: 4, doors: [{ x: -2, y: 1 }] }), door: () => { const g = new THREE.Group(); const p = kit.P(); p.box(1.3, 1.5, 0.2, PAL.adobe, { p: [0, 0.75, -0.1] }); kit.door(p, 0, 0); g.add(kit.mesh(p)); return g; },
     well: () => kit.well(), palm: () => kit.palm(3, 2.6), pond: () => { const p = kit.P(); p.cyl(0.8, 0.8, 0.12, PAL.stone, { p: [0, 0.06, 0] }); p.cyl(0.66, 0.66, 0.13, '#3cc4d4', { p: [0, 0.07, 0] }); return kit.mesh(p); },
     flowers: () => kit.flowers(2), camel: () => kit.camel(), rock: () => kit.rock(2, 1.2), oven: () => kit.oven(), sacks: () => kit.sacks(1), bread: () => kit.bread(3),
+    raisins: () => kit.raisins(), mumsign: () => kit.wallSign(),
   };
   return (kind) => {
     if (cache.has(kind)) return cache.get(kind);

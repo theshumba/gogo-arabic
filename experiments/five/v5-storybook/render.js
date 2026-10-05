@@ -7,6 +7,7 @@ const PAL = {
   blue: '#5d9fca', green: '#5fa278', water: '#86d4dc', waterDeep: '#54b2c6', wood: '#ad7149', woodDark: '#7d4d31', woodLight: '#d39a68',
   red: '#d4644f', orange: '#f29a52', cream: '#fff7e6', gold: '#ebbd4e', stone: '#cfbea4', stoneDark: '#ad9c84', clay: '#d8875a',
   bread: '#e8ab5e', breadDark: '#b97a35', date: '#7d3f26', floorA: '#c78d5f', floorB: '#bb8053', wall: '#f3dcbc', wallShade: '#e2c39c',
+  raisin: '#5a2c40',
 };
 const LOOKS = {
   amal: { h: '#3a8f96', H: '#25676d', g: '#d2775a', G: '#a2563d', skin: '#f7cfa6', child: true, head: 'hijab' },
@@ -165,6 +166,13 @@ export class StorybookRenderer {
         g.strokeStyle = PAL.woodDark; g.lineWidth = T * 0.04; g.beginPath(); g.moveTo(wx + T * 0.4, wy + T * 0.1); g.lineTo(wx + T * 0.4, wy + T * 0.9); g.stroke();
         return;
       }
+      case 'mumsign': {
+        const sx = X + T * 0.16, sy = T * 0.6;
+        rect(g, sx, sy, T * 0.68, T * 0.46, 8); paint(g, PAL.woodDark, T);
+        rect(g, sx + T * 0.07, sy + T * 0.07, T * 0.54, T * 0.32, 9); paint(g, PAL.cream, T, 0.02);
+        g.strokeStyle = PAL.ink; g.lineWidth = T * 0.035; g.beginPath(); g.moveTo(sx + T * 0.14, sy + T * 0.25); g.lineTo(sx + T * 0.54, sy + T * 0.25); g.stroke();
+        return;
+      }
       case 'exit': return;
       case 'house-home': case 'house-bakery': case 'house-neighbour': this.sprite((k) => this.house(k, o, T), base, -T * 0.5, -h - T * 1.6, w + T, h + T * 1.9, o.x, 0); return;
       case 'palm': S((k) => this.palm(k, T, cx, base - T * 0.15, T * 2.9, o.x * 5 + o.y), 3.4); return;
@@ -304,6 +312,7 @@ export class StorybookRenderer {
       case 'plant': sh(T * 0.3); k.beginPath(); k.moveTo(cx - T * 0.22, base - T * 0.45); k.lineTo(cx + T * 0.22, base - T * 0.45); k.lineTo(cx + T * 0.16, base - T * 0.05); k.lineTo(cx - T * 0.16, base - T * 0.05); k.closePath(); paint(k, PAL.clay, T); for (let i = 0; i < 5; i++) { blob(k, cx + Math.cos(i * 1.3) * T * 0.18, base - T * (0.75 + (i % 3) * 0.18), T * 0.2, T * 0.17, i); paint(k, i % 2 ? PAL.leaf : PAL.leafDark, T, 0.025); } return;
       case 'table': sh(); for (const lx of [X + T * 0.2, X + w - T * 0.2]) { rect(k, lx - T * 0.05, base - T * 0.55, T * 0.1, T * 0.5, lx); paint(k, PAL.woodDark, T, 0.025); } rect(k, X + T * 0.08, Y - T * 0.05, w - T * 0.16, T * 0.62, 2); paint(k, PAL.woodLight, T); rect(k, X + T * 0.08, Y + T * 0.55, w - T * 0.16, T * 0.12, 3); paint(k, PAL.wood, T, 0.025); return;
       case 'dates': blob(k, X + T * 0.5, Y + T * 0.2, T * 0.3, T * 0.17, 1); paint(k, PAL.blue, T, 0.025); for (let i = 0; i < 6; i++) { blob(k, X + T * (0.32 + (i % 3) * 0.17), Y + T * (0.12 + Math.floor(i / 3) * 0.1), T * 0.08, T * 0.05, i); paint(k, PAL.date, T, 0.015); } return;
+      case 'raisins': blob(k, cx, Y + T * 0.2, T * 0.26, T * 0.13, 1); paint(k, PAL.wood, T, 0.025); for (let i = 0; i < 7; i++) { blob(k, cx + T * (-0.16 + (i % 4) * 0.1), Y + T * (0.13 + Math.floor(i / 4) * 0.07), T * 0.06, T * 0.045, i); paint(k, PAL.raisin, T, 0.012); } return;
       case 'jars': rect(k, X + T * 0.08, base - T * 0.9, w - T * 0.16, T * 0.85, 1); paint(k, PAL.wood, T); for (let i = 0; i < 3; i++) { blob(k, X + T * (0.45 + i * 0.55), base - T * 1.1, T * 0.2, T * 0.24, i); paint(k, [PAL.clay, PAL.blue, PAL.cream][i], T, 0.025); } return;
       case 'sacks': for (let i = 0; i < (o.w || 1) * 2; i++) { blob(k, X + T * (0.3 + i * 0.45), base - T * (0.35 + (i % 2) * 0.1), T * 0.3, T * 0.32, i); paint(k, i % 2 ? '#efe2c4' : '#e3d2ad', T); } return;
       case 'counter': rect(k, X, base - T * 0.95, w, T * 0.3, 1); paint(k, PAL.woodLight, T); rect(k, X, base - T * 0.65, w, T * 0.6, 2); paint(k, PAL.wood, T); for (let x = X + T * 0.5; x < X + w; x += T) { k.strokeStyle = PAL.woodDark; k.lineWidth = T * 0.02; k.beginPath(); k.moveTo(x, base - T * 0.6); k.lineTo(x, base - T * 0.1); k.stroke(); } return;
@@ -428,8 +437,10 @@ export class StorybookRenderer {
     else if (o.kind === 'rock') { blob(k, T / 2, T * 0.7, T * 0.42, T * 0.3, 1); paint(k, PAL.stone, T); }
     else if (o.kind === 'pond') { blob(k, T / 2, T * 0.5, T * 0.9, T * 0.55, 4); paint(k, PAL.stone, T); blob(k, T / 2, T * 0.5, T * 0.75, T * 0.42, 5); paint(k, PAL.water, T, 0.02); }
     else if (o.kind === 'window') { k.translate(0, -T * 0.4); this.place(o, k, T); }
+    else if (o.kind === 'mumsign') { k.translate(0, -T * 0.2); this.place(o, k, T); }
+    else if (o.kind === 'waterjar') { blob(k, T / 2, T * 0.8, T * 0.55, T * 0.24, 1); paint(k, PAL.cream, T, 0.02); blob(k, T / 2, T * 0.72, T * 0.44, T * 0.15, 2); paint(k, PAL.water, T, 0.02); }
     else if (o.kind === 'flowers') { k.scale(1.6, 1.6); this.place(o, k, T); }
-    else if (o.kind === 'dates') { k.scale(1.6, 1.6); this.thing(k, o, T, 0, T * 0.4, T, T, T, T / 2); }
+    else if (o.kind === 'dates' || o.kind === 'raisins') { k.scale(1.6, 1.6); this.thing(k, o, T, 0, T * 0.4, T, T, T, T / 2); }
     else if (o.kind === 'bread') { k.scale(1.6, 1.6); this.thing(k, o, T, 0, 0, T, T, T * 1.3, T / 2); }
     else this.thing(k, o, T, 0, 0, o.w * T, o.h * T, o.h * T, (o.w * T) / 2);
     for (const d of this.dyn) d(k, 0.5);

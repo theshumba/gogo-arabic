@@ -1,11 +1,17 @@
-// The shared game: places, movement, people, story and save. Each variation only draws it.
-import { SPACES, PEOPLE, WORDS, PHRASES, QUIZ } from './data.js';
+// The shared game: places, movement, people, story, learning and save. Each variation only draws it.
+import { SPACES, PEOPLE, WORDS, PHRASES, QUIZ, LETTERS, DISTRICT } from './data.js';
+import { letterFor, lettersOf, unknownIn, progress, dueWords, now, ALL_KNOWN } from './learning.js';
 
 const DIRS = { up: [0, -1], down: [0, 1], left: [-1, 0], right: [1, 0] };
 const STEP = 16 / 60;          // Platinum: 16 frames per square
 const TURN = 8 / 60;           // tap to turn in place
 const BUMP = 32 / 60;          // walk on the spot after a wall bump
 const ANG = { down: 0, up: Math.PI, right: Math.PI / 2, left: -Math.PI / 2 };
+// Seconds before a learned word comes back as a review, and between reviews. ?quick shortens them for tests.
+const QUICK = new URLSearchParams(location.search).has('quick');
+const REVIEW_AFTER = QUICK ? 2 : 45, RETRY_AFTER = QUICK ? 2 : 30, REVIEW_GAP = QUICK ? 0.5 : 15;
+const TRIAL_SECONDS_PER_WORD = 20;
+const LETTER_INTRO = { bab: 'The door', zabib: 'Noor’s raisins', bayt: 'Home' };
 const sleep = (s) => new Promise((r) => setTimeout(r, s * 1000));
 const shuffle = (a) => a.map((v) => [Math.random(), v]).sort((p, q) => p[0] - q[0]).map((p) => p[1]);
 
@@ -13,7 +19,8 @@ export { ANG };
 export class Game {
   constructor({ variant, movement = 'grid', renderer, ui, audio }) {
     Object.assign(this, { variant, movement, renderer, ui, audio });
-    this.key = `gogo-five-${variant}`;
+    // A new key for the learning build, so saves from the earlier opening start fresh.
+    this.key = `gogo-five-learning-${variant}`;
     this.keys = new Set();
     this.held = {};
     this.busy = false;
@@ -25,11 +32,13 @@ export class Game {
   }
 
   // ------------------------------------------------------------ save
+  // level: what Mum's sign found ('new' never seen the letters, 'letters' knows them, 'reads' reads well).
+  // letters: letter → 'learned' or 'known'. strong: words remembered in a review. how: how each word was learned.
   fresh() {
-    return { space: 'bedroom', x: 7, y: 3, dir: 'down', flags: {}, words: {}, carrying: null, npcPos: {} };
+    return { space: 'bedroom', x: 7, y: 3, dir: 'down', flags: {}, words: {}, carrying: null, npcPos: {}, level: null, letters: {}, strong: {}, how: {}, due: {} };
   }
   load() {
-    try { this.save_ = JSON.parse(localStorage.getItem(this.key)) || this.fresh(); } catch { this.save_ = this.fresh(); }
+    try { this.save_ = { ...this.fresh(), ...JSON.parse(localStorage.getItem(this.key)) }; } catch { this.save_ = this.fresh(); }
     if (!SPACES[this.save_.space]) this.save_ = this.fresh();
   }
   save() {
@@ -194,6 +203,8 @@ export class Game {
     if (this.movement === 'grid') this.updateGrid(p, dt); else this.updateFree(p, dt);
     for (const n of this.npcs) this.updateNpc(n, dt);
     for (const [k, b] of this.balloons) if (b.until && this.time > b.until) this.balloons.delete(k);
+    const review = this.dueReview();
+    if (review) this.run(() => this.review(review));
   }
 
   updateGrid(p, dt) {
@@ -271,10 +282,10 @@ export class Game {
     };
     const step = Math.min(dt * speed, 0.2);
     const nx = p.x + vx * step, ny = p.y + vy * step;
-    // a door is entered by walking into it
+    // a door is entered by walking into it (a tapped path only enters the door it was tapped on, at its end)
     const ahead = [Math.round(p.x + vx * 0.7), Math.round(p.y + vy * 0.7)];
     const door = this.doors.get(ahead.join(','));
-    if (door && vy < -0.6 && !p.doorCool) { p.doorCool = 0.8; return this.tryDoor(ahead[0], ahead[1]); }
+    if (door && vy < -0.6 && !p.doorCool && !this.path) { p.doorCool = 0.8; return this.tryDoor(ahead[0], ahead[1]); }
     if (p.doorCool) p.doorCool = Math.max(0, p.doorCool - dt);
     let moved = false;
     if (free(nx, p.y)) { p.x = nx; moved = true; }
@@ -341,12 +352,18 @@ export class Game {
       this.run(async () => { await this.ui.say(null, 'Mum is calling you. Go and see her first.'); });
       return;
     }
-    this.warp(w.warp.to, w.warp.x, w.warp.y, w.warp.dir, w.kind.startsWith('stairs') ? 'stairs' : 'door');
+    const go = () => this.warp(w.warp.to, w.warp.x, w.warp.y, w.warp.dir, w.kind.startsWith('stairs') ? 'stairs' : 'door');
+    // Nobody leaves their room without Mum's sign quietly finding their level.
+    if (this.spaceId === 'bedroom' && !this.save_.level) {
+      Promise.resolve(this.run(async () => { await this.ui.say(null, 'On your way out, you notice the sign Mum painted for your wall.'); await STORY.levelQuestion(this); })).then(go);
+      return;
+    }
+    go();
   }
   tryDoor(x, y) {
     const d = this.doors.get(`${x},${y}`);
     const p = this.player;
-    if (d.locked) return this.run(async () => { this.audio.bump(); await this.ui.say(null, d.locked); });
+    if (d.locked) return this.run(async () => { this.audio.bump(); await this.ui.say(null, d.locked); await this.learnLook('bab'); });
     if (this.player.dir !== 'up') { p.dir = 'up'; }
     this.warp(d.to, d.ax, d.ay, d.dir, 'door');
   }
@@ -360,6 +377,8 @@ export class Game {
     await this.ui.fade(false);
     this.busy = false;
     await this.onEnter(false);
+    // Walking through a door, or into your own home, can light a letter.
+    if (sound === 'door') await this.run(async () => { if (!(await this.maybeLetter('bab'))) if (to === 'downstairs') await this.maybeLetter('bayt'); });
   }
 
   async run(fn) {
@@ -392,12 +411,17 @@ export class Game {
   }
   heard(id) { return !!this.save_.words[id]; }
   learned(id) { return this.save_.words[id] === 'learned'; }
+  knows(letter) { return !!this.save_.letters[letter]; }
   async learnLook(id) {
     const first = !this.heard(id);
     if (first) { this.save_.words[id] = 'heard'; this.save(); }
-    await this.ui.wordCard(WORDS[id], { first, id, icon: this.renderer.icon(WORDS[id].icon), audio: this.audio, game: this });
+    const learnable = DISTRICT.words.includes(id) && !this.learned(id);
+    const v = await this.ui.wordCard(WORDS[id], { first, id, icon: this.renderer.icon(WORDS[id].icon), audio: this.audio, game: this, learnable });
+    await this.maybeLetter(id);
+    if (v === 'learn') await this.learnWord(id);
   }
   async look(o) {
+    if (o.sign) return STORY.sign(this);
     if (o.teach && !this.learned(o.teach)) { await this.ui.say(null, `${o.look} Fatima can tell you what they are called.`); return; }
     if (o.teach) { await this.ui.say(null, `${o.look} ${WORDS[o.teach].ar}`, { audio: o.teach }); return; }
     await this.ui.say(null, o.look);
@@ -410,6 +434,107 @@ export class Game {
     n.talking = true;
     try { await (STORY[n.id] || STORY.default)(this, n); } finally { n.talking = false; this.save(); }
   }
+  // ------------------------------------------------------------ learning
+  // A letter lights up only when it is the one letter in this word the player does not know yet.
+  async maybeLetter(id) {
+    if (this.save_.level !== 'new') return false;
+    const step = letterFor(id, this.save_.letters);
+    if (!step) return false;
+    if (!this.heard(id)) this.save_.words[id] = 'heard';
+    await this.ui.letterCard({ word: WORDS[id], wordId: id, step, intro: `${LETTER_INTRO[id] || 'Look'} · a new letter` });
+    this.save_.letters[step.letter] = 'learned';
+    this.save();
+    this.audio.learned();
+    this.ui.refresh();
+    await this.ui.toast(`${step.letter} · ${step.name} · learned`, 'Your letters are in your word book.');
+    if (!unknownIn(PHRASES.bayti.ar, this.save_.letters).length && !this.flags.readSign && !this.flags.signHint) {
+      this.setFlag('signHint');
+      this.ui.hint('Mum’s sign in your room only uses letters you know now.');
+    }
+    return true;
+  }
+
+  // See, hear, choose, say: the four steps that turn a heard word into a learned one.
+  async learnWord(id) {
+    const w = WORDS[id], mode = this.save_.level === 'new' ? 'listen' : 'read';
+    await this.ui.teachCard(w, { icon: this.renderer.icon(w.icon), audio: this.audio, id });
+    for (;;) {
+      const v = await this.quiz(id, mode, { title: 'Choose' });
+      if (v === id) { this.audio.correct(); break; }
+      this.audio.gentle();
+      await this.ui.say(null, `That is ${WORDS[v].ar}, ${WORDS[v].en}. Have another go.`);
+    }
+    await this.ui.speakCard({ ar: w.ar, tr: w.tr, en: w.en, id });
+    this.markLearned(id, mode);
+    this.audio.learned();
+    const pr = progress(this.save_);
+    await this.ui.toast(`${w.ar} · ${w.en} · learned`, `${pr.learned} of ${pr.total} village words`);
+  }
+  markLearned(id, mode) {
+    Object.assign(this.save_.words, { [id]: 'learned' });
+    Object.assign(this.save_.how, { [id]: mode });
+    Object.assign(this.save_.due, { [id]: now() + REVIEW_AFTER });
+    this.save();
+    this.ui.refresh();
+  }
+
+  // Three choices: the word and two others the player has met, each with its own picture.
+  choicesFor(id, given) {
+    const pool = [...new Set(given || [...DISTRICT.words, ...Object.keys(WORDS)])].filter((w) => w !== id && WORDS[w].icon !== WORDS[id].icon);
+    const met = pool.filter((w) => this.heard(w));
+    const from = given || met.length < 2 ? pool : met;
+    return shuffle([id, ...shuffle(from).slice(0, 2)]);
+  }
+  quiz(id, mode, extra = {}) {
+    const ids = this.choicesFor(id, extra.choices);
+    if (mode === 'read') {
+      return this.ui.ask({ mode, id, prompt: 'Which word is this?', icon: this.renderer.icon(WORDS[id].icon), options: ids.map((w) => ({ value: w, ar: WORDS[w].ar })), ...extra });
+    }
+    return this.ui.ask({ mode, id, prompt: extra.prompt || 'Listen, then choose', options: ids.map((w) => ({ value: w, icon: this.renderer.icon(WORDS[w].icon), label: WORDS[w].en })), ...extra });
+  }
+
+  // Words about to fade come back as one question, then the player walks on.
+  dueReview() {
+    const p = this.player;
+    if (this.busy || this.ui.active || p.moving || p.bump > 0 || this.path || this.time < (this.nextReviewAt || 0)) return null;
+    if (this.time < (this.nextReviewCheck || 0)) return null;
+    this.nextReviewCheck = this.time + 0.5;
+    return dueWords(this.save_)[0] || null;
+  }
+  async review(id) {
+    const s = this.save_, w = WORDS[id];
+    const v = await this.quiz(id, s.how[id] === 'read' ? 'read' : 'listen', { title: 'Do you remember?' });
+    if (v === id) {
+      this.audio.correct();
+      Object.assign(s.strong, { [id]: true });
+      delete s.due[id];
+      this.ui.toast(`${w.ar} · strong`, 'Remembered.');
+    } else {
+      this.audio.gentle();
+      Object.assign(s.due, { [id]: now() + RETRY_AFTER });
+      await this.ui.say(null, `That one was ${w.ar}, ${w.en}. It will come back soon.`, { audio: id });
+    }
+    this.nextReviewAt = this.time + REVIEW_GAP;
+    this.save();
+  }
+
+  // Every village word, asked the way it was learned. Passing needs every one right.
+  async runTrial(calm) {
+    const s = this.save_, words = shuffle(DISTRICT.words);
+    const until = calm ? null : performance.now() + words.length * TRIAL_SECONDS_PER_WORD * 1000;
+    const missed = [];
+    for (const [i, id] of words.entries()) {
+      const mode = s.how[id] === 'read' ? 'read' : 'listen';
+      const head = { left: `Word ${i + 1} of ${words.length}`, mid: `Mistakes: ${missed.length}`, until, bar: i / words.length };
+      const v = await this.quiz(id, mode, { title: DISTRICT.trial, head, note: `Asked the way you learned it: by ${mode === 'read' ? 'reading' : 'listening'}.` });
+      if (v === 'timeout') { missed.push(...words.slice(i)); break; }
+      if (v === id) this.audio.correct(); else { this.audio.gentle(); missed.push(id); }
+    }
+    for (const id of missed) { delete s.strong[id]; s.due[id] = now() + RETRY_AFTER; }
+    this.save();
+    return { passed: !missed.length, missed, knew: words.length - missed.length, total: words.length };
+  }
+
   balloon(id, kind, secs = 1.6) { this.balloons.set(id, { kind, until: secs ? this.time + secs : 0 }); }
   persistNpc(n) { this.save_.npcPos[`${this.spaceId}.${n.id}`] = [n.x, n.y, n.dir]; this.save(); }
 
@@ -432,6 +557,7 @@ export class Game {
     const words = this.save_.words;
     await this.ui.endCard({
       heard: Object.keys(words).length, learned: Object.values(words).filter((v) => v === 'learned').length,
+      letters: Object.values(this.save_.letters).filter((v) => v === 'learned').length,
       variant: this.renderer.title, onAgain: () => this.reset(),
     });
   }
@@ -443,6 +569,7 @@ export class Game {
     const f = this.flags;
     if (n.id === 'tariq' && !f.tariqOpen) return f.gaveBread ? '!' : '...';
     if (n.id === 'umm' && this.player.carrying === 'bread') return '!';
+    if (n.id === 'noor' && letterFor('zabib', this.save_.letters) && this.save_.level === 'new') return '!';
     if (n.id === 'hassan' && Math.floor(this.time / 3) % 3 === 0) return '!';
     if (n.id === 'jaddah' && Math.floor(this.time / 4) % 2 === 0) return '...';
     return null;
@@ -462,12 +589,26 @@ async function sayRetry(g, speaker, prompt, options, wrongLine) {
 }
 async function listenFor(g, speaker, prompt, id, wrong) {
   for (;;) {
-    const opts = shuffle(QUIZ).map((w) => ({ value: w, icon: g.renderer.icon(W[w].icon), label: W[w].en }));
-    const v = await g.ui.pickPicture(prompt, id, opts, g.audio);
+    const v = await g.quiz(id, 'listen', { prompt, choices: QUIZ });
     if (v === id) { g.audio.correct(); return; }
     g.audio.gentle();
     await g.ui.say(speaker, wrong(v));
   }
+}
+const sayIt = (g, id) => g.ui.speakCard({ ...P[id], id });
+const canReadSign = (g) => g.save_.level === 'new' && !g.flags.readSign && !unknownIn(P.bayti.ar, g.save_.letters).length;
+
+// Fatima spells the first word: each of its letters lights up in turn, then the player reads it alone.
+async function spell(g, wordId) {
+  const steps = LETTERS.filter((s) => s.word === wordId && !g.knows(s.letter));
+  for (const [i, step] of steps.entries()) {
+    await g.ui.letterCard({ word: W[wordId], wordId, step, intro: `Fatima spells it · letter ${i + 1} of ${steps.length}` });
+    g.save_.letters[step.letter] = 'learned';
+    g.save();
+  }
+  g.audio.learned();
+  g.ui.refresh();
+  await g.ui.readCard({ ...W[wordId], id: wordId, title: 'You read your first word', sub: 'Every letter in it is one you know now.' });
 }
 
 const STORY = {
@@ -477,6 +618,32 @@ const STORY = {
     g.ui.hint(g.renderer.touch ? 'Walk with the pad or tap the ground. Tap anything to look at it.' : 'Walk with the arrow keys. Face anything and press E to look at it.');
     g.setFlag('woke');
   },
+
+  // Mum's painted sign quietly finds the player's level, then becomes the first sentence they read alone.
+  async levelQuestion(g) {
+    const level = await g.ui.choose('A sign Mum painted for your wall. Can you read it?', [
+      { value: 'reads', label: 'Yes, "my home"' }, { value: 'letters', label: 'Some letters' }, { value: 'new', label: 'Not yet' },
+    ], g.audio, { big: P.bayti.ar });
+    g.save_.level = level;
+    if (level !== 'new') g.save_.letters = { ...ALL_KNOWN, ...g.save_.letters };
+    g.save();
+    if (level === 'reads') return g.ui.say(null, `${P.bayti.ar}: my home. Mum will be pleased.`, { audio: 'bayti' });
+    if (level === 'letters') return g.ui.say(null, 'The shapes are familiar. You will be reading it properly soon.');
+    return g.ui.say(null, 'Not yet. Soon you will read it, one letter at a time.');
+  },
+  async sign(g) {
+    const s = g.save_;
+    if (!s.level) return STORY.levelQuestion(g);
+    if (s.level !== 'new' || g.flags.readSign) return g.ui.say(null, `${P.bayti.ar}: my home. Mum painted it for your wall.`, { audio: 'bayti' });
+    if (unknownIn(P.bayti.ar, s.letters).length) {
+      const spotted = lettersOf(P.bayti.ar).filter((l) => g.knows(l));
+      return g.ui.say(null, `${P.bayti.ar}. ${spotted.length ? `You can already spot ${spotted.join(' and ')}.` : 'Not yet.'} Soon you will read all of it.`);
+    }
+    g.setFlag('readSign');
+    g.audio.learned();
+    return g.ui.readCard({ ...P.bayti, id: 'bayti', title: 'You read Mum’s sign', sub: `${W.bayt.ar} is house. The ي on the end makes it “my”.` });
+  },
+
   async umm(g, n) {
     const f = g.flags;
     const p = g.player;
@@ -490,6 +657,7 @@ const STORY = {
         { value: false, ar: P.shukran.ar, tr: P.shukran.tr, audio: 'shukran' },
       ], `Mum smiles. “When someone says ${P.sabah.ar}, we answer ${P.sabahReply.ar}.”`);
       g.audio.correct();
+      await sayIt(g, 'sabahReply');
       await g.ui.say('Mum', `${P.sabahReply.ar}! You remembered.`, { audio: 'sabahReply' });
       g.setFlag('metMum');
       await g.ui.say('Mum', `We have ${W.tamr.ar} and ${W.maa.ar}, but there is no bread left.`);
@@ -504,9 +672,12 @@ const STORY = {
       await g.ui.say('Amal', '(You hand Mum the warm bread.)');
       await g.ui.say('Mum', `${P.shukran.ar}, Amal! It is still warm.`, { audio: 'shukran' });
       g.setFlag('gaveBread');
-      await g.ui.say('Mum', 'Shaykh Tariq was asking for you. He is waiting by the north road.');
+      if (g.save_.level === 'new' && letterFor('zabib', g.save_.letters)) await g.ui.say('Mum', 'Noor was asking for you. Her stall is right by our door.');
+      else if (canReadSign(g)) await g.ui.say('Mum', 'Have you looked at the sign I painted for your room? I think you can read it now.');
+      await g.ui.say('Mum', 'And Shaykh Tariq was asking for you. He is waiting by the north road.');
       return;
     }
+    if (canReadSign(g)) return g.ui.say('Mum', 'Have you looked at the sign I painted for your room? I think you can read it now.');
     if (f.gaveBread) return g.ui.say('Mum', 'Go on, Shaykh Tariq is waiting by the north road.');
     return g.ui.say('Mum', 'Fatima’s bakery is across the village, along the path past the well.');
   },
@@ -522,29 +693,59 @@ const STORY = {
       g.setFlag('greetedFatima');
     }
     if (!g.learned('khubz')) {
+      const level = g.save_.level || 'new';
       await g.ui.say('Fatima', 'Your mother sent you? Then I know exactly what you need.');
       g.items.set('fatima', 'bread');
       await g.ui.say('Fatima', '(Fatima holds up a round, warm loaf.)');
-      await g.ui.teachCard(W.khubz, { icon: g.renderer.icon('bread'), audio: g.audio, id: 'khubz' });
-      g.items.delete('fatima');
-      await g.ui.say('Fatima', `Now listen. Which one is ${W.khubz.ar}?`);
-      await listenFor(g, 'Fatima', `Which one is ${W.khubz.ar}?`, 'khubz', (v) => `That is ${W[v].ar}, ${W[v].en}. Listen once more.`);
-      await g.ui.say('Fatima', 'Yes! Now you ask me for it.');
-      await sayRetry(g, 'Fatima', 'Ask Fatima for bread', [
-        { value: true, ar: P.wantBread.ar, tr: P.wantBread.tr, en: P.wantBread.en, audio: 'wantBread' },
-        { value: false, ar: P.wantWater.ar, tr: P.wantWater.tr, en: P.wantWater.en, audio: 'wantWater' },
-      ], `Fatima tilts her head. “${W.maa.ar}? That is water. You wanted bread: ${W.khubz.ar}.”`);
-      g.audio.correct();
+      if (level === 'reads') {
+        // Reads well: the same moment as a sentence, answered in Arabic.
+        await g.ui.say('Fatima', P.hadhaKhubz.ar, { audio: 'hadhaKhubz', en: P.hadhaKhubz.en });
+        g.items.delete('fatima');
+        await sayRetry(g, 'Fatima', 'Answer Fatima', [
+          { value: true, ar: P.shukranJazilan.ar, tr: P.shukranJazilan.tr, audio: 'shukranJazilan' },
+          { value: false, ar: P.wantWater.ar, tr: P.wantWater.tr, audio: 'wantWater' },
+        ], `Fatima laughs. “${W.maa.ar}? You have plenty at home. This is bread, fresh from the oven.”`);
+        g.audio.correct();
+      } else {
+        await g.ui.teachCard(W.khubz, { icon: g.renderer.icon('bread'), audio: g.audio, id: 'khubz' });
+        g.items.delete('fatima');
+        if (level === 'letters') {
+          // Knows the letters: she asks what you want, and you pick the written word.
+          await g.ui.say('Fatima', P.maadha.ar, { audio: 'maadha', en: P.maadha.en });
+          await sayRetry(g, 'Fatima', P.maadha.ar, [{ value: true, ar: W.khubz.ar }, { value: false, ar: W.maa.ar }],
+            `Fatima smiles. “${W.maa.ar} is water. You came for ${W.khubz.ar}.”`);
+          g.audio.correct();
+        } else {
+          await g.ui.say('Fatima', `Now listen. Which one is ${W.khubz.ar}?`);
+          await listenFor(g, 'Fatima', `Which one is ${W.khubz.ar}?`, 'khubz', (v) => `That is ${W[v].ar}, ${W[v].en}. Listen once more.`);
+          await g.ui.say('Fatima', 'Yes! Now you ask me for it.');
+          await sayRetry(g, 'Fatima', 'Ask Fatima for bread', [
+            { value: true, ar: P.wantBread.ar, tr: P.wantBread.tr, en: P.wantBread.en, audio: 'wantBread' },
+            { value: false, ar: P.wantWater.ar, tr: P.wantWater.tr, en: P.wantWater.en, audio: 'wantWater' },
+          ], `Fatima tilts her head. “${W.maa.ar}? That is water. You wanted bread: ${W.khubz.ar}.”`);
+          g.audio.correct();
+          await sayIt(g, 'wantBread');
+        }
+      }
       await g.ui.say('Fatima', `${P.tafaddali.ar}!`, { audio: 'tafaddali' });
-      g.save_.words.khubz = 'learned';
+      g.markLearned('khubz', level === 'new' ? 'listen' : 'read');
       p.carrying = 'bread';
       g.setFlag('hasBread');
       g.audio.learned();
       await g.ui.toast(`${W.khubz.ar} · bread · learned`, 'It is in your word book.');
+      if (level === 'new') {
+        await g.ui.say('Fatima', `Before you go: shall I show you how ${W.khubz.ar} is written? Three letters, one at a time.`);
+        await spell(g, 'khubz');
+      }
       await g.ui.say('Fatima', 'Take it straight home while it is warm.');
       return;
     }
     if (p.carrying === 'bread') return g.ui.say('Fatima', 'Off you go, before it gets cold!');
+    if (!g.learned('daqiq')) {
+      // The flour sacks are behind her counter, so she shows you them.
+      await g.ui.say('Fatima', `Every loaf starts as ${W.daqiq.ar}: flour, from those sacks behind me.`, { audio: 'daqiq' });
+      return g.learnLook('daqiq');
+    }
     return g.ui.say('Fatima', 'Come back tomorrow. I will show you how we make it.');
   },
   async tariq(g, n) {
@@ -555,17 +756,45 @@ const STORY = {
       if (p.carrying === 'bread') return g.ui.say('Shaykh Tariq', 'I can smell that bread from here. Take it home first.');
       return g.ui.say('Shaykh Tariq', 'This road goes north to the Oasis. Not today: your mother is waiting for her bread.');
     }
-    await g.ui.say('Shaykh Tariq', 'Your mother tells me you were a great help this morning.');
-    await g.ui.say('Shaykh Tariq', 'Before you walk this road, let me hear how well you listen.');
-    await listenFor(g, 'Shaykh Tariq', 'What did you bring home?', 'khubz', (v) => `${W[v].ar} is ${W[v].en}. Think of what you carried home. Listen again.`);
-    await g.ui.say('Shaykh Tariq', `${W.khubz.ar}. Well done.`, { audio: 'khubz' });
-    await g.ui.say('Shaykh Tariq', 'The Oasis road is open to you. Go carefully, and greet everyone you meet.');
-    await g.moveNpc(n, [[11, 2], [10, 2]]);
-    n.dir = 'right'; n.angle = ANG.right;
-    g.persistNpc(n);
-    g.setFlag('tariqOpen');
+    const pr = progress(g.save_);
+    g.ui.showProgress({ title: DISTRICT.trial, ...pr });
+    try {
+      if (!f.metTrial) {
+        await g.ui.say('Shaykh Tariq', 'Your mother tells me you were a great help this morning.');
+        g.setFlag('metTrial');
+      }
+      await g.ui.say('Shaykh Tariq', P.tariqTrial.ar, { audio: 'tariqTrial', en: P.tariqTrial.en });
+      if (!pr.ready) {
+        if (pr.learned < pr.total) {
+          await g.ui.say('Shaykh Tariq', `You have learned ${pr.learned} of the ${pr.total}. Everything in the village has a name: look at it, then learn it.`);
+          g.ui.hint('Look at anything, then press Learn it on its card. Your word book shows what is left.');
+          return;
+        }
+        return g.ui.say('Shaykh Tariq', 'You know them all. Now let them settle: answer them as they come back to you, then return to me.');
+      }
+      const how = await g.ui.choose('Shaykh Tariq’s trial: every village word, asked the way you learned it.', [
+        { value: 'timed', label: 'Start, with plenty of time' }, { value: 'calm', label: 'Start in calm mode, with no timer' }, { value: 'later', label: 'Not yet' },
+      ], g.audio);
+      if (how === 'later') return g.ui.say('Shaykh Tariq', 'Take your time. I will be here.');
+      g.ui.hideProgress();
+      const result = await g.runTrial(how === 'calm');
+      await g.ui.resultCard({ ...result, words: W });
+      if (!result.passed) return g.ui.say('Shaykh Tariq', 'Not yet, and that is no shame. Practise those as they come back to you, then come and find me.');
+      await g.ui.say('Shaykh Tariq', 'Every word. Well done.');
+      await g.ui.say('Shaykh Tariq', 'The Oasis road is open to you. Go carefully, and greet everyone you meet.');
+      await g.moveNpc(n, [[11, 2], [10, 2]]);
+      n.dir = 'right'; n.angle = ANG.right;
+      g.persistNpc(n);
+      g.setFlag('tariqOpen');
+    } finally { g.ui.hideProgress(); }
   },
-  noor: (g) => g.ui.say('Noor', 'Bells, pots, cloth! Everything except bread. For bread you want Fatima.'),
+  async noor(g) {
+    if (g.save_.level === 'new' && letterFor('zabib', g.save_.letters)) {
+      await g.ui.say('Noor', `Bread from Fatima? Then you need something sweet with it. Look at my raisins: ${W.zabib.ar}.`, { audio: 'zabib' });
+      return g.learnLook('zabib');
+    }
+    return g.ui.say('Noor', 'Bells, pots, cloth and raisins! Everything except bread. For bread you want Fatima.');
+  },
   hassan: (g) => g.ui.say('Hassan', `Have you seen the fish in the ${W.birka.ar}? Look closely at the water.`),
   layla: (g) => g.ui.say('Layla', 'I am counting the palm trees! I got to nine. Or ten.'),
   jaddah: (g) => g.ui.say('Jaddah Salma', 'When I was your age, this well was the only water for miles around.'),
