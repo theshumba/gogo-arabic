@@ -1,0 +1,45 @@
+{
+  "browser": "Firefox",
+  "worlds": [
+    "royal_palace",
+    "ancient_library",
+    "desert_marketplace",
+    "farmland",
+    "bedouin_camp",
+    "mountain_village",
+    "coastal_port",
+    "oasis_village"
+  ],
+  "interiors": [
+    "scholar_house_interior",
+    "merchant_house_interior",
+    "oasis_guild_interior",
+    "library_archive_interior",
+    "library_study_interior",
+    "market_warehouse_interior",
+    "spice_shop_interior",
+    "textile_shop_interior",
+    "farmhouse_interior",
+    "bedouin_tent_interior",
+    "mountain_home_interior",
+    "mountain_mosque_interior",
+    "port_tavern_interior",
+    "port_warehouse_interior",
+    "palace_throne_interior"
+  ],
+  "disabledPlaceholders": 16,
+  "normalSaveUnchanged": true,
+  "travelSeparateFromStory": true,
+  "revealSkipNoLearningEvidence": true,
+  "reloadRecoveryReset": true,
+  "phoneWidth": 390,
+  "profileFormats": [
+    "listen",
+    "ar-to-en",
+    "en-to-type-ar"
+  ],
+  "separateCourtyardSave": true,
+  "errors": [],
+  "screenshots": "/tmp/gogo-owner-demo",
+  "runtimeQuestsBeforeTravel": 133
+}

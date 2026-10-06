@@ -1,3 +1,4 @@
+import { IS_DEMO } from './playMode.js';
 /**
  * PostHog SDK wrapper — Phase 102, Plan 02 (OBS-01, OBS-03, OBS-04, OBS-07).
  *
@@ -28,7 +29,7 @@ let _initialized = false;
  * are not lost (see RESEARCH Pitfall 5).
  */
 export function initPostHog() {
-  if (_initialized) return;
+  if (IS_DEMO || _initialized) return;
 
   const key = import.meta.env.VITE_POSTHOG_KEY;
   if (!key) return; // graceful degradation — PostHog project not yet provisioned
@@ -81,6 +82,7 @@ export function getPostHog() {
  * call ensures even buffered/queued events are wire-blocked too.
  */
 export function optInTelemetry() {
+  if (IS_DEMO) return;
   posthog.opt_in_capturing();
 }
 
@@ -88,5 +90,6 @@ export function optInTelemetry() {
  * SDK-level opt-OUT. Mirror of optInTelemetry().
  */
 export function optOutTelemetry() {
+  if (IS_DEMO) return;
   posthog.opt_out_capturing();
 }

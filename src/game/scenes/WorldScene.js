@@ -1,3 +1,6 @@
+import { IS_DEMO } from '../../services/playMode.js';
+import { sceneArrival } from '../systems/safeArrival.js';
+import { setPosition } from '../../store/slices/playerSlice.js';
 import Phaser from 'phaser';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
@@ -123,8 +126,10 @@ export class WorldScene extends Phaser.Scene {
     this.companionManager = new CompanionManager(this);
 
     // Load the default zone
-    const zone = ZONES.oasis_village;
-    this.buildZone('oasis_village', zone.spawnPoint.x * TILE, zone.spawnPoint.y * TILE);
+    const saved = store.getState().player;
+    const zoneName = IS_DEMO && ZONES[saved.currentZone] ? saved.currentZone : 'oasis_village';
+    const zone = ZONES[zoneName];
+    this.buildZone(zoneName, IS_DEMO ? saved.position.x : zone.spawnPoint.x * TILE, IS_DEMO ? saved.position.y : zone.spawnPoint.y * TILE);
 
     // AutoSave + GameplayStats
     this.autoSave = new AutoSave();
@@ -348,6 +353,11 @@ export class WorldScene extends Phaser.Scene {
     }
 
     // Spawn player, equipment, NPCs, interactables
+    if (IS_DEMO) {
+      const safe = sceneArrival(this, zone, wallGroup, spawnX, spawnY);
+      spawnX = safe.x; spawnY = safe.y;
+      store.dispatch(setPosition(safe));
+    }
     const player = this.playerController.create(spawnX, spawnY, wallGroup);
     this.equipmentManager = new EquipmentManager(this, player);
     this.npcManager.create(zone.npcs, player, wallGroup, this.domOverlay);

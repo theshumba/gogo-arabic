@@ -1,3 +1,7 @@
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import { IS_DEMO } from '../../services/playMode.js';
+import { store } from '../../store/store.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
 import { useState, useEffect, useCallback } from 'react';
 import { useSelector } from 'react-redux';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -56,7 +60,7 @@ export default function QuizOverlay() {
   const handleOverlayClose = useOverlayClose(handleClose, {
     beforeClose: () => {
       // On summary screen, always allow close
-      if (showSummary) return true;
+      if (IS_DEMO || showSummary) return true;
       // During active quiz, ask for confirmation
       return window.confirm('Quit quiz? Progress will be lost.');
     },
@@ -245,6 +249,13 @@ export default function QuizOverlay() {
           exit="hidden"
           transition={transition}
         >
+          <DemoCheckActions key={quiz.currentWord?.id || 'match'} answer={quiz.choices.find((c) => c.correct)?.label || quiz.currentWord?.arabic} onContinue={() => {
+            store.dispatch(completeDemoCheck(`practice:${quiz.currentWord?.id || 'match'}`));
+            if (next()) handleClose();
+          }} onSkip={() => {
+            store.dispatch(completeDemoCheck(`practice:${overlayData?.context || 'quiz'}`));
+            handleClose();
+          }} />
           <div className={styles.header}>
             <button className={styles.quitBtn} onClick={handleQuit} aria-label="Quit quiz">Quit</button>
             <span aria-label={`Quiz type: ${QUIZ_TYPE_LABELS['match']}`}>{QUIZ_TYPE_LABELS['match']}</span>
@@ -326,6 +337,10 @@ export default function QuizOverlay() {
         exit="hidden"
         transition={transition}
       >
+        <DemoCheckActions key={quiz.currentWord?.id || 'practice'} answer={quiz.choices.find((c) => c.correct)?.label || quiz.currentWord?.arabic} onContinue={() => {
+          store.dispatch(completeDemoCheck(`practice:${quiz.currentWord?.id || 'practice'}`));
+          if (next()) handleClose();
+        }} onSkip={handleClose} />
         <div className={styles.header}>
           <button className={styles.quitBtn} onClick={handleQuit} aria-label="Quit quiz">Quit</button>
           <span aria-label={`Quiz type: ${QUIZ_TYPE_LABELS[quiz.quizType] || quiz.quizType}`}>{QUIZ_TYPE_LABELS[quiz.quizType] || quiz.quizType}</span>

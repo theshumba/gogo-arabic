@@ -39,24 +39,22 @@ class ZoneTransition {
       // Fade out with timeout protection (3 second max)
       await this._fadeWithTimeout('fadeOut', fadeOutDuration, 3000, color);
 
-      // Notify Redux of zone change
-      EventBus.emit(EVENTS.ZONE_CHANGE, { zone: zoneName, x: entryX, y: entryY });
-
       // Load zone-specific assets if not already cached (during fade-out, screen is black)
       EventBus.emit(EVENTS.ZONE_LOADING_START, { zone: zoneName });
       try {
         await loadZoneAssets(this.scene, zoneName);
-      } catch (loadErr) {
-        console.warn('[ZoneTransition] Zone asset loading failed, continuing:', loadErr);
-        // Non-fatal -- zone may render with missing textures but won't crash
+      } finally {
+        EventBus.emit(EVENTS.ZONE_LOADING_END, { zone: zoneName });
       }
-      EventBus.emit(EVENTS.ZONE_LOADING_END, { zone: zoneName });
 
       // Load the new zone (WorldScene handles this via loadZone method)
       this.scene.loadZone(zoneName, entryX, entryY);
+      // Persist the destination only after its assets and scene have loaded.
+      EventBus.emit(EVENTS.ZONE_CHANGE, { zone: zoneName, x: entryX, y: entryY });
 
       // Fade in with timeout protection
       await this._fadeWithTimeout('fadeIn', fadeInDuration, 3000, color);
+      return true;
     } catch (err) {
       console.error('Zone transition error:', err);
       // Force camera to normal state on error
@@ -65,6 +63,7 @@ class ZoneTransition {
       } catch (_unused) {
         // Camera may not exist if scene was destroyed
       }
+      return false;
     } finally {
       // ALWAYS reset state and unfreeze, even on error
       this.transitioning = false;

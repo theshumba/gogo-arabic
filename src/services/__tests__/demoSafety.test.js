@@ -1,0 +1,53 @@
+import { describe, it, expect, vi } from 'vitest';
+import { scopedStorage, resolvePlayMode } from '../playMode.js';
+import { createDemoGuard } from '../../store/demoGuard.js';
+import { findSafeArrival } from '../../game/systems/safeArrival.js';
+
+describe('owner demo boundaries', () => {
+  it('keeps normal keys byte-for-byte intact through demo reads, writes and reset', () => {
+    const values = new Map([['persist:gogo-arabic', 'normal save'], ['gogo_save_1', 'normal slot']]);
+    const raw = { getItem: (k) => values.get(k) ?? null, setItem: (k, v) => values.set(k, v), removeItem: (k) => values.delete(k) };
+    const demo = scopedStorage(raw, 'demo');
+    expect(demo.getItem('persist:gogo-arabic')).toBeNull();
+    demo.setItem('persist:gogo-arabic', 'demo save');
+    demo.setItem('gogo_save_1', 'demo slot');
+    demo.removeItem('gogo_save_1');
+    expect(values.get('persist:gogo-arabic')).toBe('normal save');
+    expect(values.get('gogo_save_1')).toBe('normal slot');
+    expect(scopedStorage(raw, 'normal').getItem('persist:gogo-arabic')).toBe('normal save');
+  });
+
+  it('keeps the mode in this tab across routes, with an explicit normal return', () => {
+    const saved = new Map();
+    const session = { getItem: (k) => saved.get(k), setItem: (k, v) => saved.set(k, v) };
+    expect(resolvePlayMode({ search: '?mode=demo' }, session)).toBe('demo');
+    expect(resolvePlayMode({ search: '' }, session)).toBe('demo');
+    expect(resolvePlayMode({ search: '?mode=normal' }, session)).toBe('normal');
+    expect(resolvePlayMode({ search: '' }, session)).toBe('normal');
+  });
+
+  it('cannot turn answers or skips into learning, achievements, scores or review sync', () => {
+    const next = vi.fn();
+    const run = createDemoGuard(true)({})(next);
+    for (const type of ['vocabulary/updateFsrsCard', 'alphabetProgress/recordPractice', 'achievements/unlock', 'cefrProgress/setCefrLevel', 'placement/recordPlacementResult', 'player/incrementWordsLearned', 'player/addXP', 'quests/recordQuizPassed', 'analyticsEventQueue/enqueue']) run({ type });
+    expect(next).not.toHaveBeenCalled();
+    run({ type: 'quests/completeQuest', payload: 'words_of_oasis' });
+    run({ type: 'demo/completeDemoCheck', payload: 'trial:palm-village' });
+    expect(next).toHaveBeenCalledTimes(2);
+    const normalNext = vi.fn();
+    createDemoGuard(false)({})(normalNext)({ type: 'vocabulary/updateFsrsCard' });
+    expect(normalNext).toHaveBeenCalledTimes(1);
+  });
+
+  it('finds a walkable arrival when the preferred tile is a wall or isolated pocket', () => {
+    const blocked = new Set(['2,2', '1,2', '2,1', '3,2', '2,3']);
+    const result = findSafeArrival({ width: 7, height: 7, preferred: { x: 2, y: 2 }, isBlocked: (x, y) => blocked.has(`${x},${y}`) });
+    const tile = { x: Math.floor(result.x / 64), y: Math.floor(result.y / 64) };
+    expect(blocked.has(`${tile.x},${tile.y}`)).toBe(false);
+    expect([result.x % 64, result.y % 64]).toEqual([32, 32]);
+  });
+
+  it('refuses a world with no safe arrival', () => {
+    expect(() => findSafeArrival({ width: 4, height: 4, preferred: { x: 1, y: 1 }, isBlocked: () => true })).toThrow('no safe arrival');
+  });
+});

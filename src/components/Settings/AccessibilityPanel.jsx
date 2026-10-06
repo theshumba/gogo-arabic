@@ -1,3 +1,4 @@
+import { gameStorage } from '../../services/playMode.js';
 /**
  * AccessibilityPanel.jsx
  * Settings panel for accessibility options:
@@ -40,7 +41,7 @@ const FONT_SCALE_STEP = 0.1;
 const DYSLEXIA_KEY = 'gogo-a11y-dyslexia-font';
 
 function readDyslexia() {
-  try { return localStorage.getItem(DYSLEXIA_KEY) === 'true'; } catch { return false; }
+  try { return gameStorage.getItem(DYSLEXIA_KEY) === 'true'; } catch { return false; }
 }
 
 export default function AccessibilityPanel({ onBack }) {
@@ -55,7 +56,7 @@ export default function AccessibilityPanel({ onBack }) {
   const toggleDyslexiaFont = () => {
     const next = !dyslexiaFont;
     setDyslexiaFont(next);
-    try { localStorage.setItem(DYSLEXIA_KEY, String(next)); } catch { /* quota */ }
+    try { gameStorage.setItem(DYSLEXIA_KEY, String(next)); } catch { /* quota */ }
     document.documentElement.setAttribute('data-dyslexia-font', String(next));
   };
 

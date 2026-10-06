@@ -1,3 +1,5 @@
+import { IS_DEMO } from './services/playMode.js';
+import { initializeOwnerDemo } from './services/ownerDemo.js';
 import { useState } from 'react';
 import ReactDOM from 'react-dom/client';
 import { Provider } from 'react-redux';
@@ -24,11 +26,16 @@ import UpdatePrompt from './components/UI/UpdatePrompt.jsx';
 
 // Initialise PostHog BEFORE any store.dispatch — boot-time events must not be lost
 // (RESEARCH Pitfall 5). Graceful no-op when VITE_POSTHOG_KEY is empty.
-initPostHog();
+if (!IS_DEMO) initPostHog();
 
 // Wire the Phaser EventBus -> PostHog relay (Plan 03 fills in the event handlers;
 // today this is a no-op so we own the call-site and avoid touching main.jsx again).
-initTelemetryEventBusRelay(store);
+if (!IS_DEMO) initTelemetryEventBusRelay(store);
+
+if (import.meta.env.DEV) {
+  window.__GOGO_STORE__ = store;
+  window.__GOGO_PERSISTOR__ = persistor;
+}
 
 // Initialize app state on boot
 store.dispatch(initializeQuests(questsData));
@@ -43,7 +50,8 @@ persistor.subscribe(() => {
   const { bootstrapped } = persistor.getState();
   if (bootstrapped && !skillTreeInitCalled) {
     skillTreeInitCalled = true;
-    initializeSkillTree(store);
+    if (IS_DEMO) initializeOwnerDemo(store);
+    else initializeSkillTree(store);
   }
 });
 
@@ -116,4 +124,4 @@ registerSW(() => {
 requestPersistentStorage();
 
 // Initialize offline FSRS sync — replays queued reviews when back online
-initOfflineSync(store);
+if (!IS_DEMO) initOfflineSync(store);

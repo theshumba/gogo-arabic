@@ -1,7 +1,8 @@
+import { gameStorage, IS_DEMO } from './playMode.js';
 const API_BASE = '/api';
 
 function getHeaders() {
-  const token = localStorage.getItem('token');
+  const token = gameStorage.getItem('token');
   return {
     'Content-Type': 'application/json',
     ...(token ? { Authorization: `Bearer ${token}` } : {}),
@@ -9,6 +10,7 @@ function getHeaders() {
 }
 
 async function request(path, options = {}) {
+  if (IS_DEMO) throw new Error('Cloud saving is unavailable in the demo. Use a local demo backup.');
   try {
     const res = await fetch(`${API_BASE}${path}`, {
       ...options,

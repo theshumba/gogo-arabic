@@ -1,0 +1,1719 @@
+{
+  "scope": {
+    "campaignWorlds": 8,
+    "campaignDistricts": 48,
+    "campaignMaps": [
+      240,
+      360
+    ],
+    "postStoryDestinations": 16,
+    "postStoryMaps": [
+      64,
+      96
+    ],
+    "reviewedCampaignWords": [
+      800,
+      1200
+    ]
+  },
+  "worlds": [
+    {
+      "id": "oasis_village",
+      "name": "Oasis Village",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "scholar_house_interior",
+        "merchant_house_interior",
+        "oasis_guild_interior"
+      ],
+      "authoredNPCsInExterior": 4,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "ancient_library",
+      "name": "Ancient Library",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "library_archive_interior",
+        "library_study_interior"
+      ],
+      "authoredNPCsInExterior": 2,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "desert_marketplace",
+      "name": "Desert Marketplace",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "market_warehouse_interior",
+        "spice_shop_interior",
+        "textile_shop_interior"
+      ],
+      "authoredNPCsInExterior": 3,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "farmland",
+      "name": "Farmland",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "farmhouse_interior"
+      ],
+      "authoredNPCsInExterior": 2,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "bedouin_camp",
+      "name": "Bedouin Camp",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "bedouin_tent_interior"
+      ],
+      "authoredNPCsInExterior": 3,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "mountain_village",
+      "name": "Mountain Village",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "mountain_home_interior",
+        "mountain_mosque_interior"
+      ],
+      "authoredNPCsInExterior": 3,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "coastal_port",
+      "name": "Coastal Port",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "port_tavern_interior",
+        "port_warehouse_interior"
+      ],
+      "authoredNPCsInExterior": 3,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "royal_palace",
+      "name": "Royal Palace",
+      "kind": "campaign",
+      "sourceStatus": "legacy-exterior-and-interiors",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [
+        "palace_throne_interior"
+      ],
+      "authoredNPCsInExterior": 4,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "baghdad",
+      "name": "Baghdad (House of Wisdom)",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "cordoba",
+      "name": "Cordoba (Al-Andalus)",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "timbuktu",
+      "name": "Timbuktu",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "damascus",
+      "name": "Damascus",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "fez",
+      "name": "Fez",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "samarkand",
+      "name": "Samarkand",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "granada",
+      "name": "Granada",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "star_oasis",
+      "name": "Star Oasis",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "mountain_of_words",
+      "name": "Mountain of Words",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "sea_of_ink",
+      "name": "Sea of Ink",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "forest_of_tales",
+      "name": "Forest of Tales",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "desert_of_silence",
+      "name": "Desert of Silence",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "merchants_island",
+      "name": "Merchants' Island",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "fortress_of_secrets",
+      "name": "Fortress of Secrets",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    },
+    {
+      "id": "garden_of_spirits",
+      "name": "Garden of Spirits",
+      "kind": "post-story",
+      "sourceStatus": "placeholder",
+      "exteriorsPresent": 1,
+      "connectedInteriorIds": [],
+      "authoredNPCsInExterior": 0,
+      "expandedDistrictsComplete": 0,
+      "expandedMapsComplete": 0,
+      "releaseReady": false,
+      "humanLanguageReview": "not recorded",
+      "humanSceneReview": "not inferred from source"
+    }
+  ],
+  "story": {
+    "runtimeQuestSource": "src/data/quests.json",
+    "runtimeQuestCount": 133,
+    "authoredMainQuestSource": "src/data/mainQuestline.js",
+    "authoredMainQuestCount": 20,
+    "authoredMainQuestWired": false,
+    "routeDependencies": [
+      {
+        "zoneId": "oasis_village",
+        "unlock": null,
+        "exits": [
+          {
+            "id": "oasis-to-library",
+            "edge": "north",
+            "tileRange": [
+              24,
+              26
+            ],
+            "targetZone": "ancient_library",
+            "targetEntry": "from_oasis",
+            "label": "Ancient Library",
+            "labelArabic": "المَكتَبَة القَديمَة"
+          }
+        ]
+      },
+      {
+        "zoneId": "ancient_library",
+        "unlock": {
+          "quest": "words_of_oasis"
+        },
+        "exits": [
+          {
+            "id": "library-to-oasis",
+            "edge": "south",
+            "tileRange": [
+              15,
+              19
+            ],
+            "targetZone": "oasis_village",
+            "targetEntry": "from_library",
+            "label": "Oasis Village",
+            "labelArabic": "واحَة الحُروف"
+          },
+          {
+            "id": "library-to-marketplace",
+            "edge": "east",
+            "tileRange": [
+              12,
+              18
+            ],
+            "targetZone": "desert_marketplace",
+            "targetEntry": "from_library",
+            "label": "Desert Marketplace",
+            "labelArabic": "سوق الصَّحراء"
+          }
+        ]
+      },
+      {
+        "zoneId": "desert_marketplace",
+        "unlock": {
+          "quest": "master_of_letters",
+          "minLevel": 5
+        },
+        "exits": [
+          {
+            "id": "market-to-library",
+            "edge": "west",
+            "tileRange": [
+              16,
+              18
+            ],
+            "targetZone": "ancient_library",
+            "targetEntry": "from_marketplace",
+            "label": "Ancient Library",
+            "labelArabic": "المَكتَبَة القَديمَة"
+          },
+          {
+            "id": "market-to-farmland",
+            "edge": "north",
+            "tileRange": [
+              19,
+              21
+            ],
+            "targetZone": "farmland",
+            "targetEntry": "from_marketplace",
+            "label": "Farmland",
+            "labelArabic": "الأَرض الزِّراعِيَّة"
+          }
+        ]
+      },
+      {
+        "zoneId": "farmland",
+        "unlock": {
+          "quest": "merchant_master",
+          "minLevel": 8,
+          "minWords": 400
+        },
+        "exits": [
+          {
+            "id": "farm-to-marketplace",
+            "edge": "south",
+            "tileRange": [
+              19,
+              21
+            ],
+            "targetZone": "desert_marketplace",
+            "targetEntry": "from_farmland",
+            "label": "Desert Marketplace",
+            "labelArabic": "سوق الصَّحراء"
+          },
+          {
+            "id": "farm-to-bedouin",
+            "edge": "east",
+            "tileRange": [
+              16,
+              18
+            ],
+            "targetZone": "bedouin_camp",
+            "targetEntry": "from_farmland",
+            "label": "Bedouin Camp",
+            "labelArabic": "مُخَيَّم البَدو"
+          }
+        ]
+      },
+      {
+        "zoneId": "bedouin_camp",
+        "unlock": {
+          "quest": "natures_scholar",
+          "minLevel": 11,
+          "minWords": 600
+        },
+        "exits": [
+          {
+            "id": "bedouin-to-farmland",
+            "edge": "west",
+            "tileRange": [
+              11,
+              15
+            ],
+            "targetZone": "farmland",
+            "targetEntry": "from_bedouin",
+            "label": "Farmland",
+            "labelArabic": "الأَرض الزِّراعِيَّة"
+          },
+          {
+            "id": "bedouin-to-mountain",
+            "edge": "north",
+            "tileRange": [
+              15,
+              19
+            ],
+            "targetZone": "mountain_village",
+            "targetEntry": "from_bedouin",
+            "label": "Mountain Village",
+            "labelArabic": "قَرية الجَبَل"
+          }
+        ]
+      },
+      {
+        "zoneId": "mountain_village",
+        "unlock": {
+          "quest": "tales_of_desert",
+          "minLevel": 14,
+          "minWords": 800
+        },
+        "exits": [
+          {
+            "id": "mountain-to-bedouin",
+            "edge": "south",
+            "tileRange": [
+              17,
+              23
+            ],
+            "targetZone": "bedouin_camp",
+            "targetEntry": "from_mountain",
+            "label": "Bedouin Camp",
+            "labelArabic": "مُخَيَّم البَدو"
+          },
+          {
+            "id": "mountain-to-port",
+            "edge": "east",
+            "tileRange": [
+              12,
+              18
+            ],
+            "targetZone": "coastal_port",
+            "targetEntry": "from_mountain",
+            "label": "Coastal Port",
+            "labelArabic": "المِيناء"
+          }
+        ]
+      },
+      {
+        "zoneId": "coastal_port",
+        "unlock": {
+          "quest": "mountain_wisdom",
+          "minLevel": 17,
+          "minWords": 1200
+        },
+        "exits": [
+          {
+            "id": "port-to-mountain",
+            "edge": "west",
+            "tileRange": [
+              15,
+              19
+            ],
+            "targetZone": "mountain_village",
+            "targetEntry": "from_port",
+            "label": "Mountain Village",
+            "labelArabic": "قَرية الجَبَل"
+          },
+          {
+            "id": "port-to-palace",
+            "edge": "north",
+            "tileRange": [
+              19,
+              25
+            ],
+            "targetZone": "royal_palace",
+            "targetEntry": "from_port",
+            "label": "Royal Palace",
+            "labelArabic": "القَصر المَلَكي"
+          }
+        ]
+      },
+      {
+        "zoneId": "royal_palace",
+        "unlock": {
+          "quest": "port_of_knowledge",
+          "minLevel": 20,
+          "minWords": 1600
+        },
+        "exits": [
+          {
+            "id": "palace-to-port",
+            "edge": "south",
+            "tileRange": [
+              24,
+              26
+            ],
+            "targetZone": "coastal_port",
+            "targetEntry": "from_palace",
+            "label": "Coastal Port",
+            "labelArabic": "المِيناء"
+          }
+        ]
+      }
+    ],
+    "runtimeQuestDependencies": [
+      {
+        "id": "tutorial_welcome",
+        "zone": "oasis_village",
+        "prerequisites": []
+      },
+      {
+        "id": "discover_first_words",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "tutorial_welcome"
+        ]
+      },
+      {
+        "id": "learn_first_letters",
+        "zone": "oasis_village",
+        "prerequisites": []
+      },
+      {
+        "id": "greetings_of_oasis",
+        "zone": "oasis_village",
+        "prerequisites": []
+      },
+      {
+        "id": "market_talk",
+        "zone": "oasis_village",
+        "prerequisites": []
+      },
+      {
+        "id": "quiz_challenge",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "words_of_oasis",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "learn_first_letters",
+          "greetings_of_oasis",
+          "market_talk",
+          "quiz_challenge"
+        ]
+      },
+      {
+        "id": "library_numbers",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "library_colors",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "scribe_phrases",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "master_of_letters",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "library_numbers",
+          "library_colors",
+          "scribe_phrases"
+        ]
+      },
+      {
+        "id": "spice_knowledge",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "trader_bargains",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "guard_directions",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "merchant_master",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "spice_knowledge",
+          "trader_bargains",
+          "guard_directions"
+        ]
+      },
+      {
+        "id": "farm_nature",
+        "zone": "farmland",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "farm_animals",
+        "zone": "farmland",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "farm_verbs",
+        "zone": "farmland",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "natures_scholar",
+        "zone": "farmland",
+        "prerequisites": [
+          "farm_nature",
+          "farm_animals",
+          "farm_verbs"
+        ]
+      },
+      {
+        "id": "bedouin_time",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "natures_scholar"
+        ]
+      },
+      {
+        "id": "bedouin_stories",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "natures_scholar"
+        ]
+      },
+      {
+        "id": "wanderer_verbs",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "natures_scholar"
+        ]
+      },
+      {
+        "id": "tales_of_desert",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "bedouin_time",
+          "bedouin_stories",
+          "wanderer_verbs"
+        ]
+      },
+      {
+        "id": "mountain_clothing",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "tales_of_desert"
+        ]
+      },
+      {
+        "id": "mountain_healing",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "tales_of_desert"
+        ]
+      },
+      {
+        "id": "mountain_paths",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "tales_of_desert"
+        ]
+      },
+      {
+        "id": "mountain_wisdom",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_clothing",
+          "mountain_healing",
+          "mountain_paths"
+        ]
+      },
+      {
+        "id": "port_navigation",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "port_market",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "port_smithing",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "port_of_knowledge",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_navigation",
+          "port_market",
+          "port_smithing"
+        ]
+      },
+      {
+        "id": "palace_wisdom",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "palace_colors",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "palace_poetry",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "palace_faith",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "master_of_arabic",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "palace_wisdom",
+          "palace_colors",
+          "palace_poetry",
+          "palace_faith"
+        ]
+      },
+      {
+        "id": "explore_oasis",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "tutorial_welcome"
+        ]
+      },
+      {
+        "id": "explore_marketplace",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "explore_all_zones",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "color_collector",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "greeting_collector",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "verb_collector",
+        "zone": "farmland",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "review_master_1",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "review_master_2",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "review_master_1"
+        ]
+      },
+      {
+        "id": "review_master_3",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "review_master_2"
+        ]
+      },
+      {
+        "id": "elder_wisdom",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "merchant_tales",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "poetry_listener",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "quiz_master_1",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "quiz_master_2",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "quiz_master_1"
+        ]
+      },
+      {
+        "id": "sentence_builder",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "library_numbers"
+        ]
+      },
+      {
+        "id": "speed_learner",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "alphabet_master",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "learn_first_letters"
+        ]
+      },
+      {
+        "id": "treasure_hunter",
+        "zone": "oasis_village",
+        "prerequisites": []
+      },
+      {
+        "id": "scholars_dilemma",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "scholars_dilemma_aftermath",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "scholars_dilemma"
+        ]
+      },
+      {
+        "id": "desert_crossing",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "tales_of_desert"
+        ]
+      },
+      {
+        "id": "desert_crossing_convergence",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "desert_crossing"
+        ]
+      },
+      {
+        "id": "palace_audience",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "palace_audience_convergence",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "palace_audience"
+        ]
+      },
+      {
+        "id": "library_lost_chapter",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "library_numbers",
+          "library_colors"
+        ]
+      },
+      {
+        "id": "marketplace_rivalry",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "spice_knowledge",
+          "trader_bargains"
+        ]
+      },
+      {
+        "id": "bedouin_star_map",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "bedouin_stories"
+        ]
+      },
+      {
+        "id": "mountain_healer_trial",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_healing"
+        ]
+      },
+      {
+        "id": "act_1_manuscript_call",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "act_2_library_cipher",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "act_1_manuscript_call"
+        ]
+      },
+      {
+        "id": "act_3_market_bargain_scroll",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "act_2_library_cipher"
+        ]
+      },
+      {
+        "id": "act_4_farmland_harvest_clue",
+        "zone": "farmland",
+        "prerequisites": [
+          "act_3_market_bargain_scroll"
+        ]
+      },
+      {
+        "id": "act_5_bedouin_night_vision",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "act_4_farmland_harvest_clue"
+        ]
+      },
+      {
+        "id": "act_6_mountain_healer_secret",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "act_5_bedouin_night_vision"
+        ]
+      },
+      {
+        "id": "act_7_port_navigator_compass",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "act_6_mountain_healer_secret"
+        ]
+      },
+      {
+        "id": "act_8_palace_final_assembly",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "act_7_port_navigator_compass"
+        ]
+      },
+      {
+        "id": "sq_oasis_water_blessing",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "sq_oasis_lost_scroll",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "sq_library_ink_supply",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "sq_library_midnight_number",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "sq_market_spice_names",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "sq_market_fair_price",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "sq_farm_harvest_song",
+        "zone": "farmland",
+        "prerequisites": [
+          "natures_scholar"
+        ]
+      },
+      {
+        "id": "sq_farm_animal_care",
+        "zone": "farmland",
+        "prerequisites": [
+          "natures_scholar"
+        ]
+      },
+      {
+        "id": "sq_bedouin_star_tale",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "tales_of_desert"
+        ]
+      },
+      {
+        "id": "sq_bedouin_guest_rite",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "tales_of_desert"
+        ]
+      },
+      {
+        "id": "sq_mountain_herb_names",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "sq_mountain_path_markers",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "sq_port_trade_manifest",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "sq_port_fishermans_blessing",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "sq_palace_calligraphy_test",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "master_of_arabic"
+        ]
+      },
+      {
+        "id": "sq_palace_royal_poet",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "master_of_arabic"
+        ]
+      },
+      {
+        "id": "companion_quest_amira",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "companion_quest_khalid",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "companion_quest_zahra",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "companion_quest_omar",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "companion_quest_layla",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "master_of_letters"
+        ]
+      },
+      {
+        "id": "companion_quest_hassan",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "companion_quest_fatima",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "master_of_arabic"
+        ]
+      },
+      {
+        "id": "companion_quest_ali",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "companion_quest_maryam",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "companion_quest_samir",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "companion_quest_nadia",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "companion_quest_tariq",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "master_of_arabic"
+        ]
+      },
+      {
+        "id": "path_scholar_first_quest",
+        "zone": "sacred_library",
+        "prerequisites": [
+          "tutorial_welcome"
+        ]
+      },
+      {
+        "id": "path_traveler_first_quest",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "tutorial_welcome"
+        ]
+      },
+      {
+        "id": "path_historian_first_quest",
+        "zone": "ancient_ruins",
+        "prerequisites": [
+          "tutorial_welcome"
+        ]
+      },
+      {
+        "id": "sq_oasis_blessing_ritual",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "sq_oasis_elder_message",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "words_of_oasis"
+        ]
+      },
+      {
+        "id": "fq_scholars_oasis_debate",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "greetings_of_oasis"
+        ]
+      },
+      {
+        "id": "challenge_oasis_vocab_sprint",
+        "zone": "oasis_village",
+        "prerequisites": [
+          "quiz_challenge"
+        ]
+      },
+      {
+        "id": "sq_library_restoration",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "library_numbers"
+        ]
+      },
+      {
+        "id": "fq_scholars_cipher_scroll",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "scribe_phrases"
+        ]
+      },
+      {
+        "id": "craft_library_binding",
+        "zone": "ancient_library",
+        "prerequisites": [
+          "library_colors"
+        ]
+      },
+      {
+        "id": "sq_market_lost_cargo",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "market_talk"
+        ]
+      },
+      {
+        "id": "fq_merchants_trade_agreement",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "merchant_master"
+        ]
+      },
+      {
+        "id": "craft_market_spice_blend",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "spice_knowledge"
+        ]
+      },
+      {
+        "id": "challenge_market_price_quiz",
+        "zone": "desert_marketplace",
+        "prerequisites": [
+          "spice_knowledge"
+        ]
+      },
+      {
+        "id": "sq_farm_missing_tools",
+        "zone": "farmland",
+        "prerequisites": [
+          "farm_nature"
+        ]
+      },
+      {
+        "id": "fq_artisans_plow_repair",
+        "zone": "farmland",
+        "prerequisites": [
+          "farm_verbs"
+        ]
+      },
+      {
+        "id": "craft_farm_basket_weave",
+        "zone": "farmland",
+        "prerequisites": [
+          "farm_animals"
+        ]
+      },
+      {
+        "id": "sq_bedouin_lost_camel",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "bedouin_stories"
+        ]
+      },
+      {
+        "id": "fq_travelers_trade_route",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "wanderer_verbs"
+        ]
+      },
+      {
+        "id": "craft_bedouin_rope_making",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "bedouin_time"
+        ]
+      },
+      {
+        "id": "challenge_bedouin_star_names",
+        "zone": "bedouin_camp",
+        "prerequisites": [
+          "sq_bedouin_star_tale"
+        ]
+      },
+      {
+        "id": "sq_mountain_hidden_spring",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_paths"
+        ]
+      },
+      {
+        "id": "fq_guardians_mountain_patrol",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_wisdom"
+        ]
+      },
+      {
+        "id": "fq_artisans_mountain_forge",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_clothing"
+        ]
+      },
+      {
+        "id": "craft_mountain_herbal_salve",
+        "zone": "mountain_village",
+        "prerequisites": [
+          "mountain_healing"
+        ]
+      },
+      {
+        "id": "sq_port_missing_cargo",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_navigation"
+        ]
+      },
+      {
+        "id": "fq_merchants_port_ledger",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_market"
+        ]
+      },
+      {
+        "id": "fq_travelers_sea_journal",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_of_knowledge"
+        ]
+      },
+      {
+        "id": "challenge_port_sailor_vocab",
+        "zone": "coastal_port",
+        "prerequisites": [
+          "port_market"
+        ]
+      },
+      {
+        "id": "sq_palace_lost_manuscript",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "palace_wisdom"
+        ]
+      },
+      {
+        "id": "sq_palace_court_petition",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "palace_colors"
+        ]
+      },
+      {
+        "id": "fq_scholars_royal_library",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "master_of_arabic"
+        ]
+      },
+      {
+        "id": "challenge_palace_court_language",
+        "zone": "royal_palace",
+        "prerequisites": [
+          "palace_poetry"
+        ]
+      }
+    ],
+    "authoredMainQuestDependencies": [
+      {
+        "id": "main_1",
+        "zone": "oasis-village",
+        "prerequisites": []
+      },
+      {
+        "id": "main_2",
+        "zone": "oasis-village",
+        "prerequisites": [
+          "main_1"
+        ]
+      },
+      {
+        "id": "main_3",
+        "zone": "ancient-library",
+        "prerequisites": [
+          "main_2"
+        ]
+      },
+      {
+        "id": "main_4",
+        "zone": "ancient-library",
+        "prerequisites": [
+          "main_3"
+        ]
+      },
+      {
+        "id": "main_5",
+        "zone": "desert-marketplace",
+        "prerequisites": [
+          "main_4"
+        ]
+      },
+      {
+        "id": "main_6",
+        "zone": "desert-marketplace",
+        "prerequisites": [
+          "main_5"
+        ]
+      },
+      {
+        "id": "main_7",
+        "zone": "bedouin-camp",
+        "prerequisites": [
+          "main_6"
+        ]
+      },
+      {
+        "id": "main_8",
+        "zone": "bedouin-camp",
+        "prerequisites": [
+          "main_7"
+        ]
+      },
+      {
+        "id": "main_9",
+        "zone": "royal-palace",
+        "prerequisites": [
+          "main_8"
+        ]
+      },
+      {
+        "id": "main_10",
+        "zone": "royal-palace",
+        "prerequisites": [
+          "main_9"
+        ]
+      },
+      {
+        "id": "main_11",
+        "zone": "mountain-pass",
+        "prerequisites": [
+          "main_10"
+        ]
+      },
+      {
+        "id": "main_12",
+        "zone": "mountain-pass",
+        "prerequisites": [
+          "main_11"
+        ]
+      },
+      {
+        "id": "main_13",
+        "zone": "coastal-port",
+        "prerequisites": [
+          "main_12"
+        ]
+      },
+      {
+        "id": "main_14",
+        "zone": "coastal-port",
+        "prerequisites": [
+          "main_13"
+        ]
+      },
+      {
+        "id": "main_15",
+        "zone": "hidden-oasis",
+        "prerequisites": [
+          "main_14"
+        ]
+      },
+      {
+        "id": "main_16",
+        "zone": "hidden-oasis",
+        "prerequisites": [
+          "main_15"
+        ]
+      },
+      {
+        "id": "main_17",
+        "zone": "oasis-village",
+        "prerequisites": [
+          "main_16"
+        ]
+      },
+      {
+        "id": "main_18",
+        "zone": "desert-marketplace",
+        "prerequisites": [
+          "main_17"
+        ]
+      },
+      {
+        "id": "main_19",
+        "zone": "mountain-pass",
+        "prerequisites": [
+          "main_18"
+        ]
+      },
+      {
+        "id": "main_20",
+        "zone": "oasis-village",
+        "prerequisites": [
+          "main_19"
+        ]
+      }
+    ]
+  },
+  "learning": {
+    "approvedOpening": "experiments/five/shared/core.js",
+    "campaignIntegration": "pending",
+    "qualifiedReview": "pending",
+    "measuredPlaytime": "pending"
+  }
+}

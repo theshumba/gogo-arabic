@@ -1,3 +1,6 @@
+import { IS_DEMO } from '../../services/playMode.js';
+import { store } from '../../store/store.js';
+import { loadZoneAssets } from '../../data/zoneAssetManifests.js';
 import Phaser from 'phaser';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
@@ -132,7 +135,11 @@ export class BootScene extends Phaser.Scene {
     // Generate pixel art panel textures for NineSlice use
     this._generatePanelTextures();
 
-    this.scene.start('WorldScene');
+    if (IS_DEMO && store.getState().player.currentZone !== 'oasis_village') {
+      loadZoneAssets(this, store.getState().player.currentZone).then(() => this.scene.start('WorldScene')).catch(() => {
+        window.location.assign(`${import.meta.env.BASE_URL}?mode=demo`);
+      });
+    } else this.scene.start('WorldScene');
     EventBus.emit(EVENTS.SCENE_READY);
   }
 

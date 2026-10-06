@@ -1,3 +1,4 @@
+import { IS_DEMO } from '../../services/playMode.js';
 import Phaser from 'phaser';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
@@ -352,7 +353,7 @@ export class InteractableManager {
         EventBus.emit(EVENTS.CHEST_EMPTY, { id: obj.id });
       }
     } else if (obj.type === 'door') {
-      let isLocked = obj.locked;
+      let isLocked = IS_DEMO ? false : obj.locked;
       if (isLocked && obj.unlockFlag) {
         const state = store.getState();
         const flagValue = state.narrative?.storyFlags?.[obj.unlockFlag];

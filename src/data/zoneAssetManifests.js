@@ -194,7 +194,20 @@ export async function loadZoneAssets(scene, zoneId) {
 
   if (toLoad.length === 0) return; // All cached from previous visit
 
-  return new Promise((resolve) => {
+  return new Promise((resolve, reject) => {
+    const keys = new Set(toLoad.map((asset) => asset.key));
+    const failed = new Set();
+    const onError = (file) => { if (keys.has(file.key)) failed.add(file.key); };
+    let timer;
+    const finish = () => {
+      clearTimeout(timer);
+      scene.load.off('loaderror', onError);
+      scene.load.off('complete', finish);
+      const missing = toLoad.filter((asset) => !scene.textures.exists(asset.key));
+      if (failed.size || missing.length) reject(new Error(`World assets unavailable: ${[...failed, ...missing.map((a) => a.key)].join(', ')}`));
+      else resolve();
+    };
+    scene.load.on('loaderror', onError);
     toLoad.forEach((asset) => {
       if (asset.type === 'spritesheet') {
         scene.load.spritesheet(asset.key, asset.path, {
@@ -205,7 +218,8 @@ export async function loadZoneAssets(scene, zoneId) {
         scene.load.image(asset.key, asset.path);
       }
     });
-    scene.load.once('complete', resolve);
+    scene.load.once('complete', finish);
+    timer = setTimeout(finish, 15000);
     scene.load.start();
   });
 }

@@ -1,3 +1,4 @@
+import { gameStorage } from '../playMode.js';
 /**
  * Redux-Persist Storage Migrations
  *
@@ -48,7 +49,7 @@ const migrations = {
       Promise.resolve().then(() => {
         try {
           const rootKey = 'persist:gogo-arabic';
-          const oldData = localStorage.getItem(rootKey);
+          const oldData = gameStorage.getItem(rootKey);
 
           if (oldData) {
             const parsed = JSON.parse(oldData);
@@ -59,7 +60,7 @@ const migrations = {
             delete parsed.battle;
 
             // Write back the cleaned root key
-            localStorage.setItem(rootKey, JSON.stringify(parsed));
+            gameStorage.setItem(rootKey, JSON.stringify(parsed));
             if (import.meta.env.DEV) {
               // eslint-disable-next-line no-console
               console.log('[Migration] Cleaned up old localStorage vocabulary + battle data');
@@ -194,7 +195,7 @@ const migrations = {
     Promise.resolve().then(() => {
       try {
         const rootKey = 'persist:gogo-arabic';
-        const oldData = localStorage.getItem(rootKey);
+        const oldData = gameStorage.getItem(rootKey);
 
         if (oldData) {
           const parsed = JSON.parse(oldData);
@@ -202,7 +203,7 @@ const migrations = {
           // Remove worldState from root localStorage persist (now in IndexedDB)
           delete parsed.worldState;
 
-          localStorage.setItem(rootKey, JSON.stringify(parsed));
+          gameStorage.setItem(rootKey, JSON.stringify(parsed));
           if (import.meta.env.DEV) {
             // eslint-disable-next-line no-console
             console.log('[Migration] Cleaned up old localStorage worldState data');
@@ -230,11 +231,11 @@ const migrations = {
     Promise.resolve().then(() => {
       try {
         const rootKey = 'persist:gogo-arabic';
-        const oldData = localStorage.getItem(rootKey);
+        const oldData = gameStorage.getItem(rootKey);
         if (oldData) {
           const parsed = JSON.parse(oldData);
           delete parsed.faction;
-          localStorage.setItem(rootKey, JSON.stringify(parsed));
+          gameStorage.setItem(rootKey, JSON.stringify(parsed));
           if (import.meta.env.DEV) {
             // eslint-disable-next-line no-console
             console.log('[Migration] Cleaned up old localStorage faction data');
@@ -263,12 +264,12 @@ const migrations = {
     Promise.resolve().then(() => {
       try {
         const rootKey = 'persist:gogo-arabic';
-        const oldData = localStorage.getItem(rootKey);
+        const oldData = gameStorage.getItem(rootKey);
         if (oldData) {
           const parsed = JSON.parse(oldData);
           if (parsed.poetry) {
             delete parsed.poetry;
-            localStorage.setItem(rootKey, JSON.stringify(parsed));
+            gameStorage.setItem(rootKey, JSON.stringify(parsed));
             if (import.meta.env.DEV) {
               // eslint-disable-next-line no-console
               console.log('[Migration] Cleaned up old localStorage poetry data');

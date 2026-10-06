@@ -1,3 +1,4 @@
+import { gameStorage } from './playMode.js';
 /**
  * multiProfileLeaderboardService.js — Phase 91
  *
@@ -35,7 +36,7 @@ export const LEADERBOARD_CATEGORIES = {
 
 function loadJSON(key) {
   try {
-    const raw = localStorage.getItem(key);
+    const raw = gameStorage.getItem(key);
     return raw ? JSON.parse(raw) : null;
   } catch {
     return null;
@@ -44,7 +45,7 @@ function loadJSON(key) {
 
 function saveJSON(key, data) {
   try {
-    localStorage.setItem(key, JSON.stringify(data));
+    gameStorage.setItem(key, JSON.stringify(data));
   } catch {
     // Storage full or unavailable — silently fail
   }
@@ -196,7 +197,7 @@ export function getPlayerBests(playerName) {
  * Clear all leaderboard data.
  */
 export function clearLeaderboards() {
-  localStorage.removeItem(LEADERBOARDS_KEY);
+  gameStorage.removeItem(LEADERBOARDS_KEY);
 }
 
 // ============================================================

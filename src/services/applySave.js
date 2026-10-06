@@ -1,3 +1,4 @@
+import { PLAY_MODE, modeURL } from './playMode.js';
 import { store, persistor } from '../store/store.js';
 import { loadSave } from '../store/loadSave.js';
 
@@ -9,7 +10,7 @@ import { loadSave } from '../store/loadSave.js';
 export async function applySave(data) {
   store.dispatch(loadSave(data));
   await persistor.flush();
-  window.location.assign(`${import.meta.env.BASE_URL}game`);
+  window.location.assign(modeURL(PLAY_MODE, 'game'));
 }
 
 /**

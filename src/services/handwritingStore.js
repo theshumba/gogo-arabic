@@ -1,3 +1,4 @@
+import { gameStorage } from './playMode.js';
 /**
  * handwritingStore.js — Data layer for Arabic handwriting practice
  *
@@ -13,7 +14,7 @@ const STORAGE_KEY = 'gogo_handwriting_data';
  */
 export function loadHandwritingData() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = gameStorage.getItem(STORAGE_KEY);
     return raw ? JSON.parse(raw) : {};
   } catch {
     return {};
@@ -26,7 +27,7 @@ export function loadHandwritingData() {
  */
 function persistData(data) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    gameStorage.setItem(STORAGE_KEY, JSON.stringify(data));
   } catch {
     // Storage full — silently fail
   }
@@ -188,7 +189,7 @@ export function getHandwritingSummary() {
  */
 export function clearHandwritingData() {
   try {
-    localStorage.removeItem(STORAGE_KEY);
+    gameStorage.removeItem(STORAGE_KEY);
   } catch {
     // noop
   }

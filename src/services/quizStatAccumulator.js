@@ -1,3 +1,4 @@
+import { gameStorage } from './playMode.js';
 /**
  * QuizStatAccumulator
  * localStorage-based quiz statistics service.
@@ -9,7 +10,7 @@ const MIN_SESSIONS_FOR_DISPLAY = 3;
 
 function _getStore() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = gameStorage.getItem(STORAGE_KEY);
     if (raw) return JSON.parse(raw);
   } catch {
     // Corrupted — reset
@@ -19,7 +20,7 @@ function _getStore() {
 
 function _setStore(data) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    gameStorage.setItem(STORAGE_KEY, JSON.stringify(data));
   } catch {
     // localStorage full — fail silently
   }
@@ -84,5 +85,5 @@ export function getStatsCount() {
 }
 
 export function resetStats() {
-  localStorage.removeItem(STORAGE_KEY);
+  gameStorage.removeItem(STORAGE_KEY);
 }

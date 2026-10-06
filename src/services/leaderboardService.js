@@ -1,3 +1,4 @@
+import { gameStorage } from './playMode.js';
 /**
  * leaderboardService.js
  * Anonymous localStorage leaderboard that accumulates weekly stats and computes
@@ -36,7 +37,7 @@ export function getWeekId(date) {
  */
 export function loadLeaderboardData() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const raw = gameStorage.getItem(STORAGE_KEY);
     if (!raw) return { weeklySnapshots: [], currentWeek: null };
     const parsed = JSON.parse(raw);
     return {
@@ -54,7 +55,7 @@ export function loadLeaderboardData() {
  */
 export function saveLeaderboardData(data) {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+    gameStorage.setItem(STORAGE_KEY, JSON.stringify(data));
   } catch {
     // Storage full or unavailable — silently fail
   }
@@ -136,5 +137,5 @@ export function calculatePercentile(currentStats) {
  * Reset leaderboard data (for testing or user request).
  */
 export function resetLeaderboardData() {
-  localStorage.removeItem(STORAGE_KEY);
+  gameStorage.removeItem(STORAGE_KEY);
 }

@@ -1,6 +1,9 @@
 import { configureStore, combineReducers } from '@reduxjs/toolkit';
 import { persistStore, persistReducer } from 'redux-persist';
 import storage from 'redux-persist/lib/storage';
+import { IS_DEMO, scopedStorage } from '../services/playMode.js';
+import demoReducer from './slices/demoSlice.js';
+import { createDemoGuard } from './demoGuard.js';
 
 import playerReducer from './slices/playerSlice.js';
 import vocabularyReducer from './slices/vocabularySlice.js';
@@ -220,10 +223,11 @@ const persistedPoetryReducer = persistReducer(poetryPersistConfig, poetryReducer
 // Root persist config (localStorage) — vocabulary, battle, magic, inventory, crafting excluded (they have nested configs)
 const persistConfig = {
   key: 'gogo-arabic',
-  storage, // localStorage
+  storage: scopedStorage(storage), // Separate demo namespace; normal key is unchanged
   version: CURRENT_VERSION,
   migrate,
   whitelist: [
+    ...(IS_DEMO ? ['demo'] : []),
     'player',
     'quests',
     'alphabet',
@@ -277,6 +281,7 @@ const persistConfig = {
 };
 
 const rootReducer = combineReducers({
+  demo: demoReducer,
   player: playerReducer,
   vocabulary: persistedVocabularyReducer, // IndexedDB (nested)
   quests: questReducer,
@@ -342,6 +347,8 @@ const rootReducer = combineReducers({
   devicePerformance: devicePerformanceReducer, // Plan 102-07 (OBS-06)
 });
 
+export const createFreshGameState = () => rootReducer(undefined, { type: '@@demo/fresh' });
+
 const persistedReducer = persistReducer(persistConfig, withLoadSave(rootReducer));
 
 export const store = configureStore({
@@ -352,10 +359,10 @@ export const store = configureStore({
         // Ignore all redux-persist actions (root + nested persistReducers generate their own)
         ignoredActions: ['persist/PERSIST', 'persist/REHYDRATE', 'persist/REGISTER', 'persist/PURGE', 'persist/FLUSH'],
       },
-    }).concat(alphabetGateMiddleware, foundationMiddleware, achievementMiddleware, dailyGoalsMiddleware, quizDailyGoalsMiddleware, storageQuotaMiddleware, rootFsrsSyncMiddleware, battleRewardsMiddleware, craftingVocabMiddleware, statusEffectVocabMiddleware, friendshipMiddleware, utilityBonusMiddleware, worldStateMiddleware, factionMiddleware, gossipMiddleware, poetryRewardsMiddleware, learningProgressMiddleware, offlineFsrsMiddleware, grammarFsrsMiddleware, divergentExperienceMiddleware, relationshipMiddleware, loreMiddleware, difficultyMiddleware, economyMiddleware, economyDecayMiddleware, cefrProgressMiddleware, relationshipDecayMiddleware, seasonalAutomationMiddleware, zoneReviewMiddleware, zoneEntryReviewMiddleware, zoneIntroMiddleware, antiFrustrationMiddleware, questChainMiddleware, loginRewardMiddleware, leechDetectionMiddleware, dailyQuestMiddleware, analyticsMiddleware, tutorialMiddleware, dialogueChoiceMiddleware, worldTimeMiddleware, questTimerMiddleware, telemetryMiddleware, devicePerformancePersistMiddleware),
+    }).concat(createDemoGuard(), ...(IS_DEMO ? [storageQuotaMiddleware, worldStateMiddleware] : [alphabetGateMiddleware, foundationMiddleware, achievementMiddleware, dailyGoalsMiddleware, quizDailyGoalsMiddleware, storageQuotaMiddleware, rootFsrsSyncMiddleware, battleRewardsMiddleware, craftingVocabMiddleware, statusEffectVocabMiddleware, friendshipMiddleware, utilityBonusMiddleware, worldStateMiddleware, factionMiddleware, gossipMiddleware, poetryRewardsMiddleware, learningProgressMiddleware, offlineFsrsMiddleware, grammarFsrsMiddleware, divergentExperienceMiddleware, relationshipMiddleware, loreMiddleware, difficultyMiddleware, economyMiddleware, economyDecayMiddleware, cefrProgressMiddleware, relationshipDecayMiddleware, seasonalAutomationMiddleware, zoneReviewMiddleware, zoneEntryReviewMiddleware, zoneIntroMiddleware, antiFrustrationMiddleware, questChainMiddleware, loginRewardMiddleware, leechDetectionMiddleware, dailyQuestMiddleware, analyticsMiddleware, tutorialMiddleware, dialogueChoiceMiddleware, worldTimeMiddleware, questTimerMiddleware, telemetryMiddleware, devicePerformancePersistMiddleware])),
 });
 
 export const persistor = persistStore(store);
 
 // Initial seasonal event check on app start (for environments without redux-persist rehydration)
-checkAndDispatch(store);
+if (!IS_DEMO) checkAndDispatch(store);

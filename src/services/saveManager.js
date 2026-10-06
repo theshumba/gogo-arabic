@@ -1,3 +1,4 @@
+import { gameStorage, PLAY_MODE } from './playMode.js';
 /**
  * saveManager.js — 3-slot save system with encoding and migration support
  *
@@ -36,6 +37,7 @@ function buildSaveData(state) {
   }
 
   return {
+    mode: PLAY_MODE,
     version: SAVE_VERSION,
     timestamp: Date.now(),
     playerName: state.player?.name,
@@ -87,23 +89,23 @@ export async function saveToSlot(slotNumber, store) {
     // Step 3: write to pending key.
     // If this throws (e.g., QuotaExceededError) the previous good save
     // at finalKey is untouched.
-    localStorage.setItem(pendingKey, serialized);
+    gameStorage.setItem(pendingKey, serialized);
 
     // Step 4: read-back validation — guards against any post-write corruption
     // (e.g., a storage layer that silently truncated the value).
-    const readBack = localStorage.getItem(pendingKey);
+    const readBack = gameStorage.getItem(pendingKey);
     if (readBack !== serialized) {
       throw new Error('saveToSlot: pending write did not round-trip cleanly');
     }
 
     // Step 5: promote to final key. setItem is atomic per-key in the
     // Web Storage spec — there is no observable partial state.
-    localStorage.setItem(finalKey, serialized);
+    gameStorage.setItem(finalKey, serialized);
   } finally {
     // Step 6: cleanup. Safe to run on success or failure — removeItem on a
     // missing key is a no-op.
     try {
-      localStorage.removeItem(pendingKey);
+      gameStorage.removeItem(pendingKey);
     } catch {
       // Cleanup failure is non-fatal; the pending key is harmless and will
       // be overwritten on the next save.
@@ -120,7 +122,7 @@ export async function saveToSlot(slotNumber, store) {
  * @returns {object|null}
  */
 export function loadSlot(slotNumber) {
-  const raw = localStorage.getItem(`gogo_save_${slotNumber}`);
+  const raw = gameStorage.getItem(`gogo_save_${slotNumber}`);
   if (!raw) return null;
   const saveData = JSON.parse(raw);
   return {
@@ -136,7 +138,7 @@ export function loadSlot(slotNumber) {
  */
 export function getSlotMetadata() {
   return Array.from({ length: SAVE_SLOTS }, (_, i) => {
-    const raw = localStorage.getItem(`gogo_save_${i + 1}`);
+    const raw = gameStorage.getItem(`gogo_save_${i + 1}`);
     if (!raw) return { slot: i + 1, empty: true };
     const data = JSON.parse(raw);
     return {
@@ -156,7 +158,7 @@ export function getSlotMetadata() {
  * @param {number} slotNumber - 1, 2, or 3
  */
 export function deleteSlot(slotNumber) {
-  localStorage.removeItem(`gogo_save_${slotNumber}`);
+  gameStorage.removeItem(`gogo_save_${slotNumber}`);
 }
 
 /**
@@ -226,6 +228,9 @@ function decompressState(encoded) {
  * @returns {object} Migrated save data with updated version
  */
 export function migrateState(saveData) {
+  if ((saveData.mode || 'normal') !== PLAY_MODE) {
+    throw new Error('This save belongs to the other play mode. Open that mode from the title screen first.');
+  }
   let state = saveData.data;
   let version = saveData.version;
 

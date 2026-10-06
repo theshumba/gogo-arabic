@@ -1,3 +1,4 @@
+import { gameStorage } from '../services/playMode.js';
 /**
  * Achievement Testing Helpers
  *
@@ -123,7 +124,7 @@ export function resetAll() {
   if (import.meta.env.DEV) {
     console.log('🔄 Resetting all achievements...');
   }
-  localStorage.removeItem('persist:gogo-arabic');
+  gameStorage.removeItem('persist:gogo-arabic');
   if (import.meta.env.DEV) {
     console.log('✅ Achievement data cleared. Refresh the page.');
   }

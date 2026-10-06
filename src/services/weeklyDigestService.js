@@ -1,3 +1,4 @@
+import { gameStorage } from './playMode.js';
 /**
  * Weekly Digest Service
  *
@@ -45,7 +46,7 @@ export function getDigestIfReady(playerState) {
  */
 export function markDigestShown() {
   try {
-    localStorage.setItem(DIGEST_KEY, String(Date.now()));
+    gameStorage.setItem(DIGEST_KEY, String(Date.now()));
   } catch {
     // localStorage quota exceeded — silently ignore
   }
@@ -57,7 +58,7 @@ export function markDigestShown() {
  */
 export function getLastShownTimestamp() {
   try {
-    const raw = localStorage.getItem(DIGEST_KEY);
+    const raw = gameStorage.getItem(DIGEST_KEY);
     if (!raw) return null;
     const ts = Number(raw);
     return Number.isFinite(ts) ? ts : null;
@@ -71,7 +72,7 @@ export function getLastShownTimestamp() {
  */
 export function resetDigestTimer() {
   try {
-    localStorage.removeItem(DIGEST_KEY);
+    gameStorage.removeItem(DIGEST_KEY);
   } catch {
     // Ignore
   }

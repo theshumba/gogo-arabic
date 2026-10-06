@@ -4,6 +4,7 @@ const initialState = {
   dialogueOpen: false,
   quizOpen: false,
   menuOpen: false,
+  demoToolsOpen: false,
   signOpen: false,
   objectInspectOpen: false,
   inventoryOpen: false,
@@ -23,6 +24,7 @@ const uiSlice = createSlice({
   name: 'ui',
   initialState,
   reducers: {
+    setDemoToolsOpen(state, action) { state.demoToolsOpen = !!action.payload; },
     openDialogue(state, action) {
       // payload: { npcId, npcName }
       state.dialogueOpen = true;
@@ -118,6 +120,7 @@ const uiSlice = createSlice({
 
     closeJournal(state) {
       state.journalOpen = false;
+      state.demoToolsOpen = false;
     },
 
     closeAllOverlays(state) {
@@ -136,11 +139,13 @@ const uiSlice = createSlice({
       state.craftingRecipeId = null;
       state.craftingProfessionId = null;
       state.journalOpen = false;
+      state.demoToolsOpen = false;
     },
   },
 });
 
 export const {
+  setDemoToolsOpen,
   openDialogue,
   closeDialogue,
   openQuiz,
@@ -182,6 +187,7 @@ export const selectCraftingProfessionId = (state) => state.ui.craftingProfession
 export const selectJournalOpen = (state) => state.ui.journalOpen;
 export const selectAnyOverlayOpen = createSelector(
   [
+    (state) => state.ui.demoToolsOpen,
     (state) => state.ui.dialogueOpen,
     (state) => state.ui.quizOpen,
     (state) => state.ui.menuOpen,
@@ -193,8 +199,8 @@ export const selectAnyOverlayOpen = createSelector(
     (state) => state.ui.journalOpen,
     (state) => !!state.battle?.activeBattle,
   ],
-  (dialogueOpen, quizOpen, menuOpen, signOpen, objectInspectOpen, inventoryOpen, recipeBookOpen, craftingMiniGameActive, journalOpen, activeBattle) =>
-    dialogueOpen || quizOpen || menuOpen || signOpen || objectInspectOpen || inventoryOpen || recipeBookOpen || craftingMiniGameActive || journalOpen || activeBattle
+  (demoToolsOpen, dialogueOpen, quizOpen, menuOpen, signOpen, objectInspectOpen, inventoryOpen, recipeBookOpen, craftingMiniGameActive, journalOpen, activeBattle) =>
+    demoToolsOpen || dialogueOpen || quizOpen || menuOpen || signOpen || objectInspectOpen || inventoryOpen || recipeBookOpen || craftingMiniGameActive || journalOpen || activeBattle
 );
 
 export default uiSlice.reducer;

@@ -1,3 +1,4 @@
+import { gameStorage } from '../../services/playMode.js';
 import { useState, useEffect } from 'react';
 import { useSelector } from 'react-redux';
 import { motion } from 'framer-motion';
@@ -18,15 +19,15 @@ export default function GrammarModule({ onBack }) {
   useEffect(() => {
     const grammarLessons = Object.values(lessonsByCategory).flat();
     const currentCount = grammarLessons.length;
-    const storedCount = parseInt(localStorage.getItem(GRAMMAR_COUNT_KEY) || '0', 10);
+    const storedCount = parseInt(gameStorage.getItem(GRAMMAR_COUNT_KEY) || '0', 10);
     if (storedCount > 0 && currentCount > storedCount) {
       const added = currentCount - storedCount;
       setNewContentToast(`${added} new grammar lesson${added > 1 ? 's' : ''} added!`);
       const timer = setTimeout(() => setNewContentToast(null), 4000);
-      localStorage.setItem(GRAMMAR_COUNT_KEY, String(currentCount));
+      gameStorage.setItem(GRAMMAR_COUNT_KEY, String(currentCount));
       return () => clearTimeout(timer);
     }
-    localStorage.setItem(GRAMMAR_COUNT_KEY, String(currentCount));
+    gameStorage.setItem(GRAMMAR_COUNT_KEY, String(currentCount));
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   if (selectedLessonId) {

@@ -25,6 +25,7 @@ describe('uiSlice', () => {
         quizOpen: false,
         menuOpen: false,
         signOpen: false,
+        demoToolsOpen: false,
         objectInspectOpen: false,
         inventoryOpen: false,
         recipeBookOpen: false,

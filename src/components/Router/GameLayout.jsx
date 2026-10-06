@@ -1,3 +1,4 @@
+import DemoControls from '../Demo/DemoControls.jsx';
 import React, { useRef, useEffect, useState, useCallback, lazy, Suspense } from 'react';
 import { useSelector, useDispatch, useStore } from 'react-redux';
 import { startListening, stopListening } from '../../services/spacedListeningService.js';
@@ -392,6 +393,7 @@ export default function GameLayout() {
     >
       {/* Phaser canvas - full screen, lowest z-index */}
       <PhaserGame ref={phaserRef} onCanvasRectChange={handleCanvasRectChange} />
+      <DemoControls phaserRef={phaserRef} />
 
       {/* Zone loading indicator -- shown during zone transition asset loading */}
       {zoneLoading && <div className={styles.zoneLoading}>Loading zone...</div>}

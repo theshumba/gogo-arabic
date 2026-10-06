@@ -1,3 +1,4 @@
+import { IS_DEMO } from '../services/playMode.js';
 import { useEffect } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import {
@@ -126,7 +127,7 @@ export function useZoneEvents(phaserRef, playSFX) {
 
     const handleCheckZoneUnlock = ({ zoneName, entryX, entryY, unlock }) => {
       // If no unlock requirement, allow transition
-      if (!unlock) {
+      if (IS_DEMO || !unlock) {
         EventBus.emit(EVENTS.ZONE_TRANSITION, { zoneName, entryX, entryY });
         return;
       }

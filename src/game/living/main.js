@@ -1,4 +1,5 @@
 import Phaser from 'phaser';
+import { IS_DEMO, gameStorage, modeURL } from '../../services/playMode.js';
 import { CourtyardScene } from './CourtyardScene.js';
 import { loadTown, saveTown } from './persistence.js';
 import { dayOf } from './simulation.js';
@@ -7,11 +8,18 @@ import './courtyard.css';
 const $ = (id) => document.getElementById(id);
 let storage;
 try {
-  storage = window.localStorage;
+  storage = gameStorage;
 } catch {
   storage = null;
 }
 const loaded = loadTown(storage);
+if (IS_DEMO) {
+  document.querySelector('.eyebrow').textContent = 'Explore everything · Courtyard study';
+  const back = document.createElement('button');
+  back.textContent = 'Return to campaign';
+  back.onclick = () => window.location.assign(modeURL('demo', 'game'));
+  document.querySelector('header').append(back);
+}
 let writable = loaded.writable,
   scene,
   closeDialogue,

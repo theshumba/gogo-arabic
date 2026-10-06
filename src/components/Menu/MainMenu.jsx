@@ -1,3 +1,6 @@
+import { IS_DEMO, modeURL } from '../../services/playMode.js';
+import { store, persistor } from '../../store/store.js';
+import { recoverOwnerDemo, resetOwnerDemo } from '../../services/ownerDemo.js';
 import { useState, useEffect, useMemo } from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import { getDueCards } from '../../services/fsrs.js';
@@ -37,7 +40,7 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
 
   // Check weekly digest on first render
   useEffect(() => {
-    if (isDigestReady()) {
+    if (!IS_DEMO && isDigestReady()) {
       const playerState = {
         dailyActivity: analytics.dailyActivity || {},
         sessions: analytics.sessions || [],
@@ -54,12 +57,6 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
-  // Auto-show placement test for players who have a character but haven't been placed
-  useEffect(() => {
-    if (hasCharacter && !hasCompletedPlacement) {
-      setShowPlacement(true);
-    }
-  }, [hasCharacter, hasCompletedPlacement]); // eslint-disable-line react-hooks/exhaustive-deps
 
   let dueCount = 0;
   try {
@@ -125,23 +122,26 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
       )}
 
       <nav className={styles.btnGroup} aria-label="Main menu">
-        {hasCharacter ? (
-          <button
-            className={styles.btnGold}
-            onClick={() => { audioManager.playSFX('click'); onStartGame(); }}
-            aria-label="Continue your saved game"
-          >
-            Continue Game
-          </button>
-        ) : (
-          <button
-            className={styles.btnGold}
-            onClick={() => { audioManager.playSFX('click'); onCharacterCreation(); }}
-            aria-label="Start a new game"
-          >
-            New Game
-          </button>
-        )}
+        <button className={styles.btnGold} onClick={async () => {
+          audioManager.playSFX('click');
+          if (IS_DEMO) { await persistor.flush(); window.location.assign(modeURL('normal')); }
+          else if (hasCharacter) onStartGame();
+          else onCharacterCreation();
+        }}>Play normally</button>
+        <button className={styles.btnDark} onClick={async () => {
+          audioManager.playSFX('click');
+          if (IS_DEMO) onStartGame();
+          else { await persistor.flush(); window.location.assign(modeURL('demo')); }
+        }}>Explore everything</button>
+        <p className={styles.modeNote}>{IS_DEMO
+          ? 'Demo save. Revealed answers and skips never count as learning.'
+          : 'Explore everything uses its own save. Your normal game stays separate.'}</p>
+        {IS_DEMO && <>
+          <button className={styles.btnDark} onClick={() => recoverOwnerDemo(store, persistor)}>Recover demo at the Oasis</button>
+          <button className={styles.btnDark} onClick={() => {
+            if (window.confirm('Reset only the demo? Your normal game will stay saved.')) resetOwnerDemo(store, persistor);
+          }}>Reset demo</button>
+        </>}
 
         <button
           className={styles.btnDark}

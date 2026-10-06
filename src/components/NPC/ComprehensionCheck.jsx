@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 import styles from './ComprehensionCheck.module.css';
 
 /**
@@ -22,6 +23,7 @@ export default function ComprehensionCheck({ question, options, correctIndex, on
 
   return (
     <div className={styles.container}>
+      <DemoCheckActions key={question} checkId={`dialogue:${question}`} answer={options[correctIndex]} onContinue={() => onComplete(false)} onSkip={() => onComplete(false)} />
       <p className={styles.question} dir="rtl" lang="ar">
         {question}
       </p>

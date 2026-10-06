@@ -1,3 +1,4 @@
+import { IS_DEMO } from '../../services/playMode.js';
 import Phaser from 'phaser';
 import { NPC } from '../sprites/NPC.js';
 import { EventBus } from '../../utils/eventBus.js';
@@ -228,6 +229,7 @@ export class NPCManager {
       currentZone === 'oasis_village' &&
       !player.onboardingComplete;
 
+    if (IS_DEMO && !entry) return { behavior: 'static', demoAvailability: true };
     return entry || (guideNeeded ? { behavior: 'static', onboardingOverride: true } : null);
   }
 

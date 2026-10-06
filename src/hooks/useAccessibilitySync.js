@@ -1,3 +1,4 @@
+import { gameStorage } from '../services/playMode.js';
 /**
  * useAccessibilitySync.js
  * Syncs accessibility settings from Redux to DOM data attributes + localStorage.
@@ -24,7 +25,7 @@ const DYSLEXIA_KEY = 'gogo-a11y-dyslexia-font';
  */
 function readBool(key) {
   try {
-    return localStorage.getItem(key) === 'true';
+    return gameStorage.getItem(key) === 'true';
   } catch {
     return false;
   }
@@ -46,7 +47,7 @@ export function useAccessibilitySync() {
   useEffect(() => {
     const html = document.documentElement;
     html.setAttribute('data-high-contrast', String(!!highContrast));
-    try { localStorage.setItem(HC_KEY, String(!!highContrast)); } catch { /* quota */ }
+    try { gameStorage.setItem(HC_KEY, String(!!highContrast)); } catch { /* quota */ }
   }, [highContrast]);
 
   useEffect(() => {

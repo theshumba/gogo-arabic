@@ -1,3 +1,5 @@
+import { IS_DEMO } from '../../services/playMode.js';
+import { sceneArrival } from '../systems/safeArrival.js';
 import Phaser from 'phaser';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
@@ -77,11 +79,9 @@ export class InteriorScene extends Phaser.Scene {
     const wallGroup = this.mapLoader.create(interior, interior.mapWidth, interior.mapHeight);
 
     // Spawn player at interior spawn point
-    const player = this.playerController.create(
-      interior.spawnPoint.x * TILE,
-      interior.spawnPoint.y * TILE,
-      wallGroup
-    );
+    const preferred = { x: interior.spawnPoint.x * TILE, y: interior.spawnPoint.y * TILE };
+    const arrival = IS_DEMO ? sceneArrival(this, interior, wallGroup, preferred.x, preferred.y) : preferred;
+    const player = this.playerController.create(arrival.x, arrival.y, wallGroup);
 
     // Spawn NPCs
     this.npcManager.create(interior.npcs || [], player, wallGroup, this.domOverlay);

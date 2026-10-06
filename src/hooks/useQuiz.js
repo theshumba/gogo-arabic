@@ -1,3 +1,4 @@
+import { IS_DEMO } from '../services/playMode.js';
 import { useState, useCallback } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { addFsrsCard, updateFsrsCard } from '../store/slices/vocabularySlice.js';
@@ -68,6 +69,7 @@ export function useQuiz() {
   const fsrsCards = useSelector((s) => s.vocabulary.fsrsCards);
   const cefrLevel = useSelector(selectCefrLevel);
   const playerLevel = useSelector((s) => s.player.level);
+  const demoProfile = useSelector((s) => s.demo?.profile || 'beginner');
 
   const [quizState, setQuizState] = useState({
     active: false,
@@ -313,7 +315,8 @@ export function useQuiz() {
   }
 
   const start = useCallback((words, quizType) => {
-    const type = quizType || selectQuizTypeForPlayer(
+    const demoType = IS_DEMO ? ({ beginner: 'listen', letters: 'ar-to-en', reader: 'en-to-type-ar' }[demoProfile]) : null;
+    const type = quizType || demoType || selectQuizTypeForPlayer(
       {},  // empty clusterAccuracy at session start
       playerLevel,
       cefrLevel
@@ -322,7 +325,7 @@ export function useQuiz() {
     setQuizState({
       active: true,
       quizType: type,
-      lockedType: quizType || null,
+      lockedType: quizType || demoType || null,
       sessionWords: shuffled,
       currentWord: null,
       choices: [],
@@ -352,7 +355,7 @@ export function useQuiz() {
       const choices = buildChoices(word, type, tier);
       setQuizState((prev) => ({ ...prev, currentWord: word, choices, fsrsDueOverride: isDue }));
     }
-  }, [fsrsCards, playerLevel, cefrLevel]);
+  }, [fsrsCards, playerLevel, cefrLevel, demoProfile]);
 
   const answer = useCallback((userAnswer) => {
     const word = quizState.currentWord;
@@ -512,7 +515,7 @@ export function useQuiz() {
       const wasPerfect = quizState.sessionScore === quizState.sessionTotal && quizState.sessionTotal > 0;
       // WIRE-01: Record quiz completion for daily goals tracking
       const passed = quizState.sessionScore > 0;
-      recordQuizCompletion(dispatch, passed);
+      if (!IS_DEMO) recordQuizCompletion(dispatch, passed);
       if (wasPerfect) {
         dispatch(addXP(XP_REWARDS.PERFECT_QUIZ));
         // Track perfect quiz for achievement progress

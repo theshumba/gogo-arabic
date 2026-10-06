@@ -1,3 +1,4 @@
+import { IS_DEMO } from '../playMode.js';
 /**
  * IndexedDB Storage Adapter for redux-persist
  *
@@ -16,7 +17,7 @@
  * - Connection reuse — db is NOT closed after each transaction
  */
 
-const DB_NAME = 'gogo-arabic-idb';
+const DB_NAME = IS_DEMO ? 'gogo-arabic-demo-idb' : 'gogo-arabic-idb';
 const DB_VERSION = 1;
 const STORE_NAME = 'redux-state';
 
