@@ -14,6 +14,8 @@ export function validateOasisLife(raw, allowBackup = true) {
     workers[id] = { x: position.x, y: position.y, dir: position.dir };
   }
   if (raw.lastResult != null && (typeof raw.lastResult !== 'string' || raw.lastResult.length > 2000)) return fail();
+  const deliveryMinute = raw.deliveryMinute ?? null;
+  if (deliveryMinute !== null && (!Number.isSafeInteger(deliveryMinute) || deliveryMinute < 0 || !town?.deliveries || deliveryMinute > town.minute || Math.floor(deliveryMinute / 1440) !== town.lastDeliveryDay)) return fail();
   let importSource = null;
   if (raw.importSource != null) {
     const source = raw.importSource;
@@ -25,5 +27,5 @@ export function validateOasisLife(raw, allowBackup = true) {
   if (town?.deliveries && town.lastDeliveryDay < 0 && !importSource) return fail();
   if (raw.importBackup && !allowBackup) return fail();
   const importBackup = raw.importBackup ? validateOasisLife(raw.importBackup, false) : null;
-  return { ...freshOasisLife(), town, workers, lastResult: raw.lastResult ?? null, importSource, importBackup };
+  return { ...freshOasisLife(), town, workers, deliveryMinute, lastResult: raw.lastResult ?? null, importSource, importBackup };
 }

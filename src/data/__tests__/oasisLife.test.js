@@ -57,7 +57,8 @@ describe('connected bakehouse work', () => {
     store.dispatch({ type: 'persist/REHYDRATE' }); expect(store.getState().worldTime.weatherByZone).toEqual(weather);
   });
   it('shows bread and dough on real supports, opens the water branch and gives Omar one work place', () => {
-    const town = completedOrder(), before = getOpeningMap('backlanes', {}, { town });
+    const town = completedOrder(), before = getOpeningMap('backlanes', {}, { town, deliveryMinute: town.minute });
+    expect(before.sprites.filter((sprite) => sprite.objectId === 'delivered-order')).toHaveLength(3);
     expect(before.people.some((person) => person.id === 'omar')).toBe(false);
     expect(getOpeningMap('grovechannel', {}, { town }).people.some((person) => person.id === 'omar')).toBe(true);
     const after = performOasisWork(town, 'repair', 'grovechannel').state;

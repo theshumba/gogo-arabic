@@ -5,6 +5,7 @@ import { IS_DEMO, scopedStorage } from '../services/playMode.js';
 import demoReducer from './slices/demoSlice.js';
 import openingReducer from './slices/openingSlice.js';
 import oasisLifeReducer from './slices/oasisLifeSlice.js';
+import villageLifeReducer from './slices/villageLifeSlice.js';
 import { oasisLifeMiddleware } from './middleware/oasisLifeMiddleware.js';
 import { createDemoGuard } from './demoGuard.js';
 
@@ -233,6 +234,7 @@ const persistConfig = {
     ...(IS_DEMO ? ['demo'] : []),
     ...(!IS_DEMO ? ['opening'] : []),
     'oasisLife',
+    'villageLife',
     'player',
     'quests',
     'alphabet',
@@ -289,6 +291,7 @@ const rootReducer = combineReducers({
   demo: demoReducer,
   opening: openingReducer,
   oasisLife: oasisLifeReducer,
+  villageLife: villageLifeReducer,
   player: playerReducer,
   vocabulary: persistedVocabularyReducer, // IndexedDB (nested)
   quests: questReducer,

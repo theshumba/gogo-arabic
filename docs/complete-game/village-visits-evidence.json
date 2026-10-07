@@ -1,0 +1,137 @@
+{
+  "browser": "Firefox",
+  "viewport": [
+    390,
+    844
+  ],
+  "normalFromExplicitOriginalFixture": true,
+  "realPondWalkingAndWrongLook": true,
+  "picnicAfterThreeFindsAndReload": true,
+  "noorWrongStockUnchanged": true,
+  "partialStockReloadAndSupportedShelves": true,
+  "fourTurnHostWithOptionalSpeechContinue": true,
+  "reloadMidHostBeforeServingWater": true,
+  "jarMovesOnceToTable": true,
+  "householdBreadAfterRealWorkDelivery": true,
+  "noDuplicateDisplayAtStallAndHome": "covered by clock/placement test; real normal route reaches household after five game minutes",
+  "rememberedNoorAtStall": true,
+  "titleResumesHassanHome": true,
+  "normalWorldCuedAttempts": [
+    {
+      "activity": "pond",
+      "prompt": "birka",
+      "selected": "nakhla",
+      "correct": false,
+      "assisted": false,
+      "context": "pondedge",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "pond",
+      "prompt": "birka",
+      "selected": "birka",
+      "correct": true,
+      "assisted": true,
+      "context": "pondedge",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "pond",
+      "prompt": "sakhra",
+      "selected": "sakhra",
+      "correct": true,
+      "assisted": false,
+      "context": "pondedge",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "pond",
+      "prompt": "nakhla",
+      "selected": "nakhla",
+      "correct": true,
+      "assisted": false,
+      "context": "pondedge",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "stock",
+      "prompt": "jarra",
+      "selected": "tamr",
+      "correct": false,
+      "assisted": false,
+      "context": "noorhome",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "stock",
+      "prompt": "jarra",
+      "selected": "jarra",
+      "correct": true,
+      "assisted": true,
+      "context": "noorhome",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "stock",
+      "prompt": "zabib",
+      "selected": "zabib",
+      "correct": true,
+      "assisted": false,
+      "context": "noorhome",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "host",
+      "prompt": "salam",
+      "selected": "salamReply",
+      "correct": true,
+      "assisted": false,
+      "context": "salmahome",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "host",
+      "prompt": "wantWater",
+      "selected": "khubz",
+      "correct": false,
+      "assisted": false,
+      "context": "salmahome",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "host",
+      "prompt": "wantWater",
+      "selected": "maa",
+      "correct": true,
+      "assisted": true,
+      "context": "salmahome",
+      "modality": "heard-with-world-cues"
+    },
+    {
+      "activity": "host",
+      "prompt": "tafaddali",
+      "selected": "tafaddali",
+      "correct": true,
+      "assisted": true,
+      "context": "salmahome",
+      "modality": "heard-with-world-cues"
+    }
+  ],
+  "wordStrengthAndLegacyCampaignUnchanged": true,
+  "originalRecordUnchanged": true,
+  "elevenPlaceDemoTravelPreservesFacts": true,
+  "revealExecutesAllThreeConsequences": true,
+  "scopedResetKeepsProductionOpeningAndUnrelatedPractice": true,
+  "demoWritesNoAttemptsOrNormalSave": true,
+  "modelAudio": "mocked ended events in this story harness; generated Majed source, native review pending",
+  "reviewClock": "fixed for the fixture journey; no duration or learning claim",
+  "errors": [],
+  "screenshots": "/tmp/gogo-village-visits",
+  "focusedTests": {
+    "files": 7,
+    "passed": 77,
+    "fullRegressionSuite": false
+  },
+  "placementStills": 64,
+  "qualifiedLanguageAndAudioReview": "pending"
+}

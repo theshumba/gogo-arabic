@@ -9,6 +9,7 @@ const slice = createSlice({ name: 'oasisLife', initialState: freshOasisLife(), r
   doOasisWork(state, { payload }) {
     if (!state.town) return;
     const result = performOasisWork(state.town, payload.action, payload.map);
+    if (result.state.deliveries > state.town.deliveries) state.deliveryMinute = result.state.minute;
     state.town = result.state; state.lastResult = result.message;
   },
   saveOasisWorker(state, { payload }) {

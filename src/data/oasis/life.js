@@ -1,7 +1,8 @@
 import { newTown, restoreTown, advanceTown, act, dayOf, isOpen } from '../../game/living/simulation.js';
 
 export const COURTYARD_SOURCE_KEY = 'gogo-living-courtyard-v1';
-export const freshOasisLife = () => ({ version: 1, town: null, workers: {}, lastResult: null, importSource: null, importBackup: null });
+export const freshOasisLife = () => ({ version: 1, town: null, workers: {}, deliveryMinute: null, lastResult: null, importSource: null, importBackup: null });
+export const householdBreadServed = (town, deliveryMinute = null) => Boolean(town && town.lastDeliveryDay === dayOf(town) && (deliveryMinute === null || town.minute - deliveryMinute >= 5));
 export function townAtMinute(minute) {
   if (!Number.isSafeInteger(minute) || minute < 0) throw new Error('The world clock is not valid.');
   return { ...newTown(), minute, player: [3, 15] };

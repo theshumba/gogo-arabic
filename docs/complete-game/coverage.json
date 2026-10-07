@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Four opening places, bakery workyard and two grove places connected in normal/demo. Shared production clock, native work-station walking, full requests and previewed original-save reconciliation. These remain intermediate parts of Palm Village and Palm Groves, not complete districts.",
+    "runtime": "Nine Palm Village places and two grove places connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village and Palm Groves, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -1776,12 +1776,20 @@
             "to": "oasis_village:palm_village:fatima-bakery"
           },
           {
+            "id": "neighbour:door:3",
+            "to": "oasis_village:palm_village:hassan-home"
+          },
+          {
             "id": "exit",
             "to": "oasis_village:palm_groves:grove-entry"
           },
           {
             "id": "workyard-path",
             "to": "oasis_village:palm_village:back-lanes"
+          },
+          {
+            "id": "pond-path",
+            "to": "oasis_village:palm_village:pond-edge"
           }
         ],
         "supports": [
@@ -1825,6 +1833,14 @@
           {
             "id": "groves-path",
             "to": "oasis_village:palm_groves:grove-entry"
+          },
+          {
+            "id": "noor-house:door:5",
+            "to": "oasis_village:palm_village:noor-home"
+          },
+          {
+            "id": "salma-house:door:23",
+            "to": "oasis_village:palm_village:salma-home"
           }
         ],
         "supports": [
@@ -1881,6 +1897,82 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:pond-edge",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "layla"
+        ],
+        "portals": [
+          {
+            "id": "village-path",
+            "to": "oasis_village:palm_village:village-square"
+          }
+        ],
+        "supports": [
+          "picnic-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:salma-home",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "jaddah"
+        ],
+        "portals": [
+          {
+            "id": "mat",
+            "to": "oasis_village:palm_village:back-lanes"
+          }
+        ],
+        "supports": [
+          "date-shelf",
+          "visitors-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:noor-home",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "noor"
+        ],
+        "portals": [
+          {
+            "id": "mat",
+            "to": "oasis_village:palm_village:back-lanes"
+          }
+        ],
+        "supports": [
+          "workbench",
+          "jar-shelf",
+          "raisin-shelf"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:hassan-home",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "hassan"
+        ],
+        "portals": [
+          {
+            "id": "mat",
+            "to": "oasis_village:palm_village:village-square"
+          }
+        ],
+        "supports": [
+          "family-table",
+          "jars:dresser"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
@@ -1899,11 +1991,25 @@
       "demoBrowserEvidence": "docs/complete-game/oasis-work-evidence.json",
       "normalBrowserEvidence": "docs/complete-game/oasis-work-normal-evidence.json",
       "nativeReview": "pending"
+    },
+    "villageVisits": {
+      "source": "src/data/oasis/villageLife.js",
+      "save": "villageLife leaf in scoped Redux root",
+      "activities": [
+        "three-object heard pond walk",
+        "two supported stock placements",
+        "four-turn greeting/request/offering/thanks",
+        "household delivery return"
+      ],
+      "evidence": "docs/complete-game/village-visits-evidence.json",
+      "language": "World-cued attempts only; model offering is assisted, optional recording is unassessed. No FSRS, word strength or demo learning evidence.",
+      "people": "Authored daytime/evening locations; cross-world commutes pending",
+      "nativeReview": "pending"
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Four-place opening plus bakery workyard and two grove places connected in normal/demo with additive opening/work saves; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Eleven native places connected in normal/demo with additive opening/work/village saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

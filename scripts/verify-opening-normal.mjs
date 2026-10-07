@@ -199,7 +199,7 @@ try {
   await page.screenshot({ path: `${output}/after-reading-sign-phone.png` });
   console.log(`Normal ${profile} completed greetings, optional speech, delivery and reading the sign`);
   await approach('stairs'); await ready('downstairs'); await approach('mat'); await ready('village');
-  const destinations = { bab: 'neighbour:door:3', zabib: 'raisins', bayt: 'home', maa: null, tamr: null, tawila: null, jarra: 'jars', bir: 'well', nakhla: 'palm1', birka: 'pond', zahra: 'flowers1', jamal: 'camel', sakhra: 'rock1', furn: 'oven', daqiq: null };
+  const destinations = { bab: 'bakery:door:16', zabib: 'raisins', bayt: 'home', maa: null, tamr: null, tawila: null, jarra: 'jars', bir: 'well', nakhla: 'palm1', birka: 'pond', zahra: 'flowers1', jamal: 'camel', sakhra: 'rock1', furn: 'oven', daqiq: null };
   const taught = ['khubz'];
   for (const [id, target] of Object.entries(destinations)) {
     if (!target) continue;

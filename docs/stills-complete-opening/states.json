@@ -278,7 +278,8 @@
           3,
           15
         ]
-      }
+      },
+      "deliveryMinute": 372
     },
     "player": {
       "x": 26,
@@ -408,5 +409,293 @@
       "dir": "right"
     },
     "settledWorkers": true
+  },
+  "pond-picnic": {
+    "map": "pondedge",
+    "villageLife": {
+      "version": 1,
+      "pond": {
+        "order": [
+          "birka",
+          "nakhla",
+          "sakhra"
+        ],
+        "index": 3,
+        "heard": false,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "stock": {
+        "placed": [
+          "jarra",
+          "zabib"
+        ],
+        "heard": null,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "host": {
+        "stage": 4,
+        "heard": false,
+        "assisted": false,
+        "waterServed": true,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "attempts": []
+    },
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 9,
+      "y": 14,
+      "dir": "left"
+    }
+  },
+  "salma-water-served": {
+    "map": "salmahome",
+    "villageLife": {
+      "version": 1,
+      "pond": {
+        "order": [
+          "birka",
+          "nakhla",
+          "sakhra"
+        ],
+        "index": 3,
+        "heard": false,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "stock": {
+        "placed": [
+          "jarra",
+          "zabib"
+        ],
+        "heard": null,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "host": {
+        "stage": 4,
+        "heard": false,
+        "assisted": false,
+        "waterServed": true,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "attempts": []
+    },
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 6,
+      "y": 6,
+      "dir": "up"
+    }
+  },
+  "noor-stock-ready": {
+    "map": "noorhome",
+    "villageLife": {
+      "version": 1,
+      "pond": {
+        "order": [
+          "birka",
+          "nakhla",
+          "sakhra"
+        ],
+        "index": 3,
+        "heard": false,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "stock": {
+        "placed": [
+          "jarra",
+          "zabib"
+        ],
+        "heard": null,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "host": {
+        "stage": 4,
+        "heard": false,
+        "assisted": false,
+        "waterServed": true,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "attempts": []
+    },
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 6,
+      "y": 6,
+      "dir": "up"
+    }
+  },
+  "hassan-bread-delivered": {
+    "map": "hassanhome",
+    "villageLife": {
+      "version": 1,
+      "pond": {
+        "order": [
+          "birka",
+          "nakhla",
+          "sakhra"
+        ],
+        "index": 3,
+        "heard": false,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "stock": {
+        "placed": [
+          "jarra",
+          "zabib"
+        ],
+        "heard": null,
+        "assisted": false,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "host": {
+        "stage": 4,
+        "heard": false,
+        "assisted": false,
+        "waterServed": true,
+        "complete": true,
+        "lastCorrect": null
+      },
+      "attempts": []
+    },
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 6,
+      "y": 6,
+      "dir": "up"
+    }
   }
 }

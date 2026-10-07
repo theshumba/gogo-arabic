@@ -3,6 +3,7 @@ import { freshOpeningLearning } from '../data/opening/learning.js';
 import { store, persistor } from '../store/store.js';
 import { loadSave } from '../store/loadSave.js';
 import { freshOasisLife } from '../data/oasis/life.js';
+import { freshVillageLife } from '../data/oasis/villageLife.js';
 
 /**
  * Puts a loaded save into the live game, writes it to storage, then restarts the game screen so
@@ -11,7 +12,7 @@ import { freshOasisLife } from '../data/oasis/life.js';
  */
 export async function applySave(data) {
   const opening = data.opening || freshOpeningLearning();
-  store.dispatch(loadSave({ ...data, opening, oasisLife: data.oasisLife || freshOasisLife() }));
+  store.dispatch(loadSave({ ...data, opening, oasisLife: data.oasisLife || freshOasisLife(), villageLife: data.villageLife || freshVillageLife() }));
   await persistor.flush();
   const destination = opening.started && (!opening.facts.roadOpen || data.oasisLife?.town) && !IS_DEMO ? 'opening' : IS_DEMO && data.demo?.opening && data.oasisLife?.town ? 'opening' : 'game';
   window.location.assign(modeURL(PLAY_MODE, destination));

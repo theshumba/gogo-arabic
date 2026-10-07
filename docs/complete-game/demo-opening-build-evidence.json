@@ -2,7 +2,7 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 224,
+  "openingArtAndVoiceRequests": 240,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
   "cachedRevalidations": 0,
@@ -13,7 +13,11 @@
     "bakery",
     "backlanes",
     "groveentry",
-    "grovechannel"
+    "grovechannel",
+    "pondedge",
+    "salmahome",
+    "noorhome",
+    "hassanhome"
   ],
   "normalFreshEntryProfiles": [
     "beginner",
@@ -23,5 +27,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "buildHash": "6a369567641d"
+  "buildHash": "e8ab1f5af36c"
 }

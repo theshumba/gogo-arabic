@@ -13,7 +13,9 @@ import { freshOpeningLearning, nextOpeningLetter, openingDueWords } from '../../
 import { TimeSystem } from '../systems/TimeSystem.js';
 import { NativeWorkers } from '../systems/NativeWorkers.js';
 import { startOasisLife, saveOasisWorker } from '../../store/slices/oasisLifeSlice.js';
-import { oasisWorkerGoals } from '../../data/oasis/life.js';
+import { oasisWorkerGoals, householdBreadServed } from '../../data/oasis/life.js';
+import { observePond } from '../../store/slices/villageLifeSlice.js';
+import { POND_WORDS } from '../../data/oasis/villageLife.js';
 
 const directionRows = { down: 0, left: 1, right: 2, up: 3 };
 const assetRoot = `${import.meta.env.BASE_URL}assets/opening/`;
@@ -56,9 +58,9 @@ export class OpeningScene extends Phaser.Scene {
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    if (['backlanes', 'groveentry', 'grovechannel'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
+    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
-    const map = getOpeningMap(id, facts, store.getState().oasisLife);
+    const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
     if (openingBlocked(map, point.x, point.y)) {
       const queue = [map.start], seen = new Set();
@@ -116,13 +118,14 @@ export class OpeningScene extends Phaser.Scene {
   refreshLife() {
     if (!this.map) return;
     const life = store.getState().oasisLife, town = life.town;
-    const stamp = JSON.stringify(town && [town.phase, town.stock, town.channelRepaired, town.deliveries, town.lastDeliveryDay, Math.floor(town.minute / 1440)]);
+    const stamp = JSON.stringify([town && [town.phase, town.stock, town.channelRepaired, town.deliveries, town.lastDeliveryDay, Math.floor(town.minute / 60), householdBreadServed(town, life.deliveryMinute)], store.getState().villageLife]);
     if (stamp === this.lifeStamp) return;
     this.lifeStamp = stamp;
-    const updated = getOpeningMap(this.map.id, this.openingSave.facts, life);
+    const updated = getOpeningMap(this.map.id, this.openingSave.facts, life, store.getState().villageLife);
     this.drawMapObjects(updated); this.groundArt.setTexture(`opening:ground:${this.map.id}${updated.groundState === 'wet' ? ':wet' : ''}`);
     if (updated.people.map((person) => person.id).join() !== this.map.people.map((person) => person.id).join()) { this.map.people = updated.people; this.createPeople(this.map); }
     this.map.sprites = updated.sprites;
+    this.map.interactions = updated.interactions;
     this.map.groundState = updated.groundState;
   }
   fitCamera() {
@@ -162,7 +165,7 @@ export class OpeningScene extends Phaser.Scene {
     const person = this.map.people.find((item) => item.x === x && item.y === y);
     if (person) return { ...person, kind: 'person', bounds: { x, y, width: 1, height: 1 } };
     const items = this.map.interactions.filter((item) => x >= item.bounds.x && y >= item.bounds.y && x < item.bounds.x + item.bounds.width && y < item.bounds.y + item.bounds.height);
-    return items.find((item) => item.warp) || items.find((item) => item.kind === 'door') || items.find((item) => item.on) || items.find((item) => item.work) || items.find((item) => item.word || item.sign || item.teach) || items[0];
+    return items.find((item) => item.warp) || items.find((item) => item.kind === 'door') || items.find((item) => item.activity) || items.find((item) => item.on) || items.find((item) => item.work) || items.find((item) => item.word || item.sign || item.teach) || items[0];
   }
   interact(target) {
     if (this.frozen || this.walker.motion || !target) return;
@@ -172,6 +175,10 @@ export class OpeningScene extends Phaser.Scene {
       if (person && Math.abs(person.x - this.walker.position.x) + Math.abs(person.y - this.walker.position.y) > 1) { this.tap(person.x, person.y); return; }
     }
     this.frozen = true;
+    if (this.map.id === 'pondedge' && store.getState().villageLife.pond.heard && POND_WORDS.includes(target.word)) {
+      store.dispatch(observePond({ selected: target.word, map: this.map.id, token: crypto.randomUUID(), at: Date.now() }));
+      target = { ...target, activity: 'pond-result' };
+    }
     this.lastInteraction = target;
     EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id });
   }
@@ -180,7 +187,7 @@ export class OpeningScene extends Phaser.Scene {
       const opening = this.openingSave;
       const emit = (extra) => { this.frozen = true; EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id, ...extra }); };
       if (this.map.id === 'bedroom' && !opening.profile) { emit({ profileQuestion: true, deferredWarp: true }); return; }
-      if (target.gate && !opening.facts[target.gate === 'gotErrand' ? 'errand' : target.gate]) { emit({ gateMessage: target.gate === 'roadOpen' ? 'Meet Tariq at the northern road and finish the village word trial.' : target.gate === 'delivered' ? 'Bring the first loaf home to Mum before visiting the workyard.' : 'Go and see Mum before leaving for the bakery.' }); return; }
+      if (target.gate && !opening.facts[target.gate === 'gotErrand' ? 'errand' : target.gate]) { emit({ gateMessage: target.gate === 'roadOpen' ? 'Meet Tariq at the northern road and finish the village word trial.' : target.gate === 'delivered' ? target.gateLabel ? 'Bring the first loaf home to Mum before visiting the neighbours.' : 'Bring the first loaf home to Mum before visiting the workyard.' : 'Go and see Mum before leaving for the bakery.' }); return; }
       const word = nextOpeningLetter(opening, 'bab') ? 'bab' : target.warp.to === 'downstairs' && nextOpeningLetter(opening, 'bayt') ? 'bayt' : null;
       const step = word && nextOpeningLetter(opening, word);
       if (step && !target.kind.startsWith('stairs')) { emit({ word, deferredWarp: true, letterIndex: LETTERS.indexOf(step) }); return; }
@@ -200,7 +207,7 @@ export class OpeningScene extends Phaser.Scene {
     const target = this.targetAt(x, y);
     const position = this.walker.position;
     if (!openingBlocked(this.map, x, y)) {
-      this.nextInteraction = target && (target.warp || target.word || target.teach || target.sign || target.work) ? target : null;
+      this.nextInteraction = target && (target.warp || target.word || target.teach || target.sign || target.work || target.activity) ? target : null;
       if (!this.walker.walkTo({ x, y }, this.map.width, this.map.height)) this.nextInteraction = null;
       if (!this.walker.path.length && this.nextInteraction) { const item = this.nextInteraction; this.nextInteraction = null; this.interact(item); }
       return;

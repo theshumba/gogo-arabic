@@ -1558,7 +1558,7 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 7.6875,
+          "x": 15.6875,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
@@ -1567,46 +1567,10 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 9.625,
+          "x": 17.625,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 11.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 13.5625,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 15.8125,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 17.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -1620,11 +1584,11 @@
         },
         {
           "name": "boundary",
-          "kind": "palm-small",
-          "x": 21.875,
-          "y": 15.375,
+          "kind": "rock-big",
+          "x": 21.5625,
+          "y": 17.375,
           "w": 2.0,
-          "h": 3.0,
+          "h": 1.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -2181,7 +2145,7 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 7.6875,
+          "x": 15.6875,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
@@ -2190,46 +2154,10 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 9.625,
+          "x": 17.625,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 11.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 13.5625,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 15.8125,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 17.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -2243,11 +2171,11 @@
         },
         {
           "name": "boundary",
-          "kind": "palm-small",
-          "x": 21.875,
-          "y": 15.375,
+          "kind": "rock-big",
+          "x": 21.5625,
+          "y": 17.375,
           "w": 2.0,
-          "h": 3.0,
+          "h": 1.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -2804,7 +2732,7 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 7.6875,
+          "x": 15.6875,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
@@ -2813,46 +2741,10 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 9.625,
+          "x": 17.625,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 11.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 13.5625,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 15.8125,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 17.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -2866,11 +2758,11 @@
         },
         {
           "name": "boundary",
-          "kind": "palm-small",
-          "x": 21.875,
-          "y": 15.375,
+          "kind": "rock-big",
+          "x": 21.5625,
+          "y": 17.375,
           "w": 2.0,
-          "h": 3.0,
+          "h": 1.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -3427,7 +3319,7 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 7.6875,
+          "x": 15.6875,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
@@ -3436,46 +3328,10 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 9.625,
+          "x": 17.625,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 11.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 13.5625,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 15.8125,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 17.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -3489,11 +3345,11 @@
         },
         {
           "name": "boundary",
-          "kind": "palm-small",
-          "x": 21.875,
-          "y": 15.375,
+          "kind": "rock-big",
+          "x": 21.5625,
+          "y": 17.375,
           "w": 2.0,
-          "h": 3.0,
+          "h": 1.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -4346,20 +4202,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -4387,6 +4243,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -5158,20 +5032,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -5199,6 +5073,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -5970,20 +5862,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -6011,6 +5903,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -6782,20 +6692,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -6823,6 +6733,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -8861,15 +8789,6 @@
           "note": "support=ground; layer=630"
         },
         {
-          "name": "Jaddah Salma",
-          "kind": "person",
-          "x": 27,
-          "y": 17.5,
-          "w": 1,
-          "h": 1.5,
-          "note": "original faceless cast"
-        },
-        {
           "name": "Amal",
           "kind": "player",
           "x": 31,
@@ -10247,15 +10166,6 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=630"
-        },
-        {
-          "name": "Jaddah Salma",
-          "kind": "person",
-          "x": 27,
-          "y": 17.5,
-          "w": 1,
-          "h": 1.5,
-          "note": "original faceless cast"
         },
         {
           "name": "Amal",
@@ -11637,15 +11547,6 @@
           "note": "support=ground; layer=630"
         },
         {
-          "name": "Jaddah Salma",
-          "kind": "person",
-          "x": 27,
-          "y": 17.5,
-          "w": 1,
-          "h": 1.5,
-          "note": "original faceless cast"
-        },
-        {
           "name": "Amal",
           "kind": "player",
           "x": 31,
@@ -13023,15 +12924,6 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=630"
-        },
-        {
-          "name": "Jaddah Salma",
-          "kind": "person",
-          "x": 27,
-          "y": 17.5,
-          "w": 1,
-          "h": 1.5,
-          "note": "original faceless cast"
         },
         {
           "name": "Amal",
@@ -17588,6 +17480,4538 @@
         }
       ]
     },
+    "pondedge-full.png": {
+      "label": "The pond edge, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "picnic-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "listening-palm",
+          "kind": "palm",
+          "x": 26.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "listening-rock",
+          "kind": "rock",
+          "x": 10.125,
+          "y": 18.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "shade-palm",
+          "kind": "palm",
+          "x": 3.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "young-palm",
+          "kind": "palm-small",
+          "x": 28.0,
+          "y": 19.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=352"
+        },
+        {
+          "name": "bank-flower:0",
+          "kind": "flower2",
+          "x": 12.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:1",
+          "kind": "flower2",
+          "x": 14.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:2",
+          "kind": "flower2",
+          "x": 22.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:3",
+          "kind": "flower2",
+          "x": 24.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 26.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 32.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 34.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.75,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.3125,
+          "y": 18.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.875,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.4375,
+          "y": 22.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.6875,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.8125,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 13.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 15.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 23.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 25.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 29.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 11,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "pondedge-phone.png": {
+      "label": "The pond edge, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        86,
+        0
+      ],
+      "things": [
+        {
+          "name": "picnic-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "listening-palm",
+          "kind": "palm",
+          "x": 26.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "listening-rock",
+          "kind": "rock",
+          "x": 10.125,
+          "y": 18.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "shade-palm",
+          "kind": "palm",
+          "x": 3.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "young-palm",
+          "kind": "palm-small",
+          "x": 28.0,
+          "y": 19.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=352"
+        },
+        {
+          "name": "bank-flower:0",
+          "kind": "flower2",
+          "x": 12.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:1",
+          "kind": "flower2",
+          "x": 14.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:2",
+          "kind": "flower2",
+          "x": 22.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:3",
+          "kind": "flower2",
+          "x": 24.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 26.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 32.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 34.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.75,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.3125,
+          "y": 18.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.875,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.4375,
+          "y": 22.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.6875,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.8125,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 13.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 15.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 23.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 25.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 29.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 11,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "pondedge-laptop.png": {
+      "label": "The pond edge, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        24,
+        72
+      ],
+      "things": [
+        {
+          "name": "picnic-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "listening-palm",
+          "kind": "palm",
+          "x": 26.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "listening-rock",
+          "kind": "rock",
+          "x": 10.125,
+          "y": 18.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "shade-palm",
+          "kind": "palm",
+          "x": 3.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "young-palm",
+          "kind": "palm-small",
+          "x": 28.0,
+          "y": 19.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=352"
+        },
+        {
+          "name": "bank-flower:0",
+          "kind": "flower2",
+          "x": 12.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:1",
+          "kind": "flower2",
+          "x": 14.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:2",
+          "kind": "flower2",
+          "x": 22.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:3",
+          "kind": "flower2",
+          "x": 24.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 26.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 32.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 34.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.75,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.3125,
+          "y": 18.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.875,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.4375,
+          "y": 22.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.6875,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.8125,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 13.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 15.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 23.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 25.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 29.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 11,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "pondedge-monitor.png": {
+      "label": "The pond edge, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        33
+      ],
+      "things": [
+        {
+          "name": "picnic-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "listening-palm",
+          "kind": "palm",
+          "x": 26.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "listening-rock",
+          "kind": "rock",
+          "x": 10.125,
+          "y": 18.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "shade-palm",
+          "kind": "palm",
+          "x": 3.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "young-palm",
+          "kind": "palm-small",
+          "x": 28.0,
+          "y": 19.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=352"
+        },
+        {
+          "name": "bank-flower:0",
+          "kind": "flower2",
+          "x": 12.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:1",
+          "kind": "flower2",
+          "x": 14.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:2",
+          "kind": "flower2",
+          "x": 22.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:3",
+          "kind": "flower2",
+          "x": 24.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 26.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 32.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 34.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.75,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.3125,
+          "y": 18.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.875,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.4375,
+          "y": 22.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.6875,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.8125,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 13.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 15.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 23.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 25.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 29.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 11,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "salmahome-full.png": {
+      "label": "Jaddah's home, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "west-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "east-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "date-shelf",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "water-jar",
+          "kind": "jar",
+          "x": 1.0625,
+          "y": 2.375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=date-shelf; layer=65"
+        },
+        {
+          "name": "visitors-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "visitors-dates",
+          "kind": "dates",
+          "x": 6.0625,
+          "y": 4.4375,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=visitors-table; layer=97"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 12.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 5.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 12.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 8,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "salmahome-phone.png": {
+      "label": "Jaddah's home, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        6,
+        -131
+      ],
+      "things": [
+        {
+          "name": "west-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "east-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "date-shelf",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "water-jar",
+          "kind": "jar",
+          "x": 1.0625,
+          "y": 2.375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=date-shelf; layer=65"
+        },
+        {
+          "name": "visitors-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "visitors-dates",
+          "kind": "dates",
+          "x": 6.0625,
+          "y": 4.4375,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=visitors-table; layer=97"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 12.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 5.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 12.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 8,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "salmahome-laptop.png": {
+      "label": "Jaddah's home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        -16
+      ],
+      "things": [
+        {
+          "name": "west-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "east-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "date-shelf",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "water-jar",
+          "kind": "jar",
+          "x": 1.0625,
+          "y": 2.375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=date-shelf; layer=65"
+        },
+        {
+          "name": "visitors-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "visitors-dates",
+          "kind": "dates",
+          "x": 6.0625,
+          "y": 4.4375,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=visitors-table; layer=97"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 12.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 5.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 12.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 8,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "salmahome-monitor.png": {
+      "label": "Jaddah's home, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -128,
+        -55
+      ],
+      "things": [
+        {
+          "name": "west-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "east-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "date-shelf",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "water-jar",
+          "kind": "jar",
+          "x": 1.0625,
+          "y": 2.375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=date-shelf; layer=65"
+        },
+        {
+          "name": "visitors-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "visitors-dates",
+          "kind": "dates",
+          "x": 6.0625,
+          "y": 4.4375,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=visitors-table; layer=97"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 12.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 5.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 12.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 8,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "noorhome-full.png": {
+      "label": "Noor's room, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 5.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 1.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 3.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "workbench",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "jar-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "raisin-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "stock-jar",
+          "kind": "jar",
+          "x": 6.0625,
+          "y": 4.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "stock-raisins",
+          "kind": "raisins",
+          "x": 7.25,
+          "y": 4.4375,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 2.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 4.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "noorhome-phone.png": {
+      "label": "Noor's room, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        -2,
+        -131
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 5.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 1.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 3.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "workbench",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "jar-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "raisin-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "stock-jar",
+          "kind": "jar",
+          "x": 6.0625,
+          "y": 4.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "stock-raisins",
+          "kind": "raisins",
+          "x": 7.25,
+          "y": 4.4375,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 2.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 4.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "noorhome-laptop.png": {
+      "label": "Noor's room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -16
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 5.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 1.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 3.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "workbench",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "jar-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "raisin-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "stock-jar",
+          "kind": "jar",
+          "x": 6.0625,
+          "y": 4.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "stock-raisins",
+          "kind": "raisins",
+          "x": 7.25,
+          "y": 4.4375,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 2.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 4.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "noorhome-monitor.png": {
+      "label": "Noor's room, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -144,
+        -55
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 5.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 1.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 3.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "workbench",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "jar-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "raisin-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "stock-jar",
+          "kind": "jar",
+          "x": 6.0625,
+          "y": 4.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "stock-raisins",
+          "kind": "raisins",
+          "x": 7.25,
+          "y": 4.4375,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=workbench; layer=97"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 2.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 4.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "hassanhome-full.png": {
+      "label": "Hassan's home, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 4.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "family-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "jars",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 1.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 2.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 12.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 5.0,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 3.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "hassanhome-phone.png": {
+      "label": "Hassan's home, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        6,
+        -131
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 4.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "family-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "jars",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 1.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 2.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 12.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 5.0,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 3.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "hassanhome-laptop.png": {
+      "label": "Hassan's home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        -16
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 4.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "family-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "jars",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 1.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 2.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 12.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 5.0,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 3.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "hassanhome-monitor.png": {
+      "label": "Hassan's home, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -128,
+        -55
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 4.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "family-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "jars",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 1.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 2.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 12.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 5.0,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 3.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
     "downstairs-delivered-laptop.png": {
       "label": "Downstairs, laptop",
       "squarePx": 16,
@@ -18250,7 +22674,7 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 7.6875,
+          "x": 15.6875,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
@@ -18259,46 +22683,10 @@
         {
           "name": "boundary",
           "kind": "rock-big",
-          "x": 9.625,
+          "x": 17.625,
           "y": 17.375,
           "w": 2.0,
           "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 11.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 13.5625,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "rock-big",
-          "x": 15.8125,
-          "y": 17.375,
-          "w": 2.0,
-          "h": 1.0,
-          "note": "support=ground; layer=294"
-        },
-        {
-          "name": "boundary",
-          "kind": "palm",
-          "x": 17.6875,
-          "y": 14.375,
-          "w": 3.0,
-          "h": 4.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -18312,11 +22700,11 @@
         },
         {
           "name": "boundary",
-          "kind": "palm-small",
-          "x": 21.875,
-          "y": 15.375,
+          "kind": "rock-big",
+          "x": 21.5625,
+          "y": 17.375,
           "w": 2.0,
-          "h": 3.0,
+          "h": 1.0,
           "note": "support=ground; layer=294"
         },
         {
@@ -19205,20 +23593,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -19246,6 +23634,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -20026,20 +24432,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -20067,6 +24473,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -20847,20 +25271,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -20888,6 +25312,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -21659,20 +26101,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -21700,6 +26142,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -22498,20 +26958,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -22539,6 +26999,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -23319,20 +27797,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -23360,6 +27838,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -25414,15 +29910,6 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=630"
-        },
-        {
-          "name": "Jaddah Salma",
-          "kind": "person",
-          "x": 27,
-          "y": 17.5,
-          "w": 1,
-          "h": 1.5,
-          "note": "original faceless cast"
         },
         {
           "name": "Amal",
@@ -27800,20 +32287,20 @@
         {
           "name": "yard-palm:0",
           "kind": "palm",
-          "x": 2.5,
-          "y": 2.0,
+          "x": 1.5,
+          "y": 8.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=192"
         },
         {
           "name": "yard-palm:1",
           "kind": "palm",
-          "x": 6.5,
-          "y": 2.0,
+          "x": 9.5,
+          "y": -1.0,
           "w": 3.0,
           "h": 4.0,
-          "note": "support=ground; layer=96"
+          "note": "support=ground; layer=48"
         },
         {
           "name": "yard-palm:2",
@@ -27841,6 +32328,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=320"
+        },
+        {
+          "name": "noor-house",
+          "kind": "house-blue",
+          "x": 4.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "salma-house",
+          "kind": "house-blue",
+          "x": 22.25,
+          "y": 1.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=96"
         },
         {
           "name": "boundary",
@@ -28473,33 +32978,6 @@
           "note": "support=ground; layer=438"
         },
         {
-          "name": "delivered-order",
-          "kind": "bread",
-          "x": 28.0625,
-          "y": 10.375,
-          "w": 0.625,
-          "h": 0.5,
-          "note": "support=stall; layer=193"
-        },
-        {
-          "name": "delivered-order",
-          "kind": "bread",
-          "x": 28.6875,
-          "y": 10.375,
-          "w": 0.625,
-          "h": 0.5,
-          "note": "support=stall; layer=193"
-        },
-        {
-          "name": "delivered-order",
-          "kind": "bread",
-          "x": 29.3125,
-          "y": 10.375,
-          "w": 0.625,
-          "h": 0.5,
-          "note": "support=stall; layer=193"
-        },
-        {
           "name": "Yasmin",
           "kind": "person",
           "x": 17,
@@ -28531,6 +33009,1184 @@
           "kind": "player",
           "x": 26,
           "y": 21.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "pond-picnic-laptop.png": {
+      "label": "The pond edge, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        136
+      ],
+      "things": [
+        {
+          "name": "picnic-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "picnic-rug",
+          "kind": "rug-green",
+          "x": 6.0,
+          "y": 15.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "picnic-dates",
+          "kind": "dates",
+          "x": 6.25,
+          "y": 12.4375,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=picnic-table; layer=225"
+        },
+        {
+          "name": "listening-palm",
+          "kind": "palm",
+          "x": 26.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "listening-rock",
+          "kind": "rock",
+          "x": 10.125,
+          "y": 18.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "shade-palm",
+          "kind": "palm",
+          "x": 3.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "young-palm",
+          "kind": "palm-small",
+          "x": 28.0,
+          "y": 19.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=352"
+        },
+        {
+          "name": "bank-flower:0",
+          "kind": "flower2",
+          "x": 12.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:1",
+          "kind": "flower2",
+          "x": 14.0,
+          "y": 20.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:2",
+          "kind": "flower2",
+          "x": 22.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bank-flower:3",
+          "kind": "flower2",
+          "x": 24.0,
+          "y": 8.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 26.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 32.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 34.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.75,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5625,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.75,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.625,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.3125,
+          "y": 18.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.875,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.4375,
+          "y": 22.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.6875,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.8125,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 13.5,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 15.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.75,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 23.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 25.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 29.5625,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.75,
+          "y": 24.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 33.8125,
+          "y": 23.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=438"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "salma-water-served-laptop.png": {
+      "label": "Jaddah's home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        -16
+      ],
+      "things": [
+        {
+          "name": "west-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "east-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "date-shelf",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "water-jar",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 4.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=visitors-table; layer=97"
+        },
+        {
+          "name": "visitors-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "visitors-dates",
+          "kind": "dates",
+          "x": 6.0625,
+          "y": 4.4375,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=visitors-table; layer=97"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 12.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 5.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 12.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 8,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "noor-stock-ready-laptop.png": {
+      "label": "Noor's room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -16
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 5.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 1.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 3.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "workbench",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "jar-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "raisin-shelf",
+          "kind": "dresser",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "stock-jar",
+          "kind": "jar",
+          "x": 9.0625,
+          "y": 2.375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jar-shelf; layer=81"
+        },
+        {
+          "name": "stock-raisins",
+          "kind": "raisins",
+          "x": 9.625,
+          "y": 5.75,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=raisin-shelf; layer=129"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 2.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 8.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 4.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "hassan-bread-delivered-laptop.png": {
+      "label": "Hassan's home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        -16
+      ],
+      "things": [
+        {
+          "name": "window",
+          "kind": "window",
+          "x": 4.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "family-table",
+          "kind": "table",
+          "x": 6.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "bread-one",
+          "kind": "bread",
+          "x": 6.0625,
+          "y": 3.5625,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=family-table; layer=81"
+        },
+        {
+          "name": "bread-two",
+          "kind": "bread",
+          "x": 6.6875,
+          "y": 3.5625,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=family-table; layer=81"
+        },
+        {
+          "name": "bread-three",
+          "kind": "bread",
+          "x": 7.3125,
+          "y": 3.5625,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=family-table; layer=81"
+        },
+        {
+          "name": "jars",
+          "kind": "dresser",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 1.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 2.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=jars:dresser; layer=49"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 12.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "books",
+          "kind": "bookshelf",
+          "x": 10.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 5.0,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 3.1875,
+          "y": 2.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 9.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"

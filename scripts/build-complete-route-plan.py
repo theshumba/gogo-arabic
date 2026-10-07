@@ -2,7 +2,7 @@ from pathlib import Path
 import json
 campaign = [
  ('oasis_village','Oasis','Letters and greetings', ['home and greetings','counting by ear','position and clarification','prices and politeness','reading vowelled words','directions and journey'],[
-  ('palm_village','Palm Village','Help Mum and Fatima reopen the morning bread route','home-bedroom|home-downstairs|village-square|pond-edge|back-lanes|noor-home|salma-home|layla-home|fatima-bakery'),
+  ('palm_village','Palm Village','Help Mum and Fatima reopen the morning bread route','home-bedroom|home-downstairs|village-square|pond-edge|back-lanes|noor-home|salma-home|hassan-home|fatima-bakery'),
   ('palm_groves','Palm Groves','Coordinate a harvest and redirect water before sharing the dates','grove-entry|grove-path|date-farm|irrigation-channel|grove-shelter|farmer-hut|date-storehouse'),
   ('spring','The Spring','Find the missing water route by listening to descriptions and comparing landmarks','spring-pool|waterfall-ledge|reed-banks|waterfall-cave-entry|waterfall-cave-pool'),
   ('souk','The Souk','Agree prices and quantities, then help neighbouring traders work together','fountain-lane|produce-lane|makers-lane|caravanserai-yard|spice-shop|weaver-workshop|smith-workshop|souk-bakery|travellers-inn'),
@@ -111,15 +111,15 @@ for index,(wid,name,arc,places) in enumerate(expansions):
 # Replace the generic bedroom hub with the actual opening doors and town paths.
 palm='oasis_village:palm_village:'; grove='oasis_village:palm_groves:'
 edges=[e for e in edges if not e['from'].startswith(palm) and not (e['from'].startswith(grove) and e['to'].startswith(grove))]
-for start,end in [('home-bedroom','home-downstairs'),('home-downstairs','village-square'),('village-square','pond-edge'),('village-square','back-lanes'),('village-square','noor-home'),('village-square','salma-home'),('village-square','layla-home'),('village-square','fatima-bakery')]:
- edge={'from':palm+start,'to':palm+end,'return':True,'kind':'door' if end in ['home-downstairs','village-square','noor-home','salma-home','layla-home','fatima-bakery'] else 'path','safeEntry':'required-before-playable'}
- if end=='back-lanes':edge['normalRequires']='opening:bread-delivered'
+for start,end in [('home-bedroom','home-downstairs'),('home-downstairs','village-square'),('village-square','pond-edge'),('village-square','back-lanes'),('back-lanes','noor-home'),('back-lanes','salma-home'),('village-square','hassan-home'),('village-square','fatima-bakery')]:
+ edge={'from':palm+start,'to':palm+end,'return':True,'kind':'door' if end in ['home-downstairs','village-square','noor-home','salma-home','hassan-home','fatima-bakery'] else 'path','safeEntry':'required-before-playable'}
+ if end in ['back-lanes','pond-edge','noor-home','salma-home','hassan-home']:edge['normalRequires']='opening:bread-delivered'
  edges.append(edge)
 for start,end in [('grove-entry','grove-path'),('grove-path','date-farm'),('grove-entry','irrigation-channel'),('irrigation-channel','grove-shelter'),('date-farm','farmer-hut'),('date-farm','date-storehouse')]:
  edges.append({'from':grove+start,'to':grove+end,'return':True,'kind':'local-door-or-path','safeEntry':'required-before-playable'})
 for start in ['village-square','back-lanes']:
  edges.append({'from':palm+start,'to':grove+'grove-entry','normalRequires':'oasis_village:palm_village:trial','demoRequires':'built-and-safe','return':True,'kind':'path'})
-built={palm+place for place in ['home-bedroom','home-downstairs','village-square','fatima-bakery','back-lanes']} | {grove+'grove-entry',grove+'irrigation-channel'}
+built={palm+place for place in ['home-bedroom','home-downstairs','village-square','fatima-bakery','back-lanes','pond-edge','noor-home','salma-home','hassan-home']} | {grove+'grove-entry',grove+'irrigation-channel'}
 for entry in maps:
  if entry['id'] in built:entry['status']='native-connected-intermediate';entry['sceneReview']='new-placement-review-pending';entry['languageReview']='pending'
 for edge in edges:

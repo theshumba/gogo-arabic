@@ -10,7 +10,7 @@ def render():
     data = json.loads((ART / 'placements.json').read_text())
     OUT.mkdir(parents=True, exist_ok=True)
     screens = {}
-    states = {key: {'map': value, 'player': value['start']} for key, value in data['maps'].items()}
+    states = {}
     # Resolve compact state recipes with the runtime's actual projection and worker walker.
     resolved = subprocess.run(['node', str(ROOT / 'scripts/resolve-opening-states.mjs')], cwd=ROOT, capture_output=True, text=True, check=True)
     states.update(json.loads(resolved.stdout))

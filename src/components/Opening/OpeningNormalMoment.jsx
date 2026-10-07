@@ -59,7 +59,7 @@ export default function OpeningNormalMoment({ moment, audio, onClose }) {
   if (moment.review || stage === 'review') return <OpeningQuestion id={wordId} audio={audio} modality={wordModality(opening, wordId)} context={moment.map} onDone={onClose} />;
   if (moment.profileQuestion || moment.id === 'mumsign' && !opening.profile) return <><h2>Mum's painted sign</h2><p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.bayti.ar}</p><p>Can you read it?</p>
     <button onClick={() => { dispatch(setOpeningProfile('reader')); onClose(); }}>Yes, my home</button><button onClick={() => { dispatch(setOpeningProfile('letters')); onClose(); }}>Some letters</button><button onClick={() => { dispatch(setOpeningProfile('beginner')); onClose(); }}>Not yet</button></>;
-  if (moment.gateMessage) return <><h2>{moment.gate === 'roadOpen' ? 'The grove road' : moment.gate === 'delivered' ? 'The workyard path' : 'Mum is calling'}</h2><p>{moment.gateMessage}</p><button onClick={onClose}>Continue</button></>;
+  if (moment.gateMessage) return <><h2>{moment.gateLabel || (moment.gate === 'roadOpen' ? 'The grove road' : moment.gate === 'delivered' ? 'The workyard path' : 'Mum is calling')}</h2><p>{moment.gateMessage}</p><button onClick={onClose}>Continue</button></>;
   if (moment.id === 'mumsign') {
     const readable = !unknownIn(PHRASES.bayti.ar, knownOpeningLetters(opening)).length;
     return <><h2>Mum's sign</h2><p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.bayti.ar}</p><p>{readable ? 'You can read every letter now. The ي at the end makes it “my”.' : 'You will meet the letters one at a time.'}</p>

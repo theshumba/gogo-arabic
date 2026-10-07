@@ -2,6 +2,7 @@ import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { saveToSlot, loadSlot, buildBackup, readBackup, SAVE_VERSION } from '../saveManager.js';
 import { freshOpeningLearning, DISTRICT } from '../../data/opening/learning.js';
 import { freshOasisLife, townAtMinute } from '../../data/oasis/life.js';
+import { freshVillageLife } from '../../data/oasis/villageLife.js';
 
 const storage = {};
 beforeEach(() => {
@@ -32,6 +33,13 @@ describe('saves with a large real-sized state', () => {
 });
 
 describe('backup files', () => {
+  it('keeps partial village work in a backup and rejects impossible completion', () => {
+    const villageLife = freshVillageLife();
+    villageLife.stock.placed = ['jarra']; villageLife.host.stage = 2;
+    const state = { ...bigState(), villageLife };
+    expect(readBackup(buildBackup(state)).data.villageLife).toEqual(villageLife);
+    expect(() => readBackup(buildBackup({ ...state, villageLife: { ...villageLife, host: { ...villageLife.host, complete: true } } }))).toThrow(/village visit record is invalid/);
+  });
   it('round-trips connected work, actor positions and one recoverable import, rejecting malformed work before a load', () => {
     const oasisLife = { ...freshOasisLife(), town: townAtMinute(360), workers: { yasmin: { x: 17, y: 11, dir: 'up' } }, importBackup: freshOasisLife() };
     const state = { ...bigState(), oasisLife };

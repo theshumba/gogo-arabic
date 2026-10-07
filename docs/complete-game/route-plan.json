@@ -485,7 +485,9 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at pond edge",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:back-lanes",
@@ -501,21 +503,27 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at noor home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:salma-home",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at salma home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
-      "id": "oasis_village:palm_village:layla-home",
+      "id": "oasis_village:palm_village:hassan-home",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
-      "purpose": "Support help Mum and Fatima reopen the morning bread route at layla home",
-      "status": "planned"
+      "purpose": "Support help Mum and Fatima reopen the morning bread route at hassan home",
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:fatima-bakery",
@@ -5585,7 +5593,9 @@
       "to": "oasis_village:palm_village:pond-edge",
       "return": true,
       "kind": "path",
-      "safeEntry": "required-before-playable"
+      "safeEntry": "shared-native-placement-validated",
+      "normalRequires": "opening:bread-delivered",
+      "source": "src/data/opening/placements.js"
     },
     {
       "from": "oasis_village:palm_village:village-square",
@@ -5597,25 +5607,31 @@
       "source": "src/data/opening/placements.js"
     },
     {
-      "from": "oasis_village:palm_village:village-square",
+      "from": "oasis_village:palm_village:back-lanes",
       "to": "oasis_village:palm_village:noor-home",
       "return": true,
       "kind": "door",
-      "safeEntry": "required-before-playable"
+      "safeEntry": "shared-native-placement-validated",
+      "normalRequires": "opening:bread-delivered",
+      "source": "src/data/opening/placements.js"
     },
     {
-      "from": "oasis_village:palm_village:village-square",
+      "from": "oasis_village:palm_village:back-lanes",
       "to": "oasis_village:palm_village:salma-home",
       "return": true,
       "kind": "door",
-      "safeEntry": "required-before-playable"
+      "safeEntry": "shared-native-placement-validated",
+      "normalRequires": "opening:bread-delivered",
+      "source": "src/data/opening/placements.js"
     },
     {
       "from": "oasis_village:palm_village:village-square",
-      "to": "oasis_village:palm_village:layla-home",
+      "to": "oasis_village:palm_village:hassan-home",
       "return": true,
       "kind": "door",
-      "safeEntry": "required-before-playable"
+      "safeEntry": "shared-native-placement-validated",
+      "normalRequires": "opening:bread-delivered",
+      "source": "src/data/opening/placements.js"
     },
     {
       "from": "oasis_village:palm_village:village-square",
