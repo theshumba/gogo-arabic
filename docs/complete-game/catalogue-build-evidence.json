@@ -1,0 +1,26 @@
+{
+  "browser": "Firefox",
+  "localProductionBuild": true,
+  "buildVersion": "49201328416e",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "twelveTurnsThreeActualRepeatsAndWrittenReplies": true,
+  "actualRenderedFirstConfirmationPositions": [
+    1,
+    0,
+    1
+  ],
+  "changingPhysicalCopiesAndCorrectedCards": true,
+  "visibleReaderBooksAndRememberedReturn": true,
+  "pointingRevealAndPersonalReadingList": true,
+  "trialReloadIndependentSkipsAndScopedReset": true,
+  "resetPreservesBindersAndFirstPage": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 540,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "qualifiedLanguageAndHumanLearnerReview": "pending"
+}

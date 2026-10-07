@@ -1023,6 +1023,247 @@
       }
     }
   },
+  "catalogue-story": {
+    "map": "shelfcrossing",
+    "player": {
+      "x": 20,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "searching",
+        "turn": 0,
+        "collected": [
+          "dictionary"
+        ],
+        "copied": [],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-magazine": {
+    "map": "shelfcrossing",
+    "player": {
+      "x": 20,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "searching",
+        "turn": 0,
+        "collected": [
+          "dictionary",
+          "story"
+        ],
+        "copied": [],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-set-aside": {
+    "map": "shelfcrossing",
+    "player": {
+      "x": 20,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "copying",
+        "turn": 0,
+        "collected": [
+          "dictionary",
+          "story",
+          "magazine"
+        ],
+        "copied": [],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-readers": {
+    "map": "quietstudy",
+    "player": {
+      "x": 12,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "reported",
+        "turn": 0,
+        "collected": [
+          "dictionary",
+          "story",
+          "magazine"
+        ],
+        "copied": [
+          "dictionary",
+          "story",
+          "magazine"
+        ],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-returned": {
+    "map": "cataloguehall",
+    "player": {
+      "x": 22,
+      "y": 23,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "reported",
+        "turn": 0,
+        "collected": [
+          "dictionary",
+          "story",
+          "magazine"
+        ],
+        "copied": [
+          "dictionary",
+          "story",
+          "magazine"
+        ],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-reading-mujam": {
+    "map": "cataloguerhome",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "idle",
+        "turn": 0,
+        "collected": [],
+        "copied": [],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": "mujam",
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-reading-qissa": {
+    "map": "cataloguerhome",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "idle",
+        "turn": 0,
+        "collected": [],
+        "copied": [],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": "qissa",
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "catalogue-reading-majalla": {
+    "map": "cataloguerhome",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "catalogue": {
+        "phase": "idle",
+        "turn": 0,
+        "collected": [],
+        "copied": [],
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "pointing": [],
+        "pointingModels": {},
+        "reading": "majalla",
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
   "pond-picnic": {
     "map": "pondedge",
     "villageLife": {

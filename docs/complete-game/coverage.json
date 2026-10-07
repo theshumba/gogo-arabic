@@ -2903,6 +2903,10 @@
         ],
         "portals": [
           {
+            "id": "catalogue-path",
+            "to": "ancient_library:catalogue:catalogue-hall"
+          },
+          {
             "id": "binding-workshop-front:door:24",
             "to": "ancient_library:binders:binding-workshop"
           },
@@ -3029,14 +3033,150 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "ancient_library:catalogue:catalogue-hall",
+        "districtId": "ancient_library:catalogue",
+        "people": [
+          "dimacataloguer"
+        ],
+        "portals": [
+          {
+            "id": "hall-shelves-arch:door:22",
+            "to": "ancient_library:catalogue:shelf-crossing"
+          },
+          {
+            "id": "hall-index-arch:door:7",
+            "to": "ancient_library:catalogue:index-room"
+          },
+          {
+            "id": "hall-copy-arch:door:35",
+            "to": "ancient_library:catalogue:copy-desk"
+          },
+          {
+            "id": "catalogue-binders-return",
+            "to": "ancient_library:binders:binders-yard"
+          }
+        ],
+        "supports": [
+          "catalogue-notes-table:cataloguehall",
+          "hall-request-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:catalogue:shelf-crossing",
+        "districtId": "ancient_library:catalogue",
+        "people": [
+          "basilindexer"
+        ],
+        "portals": [
+          {
+            "id": "shelves-study-arch:door:10",
+            "to": "ancient_library:catalogue:quiet-study"
+          },
+          {
+            "id": "shelves-home-arch:door:30",
+            "to": "ancient_library:catalogue:cataloguer-home"
+          },
+          {
+            "id": "shelves-hall-return",
+            "to": "ancient_library:catalogue:catalogue-hall"
+          }
+        ],
+        "supports": [
+          "catalogue-far-table",
+          "catalogue-near-table",
+          "catalogue-notes-table:shelfcrossing"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:catalogue:index-room",
+        "districtId": "ancient_library:catalogue",
+        "people": [],
+        "portals": [
+          {
+            "id": "index-hall-return",
+            "to": "ancient_library:catalogue:catalogue-hall"
+          }
+        ],
+        "supports": [
+          "index-pointing-table",
+          "catalogue-notes-table:indexroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:catalogue:copy-desk",
+        "districtId": "ancient_library:catalogue",
+        "people": [
+          "hanacopyist"
+        ],
+        "portals": [
+          {
+            "id": "copy-hall-return",
+            "to": "ancient_library:catalogue:catalogue-hall"
+          }
+        ],
+        "supports": [
+          "copy-record-table",
+          "copy-ink-table",
+          "catalogue-notes-table:copydesk"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:catalogue:quiet-study",
+        "districtId": "ancient_library:catalogue",
+        "people": [
+          "nadimreader",
+          "saharreader",
+          "amirreader"
+        ],
+        "portals": [
+          {
+            "id": "quiet-shelves-return",
+            "to": "ancient_library:catalogue:shelf-crossing"
+          }
+        ],
+        "supports": [
+          "reader-table:mujam",
+          "reader-table:qissa",
+          "reader-table:majalla",
+          "catalogue-notes-table:quietstudy"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:catalogue:cataloguer-home",
+        "districtId": "ancient_library:catalogue",
+        "people": [],
+        "portals": [
+          {
+            "id": "home-shelves-return",
+            "to": "ancient_library:catalogue:shelf-crossing"
+          }
+        ],
+        "supports": [
+          "home-reading-table",
+          "catalogue-notes-table:cataloguerhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "252 generated Majed development model entries across the native curriculum and dialogue, including twenty-seven Binders’ Lane models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "284 generated Majed development model entries across the native curriculum and dialogue, including thirty-two Catalogue models. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -3280,6 +3420,42 @@
         "four further Library districts, scholar/page and regional story",
         "35 further Oasis definitions and regional depth",
         "true unfamiliar transfer and human assessment"
+      ],
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
+    "catalogue": {
+      "source": "src/data/oasis/cataloguePlaces.js",
+      "curriculum": "src/data/oasis/catalogueCurriculum.js",
+      "story": "src/data/oasis/catalogue.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 2,
+      "newDefinitions": 18,
+      "nativeDistinctWords": 135,
+      "developmentModels": 32,
+      "save": "bounded additive oasisJourney.catalogue; older backups default it",
+      "activities": [
+        "three requests, twelve conversational turns and actual repeated descriptions",
+        "familiar written confirmation before current answer models",
+        "changing physical near/far copies measured from Basil",
+        "three corrected index cards and batch delivery to readers",
+        "remembered return with visible books",
+        "four supported this/that whole-sentence examples",
+        "optional personal reading list",
+        "independent demo search/copy skips, reveal, trial and scoped reset"
+      ],
+      "trial": "actual Binders pass, reader delivery, four supported examples, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/catalogue-evidence.json",
+      "readerEvidence": "docs/complete-game/catalogue-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/catalogue-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/catalogue-build-evidence.json",
+      "assessment": "authored world-cued practice; no story FSRS, pronunciation or unfamiliar-transfer claim",
+      "remaining": [
+        "three further Library districts, scholar/page, regional depth and real worker routines",
+        "35 further Oasis definitions and regional depth",
+        "qualified/native and owner review, human learner assessment"
       ],
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",

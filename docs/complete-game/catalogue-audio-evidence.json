@@ -1,0 +1,205 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 32,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "dhalika",
+      "duration": 0.651746,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dhalika.wav"
+    },
+    {
+      "id": "tilka",
+      "duration": 0.400272,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tilka.wav"
+    },
+    {
+      "id": "fihris",
+      "duration": 0.911837,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/fihris.wav"
+    },
+    {
+      "id": "unwan",
+      "duration": 1.045034,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/unwan.wav"
+    },
+    {
+      "id": "muallif",
+      "duration": 1.074649,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/muallif.wav"
+    },
+    {
+      "id": "qari",
+      "duration": 0.747392,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/qari.wav"
+    },
+    {
+      "id": "nuskha",
+      "duration": 0.683628,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/nuskha.wav"
+    },
+    {
+      "id": "mujallad",
+      "duration": 0.854059,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mujallad.wav"
+    },
+    {
+      "id": "majalla",
+      "duration": 0.749796,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/majalla.wav"
+    },
+    {
+      "id": "qissa",
+      "duration": 0.455011,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/qissa.wav"
+    },
+    {
+      "id": "mujam",
+      "duration": 0.726349,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mujam.wav"
+    },
+    {
+      "id": "mawdu",
+      "duration": 1.062948,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mawdu.wav"
+    },
+    {
+      "id": "wasf",
+      "duration": 0.808299,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/wasf.wav"
+    },
+    {
+      "id": "raqam",
+      "duration": 0.743946,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/raqam.wav"
+    },
+    {
+      "id": "ishara",
+      "duration": 0.616508,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/ishara.wav"
+    },
+    {
+      "id": "qaima",
+      "duration": 0.619683,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/qaima.wav"
+    },
+    {
+      "id": "bitaqa",
+      "duration": 0.76059,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/bitaqa.wav"
+    },
+    {
+      "id": "juz",
+      "duration": 0.779365,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/juz.wav"
+    },
+    {
+      "id": "caWhich",
+      "duration": 1.069615,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caWhich.wav"
+    },
+    {
+      "id": "caNeedDictionary",
+      "duration": 1.858503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caNeedDictionary.wav"
+    },
+    {
+      "id": "caNeedStory",
+      "duration": 1.754014,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caNeedStory.wav"
+    },
+    {
+      "id": "caNeedMagazine",
+      "duration": 1.893333,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caNeedMagazine.wav"
+    },
+    {
+      "id": "caNearDictionary",
+      "duration": 1.090794,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caNearDictionary.wav"
+    },
+    {
+      "id": "caFarDictionary",
+      "duration": 1.347982,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caFarDictionary.wav"
+    },
+    {
+      "id": "caNearStory",
+      "duration": 1.159048,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caNearStory.wav"
+    },
+    {
+      "id": "caFarStory",
+      "duration": 1.074966,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caFarStory.wav"
+    },
+    {
+      "id": "caNearMagazine",
+      "duration": 1.309977,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caNearMagazine.wav"
+    },
+    {
+      "id": "caFarMagazine",
+      "duration": 1.214286,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caFarMagazine.wav"
+    },
+    {
+      "id": "caThisBook",
+      "duration": 1.298367,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caThisBook.wav"
+    },
+    {
+      "id": "caThatBook",
+      "duration": 1.429252,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caThatBook.wav"
+    },
+    {
+      "id": "caThisCard",
+      "duration": 1.263537,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caThisCard.wav"
+    },
+    {
+      "id": "caThatCard",
+      "duration": 1.191066,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caThatCard.wav"
+    }
+  ],
+  "sourceBuild": "fe6a8efb7fd8"
+}

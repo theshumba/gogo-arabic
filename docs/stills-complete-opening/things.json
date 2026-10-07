@@ -110545,42 +110545,6 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 28.125,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 30.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 32.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 34.0,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": 36.125,
           "y": -0.125,
           "w": 2.0,
@@ -110599,7 +110563,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 40.0625,
+          "x": 40.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -110617,7 +110581,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 44.1875,
+          "x": 44.125,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -110626,7 +110590,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 46.0625,
+          "x": 46.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -110635,7 +110599,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 48.1875,
+          "x": 48.0625,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -110644,7 +110608,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 50.125,
+          "x": 50.0,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -110653,142 +110617,142 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.5625,
+          "x": -0.4375,
           "y": 1.875,
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 1.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.875,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.625,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.5,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 15.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=286"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": 49.6875,
+          "y": 1.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.4375,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.75,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.5625,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.875,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.625,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.625,
           "y": 15.875,
           "w": 2.0,
           "h": 2.0,
@@ -110806,7 +110770,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.625,
           "y": 17.875,
           "w": 2.0,
           "h": 2.0,
@@ -110815,7 +110779,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.3125,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -110824,7 +110788,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.6875,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -110833,7 +110797,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.75,
           "y": 21.875,
           "w": 2.0,
           "h": 2.0,
@@ -110842,7 +110806,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.9375,
+          "x": 49.8125,
           "y": 23.875,
           "w": 2.0,
           "h": 2.0,
@@ -110851,7 +110815,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.6875,
+          "x": 49.625,
           "y": 25.875,
           "w": 2.0,
           "h": 2.0,
@@ -110860,7 +110824,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.8125,
           "y": 27.875,
           "w": 2.0,
           "h": 2.0,
@@ -110869,7 +110833,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.8125,
           "y": 29.875,
           "w": 2.0,
           "h": 2.0,
@@ -110896,7 +110860,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.375,
           "y": 33.875,
           "w": 2.0,
           "h": 2.0,
@@ -110914,7 +110878,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.375,
+          "x": -0.3125,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -110932,7 +110896,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.625,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -110941,7 +110905,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.75,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -110950,7 +110914,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.4375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -110959,7 +110923,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 1.6875,
+          "x": 1.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -110968,7 +110932,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -110977,7 +110941,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5625,
+          "x": 5.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -110986,7 +110950,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.9375,
+          "x": 7.875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -110995,7 +110959,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.8125,
+          "x": 9.5625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111022,7 +110986,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.75,
+          "x": 15.9375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111040,7 +111004,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 19.5,
+          "x": 19.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111049,7 +111013,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111058,7 +111022,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.75,
+          "x": 33.5,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111067,7 +111031,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 35.75,
+          "x": 35.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111076,7 +111040,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.6875,
+          "x": 37.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111085,7 +111049,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.8125,
+          "x": 39.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111094,7 +111058,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 41.8125,
+          "x": 41.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111103,7 +111067,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.5,
+          "x": 43.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111112,7 +111076,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.625,
+          "x": 45.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111130,7 +111094,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111429,42 +111393,6 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 28.125,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 30.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 32.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 34.0,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": 36.125,
           "y": -0.125,
           "w": 2.0,
@@ -111483,7 +111411,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 40.0625,
+          "x": 40.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -111501,7 +111429,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 44.1875,
+          "x": 44.125,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -111510,7 +111438,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 46.0625,
+          "x": 46.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -111519,7 +111447,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 48.1875,
+          "x": 48.0625,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -111528,7 +111456,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 50.125,
+          "x": 50.0,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -111537,142 +111465,142 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.5625,
+          "x": -0.4375,
           "y": 1.875,
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 1.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.875,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.625,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.5,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 15.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=286"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": 49.6875,
+          "y": 1.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.4375,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.75,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.5625,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.875,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.625,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.625,
           "y": 15.875,
           "w": 2.0,
           "h": 2.0,
@@ -111690,7 +111618,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.625,
           "y": 17.875,
           "w": 2.0,
           "h": 2.0,
@@ -111699,7 +111627,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.3125,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -111708,7 +111636,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.6875,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -111717,7 +111645,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.75,
           "y": 21.875,
           "w": 2.0,
           "h": 2.0,
@@ -111726,7 +111654,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.9375,
+          "x": 49.8125,
           "y": 23.875,
           "w": 2.0,
           "h": 2.0,
@@ -111735,7 +111663,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.6875,
+          "x": 49.625,
           "y": 25.875,
           "w": 2.0,
           "h": 2.0,
@@ -111744,7 +111672,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.8125,
           "y": 27.875,
           "w": 2.0,
           "h": 2.0,
@@ -111753,7 +111681,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.8125,
           "y": 29.875,
           "w": 2.0,
           "h": 2.0,
@@ -111780,7 +111708,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.375,
           "y": 33.875,
           "w": 2.0,
           "h": 2.0,
@@ -111798,7 +111726,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.375,
+          "x": -0.3125,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -111816,7 +111744,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.625,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -111825,7 +111753,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.75,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -111834,7 +111762,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.4375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111843,7 +111771,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 1.6875,
+          "x": 1.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111852,7 +111780,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111861,7 +111789,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5625,
+          "x": 5.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111870,7 +111798,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.9375,
+          "x": 7.875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111879,7 +111807,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.8125,
+          "x": 9.5625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111906,7 +111834,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.75,
+          "x": 15.9375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111924,7 +111852,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 19.5,
+          "x": 19.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111933,7 +111861,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111942,7 +111870,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.75,
+          "x": 33.5,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111951,7 +111879,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 35.75,
+          "x": 35.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111960,7 +111888,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.6875,
+          "x": 37.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111969,7 +111897,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.8125,
+          "x": 39.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111978,7 +111906,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 41.8125,
+          "x": 41.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111987,7 +111915,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.5,
+          "x": 43.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -111996,7 +111924,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.625,
+          "x": 45.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112014,7 +111942,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112313,42 +112241,6 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 28.125,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 30.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 32.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 34.0,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": 36.125,
           "y": -0.125,
           "w": 2.0,
@@ -112367,7 +112259,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 40.0625,
+          "x": 40.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -112385,7 +112277,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 44.1875,
+          "x": 44.125,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -112394,7 +112286,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 46.0625,
+          "x": 46.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -112403,7 +112295,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 48.1875,
+          "x": 48.0625,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -112412,7 +112304,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 50.125,
+          "x": 50.0,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -112421,142 +112313,142 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.5625,
+          "x": -0.4375,
           "y": 1.875,
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 1.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.875,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.625,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.5,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 15.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=286"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": 49.6875,
+          "y": 1.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.4375,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.75,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.5625,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.875,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.625,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.625,
           "y": 15.875,
           "w": 2.0,
           "h": 2.0,
@@ -112574,7 +112466,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.625,
           "y": 17.875,
           "w": 2.0,
           "h": 2.0,
@@ -112583,7 +112475,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.3125,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -112592,7 +112484,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.6875,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -112601,7 +112493,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.75,
           "y": 21.875,
           "w": 2.0,
           "h": 2.0,
@@ -112610,7 +112502,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.9375,
+          "x": 49.8125,
           "y": 23.875,
           "w": 2.0,
           "h": 2.0,
@@ -112619,7 +112511,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.6875,
+          "x": 49.625,
           "y": 25.875,
           "w": 2.0,
           "h": 2.0,
@@ -112628,7 +112520,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.8125,
           "y": 27.875,
           "w": 2.0,
           "h": 2.0,
@@ -112637,7 +112529,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.8125,
           "y": 29.875,
           "w": 2.0,
           "h": 2.0,
@@ -112664,7 +112556,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.375,
           "y": 33.875,
           "w": 2.0,
           "h": 2.0,
@@ -112682,7 +112574,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.375,
+          "x": -0.3125,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -112700,7 +112592,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.625,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -112709,7 +112601,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.75,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -112718,7 +112610,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.4375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112727,7 +112619,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 1.6875,
+          "x": 1.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112736,7 +112628,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112745,7 +112637,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5625,
+          "x": 5.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112754,7 +112646,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.9375,
+          "x": 7.875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112763,7 +112655,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.8125,
+          "x": 9.5625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112790,7 +112682,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.75,
+          "x": 15.9375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112808,7 +112700,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 19.5,
+          "x": 19.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112817,7 +112709,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112826,7 +112718,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.75,
+          "x": 33.5,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112835,7 +112727,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 35.75,
+          "x": 35.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112844,7 +112736,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.6875,
+          "x": 37.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112853,7 +112745,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.8125,
+          "x": 39.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112862,7 +112754,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 41.8125,
+          "x": 41.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112871,7 +112763,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.5,
+          "x": 43.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112880,7 +112772,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.625,
+          "x": 45.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -112898,7 +112790,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113197,42 +113089,6 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 28.125,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 30.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 32.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 34.0,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": 36.125,
           "y": -0.125,
           "w": 2.0,
@@ -113251,7 +113107,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 40.0625,
+          "x": 40.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -113269,7 +113125,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 44.1875,
+          "x": 44.125,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -113278,7 +113134,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 46.0625,
+          "x": 46.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -113287,7 +113143,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 48.1875,
+          "x": 48.0625,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -113296,7 +113152,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 50.125,
+          "x": 50.0,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -113305,142 +113161,142 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.5625,
+          "x": -0.4375,
           "y": 1.875,
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 1.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.875,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.625,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.5,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 15.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=286"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": 49.6875,
+          "y": 1.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.4375,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.75,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.5625,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.875,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.625,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.625,
           "y": 15.875,
           "w": 2.0,
           "h": 2.0,
@@ -113458,7 +113314,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.625,
           "y": 17.875,
           "w": 2.0,
           "h": 2.0,
@@ -113467,7 +113323,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.3125,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -113476,7 +113332,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.6875,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -113485,7 +113341,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.75,
           "y": 21.875,
           "w": 2.0,
           "h": 2.0,
@@ -113494,7 +113350,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.9375,
+          "x": 49.8125,
           "y": 23.875,
           "w": 2.0,
           "h": 2.0,
@@ -113503,7 +113359,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.6875,
+          "x": 49.625,
           "y": 25.875,
           "w": 2.0,
           "h": 2.0,
@@ -113512,7 +113368,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.8125,
           "y": 27.875,
           "w": 2.0,
           "h": 2.0,
@@ -113521,7 +113377,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.8125,
           "y": 29.875,
           "w": 2.0,
           "h": 2.0,
@@ -113548,7 +113404,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.375,
           "y": 33.875,
           "w": 2.0,
           "h": 2.0,
@@ -113566,7 +113422,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.375,
+          "x": -0.3125,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -113584,7 +113440,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.625,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -113593,7 +113449,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.75,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -113602,7 +113458,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.4375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113611,7 +113467,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 1.6875,
+          "x": 1.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113620,7 +113476,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113629,7 +113485,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5625,
+          "x": 5.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113638,7 +113494,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.9375,
+          "x": 7.875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113647,7 +113503,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.8125,
+          "x": 9.5625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113674,7 +113530,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.75,
+          "x": 15.9375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113692,7 +113548,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 19.5,
+          "x": 19.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113701,7 +113557,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113710,7 +113566,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.75,
+          "x": 33.5,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113719,7 +113575,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 35.75,
+          "x": 35.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113728,7 +113584,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.6875,
+          "x": 37.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113737,7 +113593,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.8125,
+          "x": 39.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113746,7 +113602,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 41.8125,
+          "x": 41.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113755,7 +113611,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.5,
+          "x": 43.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113764,7 +113620,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.625,
+          "x": 45.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -113782,7 +113638,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -118810,6 +118666,3222 @@
           "kind": "player",
           "x": 10,
           "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguehall-full.png": {
+      "label": "The Catalogue hall, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "hall-shelves-arch",
+          "kind": "catalogue-arch",
+          "x": 21.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-index-arch",
+          "kind": "catalogue-arch",
+          "x": 6.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-copy-arch",
+          "kind": "catalogue-arch",
+          "x": 34.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-working-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 14.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "hall-working-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 27.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "catalogue-index-cabinet",
+          "kind": "catalogue-cabinet",
+          "x": 21.0,
+          "y": 17.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguehall",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 21.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=368"
+        },
+        {
+          "name": "catalogue-notes:cataloguehall",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 21.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguehall; layer=369"
+        },
+        {
+          "name": "hall-request-table",
+          "kind": "table",
+          "x": 16.0625,
+          "y": 18.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "hall-request-list",
+          "kind": "catalogue-list",
+          "x": 16.0,
+          "y": 17.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=hall-request-table; layer=321"
+        },
+        {
+          "name": "catalogue-binders-return",
+          "kind": "doormat",
+          "x": 21.5,
+          "y": 25.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Dima",
+          "kind": "person",
+          "x": 25,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 22,
+          "y": 22.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguehall-phone.png": {
+      "label": "The Catalogue hall, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        262,
+        90
+      ],
+      "things": [
+        {
+          "name": "hall-shelves-arch",
+          "kind": "catalogue-arch",
+          "x": 21.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-index-arch",
+          "kind": "catalogue-arch",
+          "x": 6.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-copy-arch",
+          "kind": "catalogue-arch",
+          "x": 34.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-working-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 14.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "hall-working-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 27.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "catalogue-index-cabinet",
+          "kind": "catalogue-cabinet",
+          "x": 21.0,
+          "y": 17.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguehall",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 21.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=368"
+        },
+        {
+          "name": "catalogue-notes:cataloguehall",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 21.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguehall; layer=369"
+        },
+        {
+          "name": "hall-request-table",
+          "kind": "table",
+          "x": 16.0625,
+          "y": 18.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "hall-request-list",
+          "kind": "catalogue-list",
+          "x": 16.0,
+          "y": 17.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=hall-request-table; layer=321"
+        },
+        {
+          "name": "catalogue-binders-return",
+          "kind": "doormat",
+          "x": 21.5,
+          "y": 25.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Dima",
+          "kind": "person",
+          "x": 25,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 22,
+          "y": 22.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguehall-laptop.png": {
+      "label": "The Catalogue hall, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        200,
+        280
+      ],
+      "things": [
+        {
+          "name": "hall-shelves-arch",
+          "kind": "catalogue-arch",
+          "x": 21.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-index-arch",
+          "kind": "catalogue-arch",
+          "x": 6.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-copy-arch",
+          "kind": "catalogue-arch",
+          "x": 34.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-working-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 14.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "hall-working-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 27.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "catalogue-index-cabinet",
+          "kind": "catalogue-cabinet",
+          "x": 21.0,
+          "y": 17.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguehall",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 21.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=368"
+        },
+        {
+          "name": "catalogue-notes:cataloguehall",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 21.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguehall; layer=369"
+        },
+        {
+          "name": "hall-request-table",
+          "kind": "table",
+          "x": 16.0625,
+          "y": 18.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "hall-request-list",
+          "kind": "catalogue-list",
+          "x": 16.0,
+          "y": 17.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=hall-request-table; layer=321"
+        },
+        {
+          "name": "catalogue-binders-return",
+          "kind": "doormat",
+          "x": 21.5,
+          "y": 25.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Dima",
+          "kind": "person",
+          "x": 25,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 22,
+          "y": 22.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguehall-monitor.png": {
+      "label": "The Catalogue hall, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        120,
+        241
+      ],
+      "things": [
+        {
+          "name": "hall-shelves-arch",
+          "kind": "catalogue-arch",
+          "x": 21.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-index-arch",
+          "kind": "catalogue-arch",
+          "x": 6.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-copy-arch",
+          "kind": "catalogue-arch",
+          "x": 34.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-working-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 14.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "hall-working-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 27.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "catalogue-index-cabinet",
+          "kind": "catalogue-cabinet",
+          "x": 21.0,
+          "y": 17.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguehall",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 21.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=368"
+        },
+        {
+          "name": "catalogue-notes:cataloguehall",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 21.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguehall; layer=369"
+        },
+        {
+          "name": "hall-request-table",
+          "kind": "table",
+          "x": 16.0625,
+          "y": 18.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "hall-request-list",
+          "kind": "catalogue-list",
+          "x": 16.0,
+          "y": 17.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=hall-request-table; layer=321"
+        },
+        {
+          "name": "catalogue-binders-return",
+          "kind": "doormat",
+          "x": 21.5,
+          "y": 25.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Dima",
+          "kind": "person",
+          "x": 25,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 22,
+          "y": 22.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "shelfcrossing-full.png": {
+      "label": "The shelf crossing, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-dictionary",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-dictionary",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "shelfcrossing-phone.png": {
+      "label": "The shelf crossing, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        230,
+        26
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-dictionary",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-dictionary",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "shelfcrossing-laptop.png": {
+      "label": "The shelf crossing, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        168,
+        232
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-dictionary",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-dictionary",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "shelfcrossing-monitor.png": {
+      "label": "The shelf crossing, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        88,
+        178
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-dictionary",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-dictionary",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "indexroom-full.png": {
+      "label": "The index room, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "index-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-pointing-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "index-pointing-card",
+          "kind": "catalogue-far-card",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=index-pointing-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:indexroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:indexroom",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:indexroom; layer=209"
+        },
+        {
+          "name": "index-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "indexroom-phone.png": {
+      "label": "The index room, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        102,
+        -67
+      ],
+      "things": [
+        {
+          "name": "index-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-pointing-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "index-pointing-card",
+          "kind": "catalogue-far-card",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=index-pointing-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:indexroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:indexroom",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:indexroom; layer=209"
+        },
+        {
+          "name": "index-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "indexroom-laptop.png": {
+      "label": "The index room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        40,
+        96
+      ],
+      "things": [
+        {
+          "name": "index-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-pointing-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "index-pointing-card",
+          "kind": "catalogue-far-card",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=index-pointing-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:indexroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:indexroom",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:indexroom; layer=209"
+        },
+        {
+          "name": "index-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "indexroom-monitor.png": {
+      "label": "The index room, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        18
+      ],
+      "things": [
+        {
+          "name": "index-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "index-pointing-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "index-pointing-card",
+          "kind": "catalogue-far-card",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=index-pointing-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:indexroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:indexroom",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:indexroom; layer=209"
+        },
+        {
+          "name": "index-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "copydesk-full.png": {
+      "label": "The copy desk, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "copy-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-record-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "copy-record-list",
+          "kind": "catalogue-list",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=copy-record-table; layer=129"
+        },
+        {
+          "name": "copy-ink-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "copy-ink",
+          "kind": "binder-ink",
+          "x": 17.5,
+          "y": 9.3125,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=copy-ink-table; layer=177"
+        },
+        {
+          "name": "catalogue-notes-table:copydesk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:copydesk",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:copydesk; layer=209"
+        },
+        {
+          "name": "copy-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Hana",
+          "kind": "person",
+          "x": 14,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "copydesk-phone.png": {
+      "label": "The copy desk, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        102,
+        -67
+      ],
+      "things": [
+        {
+          "name": "copy-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-record-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "copy-record-list",
+          "kind": "catalogue-list",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=copy-record-table; layer=129"
+        },
+        {
+          "name": "copy-ink-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "copy-ink",
+          "kind": "binder-ink",
+          "x": 17.5,
+          "y": 9.3125,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=copy-ink-table; layer=177"
+        },
+        {
+          "name": "catalogue-notes-table:copydesk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:copydesk",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:copydesk; layer=209"
+        },
+        {
+          "name": "copy-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Hana",
+          "kind": "person",
+          "x": 14,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "copydesk-laptop.png": {
+      "label": "The copy desk, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        40,
+        96
+      ],
+      "things": [
+        {
+          "name": "copy-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-record-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "copy-record-list",
+          "kind": "catalogue-list",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=copy-record-table; layer=129"
+        },
+        {
+          "name": "copy-ink-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "copy-ink",
+          "kind": "binder-ink",
+          "x": 17.5,
+          "y": 9.3125,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=copy-ink-table; layer=177"
+        },
+        {
+          "name": "catalogue-notes-table:copydesk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:copydesk",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:copydesk; layer=209"
+        },
+        {
+          "name": "copy-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Hana",
+          "kind": "person",
+          "x": 14,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "copydesk-monitor.png": {
+      "label": "The copy desk, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        18
+      ],
+      "things": [
+        {
+          "name": "copy-shelf:0",
+          "kind": "bookshelf",
+          "x": 2.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-shelf:1",
+          "kind": "bookshelf",
+          "x": 19.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "copy-record-table",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "copy-record-list",
+          "kind": "catalogue-list",
+          "x": 10.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=copy-record-table; layer=129"
+        },
+        {
+          "name": "copy-ink-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "copy-ink",
+          "kind": "binder-ink",
+          "x": 17.5,
+          "y": 9.3125,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=copy-ink-table; layer=177"
+        },
+        {
+          "name": "catalogue-notes-table:copydesk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:copydesk",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:copydesk; layer=209"
+        },
+        {
+          "name": "copy-hall-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Hana",
+          "kind": "person",
+          "x": 14,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "quietstudy-full.png": {
+      "label": "The quiet study, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "quiet-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "reader-table:mujam",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:mujam",
+          "kind": "catalogue-empty-stand",
+          "x": 3.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:mujam; layer=129"
+        },
+        {
+          "name": "reader-table:qissa",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:qissa",
+          "kind": "catalogue-empty-stand",
+          "x": 10.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:qissa; layer=129"
+        },
+        {
+          "name": "reader-table:majalla",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:majalla",
+          "kind": "catalogue-empty-stand",
+          "x": 17.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:majalla; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:quietstudy",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:quietstudy",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:quietstudy; layer=209"
+        },
+        {
+          "name": "quiet-shelves-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Nadim",
+          "kind": "person",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Sahar",
+          "kind": "person",
+          "x": 12,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amir",
+          "kind": "person",
+          "x": 19,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "quietstudy-phone.png": {
+      "label": "The quiet study, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        102,
+        -67
+      ],
+      "things": [
+        {
+          "name": "quiet-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "reader-table:mujam",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:mujam",
+          "kind": "catalogue-empty-stand",
+          "x": 3.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:mujam; layer=129"
+        },
+        {
+          "name": "reader-table:qissa",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:qissa",
+          "kind": "catalogue-empty-stand",
+          "x": 10.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:qissa; layer=129"
+        },
+        {
+          "name": "reader-table:majalla",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:majalla",
+          "kind": "catalogue-empty-stand",
+          "x": 17.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:majalla; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:quietstudy",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:quietstudy",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:quietstudy; layer=209"
+        },
+        {
+          "name": "quiet-shelves-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Nadim",
+          "kind": "person",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Sahar",
+          "kind": "person",
+          "x": 12,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amir",
+          "kind": "person",
+          "x": 19,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "quietstudy-laptop.png": {
+      "label": "The quiet study, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        40,
+        96
+      ],
+      "things": [
+        {
+          "name": "quiet-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "reader-table:mujam",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:mujam",
+          "kind": "catalogue-empty-stand",
+          "x": 3.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:mujam; layer=129"
+        },
+        {
+          "name": "reader-table:qissa",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:qissa",
+          "kind": "catalogue-empty-stand",
+          "x": 10.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:qissa; layer=129"
+        },
+        {
+          "name": "reader-table:majalla",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:majalla",
+          "kind": "catalogue-empty-stand",
+          "x": 17.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:majalla; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:quietstudy",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:quietstudy",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:quietstudy; layer=209"
+        },
+        {
+          "name": "quiet-shelves-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Nadim",
+          "kind": "person",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Sahar",
+          "kind": "person",
+          "x": 12,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amir",
+          "kind": "person",
+          "x": 19,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "quietstudy-monitor.png": {
+      "label": "The quiet study, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        18
+      ],
+      "things": [
+        {
+          "name": "quiet-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "reader-table:mujam",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:mujam",
+          "kind": "catalogue-empty-stand",
+          "x": 3.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:mujam; layer=129"
+        },
+        {
+          "name": "reader-table:qissa",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:qissa",
+          "kind": "catalogue-empty-stand",
+          "x": 10.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:qissa; layer=129"
+        },
+        {
+          "name": "reader-table:majalla",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:majalla",
+          "kind": "catalogue-empty-stand",
+          "x": 17.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:majalla; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:quietstudy",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:quietstudy",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:quietstudy; layer=209"
+        },
+        {
+          "name": "quiet-shelves-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Nadim",
+          "kind": "person",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Sahar",
+          "kind": "person",
+          "x": 12,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amir",
+          "kind": "person",
+          "x": 19,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguerhome-full.png": {
+      "label": "Dima\u2019s home, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguerhome-phone.png": {
+      "label": "Dima\u2019s home, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        70,
+        -83
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguerhome-laptop.png": {
+      "label": "Dima\u2019s home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        64
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "cataloguerhome-monitor.png": {
+      "label": "Dima\u2019s home, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -80,
+        -7
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -144734,42 +147806,6 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 28.125,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 30.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 32.1875,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 34.0,
-          "y": -0.125,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=30"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": 36.125,
           "y": -0.125,
           "w": 2.0,
@@ -144788,7 +147824,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 40.0625,
+          "x": 40.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -144806,7 +147842,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 44.1875,
+          "x": 44.125,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -144815,7 +147851,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 46.0625,
+          "x": 46.1875,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -144824,7 +147860,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 48.1875,
+          "x": 48.0625,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -144833,7 +147869,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 50.125,
+          "x": 50.0,
           "y": -0.125,
           "w": 2.0,
           "h": 2.0,
@@ -144842,142 +147878,142 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.5625,
+          "x": -0.4375,
           "y": 1.875,
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 1.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=62"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 3.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=94"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.875,
-          "y": 5.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=126"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.8125,
-          "y": 7.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=158"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.625,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.9375,
-          "y": 9.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=190"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 11.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=222"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.5,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 49.625,
-          "y": 13.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=254"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 15.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=286"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": 49.6875,
+          "y": 1.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.4375,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.75,
+          "y": 3.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.5625,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 5.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 7.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.875,
+          "y": 9.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.3125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.8125,
+          "y": 11.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.625,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.9375,
+          "y": 13.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 15.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 49.625,
           "y": 15.875,
           "w": 2.0,
           "h": 2.0,
@@ -144995,7 +148031,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.625,
           "y": 17.875,
           "w": 2.0,
           "h": 2.0,
@@ -145004,7 +148040,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.3125,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -145013,7 +148049,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.6875,
           "y": 19.875,
           "w": 2.0,
           "h": 2.0,
@@ -145022,7 +148058,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.8125,
+          "x": 49.75,
           "y": 21.875,
           "w": 2.0,
           "h": 2.0,
@@ -145031,7 +148067,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.9375,
+          "x": 49.8125,
           "y": 23.875,
           "w": 2.0,
           "h": 2.0,
@@ -145040,7 +148076,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.6875,
+          "x": 49.625,
           "y": 25.875,
           "w": 2.0,
           "h": 2.0,
@@ -145049,7 +148085,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.8125,
           "y": 27.875,
           "w": 2.0,
           "h": 2.0,
@@ -145058,7 +148094,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.8125,
           "y": 29.875,
           "w": 2.0,
           "h": 2.0,
@@ -145085,7 +148121,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.625,
+          "x": -0.375,
           "y": 33.875,
           "w": 2.0,
           "h": 2.0,
@@ -145103,7 +148139,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.375,
+          "x": -0.3125,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -145121,7 +148157,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.625,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -145130,7 +148166,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.875,
+          "x": 49.75,
           "y": 37.875,
           "w": 2.0,
           "h": 2.0,
@@ -145139,7 +148175,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": -0.3125,
+          "x": -0.4375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145148,7 +148184,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 1.6875,
+          "x": 1.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145157,7 +148193,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145166,7 +148202,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5625,
+          "x": 5.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145175,7 +148211,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.9375,
+          "x": 7.875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145184,7 +148220,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.8125,
+          "x": 9.5625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145211,7 +148247,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.75,
+          "x": 15.9375,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145229,7 +148265,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 19.5,
+          "x": 19.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145238,7 +148274,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145247,7 +148283,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.75,
+          "x": 33.5,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145256,7 +148292,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 35.75,
+          "x": 35.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145265,7 +148301,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.6875,
+          "x": 37.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145274,7 +148310,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.8125,
+          "x": 39.75,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145283,7 +148319,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 41.8125,
+          "x": 41.6875,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145292,7 +148328,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.5,
+          "x": 43.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145301,7 +148337,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.625,
+          "x": 45.8125,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145319,7 +148355,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.625,
           "y": 39.375,
           "w": 2.0,
           "h": 2.0,
@@ -145669,6 +148705,1165 @@
           "kind": "player",
           "x": 10,
           "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-story-laptop.png": {
+      "label": "The shelf crossing, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        168,
+        232
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-story",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-story",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-magazine-laptop.png": {
+      "label": "The shelf crossing, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        168,
+        232
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-magazine",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-magazine",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-set-aside-laptop.png": {
+      "label": "The shelf crossing, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        168,
+        232
+      ],
+      "things": [
+        {
+          "name": "shelves-study-arch",
+          "kind": "catalogue-arch",
+          "x": 9.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelves-home-arch",
+          "kind": "catalogue-arch",
+          "x": 29.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "crossing-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 3.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 25.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "crossing-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 6.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "crossing-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 31.0,
+          "y": 12.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "catalogue-far-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "catalogue-far-book",
+          "kind": "catalogue-empty-stand",
+          "x": 15.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-far-table; layer=129"
+        },
+        {
+          "name": "catalogue-near-table",
+          "kind": "table",
+          "x": 21.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "catalogue-near-book",
+          "kind": "catalogue-empty-stand",
+          "x": 21.0,
+          "y": 15.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=catalogue-near-table; layer=289"
+        },
+        {
+          "name": "catalogue-notes-table:shelfcrossing",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 19.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "catalogue-notes:shelfcrossing",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 19.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:shelfcrossing; layer=337"
+        },
+        {
+          "name": "shelves-hall-return",
+          "kind": "doormat",
+          "x": 19.5,
+          "y": 22.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Basil",
+          "kind": "person",
+          "x": 19,
+          "y": 17.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 20,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-readers-laptop.png": {
+      "label": "The quiet study, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        40,
+        96
+      ],
+      "things": [
+        {
+          "name": "quiet-window",
+          "kind": "window",
+          "x": 10.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "reader-table:mujam",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:mujam",
+          "kind": "catalogue-dictionary",
+          "x": 3.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:mujam; layer=129"
+        },
+        {
+          "name": "reader-table:qissa",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:qissa",
+          "kind": "catalogue-story",
+          "x": 10.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:qissa; layer=129"
+        },
+        {
+          "name": "reader-table:majalla",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "reader-book:majalla",
+          "kind": "catalogue-magazine",
+          "x": 17.0,
+          "y": 5.8125,
+          "w": 1.5,
+          "h": 1.25,
+          "note": "support=reader-table:majalla; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:quietstudy",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 11.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "catalogue-notes:quietstudy",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 11.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:quietstudy; layer=209"
+        },
+        {
+          "name": "quiet-shelves-return",
+          "kind": "doormat",
+          "x": 11.5,
+          "y": 15.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Nadim",
+          "kind": "person",
+          "x": 5,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Sahar",
+          "kind": "person",
+          "x": 12,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amir",
+          "kind": "person",
+          "x": 19,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 12,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-returned-laptop.png": {
+      "label": "The Catalogue hall, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        200,
+        280
+      ],
+      "things": [
+        {
+          "name": "hall-shelves-arch",
+          "kind": "catalogue-arch",
+          "x": 21.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-index-arch",
+          "kind": "catalogue-arch",
+          "x": 6.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-copy-arch",
+          "kind": "catalogue-arch",
+          "x": 34.0,
+          "y": 0.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "hall-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:0",
+          "kind": "catalogue-shelf",
+          "x": 4.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:1",
+          "kind": "catalogue-shelf",
+          "x": 10.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:2",
+          "kind": "catalogue-shelf",
+          "x": 29.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-shelf:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 5.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "hall-shelf-low:3",
+          "kind": "catalogue-shelf",
+          "x": 35.0,
+          "y": 11.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "hall-working-shelf:0",
+          "kind": "catalogue-shelf",
+          "x": 14.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "hall-working-shelf:1",
+          "kind": "catalogue-shelf",
+          "x": 27.0,
+          "y": 14.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "catalogue-index-cabinet",
+          "kind": "catalogue-cabinet-ready",
+          "x": 21.0,
+          "y": 17.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguehall",
+          "kind": "table",
+          "x": 27.0625,
+          "y": 21.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=368"
+        },
+        {
+          "name": "catalogue-notes:cataloguehall",
+          "kind": "journal",
+          "x": 27.5,
+          "y": 21.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguehall; layer=369"
+        },
+        {
+          "name": "hall-request-table",
+          "kind": "table",
+          "x": 16.0625,
+          "y": 18.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=320"
+        },
+        {
+          "name": "hall-request-list",
+          "kind": "catalogue-list",
+          "x": 16.0,
+          "y": 17.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=hall-request-table; layer=321"
+        },
+        {
+          "name": "catalogue-binders-return",
+          "kind": "doormat",
+          "x": 21.5,
+          "y": 25.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Dima",
+          "kind": "person",
+          "x": 25,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 22,
+          "y": 22.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-reading-mujam-laptop.png": {
+      "label": "Dima\u2019s home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        64
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list-dictionary",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-reading-qissa-laptop.png": {
+      "label": "Dima\u2019s home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        64
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list-story",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "catalogue-reading-majalla-laptop.png": {
+      "label": "Dima\u2019s home, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        64
+      ],
+      "things": [
+        {
+          "name": "cataloguer-window",
+          "kind": "window",
+          "x": 2.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "cataloguer-shelf",
+          "kind": "bookshelf",
+          "x": 15.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "cataloguer-bed",
+          "kind": "bed",
+          "x": 3.5625,
+          "y": 5.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "home-reading-table",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "home-reading-list",
+          "kind": "catalogue-list-magazine",
+          "x": 12.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=home-reading-table; layer=129"
+        },
+        {
+          "name": "catalogue-notes-table:cataloguerhome",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "catalogue-notes:cataloguerhome",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 10.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=catalogue-notes-table:cataloguerhome; layer=193"
+        },
+        {
+          "name": "home-shelves-return",
+          "kind": "doormat",
+          "x": 9.5,
+          "y": 13.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 11.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"

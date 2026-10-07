@@ -695,6 +695,12 @@ G_CAST['farid_binder'] = dict(G_CAST['rashid'], skin='tan', head='ghutra', body=
 G_CAST['nasma_paper'] = dict(G_CAST['maryam'], skin='dark', head='hijab', body='dress', h=(213,188,154), H=(160,134,97), g=(70,112,135), G=(41,73,92), p=(232,202,145), extras=['pin','belt'])
 G_CAST['muna_dryer'] = dict(G_CAST['khadija'], skin='light', head='khimar', body='abaya', h=(146,100,112), H=(100,63,75), g=(84,108,76), G=(53,73,46), p=(220,205,156), extras=['khimar'])
 G_CAST['salwa_binder'] = dict(G_CAST['noor'], skin='deep', head='shayla', body='jubba', h=(96,130,126), H=(58,88,85), g=(176,140,97), G=(123,90,55), p=(230,212,169), extras=['tail','front'])
+G_CAST['dima_cataloguer'] = dict(G_CAST['salwa_binder'], h=(112,101,147), H=(74,65,105), extras=['tail','belt'])
+G_CAST['basil_indexer'] = dict(G_CAST['farid_binder'], g=(91,121,132), G=(55,78,92), extras=['front','belt'])
+G_CAST['hana_copyist'] = dict(G_CAST['nasma_paper'], g=(148,109,100), G=(99,68,65), extras=['pin','front'])
+G_CAST['nadim_reader'] = dict(G_CAST['mazin_writer'], g=(94,131,98), G=(53,88,59), extras=['belt'])
+G_CAST['sahar_reader'] = dict(G_CAST['leen_reader'], h=(165,118,101), H=(115,73,63), extras=['tail'])
+G_CAST['amir_reader'] = dict(G_CAST['adil_courier'], g=(141,124,164), G=(88,74,112), extras=['belt','front'])
 
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)

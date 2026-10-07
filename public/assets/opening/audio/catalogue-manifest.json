@@ -1,0 +1,258 @@
+{
+  "dhalika": {
+    "file": "dhalika.wav",
+    "ar": "ذٰلِكَ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ذلك; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tilka": {
+    "file": "tilka.wav",
+    "ar": "تِلْكَ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma تلك; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fihris": {
+    "file": "fihris.wav",
+    "ar": "فِهْرِسٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma فهرس; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "unwan": {
+    "file": "unwan.wav",
+    "ar": "عُنْوَانٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma عنوان; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "muallif": {
+    "file": "muallif.wav",
+    "ar": "مُؤَلِّفٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مؤلف; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qari": {
+    "file": "qari.wav",
+    "ar": "قَارِئٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma قارئ; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nuskha": {
+    "file": "nuskha.wav",
+    "ar": "نُسْخَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma نسخة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mujallad": {
+    "file": "mujallad.wav",
+    "ar": "مُجَلَّدٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مجلد; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "majalla": {
+    "file": "majalla.wav",
+    "ar": "مَجَلَّةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مجلة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qissa": {
+    "file": "qissa.wav",
+    "ar": "قِصَّةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma قصة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mujam": {
+    "file": "mujam.wav",
+    "ar": "مُعْجَمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma معجم; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mawdu": {
+    "file": "mawdu.wav",
+    "ar": "مَوْضُوعٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma موضوع; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wasf": {
+    "file": "wasf.wav",
+    "ar": "وَصْفٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma وصف; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "raqam": {
+    "file": "raqam.wav",
+    "ar": "رَقْمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma رقم; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ishara": {
+    "file": "ishara.wav",
+    "ar": "إِشَارَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma إشارة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qaima": {
+    "file": "qaima.wav",
+    "ar": "قَائِمَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma قائمة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bitaqa": {
+    "file": "bitaqa.wav",
+    "ar": "بِطَاقَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma بطاقة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "juz": {
+    "file": "juz.wav",
+    "ar": "جُزْءٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma جزء; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caWhich": {
+    "file": "caWhich.wav",
+    "ar": "أَيُّ نُسْخَةٍ؟",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caNeedDictionary": {
+    "file": "caNeedDictionary.wav",
+    "ar": "أَحْتَاجُ إِلَى مُعْجَمٍ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caNeedStory": {
+    "file": "caNeedStory.wav",
+    "ar": "أَحْتَاجُ إِلَى قِصَّةٍ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caNeedMagazine": {
+    "file": "caNeedMagazine.wav",
+    "ar": "أَحْتَاجُ إِلَى مَجَلَّةٍ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caNearDictionary": {
+    "file": "caNearDictionary.wav",
+    "ar": "هَذَا الْمُعْجَمُ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caFarDictionary": {
+    "file": "caFarDictionary.wav",
+    "ar": "ذَلِكَ الْمُعْجَمُ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caNearStory": {
+    "file": "caNearStory.wav",
+    "ar": "هَذِهِ الْقِصَّةُ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caFarStory": {
+    "file": "caFarStory.wav",
+    "ar": "تِلْكَ الْقِصَّةُ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caNearMagazine": {
+    "file": "caNearMagazine.wav",
+    "ar": "هَذِهِ الْمَجَلَّةُ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caFarMagazine": {
+    "file": "caFarMagazine.wav",
+    "ar": "تِلْكَ الْمَجَلَّةُ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caThisBook": {
+    "file": "caThisBook.wav",
+    "ar": "هَذَا كِتَابٌ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caThatBook": {
+    "file": "caThatBook.wav",
+    "ar": "ذَلِكَ كِتَابٌ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caThisCard": {
+    "file": "caThisCard.wav",
+    "ar": "هَذِهِ بِطَاقَةٌ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "caThatCard": {
+    "file": "caThatCard.wav",
+    "ar": "تِلْكَ بِطَاقَةٌ.",
+    "source": "original fusha catalogue exchange; docs/complete-game/library-catalogue.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

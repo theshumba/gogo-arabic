@@ -12,7 +12,8 @@ const front=(id,x,y,to,ax,ay,big=false)=>art(id,big?'scholars-house-2story-a':'s
 const inside=(id,w,h,objects,people=[])=>({name:BINDERS_NAMES[id],districtId,w,h,interior:true,floor:'wood',start:{x:Math.floor(w/2),y:h-3,dir:'up'},ground:Array(h).fill('.'.repeat(w)),objects,people});
 function ground(w,h,paths){const a=Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>x<2||y<2||x>=w-2||y>=h-2?'B':'.'));for(const[x,y,ww,hh]of paths)for(let dy=0;dy<hh;dy++)for(let dx=0;dx<ww;dx++)a[y+dy][x+dx]='p';return a.map(r=>r.join(''));}
 export const BINDERS_SPACES={
- binderyard:{name:BINDERS_NAMES.binderyard,districtId,w:52,h:42,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:26,y:29,dir:'up'},boundaryOpenings:[{x:23,y:34,w:7,h:8},{x:0,y:25,w:6,h:7}],ground:ground(52,42,[[23,16,6,26],[0,26,44,5],[8,21,35,4],[8,11,4,18],[39,21,4,9]]),objects:[
+ binderyard:{name:BINDERS_NAMES.binderyard,districtId,w:52,h:42,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:26,y:29,dir:'up'},boundaryOpenings:[{x:31,y:0,w:4,h:6},{x:23,y:34,w:7,h:8},{x:0,y:25,w:6,h:7}],ground:ground(52,42,[[31,0,4,28],[23,16,6,26],[0,26,44,5],[8,21,35,4],[8,11,4,18],[39,21,4,9]]),objects:[
+  {id:'catalogue-path',kind:'exit',x:32,y:3,solid:false,requires:['bindersPassed'],gateMessage:'Finish Farid’s Binders’ Lane word trial before entering the Catalogue.',warp:{to:'cataloguehall',x:22,y:23,dir:'up'}},
   front('binding-workshop-front',22,10,'bindingworkshop',12,15,true),front('paper-store-front',7,18,'paperstore',9,11),front('drying-room-front',39,18,'dryingroom',10,13),front('binder-home-front',8,7,'binderhome',10,13),
   art('yard-press','binder-press',25,23,3,3,{activity:'binders-intro'}),
   table('yard-book-table',21,25),item('yard-book','binder-loose-book',21,25,'yard-book-table','binders-intro'),

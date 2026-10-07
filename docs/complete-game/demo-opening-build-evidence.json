@@ -1,8 +1,9 @@
 {
   "browser": "Firefox",
   "localProductionBuild": true,
+  "buildVersion": "fe6a8efb7fd8",
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 3741,
+  "openingArtAndVoiceRequests": 4530,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
   "cachedRevalidations": 0,
@@ -62,7 +63,13 @@
     "bindingworkshop",
     "paperstore",
     "dryingroom",
-    "binderhome"
+    "binderhome",
+    "cataloguehall",
+    "shelfcrossing",
+    "indexroom",
+    "copydesk",
+    "quietstudy",
+    "cataloguerhome"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
@@ -90,6 +97,10 @@
   "productionBindersSelectedWrittenExchangeAndActualRepeatWithoutLearning": true,
   "productionBindersIndependentSkipsTrialReportMarkRevealBookmarkReloadReset": true,
   "productionBindersResetPreservesFirstPageAndNormalSaveAbsent": true,
+  "productionCatalogueTwelveTurnsActualRepeatsAndWrittenRepliesWithoutLearning": true,
+  "productionCataloguePhysicalCopiesCardsDeliveryReturnAndTextures": true,
+  "productionCatalogueIndependentSkipsPointingRevealListTrialReloadReset": true,
+  "productionCatalogueResetPreservesBindersFirstPageAndNormalSaveAbsent": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -102,6 +113,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "buildVersion": "614e8c703c54",
-  "missingOpeningTextureWarnings": []
+  "laterChange": "Catalogue confirmation answer positions corrected after this full run; final targeted public build evidence is catalogue-build-evidence.json."
 }
