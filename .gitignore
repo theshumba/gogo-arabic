@@ -37,3 +37,6 @@ docs/reference-library/candidates.json
 docs/reference-library/sources.json
 docs/reference-library/annotations.tsv
 docs/reference-library/__pycache__/
+
+# Local copyrighted reference contact sheet.
+docs/complete-game/opening-references.jpg

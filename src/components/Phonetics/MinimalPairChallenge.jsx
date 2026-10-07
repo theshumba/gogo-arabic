@@ -7,12 +7,14 @@
  * advancement after consecutive correct answers.
  */
 
-import { useState, useCallback, useMemo, useEffect } from 'react';
+import { useState, useCallback, useMemo, useEffect, useRef } from 'react';
 import { useDispatch } from 'react-redux';
-import { speakArabic, isArabicTtsAvailable } from '../../services/ttsService.js';
+import { speakArabic, isArabicTtsAvailable, stopSpeech } from '../../services/ttsService.js';
 import { MINIMAL_PAIRS } from '../../data/arabicPhonetics.js';
 import { recordMinimalPairAttempt } from '../../store/slices/phoneticsSlice.js';
 import styles from './MinimalPairChallenge.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /** Filter pairs by difficulty. */
 function getPairsForDifficulty(diff) {
@@ -31,6 +33,9 @@ export default function MinimalPairChallenge({
 }) {
   const dispatch = useDispatch();
   const ttsAvailable = isArabicTtsAvailable();
+  const audioEpoch = useRef(0);
+  const [demoRound, setDemoRound] = useState(0);
+  useEffect(() => () => { audioEpoch.current += 1; stopSpeech(); }, []);
 
   const [difficulty, setDifficulty] = useState(initialDifficulty);
   const [currentPair, setCurrentPair] = useState(null);
@@ -55,6 +60,9 @@ export default function MinimalPairChallenge({
 
   /** Start a new round with a random pair and target. */
   const startNewRound = useCallback(() => {
+    audioEpoch.current += 1;
+    stopSpeech();
+    setIsSpeaking(false);
     const pair = randomItem(availablePairs);
     const target = Math.random() < 0.5 ? 'A' : 'B';
     setCurrentPair(pair);
@@ -74,6 +82,7 @@ export default function MinimalPairChallenge({
   /** Play the target sound via TTS. */
   const playTargetSound = useCallback(async () => {
     if (!currentPair || isSpeaking) return;
+    const epoch = audioEpoch.current;
     setIsSpeaking(true);
     try {
       const letter =
@@ -82,8 +91,7 @@ export default function MinimalPairChallenge({
     } catch {
       // TTS failed — silently ignore
     } finally {
-      setIsSpeaking(false);
-      setPhase('selection');
+      if (epoch === audioEpoch.current) { setIsSpeaking(false); setPhase('selection'); }
     }
   }, [currentPair, targetSound, isSpeaking]);
 
@@ -129,7 +137,20 @@ export default function MinimalPairChallenge({
   }, [attemptCount]);
 
   /** Advance to next round. */
+  const finishDemo = () => {
+    audioEpoch.current += 1;
+    stopSpeech();
+    setIsSpeaking(false);
+    setPhase('summary');
+    onComplete?.(null);
+  };
+  const nextDemo = () => {
+    if (demoRound + 1 >= 5) { finishDemo(); return; }
+    setDemoRound((value) => value + 1);
+    startNewRound();
+  };
   const handleNext = useCallback(() => {
+    if (IS_DEMO) { nextDemo(); return; }
     // Auto-advance difficulty after 3 consecutive correct
     if (consecutiveCorrect >= 3 && difficulty < 3) {
       setDifficulty((prev) => prev + 1);
@@ -143,7 +164,7 @@ export default function MinimalPairChallenge({
     }
 
     startNewRound();
-  }, [consecutiveCorrect, difficulty, roundsPlayed, score, onComplete, startNewRound]);
+  }, [consecutiveCorrect, difficulty, roundsPlayed, score, onComplete, startNewRound, demoRound]);
 
   /** Get CSS class for a letter box. */
   const getLetterBoxClass = (choice) => {
@@ -158,14 +179,22 @@ export default function MinimalPairChallenge({
     return styles.letterBox;
   };
 
+  if (phase === 'summary') return <div className={styles.container} role="group" aria-label="Session summary">
+    <h2>Demo sound session ended</h2><p>No listening or speaking score was saved.</p>
+    <button className={styles.nextBtn} onClick={() => { setDemoRound(0); startNewRound(); }}>Play Again</button>
+  </div>;
   if (!currentPair) return null;
 
   return (
     <div
-      className={styles.container}
+      className={`${styles.container} ${IS_DEMO ? styles.demo : ''}`}
       role="group"
       aria-label="Minimal Pair Challenge"
     >
+      <DemoCheckActions key={demoRound} checkId={`listening-pair:${demoRound}:${currentPair.id}`}
+        answer={targetSound === 'A' ? currentPair.soundA.letter : currentPair.soundB.letter}
+        onContinue={nextDemo} onSkip={nextDemo} onCompleteTrial={finishDemo}
+        completeLabel="Complete this listening session for the demo" />
       {/* Difficulty indicator */}
       <div className={styles.difficultyArea}>
         <span className={styles.difficultyLabel}>Level</span>
@@ -230,7 +259,7 @@ export default function MinimalPairChallenge({
         </button>
       ) : (
         <div className={styles.fallbackWarning} role="alert">
-          Audio not available — the target letter is:{' '}
+          Audio not available, the target letter is:{' '}
           {targetSound === 'A' ? currentPair.soundA.letter : currentPair.soundB.letter}
         </div>
       )}
@@ -269,9 +298,9 @@ export default function MinimalPairChallenge({
 
       {/* Score */}
       <div className={styles.scoreArea}>
-        <span className={styles.scoreText}>Score: {score}</span>
+        {!IS_DEMO && <span className={styles.scoreText}>Score: {score}</span>}
         <span className={styles.scoreText}>
-          Round: {Math.min(roundsPlayed + 1, 5)} / 5
+          Round: {Math.min((IS_DEMO ? demoRound : roundsPlayed) + 1, 5)} / 5
         </span>
       </div>
     </div>

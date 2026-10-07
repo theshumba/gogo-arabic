@@ -1,4 +1,5 @@
 import DemoControls from '../Demo/DemoControls.jsx';
+import DemoCalligraphy from '../Demo/DemoCalligraphy.jsx';
 import React, { useRef, useEffect, useState, useCallback, lazy, Suspense } from 'react';
 import { useSelector, useDispatch, useStore } from 'react-redux';
 import { startListening, stopListening } from '../../services/spacedListeningService.js';
@@ -275,6 +276,14 @@ export default function GameLayout() {
 
   // CalligraphyScene dynamic launcher — handles CALLIGRAPHY_LAUNCH_REQUESTED event
   // and a window.__pendingCalligraphyLaunch set by MiniGamesHub before navigating to /game
+  const [calligraphyOpen, setCalligraphyOpen] = useState(false);
+  useEffect(() => {
+    const open = () => setCalligraphyOpen(true);
+    const close = () => setCalligraphyOpen(false);
+    EventBus.on(EVENTS.CALLIGRAPHY_READY, open);
+    EventBus.on(EVENTS.CALLIGRAPHY_SCENE_EXIT, close);
+    return () => { EventBus.off(EVENTS.CALLIGRAPHY_READY, open); EventBus.off(EVENTS.CALLIGRAPHY_SCENE_EXIT, close); };
+  }, []);
   useEffect(() => {
     const handleCalligraphyLaunch = async (data) => {
       const phaserGame = phaserRef.current?.game;
@@ -285,6 +294,7 @@ export default function GameLayout() {
       }
       const worldScene = phaserGame.scene.getScene('WorldScene');
       if (worldScene?.sceneStackManager) {
+        if (worldScene.sceneStackManager.isInBuilding) worldScene.sceneStackManager.popScene();
         worldScene.sceneStackManager.pushScene('CalligraphyScene', {
           letterId: data?.letterId || 'alif',
           returnSceneKey: 'WorldScene',
@@ -394,18 +404,19 @@ export default function GameLayout() {
       {/* Phaser canvas - full screen, lowest z-index */}
       <PhaserGame ref={phaserRef} onCanvasRectChange={handleCanvasRectChange} />
       <DemoControls phaserRef={phaserRef} />
+      <DemoCalligraphy />
 
       {/* Zone loading indicator -- shown during zone transition asset loading */}
       {zoneLoading && <div className={styles.zoneLoading}>Loading zone...</div>}
 
       {/* HUD overlay bar */}
-      <HUD hideWorldLabels={nativeDialogueOpen || anyOverlayOpen} onMenu={() => { audioManager.playSFX('click'); dispatch(toggleMenu()); }} />
+      {!calligraphyOpen && <HUD hideWorldLabels={nativeDialogueOpen || anyOverlayOpen} onMenu={() => { audioManager.playSFX('click'); dispatch(toggleMenu()); }} />}
 
       {/* MiniMap - bottom right corner */}
-      {location.pathname === '/game' && !nativeDialogueOpen && !anyOverlayOpen && <MiniMap />}
+      {location.pathname === '/game' && !calligraphyOpen && !nativeDialogueOpen && !anyOverlayOpen && <MiniMap />}
 
       {/* Toast notifications */}
-      <NotificationToast />
+      {!calligraphyOpen && <NotificationToast />}
 
       {/* Achievement toast */}
       {!toastNotificationsSuspended && (
@@ -435,7 +446,7 @@ export default function GameLayout() {
       )}
 
       {/* Tutorial hints (non-blocking arrows/prompts) */}
-      {!onboardingSkip && !nativeDialogueOpen && !anyOverlayOpen && !showWelcome && tutorialPhase !== 'cinematic_intro' && tutorialPhase !== 'path_choice' && (
+      {!calligraphyOpen && !onboardingSkip && !nativeDialogueOpen && !anyOverlayOpen && !showWelcome && tutorialPhase !== 'cinematic_intro' && tutorialPhase !== 'path_choice' && (
         <Suspense fallback={null}><TutorialHints /></Suspense>
       )}
 

@@ -20,6 +20,8 @@ import { resamplePath, discreteFrechetDistance } from '../../utils/frechetDistan
 import { store } from '../../store/store.js';
 import { markLetterPracticed } from '../../store/slices/alphabetSlice.js';
 import { addFsrsCard } from '../../store/slices/vocabularySlice.js';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
 
 // Drawing constants
 const RESAMPLE_COUNT = 64;
@@ -54,6 +56,7 @@ export class CalligraphyScene extends Phaser.Scene {
   // ─────────────────────────────────────────────
 
   init(data) {
+    this._exiting = false;
     this._letterId = data.letterId || 'alif';
     this._returnSceneKey = data.returnSceneKey || 'WorldScene';
     this._strokePath = [];
@@ -81,6 +84,8 @@ export class CalligraphyScene extends Phaser.Scene {
       console.error('[CalligraphyScene] Failed to load calligraphyPaths.json', err);
       this._referencePaths = {};
     }
+    if (!this.sys.isActive()) return;
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, this.shutdown, this);
 
     // Reference path display (faint guide)
     this._referenceGraphics = this.add.graphics();
@@ -94,17 +99,34 @@ export class CalligraphyScene extends Phaser.Scene {
     const unicode = letterData?.unicode ?? '?';
     const nameEn = letterData?.nameEnglish ?? this._letterId;
 
-    this.add.text(width / 2, 28, unicode, {
+    this._letterHeading = this.add.text(width / 2, 28, unicode, {
       fontSize: '48px',
       fontFamily: 'Arial, sans-serif',
       color: COLORS.TEXT_WHITE,
     }).setOrigin(0.5);
 
-    this.add.text(width / 2, 82, `Trace the letter — ${nameEn}`, {
+    this._letterName = this.add.text(width / 2, 82, `Trace the letter: ${nameEn}`, {
       fontSize: '16px',
       fontFamily: 'Arial, sans-serif',
       color: COLORS.TEXT_MUTED,
     }).setOrigin(0.5);
+
+    if (IS_DEMO) {
+      this._demoControl = ({ command, letterId }) => {
+        if (command === 'letter' && this._referencePaths[letterId]) {
+          this._letterId = letterId;
+          this._clearStroke();
+          this._drawReferencePath();
+          this._letterHeading.setText(this._referencePaths[letterId].unicode);
+          this._letterName.setText(`Trace the letter: ${this._referencePaths[letterId].nameEnglish}`);
+          EventBus.emit(EVENTS.CALLIGRAPHY_READY, { letterId });
+        } else if (command === 'complete') {
+          store.dispatch(completeDemoCheck(`calligraphy:${this._letterId}`));
+          this._exitScene();
+        }
+      };
+      EventBus.on(EVENTS.CALLIGRAPHY_DEMO_CONTROL, this._demoControl);
+    }
 
     // Back button (top-left)
     const backBtn = this.add.text(16, 12, '← Back', {
@@ -177,6 +199,7 @@ export class CalligraphyScene extends Phaser.Scene {
         this._showFeedback('Trace the complete stroke', COLORS.TEXT_MUTED, 1200);
       }
     });
+    EventBus.emit(EVENTS.CALLIGRAPHY_READY, { letterId: this._letterId });
   }
 
   // ─────────────────────────────────────────────
@@ -238,6 +261,10 @@ export class CalligraphyScene extends Phaser.Scene {
   // ─────────────────────────────────────────────
 
   _onStrokeComplete() {
+    if (IS_DEMO) {
+      this._showFeedback('Demo tracing, no learning score saved', COLORS.TEXT_MUTED, 2500);
+      return;
+    }
     const letterData = this._referencePaths?.[this._letterId];
     if (!letterData?.referencePath?.length) {
       this._showFeedback('No reference path found', COLORS.TEXT_MUTED, 1500);
@@ -328,8 +355,20 @@ export class CalligraphyScene extends Phaser.Scene {
   }
 
   _exitScene() {
+    if (this._exiting) return;
+    this._exiting = true;
     EventBus.emit(EVENTS.CALLIGRAPHY_SCENE_EXIT, { letterId: this._letterId });
-    this.scene.stop();
+    const world = this.scene.get(this._returnSceneKey);
+    if (world?.sceneStackManager?.isInBuilding) world.sceneStackManager.popScene();
+    else {
+      this.scene.stop();
+      this.scene.resume(this._returnSceneKey);
+    }
+  }
+
+  shutdown() {
+    if (this._demoControl) EventBus.off(EVENTS.CALLIGRAPHY_DEMO_CONTROL, this._demoControl);
+    this._demoControl = null;
   }
 
   // ─────────────────────────────────────────────

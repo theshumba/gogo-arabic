@@ -7,12 +7,14 @@
  * summary at the end.
  */
 
-import { useState, useCallback, useMemo, useEffect } from 'react';
+import { useState, useCallback, useEffect, useRef } from 'react';
 import { useDispatch } from 'react-redux';
-import { speakArabic, isArabicTtsAvailable } from '../../services/ttsService.js';
+import { speakArabic, isArabicTtsAvailable, stopSpeech } from '../../services/ttsService.js';
 import { ARABIC_CONSONANTS, MINIMAL_PAIRS, SOUND_CATEGORIES } from '../../data/arabicPhonetics.js';
 import { recordPracticeAttempt } from '../../store/slices/phoneticsSlice.js';
 import styles from './PronunciationChallenge.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 const ROUNDS_PER_SESSION = 5;
 const MAX_FREE_REPLAYS = 2;
@@ -96,6 +98,8 @@ export default function PronunciationChallenge({
 }) {
   const dispatch = useDispatch();
   const ttsAvailable = isArabicTtsAvailable();
+  const audioEpoch = useRef(0);
+  useEffect(() => () => { audioEpoch.current += 1; stopSpeech(); }, []);
 
   const [round, setRound] = useState(null);
   const [roundIndex, setRoundIndex] = useState(0);
@@ -109,6 +113,9 @@ export default function PronunciationChallenge({
 
   /** Initialize a round. */
   const initRound = useCallback(() => {
+    audioEpoch.current += 1;
+    stopSpeech();
+    setIsSpeaking(false);
     const newRound = buildRound(focusCategory);
     setRound(newRound);
     setPhase('playing');
@@ -126,15 +133,18 @@ export default function PronunciationChallenge({
   /** Play the word via TTS. */
   const playWord = useCallback(async () => {
     if (!round || isSpeaking) return;
+    const epoch = audioEpoch.current;
     setIsSpeaking(true);
     try {
       await speakArabic(round.wordText);
     } catch {
       // TTS failed
     } finally {
-      setIsSpeaking(false);
-      setPhase('selection');
-      setReplaysUsed((prev) => prev + 1);
+      if (epoch === audioEpoch.current) {
+        setIsSpeaking(false);
+        setPhase('selection');
+        setReplaysUsed((prev) => prev + 1);
+      }
     }
   }, [round, isSpeaking]);
 
@@ -190,8 +200,11 @@ export default function PronunciationChallenge({
   const handleNext = useCallback(() => {
     const nextIndex = roundIndex + 1;
     if (nextIndex >= ROUNDS_PER_SESSION) {
+      audioEpoch.current += 1;
+      stopSpeech();
+      setIsSpeaking(false);
       setPhase('summary');
-      onComplete?.(score);
+      onComplete?.(IS_DEMO ? null : score);
       return;
     }
     setRoundIndex(nextIndex);
@@ -217,7 +230,8 @@ export default function PronunciationChallenge({
 
     return (
       <div className={styles.summary} role="group" aria-label="Session summary">
-        <div className={styles.summaryTitle}>Session Complete</div>
+        <div className={styles.summaryTitle}>{IS_DEMO ? 'Demo listening session ended' : 'Session Complete'}</div>
+        {IS_DEMO ? <p>No listening or speaking score was saved.</p> : <>
         <div className={styles.summaryRow}>
           Score: <span className={styles.summaryValue}>{score}</span>
         </div>
@@ -227,6 +241,7 @@ export default function PronunciationChallenge({
         <div className={styles.summaryRow}>
           Correct: <span className={styles.summaryValue}>{correctCount} / {results.length}</span>
         </div>
+        </>}
         <button className={styles.nextBtn} onClick={() => {
           setRoundIndex(0);
           setScore(0);
@@ -243,10 +258,15 @@ export default function PronunciationChallenge({
 
   return (
     <div
-      className={styles.container}
+      className={`${styles.container} ${IS_DEMO ? styles.demo : ''}`}
       role="group"
       aria-label="Pronunciation Challenge"
     >
+      <DemoCheckActions key={roundIndex} checkId={`listening-letter:${roundIndex}:${round.correctLetterId}`}
+        answer={`${round.wordText}: ${round.correctLetter}`}
+        onContinue={handleNext} onSkip={handleNext}
+        completeLabel="Complete this listening session for the demo"
+        onCompleteTrial={() => { audioEpoch.current += 1; stopSpeech(); setIsSpeaking(false); setPhase('summary'); onComplete?.(null); }} />
       {/* Instruction */}
       <div className={styles.instruction}>
         Which letter does this word start with?
@@ -315,7 +335,7 @@ export default function PronunciationChallenge({
         )}
         {phase === 'feedback' && !isCorrect && (
           <div className={styles.feedbackWrong}>
-            Not quite — it was {round.correctLetter}
+            Not quite, it was {round.correctLetter}
           </div>
         )}
       </div>
@@ -339,7 +359,7 @@ export default function PronunciationChallenge({
       </div>
 
       {/* Score */}
-      <div className={styles.scoreText}>Score: {score}</div>
+      {!IS_DEMO && <div className={styles.scoreText}>Score: {score}</div>}
     </div>
   );
 }

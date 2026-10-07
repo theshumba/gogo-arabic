@@ -4,7 +4,7 @@
  * Tracks arena progress, challenge completion, scores, streaks, and leaderboards.
  * Lightweight enough for localStorage (NOT IndexedDB).
  *
- * NOTE: Do NOT add to store.js yet — Plan 32-11 handles integration.
+ * Registered in the campaign store. Controllers still need playable route integration.
  */
 
 import { createSlice, createSelector } from '@reduxjs/toolkit';
@@ -71,6 +71,11 @@ const arenaSlice = createSlice({
     endArenaChallenge(state, action) {
       // payload: { victory, finalScore }
       if (!state.activeArena) return;
+
+      if (action.payload.demo) {
+        state.activeArena = null;
+        return;
+      }
 
       const { victory, finalScore } = action.payload;
       const { mode, currentWave } = state.activeArena;

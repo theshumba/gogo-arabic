@@ -14,7 +14,9 @@ const Reading = lazy(() => import('../Reading/ReadingPassageOverlay.jsx'));
 const Writing = lazy(() => import('../Writing/WritingPracticeOverlay.jsx'));
 const Conversation = lazy(() => import('../Conversation/ConversationPracticeOverlay.jsx'));
 const Poetry = lazy(() => import('../Poetry/PoetryBattleOverlay.jsx'));
-const activities = { reading: Reading, writing: Writing, conversation: Conversation };
+const Listening = lazy(() => import('./DemoListening.jsx'));
+const Idiom = lazy(() => import('../Idioms/IdiomQuiz.jsx'));
+const activities = { reading: Reading, writing: Writing, conversation: Conversation, listening: Listening };
 export default function DemoPractice() {
   const [params] = useSearchParams();
   const dispatch = useDispatch();
@@ -31,6 +33,8 @@ export default function DemoPractice() {
   if (!IS_DEMO) return <Navigate to="/game" replace />;
   const close = async () => { await persistor.flush(); window.location.assign(modeURL('demo', 'game')); };
   if (Activity) return <Suspense fallback={<p>Opening practice...</p>}><Activity onClose={close} /></Suspense>;
+  if (activity === 'idiom') return <main className={styles.practice}><button onClick={close}>Return to the world</button>
+    <Suspense fallback={<p>Opening idioms...</p>}><Idiom count={5} onBack={close} /></Suspense></main>;
   if (activity !== 'poetry') return <Navigate to="/game" replace />;
   if (poemId) return <Suspense fallback={<p>Opening poetry...</p>}><Poetry key={poemId} /></Suspense>;
   return <main className={styles.practice}>

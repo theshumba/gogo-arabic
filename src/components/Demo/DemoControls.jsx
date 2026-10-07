@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import { store, persistor } from '../../store/store.js';
 import { IS_DEMO, modeURL } from '../../services/playMode.js';
-import { BUILT_WORLDS, DEMO_MOMENTS, applyDemoMoment, completeQuestForDemo, replenishDemo } from '../../services/ownerDemo.js';
+import { BUILT_WORLDS, DEMO_MOMENTS, applyDemoMoment, completeQuestForDemo, replenishDemo, resetDemoPlace } from '../../services/ownerDemo.js';
 import { setDemoProfile } from '../../store/slices/demoSlice.js';
 import { setDemoToolsOpen, openRecipeBook } from '../../store/slices/uiSlice.js';
 import { setPaused, advanceTime, selectFormattedTime } from '../../store/slices/timeSlice.js';
@@ -93,9 +93,12 @@ export default function DemoControls({ phaserRef }) {
           <button onClick={() => { completeQuestForDemo(store, localQuests.some((q) => q.id === questId) ? questId : localQuests[0].id); setMessage('Quest bypass recorded for the demo.'); }}>Complete this quest for the demo</button></>}
         <div className={styles.row}><button onClick={() => dispatch(setPaused(!paused))}>{paused ? 'Resume time' : 'Freeze time'}</button><span>{clock}</span><button onClick={() => dispatch(advanceTime(360))}>Advance six hours</button></div>
         <button onClick={() => { replenishDemo(store); setMessage('Demo coins and craft supplies replenished.'); }}>Replenish demo supplies</button>
+        <button disabled={busy} onClick={async () => { setBusy(true); try { await resetDemoPlace(store, persistor, currentZone); } finally { setBusy(false); } }}>Reset this place</button>
+        <p>A place reset reopens its quests and any later quests that depend on them. Other places' people, objects and practice visits stay saved.</p>
         <button onClick={() => { dispatch(setDemoToolsOpen(false)); dispatch(openRecipeBook()); }}>Open craft activities</button>
         <div className={styles.row}>{[['alphabet', 'Open alphabet'], ['grammar', 'Open grammar'], ['battle', 'Open word duel'], ['skill-tree', 'Preview skill trees']].map(([path, label]) => <button key={path} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', path)); }}>{label}</button>)}</div>
-        <div className={styles.row}>{['reading', 'writing', 'conversation', 'poetry'].map((activity) => <button key={activity} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', `demo-practice?activity=${activity}`)); }}>Open {activity} practice</button>)}</div>
+        <div className={styles.row}>{['reading', 'writing', 'conversation', 'poetry', 'listening', 'idiom'].map((activity) => <button key={activity} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', `demo-practice?activity=${activity}`)); }}>Open {activity} practice</button>)}</div>
+        <button onClick={() => { dispatch(setDemoToolsOpen(false)); EventBus.emit(EVENTS.CALLIGRAPHY_LAUNCH_REQUESTED, { letterId: 'alif' }); }}>Open tracing practice</button>
         <button onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', 'mini-games/arcade')); }}>Open mini-games</button>
         <button onClick={async () => { await persistor.flush(); window.location.assign(modeURL('demo')); }}>Title and recovery</button>
         {message && <p role="status">{message}</p>}

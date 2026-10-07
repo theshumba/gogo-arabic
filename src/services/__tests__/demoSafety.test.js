@@ -7,6 +7,7 @@ import battleReducer, { startBattle, endBattle, recordArabicUsed } from '../../s
 import demoReducer from '../../store/slices/demoSlice.js';
 import poetryReducer, { startPoetryBattle, endPoetryBattle, submitPlayerAnswer } from '../../store/slices/poetrySlice.js';
 import miniGameReducer, { recordNumberScore, selectMiniGameStats } from '../../store/slices/miniGameSlice.js';
+import arenaReducer, { startArenaChallenge, completeArenaWave, endArenaChallenge, submitArenaScore, recordPuzzleSolve } from '../../store/slices/arenaSlice.js';
 
 describe('owner demo boundaries', () => {
   it('keeps normal keys byte-for-byte intact through demo reads, writes and reset', () => {
@@ -97,5 +98,20 @@ describe('owner demo boundaries', () => {
     const demo = configureStore({ reducer: { miniGame: miniGameReducer }, middleware: (getDefault) => getDefault().concat(createDemoGuard(true)) });
     demo.dispatch(recordNumberScore({ score: 100, correct: 2 }));
     expect(selectMiniGameStats(demo.getState()).totalGamesPlayed).toBe(0);
+  });
+
+  it('advances and ends a demo arena without score history, streaks or puzzle mastery', () => {
+    const store = configureStore({ reducer: { arena: arenaReducer, demo: demoReducer }, middleware: (getDefault) => getDefault().concat(createDemoGuard(true)) });
+    store.dispatch(startArenaChallenge({ mode: 'survival' }));
+    store.dispatch(completeArenaWave({ score: 100, accuracy: 1, enemiesDefeated: 3 }));
+    expect(store.getState().arena.activeArena).toMatchObject({ currentWave: 2, score: 0, streak: 0, enemiesDefeated: 0 });
+    store.dispatch(recordPuzzleSolve({ puzzleId: 'revealed', solved: true }));
+    store.dispatch(endArenaChallenge({ victory: true, finalScore: 100 }));
+    store.dispatch(submitArenaScore({ mode: 'survival', score: 100, accuracy: 1, wavesCompleted: 1 }));
+    const first = store.getState();
+    expect(first.arena).toMatchObject({ activeArena: null, completedChallenges: {}, leaderboard: {}, puzzleProgress: {}, totalArenaWins: 0, totalArenaLosses: 0, bestStreak: 0 });
+    expect(first.demo.completedChecks['arena:survival'].evidence).toBe('demo-only');
+    store.dispatch(endArenaChallenge({ victory: true }));
+    expect(store.getState().demo.completedChecks).toEqual(first.demo.completedChecks);
   });
 });

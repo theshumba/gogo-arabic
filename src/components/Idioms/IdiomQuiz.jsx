@@ -9,6 +9,8 @@ import { recordIdiomQuiz } from '../../store/slices/idiomSlice.js';
 import { ARABIC_IDIOMS, getIdiomById } from '../../data/arabicIdioms.js';
 import { generateQuizBatch, calculateQuizScore } from '../../utils/idiomHelpers.js';
 import styles from './IdiomQuiz.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /** Feedback delay before advancing to next question (ms) */
 const ADVANCE_DELAY = 1200;
@@ -106,6 +108,7 @@ export default function IdiomQuiz({
       const updatedAnswers = [...userAnswers, answer];
       setUserAnswers(updatedAnswers);
 
+      if (IS_DEMO) return;
       // Advance after delay
       timerRef.current = setTimeout(() => {
         if (currentQuestionIdx + 1 >= questions.length) {
@@ -132,6 +135,16 @@ export default function IdiomQuiz({
     [isAnswered, currentQuestion, currentQuestionIdx, questions, userAnswers, dispatch, onComplete]
   );
 
+  const finishDemo = () => {
+    clearTimeout(timerRef.current);
+    setShowResult(true);
+    onComplete?.({ demo: true, score: null, accuracy: null, answers: [] });
+  };
+  const nextDemo = () => {
+    clearTimeout(timerRef.current);
+    if (currentQuestionIdx + 1 >= questions.length) finishDemo();
+    else setCurrentQuestionIdx((value) => value + 1);
+  };
   const handleRetry = useCallback(() => {
     setCurrentQuestionIdx(0);
     setUserAnswers([]);
@@ -141,6 +154,11 @@ export default function IdiomQuiz({
   }, []);
 
   // ── Results Screen ──
+  if (showResult && IS_DEMO) return <div className={styles.container} data-testid="quiz-results">
+    <h2>Demo idiom session ended</h2><p>No comprehension score was saved.</p>
+    <button className={styles.retryBtn} onClick={handleRetry}>Try Again</button>
+    {onBack && <button className={styles.backBtn} onClick={onBack}>Back</button>}
+  </div>;
   if (showResult) {
     const correctCount = userAnswers.filter((a) => a.correct).length;
     const totalScore = userAnswers.reduce((sum, a) => sum + a.score.total, 0);
@@ -227,6 +245,10 @@ export default function IdiomQuiz({
   return (
     <div className={styles.container}>
       <div className={styles.quizCard}>
+        {IS_DEMO && <p>Existing draft text, meanings and quotations await source verification and native review.</p>}
+        <DemoCheckActions key={currentQuestionIdx} checkId={`idiom:${currentQuestion.idiomId}:${currentQuestion.questionType}`}
+          answer={currentQuestion.correctAnswer} onContinue={nextDemo} onSkip={nextDemo}
+          onCompleteTrial={finishDemo} completeLabel="Complete this idiom session for the demo" />
         {/* Progress */}
         <div className={styles.quizProgress} data-testid={`question-${currentQuestionIdx + 1}-of-${questions.length}`}>
           Question {currentQuestionIdx + 1} of {questions.length}

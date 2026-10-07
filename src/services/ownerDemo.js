@@ -11,6 +11,7 @@ import { loadSave } from '../store/loadSave.js';
 import { createFreshGameState } from '../store/store.js';
 import { addResource } from '../store/slices/craftingSlice.js';
 import { RESOURCES } from '../data/resources.js';
+import { buildDemoPlaceReset } from './demoPlaceReset.js';
 
 export const BUILT_WORLDS = ZONE_ORDER.slice(0, 8);
 export const DEMO_MOMENTS = BUILT_WORLDS.map((id) => ({
@@ -89,4 +90,17 @@ export async function recoverOwnerDemo(store, persistor) {
   } }));
   await persistor.flush();
   window.location.assign(modeURL('demo', 'game'));
+}
+
+export async function resetDemoPlace(store, persistor, zoneId) {
+  if (!IS_DEMO) return false;
+  const reset = buildDemoPlaceReset(store.getState(), zoneId);
+  if (!reset) return false;
+  store.dispatch(loadSave(reset.payload));
+  store.dispatch(checkPrerequisites(quests));
+  store.dispatch(initializeQuests(quests));
+  await persistor.flush();
+  // Rebuild the scene so chests, people and objects agree with the reset save.
+  window.location.assign(modeURL('demo', 'game'));
+  return true;
 }

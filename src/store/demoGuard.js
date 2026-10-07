@@ -16,6 +16,7 @@ const EVIDENCE_ACTIONS = new Set([
   'battle/recordWordUsed', 'battle/recordArabicUsed',
   'crafting/addProfessionXP',
   'poetry/submitPlayerAnswer', 'poetry/setNpcAnswers',
+  'arena/submitArenaScore', 'arena/recordPuzzleSolve',
 ]);
 
 export function createDemoGuard(enabled = IS_DEMO) {
@@ -32,6 +33,14 @@ export function createDemoGuard(enabled = IS_DEMO) {
       const poemId = api.getState().poetry.activeBattle?.poemId;
       if (poemId) api.dispatch({ type: 'demo/completeDemoCheck', payload: `poetry:${poemId}` });
       return next({ ...action, payload: { demo: true, won: false, playerScore: null, npcScore: null } });
+    }
+    if (enabled && action.type === 'arena/completeArenaWave') {
+      return next({ ...action, payload: { score: 0, accuracy: null, enemiesDefeated: 0 } });
+    }
+    if (enabled && action.type === 'arena/endArenaChallenge') {
+      const mode = api.getState().arena.activeArena?.mode;
+      if (mode) api.dispatch({ type: 'demo/completeDemoCheck', payload: `arena:${mode}` });
+      return next({ ...action, payload: { demo: true } });
     }
     return next(action);
   };

@@ -459,6 +459,8 @@ export const EVENTS = Object.freeze({
   CALLIGRAPHY_SCENE_EXIT: 'phaser:calligraphy:scene-exit',
   /** React MiniGamesHub → GameLayout: request to launch CalligraphyScene in Phaser */
   CALLIGRAPHY_LAUNCH_REQUESTED: 'react:calligraphy:launch-requested',
+  CALLIGRAPHY_READY: 'phaser:calligraphy:ready',
+  CALLIGRAPHY_DEMO_CONTROL: 'react:calligraphy:demo-control',
 
   // ────────────────────────────────────────────────
   // SYSTEM — AutoSave, stats, sub-areas (Phase 36)

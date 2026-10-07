@@ -10,6 +10,7 @@
   max-width: 480px;
   margin: 0 auto;
 }
+.demo .instruction, .demo .replayInfo, .demo .progressLabel { color: var(--ink-primary); font: 16px/1.5 sans-serif; text-transform: none; letter-spacing: normal; }
 
 /* ── Instruction ── */
 .instruction {
