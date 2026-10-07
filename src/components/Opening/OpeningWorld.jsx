@@ -239,6 +239,6 @@ function SoukJournal({souk}) {
 }
 
 function ScholarsJournal({scholars}) {
-  if(!scholars||!scholars.introduced&&!scholars.quranPages.length)return null;
-  return <><h3>The library catalogue</h3><p>{scholars.stage==='reported'?'Ibrahim remembers the repaired book, pen and gold labels.':scholars.stage==='ready'?'Three labels are ready. Tell Ibrahim in his library.':`${scholars.labels.length} of 3 labels repaired at the library desks.`}</p><p>{scholars.quranPages.length} of 3 familiar Quran word pages visited.</p></>;
+  if(!scholars||!scholars.introduced&&!scholars.quranPages.length&&(!scholars.townRecords||scholars.townRecords.phase==='idle'))return null;
+  return <><h3>The library catalogue</h3><p>{scholars.stage==='reported'?'Ibrahim remembers the repaired book, pen and gold labels.':scholars.stage==='ready'?'Three labels are ready. Tell Ibrahim in his library.':`${scholars.labels.length} of 3 labels repaired at the library desks.`}</p><p>{scholars.quranPages.length} of 3 familiar Quran word pages visited.</p>{scholars.townRecords&&scholars.townRecords.phase!=='idle'&&<><h3>The town records</h3><p>{scholars.townRecords.phase==='reported'?'Ibrahim remembers water at the well, bread at the market and pens at the school.':`${scholars.townRecords.confirmed.length} of 3 place records written. ${scholars.townRecords.observed.length} places observed.`}</p></>}</>;
 }

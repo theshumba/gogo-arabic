@@ -1,4 +1,5 @@
 import { SCHOLARS_SPACES, SCHOLARS_MAP_IDS, SCHOLARS_ART } from '../oasis/scholarsPlaces.js';
+import { IS_DEMO } from '../../services/playMode.js';
 import { freshSouk } from '../oasis/souk.js';
 import { freshMarket,marketPrice } from '../oasis/soukMarket.js';
 import { SPACES, PEOPLE } from '../../../experiments/five/shared/data.js';
@@ -68,7 +69,7 @@ export function buildOpeningPlacements() {
     ...SPRING_SPACES,
     ...SOUK_SPACES,
     ...SCHOLARS_SPACES,
-    souksquare:{...SOUK_SPACES.souksquare,objects:[...SOUK_SPACES.souksquare.objects,{id:"scholars-path",kind:"exit",x:30,y:33,solid:false,requires:["soukPassed"],gateLabel:"The Scholars’ lane",gateMessage:"Finish Hassan’s Souk word trial, then follow this lane to the Scholars’ courtyard.",warp:{to:"scholarscourtyard",x:5,y:29,dir:"right"}}]},
+    souksquare:{...SOUK_SPACES.souksquare,objects:[...SOUK_SPACES.souksquare.objects,{id:'town-market-table',kind:'table',x:17,y:18,w:2},{id:'town-record:market',kind:'on-surface',asset:'scholars-paper',x:17,y:18,on:'town-market-table',offset:8,activity:'scholars-record-site',record:'market'},{id:"scholars-path",kind:"exit",x:30,y:33,solid:false,requires:["soukPassed"],gateLabel:"The Scholars’ lane",gateMessage:"Finish Hassan’s Souk word trial, then follow this lane to the Scholars’ courtyard.",warp:{to:"scholarscourtyard",x:5,y:29,dir:"right"}}]},
     datefarm: { ...GROVE_SPACES.datefarm, boundaryOpenings:[...GROVE_SPACES.datefarm.boundaryOpenings,{x:17,y:0,w:5,h:6}], ground:GROVE_SPACES.datefarm.ground.map((row,y) => y<6 ? row.slice(0,18)+'==='+row.slice(21) : row),objects:[...GROVE_SPACES.datefarm.objects,{id:'souk-path',kind:'exit',x:19,y:3,solid:false,requires:['grovesPassed','springPassed'],warp:{to:'souksquare',x:5,y:30,dir:'right'}}] },
     reedbanks: { ...SPRING_SPACES.reedbanks, boundaryOpenings:[...SPRING_SPACES.reedbanks.boundaryOpenings,{x:12,y:25,w:5,h:5}],ground:SPRING_SPACES.reedbanks.ground.map((row,y) => y>=23 ? row.slice(0,13)+'==='+row.slice(16) : row),objects:[...SPRING_SPACES.reedbanks.objects,{id:'souk-path',kind:'exit',x:14,y:24,solid:false,requires:['grovesPassed','springPassed'],warp:{to:'souksquare',x:54,y:30,dir:'left'}}] },
     grovechannel: { ...OASIS_SPACES.grovechannel, boundaryOpenings: [...OASIS_SPACES.grovechannel.boundaryOpenings, { x: 51, y: 14, w: 5, h: 5 }], ground: OASIS_SPACES.grovechannel.ground.map((row, y) => y >= 16 && y <= 18 ? row.slice(0, 36) + "=".repeat(20) : row), objects: [...OASIS_SPACES.grovechannel.objects, { id: "spring-path", kind: "exit", x: 54, y: 17, solid: false, gate: "roadOpen", warp: { to: "springpool", x: 4, y: 24, dir: "right" } }] },
@@ -85,6 +86,7 @@ export function buildOpeningPlacements() {
     village: { ...SPACES.village, boundaryOpenings: [{ x: 10, y: 0, w: 4, h: 3 }, { x: 20, y: 9, w: 4, h: 3 }, { x: 10, y: 16, w: 4, h: 3 }],
       ground: SPACES.village.ground.map((row, y) => y === 10 || y === 11 ? row.slice(0, 20) + '====' : y >= 16 ? row.slice(0, 11) + '==' + row.slice(13) : row),
       objects: [...SPACES.village.objects.map((object) => object.exit ? { ...object, gate: 'roadOpen', warp: { to: 'northroad', x: 12, y: 26, dir: 'up' } } : object.id === 'palm2' ? { ...object, y: 14 } : object),
+        {id:'town-record:well',kind:'signpost',x:8,y:12,word:'bir',activity:'scholars-record-site',record:'well'},
         { id: 'workyard-path', kind: 'exit', x: 22, y: 10, solid: false, gate: 'delivered', warp: { to: 'backlanes', x: 3, y: 15, dir: 'right' } },
         { id: 'pond-path', kind: 'exit', x: 11, y: 16, solid: false, gate: 'delivered', gateLabel: 'The pond path', warp: { to: 'pondedge', x: 11, y: 10, dir: 'right' } }],
       people: SPACES.village.people.map((person) => person.id === 'noor' ? { ...person, x: 10, y: 5, dir: 'left' } : person) },
@@ -235,6 +237,14 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
   if (id === 'producelane' && ['carrying','placed'].includes(souk.phase)) remove('honey-left','honey-right');
   if (id === 'ibrahimlibrary') {
     for(const label of journey.scholars?.labels||[])map.sprites.find((p) => p.objectId===`catalogue-label:${label}`).asset=`scholars-label-${label}`;
+  }
+  if(id==='village'&&!IS_DEMO&&!facts.soukPassed) {
+    remove('town-record:well');map.interactions=map.interactions.filter((p) => p.id!=='town-record:well');map.collision=map.collision.filter((p) => p.id!=='town-record:well');
+  }
+  if(id==='writingroom') {
+    const records=journey.scholars?.townRecords;
+    if(!records||records.turn<4)remove(...['well','market','school'].map((r) => `record-page:${r}`));
+    for(const record of records?.confirmed||[])map.sprites.find((p) => p.objectId===`record-page:${record}`).asset=`scholars-record-${record}`;
   }
   if (id === 'spiceshop') {
     const market=souk.market||freshMarket();

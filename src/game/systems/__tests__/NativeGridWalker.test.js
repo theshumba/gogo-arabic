@@ -28,6 +28,12 @@ describe('native grid movement', () => {
     tickUntilRest(walker); expect(walker.position).toMatchObject({ x: 2, y: 1 });
     expect(walker.walkTo({ x: 1, y: 1 }, 3, 3)).toBe(false);
   });
+  it('can route a tap around an unrelated doorway while direct steps still enter that square', () => {
+    const walker=new NativeGridWalker({x:0,y:1,dir:'right'},()=>false);
+    expect(walker.walkTo({x:2,y:1},3,3,(x,y)=>x===1&&y===1)).toBe(true);
+    expect(walker.path).not.toContainEqual({x:1,y:1});tickUntilRest(walker);expect(walker.position).toMatchObject({x:2,y:1});
+    expect(walker.step('left')).toBe(true);tickUntilRest(walker);expect(walker.position).toMatchObject({x:1,y:1});
+  });
   it('latches walk or run duration at departure and saves only a landed square', () => {
     const arrived = vi.fn(), walker = new NativeGridWalker({ x: 1, y: 1, dir: 'right' }, () => false, arrived);
     walker.step('right', true); walker.tick(50, null, false);

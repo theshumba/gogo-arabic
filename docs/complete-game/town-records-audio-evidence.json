@@ -1,0 +1,96 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 14,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "masjid",
+      "duration": 0.958503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/masjid.wav"
+    },
+    {
+      "id": "madrasa",
+      "duration": 0.796054,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/madrasa.wav"
+    },
+    {
+      "id": "maktaba",
+      "duration": 0.761406,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maktaba.wav"
+    },
+    {
+      "id": "ism",
+      "duration": 0.638367,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/ism.wav"
+    },
+    {
+      "id": "waraqa",
+      "duration": 0.611293,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/waraqa.wav"
+    },
+    {
+      "id": "recordsNeed",
+      "duration": 1.213605,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsNeed.wav"
+    },
+    {
+      "id": "recordsPaper",
+      "duration": 2.345805,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsPaper.wav"
+    },
+    {
+      "id": "recordsPen",
+      "duration": 2.438685,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsPen.wav"
+    },
+    {
+      "id": "recordsWhere",
+      "duration": 1.127392,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsWhere.wav"
+    },
+    {
+      "id": "recordsLibrary",
+      "duration": 1.027574,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsLibrary.wav"
+    },
+    {
+      "id": "recordsSchool",
+      "duration": 1.074014,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsSchool.wav"
+    },
+    {
+      "id": "recordsInstruction",
+      "duration": 2.218639,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsInstruction.wav"
+    },
+    {
+      "id": "recordsRepeat",
+      "duration": 1.92839,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsRepeat.wav"
+    },
+    {
+      "id": "recordsHere",
+      "duration": 1.147438,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/recordsHere.wav"
+    }
+  ]
+}

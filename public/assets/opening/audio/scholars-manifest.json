@@ -39,6 +39,118 @@
     "nativeHumanRecording": false,
     "review": "pending-native-review"
   },
+  "masjid": {
+    "file": "masjid.wav",
+    "ar": "مَسْجِدٌ",
+    "source": "src/data/vocabulary.json#old_1.exampleSentence",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "madrasa": {
+    "file": "madrasa.wav",
+    "ar": "مَدْرَسَةٌ",
+    "source": "src/data/vocabulary.json#near_1.exampleSentence; authored nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maktaba": {
+    "file": "maktaba.wav",
+    "ar": "مَكْتَبَةٌ",
+    "source": "src/data/vocabulary.json#work_1.exampleSentence; authored nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ism": {
+    "file": "ism.wav",
+    "ar": "اِسْمٌ",
+    "source": "src/data/vocabulary.json#what_is_your_name_1; authored nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "waraqa": {
+    "file": "waraqa.wav",
+    "ar": "وَرَقَةٌ",
+    "source": "authored nominative noun; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsNeed": {
+    "file": "recordsNeed.wav",
+    "ar": "مَاذَا تُرِيدُ؟",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsPaper": {
+    "file": "recordsPaper.wav",
+    "ar": "أُرِيدُ وَرَقَةً، مِنْ فَضْلِكِ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsPen": {
+    "file": "recordsPen.wav",
+    "ar": "أُرِيدُ قَلَمًا، مِنْ فَضْلِكِ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsWhere": {
+    "file": "recordsWhere.wav",
+    "ar": "أَيْنَ تَكْتُبُ؟",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsLibrary": {
+    "file": "recordsLibrary.wav",
+    "ar": "فِي الْمَكْتَبَةِ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsSchool": {
+    "file": "recordsSchool.wav",
+    "ar": "فِي الْمَدْرَسَةِ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsInstruction": {
+    "file": "recordsInstruction.wav",
+    "ar": "اُكْتُبْ أَسْمَاءَ الْأَمَاكِنِ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsRepeat": {
+    "file": "recordsRepeat.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "recordsHere": {
+    "file": "recordsHere.wav",
+    "ar": "هَذِهِ وَرَقَةٌ.",
+    "source": "authored original fusha record-room dialogue; docs/complete-game/town-records-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "l_tha": {
     "file": "l_tha.wav",
     "ar": "ثَاء",

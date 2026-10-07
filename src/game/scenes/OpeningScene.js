@@ -30,7 +30,7 @@ export class OpeningScene extends Phaser.Scene {
     const framed = Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])));
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold'].includes(id)) continue;
+      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -222,9 +222,10 @@ export class OpeningScene extends Phaser.Scene {
     if (this.frozen || this.walker.motion) return;
     const target = this.targetAt(x, y);
     const position = this.walker.position;
+    const avoidOtherDoors = (tx,ty) => this.map.interactions.some((item) => item.warp && !item.locked && item.id !== target?.id && item.x === tx && item.y === ty);
     if (!openingBlocked(this.map, x, y)) {
       this.nextInteraction = target && (target.warp || target.word || target.teach || target.sign || target.work || target.activity) ? target : null;
-      if (!this.walker.walkTo({ x, y }, this.map.width, this.map.height)) this.nextInteraction = null;
+      if (!this.walker.walkTo({ x, y }, this.map.width, this.map.height, avoidOtherDoors)) this.nextInteraction = null;
       if (!this.walker.path.length && this.nextInteraction) { const item = this.nextInteraction; this.nextInteraction = null; this.interact(item); }
       return;
     }
@@ -234,7 +235,7 @@ export class OpeningScene extends Phaser.Scene {
       for (const [dx, dy] of Object.values(GRID_DIRECTIONS)) if (!openingBlocked(this.map, tx + dx, ty + dy)) candidates.push({ x: tx + dx, y: ty + dy });
     }
     candidates.sort((a, b) => Math.abs(a.x - position.x) + Math.abs(a.y - position.y) - Math.abs(b.x - position.x) - Math.abs(b.y - position.y));
-    for (const candidate of candidates) if (this.walker.walkTo(candidate, this.map.width, this.map.height)) {
+    for (const candidate of candidates) if (this.walker.walkTo(candidate, this.map.width, this.map.height, avoidOtherDoors)) {
       this.nextInteraction = target;
       if (!this.walker.path.length) { this.nextInteraction = null; this.interact(target); }
       return;

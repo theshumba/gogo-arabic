@@ -508,11 +508,41 @@
       "existing": "public/assets/vectoraith/mosque.png",
       "path": "assets/opening/scholars-mosque.png"
     },
+    "scholars-name": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-name.png"
+    },
+    "scholars-paper": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-paper.png"
+    },
     "scholars-pen": {
       "w": 12,
       "h": 10,
       "original": "scripts/build-scholars-assets.py",
       "path": "assets/opening/scholars-pen.png"
+    },
+    "scholars-record-market": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-record-market.png"
+    },
+    "scholars-record-school": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-record-school.png"
+    },
+    "scholars-record-well": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-record-well.png"
     },
     "scholars-road": {
       "w": 48,
@@ -1944,7 +1974,18 @@
           "frames": 1
         },
         {
-          "id": "boundary:19",
+          "id": "town-record:well:19",
+          "objectId": "town-record:well",
+          "asset": "signpost",
+          "x": 128,
+          "y": 192,
+          "width": 16,
+          "height": 16,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "boundary:20",
           "objectId": "boundary",
           "asset": "palm",
           "x": -32,
@@ -1956,7 +1997,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:20",
+          "id": "boundary:21",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -1968,7 +2009,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:21",
+          "id": "boundary:22",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 2,
@@ -1980,7 +2021,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:22",
+          "id": "boundary:23",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 24,
@@ -1992,7 +2033,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:23",
+          "id": "boundary:24",
           "objectId": "boundary",
           "asset": "palm",
           "x": 36,
@@ -2004,7 +2045,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:24",
+          "id": "boundary:25",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 56,
@@ -2016,7 +2057,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:25",
+          "id": "boundary:26",
           "objectId": "boundary",
           "asset": "palm",
           "x": 64,
@@ -2028,7 +2069,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:26",
+          "id": "boundary:27",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 88,
@@ -2040,7 +2081,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:27",
+          "id": "boundary:28",
           "objectId": "boundary",
           "asset": "palm",
           "x": 100,
@@ -2052,7 +2093,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:28",
+          "id": "boundary:29",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 120,
@@ -2064,7 +2105,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:29",
+          "id": "boundary:30",
           "objectId": "boundary",
           "asset": "palm",
           "x": 228,
@@ -2076,7 +2117,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:30",
+          "id": "boundary:31",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 248,
@@ -2088,7 +2129,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:31",
+          "id": "boundary:32",
           "objectId": "boundary",
           "asset": "palm",
           "x": 261,
@@ -2100,7 +2141,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:32",
+          "id": "boundary:33",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 280,
@@ -2112,7 +2153,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:33",
+          "id": "boundary:34",
           "objectId": "boundary",
           "asset": "palm",
           "x": 290,
@@ -2124,7 +2165,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:34",
+          "id": "boundary:35",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 312,
@@ -2136,7 +2177,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:35",
+          "id": "boundary:36",
           "objectId": "boundary",
           "asset": "palm",
           "x": 323,
@@ -2148,7 +2189,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:36",
+          "id": "boundary:37",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 344,
@@ -2160,7 +2201,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:37",
+          "id": "boundary:38",
           "objectId": "boundary",
           "asset": "palm",
           "x": 354,
@@ -2172,7 +2213,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:38",
+          "id": "boundary:39",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 376,
@@ -2184,7 +2225,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:39",
+          "id": "boundary:40",
           "objectId": "boundary",
           "asset": "palm",
           "x": -9,
@@ -2196,7 +2237,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:40",
+          "id": "boundary:41",
           "objectId": "boundary",
           "asset": "palm",
           "x": 349,
@@ -2208,7 +2249,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:41",
+          "id": "boundary:42",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -2220,7 +2261,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:42",
+          "id": "boundary:43",
           "objectId": "boundary",
           "asset": "palm",
           "x": 347,
@@ -2232,7 +2273,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:43",
+          "id": "boundary:44",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -5,
@@ -2244,7 +2285,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:44",
+          "id": "boundary:45",
           "objectId": "boundary",
           "asset": "palm",
           "x": -5,
@@ -2256,7 +2297,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:45",
+          "id": "boundary:46",
           "objectId": "boundary",
           "asset": "palm",
           "x": -5,
@@ -2268,7 +2309,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:46",
+          "id": "boundary:47",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -2280,7 +2321,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:47",
+          "id": "boundary:48",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 350,
@@ -2292,7 +2333,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:48",
+          "id": "boundary:49",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -2304,7 +2345,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:49",
+          "id": "boundary:50",
           "objectId": "boundary",
           "asset": "palm",
           "x": 351,
@@ -2316,7 +2357,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:50",
+          "id": "boundary:51",
           "objectId": "boundary",
           "asset": "palm",
           "x": -5,
@@ -2328,7 +2369,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:51",
+          "id": "boundary:52",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 25,
@@ -2340,7 +2381,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:52",
+          "id": "boundary:53",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 60,
@@ -2352,7 +2393,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:53",
+          "id": "boundary:54",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 89,
@@ -2364,7 +2405,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:54",
+          "id": "boundary:55",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 251,
@@ -2376,7 +2417,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:56",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 282,
@@ -2388,7 +2429,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:57",
           "objectId": "boundary",
           "asset": "palm",
           "x": 315,
@@ -2400,7 +2441,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 345,
@@ -2508,6 +2549,13 @@
           "id": "rock2",
           "x": 9,
           "y": 16,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "town-record:well",
+          "x": 8,
+          "y": 12,
           "width": 1,
           "height": 1
         }
@@ -2928,6 +2976,21 @@
             "x": 11,
             "y": 0,
             "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "town-record:well",
+          "kind": "signpost",
+          "x": 8,
+          "y": 12,
+          "word": "bir",
+          "activity": "scholars-record-site",
+          "record": "well",
+          "bounds": {
+            "x": 8,
+            "y": 12,
+            "width": 1,
             "height": 1
           }
         },
@@ -26162,7 +26225,30 @@
           "frames": 1
         },
         {
-          "id": "boundary:18",
+          "id": "town-market-table:18",
+          "objectId": "town-market-table",
+          "asset": "table",
+          "x": 273,
+          "y": 283,
+          "width": 30,
+          "height": 21,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "town-record:market:19",
+          "objectId": "town-record:market",
+          "asset": "scholars-paper",
+          "x": 280,
+          "y": 279,
+          "width": 12,
+          "height": 10,
+          "depth": 305,
+          "frames": 1,
+          "supportId": "town-market-table"
+        },
+        {
+          "id": "boundary:20",
           "objectId": "boundary",
           "asset": "palm",
           "x": -32,
@@ -26174,7 +26260,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:19",
+          "id": "boundary:21",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -26186,7 +26272,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:20",
+          "id": "boundary:22",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 2,
@@ -26198,7 +26284,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:21",
+          "id": "boundary:23",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 24,
@@ -26210,7 +26296,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:22",
+          "id": "boundary:24",
           "objectId": "boundary",
           "asset": "palm",
           "x": 36,
@@ -26222,7 +26308,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:23",
+          "id": "boundary:25",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 56,
@@ -26234,7 +26320,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:24",
+          "id": "boundary:26",
           "objectId": "boundary",
           "asset": "palm",
           "x": 64,
@@ -26246,7 +26332,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:25",
+          "id": "boundary:27",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 88,
@@ -26258,7 +26344,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:26",
+          "id": "boundary:28",
           "objectId": "boundary",
           "asset": "palm",
           "x": 100,
@@ -26270,7 +26356,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:27",
+          "id": "boundary:29",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 120,
@@ -26282,7 +26368,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:28",
+          "id": "boundary:30",
           "objectId": "boundary",
           "asset": "palm",
           "x": 132,
@@ -26294,7 +26380,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:29",
+          "id": "boundary:31",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 152,
@@ -26306,7 +26392,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:30",
+          "id": "boundary:32",
           "objectId": "boundary",
           "asset": "palm",
           "x": 165,
@@ -26318,7 +26404,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:31",
+          "id": "boundary:33",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 184,
@@ -26330,7 +26416,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:32",
+          "id": "boundary:34",
           "objectId": "boundary",
           "asset": "palm",
           "x": 194,
@@ -26342,7 +26428,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:33",
+          "id": "boundary:35",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 216,
@@ -26354,7 +26440,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:34",
+          "id": "boundary:36",
           "objectId": "boundary",
           "asset": "palm",
           "x": 227,
@@ -26366,34 +26452,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:35",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 248,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:36",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 258,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
           "id": "boundary:37",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 280,
+          "x": 248,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26405,7 +26467,7 @@
           "id": "boundary:38",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 289,
+          "x": 258,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26417,7 +26479,7 @@
           "id": "boundary:39",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 312,
+          "x": 280,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26429,7 +26491,7 @@
           "id": "boundary:40",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 323,
+          "x": 289,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26441,7 +26503,7 @@
           "id": "boundary:41",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 344,
+          "x": 312,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26453,7 +26515,7 @@
           "id": "boundary:42",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 355,
+          "x": 323,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26465,7 +26527,7 @@
           "id": "boundary:43",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 376,
+          "x": 344,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26477,7 +26539,7 @@
           "id": "boundary:44",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 385,
+          "x": 355,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26489,7 +26551,7 @@
           "id": "boundary:45",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 408,
+          "x": 376,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26499,6 +26561,30 @@
         },
         {
           "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 385,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 408,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 421,
@@ -26510,34 +26596,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:47",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 440,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:48",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 453,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
           "id": "boundary:49",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 472,
+          "x": 440,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26549,7 +26611,7 @@
           "id": "boundary:50",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 485,
+          "x": 453,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26561,7 +26623,7 @@
           "id": "boundary:51",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 504,
+          "x": 472,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26573,7 +26635,7 @@
           "id": "boundary:52",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 512,
+          "x": 485,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26585,7 +26647,7 @@
           "id": "boundary:53",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 536,
+          "x": 504,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26595,6 +26657,30 @@
         },
         {
           "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 512,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 536,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 548,
@@ -26606,7 +26692,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:57",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 568,
@@ -26618,7 +26704,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "palm",
           "x": 578,
@@ -26630,7 +26716,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:59",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 600,
@@ -26642,7 +26728,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:58",
+          "id": "boundary:60",
           "objectId": "boundary",
           "asset": "palm",
           "x": 613,
@@ -26654,34 +26740,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:59",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 632,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:60",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 642,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
           "id": "boundary:61",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 664,
+          "x": 632,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26693,7 +26755,7 @@
           "id": "boundary:62",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 672,
+          "x": 642,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26705,7 +26767,7 @@
           "id": "boundary:63",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 696,
+          "x": 664,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26717,7 +26779,7 @@
           "id": "boundary:64",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 707,
+          "x": 672,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -26729,7 +26791,7 @@
           "id": "boundary:65",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 728,
+          "x": 696,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26740,10 +26802,10 @@
         {
           "id": "boundary:66",
           "objectId": "boundary",
-          "asset": "acacia",
-          "x": 737,
+          "asset": "palm",
+          "x": 707,
           "y": -34,
-          "width": 80,
+          "width": 48,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -26753,7 +26815,7 @@
           "id": "boundary:67",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 760,
+          "x": 728,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26765,7 +26827,7 @@
           "id": "boundary:68",
           "objectId": "boundary",
           "asset": "acacia",
-          "x": 770,
+          "x": 737,
           "y": -34,
           "width": 80,
           "height": 64,
@@ -26777,7 +26839,7 @@
           "id": "boundary:69",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 792,
+          "x": 760,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26789,7 +26851,7 @@
           "id": "boundary:70",
           "objectId": "boundary",
           "asset": "acacia",
-          "x": 801,
+          "x": 770,
           "y": -34,
           "width": 80,
           "height": 64,
@@ -26801,7 +26863,7 @@
           "id": "boundary:71",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 824,
+          "x": 792,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -26811,6 +26873,30 @@
         },
         {
           "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 801,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 824,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
           "objectId": "boundary",
           "asset": "palm",
           "x": 834,
@@ -26822,7 +26908,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:73",
+          "id": "boundary:75",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 856,
@@ -26834,7 +26920,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 865,
@@ -26846,7 +26932,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:75",
+          "id": "boundary:77",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 888,
@@ -26858,7 +26944,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:76",
+          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 900,
@@ -26870,7 +26956,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:77",
+          "id": "boundary:79",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 920,
@@ -26882,7 +26968,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:78",
+          "id": "boundary:80",
           "objectId": "boundary",
           "asset": "palm",
           "x": 930,
@@ -26894,7 +26980,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:79",
+          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 952,
@@ -26906,7 +26992,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:80",
+          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -26918,7 +27004,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:81",
+          "id": "boundary:83",
           "objectId": "boundary",
           "asset": "palm",
           "x": 926,
@@ -26930,7 +27016,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:82",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -26942,7 +27028,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:83",
+          "id": "boundary:85",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 927,
@@ -26954,7 +27040,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:84",
+          "id": "boundary:86",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -26966,7 +27052,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:85",
+          "id": "boundary:87",
           "objectId": "boundary",
           "asset": "palm",
           "x": 927,
@@ -26978,7 +27064,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:86",
+          "id": "boundary:88",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -26990,7 +27076,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:87",
+          "id": "boundary:89",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 925,
@@ -27002,7 +27088,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:88",
+          "id": "boundary:90",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -27014,7 +27100,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:91",
           "objectId": "boundary",
           "asset": "palm",
           "x": 922,
@@ -27026,7 +27112,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:90",
+          "id": "boundary:92",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -27038,7 +27124,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:91",
+          "id": "boundary:93",
           "objectId": "boundary",
           "asset": "palm",
           "x": 925,
@@ -27050,7 +27136,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:92",
+          "id": "boundary:94",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -27062,7 +27148,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:93",
+          "id": "boundary:95",
           "objectId": "boundary",
           "asset": "palm",
           "x": 924,
@@ -27074,7 +27160,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:94",
+          "id": "boundary:96",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -27086,7 +27172,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:95",
+          "id": "boundary:97",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 926,
@@ -27098,7 +27184,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:96",
+          "id": "boundary:98",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -27110,7 +27196,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:97",
+          "id": "boundary:99",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 923,
@@ -27122,7 +27208,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:98",
+          "id": "boundary:100",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -27134,7 +27220,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:99",
+          "id": "boundary:101",
           "objectId": "boundary",
           "asset": "palm",
           "x": 925,
@@ -27146,7 +27232,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:100",
+          "id": "boundary:102",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -27158,7 +27244,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:101",
+          "id": "boundary:103",
           "objectId": "boundary",
           "asset": "palm",
           "x": 922,
@@ -27170,7 +27256,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:102",
+          "id": "boundary:104",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -27182,7 +27268,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:103",
+          "id": "boundary:105",
           "objectId": "boundary",
           "asset": "palm",
           "x": 926,
@@ -27194,7 +27280,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:104",
+          "id": "boundary:106",
           "objectId": "boundary",
           "asset": "palm",
           "x": -9,
@@ -27206,7 +27292,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:105",
+          "id": "boundary:107",
           "objectId": "boundary",
           "asset": "palm",
           "x": 925,
@@ -27218,7 +27304,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:106",
+          "id": "boundary:108",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -27230,7 +27316,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:107",
+          "id": "boundary:109",
           "objectId": "boundary",
           "asset": "palm",
           "x": 925,
@@ -27242,7 +27328,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:108",
+          "id": "boundary:110",
           "objectId": "boundary",
           "asset": "palm",
           "x": -3,
@@ -27254,7 +27340,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:109",
+          "id": "boundary:111",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 26,
@@ -27266,7 +27352,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:110",
+          "id": "boundary:112",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 58,
@@ -27278,7 +27364,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:111",
+          "id": "boundary:113",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 93,
@@ -27290,7 +27376,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:112",
+          "id": "boundary:114",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 125,
@@ -27302,7 +27388,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:113",
+          "id": "boundary:115",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 158,
@@ -27314,7 +27400,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:114",
+          "id": "boundary:116",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 188,
@@ -27326,7 +27412,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:115",
+          "id": "boundary:117",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 218,
@@ -27338,7 +27424,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:116",
+          "id": "boundary:118",
           "objectId": "boundary",
           "asset": "palm",
           "x": 248,
@@ -27350,7 +27436,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:117",
+          "id": "boundary:119",
           "objectId": "boundary",
           "asset": "palm",
           "x": 283,
@@ -27362,7 +27448,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:118",
+          "id": "boundary:120",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 312,
@@ -27374,7 +27460,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:119",
+          "id": "boundary:121",
           "objectId": "boundary",
           "asset": "palm",
           "x": 348,
@@ -27386,7 +27472,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:120",
+          "id": "boundary:122",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 382,
@@ -27398,7 +27484,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:121",
+          "id": "boundary:123",
           "objectId": "boundary",
           "asset": "palm",
           "x": 411,
@@ -27410,7 +27496,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:122",
+          "id": "boundary:124",
           "objectId": "boundary",
           "asset": "palm",
           "x": 440,
@@ -27422,7 +27508,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:123",
+          "id": "boundary:125",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 472,
@@ -27434,7 +27520,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:124",
+          "id": "boundary:126",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 510,
@@ -27446,7 +27532,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:125",
+          "id": "boundary:127",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 543,
@@ -27458,7 +27544,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:126",
+          "id": "boundary:128",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 570,
@@ -27470,7 +27556,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:127",
+          "id": "boundary:129",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 605,
@@ -27482,7 +27568,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:128",
+          "id": "boundary:130",
           "objectId": "boundary",
           "asset": "palm",
           "x": 632,
@@ -27494,7 +27580,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:129",
+          "id": "boundary:131",
           "objectId": "boundary",
           "asset": "palm",
           "x": 664,
@@ -27506,7 +27592,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:130",
+          "id": "boundary:132",
           "objectId": "boundary",
           "asset": "palm",
           "x": 697,
@@ -27518,7 +27604,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:131",
+          "id": "boundary:133",
           "objectId": "boundary",
           "asset": "palm",
           "x": 730,
@@ -27530,7 +27616,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:132",
+          "id": "boundary:134",
           "objectId": "boundary",
           "asset": "palm",
           "x": 766,
@@ -27542,7 +27628,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:133",
+          "id": "boundary:135",
           "objectId": "boundary",
           "asset": "palm",
           "x": 796,
@@ -27554,7 +27640,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:134",
+          "id": "boundary:136",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 827,
@@ -27566,7 +27652,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:135",
+          "id": "boundary:137",
           "objectId": "boundary",
           "asset": "palm",
           "x": 858,
@@ -27578,7 +27664,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:136",
+          "id": "boundary:138",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 895,
@@ -27590,7 +27676,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:137",
+          "id": "boundary:139",
           "objectId": "boundary",
           "asset": "palm",
           "x": 923,
@@ -27691,6 +27777,13 @@
           "id": "market-palm:3",
           "x": 48,
           "y": 35,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "town-market-table",
+          "x": 17,
+          "y": 18,
           "width": 2,
           "height": 1
         }
@@ -28176,6 +28269,36 @@
           }
         },
         {
+          "id": "town-market-table",
+          "kind": "table",
+          "x": 17,
+          "y": 18,
+          "w": 2,
+          "bounds": {
+            "x": 17,
+            "y": 18,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "town-record:market",
+          "kind": "on-surface",
+          "asset": "scholars-paper",
+          "x": 17,
+          "y": 18,
+          "on": "town-market-table",
+          "offset": 8,
+          "activity": "scholars-record-site",
+          "record": "market",
+          "bounds": {
+            "x": 17,
+            "y": 18,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
           "id": "scholars-path",
           "kind": "exit",
           "x": 30,
@@ -28229,6 +28352,14 @@
           "id": "bread-display",
           "kind": "table",
           "x": 224,
+          "y": 283,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "town-market-table",
+          "kind": "table",
+          "x": 272,
           "y": 283,
           "width": 32,
           "height": 8
@@ -36310,6 +36441,8 @@
           "y": 10,
           "w": 5,
           "h": 7,
+          "word": "masjid",
+          "activity": "scholars-word",
           "look": "The white dome faces the shared courtyard. The school and library doors are on either side.",
           "bounds": {
             "x": 28,
@@ -38331,7 +38464,30 @@
           "supportId": "writing-desk"
         },
         {
-          "id": "school-exit:15",
+          "id": "town-school-table:15",
+          "objectId": "town-school-table",
+          "asset": "table",
+          "x": 209,
+          "y": 107,
+          "width": 30,
+          "height": 21,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "town-record:school:16",
+          "objectId": "town-record:school",
+          "asset": "scholars-paper",
+          "x": 216,
+          "y": 103,
+          "width": 12,
+          "height": 10,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "town-school-table"
+        },
+        {
+          "id": "school-exit:17",
           "objectId": "school-exit",
           "asset": "doormat",
           "x": 120,
@@ -38382,6 +38538,13 @@
           "id": "writing-desk",
           "x": 11,
           "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "town-school-table",
+          "x": 13,
+          "y": 7,
           "width": 2,
           "height": 1
         }
@@ -38619,6 +38782,37 @@
           }
         },
         {
+          "id": "town-school-table",
+          "kind": "table",
+          "x": 13,
+          "y": 7,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "town-record:school",
+          "kind": "on-surface",
+          "asset": "scholars-paper",
+          "x": 13,
+          "y": 7,
+          "on": "town-school-table",
+          "word": null,
+          "activity": "scholars-record-site",
+          "offset": 8,
+          "record": "school",
+          "bounds": {
+            "x": 13,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
           "id": "school-exit",
           "kind": "doormat",
           "x": 8,
@@ -38668,6 +38862,14 @@
           "kind": "table",
           "x": 176,
           "y": 139,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "town-school-table",
+          "kind": "table",
+          "x": 208,
+          "y": 107,
           "width": 32,
           "height": 8
         }
@@ -38937,7 +39139,18 @@
           "supportId": "verse-table"
         },
         {
-          "id": "library-exit:18",
+          "id": "writing-room-stairs:18",
+          "objectId": "writing-room-stairs",
+          "asset": "stairs-up",
+          "x": 240,
+          "y": 176,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "library-exit:19",
           "objectId": "library-exit",
           "asset": "doormat",
           "x": 136,
@@ -39294,6 +39507,25 @@
           "bounds": {
             "x": 6,
             "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "writing-room-stairs",
+          "kind": "stairs-up",
+          "x": 15,
+          "y": 11,
+          "solid": false,
+          "warp": {
+            "to": "writingroom",
+            "x": 9,
+            "y": 11,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 15,
+            "y": 11,
             "width": 1,
             "height": 1
           }
@@ -39722,6 +39954,639 @@
       "start": {
         "x": 7,
         "y": 9,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "writingroom": {
+      "id": "writingroom",
+      "mapId": "oasis_village:scholars_quarter:writing-room",
+      "districtId": "oasis_village:scholars_quarter",
+      "name": "The town-record writing room",
+      "width": 18,
+      "height": 14,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        ".................."
+      ],
+      "sprites": [
+        {
+          "id": "record-board:0",
+          "objectId": "record-board",
+          "asset": "scholars-board",
+          "x": 96,
+          "y": 24,
+          "width": 80,
+          "height": 40,
+          "depth": 64,
+          "frames": 1
+        },
+        {
+          "id": "record-window:1",
+          "objectId": "record-window",
+          "asset": "window",
+          "x": 24,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "record-shelf:2",
+          "objectId": "record-shelf",
+          "asset": "bookshelf",
+          "x": 217,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "record-desk:well:3",
+          "objectId": "record-desk:well",
+          "asset": "table",
+          "x": 49,
+          "y": 91,
+          "width": 30,
+          "height": 21,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "record-page:well:4",
+          "objectId": "record-page:well",
+          "asset": "scholars-paper",
+          "x": 50,
+          "y": 87,
+          "width": 12,
+          "height": 10,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "record-desk:well"
+        },
+        {
+          "id": "record-pen:well:5",
+          "objectId": "record-pen:well",
+          "asset": "scholars-pen",
+          "x": 66,
+          "y": 87,
+          "width": 12,
+          "height": 10,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "record-desk:well"
+        },
+        {
+          "id": "record-desk:market:6",
+          "objectId": "record-desk:market",
+          "asset": "table",
+          "x": 129,
+          "y": 91,
+          "width": 30,
+          "height": 21,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "record-page:market:7",
+          "objectId": "record-page:market",
+          "asset": "scholars-paper",
+          "x": 130,
+          "y": 87,
+          "width": 12,
+          "height": 10,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "record-desk:market"
+        },
+        {
+          "id": "record-pen:market:8",
+          "objectId": "record-pen:market",
+          "asset": "scholars-pen",
+          "x": 146,
+          "y": 87,
+          "width": 12,
+          "height": 10,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "record-desk:market"
+        },
+        {
+          "id": "record-desk:school:9",
+          "objectId": "record-desk:school",
+          "asset": "table",
+          "x": 209,
+          "y": 91,
+          "width": 30,
+          "height": 21,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "record-page:school:10",
+          "objectId": "record-page:school",
+          "asset": "scholars-paper",
+          "x": 210,
+          "y": 87,
+          "width": 12,
+          "height": 10,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "record-desk:school"
+        },
+        {
+          "id": "record-pen:school:11",
+          "objectId": "record-pen:school",
+          "asset": "scholars-pen",
+          "x": 226,
+          "y": 87,
+          "width": 12,
+          "height": 10,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "record-desk:school"
+        },
+        {
+          "id": "record-rug:12",
+          "objectId": "record-rug",
+          "asset": "rug-green",
+          "x": 120,
+          "y": 128,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "notes-table:writingroom:13",
+          "objectId": "notes-table:writingroom",
+          "asset": "table",
+          "x": 193,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "notes:writingroom:14",
+          "objectId": "notes:writingroom",
+          "asset": "journal",
+          "x": 200,
+          "y": 151,
+          "width": 12,
+          "height": 10,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "notes-table:writingroom"
+        },
+        {
+          "id": "name-desk:15",
+          "objectId": "name-desk",
+          "asset": "table",
+          "x": 49,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "name-paper:16",
+          "objectId": "name-paper",
+          "asset": "scholars-name",
+          "x": 56,
+          "y": 151,
+          "width": 12,
+          "height": 10,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "name-desk"
+        },
+        {
+          "id": "writing-room-exit:17",
+          "objectId": "writing-room-exit",
+          "asset": "stairs-down",
+          "x": 144,
+          "y": 192,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "record-window",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "record-shelf",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "record-desk:well",
+          "x": 3,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "record-desk:market",
+          "x": 8,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "record-desk:school",
+          "x": 13,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "notes-table:writingroom",
+          "x": 12,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "name-desk",
+          "x": 3,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "record-board",
+          "kind": "native-art",
+          "asset": "scholars-board",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "solid": false,
+          "ground": true,
+          "activity": "scholars-records",
+          "bounds": {
+            "x": 6,
+            "y": 1,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "record-window",
+          "kind": "window",
+          "x": 2,
+          "y": 1,
+          "bounds": {
+            "x": 2,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-desk:well",
+          "kind": "table",
+          "x": 3,
+          "y": 6,
+          "w": 2,
+          "activity": "scholars-records",
+          "record": "well",
+          "bounds": {
+            "x": 3,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-page:well",
+          "kind": "on-surface",
+          "asset": "scholars-paper",
+          "x": 3,
+          "y": 6,
+          "on": "record-desk:well",
+          "word": null,
+          "activity": "scholars-records",
+          "offset": 2,
+          "record": "well",
+          "bounds": {
+            "x": 3,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-pen:well",
+          "kind": "on-surface",
+          "asset": "scholars-pen",
+          "x": 4,
+          "y": 6,
+          "on": "record-desk:well",
+          "word": "qalam",
+          "activity": "scholars-word",
+          "offset": 18,
+          "bounds": {
+            "x": 4,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-desk:market",
+          "kind": "table",
+          "x": 8,
+          "y": 6,
+          "w": 2,
+          "activity": "scholars-records",
+          "record": "market",
+          "bounds": {
+            "x": 8,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-page:market",
+          "kind": "on-surface",
+          "asset": "scholars-paper",
+          "x": 8,
+          "y": 6,
+          "on": "record-desk:market",
+          "word": null,
+          "activity": "scholars-records",
+          "offset": 2,
+          "record": "market",
+          "bounds": {
+            "x": 8,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-pen:market",
+          "kind": "on-surface",
+          "asset": "scholars-pen",
+          "x": 9,
+          "y": 6,
+          "on": "record-desk:market",
+          "word": "qalam",
+          "activity": "scholars-word",
+          "offset": 18,
+          "bounds": {
+            "x": 9,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-desk:school",
+          "kind": "table",
+          "x": 13,
+          "y": 6,
+          "w": 2,
+          "activity": "scholars-records",
+          "record": "school",
+          "bounds": {
+            "x": 13,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-page:school",
+          "kind": "on-surface",
+          "asset": "scholars-paper",
+          "x": 13,
+          "y": 6,
+          "on": "record-desk:school",
+          "word": null,
+          "activity": "scholars-records",
+          "offset": 2,
+          "record": "school",
+          "bounds": {
+            "x": 13,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-pen:school",
+          "kind": "on-surface",
+          "asset": "scholars-pen",
+          "x": 14,
+          "y": 6,
+          "on": "record-desk:school",
+          "word": "qalam",
+          "activity": "scholars-word",
+          "offset": 18,
+          "bounds": {
+            "x": 14,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "record-rug",
+          "kind": "rug",
+          "colour": "green",
+          "x": 7,
+          "y": 8,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 7,
+            "y": 8,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 12,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes:writingroom",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 12,
+          "y": 10,
+          "on": "notes-table:writingroom",
+          "word": null,
+          "activity": "scholars-study",
+          "offset": 8,
+          "study": "writingroom",
+          "bounds": {
+            "x": 12,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "name-desk",
+          "kind": "table",
+          "x": 3,
+          "y": 10,
+          "w": 2,
+          "activity": "scholars-writing",
+          "bounds": {
+            "x": 3,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "name-paper",
+          "kind": "on-surface",
+          "asset": "scholars-name",
+          "x": 3,
+          "y": 10,
+          "on": "name-desk",
+          "word": null,
+          "activity": "scholars-writing",
+          "offset": 8,
+          "bounds": {
+            "x": 3,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9,
+          "y": 12,
+          "solid": false,
+          "warp": {
+            "to": "ibrahimlibrary",
+            "x": 15,
+            "y": 12,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 9,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "record-desk:well",
+          "kind": "table",
+          "x": 48,
+          "y": 91,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "record-desk:market",
+          "kind": "table",
+          "x": 128,
+          "y": 91,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "record-desk:school",
+          "kind": "table",
+          "x": 208,
+          "y": 91,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "notes-table:writingroom",
+          "kind": "table",
+          "x": 192,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "name-desk",
+          "kind": "table",
+          "x": 48,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [],
+      "start": {
+        "x": 9,
+        "y": 11,
         "dir": "up"
       },
       "workplaces": null,
@@ -40560,6 +41425,26 @@
     },
     "qalam": {
       "asset": "scholars-pen",
+      "crop": null
+    },
+    "masjid": {
+      "asset": "scholars-mosque",
+      "crop": null
+    },
+    "madrasa": {
+      "asset": "scholars-house-small",
+      "crop": null
+    },
+    "maktaba": {
+      "asset": "scholars-house-2story-a",
+      "crop": null
+    },
+    "ism": {
+      "asset": "scholars-name",
+      "crop": null
+    },
+    "waraqa": {
+      "asset": "scholars-paper",
       "crop": null
     }
   }

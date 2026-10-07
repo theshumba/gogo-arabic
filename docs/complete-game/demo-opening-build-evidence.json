@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 1205,
+  "openingArtAndVoiceRequests": 1406,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 1,
+  "cachedRevalidations": 0,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -41,7 +41,8 @@
     "schoolgarden",
     "kuttab",
     "ibrahimlibrary",
-    "scholarhome"
+    "scholarhome",
+    "writingroom"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
@@ -50,6 +51,7 @@
   "productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset": true,
   "productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal": true,
   "productionScholarsWritingDotAndClear": true,
+  "productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -62,5 +64,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "1e2dfb7cf381"
+  "builtGameHash": "862f6f6643af"
 }

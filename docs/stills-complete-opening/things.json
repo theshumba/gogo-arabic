@@ -52432,6 +52432,24 @@
           "note": "support=ground; layer=576"
         },
         {
+          "name": "town-market-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "town-record:market",
+          "kind": "scholars-paper",
+          "x": 17.5,
+          "y": 17.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-market-table; layer=305"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -53701,6 +53719,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=576"
+        },
+        {
+          "name": "town-market-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "town-record:market",
+          "kind": "scholars-paper",
+          "x": 17.5,
+          "y": 17.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-market-table; layer=305"
         },
         {
           "name": "boundary",
@@ -54974,6 +55010,24 @@
           "note": "support=ground; layer=576"
         },
         {
+          "name": "town-market-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "town-record:market",
+          "kind": "scholars-paper",
+          "x": 17.5,
+          "y": 17.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-market-table; layer=305"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -56243,6 +56297,24 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=576"
+        },
+        {
+          "name": "town-market-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "town-record:market",
+          "kind": "scholars-paper",
+          "x": 17.5,
+          "y": 17.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-market-table; layer=305"
         },
         {
           "name": "boundary",
@@ -78701,6 +78773,24 @@
           "note": "support=writing-desk; layer=161"
         },
         {
+          "name": "town-school-table",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "town-record:school",
+          "kind": "scholars-paper",
+          "x": 13.5,
+          "y": 6.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-school-table; layer=129"
+        },
+        {
           "name": "school-exit",
           "kind": "doormat",
           "x": 7.5,
@@ -78881,6 +78971,24 @@
           "w": 0.75,
           "h": 0.625,
           "note": "support=writing-desk; layer=161"
+        },
+        {
+          "name": "town-school-table",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "town-record:school",
+          "kind": "scholars-paper",
+          "x": 13.5,
+          "y": 6.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-school-table; layer=129"
         },
         {
           "name": "school-exit",
@@ -79065,6 +79173,24 @@
           "note": "support=writing-desk; layer=161"
         },
         {
+          "name": "town-school-table",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "town-record:school",
+          "kind": "scholars-paper",
+          "x": 13.5,
+          "y": 6.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-school-table; layer=129"
+        },
+        {
           "name": "school-exit",
           "kind": "doormat",
           "x": 7.5,
@@ -79245,6 +79371,24 @@
           "w": 0.75,
           "h": 0.625,
           "note": "support=writing-desk; layer=161"
+        },
+        {
+          "name": "town-school-table",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "town-record:school",
+          "kind": "scholars-paper",
+          "x": 13.5,
+          "y": 6.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-school-table; layer=129"
         },
         {
           "name": "school-exit",
@@ -79456,6 +79600,15 @@
           "note": "support=verse-table; layer=97"
         },
         {
+          "name": "writing-room-stairs",
+          "kind": "stairs-up",
+          "x": 15.0,
+          "y": 11.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
           "name": "library-exit",
           "kind": "doormat",
           "x": 8.5,
@@ -79654,6 +79807,15 @@
           "w": 0.75,
           "h": 0.625,
           "note": "support=verse-table; layer=97"
+        },
+        {
+          "name": "writing-room-stairs",
+          "kind": "stairs-up",
+          "x": 15.0,
+          "y": 11.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
         },
         {
           "name": "library-exit",
@@ -79856,6 +80018,15 @@
           "note": "support=verse-table; layer=97"
         },
         {
+          "name": "writing-room-stairs",
+          "kind": "stairs-up",
+          "x": 15.0,
+          "y": 11.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
           "name": "library-exit",
           "kind": "doormat",
           "x": 8.5,
@@ -80054,6 +80225,15 @@
           "w": 0.75,
           "h": 0.625,
           "note": "support=verse-table; layer=97"
+        },
+        {
+          "name": "writing-room-stairs",
+          "kind": "stairs-up",
+          "x": 15.0,
+          "y": 11.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
         },
         {
           "name": "library-exit",
@@ -80482,6 +80662,662 @@
           "kind": "player",
           "x": 7,
           "y": 8.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "writingroom-full.png": {
+      "label": "The town-record writing room, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "record-board",
+          "kind": "scholars-board",
+          "x": 6.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "record-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "record-desk:well",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:well",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-desk:market",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:market",
+          "kind": "scholars-pen",
+          "x": 9.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-desk:school",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:school",
+          "kind": "scholars-pen",
+          "x": 14.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-rug",
+          "kind": "rug-green",
+          "x": 7.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "notes:writingroom",
+          "kind": "journal",
+          "x": 12.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:writingroom; layer=177"
+        },
+        {
+          "name": "name-desk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "name-paper",
+          "kind": "scholars-name",
+          "x": 3.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=name-desk; layer=177"
+        },
+        {
+          "name": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-board",
+          "kind": "native-art",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "writingroom-phone.png": {
+      "label": "The town-record writing room, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        54,
+        -99
+      ],
+      "things": [
+        {
+          "name": "record-board",
+          "kind": "scholars-board",
+          "x": 6.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "record-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "record-desk:well",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:well",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-desk:market",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:market",
+          "kind": "scholars-pen",
+          "x": 9.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-desk:school",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:school",
+          "kind": "scholars-pen",
+          "x": 14.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-rug",
+          "kind": "rug-green",
+          "x": 7.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "notes:writingroom",
+          "kind": "journal",
+          "x": 12.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:writingroom; layer=177"
+        },
+        {
+          "name": "name-desk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "name-paper",
+          "kind": "scholars-name",
+          "x": 3.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=name-desk; layer=177"
+        },
+        {
+          "name": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-board",
+          "kind": "native-art",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "writingroom-laptop.png": {
+      "label": "The town-record writing room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -16,
+        32
+      ],
+      "things": [
+        {
+          "name": "record-board",
+          "kind": "scholars-board",
+          "x": 6.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "record-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "record-desk:well",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:well",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-desk:market",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:market",
+          "kind": "scholars-pen",
+          "x": 9.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-desk:school",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:school",
+          "kind": "scholars-pen",
+          "x": 14.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-rug",
+          "kind": "rug-green",
+          "x": 7.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "notes:writingroom",
+          "kind": "journal",
+          "x": 12.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:writingroom; layer=177"
+        },
+        {
+          "name": "name-desk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "name-paper",
+          "kind": "scholars-name",
+          "x": 3.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=name-desk; layer=177"
+        },
+        {
+          "name": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-board",
+          "kind": "native-art",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "writingroom-monitor.png": {
+      "label": "The town-record writing room, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -96,
+        -23
+      ],
+      "things": [
+        {
+          "name": "record-board",
+          "kind": "scholars-board",
+          "x": 6.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "record-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "record-desk:well",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:well",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-desk:market",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:market",
+          "kind": "scholars-pen",
+          "x": 9.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-desk:school",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-pen:school",
+          "kind": "scholars-pen",
+          "x": 14.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-rug",
+          "kind": "rug-green",
+          "x": 7.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "notes:writingroom",
+          "kind": "journal",
+          "x": 12.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:writingroom; layer=177"
+        },
+        {
+          "name": "name-desk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "name-paper",
+          "kind": "scholars-name",
+          "x": 3.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=name-desk; layer=177"
+        },
+        {
+          "name": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-board",
+          "kind": "native-art",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 10.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -113616,6 +114452,15 @@
           "note": "support=verse-table; layer=97"
         },
         {
+          "name": "writing-room-stairs",
+          "kind": "stairs-up",
+          "x": 15.0,
+          "y": 11.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
           "name": "library-exit",
           "kind": "doormat",
           "x": 8.5,
@@ -113638,6 +114483,2482 @@
           "kind": "player",
           "x": 9,
           "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "town-record-well-laptop.png": {
+      "label": "Palm Village, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        112
+      ],
+      "things": [
+        {
+          "name": "home",
+          "kind": "house-blue",
+          "x": 2.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "bakery",
+          "kind": "house-arch",
+          "x": 13.75,
+          "y": 2.25,
+          "w": 8.0,
+          "h": 7.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "neighbour",
+          "kind": "house-tall",
+          "x": 2.5,
+          "y": 9.25,
+          "w": 6.0,
+          "h": 8.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "stall",
+          "kind": "stall-orange",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "raisins",
+          "kind": "raisins",
+          "x": 8.25,
+          "y": 4.6875,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=stall; layer=97"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 6.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 7.375,
+          "y": 6.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "well",
+          "kind": "well",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 12.5,
+          "y": 5.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "sign",
+          "kind": "signpost",
+          "x": 13.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "camel",
+          "kind": "camel-rest",
+          "x": 11.5,
+          "y": 0.125,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "palm1",
+          "kind": "palm",
+          "x": 6.0,
+          "y": -1.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm2",
+          "kind": "palm",
+          "x": 20.0,
+          "y": 11.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "palm3",
+          "kind": "palm",
+          "x": 11.0,
+          "y": 12.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "rock1",
+          "kind": "rock",
+          "x": 20.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "rock2",
+          "kind": "rock",
+          "x": 9.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "flowers1",
+          "kind": "flower",
+          "x": 15.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers2",
+          "kind": "flower2",
+          "x": 16.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers3",
+          "kind": "flower2",
+          "x": 2.0,
+          "y": 9.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "town-record:well",
+          "kind": "signpost",
+          "x": 8.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.6875,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.3125,
+          "y": 4.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.875,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5625,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.75,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 15.6875,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 17.625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 19.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 21.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "pond",
+          "kind": "pond",
+          "x": 14,
+          "y": 12,
+          "w": 6,
+          "h": 4,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Shaykh Tariq",
+          "kind": "person",
+          "x": 11,
+          "y": 0.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Noor",
+          "kind": "person",
+          "x": 10,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 10,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 16,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "town-record-market-laptop.png": {
+      "label": "The Souk fountain, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        72,
+        232
+      ],
+      "things": [
+        {
+          "name": "market-bakery",
+          "kind": "souk-house-b",
+          "x": 13.625,
+          "y": 10.1875,
+          "w": 4.75,
+          "h": 4.8125,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "produce-front",
+          "kind": "souk-fruit-shop",
+          "x": 26.0625,
+          "y": 10.0,
+          "w": 4.875,
+          "h": 5.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "inn-front",
+          "kind": "souk-tavern",
+          "x": 37.625,
+          "y": 8.0,
+          "w": 6.75,
+          "h": 7.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "market-banner",
+          "kind": "souk-banner",
+          "x": 36.0,
+          "y": 12.1875,
+          "w": 1.0,
+          "h": 3.8125,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fountain",
+          "kind": "souk-fountain",
+          "x": 26.9375,
+          "y": 21.1875,
+          "w": 4.125,
+          "h": 3.8125,
+          "note": "support=ground; layer=400"
+        },
+        {
+          "name": "west-counter",
+          "kind": "souk-stall-red",
+          "x": 18.0,
+          "y": 22.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=400"
+        },
+        {
+          "name": "counter-honey",
+          "kind": "souk-honey",
+          "x": 18.3125,
+          "y": 23.3125,
+          "w": 0.625,
+          "h": 0.75,
+          "note": "support=west-counter; layer=401"
+        },
+        {
+          "name": "counter-soap",
+          "kind": "souk-soap",
+          "x": 19.4375,
+          "y": 23.625,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=west-counter; layer=401"
+        },
+        {
+          "name": "east-counter",
+          "kind": "souk-stall-green",
+          "x": 37.0,
+          "y": 22.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=400"
+        },
+        {
+          "name": "counter-fruit",
+          "kind": "souk-crate-fruit-1",
+          "x": 37.25,
+          "y": 23.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=east-counter; layer=401"
+        },
+        {
+          "name": "notes-table:souksquare",
+          "kind": "table",
+          "x": 32.0625,
+          "y": 21.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=368"
+        },
+        {
+          "name": "notes:souksquare",
+          "kind": "journal",
+          "x": 32.625,
+          "y": 21.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:souksquare; layer=369"
+        },
+        {
+          "name": "bread-display",
+          "kind": "table",
+          "x": 14.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "bread-display-loaf",
+          "kind": "bread",
+          "x": 14.5625,
+          "y": 17.5625,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=bread-display; layer=305"
+        },
+        {
+          "name": "market-palm:0",
+          "kind": "palm",
+          "x": 10.5,
+          "y": 9.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "market-palm:1",
+          "kind": "palm",
+          "x": 46.5,
+          "y": 9.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "market-palm:2",
+          "kind": "palm",
+          "x": 10.5,
+          "y": 32.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=576"
+        },
+        {
+          "name": "market-palm:3",
+          "kind": "palm",
+          "x": 47.5,
+          "y": 32.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=576"
+        },
+        {
+          "name": "town-market-table",
+          "kind": "table",
+          "x": 17.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "town-record:market",
+          "kind": "scholars-paper",
+          "x": 17.5,
+          "y": 17.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-market-table; layer=305"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 26.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 32.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 34.25,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 36.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 38.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 39.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 40.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 41.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 42.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 43.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 44.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 45.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 46.0625,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 47.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 48.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 49.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 50.0625,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 51.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 52.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 53.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 54.0625,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 55.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 56.25,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 57.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 58.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 59.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.875,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 57.9375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.9375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 57.8125,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.625,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": 10.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.8125,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.75,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 57.875,
+          "y": 14.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 15.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 57.6875,
+          "y": 16.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.8125,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.625,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.875,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": 31.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=574"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.8125,
+          "y": 31.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=574"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 33.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=606"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.8125,
+          "y": 33.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=606"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.1875,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.625,
+          "y": 36.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.625,
+          "y": 36.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.8125,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.8125,
+          "y": 36.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 9.875,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 11.75,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 13.625,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.5,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 17.6875,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": 36.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.75,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 23.875,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 25.6875,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.5,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 29.5,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 31.875,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 33.9375,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.625,
+          "y": 36.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 37.8125,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 39.5,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 41.5,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 43.5625,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 45.625,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 47.875,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 49.75,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 51.6875,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 53.625,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 55.9375,
+          "y": 38.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 57.6875,
+          "y": 35.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=630"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 33,
+          "y": 24.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 14,
+          "y": 19.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "town-record-school-laptop.png": {
+      "label": "The letter school, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -32,
+        0
+      ],
+      "things": [
+        {
+          "name": "letter-board",
+          "kind": "scholars-board",
+          "x": 5.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "school-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "school-books",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "school-rug:0",
+          "kind": "rug-blue",
+          "x": 3.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "school-desk:0",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "school-book:0",
+          "kind": "scholars-book",
+          "x": 3.5,
+          "y": 4.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=school-desk:0; layer=97"
+        },
+        {
+          "name": "school-pen:0",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 4.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=school-desk:0; layer=97"
+        },
+        {
+          "name": "school-rug:1",
+          "kind": "rug-blue",
+          "x": 10.0,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "school-desk:1",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 4.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "school-book:1",
+          "kind": "scholars-book",
+          "x": 10.5,
+          "y": 4.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=school-desk:1; layer=97"
+        },
+        {
+          "name": "school-pen:1",
+          "kind": "scholars-pen",
+          "x": 11.125,
+          "y": 4.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=school-desk:1; layer=97"
+        },
+        {
+          "name": "notes-table:kuttab",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 8.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "notes:kuttab",
+          "kind": "journal",
+          "x": 3.5,
+          "y": 8.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:kuttab; layer=161"
+        },
+        {
+          "name": "writing-desk",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 8.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=160"
+        },
+        {
+          "name": "writing-paper",
+          "kind": "journal",
+          "x": 11.5,
+          "y": 8.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=writing-desk; layer=161"
+        },
+        {
+          "name": "town-school-table",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "town-record:school",
+          "kind": "scholars-paper",
+          "x": 13.5,
+          "y": 6.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=town-school-table; layer=129"
+        },
+        {
+          "name": "school-exit",
+          "kind": "doormat",
+          "x": 7.5,
+          "y": 10.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "letter-board",
+          "kind": "native-art",
+          "x": 5,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Samira",
+          "kind": "person",
+          "x": 11,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 13,
+          "y": 8.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "town-records-searching-laptop.png": {
+      "label": "The town-record writing room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -16,
+        32
+      ],
+      "things": [
+        {
+          "name": "record-board",
+          "kind": "scholars-board",
+          "x": 6.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "record-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "record-desk:well",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-page:well",
+          "kind": "scholars-paper",
+          "x": 3.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-pen:well",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-desk:market",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-page:market",
+          "kind": "scholars-paper",
+          "x": 8.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-pen:market",
+          "kind": "scholars-pen",
+          "x": 9.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-desk:school",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-page:school",
+          "kind": "scholars-paper",
+          "x": 13.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-pen:school",
+          "kind": "scholars-pen",
+          "x": 14.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-rug",
+          "kind": "rug-green",
+          "x": 7.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "notes:writingroom",
+          "kind": "journal",
+          "x": 12.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:writingroom; layer=177"
+        },
+        {
+          "name": "name-desk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "name-paper",
+          "kind": "scholars-name",
+          "x": 3.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=name-desk; layer=177"
+        },
+        {
+          "name": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-board",
+          "kind": "native-art",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "town-records-reported-laptop.png": {
+      "label": "The town-record writing room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -16,
+        32
+      ],
+      "things": [
+        {
+          "name": "record-board",
+          "kind": "scholars-board",
+          "x": 6.0,
+          "y": 1.5,
+          "w": 5.0,
+          "h": 2.5,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "record-window",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-shelf",
+          "kind": "bookshelf",
+          "x": 13.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "record-desk:well",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-page:well",
+          "kind": "scholars-record-well",
+          "x": 3.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-pen:well",
+          "kind": "scholars-pen",
+          "x": 4.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:well; layer=113"
+        },
+        {
+          "name": "record-desk:market",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-page:market",
+          "kind": "scholars-record-market",
+          "x": 8.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-pen:market",
+          "kind": "scholars-pen",
+          "x": 9.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:market; layer=113"
+        },
+        {
+          "name": "record-desk:school",
+          "kind": "table",
+          "x": 13.0625,
+          "y": 5.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "record-page:school",
+          "kind": "scholars-record-school",
+          "x": 13.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-pen:school",
+          "kind": "scholars-pen",
+          "x": 14.125,
+          "y": 5.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=record-desk:school; layer=113"
+        },
+        {
+          "name": "record-rug",
+          "kind": "rug-green",
+          "x": 7.5,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "notes-table:writingroom",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "notes:writingroom",
+          "kind": "journal",
+          "x": 12.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:writingroom; layer=177"
+        },
+        {
+          "name": "name-desk",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "name-paper",
+          "kind": "scholars-name",
+          "x": 3.5,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=name-desk; layer=177"
+        },
+        {
+          "name": "writing-room-exit",
+          "kind": "stairs-down",
+          "x": 9.0,
+          "y": 12.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "record-board",
+          "kind": "native-art",
+          "x": 6,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 9,
+          "y": 7.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"

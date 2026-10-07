@@ -1,4 +1,6 @@
 import { freshScholars, CATALOGUE_LABELS, CATALOGUE_WORDS, scholarsReady, writtenCatalogue } from '../../data/oasis/scholars.js';
+import { freshTownRecords,applyRecordEvent,RECORD_TALK_WORDS,TOWN_RECORDS,taughtRecordWords,writtenRecordReply } from '../../data/oasis/townRecords.js';
+import { NATIVE_WORDS } from '../../data/oasis/roadCurriculum.js';
 import { freshSouk, SOUK_TALK, SOUK_SHOP_WORDS, soukSpec, soukReady, soukOpen, writtenSoukReply } from '../../data/oasis/souk.js';
 import { freshMarket,MARKET_GOODS,MARKET_PRICES,marketPrice,marketReady,writtenMarketReply } from '../../data/oasis/soukMarket.js';
 import { freshSpringRoute, SPRING_ROUTE_TALK, SPRING_OUTLETS, springRouteReady, routeAnswer } from '../../data/oasis/springRoute.js';
@@ -13,6 +15,7 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  townRecordEvent(state,{payload}) { const s=state.scholars??=freshScholars();applyRecordEvent(s.townRecords??=freshTownRecords(),payload,IS_DEMO); },
   introduceScholars(state) { const s=state.scholars??=freshScholars();s.introduced=true;if(s.stage==='idle')s.stage='checking'; },
   supportCatalogue(state,{payload}) { const s=state.scholars??=freshScholars();if(s.stage==='checking'&&CATALOGUE_LABELS.some((l) => l.id===payload)&&!s.supported.includes(payload))s.supported.push(payload); },
   answerCatalogue(state,{payload}) {
@@ -263,4 +266,27 @@ export const reportScholarsCatalogue=() => (dispatch,getState) => {
 };
 export const openScholarsQuran=(id) => (dispatch,getState) => {
   const s=getState();if((IS_DEMO?s.demo.opening:s.opening).map==='ibrahimlibrary'&&(IS_DEMO||s.opening.facts.soukPassed&&s.opening.words[id]?.taughtAt))dispatch(slice.actions.visitScholarsQuran(id));
+};
+export const townRecordsCommand=(event) => (dispatch,getState) => {
+  const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,map=o.map;
+  if(event.type==='skip'){if(IS_DEMO)dispatch(slice.actions.townRecordEvent({type:'skip',id:event.id}));return;}
+  if(!IS_DEMO&&!o.facts.soukPassed)return;
+  if(['start','hear','model','help','replay'].includes(event.type)){
+    if(map!=='kuttab'||!IS_DEMO&&!taughtRecordWords(o,RECORD_TALK_WORDS))return;
+    dispatch(slice.actions.townRecordEvent({type:event.type,id:event.id}));
+  }
+  if(event.type==='observe'){
+    const spec=TOWN_RECORDS.find((r) => r.id===event.id);
+    if(!spec||map!==spec.map||!IS_DEMO&&!taughtRecordWords(o,spec.words))return;
+    dispatch(slice.actions.townRecordEvent({type:'observe',id:event.id}));
+  }
+  if(event.type==='record-help'&&map==='writingroom')dispatch(slice.actions.townRecordEvent({type:'record-help',id:event.id}));
+  if(event.type==='report'&&map==='ibrahimlibrary')dispatch(slice.actions.townRecordEvent({type:'report'}));
+};
+export const answerTownRecords=(payload) => (dispatch,getState) => {
+  if(IS_DEMO)return;
+  const s=getState(),o=s.opening,spec=TOWN_RECORDS.find((r) => r.id===payload.id);
+  if(!o.facts.soukPassed||payload.kind==='talk'&&(o.map!=='kuttab'||!taughtRecordWords(o,RECORD_TALK_WORDS))||payload.kind==='record'&&(o.map!=='writingroom'||!spec||!taughtRecordWords(o,spec.words))||!['talk','record'].includes(payload.kind))return;
+  const selected=payload.mode==='written'?writtenRecordReply(payload.kind,payload.id,payload.text,NATIVE_WORDS):payload.selected;
+  if(selected)dispatch(slice.actions.townRecordEvent({type:'answer',kind:payload.kind,id:payload.id,selected,mode:payload.mode,token:payload.token,at:payload.at}));
 };

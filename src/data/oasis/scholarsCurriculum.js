@@ -1,3 +1,4 @@
+import { RECORD_LINES } from './townRecords.js';
 const review = 'pending-native-review';
 const path = (i) => `docs/learning-journey/letter-path.json:steps[${i}]`;
 const word = (ar,tr,en,icon,source) => ({ar,tr,en,icon,source,review});
@@ -7,6 +8,11 @@ export const SCHOLARS_WORDS = {
   zill:word('ظِلٌّ','ẓill','shade','scholars-shade',path(27)),
   ard:word('أَرْضٌ','arḍ','earth, land','scholars-globe',path(28)),
   qalam:word('قَلَمٌ','qalam','pen','scholars-pen','src/data/vocabulary.json#new_1.exampleSentence'),
+  masjid:word('مَسْجِدٌ','masjid','mosque','scholars-mosque','src/data/vocabulary.json#old_1.exampleSentence'),
+  madrasa:word('مَدْرَسَةٌ','madrasa','school','scholars-house-small','src/data/vocabulary.json#near_1.exampleSentence; authored nominative teaching form'),
+  maktaba:word('مَكْتَبَةٌ','maktaba','library','scholars-house-2story-a','src/data/vocabulary.json#work_1.exampleSentence; authored nominative teaching form'),
+  ism:word('اِسْمٌ','ism','name','scholars-name','src/data/vocabulary.json#what_is_your_name_1; authored nominative teaching form'),
+  waraqa:word('وَرَقَةٌ','waraqa','sheet of paper','scholars-paper','authored nominative noun; qualified review pending'),
 };
 // The approved ghayn/gazelle step remains unconnected until suitable Kenmi animal art exists.
 export const SCHOLARS_LETTERS = [
@@ -17,11 +23,12 @@ export const SCHOLARS_LETTERS = [
   ['ض','ḍād','l_dad','ard','ص','Find the dot above the broad bowl at the end of earth.'],
 ].map(([letter,name,sound,id,twin,tip],i) => ({letter,name,sound,word:id,twin,tip,source:path(24+i),review}));
 export const SCHOLARS_STUDY = {
-  scholarscourtyard:{title:'The courtyard words',words:['tariq','zill','maa']},
-  kuttab:{title:'Samira’s school words',words:['num_3','kitab','qalam']},
-  ibrahimlibrary:{title:'Ibrahim’s library words',words:['dhahab','ard']},
+  scholarscourtyard:{title:'The courtyard words',words:['tariq','zill','maa','masjid','suq']},
+  kuttab:{title:'Samira’s school words',words:['num_3','kitab','qalam','madrasa','ism']},
+  ibrahimlibrary:{title:'Ibrahim’s library words',words:['dhahab','ard','maktaba','bir','khubz']},
   schoolgarden:{title:'The school garden words',words:['nakhla','ard']},
   scholarhome:{title:'A familiar home word',words:['bayt']},
+  writingroom:{title:'Words at the record desks',words:['waraqa','taht','qalam','ism']},
 };
 export const SCHOLARS_DISTRICT = {words:[...new Set(Object.values(SCHOLARS_STUDY).flatMap((s) => s.words))],strong:0.97};
-export const SCHOLARS_AUDIO = {...SCHOLARS_WORDS,...Object.fromEntries([['l_tha','ثَاء'],['l_dhal','ذَال'],['l_ttaa','طَاء'],['l_zaa','ظَاء'],['l_dad','ضَاد']].map(([id,ar]) => [id,{ar,review,source:'authored letter name from the approved Scholars path'}]))};
+export const SCHOLARS_AUDIO = {...SCHOLARS_WORDS,...RECORD_LINES,...Object.fromEntries([['l_tha','ثَاء'],['l_dhal','ذَال'],['l_ttaa','طَاء'],['l_zaa','ظَاء'],['l_dad','ضَاد']].map(([id,ar]) => [id,{ar,review,source:'authored letter name from the approved Scholars path'}]))};

@@ -36,5 +36,15 @@ def generate(data):
                 if name=='label-book':d.rectangle((3,2,8,7),outline=p['clothBlue']);d.line((5,2,5,7),fill=p['clothBlue'])
                 if name=='label-pen':d.line((3,7,8,2),fill=p['clothBlue'])
                 if name=='label-gold':d.rectangle((3,3,8,6),fill=p['ringGold'],outline=p['woodSide'])
+            elif name in ['paper','name','record-well','record-market','record-school']:
+                d.rectangle((0,0,11,9),fill=p['woodInk']);d.rectangle((1,1,10,8),fill=p['ringLight'])
+                if name=='name':
+                    d.line((3,3,8,3),fill=p['clothBlue']);d.line((3,6,6,6),fill=p['clothBlue'])
+                elif name=='record-well':
+                    d.line((3,3,8,3),fill=p['woodSide']);d.rectangle((3,4,8,7),fill=p['water']);d.line((4,5,7,5),fill=p['waterLight'])
+                elif name=='record-market':
+                    d.ellipse((3,3,8,6),fill=p['woodSide']);d.line((4,4,7,4),fill=p['woodLight'])
+                elif name=='record-school':
+                    d.line((3,7,8,2),fill=p['clothBlue']);d.line((3,6,7,2),fill=p['woodInk'])
             else:raise ValueError(name)
         im.save(ART/f'{key}.png')

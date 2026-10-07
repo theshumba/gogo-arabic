@@ -1530,12 +1530,122 @@
         ],
         "supported": [],
         "attempts": [],
-        "quranPages": []
+        "quranPages": [],
+        "townRecords": {
+          "phase": "idle",
+          "turn": 0,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "observed": [],
+          "confirmed": [],
+          "helped": [],
+          "attempts": []
+        }
       }
     },
     "player": {
       "x": 9,
       "y": 10,
+      "dir": "up"
+    }
+  },
+  "town-record-well": {
+    "map": "village",
+    "facts": {
+      "soukPassed": true
+    },
+    "player": {
+      "x": 9,
+      "y": 14,
+      "dir": "up"
+    }
+  },
+  "town-record-market": {
+    "map": "souksquare",
+    "player": {
+      "x": 14,
+      "y": 20,
+      "dir": "up"
+    }
+  },
+  "town-record-school": {
+    "map": "kuttab",
+    "player": {
+      "x": 13,
+      "y": 9,
+      "dir": "up"
+    }
+  },
+  "town-records-searching": {
+    "map": "writingroom",
+    "journey": {
+      "scholars": {
+        "introduced": false,
+        "stage": "idle",
+        "labels": [],
+        "supported": [],
+        "attempts": [],
+        "quranPages": [],
+        "townRecords": {
+          "phase": "searching",
+          "turn": 4,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "observed": [],
+          "confirmed": [],
+          "helped": [],
+          "attempts": []
+        }
+      }
+    },
+    "player": {
+      "x": 9,
+      "y": 8,
+      "dir": "up"
+    }
+  },
+  "town-records-reported": {
+    "map": "writingroom",
+    "journey": {
+      "scholars": {
+        "introduced": false,
+        "stage": "idle",
+        "labels": [],
+        "supported": [],
+        "attempts": [],
+        "quranPages": [],
+        "townRecords": {
+          "phase": "reported",
+          "turn": 4,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "observed": [
+            "well",
+            "market",
+            "school"
+          ],
+          "confirmed": [
+            "well",
+            "market",
+            "school"
+          ],
+          "helped": [],
+          "attempts": []
+        }
+      }
+    },
+    "player": {
+      "x": 9,
+      "y": 8,
       "dir": "up"
     }
   }

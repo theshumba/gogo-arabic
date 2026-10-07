@@ -62,7 +62,7 @@ export class NativeGridWalker {
     return { x: this.motion.from.x + (this.motion.to.x - this.motion.from.x) * ratio, y: this.motion.from.y + (this.motion.to.y - this.motion.from.y) * ratio, lift: this.motion.kind === 'jump' ? Math.round(Math.sin(Math.PI * ratio) * 6) : 0, frame: Math.floor(ratio * 4) % 4 };
   }
   // A tap follows collision-valid orthogonal squares, never a straight line through furniture.
-  walkTo(target, width, height) {
+  walkTo(target, width, height, avoid = () => false) {
     const start = `${this.position.x},${this.position.y}`, key = `${target.x},${target.y}`;
     const pending = [{ x: this.position.x, y: this.position.y }], previous = new Map([[start, null]]);
     for (let index = 0; index < pending.length; index++) {
@@ -70,7 +70,7 @@ export class NativeGridWalker {
       if (`${current.x},${current.y}` === key) break;
       for (const direction of Object.keys(GRID_DIRECTIONS)) {
         const point = this.destination(current, direction), id = `${point.x},${point.y}`;
-        if (point.x < 0 || point.y < 0 || point.x >= width || point.y >= height || previous.has(id) || this.blocked(point.x, point.y)) continue;
+        if (point.x < 0 || point.y < 0 || point.x >= width || point.y >= height || previous.has(id) || this.blocked(point.x, point.y) || avoid(point.x, point.y)) continue;
         previous.set(id, `${current.x},${current.y}`); pending.push(point);
       }
     }

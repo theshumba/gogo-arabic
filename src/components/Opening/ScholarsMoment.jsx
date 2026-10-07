@@ -11,6 +11,8 @@ import NativeWord from './NativeWord.jsx';
 import OpeningSpeech from './OpeningSpeech.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 import styles from './OpeningWorld.module.css';
+import TownRecordsMoment from './TownRecordsMoment.jsx';
+import { townRecordsCommand } from '../../store/slices/oasisJourneySlice.js';
 
 export default function ScholarsMoment({moment,audio,onClose}) {
   const dispatch=useDispatch(),opening=useSelector((s) => s.opening),demo=useSelector((s) => s.demo),scholars=useSelector((s) => s.oasisJourney.scholars||freshScholars());
@@ -25,7 +27,8 @@ export default function ScholarsMoment({moment,audio,onClose}) {
   if(speech)return <><h2>Read the word aloud, if you like</h2><p className={styles.arabic} lang="ar" dir="rtl">{WORDS[speech].ar}</p><OpeningSpeech id={speech} audio={audio} onDone={() => setSpeech(null)} /></>;
   if(study){const group=SCHOLARS_STUDY[study];return <><h2>{group.title}</h2><p>Hear and learn the whole words. One unfamiliar letter is introduced at a time.</p><div className={styles.choices}>{group.words.map((id) => <button key={id} onClick={() => setWord(id)}>{WORDS[id].en}</button>)}</div>{study==='scholarhome'&&<p>{scholars.stage==='reported'?'Ibrahim’s home notebook remembers the three repaired library labels.':'Ibrahim’s home notebook lists the library’s missing book, pen and gold labels.'}</p>}{back}</>;}
   if(panel==='scholars-word')return <NativeWord id={moment.word} scope="scholars" map={moment.map} audio={audio} onClose={onClose} />;
-  if(panel==='scholars-writing')return <><h2>Your name on the writing desk</h2><p>Try writing your name in Arabic, or practise a familiar letter. This is your scratch paper. It is not marked or saved.</p><ScratchPaper /><button onClick={() => setWord('qalam')}>Learn pen</button>{back}</>;
+  if(['scholars-records','scholars-record-site','scholars-paper-talk'].includes(panel))return <TownRecordsMoment moment={{...moment,activity:panel}} audio={audio} onClose={onClose} onWord={setWord} />;
+  if(panel==='scholars-writing')return <><h2>Your name on the writing desk</h2><p>Try writing your name in Arabic, or practise a familiar letter. This is your scratch paper. It is not marked or saved.</p><ScratchPaper /><button onClick={() => setWord('qalam')}>Learn pen</button><button onClick={() => setWord('ism')}>Learn name</button>{back}</>;
   if(panel==='scholars-board') {
     const found=(letter) => IS_DEMO?['opening','road','groves','spring','souk','scholars'].some((prefix) => demo.completedChecks[`${prefix}:letter:${letter}`]):Boolean(opening.letters[letter]?.recognized);
     const recognized=ALPHABET.filter(found);
@@ -58,8 +61,9 @@ export default function ScholarsMoment({moment,audio,onClose}) {
       <p role="status">{note}</p>{back}</>;
   }
   if(panel==='scholars-librarian')return <><h2>Ibrahim’s library</h2><p>{scholars.stage==='reported'?'The catalogue is readable again. Ibrahim has kept the three labels beside their objects for returning readers.':'Three catalogue labels came loose while the books were moved. Read the objects at the southern desks, then restore their book, pen and gold words.'}</p>
-    <button onClick={() => {dispatch(beginScholarsCatalogue());setPanel('scholars-catalogue');}}>Work on the catalogue labels</button><button onClick={() => setStudy('ibrahimlibrary')}>Study the library words</button><button onClick={() => setPanel('scholars-quran')}>Read the familiar Quran word pages</button>{back}</>;
-  return <><h2>{panel==='scholars-teacher'?'Samira in the letter school':'Sami in the courtyard'}</h2><p>{panel==='scholars-teacher'?'The desks hold books and pens. Three familiar things can teach the next letter. The board keeps track of the letters you have actually practised.':'Hassan sent you from the Souk. The school is west of the white dome, Ibrahim’s library is east, and his home is through the school garden.'}</p><button onClick={() => setStudy(panel==='scholars-teacher'?'kuttab':'scholarscourtyard')}>Study these words</button>{panel==='scholars-teacher'&&<><button onClick={() => setPanel('scholars-board')}>Look at the letter board</button><button onClick={() => setPanel('scholars-writing')}>Use the writing desk</button></>}{back}</>;
+    <button onClick={() => {dispatch(beginScholarsCatalogue());setPanel('scholars-catalogue');}}>Work on the catalogue labels</button><button onClick={() => setStudy('ibrahimlibrary')}>Study the library words</button><button onClick={() => setPanel('scholars-quran')}>Read the familiar Quran word pages</button>
+    <p>{scholars.townRecords?.phase==='reported'?'Ibrahim remembers the three town records: water at the well, bread at the market and pens at the school.':'Samira has paper for the town records. The stairs in the southeast corner lead to the writing room.'}</p>{scholars.townRecords?.phase==='ready'&&<button onClick={() => dispatch(townRecordsCommand({type:'report'}))}>Tell Ibrahim the town records are written</button>}{back}</>;
+  return <><h2>{panel==='scholars-teacher'?'Samira in the letter school':'Sami in the courtyard'}</h2><p>{panel==='scholars-teacher'?'The desks hold books and pens. Familiar things can teach the next letter. The board keeps track of the letters you have actually practised.':'Hassan sent you from the Souk. The school is west of the white dome, Ibrahim’s library is east, and his home is through the school garden.'}</p><button onClick={() => setStudy(panel==='scholars-teacher'?'kuttab':'scholarscourtyard')}>Study these words</button>{panel==='scholars-teacher'&&<><button onClick={() => setPanel('scholars-board')}>Look at the letter board</button><button onClick={() => setPanel('scholars-writing')}>Use the writing desk</button><button onClick={() => setPanel('scholars-paper-talk')}>Prepare paper for the town records</button></>}{back}</>;
 }
 
 function ScratchPaper() {
