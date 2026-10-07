@@ -75,8 +75,8 @@ export default function OpeningNormalMoment({ moment, audio, onClose }) {
         : facts.delivered ? <><p>Every loaf starts as flour from the sacks behind me.</p><button onClick={() => setStage('flour')}>Learn the word for flour</button><button onClick={onClose}>Continue</button></>
           : <><p>Take the bread home while it is warm.</p><button onClick={onClose}>Continue</button></>}{error && <p role="status">{error}</p>}</>;
   if (moment.id === 'tariq' || moment.exit) {
-    const progress = openingProgress(opening), trial = opening.trial;
-    if (trial?.status === 'active') {
+    const progress = openingProgress(opening), trial = opening.trial?.district === 'groves' ? null : opening.trial;
+    if (trial?.status === 'active' && trial.district !== 'groves') {
       const id = trial.words[trial.index];
       return <><p>Village trial: word {trial.index + 1} of {trial.words.length}. {trial.deadline ? 'Timed trial.' : 'Calm mode, no timer.'}</p>
         <OpeningQuestion key={`${trial.id}:${trial.index}`} id={id} audio={audio} modality={wordModality(opening, id)} context="village-trial"

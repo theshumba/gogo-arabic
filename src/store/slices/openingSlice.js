@@ -1,6 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit';
 import { freshOpeningLearning, WORDS, LETTERS, DISTRICT, openingProgress, applyOpeningAnswer, nextOpeningLetter } from '../../data/opening/learning.js';
 import { importOpeningExperiment } from '../../data/opening/import.js';
+import { GROVE_DISTRICT } from '../../data/oasis/groveCurriculum.js';
 import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
 
 const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(), reducers: {
@@ -39,7 +40,8 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   answerOpeningWord(state, { payload }) { applyOpeningAnswer(state, payload || {}); },
   recognizeOpeningLetter(state, { payload }) {
     const { letter, correct } = payload || {};
-    if (letter === 'ن' && (!state.words.tibn?.taughtAt || nextOpeningLetter(state, 'tibn')?.letter !== 'ن')) return;
+    const step = LETTERS.find((item) => item.letter === letter);
+    if (LETTERS.indexOf(step) >= 6 && (!state.words[step.word]?.taughtAt || nextOpeningLetter(state, step.word)?.letter !== letter)) return;
     if (correct && LETTERS.some((step) => step.letter === letter)) state.letters[letter] = { recognized: true };
   },
   recordOpeningExchange(state, { payload }) {
@@ -60,10 +62,12 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     // A complete request with visible world cues is separate evidence. It never strengthens an isolated word or scores speech.
   },
   startOpeningTrial(state, { payload }) {
-    if (state.trial?.status === 'active' || !state.facts.delivered || !openingProgress(state, payload.at).ready) return;
+    if (!Number.isFinite(payload?.at) || typeof payload.token !== 'string' || typeof payload.calm !== 'boolean' || ![undefined, 'village', 'groves'].includes(payload.district)) return;
+    const district = payload.district === 'groves' ? GROVE_DISTRICT : DISTRICT;
+    if (state.trial?.status === 'active' || !state.facts.delivered || district === GROVE_DISTRICT && !state.facts.roadOpen || !openingProgress(state, payload.at, district).ready) return;
     const ids = payload.words;
-    if (!Array.isArray(ids) || ids.length !== DISTRICT.words.length || new Set(ids).size !== ids.length || ids.some((id) => !DISTRICT.words.includes(id))) return;
-    state.trial = { id: payload.token, status: 'active', words: ids, index: 0, missed: [], startedAt: payload.at, deadline: payload.calm ? null : payload.at + ids.length * 20000 };
+    if (!Array.isArray(ids) || ids.length !== district.words.length || new Set(ids).size !== ids.length || ids.some((id) => !district.words.includes(id))) return;
+    state.trial = { district: district === GROVE_DISTRICT ? 'groves' : 'village', id: payload.token, status: 'active', words: ids, index: 0, missed: [], startedAt: payload.at, deadline: payload.calm ? null : payload.at + ids.length * 20000 };
   },
   answerOpeningTrial(state, { payload }) {
     const trial = state.trial;
@@ -83,8 +87,8 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     }
     if (trial.index === trial.words.length) {
       trial.status = trial.missed.length ? 'not-yet' : 'passed';
-      if (trial.status === 'passed') state.facts.roadOpen = true;
-      state.trialHistory = [...state.trialHistory, { id: trial.id, status: trial.status, missed: trial.missed, completedAt: payload.at }].slice(-8);
+      if (trial.status === 'passed') state.facts[trial.district === 'groves' ? 'grovesPassed' : 'roadOpen'] = true;
+      state.trialHistory = [...state.trialHistory, { id: trial.id, district: trial.district || 'village', status: trial.status, missed: trial.missed, completedAt: payload.at }].slice(-8);
     }
   },
   leaveOpeningTrial(state) { if (state.trial?.status !== 'active') state.trial = null; },

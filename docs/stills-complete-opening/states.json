@@ -713,5 +713,251 @@
       "y": 6,
       "dir": "up"
     }
+  },
+  "farm-watered": {
+    "map": "datefarm",
+    "journey": {
+      "groves": {
+        "request": false,
+        "ring": "missing",
+        "seedlingSeen": false,
+        "watered": true,
+        "harvest": {
+          "order": [],
+          "index": 0,
+          "heard": false,
+          "supported": false,
+          "filled": 0,
+          "carried": false,
+          "delivered": false
+        },
+        "attempts": []
+      }
+    },
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 28,
+      "y": 18,
+      "dir": "right"
+    }
+  },
+  "farm-carry-down": {
+    "map": "datefarm",
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 24,
+      "y": 16,
+      "dir": "down"
+    },
+    "carryingHarvest": true
+  },
+  "farm-carry-left": {
+    "map": "datefarm",
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 24,
+      "y": 16,
+      "dir": "left"
+    },
+    "carryingHarvest": true
+  },
+  "farm-carry-right": {
+    "map": "datefarm",
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 24,
+      "y": 16,
+      "dir": "right"
+    },
+    "carryingHarvest": true
+  },
+  "farm-carry-up": {
+    "map": "datefarm",
+    "life": {
+      "town": {
+        "version": 1,
+        "minute": 372,
+        "stock": {
+          "flour": 2,
+          "water": 1,
+          "bread": 0
+        },
+        "bag": {
+          "water": 0,
+          "bread": 0
+        },
+        "phase": "waiting",
+        "remaining": 0,
+        "batches": 1,
+        "helpedYasmin": true,
+        "channelRepaired": true,
+        "lastDeliveryDay": 0,
+        "deliveries": 1,
+        "heard": [
+          "water_1",
+          "bread_1"
+        ],
+        "player": [
+          3,
+          15
+        ]
+      }
+    },
+    "player": {
+      "x": 24,
+      "y": 16,
+      "dir": "up"
+    },
+    "carryingHarvest": true
+  },
+  "shelter-ring": {
+    "map": "groveshelter",
+    "player": {
+      "x": 13,
+      "y": 11,
+      "dir": "up"
+    }
+  },
+  "store-delivered": {
+    "map": "datestore",
+    "journey": {
+      "groves": {
+        "request": false,
+        "ring": "missing",
+        "seedlingSeen": false,
+        "watered": false,
+        "harvest": {
+          "order": [],
+          "index": 0,
+          "heard": false,
+          "supported": false,
+          "filled": 0,
+          "carried": false,
+          "delivered": true
+        },
+        "attempts": []
+      }
+    },
+    "player": {
+      "x": 8,
+      "y": 5,
+      "dir": "up"
+    }
   }
 }

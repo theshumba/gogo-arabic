@@ -557,7 +557,9 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Support coordinate a harvest and redirect water before sharing the dates at date farm",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:irrigation-channel",
@@ -573,21 +575,27 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Support coordinate a harvest and redirect water before sharing the dates at grove shelter",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:farmer-hut",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Support coordinate a harvest and redirect water before sharing the dates at farmer hut",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:date-storehouse",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Support coordinate a harvest and redirect water before sharing the dates at date storehouse",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:spring:spring-pool",
@@ -5577,135 +5585,472 @@
     {
       "from": "oasis_village:palm_village:home-bedroom",
       "to": "oasis_village:palm_village:home-downstairs",
-      "return": true,
-      "kind": "door",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
+      "kind": "native-door-or-path",
+      "portal": "stairs",
+      "arrival": {
+        "x": 2,
+        "y": 2,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:home-downstairs",
+      "to": "oasis_village:palm_village:home-bedroom",
+      "kind": "native-door-or-path",
+      "portal": "stairs",
+      "arrival": {
+        "x": 7,
+        "y": 7,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
     },
     {
       "from": "oasis_village:palm_village:home-downstairs",
       "to": "oasis_village:palm_village:village-square",
-      "return": true,
-      "kind": "door",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
+      "kind": "native-door-or-path",
+      "portal": "mat",
+      "arrival": {
+        "x": 3,
+        "y": 8,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "gotErrand"
     },
     {
       "from": "oasis_village:palm_village:village-square",
-      "to": "oasis_village:palm_village:pond-edge",
-      "return": true,
-      "kind": "path",
-      "safeEntry": "shared-native-placement-validated",
-      "normalRequires": "opening:bread-delivered",
-      "source": "src/data/opening/placements.js"
-    },
-    {
-      "from": "oasis_village:palm_village:village-square",
-      "to": "oasis_village:palm_village:back-lanes",
-      "return": true,
-      "kind": "path",
-      "safeEntry": "shared-native-placement-validated",
-      "normalRequires": "opening:bread-delivered",
-      "source": "src/data/opening/placements.js"
-    },
-    {
-      "from": "oasis_village:palm_village:back-lanes",
-      "to": "oasis_village:palm_village:noor-home",
-      "return": true,
-      "kind": "door",
-      "safeEntry": "shared-native-placement-validated",
-      "normalRequires": "opening:bread-delivered",
-      "source": "src/data/opening/placements.js"
-    },
-    {
-      "from": "oasis_village:palm_village:back-lanes",
-      "to": "oasis_village:palm_village:salma-home",
-      "return": true,
-      "kind": "door",
-      "safeEntry": "shared-native-placement-validated",
-      "normalRequires": "opening:bread-delivered",
-      "source": "src/data/opening/placements.js"
-    },
-    {
-      "from": "oasis_village:palm_village:village-square",
-      "to": "oasis_village:palm_village:hassan-home",
-      "return": true,
-      "kind": "door",
-      "safeEntry": "shared-native-placement-validated",
-      "normalRequires": "opening:bread-delivered",
-      "source": "src/data/opening/placements.js"
+      "to": "oasis_village:palm_village:home-downstairs",
+      "kind": "native-door-or-path",
+      "portal": "home:door:3",
+      "arrival": {
+        "x": 6,
+        "y": 6,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
     },
     {
       "from": "oasis_village:palm_village:village-square",
       "to": "oasis_village:palm_village:fatima-bakery",
-      "return": true,
-      "kind": "door",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
+      "kind": "native-door-or-path",
+      "portal": "bakery:door:19",
+      "arrival": {
+        "x": 6,
+        "y": 6,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
     },
     {
-      "from": "oasis_village:palm_groves:grove-path",
-      "to": "oasis_village:palm_groves:grove-entry",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:date-farm",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:irrigation-channel",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
-    },
-    {
-      "from": "oasis_village:palm_groves:irrigation-channel",
-      "to": "oasis_village:palm_groves:grove-shelter",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:date-farm",
-      "to": "oasis_village:palm_groves:farmer-hut",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:date-farm",
-      "to": "oasis_village:palm_groves:date-storehouse",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:hassan-home",
+      "kind": "native-door-or-path",
+      "portal": "neighbour:door:3",
+      "arrival": {
+        "x": 6,
+        "y": 8,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "delivered"
     },
     {
       "from": "oasis_village:palm_village:village-square",
       "to": "oasis_village:palm_groves:grove-path",
-      "normalRequires": "oasis_village:palm_village:trial",
+      "kind": "native-door-or-path",
+      "portal": "exit",
+      "arrival": {
+        "x": 12,
+        "y": 26,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe",
-      "return": true,
-      "kind": "path",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
+      "nativeFactRequired": "roadOpen"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:back-lanes",
+      "kind": "native-door-or-path",
+      "portal": "workyard-path",
+      "arrival": {
+        "x": 3,
+        "y": 15,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "delivered"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:pond-edge",
+      "kind": "native-door-or-path",
+      "portal": "pond-path",
+      "arrival": {
+        "x": 11,
+        "y": 10,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "delivered"
+    },
+    {
+      "from": "oasis_village:palm_village:fatima-bakery",
+      "to": "oasis_village:palm_village:village-square",
+      "kind": "native-door-or-path",
+      "portal": "mat",
+      "arrival": {
+        "x": 19,
+        "y": 9,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:back-lanes",
+      "to": "oasis_village:palm_village:village-square",
+      "kind": "native-door-or-path",
+      "portal": "village-path",
+      "arrival": {
+        "x": 20,
+        "y": 10,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
     },
     {
       "from": "oasis_village:palm_village:back-lanes",
       "to": "oasis_village:palm_groves:grove-path",
-      "normalRequires": "oasis_village:palm_village:trial",
+      "kind": "native-door-or-path",
+      "portal": "groves-path",
+      "arrival": {
+        "x": 12,
+        "y": 26,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe",
-      "return": true,
-      "kind": "path",
-      "safeEntry": "shared-native-placement-validated",
-      "source": "src/data/opening/placements.js"
+      "nativeFactRequired": "roadOpen"
+    },
+    {
+      "from": "oasis_village:palm_village:back-lanes",
+      "to": "oasis_village:palm_village:noor-home",
+      "kind": "native-door-or-path",
+      "portal": "noor-house:door:5",
+      "arrival": {
+        "x": 5,
+        "y": 8,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "delivered"
+    },
+    {
+      "from": "oasis_village:palm_village:back-lanes",
+      "to": "oasis_village:palm_village:salma-home",
+      "kind": "native-door-or-path",
+      "portal": "salma-house:door:23",
+      "arrival": {
+        "x": 6,
+        "y": 8,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "delivered"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:farmer-hut",
+      "kind": "native-door-or-path",
+      "portal": "farm-hut:door:23",
+      "arrival": {
+        "x": 6,
+        "y": 7,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:date-storehouse",
+      "kind": "native-door-or-path",
+      "portal": "farm-store:door:37",
+      "arrival": {
+        "x": 8,
+        "y": 8,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:grove-path",
+      "kind": "native-door-or-path",
+      "portal": "village-road",
+      "arrival": {
+        "x": 12,
+        "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_village:back-lanes",
+      "kind": "native-door-or-path",
+      "portal": "workyard-road",
+      "arrival": {
+        "x": 31,
+        "y": 5,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:irrigation-channel",
+      "kind": "native-door-or-path",
+      "portal": "channel-path",
+      "arrival": {
+        "x": 3,
+        "y": 17,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:date-farm",
+      "kind": "native-door-or-path",
+      "portal": "farm-path",
+      "arrival": {
+        "x": 19,
+        "y": 22,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:irrigation-channel",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "kind": "native-door-or-path",
+      "portal": "grove-path",
+      "arrival": {
+        "x": 60,
+        "y": 18,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:pond-edge",
+      "to": "oasis_village:palm_village:village-square",
+      "kind": "native-door-or-path",
+      "portal": "village-path",
+      "arrival": {
+        "x": 11,
+        "y": 15,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:salma-home",
+      "to": "oasis_village:palm_village:back-lanes",
+      "kind": "native-door-or-path",
+      "portal": "mat",
+      "arrival": {
+        "x": 23,
+        "y": 6,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:noor-home",
+      "to": "oasis_village:palm_village:back-lanes",
+      "kind": "native-door-or-path",
+      "portal": "mat",
+      "arrival": {
+        "x": 5,
+        "y": 8,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:hassan-home",
+      "to": "oasis_village:palm_village:village-square",
+      "kind": "native-door-or-path",
+      "portal": "mat",
+      "arrival": {
+        "x": 2,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-path",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "kind": "native-door-or-path",
+      "portal": "grove-gate",
+      "arrival": {
+        "x": 31,
+        "y": 32,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-path",
+      "to": "oasis_village:palm_village:village-square",
+      "kind": "native-door-or-path",
+      "portal": "village-return",
+      "arrival": {
+        "x": 11,
+        "y": 2,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-path",
+      "to": "oasis_village:palm_village:back-lanes",
+      "kind": "native-door-or-path",
+      "portal": "workyard-return",
+      "arrival": {
+        "x": 31,
+        "y": 5,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:date-farm",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "kind": "native-door-or-path",
+      "portal": "grove-return",
+      "arrival": {
+        "x": 31,
+        "y": 8,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:date-farm",
+      "to": "oasis_village:palm_groves:grove-shelter",
+      "kind": "native-door-or-path",
+      "portal": "shelter-path",
+      "arrival": {
+        "x": 32,
+        "y": 14,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-shelter",
+      "to": "oasis_village:palm_groves:date-farm",
+      "kind": "native-door-or-path",
+      "portal": "farm-return",
+      "arrival": {
+        "x": 4,
+        "y": 15,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:farmer-hut",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "kind": "native-door-or-path",
+      "portal": "farmer-exit",
+      "arrival": {
+        "x": 23,
+        "y": 17,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_groves:date-storehouse",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "kind": "native-door-or-path",
+      "portal": "store-exit",
+      "arrival": {
+        "x": 37,
+        "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
     }
   ],
   "storyDependencies": [

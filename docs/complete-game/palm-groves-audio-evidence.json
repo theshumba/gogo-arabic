@@ -1,0 +1,108 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 16,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "khatam",
+      "duration": 0.904943,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/khatam.wav"
+    },
+    {
+      "id": "raml",
+      "duration": 0.546485,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/raml.wav"
+    },
+    {
+      "id": "num_1",
+      "duration": 0.750159,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_1.wav"
+    },
+    {
+      "id": "num_2",
+      "duration": 0.7678,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_2.wav"
+    },
+    {
+      "id": "num_3",
+      "duration": 0.756825,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_3.wav"
+    },
+    {
+      "id": "num_4",
+      "duration": 0.685533,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_4.wav"
+    },
+    {
+      "id": "num_5",
+      "duration": 0.649524,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_5.wav"
+    },
+    {
+      "id": "num_6",
+      "duration": 0.654785,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_6.wav"
+    },
+    {
+      "id": "num_7",
+      "duration": 0.701224,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_7.wav"
+    },
+    {
+      "id": "num_8",
+      "duration": 0.927755,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_8.wav"
+    },
+    {
+      "id": "num_9",
+      "duration": 0.552517,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_9.wav"
+    },
+    {
+      "id": "num_10",
+      "duration": 0.790748,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/num_10.wav"
+    },
+    {
+      "id": "l_ta_marbuta",
+      "duration": 1.235329,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_ta_marbuta.wav"
+    },
+    {
+      "id": "l_lam",
+      "duration": 0.6922,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_lam.wav"
+    },
+    {
+      "id": "l_mim",
+      "duration": 0.552154,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_mim.wav"
+    },
+    {
+      "id": "l_ra",
+      "duration": 0.523265,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_ra.wav"
+    }
+  ]
+}

@@ -2,6 +2,7 @@ import { createEmptyCard, fsrs, generatorParameters, Rating } from 'ts-fsrs';
 import { ALPHABET, DISTRICT } from '../../../experiments/five/shared/data.js';
 import { NATIVE_WORDS as WORDS, NATIVE_LETTERS as LETTERS, nativeLetterFor } from '../oasis/roadCurriculum.js';
 
+import { GROVE_DISTRICT } from '../oasis/groveCurriculum.js';
 export { WORDS, LETTERS, DISTRICT };
 export const OPENING_REVIEW_DELAY = 45000;
 export const OPENING_RETRY_DELAY = 30000;
@@ -24,11 +25,11 @@ export function modalityStrength(record, at = Date.now()) {
   if (!Number.isFinite(last.getTime()) || last.getTime() > at) return 0;
   try { return Number(scheduler.get_retrievability(record.card, new Date(at), false)) || 0; } catch { return 0; }
 }
-export function openingProgress(opening, at = Date.now()) {
-  const taught = DISTRICT.words.filter((id) => opening.words[id]?.taughtAt);
-  const strong = taught.filter((id) => modalityStrength(opening.words[id].modalities?.[wordModality(opening, id)], at) >= DISTRICT.strong);
-  return { total: DISTRICT.words.length, taught: taught.length, strong: strong.length, ratio: strong.length / DISTRICT.words.length,
-    ready: taught.length === DISTRICT.words.length && strong.length / DISTRICT.words.length >= DISTRICT.strong };
+export function openingProgress(opening, at = Date.now(), district = DISTRICT) {
+  const taught = district.words.filter((id) => opening.words[id]?.taughtAt);
+  const strong = taught.filter((id) => modalityStrength(opening.words[id].modalities?.[wordModality(opening, id)], at) >= district.strong);
+  return { total: district.words.length, taught: taught.length, strong: strong.length, ratio: strong.length / district.words.length,
+    ready: taught.length === district.words.length && strong.length / district.words.length >= district.strong };
 }
 export function openingDueWords(opening, at = Date.now()) {
   return Object.keys(WORDS).filter((id) => {
@@ -56,3 +57,5 @@ export function applyOpeningAnswer(opening, { id, modality, correct, assisted = 
   record.lastKind = kind;
   return true;
 }
+
+export const groveProgress = (opening, at = Date.now()) => openingProgress(opening, at, GROVE_DISTRICT);

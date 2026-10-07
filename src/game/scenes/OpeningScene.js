@@ -33,7 +33,7 @@ export class OpeningScene extends Phaser.Scene {
       else this.load.image(`opening:${id}`, path);
     }
     for (const id of Object.keys(OPENING_PLACEMENTS.maps)) this.load.image(`opening:ground:${id}`, `${assetRoot}ground-${id}.png`);
-    for (const id of ['backlanes', 'grovechannel']) this.load.image(`opening:ground:${id}:wet`, `${assetRoot}ground-${id}-wet.png`);
+    for (const id of ['backlanes', 'grovechannel', 'datefarm']) this.load.image(`opening:ground:${id}:wet`, `${assetRoot}ground-${id}-wet.png`);
   }
   create() {
     if (this.loadFailed) return;
@@ -62,9 +62,9 @@ export class OpeningScene extends Phaser.Scene {
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
+    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
-    const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife);
+    const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife, store.getState().oasisJourney);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
     if (openingBlocked(map, point.x, point.y)) {
       const queue = [map.start], seen = new Set();
@@ -88,8 +88,9 @@ export class OpeningScene extends Phaser.Scene {
     this.drawMapObjects(map);
     this.playerArt = this.add.image(point.x * 16, point.y * 16 - 8, 'opening:people', directionRows[point.dir] * 4).setOrigin(0);
     this.breadArt = this.add.image(0, 0, 'opening:bread').setOrigin(0).setVisible(Boolean(facts.bread && !facts.delivered));
+    this.harvestArt = this.add.image(0, 0, 'opening:date-basket').setOrigin(0).setVisible(false);
     this.waterArt = this.add.image(0, 0, 'opening:carried-water').setOrigin(0).setVisible(false);
-    this.displays.push(this.playerArt, this.breadArt, this.waterArt);
+    this.displays.push(this.playerArt, this.breadArt, this.waterArt, this.harvestArt);
     this.fitCamera(); this.drawPlayer();
     this.savePosition(id, point);
     EventBus.emit(EVENTS.OPENING_READY, { map: id, name: map.name });
@@ -122,12 +123,13 @@ export class OpeningScene extends Phaser.Scene {
   refreshLife() {
     if (!this.map) return;
     const life = store.getState().oasisLife, town = life.town;
-    const stamp = JSON.stringify([town && [town.phase, town.stock, town.channelRepaired, town.deliveries, town.lastDeliveryDay, Math.floor(town.minute / 60), householdBreadServed(town, life.deliveryMinute)], store.getState().villageLife]);
+    const stamp = JSON.stringify([town && [town.phase, town.stock, town.channelRepaired, town.deliveries, town.lastDeliveryDay, Math.floor(town.minute / 60), householdBreadServed(town, life.deliveryMinute)], store.getState().villageLife, store.getState().oasisJourney]);
     if (stamp === this.lifeStamp) return;
     this.lifeStamp = stamp;
-    const updated = getOpeningMap(this.map.id, this.openingSave.facts, life, store.getState().villageLife);
+    const updated = getOpeningMap(this.map.id, this.openingSave.facts, life, store.getState().villageLife, store.getState().oasisJourney);
     this.drawMapObjects(updated); this.groundArt.setTexture(`opening:ground:${this.map.id}${updated.groundState === 'wet' ? ':wet' : ''}`);
     if (updated.people.map((person) => person.id).join() !== this.map.people.map((person) => person.id).join()) { this.map.people = updated.people; this.createPeople(this.map); }
+    else this.map.people = updated.people;
     this.map.sprites = updated.sprites;
     this.map.interactions = updated.interactions;
     this.map.groundState = updated.groundState;
@@ -152,6 +154,8 @@ export class OpeningScene extends Phaser.Scene {
     this.breadArt.setVisible(hasBread);
     const waterGrip = OPENING_PLACEMENTS.waterGrips[direction][display.frame];
     this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && town?.bag.water));
+    const harvestGrip = OPENING_PLACEMENTS.harvestGrips[direction][display.frame];
+    this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && !town?.bag.water && store.getState().oasisJourney.groves?.harvest.carried));
     const camera = this.cameras.main, visibleWidth = this.scale.width / camera.zoom, visibleHeight = this.scale.height / camera.zoom;
     const focusX = this.map.width * 16 < visibleWidth ? this.map.width * 8 : Phaser.Math.Clamp(x + 8, visibleWidth / 2, this.map.width * 16 - visibleWidth / 2);
     const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(groundY + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);
@@ -170,7 +174,7 @@ export class OpeningScene extends Phaser.Scene {
     const person = this.map.people.find((item) => item.x === x && item.y === y);
     if (person) return { ...person, kind: 'person', bounds: { x, y, width: 1, height: 1 } };
     const items = this.map.interactions.filter((item) => x >= item.bounds.x && y >= item.bounds.y && x < item.bounds.x + item.bounds.width && y < item.bounds.y + item.bounds.height);
-    return items.find((item) => item.warp) || items.find((item) => item.kind === 'door') || items.find((item) => item.activity) || items.find((item) => item.on) || items.find((item) => item.work) || items.find((item) => item.word || item.sign || item.teach) || items[0];
+    return items.find((item) => item.warp) || items.find((item) => item.kind === 'door') || items.find((item) => item.activity && item.on) || items.find((item) => item.activity) || items.find((item) => item.on) || items.find((item) => item.work) || items.find((item) => item.word || item.sign || item.teach) || items[0];
   }
   interact(target) {
     if (this.frozen || this.walker.motion || !target) return;
@@ -199,7 +203,7 @@ export class OpeningScene extends Phaser.Scene {
       this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir }); return;
     }
     const demo = store.getState().demo;
-    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`]).map((step) => [step.letter, true]));
+    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`] || demo.completedChecks[`groves:letter:${step.letter}`]).map((step) => [step.letter, true]));
     const word = letterFor('bab', introduced) ? 'bab' : target.warp.to === 'downstairs' && letterFor('bayt', introduced) ? 'bayt' : null;
     const step = demo.profile === 'beginner' && word ? letterFor(word, introduced) : null;
     if (step && !target.kind.startsWith('stairs')) {

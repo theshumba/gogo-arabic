@@ -2,7 +2,7 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 248,
+  "openingArtAndVoiceRequests": 284,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
   "cachedRevalidations": 1,
@@ -18,7 +18,11 @@
     "salmahome",
     "noorhome",
     "hassanhome",
-    "northroad"
+    "northroad",
+    "datefarm",
+    "groveshelter",
+    "farmerhut",
+    "datestore"
   ],
   "normalFreshEntryProfiles": [
     "beginner",
@@ -27,7 +31,5 @@
   ],
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
-  "errors": [],
-  "build": "a0f2cbcbd44f",
-  "precacheFiles": 2041
+  "errors": []
 }

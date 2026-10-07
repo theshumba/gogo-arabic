@@ -4,3 +4,4 @@ Not for redistribution outside the project.
 
 Connected workyard: existing Maryam and Yusuf cast from docs/stills/sprites.py; native Kenmi carried jug; original Go-Go channel, sluice and dough builders.
 Northern road: existing Kenmi hay-bales.png and fences.png at native size; original Go-Go low ledge derived from the approved first-road still. New straw/nun clips generated locally with macOS Majed, scripts/build-road-audio.mjs; native review and recordings pending.
+Palm Groves: native first cell of the existing Kenmi picnic-basket.png; small original Go-Go ring, seedling, journal, quantity art and carried-basket grips from scripts/build-opening-assets.py and shared placements. Sixteen new local Majed WAV development clips preserve original plant audio; native review and recordings pending.

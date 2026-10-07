@@ -1,0 +1,101 @@
+{
+  "source": "local WAV RIFF data inspection, not native audio or pronunciation review",
+  "clips": [
+    {
+      "id": "khatam",
+      "pcmDataBytes": 39908,
+      "source": "docs/learning-journey/letter-path.json:steps[9]",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "raml",
+      "pcmDataBytes": 24100,
+      "source": "src/data/vocabulary.json#sand_w17",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_1",
+      "pcmDataBytes": 33082,
+      "source": "src/data/vocabulary.json#num_1",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_2",
+      "pcmDataBytes": 33860,
+      "source": "src/data/vocabulary.json#num_2",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_3",
+      "pcmDataBytes": 33376,
+      "source": "src/data/vocabulary.json#num_3",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_4",
+      "pcmDataBytes": 30232,
+      "source": "src/data/vocabulary.json#num_4",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_5",
+      "pcmDataBytes": 28644,
+      "source": "src/data/vocabulary.json#num_5",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_6",
+      "pcmDataBytes": 28876,
+      "source": "src/data/vocabulary.json#num_6",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_7",
+      "pcmDataBytes": 30924,
+      "source": "src/data/vocabulary.json#num_7",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_8",
+      "pcmDataBytes": 40914,
+      "source": "src/data/vocabulary.json#num_8",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_9",
+      "pcmDataBytes": 24366,
+      "source": "src/data/vocabulary.json#num_9",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "num_10",
+      "pcmDataBytes": 34872,
+      "source": "src/data/vocabulary.json#num_10",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "l_ta_marbuta",
+      "pcmDataBytes": 54478,
+      "source": "authored Arabic letter name from the approved letter path; native review pending",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "l_lam",
+      "pcmDataBytes": 30526,
+      "source": "authored Arabic letter name from the approved letter path; native review pending",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "l_mim",
+      "pcmDataBytes": 24350,
+      "source": "authored Arabic letter name from the approved letter path; native review pending",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "l_ra",
+      "pcmDataBytes": 23076,
+      "source": "authored Arabic letter name from the approved letter path; native review pending",
+      "review": "pending-native-review"
+    }
+  ]
+}

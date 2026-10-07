@@ -3,6 +3,8 @@ import { useDispatch, useSelector } from 'react-redux';
 import { WORDS, LETTERS, wordModality } from '../../data/opening/learning.js';
 import { litWord } from '../../../experiments/five/shared/learning.js';
 import { hearOpeningWord, teachOpeningWord, answerOpeningWord, recognizeOpeningLetter, recordOpeningVoice } from '../../store/slices/openingSlice.js';
+import { WORDS as FIRST_WORDS } from '../../../experiments/five/shared/data.js';
+import { GROVE_NUMBERS } from '../../data/oasis/groveCurriculum.js';
 import OpeningSpeech from './OpeningSpeech.jsx';
 import styles from './OpeningWorld.module.css';
 
@@ -15,7 +17,7 @@ export function OpeningWordImage({ id }) { return <img className={styles.wordIma
 
 export function OpeningQuestion({ id, audio, modality, context, forceAssisted = false, onDone, onAnswer }) {
   const dispatch = useDispatch(), token = useRef(crypto.randomUUID());
-  const [choices] = useState(() => shuffled([id, ...shuffled(Object.keys(WORDS).filter((other) => other !== id && (id !== 'tibn' ? other !== 'tibn' : true) && WORDS[other].icon !== WORDS[id].icon)).slice(0, 2)]));
+  const [choices] = useState(() => shuffled([id, ...shuffled((WORDS[id].quantity ? GROVE_NUMBERS : FIRST_WORDS[id] ? Object.keys(FIRST_WORDS) : Object.keys(WORDS).filter((other) => !WORDS[other].quantity)).filter((other) => other !== id && WORDS[other].icon !== WORDS[id].icon)).slice(0, 2)]));
   const [assisted, setAssisted] = useState(forceAssisted), [played, setPlayed] = useState(modality === 'read'), [feedback, setFeedback] = useState(null), [error, setError] = useState('');
   const answer = (chosen) => {
     if (feedback || !played) return;

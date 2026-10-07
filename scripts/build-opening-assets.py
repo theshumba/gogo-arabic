@@ -49,6 +49,26 @@ def generate():
     cold = image('oven').crop((0, 0, 32, 48)); draw = ImageDraw.Draw(cold)
     draw.rectangle((0, 0, 31, 11), fill=(0, 0, 0, 0)); draw.rectangle((11, 34, 22, 39), fill=P['channelInk']); cold.save(ART / 'oven-cold.png')
     Image.open(ROOT / 'public/assets/kenmi/base/outdoor-decoration/hay-bales.png').convert('RGBA').crop((0, 0, 16, 16)).save(ART / 'straw.png')
+    # Small original props and native Kenmi basket, never enlarged inventory art.
+    ring = Image.new('RGBA', (9, 7)); d = ImageDraw.Draw(ring)
+    d.ellipse((1, 1, 7, 6), outline=P['woodInk']); d.ellipse((2, 1, 6, 5), outline=P['ringGold']); d.line((3, 1, 5, 1), fill=P['ringLight']); ring.save(ART / 'ring.png')
+    journal = Image.new('RGBA', (12, 10)); d = ImageDraw.Draw(journal)
+    d.rectangle((0, 1, 11, 9), fill=P['woodInk']); d.rectangle((1, 1, 10, 8), fill=P['woodSide']); d.rectangle((2, 2, 9, 7), fill=P['ringLight']); d.line((5, 2, 5, 7), fill=P['woodGrain']); journal.save(ART / 'journal.png')
+    seedling = Image.new('RGBA', (12, 14)); d = ImageDraw.Draw(seedling)
+    d.rectangle((1, 8, 10, 12), fill=P['woodInk']); d.rectangle((2, 8, 9, 11), fill=P['soil']); d.line((5, 3, 5, 8), fill=P['leaf']); d.rectangle((2, 3, 4, 5), fill=P['leaf']); d.rectangle((6, 1, 9, 3), fill=P['leafLight']); seedling.save(ART / 'seedling.png')
+    basket = Image.open(ROOT / 'public/assets/kenmi/base/outdoor-decoration/picnic-basket.png').convert('RGBA').crop((0, 0, 16, 16))
+    d = ImageDraw.Draw(basket)
+    for x, y in [(5, 5), (9, 5), (7, 7)]: d.rectangle((x, y, x + 2, y + 1), fill=P['dateSkin']); d.point((x, y), fill=P['dateInk'])
+    basket.save(ART / 'date-basket.png')
+    sand = Image.new('RGBA', (16, 16), P['sand']); d = ImageDraw.Draw(sand)
+    for x, y in [(3, 4), (11, 2), (6, 11), (13, 9)]: d.line((x, y, x + 1, y), fill=P['sandDetail'])
+    sand.save(ART / 'sand.png')
+    for quantity in range(1, 11):
+        icon = Image.new('RGBA', (48, 32)); d = ImageDraw.Draw(icon)
+        for index in range(quantity):
+            x, y = 3 + (index % 5) * 9, 4 + (index // 5) * 13
+            d.ellipse((x, y, x + 5, y + 8), fill=P['dateInk']); d.ellipse((x + 1, y + 1, x + 4, y + 7), fill=P['dateSkin']); d.point((x + 2, y + 2), fill=P['ringLight'])
+        icon.save(ART / f'quantity-{quantity}.png')
     for word_id, icon in DATA['wordIcons'].items():
         art = image(icon['asset'])
         if icon['crop']:
@@ -148,7 +168,7 @@ def generate():
                     ground.alpha_composite(image('tuft' if x % 2 else 'tuft2'), (x * 16 + 2, y * 16 + 7))
         ground.save(ART / f'ground-{map_id}.png')
     # Repaired branches use a second shared ground state, not a blue collision box.
-    for map_id, branch in [('backlanes', 'channel'), ('grovechannel', 'feed-south')]:
+    for map_id, branch in [('backlanes', 'channel'), ('grovechannel', 'feed-south'), ('datefarm', 'seedling-feed')]:
         ground = Image.open(ART / f'ground-{map_id}.png').convert('RGBA')
         if map_id == 'grovechannel':
             draw = ImageDraw.Draw(ground); draw.rectangle((35 * 16 + 3, 19 * 16, 36 * 16 - 4, 21 * 16 + 3), fill=P['water'])
@@ -159,6 +179,6 @@ def generate():
         X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
         draw.rectangle((X + 2, Y + 2, X + W - 3, Y + H - 3), fill=P['furrow'])
         ground.save(ART / f'ground-{map_id}.png')
-    print(f"Built {len(DATA['maps'])} native ground layers, two water states, held jug and ten cast rows.")
+    print(f"Built {len(DATA['maps'])} native ground layers, three water states, held jug and ten cast rows.")
 
 if __name__ == '__main__': generate()

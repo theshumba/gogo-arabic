@@ -1,0 +1,130 @@
+{
+  "khatam": {
+    "file": "khatam.wav",
+    "ar": "خَاتَمٌ",
+    "source": "docs/learning-journey/letter-path.json:steps[9]",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "raml": {
+    "file": "raml.wav",
+    "ar": "رَمْل",
+    "source": "src/data/vocabulary.json#sand_w17",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_1": {
+    "file": "num_1.wav",
+    "ar": "وَاحِد",
+    "source": "src/data/vocabulary.json#num_1",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_2": {
+    "file": "num_2.wav",
+    "ar": "اِثْنَان",
+    "source": "src/data/vocabulary.json#num_2",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_3": {
+    "file": "num_3.wav",
+    "ar": "ثَلَاثَة",
+    "source": "src/data/vocabulary.json#num_3",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_4": {
+    "file": "num_4.wav",
+    "ar": "أَرْبَعَة",
+    "source": "src/data/vocabulary.json#num_4",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_5": {
+    "file": "num_5.wav",
+    "ar": "خَمْسَة",
+    "source": "src/data/vocabulary.json#num_5",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_6": {
+    "file": "num_6.wav",
+    "ar": "سِتَّة",
+    "source": "src/data/vocabulary.json#num_6",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_7": {
+    "file": "num_7.wav",
+    "ar": "سَبْعَة",
+    "source": "src/data/vocabulary.json#num_7",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_8": {
+    "file": "num_8.wav",
+    "ar": "ثَمَانِيَة",
+    "source": "src/data/vocabulary.json#num_8",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_9": {
+    "file": "num_9.wav",
+    "ar": "تِسْعَة",
+    "source": "src/data/vocabulary.json#num_9",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_10": {
+    "file": "num_10.wav",
+    "ar": "عَشَرَة",
+    "source": "src/data/vocabulary.json#num_10",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "l_ta_marbuta": {
+    "file": "l_ta_marbuta.wav",
+    "ar": "تَاء مَرْبُوطَة",
+    "source": "authored Arabic letter name from the approved letter path; native review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "l_lam": {
+    "file": "l_lam.wav",
+    "ar": "لَام",
+    "source": "authored Arabic letter name from the approved letter path; native review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "l_mim": {
+    "file": "l_mim.wav",
+    "ar": "مِيم",
+    "source": "authored Arabic letter name from the approved letter path; native review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "l_ra": {
+    "file": "l_ra.wav",
+    "ar": "رَاء",
+    "source": "authored Arabic letter name from the approved letter path; native review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}
