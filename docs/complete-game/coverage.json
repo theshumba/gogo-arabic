@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Eighty-six native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Ninety-two native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -3637,6 +3637,10 @@
           {
             "id": "market-yard-return",
             "to": "desert_marketplace:arrival:arrival-yard"
+          },
+          {
+            "id": "market-provision-path",
+            "to": "desert_marketplace:provisions:produce-square"
           }
         ],
         "supports": [
@@ -3721,14 +3725,150 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:provisions:produce-square",
+        "districtId": "desert_marketplace:provisions",
+        "people": [
+          "ramiprovisioner"
+        ],
+        "portals": [
+          {
+            "id": "provision-grocer-front:door:16",
+            "to": "desert_marketplace:provisions:grocer-shop"
+          },
+          {
+            "id": "provision-grain-front:door:44",
+            "to": "desert_marketplace:provisions:grain-store"
+          },
+          {
+            "id": "provision-market-return",
+            "to": "desert_marketplace:arrival:cart-road"
+          },
+          {
+            "id": "provision-bread-path",
+            "to": "desert_marketplace:provisions:bread-lane"
+          }
+        ],
+        "supports": [
+          "provision-west-stall",
+          "provision-east-stall",
+          "provision-study-table:provisionsquare"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:provisions:bread-lane",
+        "districtId": "desert_marketplace:provisions",
+        "people": [
+          "suhabaker"
+        ],
+        "portals": [
+          {
+            "id": "provision-kitchen-front:door:18",
+            "to": "desert_marketplace:provisions:kitchen"
+          },
+          {
+            "id": "provision-home-front:door:40",
+            "to": "desert_marketplace:provisions:provisioner-home"
+          },
+          {
+            "id": "provision-square-return",
+            "to": "desert_marketplace:provisions:produce-square"
+          }
+        ],
+        "supports": [
+          "provision-bread-table",
+          "provision-study-table:provisionbread",
+          "provision-note-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:provisions:grocer-shop",
+        "districtId": "desert_marketplace:provisions",
+        "people": [
+          "bashirgrocer"
+        ],
+        "portals": [
+          {
+            "id": "provision-grocer-return",
+            "to": "desert_marketplace:provisions:produce-square"
+          }
+        ],
+        "supports": [
+          "provision-study-table:provisiongrocer",
+          "provision-grocer-jar-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:provisions:grain-store",
+        "districtId": "desert_marketplace:provisions",
+        "people": [
+          "harungrainkeeper"
+        ],
+        "portals": [
+          {
+            "id": "provision-grain-return",
+            "to": "desert_marketplace:provisions:produce-square"
+          }
+        ],
+        "supports": [
+          "provision-study-table:provisiongrain",
+          "provision-grain-study-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:provisions:kitchen",
+        "districtId": "desert_marketplace:provisions",
+        "people": [
+          "sanaacook"
+        ],
+        "portals": [
+          {
+            "id": "provision-kitchen-return",
+            "to": "desert_marketplace:provisions:bread-lane"
+          }
+        ],
+        "supports": [
+          "provision-kitchen-worktable",
+          "provision-study-table:provisionkitchen"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:provisions:provisioner-home",
+        "districtId": "desert_marketplace:provisions",
+        "people": [
+          "duhaplanner"
+        ],
+        "portals": [
+          {
+            "id": "provision-home-return",
+            "to": "desert_marketplace:provisions:bread-lane"
+          }
+        ],
+        "supports": [
+          "provision-personal-table",
+          "provision-study-table:provisionhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
-    "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
+    "trial": "Normal Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "417 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School and twenty-nine Observatory and forty Archives and twenty-eight Caravan Market models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "451 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School and twenty-nine Observatory and forty Archives and twenty-eight Caravan Market and thirty-four Provision Lanes models. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -4010,6 +4150,40 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "provisions": {
+      "source": "src/data/oasis/provisionsPlaces.js",
+      "curriculum": "src/data/oasis/provisionsCurriculum.js",
+      "story": "src/data/oasis/provisions.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 4,
+      "newDefinitions": 16,
+      "nativeDistinctWords": 212,
+      "developmentModels": 34,
+      "save": "bounded additive oasisJourney.provisions; older backups default it",
+      "activities": [
+        "actual previous Caravan Market trial gate",
+        "two inspected empty bins and available shop stocks",
+        "fourteen conversational turns, actual repetition and later familiar writing",
+        "reserve available food and quantity in each actual shop",
+        "remaining shop stock and one changed kitchen pantry",
+        "four supported request/availability labels, discovery and changeable personal list",
+        "remembered returns and isolated demo skips/reset"
+      ],
+      "trial": "actual Caravan Market pass, stocked pantry, four supported studies, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "questionRegressionEvidence": "docs/complete-game/provisions-opening-regression-evidence.json",
+      "evidence": "docs/complete-game/provisions-evidence.json",
+      "readerEvidence": "docs/complete-game/provisions-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/provisions-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/provisions-build-evidence.json",
+      "assessment": "fictional kitchen alternatives, no nutritional or culinary equivalence, speech or unfamiliar-transfer claim",
+      "remaining": [
+        "four further Marketplace districts and scholar/page",
+        "regional depth and worker routines",
+        "qualified/native and owner review"
+      ],
+      "releaseReady": false
+    },
     "marketArrival": {
       "source": "src/data/oasis/marketArrivalPlaces.js",
       "curriculum": "src/data/oasis/marketArrivalCurriculum.js",
@@ -4038,7 +4212,7 @@
       "buildEvidence": "docs/complete-game/market-arrival-build-evidence.json",
       "assessment": "original fictional consignments; no metrology, historical, speech or unfamiliar-transfer claim",
       "remaining": [
-        "five further Marketplace districts and scholar/page",
+        "four further Marketplace districts and scholar/page",
         "regional depth and worker routines",
         "qualified/native and owner review"
       ],
@@ -4254,7 +4428,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Eighty-six native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Ninety-two native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

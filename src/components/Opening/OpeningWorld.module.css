@@ -38,3 +38,4 @@
 @media (max-width: 500px) { .nextAction { align-items: stretch; flex-direction: column; } .moment { padding: 14px; } }
 
 .observationPicture { display: block; width: 256px; max-width: 100%; height: auto; image-rendering: pixelated; margin: 0.75rem auto; }
+.provisionPicture { width: 240px; }

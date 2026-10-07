@@ -1,0 +1,274 @@
+{
+  "basal": {
+    "file": "basal.wav",
+    "ar": "بَصَلٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jazar": {
+    "file": "jazar.wav",
+    "ar": "جَزَرٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tamatim": {
+    "file": "tamatim.wav",
+    "ar": "طَمَاطِمُ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ruzz": {
+    "file": "ruzz.wav",
+    "ar": "رُزٌّ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "adas": {
+    "file": "adas.wav",
+    "ar": "عَدَسٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ful": {
+    "file": "ful.wav",
+    "ar": "فُولٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "batatis": {
+    "file": "batatis.wav",
+    "ar": "بَطَاطِسُ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "milh": {
+    "file": "milh.wav",
+    "ar": "مِلْحٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sukkar": {
+    "file": "sukkar.wav",
+    "ar": "سُكَّرٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "zayt": {
+    "file": "zayt.wav",
+    "ar": "زَيْتٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kis": {
+    "file": "kis.wav",
+    "ar": "كِيسٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "salla": {
+    "file": "salla.wav",
+    "ar": "سَلَّةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "matbakh": {
+    "file": "matbakh.wav",
+    "ar": "مَطْبَخٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "badil": {
+    "file": "badil.wav",
+    "ar": "بَدِيلٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mawjud": {
+    "file": "mawjud.wav",
+    "ar": "مَوْجُودٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "baqqal": {
+    "file": "baqqal.wav",
+    "ar": "بَقَّالٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prWant": {
+    "file": "prWant.wav",
+    "ar": "مَا الطَّلَبُ؟",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prCount": {
+    "file": "prCount.wav",
+    "ar": "كَمْ كِيسًا فِي الطَّلَبِ؟",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prRice": {
+    "file": "prRice.wav",
+    "ar": "أُرِيدُ الرُّزَّ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prOnions": {
+    "file": "prOnions.wav",
+    "ar": "أُرِيدُ الْبَصَلَ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prNoRice": {
+    "file": "prNoRice.wav",
+    "ar": "لَيْسَ عِنْدِي رُزٌّ. عِنْدِي عَدَسٌ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prNoOnions": {
+    "file": "prNoOnions.wav",
+    "ar": "لَيْسَ عِنْدِي بَصَلٌ. عِنْدِي بَطَاطِسُ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prHaveLentils": {
+    "file": "prHaveLentils.wav",
+    "ar": "الْعَدَسُ مَوْجُودٌ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prHaveRice": {
+    "file": "prHaveRice.wav",
+    "ar": "الرُّزُّ مَوْجُودٌ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prHavePotatoes": {
+    "file": "prHavePotatoes.wav",
+    "ar": "الْبَطَاطِسُ مَوْجُودَةٌ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prHaveOnions": {
+    "file": "prHaveOnions.wav",
+    "ar": "الْبَصَلُ مَوْجُودٌ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prOfferLentils": {
+    "file": "prOfferLentils.wav",
+    "ar": "هَلِ الْعَدَسُ هُوَ الْبَدِيلُ؟",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prOfferPotatoes": {
+    "file": "prOfferPotatoes.wav",
+    "ar": "هَلِ الْبَطَاطِسُ هِيَ الْبَدِيلُ؟",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prYesLentils": {
+    "file": "prYesLentils.wav",
+    "ar": "نَعَمْ، أُرِيدُ الْعَدَسَ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prYesPotatoes": {
+    "file": "prYesPotatoes.wav",
+    "ar": "نَعَمْ، أُرِيدُ الْبَطَاطِسَ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prTwo": {
+    "file": "prTwo.wav",
+    "ar": "أُرِيدُ كِيسَيْنِ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prFour": {
+    "file": "prFour.wav",
+    "ar": "أُرِيدُ أَرْبَعَةَ أَكْيَاسٍ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prLentilOrder": {
+    "file": "prLentilOrder.wav",
+    "ar": "أُرِيدُ كِيسَيْنِ مِنَ الْعَدَسِ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "prPotatoOrder": {
+    "file": "prPotatoOrder.wav",
+    "ar": "أُرِيدُ أَرْبَعَةَ أَكْيَاسٍ مِنَ الْبَطَاطِسِ.",
+    "source": "original fictional stock-substitution exercise; docs/complete-game/provision-lanes.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

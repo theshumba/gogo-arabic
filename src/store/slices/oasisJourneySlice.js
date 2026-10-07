@@ -1,3 +1,5 @@
+import {freshProvisions,applyProvisionEvent,provisionOrder,PROVISION_READING,writtenProvisionReply} from '../../data/oasis/provisions.js';
+import {rememberProvisions} from './openingSlice.js';
 import {freshMarketArrival,applyMarketArrivalEvent,marketOrder,MARKET_READING,writtenMarketArrivalReply} from '../../data/oasis/marketArrival.js';
 import {rememberMarketArrival} from './openingSlice.js';
 import {freshArchives,applyArchivesEvent,archiveAccount,ARCHIVE_READING,ARCHIVE_STAMPS,writtenArchiveReply} from '../../data/oasis/archives.js';
@@ -33,6 +35,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  provisionEvent(state,{payload}) {applyProvisionEvent(state.provisions??=freshProvisions(),payload,IS_DEMO);},
+  resetDemoProvisions(state) {if(IS_DEMO)state.provisions=freshProvisions();},
   marketArrivalEvent(state,{payload}) {applyMarketArrivalEvent(state.marketArrival??=freshMarketArrival(),payload,IS_DEMO);},
   resetDemoMarketArrival(state) {if(IS_DEMO){state.marketArrival=freshMarketArrival();state.campaign.arrivals=state.campaign.arrivals.filter(w=>w!=='desert_marketplace');}},
   archivesEvent(state,{payload}) {applyArchivesEvent(state.archives??=freshArchives(),payload,IS_DEMO);},
@@ -515,4 +519,26 @@ export const marketArrivalCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.marketArrivalEvent(canonical));
  const next=getState().oasisJourney.marketArrival;
  if(!IS_DEMO&&next.phase==='dispatched'&&next.readings.length===4)dispatch(rememberMarketArrival());
+};
+
+export const {resetDemoProvisions}=slice.actions;
+export const provisionCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.provisions||freshProvisions();
+ if(!event||!IS_DEMO&&!o.facts.marketArrivalPassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),a=provisionOrder(s),r=PROVISION_READING.find(r=>r.id===event.id);
+ let allowed=false;
+ if(event.type==='start'&&o.map==='provisionsquare')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&o.map==='provisionsquare'&&a&&taught(a.words))allowed=true;
+ if(['inspect','reserve'].includes(event.type)&&o.map===({lentils:'provisiongrain',potatoes:'provisiongrocer'})[event.id]&&(event.type==='inspect'||taught(['kis','num_'+event.count,event.item])))allowed=true;
+ if(event.type==='stock'&&o.map==='provisionkitchen')allowed=true;
+ if(event.type==='return'&&o.map===({lentils:'provisiongrain',potatoes:'provisiongrocer',kitchen:'provisionkitchen',bread:'provisionbread'})[event.id])allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='provisiongrain'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='provisionhome'&&['adas','batatis'].includes(event.id)&&taught([event.id,'salla']))allowed=true;
+ if(event.type==='discover'&&o.map==='provisionbread')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenProvisionReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.provisionEvent(canonical));
+ const next=getState().oasisJourney.provisions;
+ if(!IS_DEMO&&next.phase==='stocked'&&next.readings.length===4)dispatch(rememberProvisions());
 };

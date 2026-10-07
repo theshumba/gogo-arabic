@@ -6,7 +6,7 @@ const state = () => page.evaluate(() => window.__GOGO_STORE__.getState());
 const flush = () => page.evaluate(() => window.__GOGO_PERSISTOR__.flush());
 const sceneState = () => page.evaluate(() => {
   const scene = window.__OPENING_GAME__?.scene.getScene('OpeningScene');
-  return scene?.walker ? { map: scene.map.id, position: scene.walker.position, path: scene.walker.path, frozen: scene.frozen, bread: scene.breadArt.visible, water: scene.waterArt.visible, zoom: scene.cameras.main.zoom } : null;
+  return scene?.walker ? { map: scene.map.id, position: scene.walker.position, path: scene.walker.path, motion: scene.walker.motion, loop: { frame: scene.game.loop.frame, actualFps: scene.game.loop.actualFps, delta: scene.game.loop.delta, running: scene.game.loop.running }, sceneActive: scene.sys.isActive(), documentHidden: document.hidden, frozen: scene.frozen, bread: scene.breadArt.visible, water: scene.waterArt.visible, zoom: scene.cameras.main.zoom } : null;
 });
 async function normalSave() {
   return page.evaluate(async () => {
@@ -30,6 +30,17 @@ async function ready(map) {
     const game = window.__OPENING_GAME__, scene = game?.scene.getScene('OpeningScene');
     return scene?.walker && game.loop.frame > 2 && (!map || scene.map.id === map);
   }, map);
+}
+async function campaignReady() {
+  await page.waitForFunction(() => {
+    const scene=window.__PHASER_GAME__?.scene.getScene('WorldScene');
+    if(!scene?.sys.isActive())return false;
+    return scene.usingTiledMap ? Object.values(scene.currentTiledLayers||{}).some(layer=>layer.visible&&layer.layer.data.some(row=>row.some(tile=>tile.index>0))) : scene.mapLoader?.groundSprites.length>0;
+  });
+  return page.evaluate(() => {
+    const game=window.__PHASER_GAME__,scene=game.scene.getScene('WorldScene');
+    return {renderer:game.renderer.type,zone:scene.currentZone,usingTiledMap:scene.usingTiledMap,proceduralGroundTiles:scene.mapLoader.groundSprites.length,visibleAuthoredLayers:Object.values(scene.currentTiledLayers||{}).filter(layer=>layer.visible&&layer.layer.data.some(row=>row.some(tile=>tile.index>0))).length};
+  });
 }
 async function settle() {
   await page.waitForFunction(() => {
@@ -105,5 +116,5 @@ async function travel(map) {
 }
 
 const close = () => page.getByRole('dialog', { name: 'Opening moment' }).getByRole('button', { name: 'Close', exact: true }).click();
-return { state, flush, sceneState, normalSave, ready, approach, moment, skip, travel, close, tap, screenPoint, settle };
+return { state, flush, sceneState, normalSave, ready, approach, moment, skip, travel, close, tap, screenPoint, settle, campaignReady };
 }

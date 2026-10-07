@@ -16,7 +16,8 @@
     "src/data/oasis/scriptSchoolPlaces.js",
     "src/data/oasis/observatoryPlaces.js",
     "src/data/oasis/archivesPlaces.js",
-    "src/data/oasis/marketArrivalPlaces.js"
+    "src/data/oasis/marketArrivalPlaces.js",
+    "src/data/oasis/provisionsPlaces.js"
   ],
   "palette": {
     "sand": "#e4a066",
@@ -1483,7 +1484,7 @@
     },
     "people": {
       "w": 256,
-      "h": 1560,
+      "h": 1704,
       "rows": [
         "amal",
         "umm",
@@ -1549,7 +1550,13 @@
         "nawalscribe",
         "salmatrader",
         "usamahost",
-        "kamaltrader"
+        "kamaltrader",
+        "ramiprovisioner",
+        "suhabaker",
+        "bashirgrocer",
+        "harungrainkeeper",
+        "sanaacook",
+        "duhaplanner"
       ],
       "frame": [
         16,
@@ -1589,6 +1596,180 @@
       "w": 16,
       "h": 16,
       "path": "assets/opening/pot.png"
+    },
+    "provision-adas": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-adas.png"
+    },
+    "provision-badil": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-badil.png"
+    },
+    "provision-baqqal": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-baqqal.png"
+    },
+    "provision-basal": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-basal.png"
+    },
+    "provision-batatis": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-batatis.png"
+    },
+    "provision-ful": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-ful.png"
+    },
+    "provision-jazar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-jazar.png"
+    },
+    "provision-kis": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-kis.png"
+    },
+    "provision-list-lentils": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-list-lentils.png"
+    },
+    "provision-list-potatoes": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-list-potatoes.png"
+    },
+    "provision-matbakh": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-matbakh.png"
+    },
+    "provision-mawjud": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-mawjud.png"
+    },
+    "provision-milh": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-milh.png"
+    },
+    "provision-note": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-note.png"
+    },
+    "provision-pantry-empty": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-pantry-empty.png"
+    },
+    "provision-pantry-stocked": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-pantry-stocked.png"
+    },
+    "provision-plan-lentils": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-plan-lentils.png"
+    },
+    "provision-plan-ready": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-plan-ready.png"
+    },
+    "provision-plan-request": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-plan-request.png"
+    },
+    "provision-plan-stocked": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-plan-stocked.png"
+    },
+    "provision-ruzz": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-ruzz.png"
+    },
+    "provision-salla": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-salla.png"
+    },
+    "provision-stock-grain": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-stock-grain.png"
+    },
+    "provision-stock-grain-reserved": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-stock-grain-reserved.png"
+    },
+    "provision-stock-grocer": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-stock-grocer.png"
+    },
+    "provision-stock-grocer-reserved": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-stock-grocer-reserved.png"
+    },
+    "provision-sukkar": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-sukkar.png"
+    },
+    "provision-tamatim": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-tamatim.png"
+    },
+    "provision-zayt": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-provisions-assets.py",
+      "path": "assets/opening/provision-zayt.png"
     },
     "quantity-1": {
       "w": 48,
@@ -81883,12 +82064,12 @@
         "BB..................ppppp............ppppp....................BB",
         "BB..................ppppp............ppppp....................BB",
         "BB..................ppppp............ppppp....................BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
         "BB............................................................BB",
         "BB............................................................BB",
         "BB............................................................BB",
@@ -82689,66 +82870,6 @@
           "id": "boundary:66",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 988,
-          "y": 382,
-          "width": 32,
-          "height": 32,
-          "depth": 414,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:67",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 990,
-          "y": 414,
-          "width": 32,
-          "height": 32,
-          "depth": 446,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:68",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 987,
-          "y": 446,
-          "width": 32,
-          "height": 32,
-          "depth": 478,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:69",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 991,
-          "y": 478,
-          "width": 32,
-          "height": 32,
-          "depth": 510,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:70",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 990,
-          "y": 510,
-          "width": 32,
-          "height": 32,
-          "depth": 542,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:71",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
           "x": -8,
           "y": 542,
           "width": 32,
@@ -82758,10 +82879,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:72",
+          "id": "boundary:67",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 988,
+          "x": 990,
           "y": 542,
           "width": 32,
           "height": 32,
@@ -82770,10 +82891,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:73",
+          "id": "boundary:68",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -10,
+          "x": -9,
           "y": 574,
           "width": 32,
           "height": 32,
@@ -82782,22 +82903,34 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 988,
-          "y": 574,
-          "width": 32,
-          "height": 32,
-          "depth": 606,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:75",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -7,
           "y": 606,
           "width": 32,
           "height": 32,
@@ -82806,22 +82939,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:76",
+          "id": "boundary:72",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 990,
-          "y": 606,
-          "width": 32,
-          "height": 32,
-          "depth": 638,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:77",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -10,
+          "x": -8,
           "y": 638,
           "width": 32,
           "height": 32,
@@ -82830,7 +82951,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:78",
+          "id": "boundary:73",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 986,
@@ -82842,10 +82963,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:79",
+          "id": "boundary:74",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -1,
+          "x": -3,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82854,10 +82975,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:80",
+          "id": "boundary:75",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 29,
+          "x": 24,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82866,7 +82987,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:81",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 63,
@@ -82878,10 +82999,70 @@
           "boundary": true
         },
         {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 92,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 120,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 156,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 190,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 216,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
           "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 93,
+          "x": 250,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82893,7 +83074,7 @@
           "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 124,
+          "x": 286,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82905,7 +83086,7 @@
           "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 157,
+          "x": 315,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82917,7 +83098,7 @@
           "id": "boundary:85",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 184,
+          "x": 349,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82929,7 +83110,7 @@
           "id": "boundary:86",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 218,
+          "x": 381,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82941,7 +83122,7 @@
           "id": "boundary:87",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 252,
+          "x": 409,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82953,7 +83134,7 @@
           "id": "boundary:88",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 284,
+          "x": 445,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82965,7 +83146,7 @@
           "id": "boundary:89",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 315,
+          "x": 474,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82977,7 +83158,7 @@
           "id": "boundary:90",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 349,
+          "x": 511,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -82989,7 +83170,7 @@
           "id": "boundary:91",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 381,
+          "x": 541,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83001,7 +83182,7 @@
           "id": "boundary:92",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 408,
+          "x": 572,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83013,7 +83194,7 @@
           "id": "boundary:93",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 442,
+          "x": 603,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83025,7 +83206,7 @@
           "id": "boundary:94",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 472,
+          "x": 634,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83037,7 +83218,7 @@
           "id": "boundary:95",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 508,
+          "x": 664,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83049,7 +83230,7 @@
           "id": "boundary:96",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 540,
+          "x": 698,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83061,7 +83242,7 @@
           "id": "boundary:97",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 569,
+          "x": 729,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83073,7 +83254,7 @@
           "id": "boundary:98",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 605,
+          "x": 764,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83085,7 +83266,7 @@
           "id": "boundary:99",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 637,
+          "x": 793,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83097,7 +83278,7 @@
           "id": "boundary:100",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 665,
+          "x": 826,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83109,7 +83290,7 @@
           "id": "boundary:101",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 700,
+          "x": 859,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83121,7 +83302,7 @@
           "id": "boundary:102",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 733,
+          "x": 893,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83133,7 +83314,7 @@
           "id": "boundary:103",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 764,
+          "x": 924,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -83145,66 +83326,6 @@
           "id": "boundary:104",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 797,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:105",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 826,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:106",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 858,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:107",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 893,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:108",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 925,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:109",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
           "x": 958,
           "y": 662,
           "width": 32,
@@ -83214,7 +83335,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:110",
+          "id": "boundary:105",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 988,
@@ -83537,6 +83658,29 @@
           },
           "bounds": {
             "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-provision-path",
+          "kind": "exit",
+          "x": 58,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "provisionsquare",
+            "x": 7,
+            "y": 29,
+            "dir": "right"
+          },
+          "requires": [
+            "marketArrivalPassed"
+          ],
+          "gateMessage": "Finish Qasim’s Caravan Market word trial, then follow this road to the Provision Lanes.",
+          "bounds": {
+            "x": 58,
             "y": 29,
             "width": 1,
             "height": 1
@@ -84958,6 +85102,4889 @@
         "audio": "existing-generated-Majed-clips; native-recordings-pending"
       },
       "variants": {}
+    },
+    "provisionsquare": {
+      "id": "provisionsquare",
+      "mapId": "desert_marketplace:provisions:produce-square",
+      "districtId": "desert_marketplace:provisions",
+      "name": "Produce square",
+      "width": 68,
+      "height": 44,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB.............ppppp......................ppppp...................BB",
+        "BB.............ppppp......................ppppp...................BB",
+        "BB.............ppppp......................ppppp...................BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB.............pppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "provision-grocer-front:0",
+          "objectId": "provision-grocer-front",
+          "asset": "scholars-house-2story-a",
+          "x": 226,
+          "y": 117,
+          "width": 76,
+          "height": 107,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "provision-grain-front:1",
+          "objectId": "provision-grain-front",
+          "asset": "scholars-house-2story-a",
+          "x": 674,
+          "y": 117,
+          "width": 76,
+          "height": 107,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "provision-plan-board:2",
+          "objectId": "provision-plan-board",
+          "asset": "provision-plan-request",
+          "x": 432,
+          "y": 400,
+          "width": 80,
+          "height": 48,
+          "depth": 448,
+          "frames": 1
+        },
+        {
+          "id": "provision-west-stall:3",
+          "objectId": "provision-west-stall",
+          "asset": "souk-stall-red",
+          "x": 288,
+          "y": 352,
+          "width": 48,
+          "height": 48,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "provision-carrot-display:4",
+          "objectId": "provision-carrot-display",
+          "asset": "provision-jazar",
+          "x": 288,
+          "y": 361,
+          "width": 32,
+          "height": 24,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "provision-west-stall"
+        },
+        {
+          "id": "provision-east-stall:5",
+          "objectId": "provision-east-stall",
+          "asset": "souk-stall-green",
+          "x": 672,
+          "y": 352,
+          "width": 48,
+          "height": 48,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "provision-potato-display:6",
+          "objectId": "provision-potato-display",
+          "asset": "provision-batatis",
+          "x": 672,
+          "y": 361,
+          "width": 32,
+          "height": 24,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "provision-east-stall"
+        },
+        {
+          "id": "provision-study-table:provisionsquare:7",
+          "objectId": "provision-study-table:provisionsquare",
+          "asset": "table",
+          "x": 369,
+          "y": 507,
+          "width": 30,
+          "height": 21,
+          "depth": 528,
+          "frames": 1
+        },
+        {
+          "id": "provision-study:provisionsquare:8",
+          "objectId": "provision-study:provisionsquare",
+          "asset": "journal",
+          "x": 368,
+          "y": 503,
+          "width": 12,
+          "height": 10,
+          "depth": 529,
+          "frames": 1,
+          "supportId": "provision-study-table:provisionsquare"
+        },
+        {
+          "id": "provision-shade-seat:9",
+          "objectId": "provision-shade-seat",
+          "asset": "scholars-bench",
+          "x": 560,
+          "y": 320,
+          "width": 32,
+          "height": 16,
+          "depth": 336,
+          "frames": 1
+        },
+        {
+          "id": "provision-square-palm:0:10",
+          "objectId": "provision-square-palm:0",
+          "asset": "palm",
+          "x": 120,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "provision-square-palm:1:11",
+          "objectId": "provision-square-palm:1",
+          "asset": "palm",
+          "x": 488,
+          "y": 64,
+          "width": 48,
+          "height": 64,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "provision-square-palm:2:12",
+          "objectId": "provision-square-palm:2",
+          "asset": "palm",
+          "x": 872,
+          "y": 144,
+          "width": 48,
+          "height": 64,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "provision-square-palm:3:13",
+          "objectId": "provision-square-palm:3",
+          "asset": "palm",
+          "x": 184,
+          "y": 544,
+          "width": 48,
+          "height": 64,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "provision-square-palm:4:14",
+          "objectId": "provision-square-palm:4",
+          "asset": "palm",
+          "x": 824,
+          "y": 544,
+          "width": 48,
+          "height": 64,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1029,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1059,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1051,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1053,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1053,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1054,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1054,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1052,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -3,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 24,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 63,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 92,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 120,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 156,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 190,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 216,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 250,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 286,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 315,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 349,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 409,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 445,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 474,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 511,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 541,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 572,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 603,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 634,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 664,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 698,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 729,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 764,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 793,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 826,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 859,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 893,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 924,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 958,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1022,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1054,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "provision-grocer-front",
+          "x": 14,
+          "y": 7,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "provision-grain-front",
+          "x": 42,
+          "y": 7,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "provision-plan-board",
+          "x": 27,
+          "y": 25,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "provision-west-stall",
+          "x": 18,
+          "y": 23,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "provision-east-stall",
+          "x": 42,
+          "y": 23,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "provision-study-table:provisionsquare",
+          "x": 23,
+          "y": 32,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-shade-seat",
+          "x": 35,
+          "y": 20,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-square-palm:0",
+          "x": 8,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-square-palm:1",
+          "x": 31,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-square-palm:2",
+          "x": 55,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-square-palm:3",
+          "x": 12,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-square-palm:4",
+          "x": 52,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "provision-grocer-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 14,
+          "y": 7,
+          "w": 5,
+          "h": 7,
+          "look": "Grocer’s shop. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 16,
+              "y": 13,
+              "to": "provisiongrocer",
+              "ax": 14,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 14,
+            "y": 7,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "provision-grocer-front:door:16",
+          "kind": "door",
+          "word": "bab",
+          "x": 16,
+          "y": 13,
+          "to": "provisiongrocer",
+          "ax": 14,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "provisiongrocer",
+            "x": 14,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 16,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grain-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 42,
+          "y": 7,
+          "w": 5,
+          "h": 7,
+          "look": "Grain store. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 44,
+              "y": 13,
+              "to": "provisiongrain",
+              "ax": 14,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 42,
+            "y": 7,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "provision-grain-front:door:44",
+          "kind": "door",
+          "word": "bab",
+          "x": 44,
+          "y": 13,
+          "to": "provisiongrain",
+          "ax": 14,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "provisiongrain",
+            "x": 14,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 44,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-plan-board",
+          "kind": "native-art",
+          "asset": "provision-plan-request",
+          "x": 27,
+          "y": 25,
+          "w": 5,
+          "h": 3,
+          "activity": "provision-plan",
+          "bounds": {
+            "x": 27,
+            "y": 25,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "provision-west-stall",
+          "kind": "stall",
+          "asset": "souk-stall-red",
+          "x": 18,
+          "y": 23,
+          "w": 3,
+          "h": 2,
+          "look": "Carrots and tomatoes are grouped on the covered produce counter.",
+          "bounds": {
+            "x": 18,
+            "y": 23,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "provision-carrot-display",
+          "kind": "on-surface",
+          "asset": "provision-jazar",
+          "x": 18,
+          "y": 24,
+          "on": "provision-west-stall",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionsquare",
+          "bounds": {
+            "x": 18,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-east-stall",
+          "kind": "stall",
+          "asset": "souk-stall-green",
+          "x": 42,
+          "y": 23,
+          "w": 3,
+          "h": 2,
+          "look": "The potato stock stays on a covered counter.",
+          "bounds": {
+            "x": 42,
+            "y": 23,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "provision-potato-display",
+          "kind": "on-surface",
+          "asset": "provision-batatis",
+          "x": 42,
+          "y": 24,
+          "on": "provision-east-stall",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionsquare",
+          "bounds": {
+            "x": 42,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study-table:provisionsquare",
+          "kind": "table",
+          "x": 23,
+          "y": 32,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 23,
+            "y": 32,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study:provisionsquare",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 23,
+          "y": 32,
+          "on": "provision-study-table:provisionsquare",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionsquare",
+          "bounds": {
+            "x": 23,
+            "y": 32,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-shade-seat",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 35,
+          "y": 20,
+          "w": 2,
+          "h": 1,
+          "look": "A shaded seat faces the shared stock plan.",
+          "bounds": {
+            "x": 35,
+            "y": 20,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-square-palm:0",
+          "kind": "palm",
+          "x": 8,
+          "y": 10,
+          "w": 2,
+          "look": "The palms frame the working square and leave the lanes clear.",
+          "bounds": {
+            "x": 8,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-square-palm:1",
+          "kind": "palm",
+          "x": 31,
+          "y": 7,
+          "w": 2,
+          "look": "The palms frame the working square and leave the lanes clear.",
+          "bounds": {
+            "x": 31,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-square-palm:2",
+          "kind": "palm",
+          "x": 55,
+          "y": 12,
+          "w": 2,
+          "look": "The palms frame the working square and leave the lanes clear.",
+          "bounds": {
+            "x": 55,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-square-palm:3",
+          "kind": "palm",
+          "x": 12,
+          "y": 37,
+          "w": 2,
+          "look": "The palms frame the working square and leave the lanes clear.",
+          "bounds": {
+            "x": 12,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-square-palm:4",
+          "kind": "palm",
+          "x": 52,
+          "y": 37,
+          "w": 2,
+          "look": "The palms frame the working square and leave the lanes clear.",
+          "bounds": {
+            "x": 52,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-market-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "marketcartroad",
+            "x": 55,
+            "y": 29,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-bread-path",
+          "kind": "exit",
+          "x": 61,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "provisionbread",
+            "x": 7,
+            "y": 29,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 61,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "provision-west-stall",
+          "kind": "stall",
+          "x": 288,
+          "y": 379,
+          "width": 48,
+          "height": 8
+        },
+        {
+          "id": "provision-east-stall",
+          "kind": "stall",
+          "x": 672,
+          "y": 379,
+          "width": 48,
+          "height": 8
+        },
+        {
+          "id": "provision-study-table:provisionsquare",
+          "kind": "table",
+          "x": 368,
+          "y": 507,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "ramiprovisioner",
+          "x": 33,
+          "y": 29,
+          "dir": "left",
+          "activity": "provision-plan",
+          "name": "Rami",
+          "look": "ramiprovisioner",
+          "frame": 1044,
+          "width": 16,
+          "height": 24,
+          "xPx": 528,
+          "yPx": 456,
+          "depth": 480
+        }
+      ],
+      "start": {
+        "x": 31,
+        "y": 30,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-inspected-supported-kitchen; native-stock-plan-centre; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "provisionbread": {
+      "id": "provisionbread",
+      "mapId": "desert_marketplace:provisions:bread-lane",
+      "districtId": "desert_marketplace:provisions",
+      "name": "Bread lane",
+      "width": 64,
+      "height": 44,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "BB...............ppppp................ppppp...................BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "provision-kitchen-front:0",
+          "objectId": "provision-kitchen-front",
+          "asset": "scholars-house-2story-a",
+          "x": 258,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "provision-home-front:1",
+          "objectId": "provision-home-front",
+          "asset": "scholars-house-2story-a",
+          "x": 610,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "provision-bread-table:2",
+          "objectId": "provision-bread-table",
+          "asset": "table",
+          "x": 433,
+          "y": 395,
+          "width": 30,
+          "height": 21,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "provision-bread-loaf:3",
+          "objectId": "provision-bread-loaf",
+          "asset": "bread",
+          "x": 432,
+          "y": 393,
+          "width": 10,
+          "height": 8,
+          "depth": 417,
+          "frames": 1,
+          "supportId": "provision-bread-table"
+        },
+        {
+          "id": "provision-study-table:provisionbread:4",
+          "objectId": "provision-study-table:provisionbread",
+          "asset": "table",
+          "x": 529,
+          "y": 475,
+          "width": 30,
+          "height": 21,
+          "depth": 496,
+          "frames": 1
+        },
+        {
+          "id": "provision-study:provisionbread:5",
+          "objectId": "provision-study:provisionbread",
+          "asset": "journal",
+          "x": 528,
+          "y": 471,
+          "width": 12,
+          "height": 10,
+          "depth": 497,
+          "frames": 1,
+          "supportId": "provision-study-table:provisionbread"
+        },
+        {
+          "id": "provision-note-table:6",
+          "objectId": "provision-note-table",
+          "asset": "table",
+          "x": 369,
+          "y": 443,
+          "width": 30,
+          "height": 21,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "provision-stock-note:7",
+          "objectId": "provision-stock-note",
+          "asset": "provision-note",
+          "x": 368,
+          "y": 425,
+          "width": 32,
+          "height": 24,
+          "depth": 465,
+          "frames": 1,
+          "supportId": "provision-note-table"
+        },
+        {
+          "id": "provision-lane-palm:0:8",
+          "objectId": "provision-lane-palm:0",
+          "asset": "palm",
+          "x": 120,
+          "y": 144,
+          "width": 48,
+          "height": 64,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "provision-lane-palm:1:9",
+          "objectId": "provision-lane-palm:1",
+          "asset": "palm",
+          "x": 744,
+          "y": 96,
+          "width": 48,
+          "height": 64,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "provision-lane-palm:2:10",
+          "objectId": "provision-lane-palm:2",
+          "asset": "palm",
+          "x": 840,
+          "y": 352,
+          "width": 48,
+          "height": 64,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "provision-lane-palm:3:11",
+          "objectId": "provision-lane-palm:3",
+          "asset": "palm",
+          "x": 216,
+          "y": 560,
+          "width": 48,
+          "height": 64,
+          "depth": 624,
+          "frames": 1
+        },
+        {
+          "id": "boundary:12",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -1,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 28,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 56,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 92,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 126,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 152,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 186,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 222,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 251,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 285,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 317,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 345,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 410,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 447,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 477,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 508,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 539,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 570,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 600,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 634,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 665,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 700,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 729,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 762,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 795,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 829,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 860,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 894,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 924,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 958,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "provision-kitchen-front",
+          "x": 16,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "provision-home-front",
+          "x": 38,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "provision-bread-table",
+          "x": 27,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-study-table:provisionbread",
+          "x": 33,
+          "y": 30,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-note-table",
+          "x": 23,
+          "y": 28,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-lane-palm:0",
+          "x": 8,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-lane-palm:1",
+          "x": 47,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-lane-palm:2",
+          "x": 53,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-lane-palm:3",
+          "x": 14,
+          "y": 38,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "provision-kitchen-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 16,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "The shared kitchen. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 18,
+              "y": 14,
+              "to": "provisionkitchen",
+              "ax": 15,
+              "ay": 16,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "provision-kitchen-front:door:18",
+          "kind": "door",
+          "word": "bab",
+          "x": 18,
+          "y": 14,
+          "to": "provisionkitchen",
+          "ax": 15,
+          "ay": 16,
+          "dir": "up",
+          "warp": {
+            "to": "provisionkitchen",
+            "x": 15,
+            "y": 16,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 18,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-home-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 38,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "Provisioner’s home. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 40,
+              "y": 14,
+              "to": "provisionhome",
+              "ax": 13,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 38,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "provision-home-front:door:40",
+          "kind": "door",
+          "word": "bab",
+          "x": 40,
+          "y": 14,
+          "to": "provisionhome",
+          "ax": 13,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "provisionhome",
+            "x": 13,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 40,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-bread-table",
+          "kind": "table",
+          "x": 27,
+          "y": 25,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 27,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-bread-loaf",
+          "kind": "on-surface",
+          "asset": "bread",
+          "x": 27,
+          "y": 25,
+          "on": "provision-bread-table",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionbread",
+          "bounds": {
+            "x": 27,
+            "y": 25,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study-table:provisionbread",
+          "kind": "table",
+          "x": 33,
+          "y": 30,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 33,
+            "y": 30,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study:provisionbread",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 33,
+          "y": 30,
+          "on": "provision-study-table:provisionbread",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionbread",
+          "bounds": {
+            "x": 33,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-note-table",
+          "kind": "table",
+          "x": 23,
+          "y": 28,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 23,
+            "y": 28,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-stock-note",
+          "kind": "on-surface",
+          "asset": "provision-note",
+          "x": 23,
+          "y": 28,
+          "on": "provision-note-table",
+          "offset": 0,
+          "activity": "provision-discover",
+          "bounds": {
+            "x": 23,
+            "y": 28,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-lane-palm:0",
+          "kind": "palm",
+          "x": 8,
+          "y": 12,
+          "w": 2,
+          "look": "The bread lane has clear doorways and shade.",
+          "bounds": {
+            "x": 8,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-lane-palm:1",
+          "kind": "palm",
+          "x": 47,
+          "y": 9,
+          "w": 2,
+          "look": "The bread lane has clear doorways and shade.",
+          "bounds": {
+            "x": 47,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-lane-palm:2",
+          "kind": "palm",
+          "x": 53,
+          "y": 25,
+          "w": 2,
+          "look": "The bread lane has clear doorways and shade.",
+          "bounds": {
+            "x": 53,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-lane-palm:3",
+          "kind": "palm",
+          "x": 14,
+          "y": 38,
+          "w": 2,
+          "look": "The bread lane has clear doorways and shade.",
+          "bounds": {
+            "x": 14,
+            "y": 38,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-square-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "provisionsquare",
+            "x": 59,
+            "y": 29,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "provision-bread-table",
+          "kind": "table",
+          "x": 432,
+          "y": 395,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "provision-study-table:provisionbread",
+          "kind": "table",
+          "x": 528,
+          "y": 475,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "provision-note-table",
+          "kind": "table",
+          "x": 368,
+          "y": 443,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "suhabaker",
+          "x": 30,
+          "y": 27,
+          "dir": "left",
+          "activity": "provision-bread",
+          "name": "Suha",
+          "look": "suhabaker",
+          "frame": 1060,
+          "width": 16,
+          "height": 24,
+          "xPx": 480,
+          "yPx": 424,
+          "depth": 448
+        }
+      ],
+      "start": {
+        "x": 29,
+        "y": 28,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-inspected-supported-kitchen; native-stock-plan-centre; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "provisiongrocer": {
+      "id": "provisiongrocer",
+      "mapId": "desert_marketplace:provisions:grocer-shop",
+      "districtId": "desert_marketplace:provisions",
+      "name": "Grocer’s shop",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "provision-grocer-stock:0",
+          "objectId": "provision-grocer-stock",
+          "asset": "provision-stock-grocer",
+          "x": 144,
+          "y": 128,
+          "width": 80,
+          "height": 48,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "provision-grocer-window:1",
+          "objectId": "provision-grocer-window",
+          "asset": "window",
+          "x": 328,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "provision-study-table:provisiongrocer:2",
+          "objectId": "provision-study-table:provisiongrocer",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "provision-study:provisiongrocer:3",
+          "objectId": "provision-study:provisiongrocer",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "provision-study-table:provisiongrocer"
+        },
+        {
+          "id": "provision-grocer-jar-table:4",
+          "objectId": "provision-grocer-jar-table",
+          "asset": "table",
+          "x": 353,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "provision-grocer-oil:5",
+          "objectId": "provision-grocer-oil",
+          "asset": "jar",
+          "x": 352,
+          "y": 177,
+          "width": 16,
+          "height": 16,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "provision-grocer-jar-table"
+        },
+        {
+          "id": "provision-grocer-return:6",
+          "objectId": "provision-grocer-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "provision-grocer-stock",
+          "x": 9,
+          "y": 8,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "provision-grocer-window",
+          "x": 21,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "provision-study-table:provisiongrocer",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-grocer-jar-table",
+          "x": 22,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "provision-grocer-stock",
+          "kind": "native-art",
+          "asset": "provision-stock-grocer",
+          "x": 9,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "activity": "provision-stock",
+          "stock": "potatoes",
+          "bounds": {
+            "x": 9,
+            "y": 8,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "provision-grocer-window",
+          "kind": "window",
+          "x": 21,
+          "y": 1,
+          "look": "Light falls across the supported stock bins.",
+          "bounds": {
+            "x": 21,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study-table:provisiongrocer",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study:provisiongrocer",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "provision-study-table:provisiongrocer",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisiongrocer",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grocer-jar-table",
+          "kind": "table",
+          "x": 22,
+          "y": 12,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grocer-oil",
+          "kind": "on-surface",
+          "asset": "jar",
+          "x": 22,
+          "y": 12,
+          "on": "provision-grocer-jar-table",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisiongrocer",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grocer-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "provisionsquare",
+            "x": 16,
+            "y": 15,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "provision-study-table:provisiongrocer",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "provision-grocer-jar-table",
+          "kind": "table",
+          "x": 352,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "bashirgrocer",
+          "x": 15,
+          "y": 12,
+          "dir": "left",
+          "activity": "provision-stock",
+          "stock": "potatoes",
+          "name": "Bashir",
+          "look": "bashirgrocer",
+          "frame": 1076,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-inspected-supported-kitchen; native-stock-plan-centre; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "provisiongrain": {
+      "id": "provisiongrain",
+      "mapId": "desert_marketplace:provisions:grain-store",
+      "districtId": "desert_marketplace:provisions",
+      "name": "Grain store",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "provision-grain-stock:0",
+          "objectId": "provision-grain-stock",
+          "asset": "provision-stock-grain",
+          "x": 144,
+          "y": 128,
+          "width": 80,
+          "height": 48,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "provision-grain-window:1",
+          "objectId": "provision-grain-window",
+          "asset": "window",
+          "x": 328,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "provision-study-table:provisiongrain:2",
+          "objectId": "provision-study-table:provisiongrain",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "provision-study:provisiongrain:3",
+          "objectId": "provision-study:provisiongrain",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "provision-study-table:provisiongrain"
+        },
+        {
+          "id": "provision-grain-study-table:4",
+          "objectId": "provision-grain-study-table",
+          "asset": "table",
+          "x": 353,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "provision-grain-labels:5",
+          "objectId": "provision-grain-labels",
+          "asset": "provision-list-lentils",
+          "x": 352,
+          "y": 169,
+          "width": 32,
+          "height": 24,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "provision-grain-study-table"
+        },
+        {
+          "id": "provision-grain-return:6",
+          "objectId": "provision-grain-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "provision-grain-stock",
+          "x": 9,
+          "y": 8,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "provision-grain-window",
+          "x": 21,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "provision-study-table:provisiongrain",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-grain-study-table",
+          "x": 22,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "provision-grain-stock",
+          "kind": "native-art",
+          "asset": "provision-stock-grain",
+          "x": 9,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "activity": "provision-stock",
+          "stock": "lentils",
+          "bounds": {
+            "x": 9,
+            "y": 8,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "provision-grain-window",
+          "kind": "window",
+          "x": 21,
+          "y": 1,
+          "look": "A high window lights the grain counter.",
+          "bounds": {
+            "x": 21,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study-table:provisiongrain",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study:provisiongrain",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "provision-study-table:provisiongrain",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisiongrain",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grain-study-table",
+          "kind": "table",
+          "x": 22,
+          "y": 12,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grain-labels",
+          "kind": "on-surface",
+          "asset": "provision-list-lentils",
+          "x": 22,
+          "y": 12,
+          "on": "provision-grain-study-table",
+          "offset": 0,
+          "activity": "provision-reading",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-grain-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "provisionsquare",
+            "x": 44,
+            "y": 15,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "provision-study-table:provisiongrain",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "provision-grain-study-table",
+          "kind": "table",
+          "x": 352,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "harungrainkeeper",
+          "x": 15,
+          "y": 12,
+          "dir": "left",
+          "activity": "provision-stock",
+          "stock": "lentils",
+          "name": "Harun",
+          "look": "harungrainkeeper",
+          "frame": 1092,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-inspected-supported-kitchen; native-stock-plan-centre; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "provisionkitchen": {
+      "id": "provisionkitchen",
+      "mapId": "desert_marketplace:provisions:kitchen",
+      "districtId": "desert_marketplace:provisions",
+      "name": "The shared kitchen",
+      "width": 30,
+      "height": 22,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        ".............................."
+      ],
+      "sprites": [
+        {
+          "id": "provision-kitchen-pantry:0",
+          "objectId": "provision-kitchen-pantry",
+          "asset": "provision-pantry-empty",
+          "x": 160,
+          "y": 160,
+          "width": 80,
+          "height": 48,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "provision-kitchen-oven:1",
+          "objectId": "provision-kitchen-oven",
+          "asset": "oven",
+          "x": 48,
+          "y": 32,
+          "width": 32,
+          "height": 48,
+          "depth": 80,
+          "frames": 16
+        },
+        {
+          "id": "provision-kitchen-worktable:2",
+          "objectId": "provision-kitchen-worktable",
+          "asset": "table",
+          "x": 337,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "provision-kitchen-water:3",
+          "objectId": "provision-kitchen-water",
+          "asset": "jar",
+          "x": 336,
+          "y": 145,
+          "width": 16,
+          "height": 16,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "provision-kitchen-worktable"
+        },
+        {
+          "id": "provision-study-table:provisionkitchen:4",
+          "objectId": "provision-study-table:provisionkitchen",
+          "asset": "table",
+          "x": 49,
+          "y": 219,
+          "width": 30,
+          "height": 21,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "provision-study:provisionkitchen:5",
+          "objectId": "provision-study:provisionkitchen",
+          "asset": "journal",
+          "x": 48,
+          "y": 215,
+          "width": 12,
+          "height": 10,
+          "depth": 241,
+          "frames": 1,
+          "supportId": "provision-study-table:provisionkitchen"
+        },
+        {
+          "id": "provision-kitchen-return:6",
+          "objectId": "provision-kitchen-return",
+          "asset": "doormat",
+          "x": 232,
+          "y": 281,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "provision-kitchen-pantry",
+          "x": 10,
+          "y": 10,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "provision-kitchen-oven",
+          "x": 3,
+          "y": 2,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "provision-kitchen-worktable",
+          "x": 21,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-study-table:provisionkitchen",
+          "x": 3,
+          "y": 14,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "provision-kitchen-pantry",
+          "kind": "native-art",
+          "asset": "provision-pantry-empty",
+          "x": 10,
+          "y": 10,
+          "w": 5,
+          "h": 3,
+          "activity": "provision-kitchen",
+          "bounds": {
+            "x": 10,
+            "y": 10,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "provision-kitchen-oven",
+          "kind": "oven",
+          "x": 3,
+          "y": 2,
+          "w": 2,
+          "h": 3,
+          "look": "Sanaa’s oven belongs to the working kitchen. This story checks the pantry plan rather than cooking instructions.",
+          "bounds": {
+            "x": 3,
+            "y": 2,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "provision-kitchen-worktable",
+          "kind": "table",
+          "x": 21,
+          "y": 10,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 21,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-kitchen-water",
+          "kind": "on-surface",
+          "asset": "jar",
+          "x": 21,
+          "y": 10,
+          "on": "provision-kitchen-worktable",
+          "offset": 0,
+          "activity": "provision-kitchen",
+          "bounds": {
+            "x": 21,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study-table:provisionkitchen",
+          "kind": "table",
+          "x": 3,
+          "y": 14,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 14,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study:provisionkitchen",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 14,
+          "on": "provision-study-table:provisionkitchen",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionkitchen",
+          "bounds": {
+            "x": 3,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-kitchen-return",
+          "kind": "doormat",
+          "x": 15,
+          "y": 17,
+          "solid": false,
+          "warp": {
+            "to": "provisionbread",
+            "x": 18,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 15,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "provision-kitchen-worktable",
+          "kind": "table",
+          "x": 336,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "provision-study-table:provisionkitchen",
+          "kind": "table",
+          "x": 48,
+          "y": 219,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "sanaacook",
+          "x": 15,
+          "y": 14,
+          "dir": "left",
+          "activity": "provision-kitchen",
+          "name": "Sanaa",
+          "look": "sanaacook",
+          "frame": 1108,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 216,
+          "depth": 240
+        }
+      ],
+      "start": {
+        "x": 15,
+        "y": 15,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-inspected-supported-kitchen; native-stock-plan-centre; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "provisionhome": {
+      "id": "provisionhome",
+      "mapId": "desert_marketplace:provisions:provisioner-home",
+      "districtId": "desert_marketplace:provisions",
+      "name": "Provisioner’s home",
+      "width": 26,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        ".........................."
+      ],
+      "sprites": [
+        {
+          "id": "provision-home-bed:0",
+          "objectId": "provision-home-bed",
+          "asset": "bed",
+          "x": 313,
+          "y": 65,
+          "width": 14,
+          "height": 31,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "provision-home-wardrobe:1",
+          "objectId": "provision-home-wardrobe",
+          "asset": "wardrobe",
+          "x": 264,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "provision-home-rug:2",
+          "objectId": "provision-home-rug",
+          "asset": "rug-green",
+          "x": 280,
+          "y": 144,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "provision-personal-table:3",
+          "objectId": "provision-personal-table",
+          "asset": "table",
+          "x": 161,
+          "y": 107,
+          "width": 30,
+          "height": 21,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "provision-personal-list:4",
+          "objectId": "provision-personal-list",
+          "asset": "provision-list-lentils",
+          "x": 160,
+          "y": 89,
+          "width": 32,
+          "height": 24,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "provision-personal-table"
+        },
+        {
+          "id": "provision-study-table:provisionhome:5",
+          "objectId": "provision-study-table:provisionhome",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "provision-study:provisionhome:6",
+          "objectId": "provision-study:provisionhome",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "provision-study-table:provisionhome"
+        },
+        {
+          "id": "provision-home-return:7",
+          "objectId": "provision-home-return",
+          "asset": "doormat",
+          "x": 200,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "provision-home-bed",
+          "x": 19,
+          "y": 3,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "provision-home-wardrobe",
+          "x": 16,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "provision-personal-table",
+          "x": 10,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "provision-study-table:provisionhome",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "provision-home-bed",
+          "kind": "bed",
+          "x": 19,
+          "y": 3,
+          "w": 2,
+          "h": 3,
+          "look": "Rami’s resting place is separate from his working list.",
+          "bounds": {
+            "x": 19,
+            "y": 3,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "provision-home-wardrobe",
+          "kind": "wardrobe",
+          "x": 16,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "look": "Rami keeps his clothes beside the bed.",
+          "bounds": {
+            "x": 16,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "provision-home-rug",
+          "kind": "rug",
+          "colour": "green",
+          "x": 17,
+          "y": 9,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 17,
+            "y": 9,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "provision-personal-table",
+          "kind": "table",
+          "x": 10,
+          "y": 7,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-personal-list",
+          "kind": "on-surface",
+          "asset": "provision-list-lentils",
+          "x": 10,
+          "y": 7,
+          "on": "provision-personal-table",
+          "offset": 0,
+          "activity": "provision-personal",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study-table:provisionhome",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The work cards and small supplies have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-study:provisionhome",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "provision-study-table:provisionhome",
+          "offset": 0,
+          "activity": "provision-study",
+          "study": "provisionhome",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "provision-home-return",
+          "kind": "doormat",
+          "x": 13,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "provisionbread",
+            "x": 40,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 13,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "provision-personal-table",
+          "kind": "table",
+          "x": 160,
+          "y": 107,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "provision-study-table:provisionhome",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "duhaplanner",
+          "x": 13,
+          "y": 10,
+          "dir": "left",
+          "activity": "provision-personal",
+          "name": "Duha",
+          "look": "duhaplanner",
+          "frame": 1124,
+          "width": 16,
+          "height": 24,
+          "xPx": 208,
+          "yPx": 152,
+          "depth": 176
+        }
+      ],
+      "start": {
+        "x": 13,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-inspected-supported-kitchen; native-stock-plan-centre; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
     }
   },
   "breadGrips": {
@@ -85547,7 +90574,13 @@
     "nawalscribe": "nawal_scribe",
     "salmatrader": "salma_trader",
     "usamahost": "usama_host",
-    "kamaltrader": "kamal_trader"
+    "kamaltrader": "kamal_trader",
+    "ramiprovisioner": "rami_provisioner",
+    "suhabaker": "suha_baker",
+    "bashirgrocer": "bashir_grocer",
+    "harungrainkeeper": "harun_grainkeeper",
+    "sanaacook": "sanaa_cook",
+    "duhaplanner": "duha_planner"
   },
   "peopleRows": [
     "amal",
@@ -85614,7 +90647,13 @@
     "nawalscribe",
     "salmatrader",
     "usamahost",
-    "kamaltrader"
+    "kamaltrader",
+    "ramiprovisioner",
+    "suhabaker",
+    "bashirgrocer",
+    "harungrainkeeper",
+    "sanaacook",
+    "duhaplanner"
   ],
   "wordIcons": {
     "sarir": {
@@ -86414,6 +91453,70 @@
     },
     "kam": {
       "asset": "market-how-many",
+      "crop": null
+    },
+    "basal": {
+      "asset": "provision-basal",
+      "crop": null
+    },
+    "jazar": {
+      "asset": "provision-jazar",
+      "crop": null
+    },
+    "tamatim": {
+      "asset": "provision-tamatim",
+      "crop": null
+    },
+    "ruzz": {
+      "asset": "provision-ruzz",
+      "crop": null
+    },
+    "adas": {
+      "asset": "provision-adas",
+      "crop": null
+    },
+    "ful": {
+      "asset": "provision-ful",
+      "crop": null
+    },
+    "batatis": {
+      "asset": "provision-batatis",
+      "crop": null
+    },
+    "milh": {
+      "asset": "provision-milh",
+      "crop": null
+    },
+    "sukkar": {
+      "asset": "provision-sukkar",
+      "crop": null
+    },
+    "zayt": {
+      "asset": "provision-zayt",
+      "crop": null
+    },
+    "kis": {
+      "asset": "provision-kis",
+      "crop": null
+    },
+    "salla": {
+      "asset": "provision-salla",
+      "crop": null
+    },
+    "matbakh": {
+      "asset": "provision-matbakh",
+      "crop": null
+    },
+    "badil": {
+      "asset": "provision-badil",
+      "crop": null
+    },
+    "mawjud": {
+      "asset": "provision-mawjud",
+      "crop": null
+    },
+    "baqqal": {
+      "asset": "provision-baqqal",
       "crop": null
     }
   }

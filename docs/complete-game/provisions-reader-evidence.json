@@ -1,0 +1,63 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "earlierCampaignFixtureAndOlderBackupDefault": true,
+  "restoredActualLessonCheckpoint": true,
+  "twentyWholeWordLessons": false,
+  "actualPreviousTrialGateAndSixConnectedPlaces": true,
+  "questionChoicesAllTaughtInPractisedModality": true,
+  "twoActualStockInspections": true,
+  "fourteenTurnsTwoActualRepeatsWrongReplyAndDeniedRecording": true,
+  "laterFamiliarWritingBeforeCurrentHelp": true,
+  "actualRenderedRequestPositions": [
+    0,
+    1
+  ],
+  "actualRenderedCountPositions": [
+    0,
+    1
+  ],
+  "publicBackupRestoreAndPartialReservationReload": true,
+  "wrongUnavailableFoodAndCountRecoverable": true,
+  "remainingStockOneAndTwoAndSingleKitchenRestock": true,
+  "fourRememberedReturnsLabelsChangeableListAndDiscovery": true,
+  "storyPreservesWordLetterTrialEvidence": true,
+  "freshCardsRefuseThenTwentyActualRecallControls": true,
+  "perfectTwentyWordTrialPartialReloadAndActualLibraryReturn": true,
+  "independentDemoSkipsRevealTrialReloadScopedReset": true,
+  "resetPreservesPreviousTrialBothPagesAndNormalStorage": true,
+  "failedProvisionArtRecovers": true,
+  "canvasCampaignRecoveryRendersGround": true,
+  "campaignGround": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "controlledClockAndMediaEnds": true,
+  "qualifiedReviewDurationSpeakingAndTransferComplete": false,
+  "errors": [],
+  "failedWordAndQuestionCannotAdvanceEarlierInterruptedRun": true,
+  "failedPromptReplyAndRepeatCannotAdvanceFinalRun": true,
+  "lessonCheckpoint": "Twenty actual reading lessons from the earlier isolated reader run, before the taught-choice change. That run completed the story/trial/demo but failed on Canvas campaign recovery. The final run restores those real lessons, plays all twenty independent recall questions with taught-only choices, and replays the complete district and recovery.",
+  "previousInterruptedAttempts": [
+    {
+      "failure": "Canvas MapLoader registered a WebGL pipeline without a pipeline manager.",
+      "resolution": "Runtime registration and ice-grass shader branch guarded; renderer unit tests and actual Canvas recovery pass."
+    },
+    {
+      "failure": "One resumed attempt exceeded a 20-second walking settle wait without a page error.",
+      "resolution": "No cause asserted and no movement or timeout change; diagnostic retry and final journey complete the same walk."
+    },
+    {
+      "failure": "Diagnostic retry required procedural ground sprites in the authored Tiled campaign and timed out.",
+      "resolution": "Driver checks populated visible authored layers or procedural tiles; final Canvas recovery has two visible authored layers and no page errors."
+    }
+  ],
+  "sceneCheckpoint": "Final kitchen centring and whole-number stock-picture scale."
+}

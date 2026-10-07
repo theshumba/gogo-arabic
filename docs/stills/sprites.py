@@ -727,6 +727,14 @@ G_CAST['salma_trader'] = dict(G_CAST['salwa_binder'], head='khimar', h=(171,137,
 G_CAST['usama_host'] = dict(G_CAST['basil_indexer'], head='ghutra', h=(221,208,171), H=(164,148,108), g=(130,98,76), G=(83,58,40), extras=['front','belt'])
 G_CAST['kamal_trader'] = dict(G_CAST['mazin_writer'], head='kufi', h=(164,174,145), H=(105,119,86), g=(115,128,158), G=(67,79,109), extras=['belt'])
 
+# Six native faceless Provision Lanes variants; earlier rows are preserved.
+G_CAST['rami_provisioner'] = dict(G_CAST['basil_indexer'], head='turban', h=(183,147,107), H=(124,88,58), g=(110,143,116), G=(67,96,73), extras=['imamah_tail','belt'])
+G_CAST['suha_baker'] = dict(G_CAST['abir_conservator'], head='wrap', h=(196,176,136), H=(138,117,78), g=(141,98,111), G=(92,56,68), extras=['pin','front'])
+G_CAST['bashir_grocer'] = dict(G_CAST['rashid_captain'], head='ghutra', h=(195,203,185), H=(135,151,122), g=(137,112,85), G=(87,67,45), extras=['front','belt'])
+G_CAST['harun_grainkeeper'] = dict(G_CAST['salim_learner'], head='kufi', h=(152,135,112), H=(96,77,56), g=(133,152,177), G=(84,105,131), extras=['belt'])
+G_CAST['sanaa_cook'] = dict(G_CAST['farah_archivist'], head='khimar', h=(126,151,166), H=(75,101,117), g=(183,155,114), G=(124,99,64), extras=['khimar','front'])
+G_CAST['duha_planner'] = dict(G_CAST['wafa_learner'], head='shayla', h=(159,140,177), H=(102,80,126), g=(104,136,130), G=(61,88,81), extras=['tail','pin'])
+
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 

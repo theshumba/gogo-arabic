@@ -3231,5 +3231,254 @@
         "attempts": []
       }
     }
+  },
+  "provision-one-alternative": {
+    "map": "provisionsquare",
+    "player": {
+      "x": 31,
+      "y": 30,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "talking",
+        "inspected": [
+          "lentils",
+          "potatoes"
+        ],
+        "confirmed": [
+          "lentils"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "provision-agreed-plan": {
+    "map": "provisionsquare",
+    "player": {
+      "x": 31,
+      "y": 30,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "reserving",
+        "inspected": [
+          "lentils",
+          "potatoes"
+        ],
+        "confirmed": [
+          "lentils",
+          "potatoes"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "provision-stocked-plan": {
+    "map": "provisionsquare",
+    "player": {
+      "x": 31,
+      "y": 30,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "stocked",
+        "inspected": [
+          "lentils",
+          "potatoes"
+        ],
+        "confirmed": [
+          "lentils",
+          "potatoes"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [
+          "lentils",
+          "potatoes"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "provision-grain-reserved": {
+    "map": "provisiongrain",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "reserving",
+        "inspected": [
+          "lentils",
+          "potatoes"
+        ],
+        "confirmed": [
+          "lentils",
+          "potatoes"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [
+          "lentils"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "provision-grocer-reserved": {
+    "map": "provisiongrocer",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "ready",
+        "inspected": [
+          "lentils",
+          "potatoes"
+        ],
+        "confirmed": [
+          "lentils",
+          "potatoes"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [
+          "lentils",
+          "potatoes"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "provision-kitchen-stocked": {
+    "map": "provisionkitchen",
+    "player": {
+      "x": 15,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "stocked",
+        "inspected": [
+          "lentils",
+          "potatoes"
+        ],
+        "confirmed": [
+          "lentils",
+          "potatoes"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [
+          "lentils",
+          "potatoes"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "provision-personal-potatoes": {
+    "map": "provisionhome",
+    "player": {
+      "x": 13,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "provisions": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reserved": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": "batatis",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
   }
 }

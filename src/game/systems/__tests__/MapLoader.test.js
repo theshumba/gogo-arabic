@@ -33,6 +33,18 @@ describe('MapLoader', () => {
     mapLoader = new MapLoader(scene);
   });
 
+  describe('renderer support',()=>{
+    it('renders ordinary ground and ice grass without WebGL pipelines',()=>{
+      scene.renderer={};const loader=new MapLoader(scene);
+      expect(()=>loader.create({buildMap:()=>[[0,3],[1,2]],objects:[],exits:[]},2,2)).not.toThrow();
+      expect(loader.groundSprites.length).toBeGreaterThanOrEqual(4);
+      for(const sprite of loader.groundSprites)expect(sprite.setPipeline).not.toHaveBeenCalled();
+    });
+    it('retains the shader registration for a WebGL renderer',()=>{
+      expect(scene.renderer.pipelines.add).toHaveBeenCalledWith('ReplaceColor',expect.any(Object));
+    });
+  });
+
   describe('create()', () => {
     it('should create wall collision group', () => {
       const mockZone = {

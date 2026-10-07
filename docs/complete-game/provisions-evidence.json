@@ -1,0 +1,39 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "earlierCampaignFixtureAndOlderBackupDefault": true,
+  "restoredActualLessonCheckpoint": false,
+  "twentyWholeWordLessons": true,
+  "actualPreviousTrialGateAndSixConnectedPlaces": true,
+  "failedWordQuestionReplyAndRepeatCannotAdvance": true,
+  "twoActualStockInspections": true,
+  "fourteenTurnsTwoActualRepeatsWrongReplyAndDeniedRecording": true,
+  "laterFamiliarWritingBeforeCurrentHelp": false,
+  "actualRenderedRequestPositions": [
+    0,
+    1
+  ],
+  "actualRenderedCountPositions": [
+    0,
+    1
+  ],
+  "publicBackupRestoreAndPartialReservationReload": true,
+  "wrongUnavailableFoodAndCountRecoverable": true,
+  "remainingStockOneAndTwoAndSingleKitchenRestock": true,
+  "fourRememberedReturnsLabelsChangeableListAndDiscovery": true,
+  "storyPreservesWordLetterTrialEvidence": true,
+  "freshCardsRefuseThenTwentyActualRecallControls": true,
+  "perfectTwentyWordTrialPartialReloadAndActualLibraryReturn": true,
+  "independentDemoSkipsRevealTrialReloadScopedReset": true,
+  "resetPreservesPreviousTrialBothPagesAndNormalStorage": true,
+  "failedProvisionArtRecovers": true,
+  "controlledClockAndMediaEnds": true,
+  "qualifiedReviewDurationSpeakingAndTransferComplete": false,
+  "errors": [],
+  "sceneCheckpoint": "Before Sanaa moved one square left and the kitchen still arrival moved down one square; final reader and production journeys cover that adjustment.",
+  "initialDriverFailure": "The gate assertion expected \u201cComplete the Caravan Market trial\u201d; the actual guarded message says \u201cFinish Qasim\u2019s Caravan Market word trial\u201d. The corrected driver passed without a gate-code change."
+}

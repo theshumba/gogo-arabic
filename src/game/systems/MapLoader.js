@@ -638,7 +638,9 @@ export class MapLoader {
       this._autotileDebug = new URLSearchParams(window.location.search).get('autotileDebug') === '1';
     }
 
-    scene.renderer.pipelines.add('ReplaceColor', new ReplaceColorPipeline(scene.game));
+    // Canvas fallback has no shader pipeline manager. Keep ordinary tiles usable.
+    this.colorPipelineEnabled=Boolean(scene.renderer?.pipelines?.add);
+    if(this.colorPipelineEnabled)scene.renderer.pipelines.add('ReplaceColor', new ReplaceColorPipeline(scene.game));
   }
 
   /**
@@ -807,7 +809,7 @@ export class MapLoader {
         } else if (tileType === WATER) {
           sprite = this.scene.add.image(px, py, 'tile-sand');
           sprite.setTint(0x50b0d8);
-        } else if (tileType === ICE_GRASS) {
+        } else if (tileType === ICE_GRASS && this.colorPipelineEnabled) {
           sprite = this.scene.add.image(px, py, 'grass-ice');
         } else {
           sprite = this.scene.add.image(px, py, 'tile-sand');
@@ -1073,7 +1075,7 @@ export class MapLoader {
     sprite.setScale(KENMI_SCALE);
     sprite._debugMethod = '_renderGrassTile';
 
-    if (tileType === ICE_GRASS) { 
+    if (tileType === ICE_GRASS && this.colorPipelineEnabled) {
       //paint in white and let the shader recolor it, so the same tile can be used for both snow and desert biomes with different tints
       sprite.setPipeline('ReplaceColor');
       const pipeline = sprite.pipeline;

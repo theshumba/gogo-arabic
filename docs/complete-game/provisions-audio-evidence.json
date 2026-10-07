@@ -1,0 +1,217 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 34,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3166/gogo-arabic",
+  "clips": [
+    {
+      "id": "basal",
+      "duration": 0.818458,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/basal.wav"
+    },
+    {
+      "id": "jazar",
+      "duration": 0.825896,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/jazar.wav"
+    },
+    {
+      "id": "tamatim",
+      "duration": 0.784626,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/tamatim.wav"
+    },
+    {
+      "id": "ruzz",
+      "duration": 0.442086,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/ruzz.wav"
+    },
+    {
+      "id": "adas",
+      "duration": 0.860408,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/adas.wav"
+    },
+    {
+      "id": "ful",
+      "duration": 0.679274,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/ful.wav"
+    },
+    {
+      "id": "batatis",
+      "duration": 0.982812,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/batatis.wav"
+    },
+    {
+      "id": "milh",
+      "duration": 0.795782,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/milh.wav"
+    },
+    {
+      "id": "sukkar",
+      "duration": 0.910839,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/sukkar.wav"
+    },
+    {
+      "id": "zayt",
+      "duration": 0.768209,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/zayt.wav"
+    },
+    {
+      "id": "kis",
+      "duration": 0.645533,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/kis.wav"
+    },
+    {
+      "id": "salla",
+      "duration": 0.608345,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/salla.wav"
+    },
+    {
+      "id": "matbakh",
+      "duration": 0.830794,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/matbakh.wav"
+    },
+    {
+      "id": "badil",
+      "duration": 0.843492,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/badil.wav"
+    },
+    {
+      "id": "mawjud",
+      "duration": 0.993288,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mawjud.wav"
+    },
+    {
+      "id": "baqqal",
+      "duration": 0.808662,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/baqqal.wav"
+    },
+    {
+      "id": "prWant",
+      "duration": 1.051156,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prWant.wav"
+    },
+    {
+      "id": "prCount",
+      "duration": 1.783175,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prCount.wav"
+    },
+    {
+      "id": "prRice",
+      "duration": 1.161633,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prRice.wav"
+    },
+    {
+      "id": "prOnions",
+      "duration": 1.266122,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prOnions.wav"
+    },
+    {
+      "id": "prNoRice",
+      "duration": 3.153288,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prNoRice.wav"
+    },
+    {
+      "id": "prNoOnions",
+      "duration": 3.699048,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prNoOnions.wav"
+    },
+    {
+      "id": "prHaveLentils",
+      "duration": 1.794649,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prHaveLentils.wav"
+    },
+    {
+      "id": "prHaveRice",
+      "duration": 1.627483,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prHaveRice.wav"
+    },
+    {
+      "id": "prHavePotatoes",
+      "duration": 1.864263,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prHavePotatoes.wav"
+    },
+    {
+      "id": "prHaveOnions",
+      "duration": 1.736553,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prHaveOnions.wav"
+    },
+    {
+      "id": "prOfferLentils",
+      "duration": 2.077642,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prOfferLentils.wav"
+    },
+    {
+      "id": "prOfferPotatoes",
+      "duration": 2.333061,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prOfferPotatoes.wav"
+    },
+    {
+      "id": "prYesLentils",
+      "duration": 2.018776,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prYesLentils.wav"
+    },
+    {
+      "id": "prYesPotatoes",
+      "duration": 2.297415,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prYesPotatoes.wav"
+    },
+    {
+      "id": "prTwo",
+      "duration": 1.382222,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prTwo.wav"
+    },
+    {
+      "id": "prFour",
+      "duration": 2.444036,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prFour.wav"
+    },
+    {
+      "id": "prLentilOrder",
+      "duration": 2.478866,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prLentilOrder.wav"
+    },
+    {
+      "id": "prPotatoOrder",
+      "duration": 3.848844,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/prPotatoOrder.wav"
+    }
+  ],
+  "localBuildVersion": "3940129205a0"
+}

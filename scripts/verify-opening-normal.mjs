@@ -1,6 +1,7 @@
 import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import {openingBrowser} from './opening-browser-helpers.mjs';
 import { WORDS, PHRASES, LETTERS, DISTRICT } from '../experiments/five/shared/data.js';
 
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131';
@@ -123,11 +124,15 @@ const dialog = () => page.getByRole('dialog', { name: 'Opening moment' });
 async function answerQuestion({ wrong = false, reveal = false } = {}) {
   const question = page.locator('[data-opening-question]'); await question.waitFor();
   const id = await question.getAttribute('data-opening-question'), modality = await question.getAttribute('data-modality');
+  const choices=await question.locator('[data-opening-choice]').evaluateAll(items=>items.map(el=>el.dataset.openingChoice));
+  assert.ok(choices.length>0&&choices.includes(id));const learned=(await state()).opening.words;
+  assert.ok(choices.every(choice=>learned[choice]?.taughtAt&&learned[choice].modalities?.[modality]?.taughtAt),'Every visible choice has teaching evidence in this modality');
   if (modality === 'listen') await question.getByRole('button', { name: 'Hear the question', exact: true }).click();
   if (reveal) await question.getByRole('button', { name: 'Show the word and meaning', exact: true }).click();
   const correct = question.getByRole('button', { name: modality === 'read' ? WORDS[id].ar : WORDS[id].en, exact: true });
   if (wrong) await question.locator('button').filter({ has: page.locator('[lang="ar"], img') }).filter({ hasNotText: modality === 'read' ? WORDS[id].ar : WORDS[id].en }).first().click();
   else await correct.click();
+  if(choices.length===1){await question.getByText('Practised with support.',{exact:true}).waitFor();assert.equal((await state()).opening.words[id].modalities[modality].independent,0);}
   await question.getByRole('button', { name: 'Continue', exact: true }).click();
   return id;
 }
@@ -252,9 +257,9 @@ try {
   await page.getByText('Opening art could not load: opening:ground:bedroom. Your saved progress is unchanged.', { exact: true }).waitFor();
   assert.deepEqual((await state()).opening, beforeFailure);
   await page.getByRole('button', { name: 'Return to the campaign', exact: true }).click();
-  await page.waitForFunction(() => window.__PHASER_GAME__?.scene.isActive('WorldScene'));
+  await openingBrowser(page).campaignReady();
   assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', viewports: [[390, 844], [1280, 800]], profile, freshTitleEntry: true, realTapJourney: true, taught, sixLetters: profile === 'beginner', readingSign: true, syntheticMicrophoneRecordingAndReplay: profile !== 'letters', microphoneTracksEndedBeforeReload: profile !== 'letters', microphoneDenialAllowsContinue: profile === 'letters', optionalSpeechNeverScored: true, wordModalitiesSeparate: true, modelPlaybackMockedForStoryRun: true, delayedReadinessTestClock: true, perfectCalmTrial: true, reloadMidTrial: true, roadOpened: true, duplicateTrialConsequencePrevented: true, legacyCampaignFieldsUnchangedDuringOpening: true, failedArtPreservesOpening: true, returnsAfterFailedArt: true, errors, screenshots: output };
+  const result = { browser: 'Firefox', viewports: [[390, 844], [1280, 800]], profile, freshTitleEntry: true, realTapJourney: true, taught, sixLetters: profile === 'beginner', readingSign: true, syntheticMicrophoneRecordingAndReplay: profile !== 'letters', microphoneTracksEndedBeforeReload: profile !== 'letters', microphoneDenialAllowsContinue: profile === 'letters', optionalSpeechNeverScored: true, wordModalitiesSeparate: true, onlyTaughtChoicesInPractisedModality: true, onlyWordReviewStaysSupported: true, modelPlaybackMockedForStoryRun: true, delayedReadinessTestClock: true, perfectCalmTrial: true, reloadMidTrial: true, roadOpened: true, duplicateTrialConsequencePrevented: true, legacyCampaignFieldsUnchangedDuringOpening: true, failedArtPreservesOpening: true, returnsAfterFailedArt: true, errors, screenshots: output };
   await fs.writeFile(`${output}/result.json`, JSON.stringify(result, null, 2) + '\n'); console.log(JSON.stringify(result));
 } catch (error) {
   await page.screenshot({ path: `${output}/failure.png` }).catch(() => {});

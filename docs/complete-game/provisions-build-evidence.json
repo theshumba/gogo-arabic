@@ -1,0 +1,44 @@
+{
+  "browser": "Firefox",
+  "mode": "demo",
+  "trialControlsAreDemoBypasses": true,
+  "localProductionBuild": true,
+  "buildVersion": "3940129205a0",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "fourteenTurnsTwoActualRepeatsAndWrittenReplies": true,
+  "actualRenderedRequestPositions": [
+    0,
+    1
+  ],
+  "actualRenderedCountPositions": [
+    0,
+    1
+  ],
+  "allNativePlaces": 92,
+  "twoActualStockInspections": true,
+  "wrongFoodAndCountRecoveryAndPartialReload": true,
+  "remainingShopStockAndSingleKitchenRestock": true,
+  "fourActualSupportedLabelExamples": true,
+  "rememberedReturnsStockDiscoveryAndChangeablePersonalList": true,
+  "independentSkipsRevealTrialReloadScopedReset": true,
+  "resetPreservesPreviousTrialAndBothPages": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 1365,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "broaderRunContext": "Earlier district activities retain prior separate evidence; this run visits all 92 places and exercises the Provision Lanes.",
+  "qualifiedLanguageAndHumanLearnerReview": "pending",
+  "modules": 1956,
+  "precachedFiles": 3078,
+  "existingBuildWarnings": [
+    "Large legacy chunks",
+    "Mixed static/dynamic audioConfig import"
+  ],
+  "fullRegressionSuiteAndNewRootPathProductionBuild": "not run at this checkpoint",
+  "launcher": "The root launcher and Desktop pointer are executable and shell syntax checked; the same build and loopback URL passed disposable Firefox. OS launching in the owner\u2019s profile has not been exercised.",
+  "developmentServerWarnings": "Direct public audio-manifest import warnings remain in the development server; normal source journeys and final production requests pass."
+}

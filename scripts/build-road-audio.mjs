@@ -1,3 +1,5 @@
+import {PROVISIONS_WORDS} from '../src/data/oasis/provisionsCurriculum.js';
+import {PROVISIONS_LINES} from '../src/data/oasis/provisions.js';
 import {MARKET_ARRIVAL_WORDS} from '../src/data/oasis/marketArrivalCurriculum.js';
 import {MARKET_ARRIVAL_LINES} from '../src/data/oasis/marketArrival.js';
 import {ARCHIVES_WORDS} from '../src/data/oasis/archivesCurriculum.js';
@@ -35,8 +37,9 @@ const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
 const observatoryLines={...OBSERVATORY_WORDS,...OBSERVATORY_LINES};
 const archiveLines={...ARCHIVES_WORDS,...ARCHIVES_LINES};
+const provisionLines={...PROVISIONS_WORDS,...PROVISIONS_LINES};
 const marketArrivalLines={...MARKET_ARRIVAL_WORDS,...MARKET_ARRIVAL_LINES};
-const lines = { ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const lines = { ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -84,3 +87,5 @@ writeFileSync(new URL('observatory-manifest.json',root),JSON.stringify(Object.fr
 writeFileSync(new URL('archives-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(archiveLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 
 writeFileSync(new URL('market-arrival-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(marketArrivalLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+
+writeFileSync(new URL('provisions-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(provisionLines).map(id=>[id,manifest[id]])),null,2)+'\n');

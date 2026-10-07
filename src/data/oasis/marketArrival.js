@@ -95,6 +95,6 @@ export function marketArrivalObjective(map,s=freshMarketArrival(),facts={}){
  if(s.phase==='talking')return 'Confirm both requests with Nawal at the order desk.';
  if(s.phase==='sorting')return 'Match the red and blue parcel groups at the yard sorting bench.';
  if(s.phase==='ready')return 'Ask Qasim to dispatch the two checked consignments.';
- if(facts.marketArrivalPassed)return 'Your trial is remembered. Visit the customers or return to the Library.';
+ if(facts.marketArrivalPassed)return map==='marketcartroad'?'The eastern road leads to the Provision Lanes. The west road returns to the Caravan Market.':'Your trial is remembered. Visit the customers, then follow the eastern cart road to the Provision Lanes.';
  return s.readings.length<4?'Study Nawal’s four short labels at the order desk.':'Meet Qasim for the Caravan Market word trial.';
 }

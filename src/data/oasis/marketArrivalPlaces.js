@@ -23,12 +23,13 @@ export const MARKET_ARRIVAL_SPACES={
   ...[[8,10],[30,7],[56,13],[15,37],[50,37]].map(([x,y],i)=>({id:'market-arrival-palm:'+i,kind:'palm',x,y,w:2,look:'Palms frame the working road without blocking the carts.'})),
   exit('market-library-return',4,29,'librarymarketroad',55,29,'left'),exit('market-cart-path',61,29,'marketcartroad',7,29,'right'),
  ],people:[{id:'qasimdispatcher',x:32,y:28,dir:'left',activity:'market-dispatcher'}]},
- marketcartroad:{name:MARKET_ARRIVAL_NAMES.marketcartroad,districtId,w:64,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:26,y:28,dir:'up'},boundaryOpenings:[{x:0,y:26,w:9,h:8}],ground:ground(64,44,[[0,27,49,6],[20,16,5,17],[37,15,5,18],[16,15,29,5]]),objects:[
+ marketcartroad:{name:MARKET_ARRIVAL_NAMES.marketcartroad,districtId,w:64,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:26,y:28,dir:'up'},boundaryOpenings:[{x:0,y:26,w:9,h:8},{x:55,y:26,w:9,h:8}],ground:ground(64,44,[[0,27,64,6],[20,16,5,17],[37,15,5,18],[16,15,29,5]]),objects:[
   front('market-inn-front',16,8,'marketcaravanserai',15,15,true),front('market-home-front',38,9,'markettraderhome',13,14),
   art('market-rest-cart','caravan-cart',28,22,3,2,{look:'Salma keeps a second cart parked clear of the road. The destination marks belong to the order, not the cart.'}),
   ...study('marketcartroad',33,30),table('market-route-table',18,28),item('market-route-note','market-route-note',18,28,'market-route-table','market-discover'),
   ...[[8,12],[45,10],[53,25],[15,38]].map(([x,y],i)=>({id:'market-road-palm:'+i,kind:'palm',x,y,w:2,look:'Palms frame the working road without blocking the carts.'})),
   exit('market-yard-return',4,29,'marketarrival',59,29,'left'),
+  {...exit('market-provision-path',58,29,'provisionsquare',7,29,'right'),requires:['marketArrivalPassed'],gateMessage:'Finish Qasim’s Caravan Market word trial, then follow this road to the Provision Lanes.'},
  ],people:[{id:'salmatrader',x:27,y:26,dir:'right',activity:'market-road'}]},
  marketweighhouse:inside('marketweighhouse',28,20,[
   {id:'market-weigh-window',kind:'window',x:21,y:1,look:'The high window lights the balance bench.'},art('market-scale-bench','market-scales-empty',9,7,5,3,{activity:'market-weigh'}),

@@ -1232,42 +1232,54 @@
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:provisions",
       "purpose": "Compare food quantities and substitute for unavailable stock",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:bread-lane",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:provisions",
       "purpose": "Support compare food quantities and substitute for unavailable stock at bread lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:grocer-shop",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:provisions",
       "purpose": "Support compare food quantities and substitute for unavailable stock at grocer shop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:grain-store",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:provisions",
       "purpose": "Support compare food quantities and substitute for unavailable stock at grain store",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:kitchen",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:provisions",
       "purpose": "Support compare food quantities and substitute for unavailable stock at kitchen",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:provisioner-home",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:provisions",
       "purpose": "Support compare food quantities and substitute for unavailable stock at provisioner home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:makers-court",
@@ -3186,48 +3198,6 @@
       "demoRequires": "built-and-safe",
       "return": true,
       "kind": "world-connection"
-    },
-    {
-      "from": "desert_marketplace:provisions:produce-square",
-      "to": "desert_marketplace:provisions:bread-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:provisions:produce-square",
-      "to": "desert_marketplace:provisions:grocer-shop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:provisions:produce-square",
-      "to": "desert_marketplace:provisions:grain-store",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:provisions:produce-square",
-      "to": "desert_marketplace:provisions:kitchen",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:provisions:produce-square",
-      "to": "desert_marketplace:provisions:provisioner-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:arrival:arrival-yard",
-      "to": "desert_marketplace:provisions:produce-square",
-      "normalRequires": "desert_marketplace:arrival:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
     },
     {
       "from": "desert_marketplace:crafts:makers-court",
@@ -7686,6 +7656,23 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "desert_marketplace:arrival:cart-road",
+      "to": "desert_marketplace:provisions:produce-square",
+      "kind": "native-door-or-path",
+      "portal": "market-provision-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "marketArrivalPassed"
+      ]
+    },
+    {
       "from": "desert_marketplace:arrival:weigh-house",
       "to": "desert_marketplace:arrival:arrival-yard",
       "kind": "native-door-or-path",
@@ -7735,6 +7722,160 @@
       "arrival": {
         "x": 39,
         "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:produce-square",
+      "to": "desert_marketplace:provisions:grocer-shop",
+      "kind": "native-door-or-path",
+      "portal": "provision-grocer-front:door:16",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:produce-square",
+      "to": "desert_marketplace:provisions:grain-store",
+      "kind": "native-door-or-path",
+      "portal": "provision-grain-front:door:44",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:produce-square",
+      "to": "desert_marketplace:arrival:cart-road",
+      "kind": "native-door-or-path",
+      "portal": "provision-market-return",
+      "arrival": {
+        "x": 55,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:produce-square",
+      "to": "desert_marketplace:provisions:bread-lane",
+      "kind": "native-door-or-path",
+      "portal": "provision-bread-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:bread-lane",
+      "to": "desert_marketplace:provisions:kitchen",
+      "kind": "native-door-or-path",
+      "portal": "provision-kitchen-front:door:18",
+      "arrival": {
+        "x": 15,
+        "y": 16,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:bread-lane",
+      "to": "desert_marketplace:provisions:provisioner-home",
+      "kind": "native-door-or-path",
+      "portal": "provision-home-front:door:40",
+      "arrival": {
+        "x": 13,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:bread-lane",
+      "to": "desert_marketplace:provisions:produce-square",
+      "kind": "native-door-or-path",
+      "portal": "provision-square-return",
+      "arrival": {
+        "x": 59,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:grocer-shop",
+      "to": "desert_marketplace:provisions:produce-square",
+      "kind": "native-door-or-path",
+      "portal": "provision-grocer-return",
+      "arrival": {
+        "x": 16,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:grain-store",
+      "to": "desert_marketplace:provisions:produce-square",
+      "kind": "native-door-or-path",
+      "portal": "provision-grain-return",
+      "arrival": {
+        "x": 44,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:kitchen",
+      "to": "desert_marketplace:provisions:bread-lane",
+      "kind": "native-door-or-path",
+      "portal": "provision-kitchen-return",
+      "arrival": {
+        "x": 18,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:provisions:provisioner-home",
+      "to": "desert_marketplace:provisions:bread-lane",
+      "kind": "native-door-or-path",
+      "portal": "provision-home-return",
+      "arrival": {
+        "x": 40,
+        "y": 16,
         "dir": "down"
       },
       "safeEntry": "see-actual-native-portals",
@@ -8241,7 +8382,10 @@
         "record": "desert_marketplace:provisions:demo-trial",
         "open": "desert_marketplace:crafts"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "provisionsPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:story",
