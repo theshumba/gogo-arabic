@@ -1,0 +1,126 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 19,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3131",
+  "clips": [
+    {
+      "id": "ghurfa",
+      "duration": 0.61678,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/ghurfa.wav"
+    },
+    {
+      "id": "kursi",
+      "duration": 0.870113,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/kursi.wav"
+    },
+    {
+      "id": "raff",
+      "duration": 0.419501,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/raff.wav"
+    },
+    {
+      "id": "risala",
+      "duration": 0.720317,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/risala.wav"
+    },
+    {
+      "id": "qiraa",
+      "duration": 0.639501,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/qiraa.wav"
+    },
+    {
+      "id": "kitaba",
+      "duration": 0.656689,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/kitaba.wav"
+    },
+    {
+      "id": "shay",
+      "duration": 0.552562,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/shay.wav"
+    },
+    {
+      "id": "hadha",
+      "duration": 0.568254,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/hadha.wav"
+    },
+    {
+      "id": "hadhihi",
+      "duration": 0.649524,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/hadhihi.wav"
+    },
+    {
+      "id": "kabir",
+      "duration": 0.761179,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/kabir.wav"
+    },
+    {
+      "id": "saghir",
+      "duration": 0.974512,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/saghir.wav"
+    },
+    {
+      "id": "jadid",
+      "duration": 0.918231,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/jadid.wav"
+    },
+    {
+      "id": "qadim",
+      "duration": 0.747392,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/qadim.wav"
+    },
+    {
+      "id": "libWantRead",
+      "duration": 2.420816,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/libWantRead.wav"
+    },
+    {
+      "id": "libWantWrite",
+      "duration": 2.211837,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/libWantWrite.wav"
+    },
+    {
+      "id": "libWantWater",
+      "duration": 1.231293,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/libWantWater.wav"
+    },
+    {
+      "id": "libToRead",
+      "duration": 1.91619,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/libToRead.wav"
+    },
+    {
+      "id": "libToWrite",
+      "duration": 1.90458,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/libToWrite.wav"
+    },
+    {
+      "id": "libToTea",
+      "duration": 1.556281,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/libToTea.wav"
+    }
+  ]
+}

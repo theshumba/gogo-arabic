@@ -1,0 +1,154 @@
+{
+  "ghurfa": {
+    "file": "ghurfa.wav",
+    "ar": "غُرْفَةٌ",
+    "source": "src/data/vocabulary.json#num_3.exampleSentence; authored singular nominative",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kursi": {
+    "file": "kursi.wav",
+    "ar": "كُرْسِيٌّ",
+    "source": "src/data/vocabulary.json#sit_1.exampleSentence; authored nominative",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "raff": {
+    "file": "raff.wav",
+    "ar": "رَفٌّ",
+    "source": "authored fusha teaching noun; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "risala": {
+    "file": "risala.wav",
+    "ar": "رِسَالَةٌ",
+    "source": "src/data/vocabulary.json#write_1.exampleSentence; authored nominative",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qiraa": {
+    "file": "qiraa.wav",
+    "ar": "قِرَاءَةٌ",
+    "source": "src/data/vocabulary.json#glasses_w11.exampleSentence; authored nominative",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kitaba": {
+    "file": "kitaba.wav",
+    "ar": "كِتَابَةٌ",
+    "source": "authored fusha teaching noun; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "shay": {
+    "file": "shay.wav",
+    "ar": "شَايٌ",
+    "source": "authored fusha teaching noun; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hadha": {
+    "file": "hadha.wav",
+    "ar": "هٰذَا",
+    "source": "src/data/vocabulary.json#small_1.exampleSentence",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hadhihi": {
+    "file": "hadhihi.wav",
+    "ar": "هٰذِهِ",
+    "source": "authored fusha teaching noun; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kabir": {
+    "file": "kabir.wav",
+    "ar": "كَبِيرٌ",
+    "source": "src/data/vocabulary.json#big_1",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "saghir": {
+    "file": "saghir.wav",
+    "ar": "صَغِيرٌ",
+    "source": "src/data/vocabulary.json#small_1",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jadid": {
+    "file": "jadid.wav",
+    "ar": "جَدِيدٌ",
+    "source": "src/data/vocabulary.json#new_1",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qadim": {
+    "file": "qadim.wav",
+    "ar": "قَدِيمٌ",
+    "source": "src/data/vocabulary.json#old_1",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "libWantRead": {
+    "file": "libWantRead.wav",
+    "ar": "أُرِيدُ غُرْفَةً لِلْقِرَاءَةِ.",
+    "source": "authored original fusha Library entrance dialogue; docs/complete-game/library-entrance.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "libWantWrite": {
+    "file": "libWantWrite.wav",
+    "ar": "أُرِيدُ كِتَابَةَ رِسَالَةٍ.",
+    "source": "authored original fusha Library entrance dialogue; docs/complete-game/library-entrance.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "libWantWater": {
+    "file": "libWantWater.wav",
+    "ar": "أُرِيدُ مَاءً.",
+    "source": "authored original fusha Library entrance dialogue; docs/complete-game/library-entrance.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "libToRead": {
+    "file": "libToRead.wav",
+    "ar": "إِلَى غُرْفَةِ الْقِرَاءَةِ.",
+    "source": "authored original fusha Library entrance dialogue; docs/complete-game/library-entrance.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "libToWrite": {
+    "file": "libToWrite.wav",
+    "ar": "إِلَى غُرْفَةِ الْكِتَابَةِ.",
+    "source": "authored original fusha Library entrance dialogue; docs/complete-game/library-entrance.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "libToTea": {
+    "file": "libToTea.wav",
+    "ar": "إِلَى غُرْفَةِ الشَّايِ.",
+    "source": "authored original fusha Library entrance dialogue; docs/complete-game/library-entrance.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

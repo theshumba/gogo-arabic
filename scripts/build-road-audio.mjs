@@ -1,3 +1,5 @@
+import { LIBRARY_WORDS } from '../src/data/oasis/libraryEntranceCurriculum.js';
+import { LIBRARY_LINES } from '../src/data/oasis/libraryEntrance.js';
 import { CARAVAN_AUDIO } from '../src/data/oasis/caravanCurriculum.js';
 import { SCHOLARS_AUDIO } from '../src/data/oasis/scholarsCurriculum.js';
 import { SOUK_AUDIO } from '../src/data/oasis/soukCurriculum.js';
@@ -15,7 +17,8 @@ import { SPRING_AUDIO } from '../src/data/oasis/springCurriculum.js';
 const root = new URL('../public/assets/opening/audio/', import.meta.url);
 const roadLines = { tibn: ROAD_WORDS.tibn, l_nun: { ar: 'نُون', source: 'authored Arabic letter name, pending native review; letter identity src/data/alphabet.json#nun', review: 'pending-native-review' } };
 const groveLines = { ...Object.fromEntries(Object.entries(GROVE_WORDS).filter(([id]) => id !== 'nabta')), ...Object.fromEntries([['l_ta_marbuta', 'تَاء مَرْبُوطَة'], ['l_lam', 'لَام'], ['l_mim', 'مِيم'], ['l_ra', 'رَاء']].map(([id, ar]) => [id, { ar, source: 'authored Arabic letter name from the approved letter path; native review pending' }])) };
-const lines = { ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
+const lines = { ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -30,7 +33,7 @@ function hasSamples(path) {
 const manifest = {};
 for (const [id, line] of Object.entries(lines)) {
   const file = `${id}.wav`, path = new URL(file, root);
-  if (!hasSamples(path)) {
+  if (!hasSamples(path) || (process.env.GOGO_REBUILD_AUDIO || '').split(',').includes(id)) {
     const scratch = mkdtempSync('/private/tmp/gogo-road-voice-');
     const spoken = `${scratch}/${id}.aiff`, converted = `${scratch}/${id}.wav`;
     execFileSync('/usr/bin/say', ['-v', 'Majed', '-r', '150', '-o', spoken, line.ar]);
@@ -49,4 +52,5 @@ writeFileSync(new URL('souk-manifest.json',root), JSON.stringify(Object.fromEntr
 writeFileSync(new URL('souk-market-manifest.json',root), JSON.stringify(Object.fromEntries(Object.keys(MARKET_LINES).map((id) => [id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('scholars-manifest.json',root), JSON.stringify(Object.fromEntries(Object.keys(SCHOLARS_AUDIO).map((id) => [id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('caravan-manifest.json',root), JSON.stringify(Object.fromEntries(Object.keys(CARAVAN_AUDIO).map(id=>[id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('library-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(libraryLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 console.log(`${Object.keys(manifest).length} local development clips; native review pending.`);

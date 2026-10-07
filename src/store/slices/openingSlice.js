@@ -19,6 +19,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   },
   setOpeningProfile(state, { payload }) { if (['beginner', 'letters', 'reader'].includes(payload)) { state.profile = payload; state.showSupport = payload !== 'reader'; } },
   setOpeningSupport(state, { payload }) { state.showSupport = Boolean(payload); },
+  rememberLibraryEntrance(state) {if(state.facts.oasisMasterPassed)state.facts.libraryEntranceReady=true;},
   rememberCaravanSurvey(state) {if(state.facts.scholarsPassed)state.facts.caravanSurveyed=true;},
   setOpeningFact(state, { payload }) {
     if (['errand', 'metMum', 'greetedFatima', 'readSign'].includes(payload)) state.facts[payload] = true;
@@ -102,3 +103,5 @@ export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actio
 export default slice.reducer;
 
 export const {rememberCaravanSurvey}=slice.actions;
+
+export const {rememberLibraryEntrance}=slice.actions;

@@ -683,6 +683,13 @@ G_CAST['amina_caravan'] = dict(G_CAST['khadija'], h=(194,128,84), H=(145,87,52),
 G_CAST['safiya_traveller'] = dict(G_CAST['noor'], head='shayla', skin='deep', h=(91,65,116), H=(61,43,79), g=(194,168,126), G=(139,115,80), extras=['tail'])
 G_CAST['nabil_master'] = dict(G_CAST['tariq'], skin='dark', head='turban', h=(190,199,190), H=(137,151,141), g=(50,71,102), G=(30,47,73), p=(231,205,142), extras=['front','imamah_tail'])
 G_CAST['huda_registrar'] = dict(G_CAST['maryam'], head='khimar', skin='tan', h=(205,178,140), H=(159,130,94), g=(108,57,72), G=(76,35,47), p=(223,204,164), extras=['khimar','pin'])
+G_CAST['basim_bookseller'] = dict(G_CAST['ibrahim'], skin='deep', head='kufi', h=(173,125,59), H=(119,77,35), g=(74,101,78), G=(43,65,47), p=(227,203,150))
+G_CAST['rima_host'] = dict(G_CAST['khadija'], skin='medium', head='shayla', h=(88,109,130), H=(53,70,89), g=(189,145,95), G=(132,91,54), p=(224,201,161))
+G_CAST['adil_courier'] = dict(G_CAST['omar'], skin='tan', head='shemagh', h=(202,188,154), H=(147,128,92), g=(111,68,89), G=(76,43,59), p=(191,168,119))
+G_CAST['leen_reader'] = dict(G_CAST['noor'], skin='light', head='hijab', h=(113,150,117), H=(72,103,74), g=(121,86,145), G=(80,53,101), p=(224,199,151))
+G_CAST['mazin_writer'] = dict(G_CAST['khalid'], child=False, skin='dark', head='kufi', h=(215,191,143), H=(159,126,81), g=(66,110,123), G=(37,75,87), p=(201,152,91))
+G_CAST['ruba_visitor'] = dict(G_CAST['maryam'], skin='deep', head='khimar', h=(199,129,103), H=(145,83,65), g=(96,103,146), G=(57,64,99), p=(230,205,167), extras=['khimar','pin'])
+
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 

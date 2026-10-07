@@ -2,6 +2,7 @@ import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { OPENING_PLACEMENTS } from '../src/data/opening/placements.js';
+import { LIBRARY_LINES, freshLibraryEntrance } from '../src/data/oasis/libraryEntrance.js';
 import { DEPARTURE_LINES } from '../src/data/oasis/caravanDeparture.js';
 import { openingProduction } from './opening-production-helpers.mjs';
 
@@ -204,7 +205,36 @@ try {
   await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset the first scholar and page',exact:true}).click();
   assert.deepEqual((await publicWorld.journey()).campaign,{met:[],pages:[],arrivals:[]}); assert.deepEqual((await publicWorld.journey()).caravan.checked,['return']);
   assert.equal(await page.evaluate(()=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo).opening.facts.oasisMasterPassed),undefined);
-  console.log('Production: first scholar, page, arrival and reset complete; three fresh normal profiles next.');
+  console.log('Production: first scholar controls complete; Library entrance next.');
+  await publicWorld.travel('librarycourt'); await publicWorld.approach('visitor-register'); await click('Help the Library visitors'); await click('Back to the Library');
+  await publicWorld.approach('leenreader',true); await click('Hear Leen’s request');
+  for(let i=1;i<=3;i++) await click(`Hear room direction ${i}`);
+  await moment().locator('[data-library-direction="libToRead"]').click();
+  await moment().getByText('Leen is waiting in the welcome reading room.',{exact:true}).waitFor(); await click('Back to the Library');
+  await publicWorld.approach('mazinwriter',true); await click('Hear Mazin’s request');
+  await moment().getByLabel('Write the practised room direction.').fill(LIBRARY_LINES.libToWrite.ar); await page.screenshot({path:'/tmp/gogo-opening-demo/production-library-writing-phone.png'}); await click('Use my written room direction');
+  await moment().getByText('Mazin is waiting in Adil’s writing room at the courier desk.',{exact:true}).waitFor(); await click('Back to the Library');
+  let library=(await publicWorld.journey()).libraryEntrance;
+  assert.deepEqual(library.assigned,['leenreader','mazinwriter']); assert.deepEqual(library.attempts,[]); assert.deepEqual(library.practised,[]);
+  await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset this Library entrance',exact:true}).click();
+  for(const [map,id] of [['librarycourier','courier-writing-table'],['librarywelcome','reading-table:0'],['librarytearoom','tea-reading-table']]){
+    await publicWorld.travel(map); await publicWorld.approach(id); await click('Skip practice'); await click('Back to the Library');
+  }
+  library=(await publicWorld.journey()).libraryEntrance;
+  assert.equal(library.phase,'ready'); assert.deepEqual(library.attempts,[]); assert.deepEqual(library.practised,[]); assert.deepEqual((await publicWorld.journey()).campaign.pages,[]);
+  await publicWorld.travel('librarycourt'); await publicWorld.approach('visitor-register'); await click('Report the three arrivals to Huda');
+  await page.screenshot({path:'/tmp/gogo-opening-demo/production-library-register-phone.png'});
+  await click('Try the Library entrance word trial'); await click('Complete this trial for the demo'); await click('Back to the Library');
+  await page.reload(); await page.getByRole('button',{name:'Explore the opening',exact:true}).waitFor(); await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'}); await page.waitForTimeout(100);
+  assert.equal((await publicWorld.opening()).facts.libraryEntrancePassed,true); assert.equal((await publicWorld.opening()).facts.oasisMasterPassed,undefined);
+  await publicWorld.travel('librarywelcome'); await publicWorld.approach('joined-word-board'); await click('Reveal answer'); await click('Continue after reveal'); await click('Back to the Library');
+  assert.equal((await publicWorld.journey()).libraryEntrance.joins.length,3);
+  await page.screenshot({path:'/tmp/gogo-opening-demo/production-library-welcome-world-phone.png'});
+  await publicWorld.travel('libraryborder'); await publicWorld.approach('master-folio'); await click('Skip practice'); await click('Back to the world');
+  await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset this Library entrance',exact:true}).click();
+  assert.deepEqual((await publicWorld.journey()).libraryEntrance,freshLibraryEntrance()); assert.deepEqual((await publicWorld.journey()).campaign.pages,['oasis_village']);
+  assert.equal((await publicWorld.opening()).facts.libraryEntrancePassed,undefined); assert.equal(await page.evaluate(()=>localStorage.getItem('persist:gogo-arabic')),null);
+  console.log('Production: Library entrance controls complete; three fresh normal profiles next.');
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
     const normal = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -249,7 +279,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal:true,productionScholarsWritingDotAndClear:true,productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal:true,productionGazelleGhaynAndQuarterTrialSkipReloadAndReset:true,productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset:true,productionCaravanDirectionModelAndDeniedRecording:true,productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt:true,productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt:true,productionDepartureArbitraryRainThenNorthEastSkipsReportsAndReload:true,productionDepartureHasNoPracticeOrEarlierRoadFacts:true,productionDepartureActualDemoWritingClarificationAndSelectionWithoutPractice:true,productionDepartureScopedResetPreservesRouteMarker:true,productionIndependentLibraryArrivalAndPageSkipWithoutEarlierFacts:true,productionOasisMasterDemoPassPageOnceArrivalReloadAndScopedReset:true,productionFirstScholarResetPreservesRoadMarkerAndNoNormalOpeningSave:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal:true,productionScholarsWritingDotAndClear:true,productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal:true,productionGazelleGhaynAndQuarterTrialSkipReloadAndReset:true,productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset:true,productionCaravanDirectionModelAndDeniedRecording:true,productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt:true,productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt:true,productionDepartureArbitraryRainThenNorthEastSkipsReportsAndReload:true,productionDepartureHasNoPracticeOrEarlierRoadFacts:true,productionDepartureActualDemoWritingClarificationAndSelectionWithoutPractice:true,productionDepartureScopedResetPreservesRouteMarker:true,productionIndependentLibraryArrivalAndPageSkipWithoutEarlierFacts:true,productionOasisMasterDemoPassPageOnceArrivalReloadAndScopedReset:true,productionFirstScholarResetPreservesRoadMarkerAndNoNormalOpeningSave:true,productionLibrarySelectedAndWrittenDemoDirectionsWithoutLearningAttempts:true,productionLibraryArbitraryRoomSkipsReportTrialJoiningRevealReloadAndReset:true,productionLibraryResetPreservesFirstPageAndNoNormalSave:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

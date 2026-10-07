@@ -1,4 +1,5 @@
-import { LIBRARY_ARRIVAL_SPACES, LIBRARY_ARRIVAL_IDS } from '../oasis/libraryArrivalPlaces.js';
+import { LIBRARY_VISITORS } from '../oasis/libraryEntrance.js';
+import { LIBRARY_ARRIVAL_SPACES, LIBRARY_ARRIVAL_IDS, LIBRARY_ART } from '../oasis/libraryArrivalPlaces.js';
 import { CARAVAN_SPACES,CARAVAN_MAP_IDS,CARAVAN_ART } from '../oasis/caravanPlaces.js';
 import { SCHOLARS_SPACES, SCHOLARS_MAP_IDS, SCHOLARS_ART } from '../oasis/scholarsPlaces.js';
 import { IS_DEMO } from '../../services/playMode.js';
@@ -46,9 +47,9 @@ export const OPENING_PALETTE = {
   animalTan:'#d6a069', animalLight:'#f0c48e', animalBelly:'#f5edd8', animalShade:'#a9714c', animalLine:'#493025', animalHorn:'#6e523c',
 };
 export const OPENING_PLACE_IDS = Object.keys(mapIds);
-const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid', ibrahim:'ibrahim_librarian', samira:'samira_teacher', sami:'sami_student', captainrashid:'rashid_captain', suhayb:'suhayb_caravan', amina:'amina_caravan', safiya:'safiya_traveller', nabilmaster:'nabil_master', hudaregistrar:'huda_registrar' };
+const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid', ibrahim:'ibrahim_librarian', samira:'samira_teacher', sami:'sami_student', captainrashid:'rashid_captain', suhayb:'suhayb_caravan', amina:'amina_caravan', safiya:'safiya_traveller', nabilmaster:'nabil_master', hudaregistrar:'huda_registrar', basimbookseller:'basim_bookseller', rimahost:'rima_host', adilcourier:'adil_courier', leenreader:'leen_reader', mazinwriter:'mazin_writer', rubavisitor:'ruba_visitor' };
 const peopleRows = [...atlas.people.rows, ...Object.keys(castKeys)];
-const people = { ...PEOPLE, ...Object.fromEntries([['nabilmaster','Nabil'],['hudaregistrar','Huda'],['captainrashid','Captain Rashid'],['suhayb','Suhayb'],['amina','Amina'],['safiya','Safiya'],['ibrahim','Ibrahim'],['samira','Samira'],['sami','Sami'],['zahra','Zahra'],['maryam','Maryam'],['soukbaker','Bilal'],['souksmith','Abbas'],['soukspicer','Yasir'],['soukkeeper','Rashid']].map(([id,name]) => [id,{name,look:id}])), khadija: { name: 'Khadija', look: 'khadija' }, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
+const people = { ...PEOPLE, ...Object.fromEntries([['basimbookseller','Basim'],['rimahost','Rima'],['adilcourier','Adil'],['leenreader','Leen'],['mazinwriter','Mazin'],['rubavisitor','Ruba'],['nabilmaster','Nabil'],['hudaregistrar','Huda'],['captainrashid','Captain Rashid'],['suhayb','Suhayb'],['amina','Amina'],['safiya','Safiya'],['ibrahim','Ibrahim'],['samira','Samira'],['sami','Sami'],['zahra','Zahra'],['maryam','Maryam'],['soukbaker','Bilal'],['souksmith','Abbas'],['soukspicer','Yasir'],['soukkeeper','Rashid']].map(([id,name]) => [id,{name,look:id}])), khadija: { name: 'Khadija', look: 'khadija' }, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
 const directions = { down: 0, left: 1, right: 2, up: 3 };
 export const BREAD_GRIPS = Object.fromEntries(Object.keys(directions).map((direction) => [direction,
   [0, 1, 2, 3].map((frame) => ({ x: direction === 'left' ? -1 : direction === 'right' ? 7 : direction === 'up' ? 4 : 3, y: direction === 'up' ? 12 : 14, layer: direction === 'up' ? 'behind' : 'front', frame }))
@@ -63,7 +64,7 @@ export const HARVEST_GRIPS = Object.fromEntries(Object.keys(directions).map((dir
 
 function random(seed) { let value = seed >>> 0; return () => ((value = (value * 1664525 + 1013904223) >>> 0) / 4294967296); }
 export function buildOpeningPlacements() {
-  const assets = { ...atlas, ...SPRING_ART, ...SOUK_ART, ...SCHOLARS_ART, ...CARAVAN_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
+  const assets = { ...atlas, ...SPRING_ART, ...SOUK_ART, ...SCHOLARS_ART, ...CARAVAN_ART, ...LIBRARY_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
   const maps = {};
   const spaces = {
     ...SPACES,
@@ -248,6 +249,11 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
     for(const marker of journey.caravan?.checked||[]) {const sprite=map.sprites.find(p=>p.objectId===`route-marker:${marker}`);if(sprite)sprite.asset='caravan-marker-checked';}
     if(id==='dunewest'&&journey.caravan?.phase==='reported')map.sprites.find(p=>p.objectId==='route-board').asset='caravan-route-ready';
     if(id==='dunewest'&&journey.caravan?.departure?.phase!=='idle'){const d=journey.caravan?.departure,board=map.sprites.find(p=>p.objectId==='departure-plan');if(d&&board)board.asset=d.reports.length===3?'caravan-plan-complete':`caravan-plan-${['water','rope','tent'][d.round]}`;}
+  }
+  if(LIBRARY_ARRIVAL_SPACES[id]) {
+    const entrance=journey.libraryEntrance;
+    map.people=map.people.filter(person=>{const v=LIBRARY_VISITORS.find(v=>v.id===person.id);return !v||(entrance?.assigned.includes(v.id)?id===v.map:id==='librarycourt');});
+    if(id==='librarycourt'){const board=map.sprites.find(p=>p.objectId==='visitor-register');if(board&&entrance)board.asset=entrance.phase==='reported'?'library-visitor-board-done':entrance.visited.length===3?'library-visitor-board-ready':'library-visitor-board';}
   }
   if(id==='libraryborder') {const folio=map.sprites.find(p=>p.objectId==='master-folio');if(folio)folio.asset=journey.campaign?.pages.includes('oasis_village')?'scholars-folio-empty':facts.oasisMasterPassed?'scholars-folio-page':'scholars-folio-closed';}
   if(id==='librarycourt'&&journey.campaign?.arrivals.includes('ancient_library'))map.sprites.find(p=>p.objectId==='welcome-register').asset='scholars-folio-registered';

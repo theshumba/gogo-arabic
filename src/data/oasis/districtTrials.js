@@ -1,3 +1,4 @@
+import { LIBRARY_ENTRANCE_DISTRICT } from './libraryEntranceCurriculum.js';
 import { OASIS_MASTER_WORDS,OASIS_MASTER_FACTS } from './campaignJourney.js';
 import { CARAVAN_DISTRICT } from './caravanCurriculum.js';
 import { SOUK_DISTRICT } from './soukCurriculum.js';
@@ -6,6 +7,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  libraryEntrance:{...LIBRARY_ENTRANCE_DISTRICT,fact:'libraryEntrancePassed',requires:['oasisMasterPassed','libraryEntranceReady'],gate:'oasisMasterPassed',title:'Huda’s Library entrance trial',label:'Library entrance',storyMessage:'Register your arrival, help the three visitors and study the joined-word board first.',after:'The entrance trial is complete. Huda remembers the visitors and your word work. Return to their rooms whenever you like. The Binders’ district is still being built.'},
   oasisMaster:{words:OASIS_MASTER_WORDS,strong:0.97,fact:'oasisMasterPassed',requires:OASIS_MASTER_FACTS,gate:'caravanPassed',title:'Nabil’s Oasis scholar challenge',label:'Oasis scholar',storyMessage:'Pass all six district trials before meeting this world challenge.',after:'The Oasis scholar challenge is passed. Collect the first manuscript page from Nabil’s folio beside the standing stones, then follow the northern path to the Library entrance court.'},
   caravan:{...CARAVAN_DISTRICT,fact:'caravanPassed',requires:['scholarsPassed','caravanSurveyed'],gate:'roadOpen',title:'Captain Rashid’s Caravan Road trial',label:'Caravan',storyMessage:'Report the three checked route markers to Rashid before starting this trial.',after:'The Caravan Road word trial is complete. Rashid remembers it. Meet Nabil beside the northern standing stones for the Oasis scholar challenge.'},
   scholars:{...SCHOLARS_DISTRICT,fact:'scholarsPassed',requires:['soukPassed'],gate:'roadOpen',title:'Ibrahim’s Scholars’ Quarter trial',label:'Quarter',after:'The Quarter word trial is complete. Ibrahim remembers it. Follow the eastern courtyard lane to Captain Rashid’s road. Return to Samira’s letter board, the catalogue and the town records whenever you wish.'},
@@ -17,6 +19,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  libraryEntrance:{id:'hudaregistrar',activity:'library-register',map:'librarycourt',trial:true},
   oasisMaster:{id:'nabilmaster',activity:'campaign-master',map:'libraryborder',trial:true},
   village:{id:'tariq',map:'village'},
   groves:{id:'omar',activity:'grove-farmer',map:'datefarm',trial:true},

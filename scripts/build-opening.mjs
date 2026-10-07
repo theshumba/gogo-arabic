@@ -1,3 +1,4 @@
+import { LIBRARY_ART } from '../src/data/oasis/libraryArrivalPlaces.js';
 import { freshCaravan } from '../src/data/oasis/caravan.js';
 import { CARAVAN_ART } from '../src/data/oasis/caravanPlaces.js';
 import caravanVoices from '../public/assets/opening/audio/caravan-manifest.json' with {type:'json'};
@@ -26,13 +27,13 @@ import { freshGroves } from '../src/data/oasis/journey.js';
 import { freshVillageLife } from '../src/data/oasis/villageLife.js';
 const root = new URL('../public/assets/opening/', import.meta.url);
 await fs.mkdir(root, { recursive: true });
-const required = new Set(['scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete']);
+const required = new Set(['library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete']);
 const iconAssets = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'water-bowl', jars: 'jar', door: 'house-blue', house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread', raisins: 'raisins', straw: 'straw', seedling: 'seedling', ring: 'ring', sand: 'sand' };
-for (const id of Object.keys({...SPRING_ART,...SOUK_ART,...SCHOLARS_ART,...CARAVAN_ART})) iconAssets[id] = id;
+for (const id of Object.keys({...SPRING_ART,...SOUK_ART,...SCHOLARS_ART,...CARAVAN_ART,...LIBRARY_ART})) iconAssets[id] = id;
 const wordIcons = Object.fromEntries(Object.entries(WORDS).map(([id, word]) => [id, { asset: word.quantity ? `quantity-${word.quantity}` : iconAssets[word.icon], crop: word.icon === 'door' ? [14, 50, 20, 28] : word.icon === 'oven' ? [0, 0, 32, 48] : word.icon === 'scholars-gazelle' ? [0,0,32,32] : null }]));
 for (const icon of Object.values(wordIcons)) required.add(icon.asset);
 for (const map of Object.values(OPENING_PLACEMENTS.maps)) for (const sprite of map.sprites) required.add(sprite.asset);
-const generated = new Set([...Object.keys(SPRING_ART),...Object.keys(SOUK_ART),...Object.keys(SCHOLARS_ART),...Object.keys(CARAVAN_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
+const generated = new Set([...Object.keys(SPRING_ART),...Object.keys(SOUK_ART),...Object.keys(SCHOLARS_ART),...Object.keys(CARAVAN_ART),...Object.keys(LIBRARY_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
 for (const asset of [...required].sort()) {
   if (!generated.has(asset)) await fs.copyFile(new URL(`../experiments/five/v1-pixel/assets/${asset}.png`, import.meta.url), new URL(`${asset}.png`, root));
 }
@@ -51,6 +52,7 @@ const manifest = { ...OPENING_PLACEMENTS, wordIcons, assets: Object.fromEntries(
 await fs.appendFile(new URL('CREDITS.txt',root),'Caravan Road: existing native Kenmi tents, camels, horse, obelisks and fort cuts; VectoRaith covered cart; four original faceless cast variants and small original route/weather diagrams. Nineteen local Majed teaching models, pending qualified/native review. External reference media and textbook content are not bundled.\n');
 await fs.appendFile(new URL('CREDITS.txt',root),'Caravan departure: five original native plan-board diagrams and nineteen additional original fusha models, generated locally with Majed. Qualified/native language and voice review pending. External reference pictures and textbook content are not bundled.\n');
 await fs.appendFile(new URL('CREDITS.txt',root),'Oasis scholar and Library arrival: original Nabil/Huda native faceless cast variants, four small supported folio states and an eight-stop diagram. Existing native school desks, VectoRaith house and dry desert border. No sacred text, historical quotation or external media bundled. Scene review pending.\n');
+await fs.appendFile(new URL('CREDITS.txt',root),'Library entrance: five additional native places, original small chairs/word diagrams/visitor-register states and six faceless cast variants. Existing desks, shelves and VectoRaith frontage retain native scale. Thirteen new word definitions and six original dialogue models use locally generated Majed development audio; qualified/native and owner review pending. No external reference media or textbook content bundled.\n');
 await fs.writeFile(new URL('placements.json', root), JSON.stringify(manifest, null, 2) + '\n');
 const stillStates = {
   'downstairs-delivered': { map: 'downstairs', facts: { delivered: true }, player: { x: 7, y: 5, dir: 'up' } },
@@ -87,6 +89,8 @@ stillStates['oasis-master-meeting']={map:'libraryborder',player:{x:20,y:19,dir:'
 stillStates['oasis-master-passed']={map:'libraryborder',facts:{oasisMasterPassed:true},player:{x:18,y:18,dir:'up'}};
 stillStates['oasis-page-collected']={map:'libraryborder',facts:{oasisMasterPassed:true},journey:{campaign:{met:['oasis_village'],pages:['oasis_village'],arrivals:[]}},player:{x:18,y:18,dir:'up'}};
 stillStates['library-arrival-registered']={map:'librarycourt',journey:{campaign:{met:['oasis_village'],pages:['oasis_village'],arrivals:['ancient_library']}},player:{x:17,y:24,dir:'up'}};
+for(const [map,person,x,y] of [['librarywelcome','leenreader',14,11],['librarycourier','mazinwriter',14,10],['librarytearoom','rubavisitor',14,8]])stillStates[`${map}-visitor`]={map,journey:{libraryEntrance:{phase:'helping',assigned:[person],visited:[],joins:[]}},player:{x,y,dir:'left'}};
+stillStates['library-visitors-reported']={map:'librarycourt',journey:{campaign:{met:['oasis_village'],pages:['oasis_village'],arrivals:['ancient_library']},libraryEntrance:{phase:'reported',assigned:['leenreader','mazinwriter','rubavisitor'],visited:['leenreader','mazinwriter','rubavisitor'],joins:['kitab','qalam','risala']}},player:{x:27,y:22,dir:'up'}};
 const stillRoot = new URL('../docs/stills-complete-opening/', import.meta.url);
 const villageVisit = freshVillageLife();
 villageVisit.pond = { ...villageVisit.pond, order: ['birka', 'nakhla', 'sakhra'], index: 3, complete: true };

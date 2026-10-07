@@ -725,6 +725,99 @@
       "dir": "up"
     }
   },
+  "librarywelcome-visitor": {
+    "map": "librarywelcome",
+    "journey": {
+      "libraryEntrance": {
+        "phase": "helping",
+        "assigned": [
+          "leenreader"
+        ],
+        "visited": [],
+        "joins": []
+      }
+    },
+    "player": {
+      "x": 14,
+      "y": 11,
+      "dir": "left"
+    }
+  },
+  "librarycourier-visitor": {
+    "map": "librarycourier",
+    "journey": {
+      "libraryEntrance": {
+        "phase": "helping",
+        "assigned": [
+          "mazinwriter"
+        ],
+        "visited": [],
+        "joins": []
+      }
+    },
+    "player": {
+      "x": 14,
+      "y": 10,
+      "dir": "left"
+    }
+  },
+  "librarytearoom-visitor": {
+    "map": "librarytearoom",
+    "journey": {
+      "libraryEntrance": {
+        "phase": "helping",
+        "assigned": [
+          "rubavisitor"
+        ],
+        "visited": [],
+        "joins": []
+      }
+    },
+    "player": {
+      "x": 14,
+      "y": 8,
+      "dir": "left"
+    }
+  },
+  "library-visitors-reported": {
+    "map": "librarycourt",
+    "journey": {
+      "campaign": {
+        "met": [
+          "oasis_village"
+        ],
+        "pages": [
+          "oasis_village"
+        ],
+        "arrivals": [
+          "ancient_library"
+        ]
+      },
+      "libraryEntrance": {
+        "phase": "reported",
+        "assigned": [
+          "leenreader",
+          "mazinwriter",
+          "rubavisitor"
+        ],
+        "visited": [
+          "leenreader",
+          "mazinwriter",
+          "rubavisitor"
+        ],
+        "joins": [
+          "kitab",
+          "qalam",
+          "risala"
+        ]
+      }
+    },
+    "player": {
+      "x": 27,
+      "y": 22,
+      "dir": "up"
+    }
+  },
   "pond-picnic": {
     "map": "pondedge",
     "villageLife": {

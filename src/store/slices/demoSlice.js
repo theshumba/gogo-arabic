@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoLibraryEntranceChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('library:')||key.startsWith('libraryEntrance:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.libraryEntrancePassed;},
     resetDemoFirstScholarChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('oasisMaster:')||key.startsWith('campaign:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.oasisMasterPassed;},
     resetDemoDepartureChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('caravan:departure:'))delete state.completedChecks[key];},
     resetDemoCaravanChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('caravan:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.caravanPassed;},
@@ -57,3 +58,5 @@ const demoSlice = createSlice({
 });
 export const { initializeDemo, setDemoProfile, completeDemoCheck, setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks, resetDemoVillageChecks, resetDemoRoadChecks, resetDemoGrovesChecks, resetDemoSpringChecks, resetDemoSoukChecks, resetDemoScholarsChecks, resetDemoCaravanChecks, resetDemoDepartureChecks, resetDemoFirstScholarChecks } = demoSlice.actions;
 export default demoSlice.reducer;
+
+export const {resetDemoLibraryEntranceChecks}=demoSlice.actions;

@@ -1,3 +1,5 @@
+import { freshLibraryEntrance,applyLibraryEvent,libraryVisitor,libraryRequestsReady,writtenLibraryReply,JOINED_WORDS } from '../../data/oasis/libraryEntrance.js';
+import { rememberLibraryEntrance } from './openingSlice.js';
 import { freshCampaignJourney,applyCampaignEvent } from '../../data/oasis/campaignJourney.js';
 import { freshDeparture,applyDepartureEvent,DEPARTURE_TRIPS,departureReady,writtenDeparture } from '../../data/oasis/caravanDeparture.js';
 import { rememberCaravanSurvey } from './openingSlice.js';
@@ -19,6 +21,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  libraryEvent(state,{payload}) {applyLibraryEvent(state.libraryEntrance??=freshLibraryEntrance(),payload,IS_DEMO);},
+  resetDemoLibraryEntrance(state) {if(IS_DEMO)state.libraryEntrance=freshLibraryEntrance();},
   campaignEvent(state,{payload}) {applyCampaignEvent(state.campaign??=freshCampaignJourney(),payload);},
   resetDemoFirstScholar(state) {if(IS_DEMO)state.campaign=freshCampaignJourney();},
   departureEvent(state,{payload}) {applyDepartureEvent((state.caravan??=freshCaravan()).departure??=freshDeparture(),payload,IS_DEMO);},
@@ -338,4 +342,20 @@ export const campaignCommand=(event)=>(dispatch,getState)=>{
   if(event?.type==='meet'&&event.world==='oasis_village'&&o.map==='libraryborder')dispatch(slice.actions.campaignEvent(event));
   if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='arrive'&&event.world==='ancient_library'&&o.map==='librarycourt'&&(IS_DEMO||c.pages.includes('oasis_village')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
+};
+
+export const {resetDemoLibraryEntrance}=slice.actions;
+export const libraryEntranceCommand=(event)=>(dispatch,getState)=>{
+ const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,e=s.oasisJourney.libraryEntrance||freshLibraryEntrance(),v=libraryVisitor(event?.id);
+ if(event?.type==='start'&&o.map==='librarycourt'&&(IS_DEMO||s.oasisJourney.campaign?.arrivals.includes('ancient_library')))dispatch(slice.actions.libraryEvent(event));
+ if(['hear','help','model','answer'].includes(event?.type)&&v&&o.map==='librarycourt'&&(IS_DEMO||libraryRequestsReady(o))){
+  const canonical=event.type==='answer'?{type:'answer',id:v.id,selected:event.mode==='written'?writtenLibraryReply(event.text):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+  dispatch(slice.actions.libraryEvent(canonical));
+ }
+ if(event?.type==='visit'&&v&&o.map===v.map)dispatch(slice.actions.libraryEvent(event));
+ if(event?.type==='join'&&o.map==='librarywelcome'&&(IS_DEMO||JOINED_WORDS.every(w=>o.words[w.id]?.taughtAt)))dispatch(slice.actions.libraryEvent(event));
+ if(event?.type==='report'&&o.map==='librarycourt')dispatch(slice.actions.libraryEvent(event));
+ if(event?.type==='skip'&&IS_DEMO&&v)dispatch(slice.actions.libraryEvent(event));
+ const next=getState().oasisJourney.libraryEntrance;
+ if(!IS_DEMO&&next?.phase==='reported'&&next.joins.length===3)dispatch(rememberLibraryEntrance());
 };

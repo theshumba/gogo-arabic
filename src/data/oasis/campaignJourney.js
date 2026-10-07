@@ -32,6 +32,6 @@ export function validateCampaignJourney(value){
 
 export function campaignObjective(map,campaign=freshCampaignJourney(),facts={}){
   if(map==='libraryborder')return campaign.pages.includes('oasis_village')?'The Oasis page is yours. Follow the northern road between the stones to the Library entrance court.':facts.oasisMasterPassed?'Nabil has opened his folio on the western desk. Collect the first manuscript page.':'Nabil waits beside the western desk. Meet him after the six district trials for the Oasis scholar challenge.';
-  if(map==='librarycourt')return campaign.arrivals.includes('ancient_library')?'Huda remembers your arrival. The book and pen are on the eastern table. The southern road returns to the Oasis.':'Meet Huda beside the welcome desk to your northwest and show the Oasis page.';
+  if(map==='librarycourt')return campaign.arrivals.includes('ancient_library')?'Huda remembers your arrival. Talk to her about the three visitors, or enter the welcome reading room to the north.':'Meet Huda beside the welcome desk to your northwest and show the Oasis page.';
   return null;
 }
