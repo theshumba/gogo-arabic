@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 2271,
+  "openingArtAndVoiceRequests": 2729,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 0,
+  "cachedRevalidations": 1,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -50,7 +50,8 @@
     "libraryborder",
     "travellertent",
     "caravantent",
-    "fortcellar"
+    "fortcellar",
+    "librarycourt"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
@@ -69,6 +70,9 @@
   "productionDepartureHasNoPracticeOrEarlierRoadFacts": true,
   "productionDepartureActualDemoWritingClarificationAndSelectionWithoutPractice": true,
   "productionDepartureScopedResetPreservesRouteMarker": true,
+  "productionIndependentLibraryArrivalAndPageSkipWithoutEarlierFacts": true,
+  "productionOasisMasterDemoPassPageOnceArrivalReloadAndScopedReset": true,
+  "productionFirstScholarResetPreservesRoadMarkerAndNoNormalOpeningSave": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -81,5 +85,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "d9d0ffb1fc34"
+  "builtGameHash": "b9d160f0e37a"
 }

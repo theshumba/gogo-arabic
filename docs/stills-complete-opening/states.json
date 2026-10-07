@@ -663,6 +663,68 @@
       "dir": "up"
     }
   },
+  "oasis-master-meeting": {
+    "map": "libraryborder",
+    "player": {
+      "x": 20,
+      "y": 19,
+      "dir": "left"
+    }
+  },
+  "oasis-master-passed": {
+    "map": "libraryborder",
+    "facts": {
+      "oasisMasterPassed": true
+    },
+    "player": {
+      "x": 18,
+      "y": 18,
+      "dir": "up"
+    }
+  },
+  "oasis-page-collected": {
+    "map": "libraryborder",
+    "facts": {
+      "oasisMasterPassed": true
+    },
+    "journey": {
+      "campaign": {
+        "met": [
+          "oasis_village"
+        ],
+        "pages": [
+          "oasis_village"
+        ],
+        "arrivals": []
+      }
+    },
+    "player": {
+      "x": 18,
+      "y": 18,
+      "dir": "up"
+    }
+  },
+  "library-arrival-registered": {
+    "map": "librarycourt",
+    "journey": {
+      "campaign": {
+        "met": [
+          "oasis_village"
+        ],
+        "pages": [
+          "oasis_village"
+        ],
+        "arrivals": [
+          "ancient_library"
+        ]
+      }
+    },
+    "player": {
+      "x": 17,
+      "y": 24,
+      "dir": "up"
+    }
+  },
   "pond-picnic": {
     "map": "pondedge",
     "villageLife": {

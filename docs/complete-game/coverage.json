@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Forty-four native places across Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Forty-five native places across six intermediate Oasis districts and the first Ancient Library entrance court connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -2669,15 +2669,23 @@
       {
         "id": "oasis_village:caravan_road:library-border",
         "districtId": "oasis_village:caravan_road",
-        "people": [],
+        "people": [
+          "nabilmaster"
+        ],
         "portals": [
           {
             "id": "camp-road-return",
             "to": "oasis_village:caravan_road:dune-route-west"
+          },
+          {
+            "id": "library-path",
+            "to": "ancient_library:entrance:entrance-court"
           }
         ],
         "supports": [
-          "notes-table:libraryborder"
+          "notes-table:libraryborder",
+          "master-desk",
+          "world-journey-desk"
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
@@ -2737,14 +2745,33 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "ancient_library:entrance:entrance-court",
+        "districtId": "ancient_library:entrance",
+        "people": [
+          "hudaregistrar"
+        ],
+        "portals": [
+          {
+            "id": "oasis-return",
+            "to": "oasis_village:caravan_road:library-border"
+          }
+        ],
+        "supports": [
+          "welcome-desk",
+          "arrival-books"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter and twelve Spring route/dialogue and twenty-five Souk word/letter/dialogue plus fifteen changed-price and twenty-six Scholars word/letter/dialogue Majed placeholder clips; native human recordings/review pending.",
+    "modelVoice": "206 generated Majed development model entries across the native curriculum and dialogue; no new voice added for the first manuscript page. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -2906,7 +2933,7 @@
       },
       "remaining": [
         "broader Caravan and regional story, routines and true unfamiliar transfer",
-        "Oasis master scholar, manuscript page and connected Ancient Library journey"
+        "remaining Oasis vocabulary and regional depth, broader Ancient Library journey"
       ],
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",
@@ -2955,9 +2982,36 @@
       "remaining": [
         "owner review of the new original gazelle against the retained Kenmi standard",
         "wider Quarter and regional story with less-supported conversation and unfamiliar transfer",
-        "broader Caravan Road and Oasis scholar continuation"
+        "broader Road and regional stories, remaining Oasis vocabulary"
       ],
       "language": "Eleven added definitions reuse the approved path and local vocabulary where present; paper is an authored noun pending qualified review. Book and three reuse earlier definitions/audio. Catalogue choices or written familiar nouns and Quran page visits do not assess speech or unfamiliar transfer or change FSRS strength. Three verses copy the local Quran verbatim with a checked token and source hash; no verse count, translation or generated recitation. Arabic/voices and teaching require qualified/native review.",
+      "releaseReady": false
+    },
+    "firstScholar": {
+      "source": "src/data/oasis/campaignJourney.js",
+      "scholar": "Nabil",
+      "trial": "oasisMaster",
+      "currentConnectedWords": 85,
+      "plannedOasisDistinctWords": 120,
+      "additionalDefinitionsRequired": 35,
+      "conditions": "six actual district facts, all connected words taught, delayed independent recall, 97% strength and perfect answers; calm or timed",
+      "page": "oasis_village",
+      "save": "validated additive oasisJourney.campaign leaf, isolated normal/demo",
+      "activities": [
+        "study missing optional room words",
+        "85-word trial with own partial restoration",
+        "collect the supported folio page once",
+        "guarded northern road to native Library court",
+        "Huda arrival register and return to all earlier Oasis places",
+        "eight-page collection viewer without invented later destinations",
+        "independent demo arrival/page skips, trial completion and scoped reset"
+      ],
+      "evidence": "docs/complete-game/oasis-master-evidence.json",
+      "readerEvidence": "docs/complete-game/oasis-master-reader-evidence.json",
+      "libraryArrival": "ancient_library:entrance:entrance-court",
+      "broaderWorldAndRegionalStoryComplete": false,
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
       "releaseReady": false
     },
     "villageVisits": {
@@ -2977,7 +3031,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Thirty-six native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Forty-five native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

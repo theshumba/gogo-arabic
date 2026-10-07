@@ -1,3 +1,4 @@
+import { freshCampaignJourney,applyCampaignEvent } from '../../data/oasis/campaignJourney.js';
 import { freshDeparture,applyDepartureEvent,DEPARTURE_TRIPS,departureReady,writtenDeparture } from '../../data/oasis/caravanDeparture.js';
 import { rememberCaravanSurvey } from './openingSlice.js';
 import { freshCaravan,applyCaravanEvent,CARAVAN_MARKERS,caravanReady,writtenDirection } from '../../data/oasis/caravan.js';
@@ -18,6 +19,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  campaignEvent(state,{payload}) {applyCampaignEvent(state.campaign??=freshCampaignJourney(),payload);},
+  resetDemoFirstScholar(state) {if(IS_DEMO)state.campaign=freshCampaignJourney();},
   departureEvent(state,{payload}) {applyDepartureEvent((state.caravan??=freshCaravan()).departure??=freshDeparture(),payload,IS_DEMO);},
   resetDemoDeparture(state) {if(IS_DEMO)(state.caravan??=freshCaravan()).departure=freshDeparture();},
   caravanEvent(state,{payload}) {applyCaravanEvent(state.caravan??=freshCaravan(),payload,IS_DEMO);},
@@ -327,4 +330,12 @@ export const answerDeparture=(payload)=>(dispatch,getState)=>{
   if(o.map!=='dunewest'||!IS_DEMO&&!departureReady(o,c))return;
   const selected=payload.mode==='written'?writtenDeparture(d.round,d.turn,payload.text,NATIVE_WORDS):payload.selected;
   if(selected)dispatch(slice.actions.departureEvent({type:'answer',turn:payload.turn,selected,mode:payload.mode,token:payload.token,at:payload.at}));
+};
+
+export const {resetDemoFirstScholar}=slice.actions;
+export const campaignCommand=(event)=>(dispatch,getState)=>{
+  const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.campaign||freshCampaignJourney();
+  if(event?.type==='meet'&&event.world==='oasis_village'&&o.map==='libraryborder')dispatch(slice.actions.campaignEvent(event));
+  if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
+  if(event?.type==='arrive'&&event.world==='ancient_library'&&o.map==='librarycourt'&&(IS_DEMO||c.pages.includes('oasis_village')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
 };

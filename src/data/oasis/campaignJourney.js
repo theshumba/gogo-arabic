@@ -1,0 +1,37 @@
+import { OASIS_WORDS } from './roadCurriculum.js';
+
+export const CAMPAIGN_WORLDS = [
+  ['oasis_village','Oasis'],['ancient_library','Ancient Library'],['desert_marketplace','Desert Marketplace'],['farmland','Farmland'],
+  ['bedouin_camp','Bedouin Camp'],['mountain_village','Mountain Village'],['coastal_port','Coastal Port'],['royal_palace','Royal Palace'],
+].map(([id,name],index)=>({id,name,page:index+1}));
+export const OASIS_MASTER_WORDS=Object.keys(OASIS_WORDS);
+export const OASIS_MASTER_FACTS=['roadOpen','grovesPassed','springPassed','soukPassed','scholarsPassed','caravanPassed'];
+export const freshCampaignJourney=()=>({met:[],pages:[],arrivals:[]});
+export function applyCampaignEvent(state,event){
+  if(!event)return;
+  if(event.type==='meet'&&event.world==='oasis_village'&&!state.met.includes(event.world))state.met.push(event.world);
+  if(event.type==='page'&&event.world==='oasis_village'){
+    if(!state.met.includes(event.world))state.met.push(event.world);
+    if(!state.pages.includes(event.world))state.pages.push(event.world);
+  }
+  if(event.type==='arrive'&&event.world==='ancient_library'&&!state.arrivals.includes(event.world))state.arrivals.push(event.world);
+}
+export function validateCampaignJourney(value){
+  if(value===undefined)return freshCampaignJourney();
+  const fail=()=>{throw new Error('This manuscript journey record is invalid. Your current game has not changed.');};
+  if(!value||typeof value!=='object')fail();
+  const out={};
+  for(const key of ['met','pages','arrivals']){
+    const allowed=key==='arrivals'?['ancient_library']:['oasis_village'];
+    if(!Array.isArray(value[key])||value[key].length>allowed.length||new Set(value[key]).size!==value[key].length||value[key].some(id=>!allowed.includes(id)))fail();
+    out[key]=[...value[key]];
+  }
+  if(out.pages.some(id=>!out.met.includes(id)))fail();
+  return out;
+}
+
+export function campaignObjective(map,campaign=freshCampaignJourney(),facts={}){
+  if(map==='libraryborder')return campaign.pages.includes('oasis_village')?'The Oasis page is yours. Follow the northern road between the stones to the Library entrance court.':facts.oasisMasterPassed?'Nabil has opened his folio on the western desk. Collect the first manuscript page.':'Nabil waits beside the western desk. Meet him after the six district trials for the Oasis scholar challenge.';
+  if(map==='librarycourt')return campaign.arrivals.includes('ancient_library')?'Huda remembers your arrival. The book and pen are on the eastern table. The southern road returns to the Oasis.':'Meet Huda beside the welcome desk to your northwest and show the Oasis page.';
+  return null;
+}

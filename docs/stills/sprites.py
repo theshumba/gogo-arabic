@@ -681,6 +681,8 @@ G_CAST['rashid_captain'] = dict(G_CAST['rashid'], g=(99,62,47), G=(69,40,30), p=
 G_CAST['suhayb_caravan'] = dict(G_CAST['omar'], head='shemagh', skin='medium', h=(222,195,141), H=(170,137,89), g=(62,90,85), G=(39,62,58), p=(133,59,49))
 G_CAST['amina_caravan'] = dict(G_CAST['khadija'], h=(194,128,84), H=(145,87,52), g=(77,98,111), G=(48,64,75), p=(227,202,162))
 G_CAST['safiya_traveller'] = dict(G_CAST['noor'], head='shayla', skin='deep', h=(91,65,116), H=(61,43,79), g=(194,168,126), G=(139,115,80), extras=['tail'])
+G_CAST['nabil_master'] = dict(G_CAST['tariq'], skin='dark', head='turban', h=(190,199,190), H=(137,151,141), g=(50,71,102), G=(30,47,73), p=(231,205,142), extras=['front','imamah_tail'])
+G_CAST['huda_registrar'] = dict(G_CAST['maryam'], head='khimar', skin='tan', h=(205,178,140), H=(159,130,94), g=(108,57,72), G=(76,35,47), p=(223,204,164), extras=['khimar','pin'])
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 

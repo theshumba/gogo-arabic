@@ -54,6 +54,18 @@ def generate(data):
             im=Image.new('RGBA',(meta['w'],meta['h']));d=ImageDraw.Draw(im);name=key[9:]
             if name=='gazelle':
                 for pose in range(4): im.alpha_composite(gazelle_frame(p,pose),(pose*32,0))
+            elif name.startswith('folio-'):
+                d.rectangle((0,1,23,15),fill=p['woodInk']);d.rectangle((1,2,22,14),fill=p['woodSide'])
+                if name=='folio-closed':d.line((4,3,4,13),fill=p['ringGold']);d.rectangle((9,5,17,10),outline=p['ringGold'])
+                elif name!='folio-empty':
+                    d.rectangle((5,2,20,12),fill=p['ringLight']);d.line((8,10,12,7,17,5),fill=p['clothBlue'])
+                    for x,y in [(8,10),(12,7),(17,5)]:d.rectangle((x,y,x+1,y+1),fill=p['leaf'])
+                    if name=='folio-registered':d.line((16,10,18,12,22,7),fill=p['leaf'],width=2)
+            elif name=='world-route':
+                d.rectangle((0,0,31,23),fill=p['woodInk']);d.rectangle((2,2,29,21),fill=p['ringLight'])
+                points=[(6,6),(12,6),(19,6),(25,6),(25,16),(19,16),(12,16),(6,16)]
+                d.line(points,fill=p['woodSide'])
+                for i,(x,y) in enumerate(points):d.rectangle((x-1,y-1,x+1,y+1),fill=p['leaf'] if i==0 else p['clothBlue'])
             elif name=='board':
                 d.rectangle((0,0,79,39),fill=p['woodInk']);d.rectangle((2,2,77,37),fill=p['woodLight']);d.rectangle((4,4,75,33),fill=p['leaf'])
                 d.rectangle((58,34,70,36),fill=p['woodSide']);d.line((8,35,15,35),fill=p['clothWhite'])

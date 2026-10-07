@@ -1,0 +1,31 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "freshEntryBeforeExplicitSixDistrictFixture": true,
+  "oldJourneyDefaultsCampaignLeaf": true,
+  "missingDistrictAndPageRefuseNormalChallengeAndRoad": true,
+  "fourActualOptionalRoomWordLessons": true,
+  "failedModelDoesNotGrantHearing": true,
+  "eightyFiveActualIndependentRecallControls": true,
+  "freshCardsRefuseScholar": true,
+  "eightyFivePerfectScholarAnswersInPractisedModality": true,
+  "failedListeningTrialModelDoesNotAdvance": true,
+  "partialTrialReloadAfterThirty": true,
+  "publicBackupRestoresFortyThreeAnsweredQuestions": true,
+  "oneRememberedMasterPass": true,
+  "pageCollectedOnceAndVisibleFolioChanges": true,
+  "pageDoesNotAlterWordsLettersOrTrialHistory": true,
+  "actualLibraryArrivalRegistrationReloadAndOasisReturn": true,
+  "arbitraryDemoArrivalAndPageSkipWithoutEarlierPasses": true,
+  "demoScholarCompletionAndPageConsequence": true,
+  "scopedResetKeepsEarlierMarkerCheck": true,
+  "normalLocalStorageAndIndexedDBPreserved": true,
+  "failedNewFolioArtReturnsToCampaign": true,
+  "controlledMediaEndsAndReviewClock": true,
+  "fullOasisWordBudgetWorldStoriesHumanReviewDurationSpeechAndTransferComplete": false,
+  "errors": []
+}

@@ -4,7 +4,7 @@ export const SCHOLARS_PLACE_NAMES={scholarscourtyard:'The Scholars’ courtyard'
 export const SCHOLARS_ART={
   'scholars-gazelle':{w:128,h:32,original:'scripts/build-scholars-assets.py',review:'pending-owner-review; original native pixel grids, not Kenmi art'},
   ...Object.fromEntries([['bench',32,16],['mosque',80,112],['minaret',32,111],['house-small',60,75],['house-2story-a',76,107]].map(([name,w,h]) => [`scholars-${name}`,{w,h,existing:`public/assets/vectoraith/${name}.png`}])),
-  ...Object.fromEntries([['board',80,40],['gold',12,10],['book',12,10],['pen',12,10],['globe',24,28],['road',48,32],['shade',48,32],['label-blank',12,10],['label-book',12,10],['label-pen',12,10],['label-gold',12,10],['paper',12,10],['name',12,10],['record-well',12,10],['record-market',12,10],['record-school',12,10]].map(([name,w,h]) => [`scholars-${name}`,{w,h,original:'scripts/build-scholars-assets.py'}])),
+  ...Object.fromEntries([['folio-closed',24,16],['folio-page',24,16],['folio-empty',24,16],['folio-registered',24,16],['world-route',32,24],['board',80,40],['gold',12,10],['book',12,10],['pen',12,10],['globe',24,28],['road',48,32],['shade',48,32],['label-blank',12,10],['label-book',12,10],['label-pen',12,10],['label-gold',12,10],['paper',12,10],['name',12,10],['record-well',12,10],['record-market',12,10],['record-school',12,10]].map(([name,w,h]) => [`scholars-${name}`,{w,h,original:'scripts/build-scholars-assets.py'}])),
 };
 const art=(id,asset,x,y,w=1,h=1,extra={}) => ({id,kind:'native-art',asset,x,y,w,h,...extra});
 const table=(id,x,y,extra={}) => ({id,kind:'table',x,y,w:2,...extra});

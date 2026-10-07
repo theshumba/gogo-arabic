@@ -39,7 +39,7 @@ export function validateCaravan(value){
 export function caravanObjective(map,state=freshCaravan()){
   const d=state.departure,trip=d&&DEPARTURE_TRIPS[d.round];
   if(d&&d.phase!=='idle'){if(map===trip.map&&d.phase==='visiting')return `Visit ${trip.place}, hear the travel note and remember this agreed stop.`;if(map==='dunewest')return d.phase==='talking'?'Finish the departure exchange with Rashid beside the route board.':d.phase==='visiting'?`The plan is agreed. Visit ${trip.place}, then report back to Rashid.`:d.phase==='arrived'?'Tell Rashid that the agreed travel stop is remembered.':d.reports.length<3?'Rashid remembers this trip. Ask him for the next travel note.':'Rashid keeps all three travel reports. His independent word trial is still available.';}
-  if(map==='libraryborder')return 'The standing stones mark the next world’s border. Study the four directions here; the connected Oasis scholar encounter is still being built.';
+  if(map==='libraryborder')return 'The standing stones mark the next world’s border. Study the four directions here, then meet Nabil beside the western desk.';
   if(map==='camelcamp')return 'Amina keeps water and straw above the sand beside the animals. The opening in the southern fence returns to Rashid’s camp.';
   if(map==='travellertent')return 'Safiya’s water and spare rope are on the tables. Return outside to the route-marker table east of this tent.';
   if(map==='caravantent')return 'The compass shows four directions. Learn them here or beside the standing stones.';

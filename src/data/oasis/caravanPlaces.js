@@ -49,12 +49,15 @@ export const CARAVAN_SPACES={
     ...notes(29,22,'fortruins'),...dunes([[6,23],[31,28]]),...[[5,7],[36,9]].map(([x,y],i)=>art(`fort-tree:${i}`,'caravan-dead-tree',x,y,3,4)),
     exit('dunes-return',22,28,'duneeast',29,5,'down'),
   ],[],[{x:20,y:29,w:6,h:7}]),
-  libraryborder:outside('libraryborder',48,32,{x:24,y:22,dir:'up'},[[22,12,5,20],[14,15,20,5]],[
+  libraryborder:outside('libraryborder',48,32,{x:24,y:22,dir:'up'},[[22,0,5,32],[14,15,20,5]],[
     art('border-stone-west','caravan-obelisk',19,9,2,5),art('border-stone-east','caravan-obelisk',28,9,2,5),
     ...notes(31,19,'libraryborder'),art('border-road-word','caravan-journey',23,13,2,2,{solid:false,ground:true,word:'rihla',activity:'caravan-word'}),
-    exit('camp-road-return',24,24,'dunewest',31,5,'down'),{id:'next-world-post',kind:'signpost',x:24,y:10,activity:'caravan-border',look:'The Ancient Library lies beyond these stones. Its connected scholar journey is still being built.'},
+    exit('camp-road-return',24,24,'dunewest',31,5,'down'),{id:'next-world-post',kind:'signpost',x:24,y:10,activity:'caravan-border',look:'Nabil’s folio opens the road to the Ancient Library entrance court.'},
+    table('master-desk',17,17),item('master-folio','scholars-folio-closed',17,17,'master-desk',null,'campaign-folio'),
+    table('world-journey-desk',18,21),item('world-journey-board','scholars-world-route',18,21,'world-journey-desk',null,'campaign-worlds'),
+    exit('library-path',24,4,'librarycourt',19,26,'up',{requiresMasterPage:'oasis_village'}),
     ...dunes([[6,21],[34,24]]),
-  ],[],[{x:22,y:26,w:6,h:6}]),
+  ],[{id:'nabilmaster',x:19,y:18,dir:'down',activity:'campaign-master'}],[{x:22,y:26,w:6,h:6},{x:22,y:0,w:5,h:5}]),
   travellertent:inside('travellertent',16,12,[
     {id:'rest-mat',kind:'rug',colour:'green',x:3,y:5,w:4,h:2,solid:false},...notes(10,4,'travellertent'),
     table('traveller-water-table',3,8),item('traveller-water','jar',3,8,'traveller-water-table','maa'),table('traveller-rope-table',10,8),item('traveller-rope','caravan-rope',10,8,'traveller-rope-table','habl'),
