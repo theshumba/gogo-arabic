@@ -1,4 +1,5 @@
-export const freshGroves = () => ({ request: false, ring: 'missing', seedlingSeen: false, watered: false, harvest: { order: [], index: 0, heard: false, supported: false, filled: 0, carried: false, delivered: false }, attempts: [] });
+import { freshGroveReading, validateGroveReading } from './groveReading.js';
+export const freshGroves = () => ({ request: false, ring: 'missing', seedlingSeen: false, watered: false, harvest: { order: [], index: 0, heard: false, supported: false, filled: 0, carried: false, delivered: false }, attempts: [], reading: freshGroveReading() });
 // Story and control practice only. Word recall stays in opening's existing learning record.
 export const freshOasisJourney = () => ({ version: 1, groves: freshGroves(), road: { introduced: false, runSteps: 0, ledgeCrossed: false, strawFound: false } });
 export function validateOasisJourney(value) {
@@ -16,16 +17,16 @@ export function validateGroves(value) {
     if (!a || typeof a.token !== 'string' || tokens.has(a.token) || !Number.isFinite(a.at) || !Number.isInteger(a.target) || a.target < 1 || a.target > 10 || !Number.isInteger(a.selected) || a.selected < 0 || a.selected > 10 || typeof a.supported !== 'boolean' || a.correct !== (a.target === a.selected)) fail();
     tokens.add(a.token); return { token: a.token, at: a.at, target: a.target, selected: a.selected, supported: a.supported, correct: a.correct, task: 'heard-quantity-with-world-cues' };
   });
-  return { request: value.request, ring: value.ring, seedlingSeen: value.seedlingSeen, watered: value.watered, harvest: { order: [...h.order], index: h.index, heard: h.heard, supported: h.supported, filled: h.filled, carried: h.carried, delivered: h.delivered }, attempts };
+  return { request: value.request, ring: value.ring, seedlingSeen: value.seedlingSeen, watered: value.watered, harvest: { order: [...h.order], index: h.index, heard: h.heard, supported: h.supported, filled: h.filled, carried: h.carried, delivered: h.delivered }, attempts, reading: validateGroveReading(value.reading) };
 }
 export function groveObjective(map, journey, town) {
   const g = journey.groves || freshGroves();
   if (['groveentry', 'datefarm', 'groveshelter', 'farmerhut', 'datestore'].includes(map)) {
     if (map === 'groveshelter') return g.ring === 'missing' ? 'Look at the resting table for Jaddah’s ring.' : 'Carry the ring back to Jaddah’s home, or return east to the farm.';
-    if (map === 'farmerhut') return 'Look at Omar’s notes to learn the counting words.';
+    if (map === 'farmerhut') return 'Omar’s counting notes are on the table. His wall board shows familiar words with “the”.';
     if (map === 'datestore') return g.harvest.carried ? 'Place the counted basket on the middle shelf.' : g.harvest.delivered ? 'The harvest is stored. Meet Omar on the farm for the Groves trial.' : 'Count an order at the farm before using the middle shelf.';
     if (map === 'groveentry') return g.harvest.carried ? 'Enter the harvest store beside the crossing.' : 'Follow the middle path north to the date farm. Omar’s counting notes are in the western hut.';
-    return !g.seedlingSeen ? 'Look at the small plant on the planting table.' : !town?.channelRepaired ? 'The farm needs water. Help Omar at the blocked channel after delivering the neighbours’ bread.' : !g.watered ? 'Open the small watering gate beside the seedling rows.' : !g.harvest.carried && !g.harvest.delivered ? 'Learn Omar’s counting words in his hut, then count an order at the farm bench.' : g.harvest.carried ? 'Take the basket south to the storehouse beside the crossing.' : 'Omar remembers the harvest. Practise your Groves words and meet him for the trial.';
+    return !g.seedlingSeen ? 'Look at the small plant on the planting table.' : !town?.channelRepaired ? 'The farm needs water. Help Omar at the blocked channel after delivering the neighbours’ bread.' : !g.watered ? 'Open the small watering gate beside the seedling rows.' : !g.harvest.carried && !g.harvest.delivered ? 'Learn Omar’s counting words in his hut, then talk about the order at the farm bench.' : g.harvest.carried ? 'Take the basket south to the storehouse beside the crossing.' : (g.reading?.labels.length || 0) < 3 ? 'Read the three small labels beside the palm row, counting bench and dry sand.' : (g.reading?.articleIndex || 0) < 3 ? 'Omar’s wall board in the hut shows “the” with familiar words.' : 'Omar remembers the harvest and label visits. Practise your Groves words and meet him for the trial.';
   }
   if (map === 'salmahome' && g.ring === 'carried') return 'Return the ring to Jaddah.';
   return null;

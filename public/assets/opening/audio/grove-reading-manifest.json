@@ -1,0 +1,90 @@
+{
+  "grove_the_bayt": {
+    "file": "grove_the_bayt.wav",
+    "ar": "اَلْبَيْتُ",
+    "source": "authored definite form of the existing noun; docs/LEARNING-JOURNEY.md#the-oasis-district-by-district; grammar facts checked against MSU Elementary Arabic I 5.3, not copied teaching material",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_the_khatam": {
+    "file": "grove_the_khatam.wav",
+    "ar": "اَلْخَاتَمُ",
+    "source": "authored definite form of the existing noun; docs/LEARNING-JOURNEY.md#the-oasis-district-by-district; grammar facts checked against MSU Elementary Arabic I 5.3, not copied teaching material",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_the_khubz": {
+    "file": "grove_the_khubz.wav",
+    "ar": "اَلْخُبْزُ",
+    "source": "authored definite form of the existing noun; docs/LEARNING-JOURNEY.md#the-oasis-district-by-district; grammar facts checked against MSU Elementary Arabic I 5.3, not copied teaching material",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_help": {
+    "file": "grove_help.wav",
+    "ar": "هَلْ تُسَاعِدُنِي؟",
+    "source": "authored fusha harvest dialogue, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_wantDates": {
+    "file": "grove_wantDates.wav",
+    "ar": "أُرِيدُ تَمْرًا.",
+    "source": "authored fusha harvest dialogue, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_myOrder": {
+    "file": "grove_myOrder.wav",
+    "ar": "هٰذَا طَلَبِي.",
+    "source": "authored fusha harvest dialogue, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_countDates": {
+    "file": "grove_countDates.wav",
+    "ar": "عُدَّ التَّمْرَ.",
+    "source": "authored fusha harvest dialogue, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_yes": {
+    "file": "grove_yes.wav",
+    "ar": "نَعَمْ.",
+    "source": "authored fusha reply, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_no": {
+    "file": "grove_no.wav",
+    "ar": "لَا.",
+    "source": "authored fusha reply, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_whatDo": {
+    "file": "grove_whatDo.wav",
+    "ar": "مَاذَا أَفْعَلُ؟",
+    "source": "authored fusha reply, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "grove_repeat": {
+    "file": "grove_repeat.wav",
+    "ar": "أَعِدْ، مِنْ فَضْلِكَ.",
+    "source": "authored fusha reply, not a quotation; docs/complete-game/groves-reading-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

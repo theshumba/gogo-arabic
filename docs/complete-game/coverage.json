@@ -2091,7 +2091,7 @@
     "trial": "Normal village: all sixteen taught; Groves: all twenty taught; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "42 existing, two road and sixteen Groves Majed placeholder clips; native human recordings/review pending.",
+    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue Majed placeholder clips; native human recordings/review pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -2119,11 +2119,16 @@
     "palmGroves": {
       "source": "src/data/oasis/grovePlaces.js",
       "curriculum": "src/data/oasis/groveCurriculum.js",
+      "reading": "src/data/oasis/groveReading.js",
       "activities": [
         "ring request, journal, finding and return",
         "seedling watering after real channel repair",
         "ten taught counting words and finite heard-quantity job",
         "carried order and supported storehouse consequence",
+        "three contextual bare-word labels",
+        "three moon-letter definite-article examples",
+        "four-turn request, follow-up and practised clarification",
+        "repeat the same current quantity",
         "twenty-word perfect trial with delayed independent recall"
       ],
       "additionalWordIds": [
@@ -2141,8 +2146,8 @@
         "num_10"
       ],
       "nativeDistinctWords": 35,
-      "evidence": "docs/complete-game/palm-groves-evidence.json",
-      "language": "World-cued counts do not strengthen FSRS. Selected or recorded words do not assess speech. Eight district words are reused; language, audio and scene review remain pending.",
+      "evidence": "docs/complete-game/palm-groves-reading-evidence.json",
+      "language": "World-cued counts, reading visits and supported article study do not strengthen FSRS. Selected or recorded replies do not assess speech or establish unscripted interaction. Eight district words are reused; language, audio and scene review remain pending.",
       "releaseReady": false
     },
     "villageVisits": {

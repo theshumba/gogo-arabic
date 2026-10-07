@@ -28,6 +28,9 @@ export const GROVE_SPACES = {
       { id: 'seedling-rows', kind: 'garden', x: 31, y: 21, w: 4, h: 5, word: 'nabta', activity: 'grove-seedling' },
       ...[[5, 7], [10, 7], [29, 7], [34, 7], [6, 23], [13, 25], [23, 25]].map(([x, y], i) => palm(`farm-palm:${i}`, x, y)),
       { id: 'farm-sand', kind: 'sand-patch', x: 12, y: 17, solid: false, ground: true, word: 'raml', activity: 'grove-word', look: 'Dry sand beside the planting path.' },
+      { id: 'palm-label', kind: 'signpost', x: 9, y: 10, word: 'nakhla', activity: 'grove-label', look: 'Read the label beside the palm row.' },
+      { id: 'dates-label', kind: 'signpost', x: 26, y: 15, word: 'tamr', activity: 'grove-label', look: 'Read the label beside the counting bench.' },
+      { id: 'sand-label', kind: 'signpost', x: 11, y: 17, word: 'raml', activity: 'grove-label', look: 'Read the label beside the dry sand.' },
       portal('grove-return', 19, 24, 'groveentry', 31, 8, 'down'),
       portal('shelter-path', 3, 15, 'groveshelter', 32, 14, 'left'),
     ], people: [{ id: 'omar', x: 21, y: 14, dir: 'left', activity: 'grove-farmer' }],
@@ -45,6 +48,7 @@ export const GROVE_SPACES = {
   },
   farmerhut: { name: GROVE_PLACE_NAMES.farmerhut, districtId, w: 12, h: 10, interior: true, floor: 'wood', ground: Array(10).fill('.'.repeat(12)), start: { x: 6, y: 7, dir: 'up' },
     objects: [
+      { id: 'article-board', kind: 'mumsign', x: 6, y: 1, wall: true, activity: 'grove-article', look: 'Omar’s wall board compares familiar words with the word for “the”.' },
       { id: 'farmer-bed', kind: 'bed', x: 2, y: 3, h: 2, look: 'Omar’s rest between working days.' },
       { id: 'farmer-books', kind: 'bookshelf', x: 9, y: 2, look: 'A quiet shelf for notes and reading.' },
       { id: 'farmer-table', kind: 'table', x: 5, y: 4, w: 2, word: 'tawila', activity: 'grove-word' },

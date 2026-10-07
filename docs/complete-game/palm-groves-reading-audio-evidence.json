@@ -1,0 +1,78 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 11,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "grove_the_bayt",
+      "duration": 0.709206,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_the_bayt.wav"
+    },
+    {
+      "id": "grove_the_khatam",
+      "duration": 0.906621,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_the_khatam.wav"
+    },
+    {
+      "id": "grove_the_khubz",
+      "duration": 0.813741,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_the_khubz.wav"
+    },
+    {
+      "id": "grove_help",
+      "duration": 1.449297,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_help.wav"
+    },
+    {
+      "id": "grove_wantDates",
+      "duration": 1.184807,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_wantDates.wav"
+    },
+    {
+      "id": "grove_myOrder",
+      "duration": 1.193878,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_myOrder.wav"
+    },
+    {
+      "id": "grove_countDates",
+      "duration": 1.138503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_countDates.wav"
+    },
+    {
+      "id": "grove_yes",
+      "duration": 0.625578,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_yes.wav"
+    },
+    {
+      "id": "grove_no",
+      "duration": 0.390295,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_no.wav"
+    },
+    {
+      "id": "grove_whatDo",
+      "duration": 1.318095,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_whatDo.wav"
+    },
+    {
+      "id": "grove_repeat",
+      "duration": 1.638503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/grove_repeat.wav"
+    }
+  ]
+}

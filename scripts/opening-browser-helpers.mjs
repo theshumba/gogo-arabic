@@ -61,8 +61,7 @@ async function approach(id, person = false) {
     }, { id, person });
     const point = await screenPoint(target.x, target.y);
     if (point.x > 8 && point.x < 382 && point.y > 70 && point.y < 684) { await tap(target.x, target.y); return; }
-    const waypoint = await page.evaluate(async ({ id, person }) => {
-      const { openingBlocked } = await import('/src/data/opening/placements.js');
+    const waypoint = await page.evaluate(({ id, person }) => {
       const scene = window.__OPENING_GAME__.scene.getScene('OpeningScene'), map = scene.map, camera = scene.cameras.main;
       const item = (person ? map.people : map.interactions).find((entry) => entry.id === id);
       const bounds = item.bounds || { x: item.x, y: item.y, width: 1, height: 1 };
@@ -75,7 +74,7 @@ async function approach(id, person = false) {
         if (Math.abs(current.x - bounds.x) + Math.abs(current.y - bounds.y) <= 1) { end = current; break; }
         for (const [dx, dy] of [[0, 1], [-1, 0], [1, 0], [0, -1]]) {
           const next = { x: current.x + dx, y: current.y + dy }, nextKey = key(next);
-          if (previous.has(nextKey) || openingBlocked(map, next.x, next.y) || portals.has(nextKey)) continue;
+          if (previous.has(nextKey) || scene.walker.blocked(next.x, next.y) || portals.has(nextKey)) continue;
           previous.set(nextKey, key(current)); queue.push(next);
         }
       }

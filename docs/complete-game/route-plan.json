@@ -3068,11 +3068,12 @@
       "safeEntry": "required-before-playable"
     },
     {
-      "from": "oasis_village:palm_groves:grove-entry",
+      "from": "oasis_village:palm_groves:irrigation-channel",
       "to": "oasis_village:spring:spring-pool",
-      "normalRequires": "oasis_village:palm_groves:trial",
+      "normalRequires": "oasis_village:palm_village:trial",
       "demoRequires": "built-and-safe",
-      "return": true
+      "return": true,
+      "source": "docs/LEARNING-JOURNEY.md#the-letter-path-through-the-oasis"
     },
     {
       "from": "oasis_village:souk:fountain-lane",
@@ -3133,7 +3134,7 @@
     {
       "from": "oasis_village:spring:spring-pool",
       "to": "oasis_village:souk:fountain-lane",
-      "normalRequires": "oasis_village:spring:trial",
+      "normalRequires": "oasis_village:groves-and-spring",
       "demoRequires": "built-and-safe",
       "return": true
     },
@@ -7636,6 +7637,18 @@
         "ending": true
       },
       "demoCompletionDistinct": true,
+      "status": "planned"
+    },
+    {
+      "id": "oasis_village:groves-and-spring",
+      "requires": [
+        "oasis_village:palm_groves:trial",
+        "oasis_village:spring:trial"
+      ],
+      "consequence": {
+        "open": "oasis_village:souk"
+      },
+      "source": "docs/WORLD-STRUCTURE.md and docs/LEARNING-JOURNEY.md",
       "status": "planned"
     },
     {

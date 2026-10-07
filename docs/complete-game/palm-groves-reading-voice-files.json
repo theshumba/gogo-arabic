@@ -1,0 +1,131 @@
+{
+  "voice": "Installed macOS Majed, generated development placeholder",
+  "nativeHumanRecording": false,
+  "humanLanguageOrAudioReview": "pending",
+  "newClips": 11,
+  "nonemptyPCMData": true,
+  "totalSampleDataBytes": 501352,
+  "clips": [
+    {
+      "id": "grove_the_bayt",
+      "file": "grove_the_bayt.wav",
+      "frames": 15638,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 31276,
+      "durationSeconds": 0.7092063492063492,
+      "sha256": "a0811570e3ff18d29a338d454c3c7bb79d24c7cd268792837a7d2e832f5d27a5"
+    },
+    {
+      "id": "grove_the_khatam",
+      "file": "grove_the_khatam.wav",
+      "frames": 19991,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 39982,
+      "durationSeconds": 0.9066213151927438,
+      "sha256": "29f0a4e7f0be0a855093112b8f370e1c9d3766a7fc4c76be001a57af0aa80b09"
+    },
+    {
+      "id": "grove_the_khubz",
+      "file": "grove_the_khubz.wav",
+      "frames": 17943,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 35886,
+      "durationSeconds": 0.8137414965986395,
+      "sha256": "c549912bf7660c35a74f5caaf842b8e53695fe3a0b9cd5702ad91fe39a8c43a5"
+    },
+    {
+      "id": "grove_help",
+      "file": "grove_help.wav",
+      "frames": 31957,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 63914,
+      "durationSeconds": 1.449297052154195,
+      "sha256": "93ec8c69af51601f6ef95b02f415631872b0ffaf98d6085d051001e891afe10a"
+    },
+    {
+      "id": "grove_wantDates",
+      "file": "grove_wantDates.wav",
+      "frames": 26125,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 52250,
+      "durationSeconds": 1.1848072562358276,
+      "sha256": "da4f58400b62ca6884e569b69205208d496a6a33ad6c1f5e46310d8948cb4fbd"
+    },
+    {
+      "id": "grove_myOrder",
+      "file": "grove_myOrder.wav",
+      "frames": 26325,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 52650,
+      "durationSeconds": 1.1938775510204083,
+      "sha256": "35cb4b03bc64b196391f256996f09fd692b34f997d208b52170de1a0b07c54bb"
+    },
+    {
+      "id": "grove_countDates",
+      "file": "grove_countDates.wav",
+      "frames": 25104,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 50208,
+      "durationSeconds": 1.1385034013605442,
+      "sha256": "8e133b350ad073cb8ad89548f9baeaf023981992e821e393cd4d36804e343889"
+    },
+    {
+      "id": "grove_yes",
+      "file": "grove_yes.wav",
+      "frames": 13794,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 27588,
+      "durationSeconds": 0.625578231292517,
+      "sha256": "c888bbf456159c48590de7cfec42e896f1dc1a0e54495376a601a54102d87324"
+    },
+    {
+      "id": "grove_no",
+      "file": "grove_no.wav",
+      "frames": 8606,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 17212,
+      "durationSeconds": 0.3902947845804989,
+      "sha256": "27ff0a3de04eb7ab2587023ea12db3ae313f83e1342f9ace612155d35092b91c"
+    },
+    {
+      "id": "grove_whatDo",
+      "file": "grove_whatDo.wav",
+      "frames": 29064,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 58128,
+      "durationSeconds": 1.318095238095238,
+      "sha256": "f3659581564d29232707f21007077ca40270f582b8f34f42288398716e0fdac5"
+    },
+    {
+      "id": "grove_repeat",
+      "file": "grove_repeat.wav",
+      "frames": 36129,
+      "sampleRate": 22050,
+      "channels": 1,
+      "sampleBytes": 2,
+      "sampleDataBytes": 72258,
+      "durationSeconds": 1.6385034013605442,
+      "sha256": "ab1f611b69aac92ed638373894bc93e5b20a5cbf21277546dd7685e7cef63029"
+    }
+  ]
+}

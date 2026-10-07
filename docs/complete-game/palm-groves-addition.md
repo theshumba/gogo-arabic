@@ -13,3 +13,5 @@ The twenty-word district bank is tibn, nabta, nakhla, khatam, tamr, raml, maa, b
 Demo travel never completes a job. Each practice bypass applies its own actual consequence once, without granting earlier bread work, letters or learning evidence. The Groves reset preserves the road, village visits, workyard and unrelated demo checks. Normal and demo saves remain isolated; missing new journey fields receive defaults and malformed new fields are rejected.
 
 The Groves’ definite-article lesson, contextual reading signs and richer clarification remain unfinished alongside The Spring and the wider game. A passed Groves trial records its result and a clear next direction; it cannot warp to an unbuilt native map or claim release completion.
+
+The next local addition is specified in `groves-reading-addition.md`: contextual labels, the moon-letter article and a practised clarification exchange. It preserves this harvest, bank and trial. The Spring and full-release work remain ahead.

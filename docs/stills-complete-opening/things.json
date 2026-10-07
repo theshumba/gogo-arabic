@@ -26044,6 +26044,33 @@
           "note": "support=ground; layer=416"
         },
         {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -26980,6 +27007,33 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=416"
+        },
+        {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
         },
         {
           "name": "boundary",
@@ -27920,6 +27974,33 @@
           "note": "support=ground; layer=416"
         },
         {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -28856,6 +28937,33 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=416"
+        },
+        {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
         },
         {
           "name": "boundary",
@@ -32846,6 +32954,15 @@
       ],
       "things": [
         {
+          "name": "article-board",
+          "kind": "mumsign",
+          "x": 5.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
+        {
           "name": "farmer-bed",
           "kind": "bed",
           "x": 2.0625,
@@ -32937,6 +33054,15 @@
         -131
       ],
       "things": [
+        {
+          "name": "article-board",
+          "kind": "mumsign",
+          "x": 5.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
         {
           "name": "farmer-bed",
           "kind": "bed",
@@ -33030,6 +33156,15 @@
       ],
       "things": [
         {
+          "name": "article-board",
+          "kind": "mumsign",
+          "x": 5.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
+        {
           "name": "farmer-bed",
           "kind": "bed",
           "x": 2.0625,
@@ -33121,6 +33256,15 @@
         -55
       ],
       "things": [
+        {
+          "name": "article-board",
+          "kind": "mumsign",
+          "x": 5.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
         {
           "name": "farmer-bed",
           "kind": "bed",
@@ -47819,6 +47963,33 @@
           "note": "support=ground; layer=416"
         },
         {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -48764,6 +48935,33 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=416"
+        },
+        {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
         },
         {
           "name": "boundary",
@@ -49722,6 +49920,33 @@
           "note": "support=ground; layer=416"
         },
         {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -50678,6 +50903,33 @@
           "note": "support=ground; layer=416"
         },
         {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -51632,6 +51884,33 @@
           "w": 3.0,
           "h": 4.0,
           "note": "support=ground; layer=416"
+        },
+        {
+          "name": "palm-label",
+          "kind": "signpost",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "dates-label",
+          "kind": "signpost",
+          "x": 26.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "sand-label",
+          "kind": "signpost",
+          "x": 11.0,
+          "y": 17.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=288"
         },
         {
           "name": "boundary",

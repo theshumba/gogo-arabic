@@ -2,6 +2,7 @@ import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { OPENING_PLACEMENTS } from '../src/data/opening/placements.js';
+import { openingProduction } from './opening-production-helpers.mjs';
 
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3132/gogo-arabic';
 const browser = await firefox.launch({ headless: true });
@@ -28,6 +29,18 @@ try {
     }, map);
   }
   await page.screenshot({ path: '/tmp/gogo-opening-demo/production-prefix-phone.png' });
+  const publicWorld = openingProduction(page), moment = () => page.getByRole('dialog', { name: 'Opening moment' });
+  const click = (name) => moment().getByRole('button', { name, exact: true }).click();
+  assert.equal(await page.evaluate(() => Boolean(window.__GOGO_STORE__ || window.__OPENING_GAME__)), false);
+  await publicWorld.travel('farmerhut'); await publicWorld.approach('article-board'); await click('Reveal answer'); await click('Continue after reveal');
+  assert.equal((await publicWorld.journey()).groves.reading.articleIndex, 3);
+  for (const [object, id] of [['palm-label','nakhla'],['dates-label','tamr'],['sand-label','raml']]) {
+    await publicWorld.travel('datefarm'); await publicWorld.approach(object); await moment().locator(`[data-grove-label="${id}"]`).waitFor(); await click('Skip practice');
+  }
+  await publicWorld.travel('datefarm'); await publicWorld.approach('order-basket'); await click('Talk to Omar about the order'); await click('Skip practice'); await click('Close');
+  const study = (await publicWorld.journey()).groves; assert.equal(study.reading.talkStage,4); assert.equal(study.reading.labels.length,3); assert.deepEqual(study.reading.attempts,[]); assert.equal(study.watered,false); assert.equal(study.harvest.delivered,false);
+  await page.getByRole('button',{ name:'Explore the opening',exact:true }).click(); await page.getByRole('button',{ name:'Reset these Groves',exact:true }).click();
+  await page.waitForFunction(() => JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).groves.reading.articleIndex === 0);
   assert.deepEqual(errors, []);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
@@ -73,7 +86,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

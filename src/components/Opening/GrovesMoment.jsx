@@ -5,7 +5,9 @@ import { LETTERS, WORDS, groveProgress, nextOpeningLetter, wordModality } from '
 import { nativeLetterFor } from '../../data/oasis/roadCurriculum.js';
 import { GROVE_NUMBERS, GROVE_DISTRICT } from '../../data/oasis/groveCurriculum.js';
 import { freshGroves } from '../../data/oasis/journey.js';
-import { requestGroveRing, takeGroveRing, returnGroveRing, seeGroveSeedling, waterGroves, beginGroveCount, hearGroveCount, supportGroveCount, fillGroveBasket, checkGroveBasket, takeGroveBasket, deliverGroveBasket, skipDemoGroves } from '../../store/slices/oasisJourneySlice.js';
+import { requestGroveRing, takeGroveRing, returnGroveRing, seeGroveSeedling, waterGroves, beginGroveCount, hearGroveCount, supportGroveCount, fillGroveBasket, checkGroveBasket, takeGroveBasket, deliverGroveBasket, skipDemoGroves, repeatGroveQuantity } from '../../store/slices/oasisJourneySlice.js';
+import { freshGroveReading } from '../../data/oasis/groveReading.js';
+import { GroveArticle, GroveLabel, GroveTalk } from './GroveStudy.jsx';
 import { hearOpeningWord, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { setDemoOpeningFact } from '../../store/slices/demoSlice.js';
 import { OpeningWordLesson, OpeningLetterLesson, OpeningWordImage, OpeningQuestion, shuffled } from './OpeningLesson.jsx';
@@ -41,7 +43,7 @@ function CountingNotes({ audio, onClose }) {
     <button onClick={onClose}>Back to the farm</button></>;
 }
 
-function HarvestCount({ audio, onClose }) {
+function HarvestCount({ audio, onTalk, onClose }) {
   const dispatch = useDispatch(), opening = useSelector((state) => state.opening), groves = useSelector((state) => state.oasisJourney.groves || freshGroves());
   const h = groves.harvest, target = h.order[h.index], id = target && `num_${target}`;
   const [error, setError] = useState(''), live = useRef(true);
@@ -51,9 +53,10 @@ function HarvestCount({ audio, onClose }) {
   if (h.delivered || h.carried) return <><h2>Omar’s order</h2><p>{h.delivered ? 'The counted basket is on the storehouse shelf. Omar remembers your help.' : 'You are carrying the counted basket. Take it to the storehouse beside the crossing.'}</p><button onClick={onClose}>Continue</button></>;
   return <><h2>Count the dates</h2>
     {!groves.watered ? <p>Open the seedling watering gate first. The irrigation channel must be repaired.</p> : !IS_DEMO && missing.length ? <p>Learn the {missing.length} remaining counting words from the notes in Omar’s hut first.</p> : h.index === 10 ? <><p>Every quantity matched. The basket is ready for the storehouse.</p><button onClick={() => { dispatch(takeGroveBasket()); onClose(); }}>Take the counted basket</button></>
-      : !h.order.length ? <><p>Hear a counting word, fill the basket, then show Omar. The ten quantities arrive in a changing order.</p><button onClick={() => dispatch(beginGroveCount(shuffled([1,2,3,4,5,6,7,8,9,10])))}>Begin the order</button></>
+      : !h.order.length ? <><p>Hear a counting word, fill the basket, then show Omar. The ten quantities arrive in a changing order.</p>{!IS_DEMO && (groves.reading || freshGroveReading()).talkStage !== 4 ? <button onClick={onTalk}>Talk to Omar about the order</button> : <button onClick={() => dispatch(beginGroveCount(shuffled([1,2,3,4,5,6,7,8,9,10])))}>Begin the order</button>}</>
       : <><p>Quantity {h.index + 1} of 10. Hear the complete word before filling the basket.</p>
         <button onClick={() => audio.play(id).then(() => { if (live.current) { dispatch(hearGroveCount(target)); setError(''); } }).catch((failure) => { if (live.current) setError(failure.message); })}>Hear Omar’s quantity</button>
+        <button disabled={!h.heard} onClick={() => audio.play('grove_repeat').then(() => audio.play(id)).then(() => { if (live.current) { dispatch(repeatGroveQuantity(target)); setError('Omar repeated the same quantity.'); } }).catch((failure) => { if (live.current) setError(failure.message); })}>Ask Omar to repeat</button>
         {h.supported && <><p className={styles.arabic} lang="ar" dir="rtl">{WORDS[id].ar}</p><p>{WORDS[id].en}</p></>}
         {!h.supported && <button onClick={() => dispatch(supportGroveCount())}>Show the word and meaning</button>}
         {h.filled ? <OpeningWordImage id={`num_${h.filled}`} /> : <p>The basket is empty.</p>}
@@ -91,12 +94,16 @@ export default function GrovesMoment({ moment, audio, onClose }) {
   const dispatch = useDispatch(), g = useSelector((state) => state.oasisJourney.groves || freshGroves()), town = useSelector((state) => state.oasisLife.town);
   const activeTrial = useSelector((state) => state.opening.trial?.district === 'groves' && state.opening.trial.status === 'active');
   const [stage, setStage] = useState(moment.trial || activeTrial ? 'trial' : 'main'), [error, setError] = useState('');
+  if (moment.activity === 'grove-article') return <GroveArticle audio={audio} onClose={onClose} />;
+  if (moment.activity === 'grove-label' && stage !== 'word') return <GroveLabel id={moment.word} audio={audio} onLearn={() => setStage('word')} onClose={onClose} />;
+  if (stage === 'talk') return <GroveTalk audio={audio} onDone={() => setStage('main')} onClose={onClose} />;
   if (moment.activity === 'grove-numbers') return <CountingNotes audio={audio} onClose={onClose} />;
-  if (moment.activity === 'grove-count' && stage !== 'word') return <><HarvestCount audio={audio} onClose={onClose} /><button onClick={() => setStage('word')}>Look at the word for dates</button></>;
+  if (moment.activity === 'grove-count' && stage !== 'word') return <><HarvestCount audio={audio} onTalk={() => setStage('talk')} onClose={onClose} />{IS_DEMO && <button onClick={() => setStage('talk')}>Talk to Omar about the order</button>}<button onClick={() => setStage('word')}>Look at the word for dates</button></>;
   if (moment.activity === 'grove-count' && stage === 'word') return <GroveWord id="tamr" map={moment.map} audio={audio} onClose={onClose} />;
   if (stage === 'trial' || moment.activity === 'grove-trial') return <GroveTrial audio={audio} onClose={onClose} />;
   if (moment.activity === 'grove-farmer') return <><h2>Omar</h2><p>{g.harvest.delivered ? 'You brought the counted basket to the storehouse. Thank you. You can keep practising or try the Groves trial.' : 'The seedlings need water from the repaired channel. Then help me count a date order for the storehouse. My counting notes are in the hut beside the crossing.'}</p>
-    <button onClick={() => setStage('trial')}>Talk about the Groves trial</button><button onClick={onClose}>Continue</button></>;
+    {g.reading?.labels.length === 3 && g.reading?.articleIndex === 3 && <p>You read our three harvest labels and used my word board. The notes will be here when you return.</p>}
+    <button onClick={() => setStage('talk')}>Talk to Omar about the order</button><button onClick={() => setStage('trial')}>Talk about the Groves trial</button><button onClick={onClose}>Continue</button></>;
   if (moment.activity === 'grove-water') return <><h2>Water the seedlings</h2><p>{g.watered ? 'Water is flowing along the seedling branch. The plants stay safe while you read or leave the game.' : town?.channelRepaired ? 'The main channel is clear. Open this small gate to water the new plants.' : 'The branch is dry. Deliver the neighbours’ bread at the workyard, then help Omar repair the blocked channel.'}</p>
     {!g.watered && town?.channelRepaired && <button onClick={() => { dispatch(waterGroves()); onClose(); }}>Open the watering gate</button>}
     <DemoCheckActions checkId="groves:water" answer="The farm’s seedling branch is watered. Earlier bakehouse work stays separate." onContinue={() => { dispatch(skipDemoGroves('water')); onClose(); }} onSkip={() => { dispatch(skipDemoGroves('water')); onClose(); }} /><button onClick={onClose}>Continue</button></>;

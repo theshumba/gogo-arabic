@@ -99,6 +99,16 @@ for index,(wid,name,theme,skills,districts) in enumerate(campaign):
  story.append({'id':master,'requires':[d+':trial' for d in dids],'consequence':{'page':index+1,'nextWorld':campaign[index+1][0] if index<7 else None,'ending':index==7},'demoCompletionDistinct':True,'status':'planned'})
  worlds.append({'id':wid,'name':name,'kind':'campaign','curriculumSource':'docs/LEARNING-JOURNEY.md','theme':theme,'wordBudget':120,'recurringPeopleTarget':32,'districtIds':dids,'masterScholarId':master,'status':'planned'})
  if index: edges.append({'from':worlds[index-1]['id'],'to':wid,'normalRequires':worlds[index-1]['masterScholarId'],'demoRequires':'built-and-safe','return':True,'kind':'world-connection'})
+# The approved letter journey explicitly allows Groves and Spring in either order.
+# Both branches begin after Palm Village; the later Souk follows both trials.
+branch_join = 'oasis_village:groves-and-spring'
+for edge in edges:
+ if edge.get('to') == 'oasis_village:spring:spring-pool':
+  edge['from'] = 'oasis_village:palm_groves:irrigation-channel'
+  edge['normalRequires'] = 'oasis_village:palm_village:trial'
+  edge['source'] = 'docs/LEARNING-JOURNEY.md#the-letter-path-through-the-oasis'
+ if edge.get('to') == 'oasis_village:souk:fountain-lane':edge['normalRequires'] = branch_join
+story.append({'id':branch_join,'requires':['oasis_village:palm_groves:trial','oasis_village:spring:trial'],'consequence':{'open':'oasis_village:souk'},'source':'docs/WORLD-STRUCTURE.md and docs/LEARNING-JOURNEY.md','status':'planned'})
 for index,(wid,name,arc,places) in enumerate(expansions):
  ids=[f'{wid}:{p}' for p in places.split('|')]
  for k,mid in enumerate(ids):
@@ -139,6 +149,7 @@ story.append({'id':'campaign:ending','requires':[f'{w[0]}:master-scholar' for w 
 assert len(worlds)==24 and len({w['id'] for w in worlds})==24
 assert len([n for n in story if n['id'].endswith(':trial')])==48
 assert len([n for n in story if n['id'].endswith(':master-scholar')])==8
+assert next(e for e in edges if e['to']=='oasis_village:spring:spring-pool')['normalRequires']=='oasis_village:palm_village:trial'
 assert len(maps)==len({m['id'] for m in maps})
 assert all(30 <= sum(m['zoneId']==w[0] for m in maps) <= 45 for w in campaign)
 assert all(4 <= sum(m['zoneId']==w[0] for m in maps) <= 6 for w in expansions)

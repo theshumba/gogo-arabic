@@ -1,6 +1,8 @@
 import { createSlice } from '@reduxjs/toolkit';
 import { freshOasisJourney, freshGroves } from '../../data/oasis/journey.js';
 import { IS_DEMO } from '../../services/playMode.js';
+import { freshGroveReading, GROVE_ARTICLES, GROVE_LABELS, groveReadingReady, groveStudySpec } from '../../data/oasis/groveReading.js';
+const readingOf = (state) => { state.groves ??= freshGroves(); return state.groves.reading ??= freshGroveReading(); };
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
   introduceRoadRun(state) { state.road.introduced = true; },
   landRoadStep(state, { payload }) {
@@ -23,7 +25,7 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
   waterGroveRows(state) { state.groves ??= freshGroves(); state.groves.watered = true; },
   beginGroveCount(state, { payload }) {
     state.groves ??= freshGroves(); const h = state.groves.harvest;
-    if (!state.groves.watered || h.order.length || !Array.isArray(payload) || payload.length !== 10 || new Set(payload).size !== 10 || payload.some((n) => !Number.isInteger(n) || n < 1 || n > 10)) return;
+    if (!state.groves.watered || !IS_DEMO && readingOf(state).talkStage !== 4 || h.order.length || !Array.isArray(payload) || payload.length !== 10 || new Set(payload).size !== 10 || payload.some((n) => !Number.isInteger(n) || n < 1 || n > 10)) return;
     h.order = payload;
   },
   hearGroveCount(state, { payload }) { const h = state.groves?.harvest; if (h && h.order[h.index] === payload) h.heard = true; },
@@ -51,10 +53,40 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
     if (payload === 'delivery') { g.harvest = { order: [1,2,3,4,5,6,7,8,9,10], index: 10, heard: false, supported: false, filled: 0, carried: false, delivered: true }; }
   },
   resetDemoGroves(state) { if (IS_DEMO) state.groves = freshGroves(); },
+  hearGroveArticle(state, { payload }) {
+    if (IS_DEMO) return; const r = readingOf(state);
+    if (GROVE_ARTICLES[r.articleIndex]?.id === payload?.id && ['noun','definite'].includes(payload.form) && !r.articleHeard.includes(payload.form)) r.articleHeard.push(payload.form);
+  },
+  hearGroveTalk(state, { payload }) { if (!IS_DEMO) { const r = readingOf(state); if (r.talkStage < 4 && r.talkStage === payload) r.talkHeard = true; } },
+  supportGroveStudy(state, { payload }) { if (!IS_DEMO) { const r = readingOf(state); if (payload === 'article') r.articleSupported = true; if (payload === 'talk') r.talkSupported = true; } },
+  answerGroveStudy(state, { payload }) {
+    if (IS_DEMO) return; const r = readingOf(state), { kind, id, selected, token, at, supported } = payload || {}, spec = groveStudySpec(kind, id);
+    if (!spec || !spec.choices.includes(selected) || typeof token !== 'string' || !Number.isFinite(at) || typeof supported !== 'boolean' || r.attempts.some((a) => a.token === token)) return;
+    if (kind === 'article' && (GROVE_ARTICLES[r.articleIndex]?.id !== id || r.articleHeard.length !== 2) || kind === 'talk' && (String(r.talkStage) !== id || !r.talkHeard) || kind === 'label' && r.labels.includes(id)) return;
+    const correct = spec.answer === selected;
+    r.attempts = [...r.attempts, { kind, id, selected, correct, supported: kind === 'article' || supported, token, at, task: spec.task }].slice(-24);
+    if (kind === 'article') { if (correct) { r.articleIndex++; r.articleHeard = []; r.articleSupported = false; } else r.articleSupported = true; }
+    if (kind === 'talk') { if (correct) { r.talkStage++; r.talkHeard = false; r.talkSupported = false; } else r.talkSupported = true; }
+    if (kind === 'label' && correct) r.labels.push(id);
+  },
+  repeatGroveQuantity(state, { payload }) { const r = readingOf(state), h = state.groves.harvest; if (!IS_DEMO && h.order[h.index] === payload && h.heard) { r.repetitions = Math.min(20, r.repetitions + 1); h.supported = true; } },
+  recordGroveReply(state, { payload }) { if (!IS_DEMO && ['yes','whatDo','repeat'].includes(payload?.id) && Number.isFinite(payload.at)) readingOf(state).recorded[payload.id] = payload.at; },
+  skipDemoGroveStudy(state, { payload }) {
+    if (!IS_DEMO) return; const r = readingOf(state);
+    if (payload === 'article') { r.articleIndex = 3; r.articleHeard = []; r.articleSupported = false; }
+    if (payload === 'talk') { r.talkStage = 4; r.talkHeard = false; r.talkSupported = false; }
+    if (GROVE_LABELS.includes(payload) && !r.labels.includes(payload)) r.labels.push(payload);
+  },
 } });
 export const { introduceRoadRun, landRoadStep, findRoadStraw, skipDemoRoad, resetDemoRoad } = slice.actions;
 export default slice.reducer;
 export const { requestGroveRing, takeGroveRing, returnGroveRing, seeGroveSeedling, waterGroveRows, beginGroveCount, hearGroveCount, supportGroveCount, fillGroveBasket, checkGroveBasket, takeGroveBasket, deliverGroveBasket, skipDemoGroves, resetDemoGroves } = slice.actions;
+export const { hearGroveArticle, hearGroveTalk, supportGroveStudy, answerGroveStudy, repeatGroveQuantity, recordGroveReply, skipDemoGroveStudy } = slice.actions;
+export const checkGroveStudy = (payload) => (dispatch, getState) => {
+  if (IS_DEMO) return; const opening = getState().opening;
+  if (payload.kind === 'label' && !groveReadingReady(opening, GROVE_LABELS) || payload.kind === 'article' && !groveReadingReady(opening, GROVE_ARTICLES.map((item) => item.id), 'ال')) return;
+  dispatch(answerGroveStudy(payload));
+};
 export const waterGroves = () => (dispatch, getState) => {
   const state = getState(), map = IS_DEMO ? state.demo.opening?.map : state.opening.map;
   if (map === 'datefarm' && state.oasisLife.town?.channelRepaired) dispatch(waterGroveRows());

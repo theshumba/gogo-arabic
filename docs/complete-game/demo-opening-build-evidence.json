@@ -5,7 +5,7 @@
   "openingArtAndVoiceRequests": 284,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 1,
+  "cachedRevalidations": 69,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -24,6 +24,11 @@
     "farmerhut",
     "datestore"
   ],
+  "productionGrovesStudiesReachedThroughPublicWorldControls": true,
+  "noDevelopmentSceneOrStoreHooks": true,
+  "articleRevealAndThreeLabelSkips": true,
+  "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
+  "scopedGrovesReset": true,
   "normalFreshEntryProfiles": [
     "beginner",
     "letters",

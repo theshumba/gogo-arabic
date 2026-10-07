@@ -27,6 +27,7 @@ describe('Palm Groves story, learning and save boundaries', () => {
   });
   it('requires heard quantities, retains wrong baskets, deduplicates and stores a finite order once', () => {
     let s = reducer(undefined, seeGroveSeedling());
+    s = { ...s, groves: { ...s.groves, reading: { ...s.groves.reading, talkStage: 4 } } };
     s = reducer(s, beginGroveCount([1,2,3,4,5,6,7,8,9,10])); expect(s.groves.harvest.order).toEqual([]);
     s = reducer(s, waterGroveRows()); s = reducer(s, beginGroveCount([1,2,3,4,5,6,7,8,9,10]));
     expect(reducer(s, fillGroveBasket(1))).toEqual(s);

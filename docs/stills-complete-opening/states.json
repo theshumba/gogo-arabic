@@ -731,7 +731,19 @@
           "carried": false,
           "delivered": false
         },
-        "attempts": []
+        "attempts": [],
+        "reading": {
+          "articleIndex": 0,
+          "articleHeard": [],
+          "articleSupported": false,
+          "labels": [],
+          "talkStage": 0,
+          "talkHeard": false,
+          "talkSupported": false,
+          "repetitions": 0,
+          "attempts": [],
+          "recorded": {}
+        }
       }
     },
     "life": {
@@ -951,7 +963,19 @@
           "carried": false,
           "delivered": true
         },
-        "attempts": []
+        "attempts": [],
+        "reading": {
+          "articleIndex": 0,
+          "articleHeard": [],
+          "articleSupported": false,
+          "labels": [],
+          "talkStage": 0,
+          "talkHeard": false,
+          "talkSupported": false,
+          "repetitions": 0,
+          "attempts": [],
+          "recorded": {}
+        }
       }
     },
     "player": {
