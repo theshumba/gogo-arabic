@@ -647,63 +647,81 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Agree prices and quantities, then help neighbouring traders work together",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:produce-lane",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at produce lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:makers-lane",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at makers lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:caravanserai-yard",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at caravanserai yard",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:spice-shop",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at spice shop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:weaver-workshop",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at weaver workshop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:smith-workshop",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at smith workshop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:souk-bakery",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at souk bakery",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:travellers-inn",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:souk",
       "purpose": "Support agree prices and quantities, then help neighbouring traders work together at travellers inn",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:mosque-courtyard",
@@ -3049,69 +3067,6 @@
     }
   ],
   "routes": [
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:produce-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:makers-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:caravanserai-yard",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:spice-shop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:weaver-workshop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:smith-workshop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:souk-bakery",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:souk:travellers-inn",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:spring:spring-pool",
-      "to": "oasis_village:souk:fountain-lane",
-      "normalRequires": "oasis_village:groves-and-spring",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
     {
       "from": "oasis_village:scholars_quarter:mosque-courtyard",
       "to": "oasis_village:scholars_quarter:school-garden",
@@ -6001,6 +5956,25 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "oasis_village:palm_groves:date-farm",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "souk-path",
+      "arrival": {
+        "x": 5,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "grovesPassed",
+        "springPassed"
+      ],
+      "normalRequires": "oasis_village:groves-and-spring"
+    },
+    {
       "from": "oasis_village:palm_groves:grove-shelter",
       "to": "oasis_village:palm_groves:date-farm",
       "kind": "native-door-or-path",
@@ -6127,6 +6101,25 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "oasis_village:spring:reed-banks",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "souk-path",
+      "arrival": {
+        "x": 54,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "grovesPassed",
+        "springPassed"
+      ],
+      "normalRequires": "oasis_village:groves-and-spring"
+    },
+    {
       "from": "oasis_village:spring:waterfall-cave-entry",
       "to": "oasis_village:spring:waterfall-cave-pool",
       "kind": "native-door-or-path",
@@ -6162,6 +6155,258 @@
       "arrival": {
         "x": 9,
         "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:souk:souk-bakery",
+      "kind": "native-door-or-path",
+      "portal": "market-bakery:door:15",
+      "arrival": {
+        "x": 8,
+        "y": 10,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:souk:spice-shop",
+      "kind": "native-door-or-path",
+      "portal": "produce-front:door:27",
+      "arrival": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:souk:travellers-inn",
+      "kind": "native-door-or-path",
+      "portal": "inn-front:door:42",
+      "arrival": {
+        "x": 10,
+        "y": 12,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:palm_groves:date-farm",
+      "kind": "native-door-or-path",
+      "portal": "groves-return",
+      "arrival": {
+        "x": 19,
+        "y": 5,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:spring:reed-banks",
+      "kind": "native-door-or-path",
+      "portal": "spring-return",
+      "arrival": {
+        "x": 14,
+        "y": 23,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:souk:produce-lane",
+      "kind": "native-door-or-path",
+      "portal": "produce-lane",
+      "arrival": {
+        "x": 18,
+        "y": 19,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:souk:makers-lane",
+      "kind": "native-door-or-path",
+      "portal": "makers-lane",
+      "arrival": {
+        "x": 19,
+        "y": 21,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:souk:caravanserai-yard",
+      "kind": "native-door-or-path",
+      "portal": "yard-lane",
+      "arrival": {
+        "x": 3,
+        "y": 15,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:produce-lane",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "fountain-return",
+      "arrival": {
+        "x": 14,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:makers-lane",
+      "to": "oasis_village:souk:weaver-workshop",
+      "kind": "native-door-or-path",
+      "portal": "weaver-house:door:9",
+      "arrival": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:makers-lane",
+      "to": "oasis_village:souk:smith-workshop",
+      "kind": "native-door-or-path",
+      "portal": "smith-house:door:26",
+      "arrival": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:makers-lane",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "fountain-return",
+      "arrival": {
+        "x": 44,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:caravanserai-yard",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "fountain-return",
+      "arrival": {
+        "x": 48,
+        "y": 22,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:spice-shop",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "spice-exit",
+      "arrival": {
+        "x": 27,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:weaver-workshop",
+      "to": "oasis_village:souk:makers-lane",
+      "kind": "native-door-or-path",
+      "portal": "weaver-exit",
+      "arrival": {
+        "x": 9,
+        "y": 12,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:smith-workshop",
+      "to": "oasis_village:souk:makers-lane",
+      "kind": "native-door-or-path",
+      "portal": "smith-exit",
+      "arrival": {
+        "x": 26,
+        "y": 12,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:souk-bakery",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "bakery-exit",
+      "arrival": {
+        "x": 15,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:souk:travellers-inn",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "inn-exit",
+      "arrival": {
+        "x": 42,
+        "y": 16,
         "dir": "down"
       },
       "safeEntry": "see-actual-native-portals",

@@ -1136,5 +1136,159 @@
       "y": 14,
       "dir": "up"
     }
+  },
+  "souk-carry-down": {
+    "map": "producelane",
+    "journey": {
+      "souk": {
+        "introduced": true,
+        "phase": "carrying",
+        "talkIndex": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 2,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false
+      }
+    },
+    "player": {
+      "x": 17,
+      "y": 16,
+      "dir": "down"
+    },
+    "carryingHoney": true
+  },
+  "souk-carry-left": {
+    "map": "producelane",
+    "journey": {
+      "souk": {
+        "introduced": true,
+        "phase": "carrying",
+        "talkIndex": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 2,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false
+      }
+    },
+    "player": {
+      "x": 17,
+      "y": 16,
+      "dir": "left"
+    },
+    "carryingHoney": true
+  },
+  "souk-carry-right": {
+    "map": "producelane",
+    "journey": {
+      "souk": {
+        "introduced": true,
+        "phase": "carrying",
+        "talkIndex": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 2,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false
+      }
+    },
+    "player": {
+      "x": 17,
+      "y": 16,
+      "dir": "right"
+    },
+    "carryingHoney": true
+  },
+  "souk-carry-up": {
+    "map": "producelane",
+    "journey": {
+      "souk": {
+        "introduced": true,
+        "phase": "carrying",
+        "talkIndex": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 2,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false
+      }
+    },
+    "player": {
+      "x": 17,
+      "y": 16,
+      "dir": "up"
+    },
+    "carryingHoney": true
+  },
+  "souk-meal-ready": {
+    "map": "soukyard",
+    "journey": {
+      "souk": {
+        "introduced": true,
+        "phase": "placed",
+        "talkIndex": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 2,
+        "repetitions": 0,
+        "attempts": [],
+        "key": true,
+        "weave": 3,
+        "craftHeard": false,
+        "bake": "placed",
+        "bakeReadyAt": 1,
+        "honeyPlaced": true,
+        "clothPlaced": true,
+        "breadPlaced": true,
+        "complete": true
+      }
+    },
+    "player": {
+      "x": 17,
+      "y": 16,
+      "dir": "up"
+    }
   }
 }

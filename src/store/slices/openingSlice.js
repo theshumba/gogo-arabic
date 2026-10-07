@@ -64,7 +64,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   startOpeningTrial(state, { payload }) {
     if (!Number.isFinite(payload?.at) || typeof payload.token !== 'string' || typeof payload.calm !== 'boolean' || !payload.token || ![undefined, ...Object.keys(NATIVE_TRIALS)].includes(payload.district)) return;
     const districtId = payload.district || 'village', district = NATIVE_TRIALS[districtId];
-    if (state.trial?.status === 'active' || !state.facts.delivered || !state.facts[district.gate] || !openingProgress(state, payload.at, district).ready) return;
+    if (state.trial?.status === 'active' || !state.facts.delivered || !state.facts[district.gate] || district.requires?.some((fact) => !state.facts[fact]) || !openingProgress(state, payload.at, district).ready) return;
     const ids = payload.words;
     if (!Array.isArray(ids) || ids.length !== district.words.length || new Set(ids).size !== ids.length || ids.some((id) => !district.words.includes(id))) return;
     state.trial = { district: districtId, id: payload.token, status: 'active', words: ids, index: 0, missed: [], startedAt: payload.at, deadline: payload.calm ? null : payload.at + ids.length * 20000 };

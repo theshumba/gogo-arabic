@@ -1,3 +1,4 @@
+import { SOUK_MAP_IDS } from '../../data/oasis/soukPlaces.js';
 import Phaser from 'phaser';
 import { OPENING_PLACEMENTS, getOpeningMap, openingBlocked } from '../../data/opening/placements.js';
 import { NativeGridWalker, GRID_DIRECTIONS } from '../systems/NativeGridWalker.js';
@@ -28,7 +29,7 @@ export class OpeningScene extends Phaser.Scene {
     const framed = Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])));
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open'].includes(id)) continue;
+      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -63,7 +64,7 @@ export class OpeningScene extends Phaser.Scene {
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
+    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS)).includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife, store.getState().oasisJourney);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
@@ -90,8 +91,9 @@ export class OpeningScene extends Phaser.Scene {
     this.playerArt = this.add.image(point.x * 16, point.y * 16 - 8, 'opening:people', directionRows[point.dir] * 4).setOrigin(0);
     this.breadArt = this.add.image(0, 0, 'opening:bread').setOrigin(0).setVisible(Boolean(facts.bread && !facts.delivered));
     this.harvestArt = this.add.image(0, 0, 'opening:date-basket').setOrigin(0).setVisible(false);
+    this.honeyArt = this.add.image(0,0,'opening:souk-honey-order').setOrigin(0).setVisible(false);
     this.waterArt = this.add.image(0, 0, 'opening:carried-water').setOrigin(0).setVisible(false);
-    this.displays.push(this.playerArt, this.breadArt, this.waterArt, this.harvestArt);
+    this.displays.push(this.playerArt, this.breadArt, this.waterArt, this.harvestArt, this.honeyArt);
     this.fitCamera(); this.drawPlayer();
     this.savePosition(id, point);
     EventBus.emit(EVENTS.OPENING_READY, { map: id, name: map.name });
@@ -157,6 +159,8 @@ export class OpeningScene extends Phaser.Scene {
     this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && (town?.bag.water || store.getState().oasisJourney.spring?.supply === 'carrying')));
     const harvestGrip = OPENING_PLACEMENTS.harvestGrips[direction][display.frame];
     this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
+    const honeyGrip=OPENING_PLACEMENTS.honeyGrips[direction][display.frame];
+    this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
     const camera = this.cameras.main, visibleWidth = this.scale.width / camera.zoom, visibleHeight = this.scale.height / camera.zoom;
     const focusX = this.map.width * 16 < visibleWidth ? this.map.width * 8 : Phaser.Math.Clamp(x + 8, visibleWidth / 2, this.map.width * 16 - visibleWidth / 2);
     const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(groundY + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);
@@ -197,6 +201,7 @@ export class OpeningScene extends Phaser.Scene {
       const opening = this.openingSave;
       const emit = (extra) => { this.frozen = true; EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id, ...extra }); };
       if (this.map.id === 'bedroom' && !opening.profile) { emit({ profileQuestion: true, deferredWarp: true }); return; }
+      if (target.requires?.some((fact) => !opening.facts[fact])) { emit({gateMessage:'The Souk opens after the Groves and Spring trials. You can finish them in either order. Meet Omar at the date farm and Khadija beside the Spring.'}); return; }
       if (target.gate && !opening.facts[target.gate === 'gotErrand' ? 'errand' : target.gate]) { emit({ gateMessage: target.gate === 'roadOpen' ? 'Meet Tariq at the northern road and finish the village word trial.' : target.gate === 'delivered' ? target.gateLabel ? 'Bring the first loaf home to Mum before visiting the neighbours.' : 'Bring the first loaf home to Mum before visiting the workyard.' : 'Go and see Mum before leaving for the bakery.' }); return; }
       const word = nextOpeningLetter(opening, 'bab') ? 'bab' : target.warp.to === 'downstairs' && nextOpeningLetter(opening, 'bayt') ? 'bayt' : null;
       const step = word && nextOpeningLetter(opening, word);
@@ -204,7 +209,7 @@ export class OpeningScene extends Phaser.Scene {
       this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir }); return;
     }
     const demo = store.getState().demo;
-    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`] || demo.completedChecks[`groves:letter:${step.letter}`] || demo.completedChecks[`spring:letter:${step.letter}`]).map((step) => [step.letter, true]));
+    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`] || demo.completedChecks[`groves:letter:${step.letter}`] || demo.completedChecks[`spring:letter:${step.letter}`] || demo.completedChecks[`souk:letter:${step.letter}`]).map((step) => [step.letter, true]));
     const word = letterFor('bab', introduced) ? 'bab' : target.warp.to === 'downstairs' && letterFor('bayt', introduced) ? 'bayt' : null;
     const step = demo.profile === 'beginner' && word ? letterFor(word, introduced) : null;
     if (step && !target.kind.startsWith('stairs')) {

@@ -2028,6 +2028,10 @@
           {
             "id": "shelter-path",
             "to": "oasis_village:palm_groves:grove-shelter"
+          },
+          {
+            "id": "souk-path",
+            "to": "oasis_village:souk:fountain-lane"
           }
         ],
         "supports": [
@@ -2144,6 +2148,10 @@
           {
             "id": "spring-return",
             "to": "oasis_village:spring:spring-pool"
+          },
+          {
+            "id": "souk-path",
+            "to": "oasis_village:souk:fountain-lane"
           }
         ],
         "supports": [
@@ -2192,14 +2200,228 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:fountain-lane",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "hassan"
+        ],
+        "portals": [
+          {
+            "id": "market-bakery:door:15",
+            "to": "oasis_village:souk:souk-bakery"
+          },
+          {
+            "id": "produce-front:door:27",
+            "to": "oasis_village:souk:spice-shop"
+          },
+          {
+            "id": "inn-front:door:42",
+            "to": "oasis_village:souk:travellers-inn"
+          },
+          {
+            "id": "groves-return",
+            "to": "oasis_village:palm_groves:date-farm"
+          },
+          {
+            "id": "spring-return",
+            "to": "oasis_village:spring:reed-banks"
+          },
+          {
+            "id": "produce-lane",
+            "to": "oasis_village:souk:produce-lane"
+          },
+          {
+            "id": "makers-lane",
+            "to": "oasis_village:souk:makers-lane"
+          },
+          {
+            "id": "yard-lane",
+            "to": "oasis_village:souk:caravanserai-yard"
+          }
+        ],
+        "supports": [
+          "west-counter",
+          "east-counter",
+          "notes-table:souksquare",
+          "bread-display"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:produce-lane",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "zahra"
+        ],
+        "portals": [
+          {
+            "id": "fountain-return",
+            "to": "oasis_village:souk:fountain-lane"
+          }
+        ],
+        "supports": [
+          "honey-stall",
+          "produce-stall",
+          "price-table",
+          "notes-table:producelane"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:makers-lane",
+        "districtId": "oasis_village:souk",
+        "people": [],
+        "portals": [
+          {
+            "id": "weaver-house:door:9",
+            "to": "oasis_village:souk:weaver-workshop"
+          },
+          {
+            "id": "smith-house:door:26",
+            "to": "oasis_village:souk:smith-workshop"
+          },
+          {
+            "id": "fountain-return",
+            "to": "oasis_village:souk:fountain-lane"
+          }
+        ],
+        "supports": [
+          "soap-table",
+          "cloth-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:caravanserai-yard",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "soukkeeper"
+        ],
+        "portals": [
+          {
+            "id": "fountain-return",
+            "to": "oasis_village:souk:fountain-lane"
+          }
+        ],
+        "supports": [
+          "camel-feed",
+          "meal-table",
+          "notes-table:souksquare",
+          "yard-jars"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:spice-shop",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "soukspicer"
+        ],
+        "portals": [
+          {
+            "id": "spice-exit",
+            "to": "oasis_village:souk:fountain-lane"
+          }
+        ],
+        "supports": [
+          "spice-counter",
+          "spice-stock",
+          "notes-table:souksquare"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:weaver-workshop",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "maryam"
+        ],
+        "portals": [
+          {
+            "id": "weaver-exit",
+            "to": "oasis_village:souk:makers-lane"
+          }
+        ],
+        "supports": [
+          "thread-table",
+          "notes-table:weaverworkshop",
+          "woven-shelf"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:smith-workshop",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "souksmith"
+        ],
+        "portals": [
+          {
+            "id": "smith-exit",
+            "to": "oasis_village:souk:makers-lane"
+          }
+        ],
+        "supports": [
+          "tool-table",
+          "notes-table:smithworkshop",
+          "washing-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:souk-bakery",
+        "districtId": "oasis_village:souk",
+        "people": [
+          "soukbaker"
+        ],
+        "portals": [
+          {
+            "id": "bakery-exit",
+            "to": "oasis_village:souk:fountain-lane"
+          }
+        ],
+        "supports": [
+          "meal-worktable",
+          "meal-bread-table",
+          "notes-table:soukbakery"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:souk:travellers-inn",
+        "districtId": "oasis_village:souk",
+        "people": [],
+        "portals": [
+          {
+            "id": "inn-exit",
+            "to": "oasis_village:souk:fountain-lane"
+          }
+        ],
+        "supports": [
+          "guest-shelf",
+          "notes-table:travellersinn",
+          "inn-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves and Spring: twenty taught in each; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring and Souk: twenty taught in each; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter and twelve Spring route/dialogue Majed placeholder clips; native human recordings/review pending.",
+    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter and twelve Spring route/dialogue and twenty-five Souk word/letter/dialogue Majed placeholder clips; native human recordings/review pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -2286,6 +2508,29 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "souk": {
+      "source": "src/data/oasis/soukPlaces.js",
+      "curriculum": "src/data/oasis/soukCurriculum.js",
+      "story": "src/data/oasis/souk.js",
+      "save": "additive validated oasisJourney.souk leaf",
+      "nativeDistinctWords": 58,
+      "letterSteps": 24,
+      "activities": [
+        "both Groves/Spring trials join from either route",
+        "nine connected shared native places",
+        "six-turn quote, actual repeat, offer, quantity, payment and thanks",
+        "constrained Arabic writing before reply models",
+        "single bounded eight-coin purchase and supported stock movement",
+        "repaired cupboard key, three heard weave strips and five-game-minute baking",
+        "finite three-part meal table and remembered conclusion",
+        "independent demo travel/skips/reset and perfect normal twenty-word trial"
+      ],
+      "evidence": "docs/complete-game/souk-evidence.json",
+      "language": "Writing matches a familiar practised phrase without storing free text. Model use and selections are supported. Shopping/craft attempts do not change word strength or assess speech; no unfamiliar transfer is established. Eleven new definitions and twenty-five new generated clips await qualified/native review.",
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
     "villageVisits": {
       "source": "src/data/oasis/villageLife.js",
       "save": "villageLife leaf in scoped Redux root",
@@ -2303,7 +2548,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Twenty-one native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Thirty native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

@@ -1,3 +1,4 @@
+import { freshSouk, SOUK_TALK, SOUK_SHOP_WORDS, soukSpec, soukReady, soukOpen, writtenSoukReply } from '../../data/oasis/souk.js';
 import { freshSpringRoute, SPRING_ROUTE_TALK, SPRING_OUTLETS, springRouteReady, routeAnswer } from '../../data/oasis/springRoute.js';
 import { freshSpring, SPRING_ECHO_WORDS } from '../../data/oasis/spring.js';
 import { createSlice } from '@reduxjs/toolkit';
@@ -7,7 +8,31 @@ import { freshGroveReading, GROVE_ARTICLES, GROVE_LABELS, groveReadingReady, gro
 const readingOf = (state) => { state.groves ??= freshGroves(); return state.groves.reading ??= freshGroveReading(); };
 const springOf = (state) => state.spring ??= freshSpring();
 const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
+const soukOf=(state) => state.souk ??= freshSouk();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  introduceSouk(state) { soukOf(state).introduced=true; },
+  beginSoukShop(state) { const s=soukOf(state); if(s.phase==='idle')s.phase='shopping'; },
+  hearSoukTurn(state,{payload}) { if(IS_DEMO)return;const s=soukOf(state);if(s.talkIndex===payload && ['shopping','paid'].includes(s.phase))s.heard=true; },
+  hearSoukModel(state,{payload}) { if(IS_DEMO)return;const s=soukOf(state);if(SOUK_TALK[s.talkIndex]?.choices.includes(payload)&&!s.models.includes(payload))s.models.push(payload);s.supported=true; },
+  supportSoukTurn(state) { soukOf(state).supported=true; },
+  hearSoukCraft(state) { if(!IS_DEMO)soukOf(state).craftHeard=true; },
+  answerSouk(state,{payload}) {
+    if(IS_DEMO)return;const s=soukOf(state),{kind,index,selected,mode,token,at,minute,captioned}=payload||{},spec=soukSpec(kind,index);
+    if(!spec||!Number.isInteger(index)||index<0||!spec.choices.includes(selected)||!['written','selected'].includes(mode)||mode==='written'&&(!spec.writing||selected!==spec.answer)||typeof token!=='string'||!token||!Number.isFinite(at)||at<=0||s.attempts.some((a) => a.token===token))return;
+    if(kind==='talk'&&(!['shopping','paid'].includes(s.phase)||s.talkIndex!==index||!s.heard||mode==='selected'&&s.models.length!==2)||kind==='key'&&s.key||kind==='weave'&&(!s.key||s.weave!==index||index>=3)||kind==='bake'&&(s.bake!=='idle'||!Number.isFinite(minute)||minute<0)||kind!=='talk'&&!s.craftHeard)return;
+    const correct=selected===spec.answer,supported=mode==='selected'||Boolean(captioned)||s.supported;
+    s.attempts=[...s.attempts,{kind,index,selected,correct,mode,supported,token,at,task:mode==='written'?'constrained-context-writing':'modelled-souk-context'}].slice(-48);
+    if(!correct){s.supported=true;return;}
+    if(kind==='talk') { if(spec.repeat)s.repetitions=Math.min(20,s.repetitions+1); if(index===4){s.coins=2;s.phase='paid';}s.talkIndex++;s.heard=false;s.models=[];s.supported=false;if(s.talkIndex===6)s.phase='carrying'; }
+    if(kind==='key')s.key=true;
+    if(kind==='weave')s.weave++;
+    if(kind==='bake'){s.bake='baking';s.bakeReadyAt=minute+5;}
+    if(kind!=='talk'){s.craftHeard=false;s.supported=false;}
+  },
+  finishSoukBake(state,{payload}) { const s=soukOf(state);if(s.bake==='baking'&&Number.isFinite(payload)&&payload>=s.bakeReadyAt)s.bake='ready'; },
+  placeSoukMeal(state,{payload}) { const s=soukOf(state);if(payload==='honey'&&s.phase==='carrying'){s.honeyPlaced=true;s.phase='placed';}if(payload==='cloth'&&s.weave===3)s.clothPlaced=true;if(payload==='bread'&&s.bake==='ready'){s.breadPlaced=true;s.bake='placed';}s.complete=s.honeyPlaced&&s.clothPlaced&&s.breadPlaced; },
+  skipDemoSouk(state,{payload}) { if(!IS_DEMO)return;const s=soukOf(state);if(payload==='purchase'&&s.phase!=='placed'){s.phase='carrying';s.talkIndex=6;s.models=[];s.heard=false;s.coins=2;}if(payload==='key')s.key=true;if(payload==='weave'){s.key=true;s.weave=3;}if(payload==='bake'&&s.bake!=='placed'){s.bake='ready';s.bakeReadyAt=0;} },
+  resetDemoSouk(state) { if(IS_DEMO)state.souk=freshSouk(); },
   beginSpringRoute(state) { const r = routeOf(state); if (r.phase === 'idle') r.phase = 'talking'; },
   hearSpringRoute(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'talking' && r.talkIndex === payload) r.heard = true; if (r.phase === 'opened' && payload === 'report') r.reportHeard = true; },
   hearSpringReply(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'talking' && SPRING_ROUTE_TALK[r.talkIndex]?.choices.includes(payload) && !r.repliesHeard.includes(payload)) r.repliesHeard.push(payload); },
@@ -157,4 +182,18 @@ export const checkSpringRoute = (payload) => (dispatch,getState) => {
   if (IS_DEMO) return; const s = getState();
   if (payload.kind === 'talk' && s.opening.map !== 'springpool' || payload.kind === 'report' && (s.opening.map !== 'springpool' || !s.opening.words[payload.selected]?.taughtAt) || payload.kind === 'outlet' && (!springRouteReady(s.opening) || SPRING_OUTLETS.find((o) => o.id === payload.selected)?.map !== s.opening.map)) return;
   dispatch(answerSpringRoute(payload));
+};
+
+export const { introduceSouk, beginSoukShop, hearSoukTurn, hearSoukModel, supportSoukTurn, hearSoukCraft, answerSouk, finishSoukBake, placeSoukMeal, skipDemoSouk, resetDemoSouk }=slice.actions;
+export const checkSouk=(payload) => (dispatch,getState) => {
+  if(IS_DEMO)return;const state=getState(),map=state.opening.map;
+  if(!soukOpen(state.opening.facts))return;
+  if(payload.kind==='talk'&&(map!=='producelane'||!soukReady(state.opening))||payload.kind==='key'&&(map!=='smithworkshop'||!soukReady(state.opening,['miftah','sabun']))||payload.kind==='weave'&&(map!=='weaverworkshop'||!soukReady(state.opening,['color_red','color_blue','khayt','qumash']))||payload.kind==='bake'&&(map!=='soukbakery'||!soukReady(state.opening,['daqiq','sabun'])))return;
+  // Raw input is discarded here and never reaches Redux/persistence.
+  const {text,...safe}=payload;if(payload.mode==='written'){const selected=writtenSoukReply(text,payload.index);if(!selected)return;safe.selected=selected;}
+  dispatch(answerSouk({...safe,minute:state.time.totalGameMinutes}));
+};
+export const collectSoukMeal=(id) => (dispatch,getState) => {
+  const state=getState(),map=IS_DEMO?state.demo.opening?.map:state.opening.map;
+  if(map==='soukyard'){dispatch(finishSoukBake(state.time.totalGameMinutes));dispatch(placeSoukMeal(id));}
 };

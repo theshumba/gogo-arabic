@@ -16,12 +16,15 @@ def generate():
     spec = importlib.util.spec_from_file_location("spring_assets", ROOT / "scripts/build-spring-assets.py")
     spring_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(spring_assets)
     spring_assets.generate_spring(DATA)
+    spec = importlib.util.spec_from_file_location("souk_assets", ROOT / "scripts/build-souk-assets.py")
+    souk_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(souk_assets)
+    souk_assets.generate(DATA)
     # Keep all eight original rows byte-for-byte; append the existing faceless courtyard cast.
     sys.path.insert(0, str(ROOT / 'docs/stills'))
     import sprites
     original = Image.open(ROOT / 'experiments/five/v1-pixel/assets/people.png').convert('RGBA')
     people = Image.new('RGBA', (256, len(DATA['peopleRows']) * 24)); people.alpha_composite(original)
-    for index, key in enumerate(('maryam', 'yusuf', 'khadija'), 8):
+    for index, key in enumerate(DATA['castKeys'].values(), 8):
         for direction_index, direction in enumerate(('down', 'left', 'right', 'up')):
             base = sprites.cast_sprite(key, 'side' if direction in ('left', 'right') else direction)
             if direction == 'left': base = sprites.flip(base)
@@ -110,6 +113,9 @@ def generate():
         else:
             for y, row in enumerate(definition['ground']):
                 for x, cell in enumerate(row):
+                    if cell == 'p':
+                        pave = Image.open(ROOT / 'docs/mockups/assets/tile-pave.png').convert('RGBA')
+                        ground.alpha_composite(pave.crop(((x % 2)*16, (y % 2)*16, (x % 2+1)*16, (y % 2+1)*16)), (x*16,y*16))
                     if cell in 'B=': draw.rectangle((x * 16, y * 16, x * 16 + 15, y * 16 + 15), fill=P['boundaryGround' if cell == 'B' else 'path'])
                     if cell == '=':
                         rows = definition['ground']

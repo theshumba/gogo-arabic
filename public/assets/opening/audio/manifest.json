@@ -653,6 +653,206 @@
       "voice": "macOS Majed, generated development placeholder",
       "nativeHumanRecording": false,
       "review": "pending-native-review"
+    },
+    "suq": {
+      "file": "suq.wav",
+      "ar": "سُوقٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[18]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "asal": {
+      "file": "asal.wav",
+      "ar": "عَسَلٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[20]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dirham": {
+      "file": "dirham.wav",
+      "ar": "دِرْهَمٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[22]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "sabun": {
+      "file": "sabun.wav",
+      "ar": "صَابُونٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[23]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "thaman": {
+      "file": "thaman.wav",
+      "ar": "ثَمَنٌ",
+      "source": "src/data/vocabulary.json#price_w31; authored nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "qumash": {
+      "file": "qumash.wav",
+      "ar": "قُمَاشٌ",
+      "source": "src/data/vocabulary.json#cloth_w42; authored nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "khayt": {
+      "file": "khayt.wav",
+      "ar": "خَيْطٌ",
+      "source": "authored noun; qualified review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "miftah": {
+      "file": "miftah.wav",
+      "ar": "مِفْتَاحٌ",
+      "source": "src/data/vocabulary.json#open_1.exampleSentence; authored nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "haddad": {
+      "file": "haddad.wav",
+      "ar": "حَدَّادٌ",
+      "source": "authored noun; qualified review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dayf": {
+      "file": "dayf.wav",
+      "ar": "ضَيْفٌ",
+      "source": "src/data/vocabulary.json#come_1.exampleSentence; authored nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_sin": {
+      "file": "l_sin.wav",
+      "ar": "سِين",
+      "source": "authored letter name from the approved Souk path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_shin": {
+      "file": "l_shin.wav",
+      "ar": "شِين",
+      "source": "authored letter name from the approved Souk path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_ayn": {
+      "file": "l_ayn.wav",
+      "ar": "عَيْن",
+      "source": "authored letter name from the approved Souk path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_dal": {
+      "file": "l_dal.wav",
+      "ar": "دَال",
+      "source": "authored letter name from the approved Souk path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_haa": {
+      "file": "l_haa.wav",
+      "ar": "هَاء",
+      "source": "authored letter name from the approved Souk path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_sad": {
+      "file": "l_sad.wav",
+      "ar": "صَاد",
+      "source": "authored letter name from the approved Souk path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukWelcome": {
+      "file": "soukWelcome.wav",
+      "ar": "أَهْلًا وَسَهْلًا.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukAskPrice": {
+      "file": "soukAskPrice.wav",
+      "ar": "بِكَمِ الْعَسَلُ؟",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukFive": {
+      "file": "soukFive.wav",
+      "ar": "ثَمَنُ الْجَرَّةِ خَمْسَةُ دَرَاهِمَ.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukRepeat": {
+      "file": "soukRepeat.wav",
+      "ar": "أَعِيدِي مِنْ فَضْلِكِ.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukOfferFour": {
+      "file": "soukOfferFour.wav",
+      "ar": "أَرْبَعَةُ دَرَاهِمَ؟",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukFour": {
+      "file": "soukFour.wav",
+      "ar": "نَعَمْ. أَرْبَعَةُ دَرَاهِمَ لِلْجَرَّةِ.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukTwo": {
+      "file": "soukTwo.wav",
+      "ar": "أُرِيدُ جَرَّتَيْنِ مِنَ الْعَسَلِ.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukEight": {
+      "file": "soukEight.wav",
+      "ar": "الثَّمَنُ ثَمَانِيَةُ دَرَاهِمَ.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "soukTake": {
+      "file": "soukTake.wav",
+      "ar": "تَفَضَّلِي.",
+      "source": "authored original Souk models; docs/complete-game/souk-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
     }
   }
 }

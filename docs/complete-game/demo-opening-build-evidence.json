@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 508,
+  "openingArtAndVoiceRequests": 766,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 96,
+  "cachedRevalidations": 176,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -27,11 +27,21 @@
     "waterfallledge",
     "reedbanks",
     "caveentry",
-    "cavepool"
+    "cavepool",
+    "souksquare",
+    "producelane",
+    "makerslane",
+    "soukyard",
+    "spiceshop",
+    "weaverworkshop",
+    "smithworkshop",
+    "soukbakery",
+    "travellersinn"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
   "productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset": true,
+  "productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -43,5 +53,6 @@
   ],
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
-  "errors": []
+  "errors": [],
+  "builtGameHash": "365684e8db42"
 }

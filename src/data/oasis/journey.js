@@ -1,12 +1,13 @@
+import { freshSouk, validateSouk } from './souk.js';
 import { freshSpring, validateSpring } from './spring.js';
 import { freshGroveReading, validateGroveReading } from './groveReading.js';
 export const freshGroves = () => ({ request: false, ring: 'missing', seedlingSeen: false, watered: false, harvest: { order: [], index: 0, heard: false, supported: false, filled: 0, carried: false, delivered: false }, attempts: [], reading: freshGroveReading() });
 // Story and control practice only. Word recall stays in opening's existing learning record.
-export const freshOasisJourney = () => ({ version: 1, spring: freshSpring(), groves: freshGroves(), road: { introduced: false, runSteps: 0, ledgeCrossed: false, strawFound: false } });
+export const freshOasisJourney = () => ({ version: 1, souk: freshSouk(), spring: freshSpring(), groves: freshGroves(), road: { introduced: false, runSteps: 0, ledgeCrossed: false, strawFound: false } });
 export function validateOasisJourney(value) {
   const road = value?.road;
   if (value?.version !== 1 || !road || ['introduced', 'ledgeCrossed', 'strawFound'].some((key) => typeof road[key] !== 'boolean') || !Number.isInteger(road.runSteps) || road.runSteps < 0 || road.runSteps > 6 || road.runSteps && !road.introduced) throw new Error('This Oasis journey record is invalid. Your current game has not changed.');
-  return { version: 1, spring: validateSpring(value.spring), road: { introduced: road.introduced, runSteps: road.runSteps, ledgeCrossed: road.ledgeCrossed, strawFound: road.strawFound }, groves: value.groves === undefined ? freshGroves() : validateGroves(value.groves) };
+  return { version: 1, souk: validateSouk(value.souk), spring: validateSpring(value.spring), road: { introduced: road.introduced, runSteps: road.runSteps, ledgeCrossed: road.ledgeCrossed, strawFound: road.strawFound }, groves: value.groves === undefined ? freshGroves() : validateGroves(value.groves) };
 }
 export function validateGroves(value) {
   const fail = () => { throw new Error('This Palm Groves record is invalid. Your current game has not changed.'); };

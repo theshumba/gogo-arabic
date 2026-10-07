@@ -1,8 +1,10 @@
+import { SOUK_DISTRICT } from './soukCurriculum.js';
 import { DISTRICT } from '../../../experiments/five/shared/data.js';
 import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 export const NATIVE_TRIALS = {
+  souk:{...SOUK_DISTRICT,fact:'soukPassed',requires:['grovesPassed','springPassed'],gate:'roadOpen',title:'Hassan’s Souk trial',label:'Souk',after:'The Souk trial is complete. Return to the traders and the shared meal. The connected Scholars’ Quarter is still being built.'},
   village: { ...DISTRICT, fact: 'roadOpen', gate: 'delivered' },
   groves: { ...GROVE_DISTRICT, fact: 'grovesPassed', gate: 'roadOpen', title: 'Omar’s Groves trial', label: 'Groves', after: 'The Groves trial is complete. Follow the water channel east to the Spring. You can visit the Groves and Spring in either order, and return to your work and visits.' },
-  spring: { ...SPRING_DISTRICT, fact: 'springPassed', gate: 'roadOpen', title: 'Khadija’s Spring trial', label: 'Spring', after: 'The Spring trial is complete. Khadija remembers it. Return to the Groves and your earlier visits whenever you wish. The connected Souk is still being built.' },
+  spring: { ...SPRING_DISTRICT, fact: 'springPassed', gate: 'roadOpen', title: 'Khadija’s Spring trial', label: 'Spring', after: 'The Spring trial is complete. Khadija remembers it. Return to the Groves and your earlier visits whenever you wish. Finish both the Groves and Spring trials, then follow the farm’s northern lane or the reed banks’ southern lane to the Souk.' },
 };

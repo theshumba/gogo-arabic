@@ -1,3 +1,4 @@
+import { SOUK_WORDS, SOUK_LETTERS } from './soukCurriculum.js';
 import { GROVE_WORDS, GROVE_LETTERS } from './groveCurriculum.js';
 import { SPRING_WORDS, SPRING_LETTERS } from './springCurriculum.js';
 import { WORDS as OPENING_WORDS, LETTERS as OPENING_LETTERS } from '../../../experiments/five/shared/data.js';
@@ -6,8 +7,8 @@ import { unknownIn } from '../../../experiments/five/shared/learning.js';
 // Approved next step, copied from docs/learning-journey/letter-path.json. Native review is pending.
 export const ROAD_WORDS = { tibn: { ar: 'تِبْنٌ', tr: 'tibn', en: 'straw', icon: 'straw', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' } };
 export const ROAD_LETTERS = [{ letter: 'ن', name: 'nūn', sound: 'l_nun', word: 'tibn', twin: 'ب', tip: 'One dot above. ب has its dot below.', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' }];
-export const NATIVE_WORDS = { ...OPENING_WORDS, ...ROAD_WORDS, ...GROVE_WORDS, ...SPRING_WORDS };
-export const NATIVE_LETTERS = [...OPENING_LETTERS, ...ROAD_LETTERS, ...GROVE_LETTERS, ...SPRING_LETTERS];
+export const NATIVE_WORDS = { ...OPENING_WORDS, ...ROAD_WORDS, ...GROVE_WORDS, ...SPRING_WORDS, ...SOUK_WORDS };
+export const NATIVE_LETTERS = [...OPENING_LETTERS, ...ROAD_LETTERS, ...GROVE_LETTERS, ...SPRING_LETTERS, ...SOUK_LETTERS];
 export function nativeLetterFor(id, known) {
   const step = NATIVE_LETTERS.find((item) => item.word === id && !known[item.letter]);
   if (!step || !NATIVE_WORDS[id]) return null;

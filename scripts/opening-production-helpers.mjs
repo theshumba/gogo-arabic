@@ -21,9 +21,9 @@ export function openingProduction(page) {
     return { x: 195 + (cell.x * 16 + 8 - cx) * zoom, y: 422 + (cell.y * 16 + 8 - cy) * zoom };
   };
   const visible = (p) => p.x > 16 && p.x < 374 && p.y > 80 && p.y < 670;
-  async function approach(id) {
+  async function approach(id, person=false) {
     for (let attempt = 0; attempt < 28; attempt++) {
-      const saved = await opening(), map = OPENING_PLACEMENTS.maps[saved.map], target = map.interactions.find((p) => p.id === id);
+      const saved = await opening(), map = OPENING_PLACEMENTS.maps[saved.map], target = (person?map.people:map.interactions).find((p) => p.id === id);
       assert.ok(target, `Built production target ${id}`);
       const point = projection(map, saved.position, target);
       if (visible(point)) {

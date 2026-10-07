@@ -140,6 +140,9 @@ for m in placements.values():
   if not warp: continue
   edge = {'from': m['mapId'], 'to': placements[warp['to']]['mapId'], 'kind': 'native-door-or-path', 'portal': item['id'], 'arrival': {'x': warp['x'], 'y': warp['y'], 'dir': warp['dir']}, 'safeEntry': 'shared-native-placement-validated', 'source': 'src/data/opening/placements.js', 'demoRequires': 'built-and-safe'}
   if item.get('gate'): edge['nativeFactRequired'] = item['gate']
+  if item.get('requires'):
+   edge['nativeFactsRequired'] = item['requires']
+   if item['requires'] == ['grovesPassed','springPassed']: edge['normalRequires'] = branch_join
   edges.append(edge)
 for entry in maps:
  if entry['id'] in built:entry['status']='native-connected-intermediate';entry['sceneReview']='new-placement-review-pending';entry['languageReview']='pending'
@@ -152,6 +155,8 @@ assert len([n for n in story if n['id'].endswith(':master-scholar')])==8
 spring_entry = next(e for e in edges if e['from']=='oasis_village:palm_groves:irrigation-channel' and e['to']=='oasis_village:spring:spring-pool')
 assert spring_entry.get('nativeFactRequired') == 'roadOpen'
 assert all(e.get('nativeFactRequired') not in ['grovesPassed','channelRepaired'] for e in edges if e['to']=='oasis_village:spring:spring-pool')
+souk_entries = [e for e in edges if e.get('normalRequires') == branch_join and e.get('kind') == 'native-door-or-path']
+assert len(souk_entries) == 2 and all(e['nativeFactsRequired'] == ['grovesPassed','springPassed'] for e in souk_entries)
 assert len(maps)==len({m['id'] for m in maps})
 assert all(30 <= sum(m['zoneId']==w[0] for m in maps) <= 45 for w in campaign)
 assert all(4 <= sum(m['zoneId']==w[0] for m in maps) <= 6 for w in expansions)

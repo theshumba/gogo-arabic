@@ -1,3 +1,6 @@
+import soukVoices from '../public/assets/opening/audio/souk-manifest.json' with { type:'json' };
+import { freshSouk } from '../src/data/oasis/souk.js';
+import { SOUK_ART } from '../src/data/oasis/soukPlaces.js';
 import fs from 'node:fs/promises';
 import { SPRING_ART } from '../src/data/oasis/springPlaces.js';
 import { freshSpring } from '../src/data/oasis/spring.js';
@@ -15,13 +18,13 @@ import { freshGroves } from '../src/data/oasis/journey.js';
 import { freshVillageLife } from '../src/data/oasis/villageLife.js';
 const root = new URL('../public/assets/opening/', import.meta.url);
 await fs.mkdir(root, { recursive: true });
-const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open']);
+const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order']);
 const iconAssets = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'water-bowl', jars: 'jar', door: 'house-blue', house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread', raisins: 'raisins', straw: 'straw', seedling: 'seedling', ring: 'ring', sand: 'sand' };
-for (const id of Object.keys(SPRING_ART)) iconAssets[id] = id;
+for (const id of Object.keys({...SPRING_ART,...SOUK_ART})) iconAssets[id] = id;
 const wordIcons = Object.fromEntries(Object.entries(WORDS).map(([id, word]) => [id, { asset: word.quantity ? `quantity-${word.quantity}` : iconAssets[word.icon], crop: word.icon === 'door' ? [14, 50, 20, 28] : word.icon === 'oven' ? [0, 0, 32, 48] : null }]));
 for (const icon of Object.values(wordIcons)) required.add(icon.asset);
 for (const map of Object.values(OPENING_PLACEMENTS.maps)) for (const sprite of map.sprites) required.add(sprite.asset);
-const generated = new Set([...Object.keys(SPRING_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
+const generated = new Set([...Object.keys(SPRING_ART),...Object.keys(SOUK_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
 for (const asset of [...required].sort()) {
   if (!generated.has(asset)) await fs.copyFile(new URL(`../experiments/five/v1-pixel/assets/${asset}.png`, import.meta.url), new URL(`${asset}.png`, root));
 }
@@ -32,6 +35,7 @@ await fs.appendFile(new URL('CREDITS.txt', root), 'Palm Groves: native first cel
 await fs.appendFile(new URL('CREDITS.txt', root), 'Groves reading: existing native signposts and painted wall board; eleven newly authored fusha model lines generated locally with Majed. Teacher review and native recordings pending. Grammar facts checked against MSU Elementary Arabic I 5.3; no textbook wording, exercises or media are shipped.\n');
 await fs.appendFile(new URL('CREDITS.txt', root), 'Spring: existing Kenmi desert cliff/waterfall, cave tiles, reeds, lily, water stone, duck and frog at native scale; existing original Khadija cast. Shared source placements and generated derived cells retain provenance. Native review and commercial web-use confirmation remain pending.\n');
 await fs.appendFile(new URL('CREDITS.txt', root), 'Spring study: native Kenmi fish silhouette with its uniform water background removed, original native cloth samples and position/moon teaching diagrams. Nineteen new local Majed word/letter clips from the approved path and existing vocabulary; qualified language and native recording review pending. No external textbook content is shipped.\n');
+await fs.appendFile(new URL('CREDITS.txt',root),'Souk: existing native VectoRaith fountain, shop, tavern and banner; Kenmi-derived cleared paving/stalls from docs/mockups; original faceless Zahra, Maryam, Bilal, Abbas, Ibrahim and Rashid cast; small original native loom/forge/working props from scripts/build-souk-assets.py. Original authored word/dialogue clips generated locally with Majed, pending qualified/native review. No external teaching prose, exercises or media bundled.\n');
 const manifest = { ...OPENING_PLACEMENTS, wordIcons, assets: Object.fromEntries([...required].sort().map((id) => [id, { ...OPENING_PLACEMENTS.assets[id], path: `assets/opening/${id}.png` }])) };
 await fs.writeFile(new URL('placements.json', root), JSON.stringify(manifest, null, 2) + '\n');
 const stillStates = {
@@ -76,11 +80,13 @@ stillStates['reed-route-dry'] = { map: 'reedbanks', player: { x: 19, y: 21, dir:
 stillStates['reed-route-wet'] = { map: 'reedbanks', journey: { spring: { ...freshSpring(), route: { ...freshSpring().route, phase: 'opened', openedAt: 1 } } }, player: { x: 19, y: 21, dir: 'down' } };
 stillStates['cave-route-open'] = { map: 'cavepool', journey: { spring: { ...freshSpring(), route: { ...freshSpring().route, phase: 'opened', openedAt: 1 } } }, player: { x: 9, y: 7, dir: 'left' } };
 stillStates['spring-stones'] = { map: 'springpool', player: { x: 38, y: 14, dir: 'up' } };
+for(const dir of Object.keys(OPENING_PLACEMENTS.honeyGrips)) stillStates[`souk-carry-${dir}`]={map:'producelane',journey:{souk:{...freshSouk(),introduced:true,phase:'carrying',talkIndex:6,coins:2}},player:{x:17,y:16,dir},carryingHoney:true};
+stillStates['souk-meal-ready'] = { map:'soukyard',journey:{souk:{...freshSouk(),introduced:true,phase:'placed',talkIndex:6,coins:2,key:true,weave:3,bake:'placed',bakeReadyAt:1,honeyPlaced:true,clothPlaced:true,breadPlaced:true,complete:true}},player:{x:17,y:16,dir:'up'} };
 await fs.writeFile(new URL('states.json', stillRoot), JSON.stringify(stillStates, null, 2) + '\n');
 await fs.appendFile(new URL('CREDITS.txt', root), '\nSpring route: original 16px painted outlet plates and gate variant, shared channel and planting-bed bounds; twelve authored fully vocalised dialogue models generated locally with installed macOS Majed, pending qualified/native review. No external textbook prose, exercises, images or audio bundled.\n');
 const audioRoot = new URL('audio/', root);
 await fs.mkdir(audioRoot, { recursive: true });
 for (const voice of Object.values(voices)) await fs.copyFile(new URL(`../experiments/five/shared/audio/${voice.file}`, import.meta.url), new URL(voice.file, audioRoot));
-for (const voice of Object.values({ ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices })) await fs.access(new URL(voice.file, audioRoot));
-await fs.writeFile(new URL('manifest.json', audioRoot), JSON.stringify({ source: ['experiments/five/tools/make-audio.mjs', 'scripts/build-road-audio.mjs'], voice: 'macOS Majed, generated development audio', nativeReviewed: false, entries: { ...voices, ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices } }, null, 2) + '\n');
+for (const voice of Object.values({ ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices, ...soukVoices })) await fs.access(new URL(voice.file, audioRoot));
+await fs.writeFile(new URL('manifest.json', audioRoot), JSON.stringify({ source: ['experiments/five/tools/make-audio.mjs', 'scripts/build-road-audio.mjs'], voice: 'macOS Majed, generated development audio', nativeReviewed: false, entries: { ...voices, ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices, ...soukVoices } }, null, 2) + '\n');
 console.log(`Built opening placement contracts: ${Object.keys(manifest.maps).length} maps, ${required.size} native art entries.`);

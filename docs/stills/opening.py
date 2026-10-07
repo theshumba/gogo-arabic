@@ -30,9 +30,9 @@ def render():
         frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]
         player_x, player_y, player_depth = start['x'] * 16, start['y'] * 16 - 8, (start['y'] + 1) * 16
         items.append((player_depth, player_x, player_y, person(frame)))
-        if state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest'):
-            asset = 'date-basket' if state.get('carryingHarvest') else 'carried-water' if state.get('carryingWater') else 'bread-order' if state.get('carryingOrder') else 'bread'
-            grip = data['harvestGrips' if state.get('carryingHarvest') else 'waterGrips' if state.get('carryingWater') else 'orderGrips' if state.get('carryingOrder') or state.get('carryingHarvest') else 'breadGrips'][direction][0]
+        if state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
+            asset = 'souk-honey-order' if state.get('carryingHoney') else 'date-basket' if state.get('carryingHarvest') else 'carried-water' if state.get('carryingWater') else 'bread-order' if state.get('carryingOrder') else 'bread'
+            grip = data['honeyGrips' if state.get('carryingHoney') else 'harvestGrips' if state.get('carryingHarvest') else 'waterGrips' if state.get('carryingWater') else 'orderGrips' if state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney') else 'breadGrips'][direction][0]
             items.append((player_depth + (1 if grip['layer'] == 'front' else -1), player_x + grip['x'], player_y + grip['y'], Image.open(ART / f'{asset}.png').convert('RGBA')))
         for _, x, y, art in sorted(items, key=lambda item: item[0]): base.alpha_composite(art, (round(x), round(y)))
         views = [('full', base.width * 4, base.height * 4, 4), ('phone', 390, 844, 2), ('laptop', 1280, 768, 4), ('monitor', 1920, 1080, 4)] if state_id in data['maps'] else [('laptop', 1280, 768, 4)]
@@ -47,7 +47,7 @@ def render():
             things += [{'name': item['id'], 'kind': item['kind'], 'x': item['x'], 'y': item['y'], 'w': item.get('w', 1), 'h': item.get('h', 1), 'note': f"shared ground bounds; jump={item.get('jumpDirection', 'none')}"} for item in definition['interactions'] if item.get('ground') or item['kind'] in ('channel', 'garden', 'bridge')]
             things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'} for npc in definition['people']]
             things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
-            if state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest'):
+            if state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
                 things.append({'name': f'carried {asset}', 'kind': asset, 'x': (player_x + grip['x']) / 16, 'y': (player_y + grip['y']) / 16, 'w': data['assets'][asset]['w'] / 16, 'h': data['assets'][asset]['h'] / 16, 'note': f"Amal's {direction} grip; {grip['layer']}"})
             screens[filename] = {'label': f"{definition['name']}, {label}", 'squarePx': 16, 'zoom': zoom, 'camera': [camera_x, camera_y], 'things': things}
     (OUT.parent / 'things.json').write_text(json.dumps({'screens': screens}, indent=2) + '\n')

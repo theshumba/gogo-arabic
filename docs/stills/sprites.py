@@ -673,6 +673,7 @@ G_CAST = {
     'abbas':    dict(name='Abbas', note='turban · bisht', head='turban', body='bisht', skin='tan',
                      h=(96, 60, 110), H=(70, 42, 80), g=(40, 30, 30), G=(26, 20, 20), p=(212, 168, 67)),
 }
+G_CAST['maryam_weaver'] = dict(G_CAST['maryam'], h=(58,64,128), H=(38,42,92), g=(71,121,71), G=(51,90,51), p=(212,168,67))
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 
