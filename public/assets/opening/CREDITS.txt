@@ -1,3 +1,5 @@
 World and interior art: Kenmi (Cute Fantasy) and VectoRaith packs owned by Go-Go Arabic, plus approved mockup pieces cut from them.
 Cast: Go-Go Arabic original 16x24 characters from docs/stills/sprites.py. Oven: approved living-world sample.
 Not for redistribution outside the project.
+
+Connected workyard: existing Maryam and Yusuf cast from docs/stills/sprites.py; native Kenmi carried jug; original Go-Go channel, sluice and dough builders.

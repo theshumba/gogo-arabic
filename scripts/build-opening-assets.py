@@ -1,7 +1,7 @@
 """Rasterise shared native ground and small original pieces; never resize individual art."""
 from pathlib import Path
 from PIL import Image, ImageDraw
-import json
+import json, sys
 
 ROOT = Path(__file__).resolve().parents[1]
 ART = ROOT / 'public/assets/opening'
@@ -12,6 +12,42 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    # Keep all eight original rows byte-for-byte; append the existing faceless courtyard cast.
+    sys.path.insert(0, str(ROOT / 'docs/stills'))
+    import sprites
+    original = Image.open(ROOT / 'experiments/five/v1-pixel/assets/people.png').convert('RGBA')
+    people = Image.new('RGBA', (256, len(DATA['peopleRows']) * 24)); people.alpha_composite(original)
+    for index, key in enumerate(('maryam', 'yusuf'), 8):
+        for direction_index, direction in enumerate(('down', 'left', 'right', 'up')):
+            base = sprites.cast_sprite(key, 'side' if direction in ('left', 'right') else direction)
+            if direction == 'left': base = sprites.flip(base)
+            for frame in range(4):
+                pose = base.copy()
+                if frame in (1, 3):
+                    top, hem = base.crop((0, 0, 16, 17)), base.crop((0, 17, 16, 24))
+                    pose = Image.new('RGBA', (16, 24)); pose.alpha_composite(top)
+                    pose.alpha_composite(hem, ((1 if frame == 1 else -1) if direction in ('left', 'right') else 0, 17))
+                    px = pose.load()
+                    for x in (range(3, 8) if frame == 1 else range(8, 13)):
+                        if px[x, 22][3] and px[x, 22] != sprites.INK: px[x, 22] = sprites.INK
+                people.alpha_composite(pose, ((direction_index * 4 + frame) * 16, index * 24))
+    people.save(ART / 'people.png')
+    decor = Image.open(ROOT / 'public/assets/kenmi/base/buildings/house-decor/placeable-decoration.png').convert('RGBA')
+    water = decor.crop((96, 0, 112, 16)); water = water.crop(water.getbbox())
+    assert water.size == (DATA['assets']['carried-water']['w'], DATA['assets']['carried-water']['h']), water.size
+    water.save(ART / 'carried-water.png')
+    order = Image.new('RGBA', (14, 12)); bread = image('bread')
+    for point in [(0, 0), (4, 1), (2, 4)]: order.alpha_composite(bread, point)
+    order.save(ART / 'bread-order.png')
+    dough = Image.new('RGBA', (12, 8)); ImageDraw.Draw(dough).ellipse((0, 1, 11, 7), fill=P['dough'], outline=P['soil']); dough.save(ART / 'dough.png')
+    sluice = Image.new('RGBA', (16, 16)); draw = ImageDraw.Draw(sluice)
+    draw.rectangle((0, 0, 15, 15), fill=P['channelInk']); draw.rectangle((2, 2, 13, 13), fill=P['woodSide'])
+    for y in (3, 7, 11): draw.line((2, y, 13, y), fill=P['woodLight'])
+    sluice.save(ART / 'sluice.png')
+    opened = Image.new('RGBA', (16, 16)); draw = ImageDraw.Draw(opened)
+    draw.rectangle((0, 0, 2, 15), fill=P['woodSide']); draw.rectangle((13, 0, 15, 15), fill=P['woodSide']); draw.line((0, 0, 15, 0), fill=P['woodLight']); opened.save(ART / 'sluice-open.png')
+    cold = image('oven').crop((0, 0, 32, 48)); draw = ImageDraw.Draw(cold)
+    draw.rectangle((0, 0, 31, 11), fill=(0, 0, 0, 0)); draw.rectangle((11, 34, 22, 39), fill=P['channelInk']); cold.save(ART / 'oven-cold.png')
     for word_id, icon in DATA['wordIcons'].items():
         art = image(icon['asset'])
         if icon['crop']:
@@ -58,6 +94,34 @@ def generate():
                         if x + 1 < definition['width'] and row[x + 1] != '=': draw.line((x * 16 + 15, y * 16, x * 16 + 15, y * 16 + 15), fill=P['pathEdge'])
             pond = image('pond9')
             for item in definition['interactions']:
+                X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
+                if item['kind'] == 'channel':
+                    draw.rectangle((X, Y, X + W - 1, Y + H - 1), fill=P['channelStone'])
+                    draw.rectangle((X + 2, Y + 2, X + W - 3, Y + H - 3), fill=P['waterDeep'])
+                    if W > H:
+                        draw.line((X, Y + 1, X + W - 1, Y + 1), fill=P['channelEdge'])
+                        draw.rectangle((X + 2, Y + 3, X + W - 3, Y + H - 4), fill=P['water'])
+                        for dx in range(4, W - 10, 22):
+                            draw.line((X + dx, Y + 5, X + dx + 5, Y + 5), fill=P['waterLight'])
+                            draw.line((X + dx + 9, Y + 9, X + dx + 13, Y + 9), fill=P['waterLight'])
+                    else:
+                        draw.line((X + 1, Y, X + 1, Y + H - 1), fill=P['channelEdge'])
+                        draw.rectangle((X + 3, Y + 2, X + W - 4, Y + H - 3), fill=P['water'])
+                        for dy in range(4, H - 12, 18): draw.line((X + 5, Y + dy, X + 5, Y + dy + 4), fill=P['waterLight'])
+                    continue
+                if item['kind'] == 'bridge':
+                    draw.rectangle((X, Y, X + W - 1, Y + H - 1), fill=P['woodInk'])
+                    draw.rectangle((X + 2, Y + 1, X + W - 3, Y + H - 2), fill=P['woodSide'])
+                    for dy in range(2, H - 1, 4): draw.line((X + 2, Y + dy, X + W - 3, Y + dy), fill=P['woodGrain'])
+                    continue
+                if item['kind'] == 'garden':
+                    draw.rectangle((X, Y, X + W - 1, Y + H - 1), fill=P['soil'])
+                    for dy in range(6, H - 3, 12):
+                        draw.line((X + 3, Y + dy + 4, X + W - 4, Y + dy + 4), fill=P['furrow'])
+                        for dx in range(6, W - 3, 12):
+                            draw.rectangle((X + dx, Y + dy, X + dx + 3, Y + dy + 3), fill=P['leaf'])
+                            draw.point((X + dx + 1, Y + dy), fill=P['leafLight'])
+                    continue
                 if item['kind'] != 'pond': continue
                 for dy in range(item.get('h', 1)):
                     for dx in range(item.get('w', 1)):
@@ -71,6 +135,18 @@ def generate():
                     if any(item['x'] <= x < item['x'] + item['width'] and item['y'] <= y < item['y'] + item['height'] for item in definition['collision']): continue
                     ground.alpha_composite(image('tuft' if x % 2 else 'tuft2'), (x * 16 + 2, y * 16 + 7))
         ground.save(ART / f'ground-{map_id}.png')
-    print('Built four opening ground layers and native counter, steps and mat.')
+    # Repaired branches use a second shared ground state, not a blue collision box.
+    for map_id, branch in [('backlanes', 'channel'), ('grovechannel', 'feed-south')]:
+        ground = Image.open(ART / f'ground-{map_id}.png').convert('RGBA')
+        if map_id == 'grovechannel':
+            draw = ImageDraw.Draw(ground); draw.rectangle((35 * 16 + 3, 19 * 16, 36 * 16 - 4, 21 * 16 + 3), fill=P['water'])
+        ground.save(ART / f'ground-{map_id}-wet.png')
+        ground = Image.open(ART / f'ground-{map_id}.png').convert('RGBA')
+        draw = ImageDraw.Draw(ground)
+        item = next(item for item in DATA['maps'][map_id]['interactions'] if item['id'] == branch)
+        X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
+        draw.rectangle((X + 2, Y + 2, X + W - 3, Y + H - 3), fill=P['furrow'])
+        ground.save(ART / f'ground-{map_id}.png')
+    print(f"Built {len(DATA['maps'])} native ground layers, two water states, held jug and ten cast rows.")
 
 if __name__ == '__main__': generate()

@@ -1,0 +1,50 @@
+{
+  "browser": "Firefox",
+  "viewport": [
+    390,
+    844
+  ],
+  "normalStoryFromPreviewedOriginalImport": true,
+  "actualNormalGroveRoadAndReturnResume": true,
+  "normalWaterBatchBreadDeliveryAndRepair": true,
+  "reloadWhileCarryingThreeLoaves": true,
+  "wrongRequestDoesNotConsumeJug": true,
+  "supportedAndIndependentRequestRecordsSeparate": [
+    {
+      "word": "maa",
+      "phrase": "wantWater",
+      "selectedWord": "khubz",
+      "correct": false,
+      "assisted": false,
+      "context": "backlanes",
+      "task": "heard-request-with-world-cues"
+    },
+    {
+      "word": "maa",
+      "phrase": "wantWater",
+      "selectedWord": "maa",
+      "correct": true,
+      "assisted": true,
+      "context": "backlanes",
+      "task": "heard-request-with-world-cues"
+    },
+    {
+      "word": "khubz",
+      "phrase": "wantBread",
+      "selectedWord": "khubz",
+      "correct": true,
+      "assisted": false,
+      "context": "backlanes",
+      "task": "heard-request-with-world-cues"
+    }
+  ],
+  "requestAddsNoFSRSOrWordStrength": true,
+  "existingCampaignBranchesUnchanged": true,
+  "originalOpeningUnchanged": true,
+  "modelPlayback": "mocked ended events",
+  "wallClock": "fixed in the harness to keep imported due reviews from interrupting the work test; no elapsed-learning claim",
+  "errors": [],
+  "screenshots": "/tmp/gogo-oasis-work-normal",
+  "authority": "Disposable normal Firefox job journey. It starts from an explicitly previewed completed original-opening fixture, not invented new recall evidence.",
+  "languageReleaseStatus": "Existing source phrases and generated Majed clips; native dialogue, acceptable-answer and recording review pending."
+}

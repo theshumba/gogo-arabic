@@ -1,8 +1,10 @@
 import { SPACES, PEOPLE } from '../../../experiments/five/shared/data.js';
 import atlas from '../../../experiments/five/v1-pixel/assets/atlas.json' with { type: 'json' };
+import { OASIS_SPACES, OASIS_MAP_IDS } from '../oasis/places.js';
 
 // Stable planned map IDs. The compact opening remains part of Palm Village, not four districts.
 const mapIds = {
+  ...OASIS_MAP_IDS,
   bedroom: 'oasis_village:palm_village:home-bedroom',
   downstairs: 'oasis_village:palm_village:home-downstairs',
   village: 'oasis_village:palm_village:village-square',
@@ -13,29 +15,45 @@ export const OPENING_PALETTE = {
   boundaryGround: '#c98652', void: '#16121c', wallEdge: '#b0704a',
   woodInk: '#2c1815', woodTop: '#d9a46e', woodLight: '#f0c48e', woodSide: '#8a5236', woodGrain: '#6e3f2a',
   mat: '#a64232', matTrim: '#d4a843', stepTrim: '#c88c60',
+  water: '#00d1e0', waterLight: '#74edf2', channelRim: '#f3ddb2', channelInk: '#493025',
+  waterDeep: '#00b8c7', channelStone: '#c48454', channelEdge: '#f0be8a', channelShade: '#875945',
+  soil: '#975c3b', furrow: '#75472f', leaf: '#477947', leafLight: '#86a95d', dough: '#f7d69b',
 };
+export const OPENING_PLACE_IDS = Object.keys(mapIds);
+const peopleRows = [...atlas.people.rows, 'yasmin', 'omar'];
+const people = { ...PEOPLE, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
 const directions = { down: 0, left: 1, right: 2, up: 3 };
 export const BREAD_GRIPS = Object.fromEntries(Object.keys(directions).map((direction) => [direction,
   [0, 1, 2, 3].map((frame) => ({ x: direction === 'left' ? -1 : direction === 'right' ? 7 : direction === 'up' ? 4 : 3, y: direction === 'up' ? 12 : 14, layer: direction === 'up' ? 'behind' : 'front', frame }))
 ]));
+export const WATER_GRIPS = Object.fromEntries(Object.keys(directions).map((direction) => [direction,
+  [0, 1, 2, 3].map((frame) => ({ x: direction === 'left' ? 0 : direction === 'right' ? 9 : 5, y: direction === 'up' ? 11 : 13, layer: direction === 'up' ? 'behind' : 'front', frame }))
+]));
+export const ORDER_GRIPS = Object.fromEntries(Object.entries(BREAD_GRIPS).map(([direction, frames]) => [direction, frames.map((grip) => ({ ...grip, x: grip.x - 2, y: grip.y - 2 }))]));
 
 function random(seed) { let value = seed >>> 0; return () => ((value = (value * 1664525 + 1013904223) >>> 0) / 4294967296); }
 export function buildOpeningPlacements() {
-  const assets = { ...atlas, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 } };
+  const assets = { ...atlas, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
   const maps = {};
   const spaces = {
     ...SPACES,
+    ...OASIS_SPACES,
     downstairs: { ...SPACES.downstairs, objects: [
       ...SPACES.downstairs.objects.map((object) => ['waterjar', 'sack'].includes(object.id) ? { ...object, on: 'water-stand' } : object),
       { id: 'water-stand', kind: 'storage-shelf', x: 10, y: 2, w: 2, look: 'Water and grain kept together on the kitchen shelf.' },
     ] },
-    village: { ...SPACES.village, people: SPACES.village.people.map((person) => person.id === 'noor' ? { ...person, x: 10, y: 5, dir: 'left' } : person) },
+    village: { ...SPACES.village, boundaryOpenings: [{ x: 10, y: 0, w: 4, h: 3 }, { x: 20, y: 9, w: 4, h: 3 }],
+      ground: SPACES.village.ground.map((row, y) => y === 10 || y === 11 ? row.slice(0, 20) + '====' : row),
+      objects: [...SPACES.village.objects.map((object) => object.exit ? { ...object, gate: 'roadOpen', warp: { to: 'groveentry', x: 31, y: 32, dir: 'up' } } : object.id === 'palm2' ? { ...object, y: 14 } : object),
+        { id: 'workyard-path', kind: 'exit', x: 22, y: 10, solid: false, gate: 'delivered', warp: { to: 'backlanes', x: 3, y: 15, dir: 'right' } }],
+      people: SPACES.village.people.map((person) => person.id === 'noor' ? { ...person, x: 10, y: 5, dir: 'left' } : person) },
   };
   for (const [id, definition] of Object.entries(spaces)) {
-    const map = { id, mapId: mapIds[id], districtId: 'oasis_village:palm_village', name: definition.name, width: definition.w, height: definition.h,
+    const map = { id, mapId: mapIds[id], districtId: definition.districtId || 'oasis_village:palm_village', name: definition.name, width: definition.w, height: definition.h,
       squarePx: 16, floor: definition.floor || 'sand', interior: definition.interior, ground: definition.ground,
       sprites: [], collision: [], interactions: [], supports: [], people: [], start: definition.start || { x: id === 'village' ? 3 : 6, y: id === 'village' ? 8 : 6, dir: 'down' },
-      review: { composition: 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'provisional-device-speech' } };
+      workplaces: definition.workplaces || null,
+      review: { composition: OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'provisional-device-speech' } };
     map.variants = id === 'village' ? { roadOpen: [{ id: 'camel', x: 14, y: 2 }, { id: 'tariq', x: 10, y: 2, dir: 'right' }] }
       : id === 'downstairs' ? { delivered: [{ addSprite: { id: 'delivered-bread', objectId: 'table-bread', asset: 'bread', x: 84, y: 61, width: assets.bread.w, height: assets.bread.h, depth: 81, frames: 1, supportId: 'table' } }] } : {};
     const place = (object, asset, x, y, depth, extra = {}) => {
@@ -50,7 +68,7 @@ export function buildOpeningPlacements() {
     for (const object of definition.objects) {
       const X = object.x * 16, Y = object.y * 16, base = Y + (object.h || 1) * 16, width = (object.w || 1) * 16;
       map.interactions.push({ ...object, bounds: { x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 } });
-      if (object.solid !== false && !object.on && !object.ground && !object.wall) map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
+      if (object.solid !== false && !object.on && !object.ground && !object.wall && object.kind !== 'channel') map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
       if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', word: 'bab', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
       switch (object.kind) {
         case 'window': place(object, 'window', X - 8, 2, 0); break;
@@ -61,7 +79,9 @@ export function buildOpeningPlacements() {
         case 'flowers': place(object, object.x % 2 ? 'flower' : 'flower2', X, Y, 0); break;
         case 'pond': break; // Nine-sliced in the shared ground layer.
         case 'exit': break;
-        case 'bookshelf': case 'lamp': case 'plant': case 'bed': case 'wardrobe': case 'well': case 'signpost': case 'palm': case 'rock': bottom(object, object.kind); break;
+        case 'channel': case 'garden': case 'bridge': break; // Rasterised from these same bounds.
+        case 'sluice': bottom(object, 'sluice'); break;
+        case 'bookshelf': case 'lamp': case 'plant': case 'bed': case 'wardrobe': case 'well': case 'signpost': case 'palm': case 'palm-small': case 'rock': bottom(object, object.kind); break;
         case 'table': bottom(object, 'table'); map.supports.push({ id: object.id, kind: 'table', x: X, y: base - assets.table.h, width, height: 8 }); break;
         case 'stall': bottom(object, 'stall-orange'); map.supports.push({ id: object.id, kind: 'stall', x: X, y: base - 21, width, height: 8 }); break;
         case 'raisins': place(object, 'raisins', X + Math.round((width - assets.raisins.w) / 2), base - 21, base + 1, { supportId: object.on }); break;
@@ -78,7 +98,7 @@ export function buildOpeningPlacements() {
         case 'counter': place(object, 'counter', X, base - 18, base); map.supports.push({ id: object.id, kind: 'counter', x: X, y: base - 18, width, height: 8 }); break;
         case 'bread': for (const [dx, dy] of [[-2, 0], [6, 1], [14, 0]]) place(object, 'bread', X + dx, base - 25 + dy, base + 1, { supportId: object.on }); break;
         case 'breadrack': place(object, 'rack', X, base - 32, base); for (const [dx, dy] of [[1, 6], [7, 6], [3, 14], [8, 14]]) place(object, 'bread', X + dx - 2, base - 32 + dy, base + 1, { supportId: object.id }); map.supports.push({ id: object.id, kind: 'rack', x: X, y: base - 32, width: 16, height: 24 }); break;
-        case 'oven': case 'oven-out': place(object, 'oven', X + Math.round((width - 32) / 2), base - 48, base, { frames: 16 }); break;
+        case 'oven': case 'oven-out': place(object, id === 'backlanes' ? 'oven-cold' : 'oven', X + Math.round((width - 32) / 2), base - 48, base, { frames: id === 'backlanes' ? 1 : 16 }); break;
         case 'house-home': place(object, 'house-blue', X - 12, Y - 12, base); break;
         case 'house-neighbour': place(object, 'house-tall', X - 8, Y - 12, base); break;
         case 'house-bakery': place(object, 'house-arch', X - 4, Y - 12, base); break;
@@ -90,18 +110,19 @@ export function buildOpeningPlacements() {
     if (!definition.interior) {
       const rng = random(19);
       const fence = (asset, x, base) => place({ id: 'boundary' }, asset, x, base - assets[asset].h, base, { boundary: true });
-      for (let x = -1; x < definition.w + 1; x += 2) { if (x >= 10 && x <= 13) continue; fence(rng() < 0.75 ? 'palm' : 'acacia', x * 16 - 16 + Math.floor(rng() * 6), 30); fence('palm-small', x * 16 + 8, 18); }
-      for (let y = 3; y < definition.h - 2; y += 2) { fence(rng() < 0.7 ? 'palm' : 'palm-small', -10 + Math.floor(rng() * 6), y * 16 + 14); fence(rng() < 0.7 ? 'palm' : 'palm-small', (definition.w - 2) * 16 - 6 + Math.floor(rng() * 6), y * 16 + 14); }
-      for (let x = 0; x < definition.w; x += 2) { const value = rng(); fence(value < 0.5 ? 'palm' : value < 0.75 ? 'palm-small' : 'rock-big', x * 16 - 8 + Math.floor(rng() * 8), (definition.h - 1) * 16 + 6); }
+      const clear = (x, y) => (definition.boundaryOpenings || [{ x: 10, y: 0, w: 4, h: 3 }]).some((opening) => x + 2 >= opening.x && x <= opening.x + opening.w && y + 2 >= opening.y && y <= opening.y + opening.h);
+      for (let x = -1; x < definition.w + 1; x += 2) { if (clear(x, 0)) continue; fence(rng() < 0.75 ? 'palm' : 'acacia', x * 16 - 16 + Math.floor(rng() * 6), 30); fence('palm-small', x * 16 + 8, 18); }
+      for (let y = 3; y < definition.h - 2; y += 2) { if (!clear(0, y)) fence(rng() < 0.7 ? 'palm' : 'palm-small', -10 + Math.floor(rng() * 6), y * 16 + 14); if (!clear(definition.w - 2, y)) fence(rng() < 0.7 ? 'palm' : 'palm-small', (definition.w - 2) * 16 - 6 + Math.floor(rng() * 6), y * 16 + 14); }
+      for (let x = 0; x < definition.w; x += 2) { if (clear(x, definition.h - 2)) continue; const value = rng(); fence(value < 0.5 ? 'palm' : value < 0.75 ? 'palm-small' : 'rock-big', x * 16 - 8 + Math.floor(rng() * 8), (definition.h - 1) * 16 + 6); }
     }
-    for (const person of definition.people) map.people.push({ ...person, name: PEOPLE[person.id].name, look: PEOPLE[person.id].look, frame: atlas.people.rows.indexOf(PEOPLE[person.id].look) * 16 + directions[person.dir] * 4, width: 16, height: 24, xPx: person.x * 16, yPx: person.y * 16 - 8, depth: person.y * 16 + 16 });
+    for (const person of definition.people) map.people.push({ ...person, name: people[person.id].name, look: people[person.id].look, frame: peopleRows.indexOf(people[person.id].look) * 16 + directions[person.dir] * 4, width: 16, height: 24, xPx: person.x * 16, yPx: person.y * 16 - 8, depth: person.y * 16 + 16 });
     maps[id] = map;
   }
-  return { version: 1, source: 'experiments/five/shared/data.js', palette: OPENING_PALETTE, assets, maps, breadGrips: BREAD_GRIPS, peopleRows: atlas.people.rows };
+  return { version: 1, source: ['experiments/five/shared/data.js', 'src/data/oasis/places.js'], palette: OPENING_PALETTE, assets, maps, breadGrips: BREAD_GRIPS, waterGrips: WATER_GRIPS, orderGrips: ORDER_GRIPS, peopleRows };
 }
 export const OPENING_PLACEMENTS = buildOpeningPlacements();
 
-export function getOpeningMap(id, facts = {}) {
+export function getOpeningMap(id, facts = {}, life = null) {
   const source = OPENING_PLACEMENTS.maps[id];
   if (!source) return null;
   const map = structuredClone(source);
@@ -113,7 +134,7 @@ export function getOpeningMap(id, facts = {}) {
       if (person) {
         person.x = shift.x; person.y = shift.y; person.dir = shift.dir || person.dir;
         person.xPx = person.x * 16; person.yPx = person.y * 16 - 8; person.depth = (person.y + 1) * 16;
-        person.frame = atlas.people.rows.indexOf(person.look) * 16 + directions[person.dir] * 4;
+        person.frame = peopleRows.indexOf(person.look) * 16 + directions[person.dir] * 4;
         continue;
       }
       const object = map.interactions.find((entry) => entry.id === shift.id);
@@ -122,6 +143,32 @@ export function getOpeningMap(id, facts = {}) {
       for (const entry of map.collision.filter((item) => item.id === shift.id)) { entry.x += dx; entry.y += dy; }
       for (const sprite of map.sprites.filter((item) => item.objectId === shift.id)) { sprite.x += dx * 16; sprite.y += dy * 16; sprite.depth += dy * 16; }
     }
+  }
+  const town = life?.town;
+  if (town) {
+    // These named residents have one current working place, rather than a second stationary copy.
+    if (id === 'village') map.people = map.people.filter((person) => person.id !== 'hassan' && !(facts.roadOpen && person.id === 'jaddah'));
+    if (id === 'backlanes' && town.deliveries && !town.channelRepaired) map.people = map.people.filter((person) => person.id !== 'omar');
+    if (id === 'grovechannel' && (!town.deliveries || town.channelRepaired)) map.people = map.people.filter((person) => person.id !== 'omar');
+    if (id === 'backlanes') {
+      for (const person of map.people) {
+        const position = life.workers?.[person.id];
+        if (!position) continue;
+        Object.assign(person, position, { xPx: position.x * 16, yPx: position.y * 16 - 8, depth: (position.y + 1) * 16, frame: peopleRows.indexOf(person.look) * 16 + directions[position.dir] * 4 });
+      }
+      const oven = map.sprites.find((sprite) => sprite.objectId === 'oven');
+      if (town.phase === 'baking') Object.assign(oven, { asset: 'oven', frames: 16, animate: true });
+      if (!town.stock.flour) map.sprites = map.sprites.filter((sprite) => sprite.objectId !== 'flour');
+      const supported = (asset, objectId, supportId, offset = 0) => {
+        const support = map.supports.find((item) => item.id === supportId);
+        map.sprites.push({ id: `${objectId}:${offset}`, objectId, supportId, asset, x: support.x + 1 + offset * 10, y: support.y - 5, width: OPENING_PLACEMENTS.assets[asset].w, height: OPENING_PLACEMENTS.assets[asset].h, depth: (Math.floor(support.y / 16) + 2) * 16 + 1, frames: 1 });
+      };
+      if (town.phase === 'mixing') supported('dough', 'working-dough', 'worktable', 1);
+      for (let index = 0; index < Math.min(3, town.stock.bread); index++) supported('bread', 'finished-bread', 'bread-counter', index);
+      if (town.lastDeliveryDay === Math.floor(town.minute / 1440)) for (let index = 0; index < 3; index++) supported('bread', 'delivered-order', 'stall', index);
+    }
+    if (['backlanes', 'grovechannel'].includes(id)) map.groundState = town.channelRepaired ? 'wet' : 'dry';
+    if (id === 'grovechannel' && town.channelRepaired) map.sprites.find((sprite) => sprite.objectId === 'sluice').asset = 'sluice-open';
   }
   return map;
 }

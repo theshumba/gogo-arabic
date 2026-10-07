@@ -1,6 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit';
 import { freshOpeningLearning, WORDS, LETTERS, DISTRICT, openingProgress, applyOpeningAnswer } from '../../data/opening/learning.js';
 import { importOpeningExperiment } from '../../data/opening/import.js';
+import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
 
 const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(), reducers: {
   startOpening(state) { state.started = true; },
@@ -12,7 +13,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   restoreBeforeOpeningImport(state) { if (state.importBackup) return state.importBackup; },
   setOpeningPosition(state, { payload }) {
     const { map, position } = payload || {};
-    if (!['bedroom', 'downstairs', 'village', 'bakery'].includes(map) || !Number.isInteger(position?.x) || !Number.isInteger(position?.y) || !['up', 'down', 'left', 'right'].includes(position.dir)) return;
+    if (!OPENING_PLACE_IDS.includes(map) || !Number.isInteger(position?.x) || !Number.isInteger(position?.y) || !['up', 'down', 'left', 'right'].includes(position.dir)) return;
     state.map = map; state.position = position;
   },
   setOpeningProfile(state, { payload }) { if (['beginner', 'letters', 'reader'].includes(payload)) { state.profile = payload; state.showSupport = payload !== 'reader'; } },
@@ -49,6 +50,14 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   recordOpeningVoice(state, { payload }) {
     if (WORDS[payload.id] && state.words[payload.id]?.taughtAt && Number.isFinite(payload.at)) state.words[payload.id].recordedAt = payload.at;
   },
+  recordOpeningRequest(state, { payload }) {
+    const target = payload.phrase === 'wantWater' ? 'maa' : payload.phrase === 'wantBread' ? 'khubz' : null;
+    if (!target || !state.words[target]?.taughtAt || !payload.played || !['maa', 'khubz'].includes(payload.selectedWord) || !Number.isFinite(payload.at) || typeof payload.token !== 'string' || !['backlanes', 'grovechannel'].includes(payload.map)) return;
+    state.requests ??= [];
+    if (state.requests.some((attempt) => attempt.token === payload.token)) return;
+    state.requests = [...state.requests, { token: payload.token, word: target, phrase: payload.phrase, selectedWord: payload.selectedWord, correct: payload.selectedWord === target, assisted: Boolean(payload.assisted), at: payload.at, context: payload.map, task: 'heard-request-with-world-cues' }].slice(-24);
+    // A complete request with visible world cues is separate evidence. It never strengthens an isolated word or scores speech.
+  },
   startOpeningTrial(state, { payload }) {
     if (state.trial?.status === 'active' || !state.facts.delivered || !openingProgress(state, payload.at).ready) return;
     const ids = payload.words;
@@ -82,5 +91,6 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
 export const { startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
   recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
 export const { recordOpeningVoice } = slice.actions;
+export const { recordOpeningRequest } = slice.actions;
 export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actions;
 export default slice.reducer;

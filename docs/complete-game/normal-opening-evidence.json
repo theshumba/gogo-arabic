@@ -429,16 +429,24 @@
   "qualifiedLanguageReview": "pending",
   "nativeHumanRecordings": "pending",
   "realPhoneAndController": "not exercised",
-  "worldIntegration": "Four places in Palm Village; wider Oasis and campaign curriculum connection remain incomplete.",
+  "worldIntegration": "Seven native places across Palm Village and Palm Groves; both districts and the wider Oasis remain incomplete.",
   "productionPathExercise": {
     "browser": "Firefox",
     "localProductionBuild": true,
     "basePath": "/gogo-arabic/",
-    "openingArtAndVoiceRequests": 180,
+    "openingArtAndVoiceRequests": 224,
     "allOpeningRequestsSuccessful": true,
     "audioPartialResponses": 0,
-    "cachedRevalidations": 1,
-    "fourDemoPlacesVisited": true,
+    "cachedRevalidations": 0,
+    "connectedDemoPlacesVisited": [
+      "bedroom",
+      "downstairs",
+      "village",
+      "bakery",
+      "backlanes",
+      "groveentry",
+      "grovechannel"
+    ],
     "normalFreshEntryProfiles": [
       "beginner",
       "letters",
@@ -446,6 +454,59 @@
     ],
     "actualMutedModelPlayback": true,
     "practiseModalityMatchesProfile": true,
-    "errors": []
+    "errors": [],
+    "buildHash": "6a369567641d"
+  },
+  "latestBeginnerRegressionWithConnectedWork": {
+    "browser": "Firefox",
+    "viewports": [
+      [
+        390,
+        844
+      ],
+      [
+        1280,
+        800
+      ]
+    ],
+    "profile": "beginner",
+    "freshTitleEntry": true,
+    "realTapJourney": true,
+    "taught": [
+      "bab",
+      "bayt",
+      "bir",
+      "birka",
+      "daqiq",
+      "furn",
+      "jamal",
+      "jarra",
+      "khubz",
+      "maa",
+      "nakhla",
+      "sakhra",
+      "tamr",
+      "tawila",
+      "zabib",
+      "zahra"
+    ],
+    "sixLetters": true,
+    "readingSign": true,
+    "syntheticMicrophoneRecordingAndReplay": true,
+    "microphoneTracksEndedBeforeReload": true,
+    "microphoneDenialAllowsContinue": false,
+    "optionalSpeechNeverScored": true,
+    "wordModalitiesSeparate": true,
+    "modelPlaybackMockedForStoryRun": true,
+    "delayedReadinessTestClock": true,
+    "perfectCalmTrial": true,
+    "reloadMidTrial": true,
+    "roadOpened": true,
+    "duplicateTrialConsequencePrevented": true,
+    "legacyCampaignFieldsUnchangedDuringOpening": true,
+    "failedArtPreservesOpening": true,
+    "returnsAfterFailedArt": true,
+    "errors": [],
+    "screenshots": "/tmp/gogo-opening-normal-beginner"
   }
 }

@@ -4,12 +4,19 @@ import { createDemoGuard } from '../../store/demoGuard.js';
 import { findSafeArrival } from '../../game/systems/safeArrival.js';
 import { configureStore } from '@reduxjs/toolkit';
 import battleReducer, { startBattle, endBattle, recordArabicUsed } from '../../store/slices/battleSlice.js';
-import demoReducer, { setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, completeDemoCheck } from '../../store/slices/demoSlice.js';
+import demoReducer, { setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks, completeDemoCheck } from '../../store/slices/demoSlice.js';
 import poetryReducer, { startPoetryBattle, endPoetryBattle, submitPlayerAnswer } from '../../store/slices/poetrySlice.js';
 import miniGameReducer, { recordNumberScore, selectMiniGameStats } from '../../store/slices/miniGameSlice.js';
 import arenaReducer, { startArenaChallenge, completeArenaWave, endArenaChallenge, submitArenaScore, recordPuzzleSolve } from '../../store/slices/arenaSlice.js';
 
 describe('owner demo boundaries', () => {
+  it('resets workyard checks without resetting opening facts or unrelated practice', () => {
+    let state = demoReducer(undefined, setDemoOpeningFact('roadOpen'));
+    for (const id of ['oasis:water', 'oasis:bread', 'opening:trial', 'reading:kept']) state = demoReducer(state, completeDemoCheck(id));
+    state = demoReducer(state, resetDemoOasisChecks());
+    expect(state.opening.facts.roadOpen).toBe(true);
+    expect(Object.keys(state.completedChecks)).toEqual(['opening:trial', 'reading:kept']);
+  });
   it('initializes the opening in an older demo and retains unrelated visits on a local reset', () => {
     const older = { version: 1, initialized: true, profile: 'reader', completedChecks: {} };
     let state = demoReducer(older, setDemoOpeningFact('bread'));

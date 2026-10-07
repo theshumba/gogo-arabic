@@ -7,7 +7,7 @@ export const OPENING_REVIEW_DELAY = 45000;
 export const OPENING_RETRY_DELAY = 30000;
 const scheduler = fsrs(generatorParameters({ enable_fuzz: false }));
 export const freshOpeningLearning = () => ({ version: 1, started: false, map: 'bedroom', position: { x: 7, y: 3, dir: 'down' },
-  profile: null, facts: {}, words: {}, letters: {}, exchanges: {}, attempts: [], trial: null, trialHistory: [], showSupport: true });
+  profile: null, facts: {}, words: {}, letters: {}, exchanges: {}, requests: [], attempts: [], trial: null, trialHistory: [], showSupport: true });
 
 export function knownOpeningLetters(opening) {
   // Self-reported reading support is distinct from verified letter attempts.

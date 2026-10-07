@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { saveToSlot, loadSlot, buildBackup, readBackup, SAVE_VERSION } from '../saveManager.js';
 import { freshOpeningLearning, DISTRICT } from '../../data/opening/learning.js';
+import { freshOasisLife, townAtMinute } from '../../data/oasis/life.js';
 
 const storage = {};
 beforeEach(() => {
@@ -31,6 +32,14 @@ describe('saves with a large real-sized state', () => {
 });
 
 describe('backup files', () => {
+  it('round-trips connected work, actor positions and one recoverable import, rejecting malformed work before a load', () => {
+    const oasisLife = { ...freshOasisLife(), town: townAtMinute(360), workers: { yasmin: { x: 17, y: 11, dir: 'up' } }, importBackup: freshOasisLife() };
+    const state = { ...bigState(), oasisLife };
+    expect(readBackup(buildBackup(state)).data.oasisLife).toEqual(oasisLife);
+    const invalid = { ...oasisLife, town: { ...oasisLife.town, stock: { water: 0, flour: 2, bread: 999 } } };
+    expect(() => readBackup(buildBackup({ ...state, oasisLife: invalid }))).toThrow(/workyard save is invalid/);
+    expect(() => readBackup(buildBackup({ ...state, oasisLife: { ...oasisLife, workers: { yasmin: { x: 17, y: 9, dir: 'up' } } } }))).toThrow(/workyard save is invalid/);
+  });
   it('round-trips normal opening progress, active trial and one import recovery snapshot', () => {
     const opening = freshOpeningLearning(); opening.started = true; opening.profile = 'reader';
     opening.trial = { id: 'trial', status: 'active', index: 3, words: DISTRICT.words, missed: [], startedAt: 1700000000000, deadline: null };

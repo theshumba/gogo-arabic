@@ -22,4 +22,12 @@ describe('opening save recovery destination', () => {
     const opening = freshOpeningLearning(); opening.started = true; opening.facts.roadOpen = true;
     await applySave({ opening }); expect(assign).toHaveBeenCalledWith('/game');
   });
+  it('resumes connected work even after the village trial, and clears another workyard when loading an older save', async () => {
+    const assign = vi.fn(); vi.stubGlobal('window', { location: { assign } });
+    const opening = freshOpeningLearning(); opening.started = true; opening.facts.roadOpen = true; opening.map = 'grovechannel';
+    await applySave({ opening, oasisLife: { town: { minute: 372 } } });
+    expect(assign).toHaveBeenLastCalledWith('/opening');
+    await applySave({ player: { name: 'Older campaign' } });
+    expect(calls.dispatch.mock.calls.at(-1)[0].payload.oasisLife.town).toBeNull();
+  });
 });

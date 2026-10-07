@@ -1,4 +1,5 @@
 import { createSlice } from '@reduxjs/toolkit';
+import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
 const freshOpening = () => ({ map: 'bedroom', position: { x: 7, y: 3, dir: 'down' }, facts: {} });
 export const DEMO_OPENING_DEFAULT = freshOpening();
 
@@ -18,7 +19,7 @@ const demoSlice = createSlice({
     },
     setDemoOpeningPosition(state, action) {
       const { map, position } = action.payload;
-      if (!['bedroom', 'downstairs', 'village', 'bakery'].includes(map) || !Number.isInteger(position?.x) || !Number.isInteger(position?.y) || !['up', 'down', 'left', 'right'].includes(position.dir)) return;
+      if (!OPENING_PLACE_IDS.includes(map) || !Number.isInteger(position?.x) || !Number.isInteger(position?.y) || !['up', 'down', 'left', 'right'].includes(position.dir)) return;
       state.opening ??= freshOpening();
       state.opening.map = map;
       state.opening.position = position;
@@ -33,7 +34,10 @@ const demoSlice = createSlice({
       state.opening = freshOpening();
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('opening:')));
     },
+    resetDemoOasisChecks(state) {
+      state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
+    },
   },
 });
-export const { initializeDemo, setDemoProfile, completeDemoCheck, setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening } = demoSlice.actions;
+export const { initializeDemo, setDemoProfile, completeDemoCheck, setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks } = demoSlice.actions;
 export default demoSlice.reducer;

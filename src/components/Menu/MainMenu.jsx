@@ -21,6 +21,7 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
   const cards = useSelector((s) => s.vocabulary.fsrsCards);
   const player = useSelector((s) => s.player);
   const opening = useSelector((s) => s.opening);
+  const oasisLife = useSelector((s) => s.oasisLife);
   const analytics = useSelector((s) => s.analytics);
   const hasCompletedPlacement = useSelector(selectHasCompletedPlacement);
   const cefrLevel = useSelector(selectCefrLevel);
@@ -126,7 +127,7 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
         <button className={styles.btnGold} onClick={async () => {
           audioManager.playSFX('click');
           if (IS_DEMO) { await persistor.flush(); window.location.assign(modeURL('normal')); }
-          else if (hasCharacter && opening?.started && !opening.facts.roadOpen) { await persistor.flush(); window.location.assign(modeURL('normal', 'opening')); }
+          else if (hasCharacter && opening?.started && (!opening.facts.roadOpen || oasisLife?.town)) { await persistor.flush(); window.location.assign(modeURL('normal', 'opening')); }
           else if (hasCharacter) onStartGame();
           else onCharacterCreation();
         }}>Play normally</button>

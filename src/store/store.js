@@ -4,6 +4,8 @@ import storage from 'redux-persist/lib/storage';
 import { IS_DEMO, scopedStorage } from '../services/playMode.js';
 import demoReducer from './slices/demoSlice.js';
 import openingReducer from './slices/openingSlice.js';
+import oasisLifeReducer from './slices/oasisLifeSlice.js';
+import { oasisLifeMiddleware } from './middleware/oasisLifeMiddleware.js';
 import { createDemoGuard } from './demoGuard.js';
 
 import playerReducer from './slices/playerSlice.js';
@@ -230,6 +232,7 @@ const persistConfig = {
   whitelist: [
     ...(IS_DEMO ? ['demo'] : []),
     ...(!IS_DEMO ? ['opening'] : []),
+    'oasisLife',
     'player',
     'quests',
     'alphabet',
@@ -285,6 +288,7 @@ const persistConfig = {
 const rootReducer = combineReducers({
   demo: demoReducer,
   opening: openingReducer,
+  oasisLife: oasisLifeReducer,
   player: playerReducer,
   vocabulary: persistedVocabularyReducer, // IndexedDB (nested)
   quests: questReducer,
@@ -362,7 +366,7 @@ export const store = configureStore({
         // Ignore all redux-persist actions (root + nested persistReducers generate their own)
         ignoredActions: ['persist/PERSIST', 'persist/REHYDRATE', 'persist/REGISTER', 'persist/PURGE', 'persist/FLUSH'],
       },
-    }).concat(createDemoGuard(), ...(IS_DEMO ? [storageQuotaMiddleware, worldStateMiddleware] : [alphabetGateMiddleware, foundationMiddleware, achievementMiddleware, dailyGoalsMiddleware, quizDailyGoalsMiddleware, storageQuotaMiddleware, rootFsrsSyncMiddleware, battleRewardsMiddleware, craftingVocabMiddleware, statusEffectVocabMiddleware, friendshipMiddleware, utilityBonusMiddleware, worldStateMiddleware, factionMiddleware, gossipMiddleware, poetryRewardsMiddleware, learningProgressMiddleware, offlineFsrsMiddleware, grammarFsrsMiddleware, divergentExperienceMiddleware, relationshipMiddleware, loreMiddleware, difficultyMiddleware, economyMiddleware, economyDecayMiddleware, cefrProgressMiddleware, relationshipDecayMiddleware, seasonalAutomationMiddleware, zoneReviewMiddleware, zoneEntryReviewMiddleware, zoneIntroMiddleware, antiFrustrationMiddleware, questChainMiddleware, loginRewardMiddleware, leechDetectionMiddleware, dailyQuestMiddleware, analyticsMiddleware, tutorialMiddleware, dialogueChoiceMiddleware, worldTimeMiddleware, questTimerMiddleware, telemetryMiddleware, devicePerformancePersistMiddleware])),
+    }).concat(createDemoGuard(), oasisLifeMiddleware, worldTimeMiddleware, ...(IS_DEMO ? [storageQuotaMiddleware, worldStateMiddleware] : [alphabetGateMiddleware, foundationMiddleware, achievementMiddleware, dailyGoalsMiddleware, quizDailyGoalsMiddleware, storageQuotaMiddleware, rootFsrsSyncMiddleware, battleRewardsMiddleware, craftingVocabMiddleware, statusEffectVocabMiddleware, friendshipMiddleware, utilityBonusMiddleware, worldStateMiddleware, factionMiddleware, gossipMiddleware, poetryRewardsMiddleware, learningProgressMiddleware, offlineFsrsMiddleware, grammarFsrsMiddleware, divergentExperienceMiddleware, relationshipMiddleware, loreMiddleware, difficultyMiddleware, economyMiddleware, economyDecayMiddleware, cefrProgressMiddleware, relationshipDecayMiddleware, seasonalAutomationMiddleware, zoneReviewMiddleware, zoneEntryReviewMiddleware, zoneIntroMiddleware, antiFrustrationMiddleware, questChainMiddleware, loginRewardMiddleware, leechDetectionMiddleware, dailyQuestMiddleware, analyticsMiddleware, tutorialMiddleware, dialogueChoiceMiddleware, questTimerMiddleware, telemetryMiddleware, devicePerformancePersistMiddleware])),
 });
 
 export const persistor = persistStore(store);

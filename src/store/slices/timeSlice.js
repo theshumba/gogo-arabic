@@ -25,7 +25,7 @@ const timeSlice = createSlice({
     initialState,
     reducers: {
         tickTime: (state, action) => {
-            if (!state.isPaused) {
+            if (!state.isPaused && Number.isSafeInteger(action.payload) && action.payload > 0 && action.payload <= 1440) {
                 state.totalGameMinutes += action.payload; // payload is minutes to add
             }
         },
@@ -36,7 +36,7 @@ const timeSlice = createSlice({
             state.speedMultiplier = action.payload;
         },
         advanceTime: (state, action) => {
-            state.totalGameMinutes += action.payload;
+            if (Number.isSafeInteger(action.payload) && action.payload > 0 && action.payload <= 1440) state.totalGameMinutes += action.payload;
         },
     },
 });

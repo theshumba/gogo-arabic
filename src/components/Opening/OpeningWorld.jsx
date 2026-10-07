@@ -6,7 +6,7 @@ import { WORDS, PHRASES, LETTERS, DISTRICT } from '../../../experiments/five/sha
 import { litWord, letterFor } from '../../../experiments/five/shared/learning.js';
 import { IS_DEMO, modeURL } from '../../services/playMode.js';
 import { store, persistor } from '../../store/store.js';
-import { DEMO_OPENING_DEFAULT, completeDemoCheck, setDemoOpeningFact, resetDemoOpening, setDemoProfile } from '../../store/slices/demoSlice.js';
+import { DEMO_OPENING_DEFAULT, completeDemoCheck, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks, setDemoProfile } from '../../store/slices/demoSlice.js';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import { speakArabic, stopSpeech } from '../../services/ttsService.js';
@@ -18,18 +18,27 @@ import OpeningImport from './OpeningImport.jsx';
 import { availableOpeningExperiments } from '../../data/opening/import.js';
 import { openingProgress, openingDueWords, WORDS as NORMAL_WORDS } from '../../data/opening/learning.js';
 import styles from './OpeningWorld.module.css';
+import { OASIS_PLACE_NAMES } from '../../data/oasis/places.js';
+import { oasisObjective } from '../../data/oasis/life.js';
+import { undoCourtyardImport, resetDemoOasisWork, supplyDemoOasisWork } from '../../store/slices/oasisLifeSlice.js';
+import { advanceTime, setPaused } from '../../store/slices/timeSlice.js';
+import OasisWorkMoment from './OasisWorkMoment.jsx';
+import OasisImport from './OasisImport.jsx';
 
-const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery" };
+const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery", ...OASIS_PLACE_NAMES };
 export default function OpeningWorld() {
   const mount = useRef(null), game = useRef(null);
   const dispatch = useDispatch();
   const profile = useSelector((state) => IS_DEMO ? state.demo.profile : state.opening.profile);
   const opening = useSelector((state) => IS_DEMO ? state.demo.opening || DEMO_OPENING_DEFAULT : state.opening);
   const checks = useSelector((state) => state.demo.completedChecks);
+  const life = useSelector((state) => state.oasisLife);
+  const paused = useSelector((state) => state.time.isPaused);
   const [moment, setMoment] = useState(null), [letter, setLetter] = useState(null);
   const [tools, setTools] = useState(false), [destination, setDestination] = useState('bedroom');
   const [error, setError] = useState(null), [ready, setReady] = useState(false);
   const [imports, setImports] = useState(false), [hasOriginal] = useState(() => !IS_DEMO && availableOpeningExperiments().length > 0);
+  const [courtyardImport, setCourtyardImport] = useState(false);
   const audio = useRef(null); audio.current ??= createOpeningAudio();
   useEffect(() => {
     if (!IS_DEMO) dispatch(startOpening());
@@ -66,8 +75,9 @@ export default function OpeningWorld() {
   const takeBread = () => { if (!facts.delivered) { fact('errand'); fact('bread'); } close(); };
   const speak = (ar) => { speakArabic(ar).catch(() => {}); };
   let body = null;
-  if (moment && !IS_DEMO) body = <OpeningNormalMoment key={`${moment.id}:${moment.letterIndex ?? ''}`} moment={moment} audio={audio.current} onClose={close} />;
-  if (moment && IS_DEMO) {
+  if (moment?.work) body = <OasisWorkMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
+  if (moment && !IS_DEMO && !moment.work) body = <OpeningNormalMoment key={`${moment.id}:${moment.letterIndex ?? ''}`} moment={moment} audio={audio.current} onClose={close} />;
+  if (moment && IS_DEMO && !moment.work) {
     if (letter !== null) {
       const step = LETTERS[letter];
       const id = letter < 3 ? 'khubz' : step.word;
@@ -118,7 +128,8 @@ export default function OpeningWorld() {
     }
   }
   const progress = !IS_DEMO && openingProgress(opening);
-  const next = !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : facts.roadOpen ? 'The road is open. Continue to the campaign when you are ready.'
+  const next = ['backlanes', 'groveentry', 'grovechannel'].includes(opening.map) ? oasisObjective(life.town, IS_DEMO || facts.roadOpen)
+    : !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : facts.roadOpen ? 'Visit the workyard on the eastern path, or follow the northern road into the groves.'
     : !IS_DEMO && profile === 'beginner' && !opening.letters['ي'] ? "Visit Noor's raisin stall beside your home." : !IS_DEMO && progress.taught < progress.total ? 'Explore the village words, then meet Tariq at the northern road.'
       : !IS_DEMO && !progress.ready ? 'Let the words return for review, then meet Tariq at the northern road.' : 'Talk to Shaykh Tariq at the northern road.';
   return <main className={styles.world}>
@@ -139,14 +150,24 @@ export default function OpeningWorld() {
       <button onClick={() => setImports(!imports)}>Bring over an original opening</button>
       {imports && <OpeningImport onImported={() => { setImports(false); setTools(false); setMoment(null); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: store.getState().opening.map, position: store.getState().opening.position }); }} />}
       {opening.importBackup && <button onClick={() => { dispatch(restoreBeforeOpeningImport()); setTools(false); setMoment(null); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: store.getState().opening.map, position: store.getState().opening.position }); }}>Restore opening from before import</button>}
+      {facts.delivered && <button onClick={() => setCourtyardImport(!courtyardImport)}>Bring over the original courtyard work</button>}
+      {courtyardImport && <OasisImport onImported={() => { setCourtyardImport(false); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'backlanes' }); }} />}
+      {life.importBackup && <button onClick={() => { dispatch(undoCourtyardImport(store.getState().time.totalGameMinutes)); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'close' }); }}>Restore workyard from before import</button>}
       <button onClick={returnToWorld}>Return to the existing campaign</button>
     </section>}
     {tools && IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening exploration controls">
-      <h2>Opening demo</h2><p>Explore four connected places with a separate demo save. The wider Oasis and native review are still being built.</p>
+      <h2>Opening demo</h2><p>Explore the four opening places, the bakery workyard and two connected grove places with a separate demo save. The full Oasis and native review are still being built.</p>
       <label>Opening place <select aria-label="Opening place" value={destination} onChange={(event) => setDestination(event.target.value)}>{Object.entries(names).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></label>
       <button onClick={() => { close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: destination }); }}>Travel</button>
       <label>Learning support <select aria-label="Learning support" value={profile} onChange={(event) => dispatch(setDemoProfile(event.target.value))}><option value="beginner">Beginner</option><option value="letters">I know the letters</option><option value="reader">I can read Arabic</option></select></label>
       <button onClick={() => { dispatch(resetDemoOpening()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'bedroom' }); }}>Reset this opening</button>
+      {life.town && <><button onClick={() => dispatch(setPaused(!paused))}>{paused ? 'Resume time' : 'Freeze time'}</button>
+        <button onClick={() => dispatch(advanceTime(60))}>Advance one hour</button>
+        <button onClick={() => dispatch(supplyDemoOasisWork())}>Stock the demo workyard</button>
+        <button onClick={() => { dispatch(resetDemoOasisWork(store.getState().time.totalGameMinutes)); dispatch(resetDemoOasisChecks()); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'backlanes' }); }}>Reset this workyard</button></>}
+      <button onClick={() => setCourtyardImport(!courtyardImport)}>Bring over the original courtyard work</button>
+      {courtyardImport && <OasisImport onImported={() => { setCourtyardImport(false); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'backlanes' }); }} />}
+      {life.importBackup && <button onClick={() => { dispatch(undoCourtyardImport(store.getState().time.totalGameMinutes)); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'close' }); }}>Restore workyard from before import</button>}
       <button onClick={returnToWorld}>Return to the campaign</button><button onClick={() => setTools(false)}>Close</button>
     </section>}
     {moment && !tools && <section className={styles.moment} role="dialog" aria-label="Opening moment" key={`${moment.id}:${moment.breadReady || false}`}>

@@ -2,6 +2,7 @@ import { PLAY_MODE, IS_DEMO, modeURL } from './playMode.js';
 import { freshOpeningLearning } from '../data/opening/learning.js';
 import { store, persistor } from '../store/store.js';
 import { loadSave } from '../store/loadSave.js';
+import { freshOasisLife } from '../data/oasis/life.js';
 
 /**
  * Puts a loaded save into the live game, writes it to storage, then restarts the game screen so
@@ -10,9 +11,9 @@ import { loadSave } from '../store/loadSave.js';
  */
 export async function applySave(data) {
   const opening = data.opening || freshOpeningLearning();
-  store.dispatch(loadSave({ ...data, opening }));
+  store.dispatch(loadSave({ ...data, opening, oasisLife: data.oasisLife || freshOasisLife() }));
   await persistor.flush();
-  const destination = !IS_DEMO && opening.started && !opening.facts.roadOpen ? 'opening' : 'game';
+  const destination = opening.started && (!opening.facts.roadOpen || data.oasisLife?.town) && !IS_DEMO ? 'opening' : IS_DEMO && data.demo?.opening && data.oasisLife?.town ? 'opening' : 'game';
   window.location.assign(modeURL(PLAY_MODE, destination));
 }
 

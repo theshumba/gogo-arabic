@@ -1,0 +1,65 @@
+{
+  "browser": "Firefox",
+  "viewport": [
+    390,
+    844
+  ],
+  "sevenPlaceTravelPreservesFacts": true,
+  "walkThroughWorkyardGrovesChannelAndReturn": true,
+  "realTimedBatchAndYasminStationWalk": {
+    "worker": {
+      "x": 20,
+      "y": 9,
+      "dir": "right"
+    },
+    "oven": "opening:oven",
+    "frame": 6
+  },
+  "clockPausedInConversation": true,
+  "heldJugAndBread": true,
+  "reloadWhileCarryingJug": true,
+  "supportedWorldLoaves": true,
+  "duplicateDailyDeliveryPrevented": true,
+  "repairedWaterVisibleAndDurable": true,
+  "nextDayDelivery": true,
+  "explicitCourtyardCopyAndUndo": true,
+  "invalidCourtyardFileKeepsLiveWork": true,
+  "nativeThreeLoafHeldProp": true,
+  "originalCourtyardUnchanged": true,
+  "resetKeepsOpeningAndOtherDemoPractice": true,
+  "normalSaveUnchanged": true,
+  "noLearningEvidence": true,
+  "modelPlayback": "mocked ended events for story journey; native recordings pending",
+  "errors": [],
+  "screenshots": "/tmp/gogo-oasis-work",
+  "authority": "Disposable Firefox interactions in the local connected workyard and groves, not a human learning or scene assessment.",
+  "buildEvidence": {
+    "githubPagesPathBuild": "6a369567641d",
+    "result": "passed",
+    "nativePlaces": 7,
+    "nativeArtEntries": 53,
+    "generatedVoiceClips": 42,
+    "humanReview": "pending"
+  },
+  "unitRuns": [
+    {
+      "files": 14,
+      "tests": 137,
+      "result": "passed",
+      "stage": "production, clock, learning, workers and save integration"
+    },
+    {
+      "files": 4,
+      "tests": 26,
+      "result": "passed",
+      "stage": "scoped demo reset and work boundaries"
+    },
+    {
+      "files": 3,
+      "tests": 29,
+      "result": "passed",
+      "stage": "older courtyard history and backup validation"
+    }
+  ],
+  "unitRunsOverlap": true
+}

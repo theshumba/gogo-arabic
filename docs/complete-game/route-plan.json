@@ -458,21 +458,27 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Help Mum and Fatima reopen the morning bread route",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:home-downstairs",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at home downstairs",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:village-square",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at village square",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:pond-edge",
@@ -486,7 +492,9 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at back lanes",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:noor-home",
@@ -514,14 +522,18 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_village",
       "purpose": "Support help Mum and Fatima reopen the morning bread route at fatima bakery",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:grove-entry",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Coordinate a harvest and redirect water before sharing the dates",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:grove-path",
@@ -542,7 +554,9 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Support coordinate a harvest and redirect water before sharing the dates at irrigation channel",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:grove-shelter",
@@ -3007,111 +3021,6 @@
     }
   ],
   "routes": [
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:home-downstairs",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:village-square",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:pond-edge",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:back-lanes",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:noor-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:salma-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:layla-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_village:fatima-bakery",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:grove-path",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:date-farm",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:irrigation-channel",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:grove-shelter",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:farmer-hut",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:date-storehouse",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_village:home-bedroom",
-      "to": "oasis_village:palm_groves:grove-entry",
-      "normalRequires": "oasis_village:palm_village:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
     {
       "from": "oasis_village:spring:spring-pool",
       "to": "oasis_village:spring:waterfall-ledge",
@@ -5654,6 +5563,130 @@
       "kind": "post-story-journey",
       "normalRequires": "campaign:ending",
       "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:palm_village:home-bedroom",
+      "to": "oasis_village:palm_village:home-downstairs",
+      "return": true,
+      "kind": "door",
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "oasis_village:palm_village:home-downstairs",
+      "to": "oasis_village:palm_village:village-square",
+      "return": true,
+      "kind": "door",
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:pond-edge",
+      "return": true,
+      "kind": "path",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:back-lanes",
+      "return": true,
+      "kind": "path",
+      "safeEntry": "shared-native-placement-validated",
+      "normalRequires": "opening:bread-delivered",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:noor-home",
+      "return": true,
+      "kind": "door",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:salma-home",
+      "return": true,
+      "kind": "door",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:layla-home",
+      "return": true,
+      "kind": "door",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_village:fatima-bakery",
+      "return": true,
+      "kind": "door",
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:grove-path",
+      "return": true,
+      "kind": "local-door-or-path",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-path",
+      "to": "oasis_village:palm_groves:date-farm",
+      "return": true,
+      "kind": "local-door-or-path",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:irrigation-channel",
+      "return": true,
+      "kind": "local-door-or-path",
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "oasis_village:palm_groves:irrigation-channel",
+      "to": "oasis_village:palm_groves:grove-shelter",
+      "return": true,
+      "kind": "local-door-or-path",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_groves:date-farm",
+      "to": "oasis_village:palm_groves:farmer-hut",
+      "return": true,
+      "kind": "local-door-or-path",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_groves:date-farm",
+      "to": "oasis_village:palm_groves:date-storehouse",
+      "return": true,
+      "kind": "local-door-or-path",
+      "safeEntry": "required-before-playable"
+    },
+    {
+      "from": "oasis_village:palm_village:village-square",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "normalRequires": "oasis_village:palm_village:trial",
+      "demoRequires": "built-and-safe",
+      "return": true,
+      "kind": "path",
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "oasis_village:palm_village:back-lanes",
+      "to": "oasis_village:palm_groves:grove-entry",
+      "normalRequires": "oasis_village:palm_village:trial",
+      "demoRequires": "built-and-safe",
+      "return": true,
+      "kind": "path",
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
     }
   ],
   "storyDependencies": [

@@ -18,7 +18,7 @@ try {
   await page.getByText('Opening the village...', { exact: true }).waitFor({ state: 'hidden' });
   assert.ok(art.length > 20); assert.deepEqual(failed, []);
   assert.ok(art.every((entry) => entry.status === 200 && entry.url.startsWith('/gogo-arabic/assets/opening/')));
-  for (const map of ['bedroom', 'downstairs', 'village', 'bakery']) {
+  for (const map of Object.keys(OPENING_PLACEMENTS.maps)) {
     await page.getByRole('button', { name: 'Explore the opening', exact: true }).click();
     await page.getByLabel('Opening place', { exact: true }).selectOption(map);
     await page.getByRole('button', { name: 'Travel', exact: true }).click();
@@ -73,7 +73,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, fourDemoPlacesVisited: true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

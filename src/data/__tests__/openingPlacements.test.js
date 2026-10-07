@@ -3,14 +3,14 @@ import { OPENING_PLACEMENTS, getOpeningMap, openingBlocked } from '../opening/pl
 import { NativeGridWalker } from '../../game/systems/NativeGridWalker.js';
 
 describe('shared opening placements', () => {
-  it('keeps all four maps and their real doors collision-valid and reachable', () => {
+  it('keeps every connected map and its opened doors collision-valid and reachable', () => {
     for (const source of Object.values(OPENING_PLACEMENTS.maps)) {
-      const map = getOpeningMap(source.id);
+      const map = getOpeningMap(source.id, { roadOpen: true });
       expect(openingBlocked(map, map.start.x, map.start.y)).toBe(false);
       for (const door of map.interactions.filter((object) => object.warp)) {
         const walker = new NativeGridWalker(map.start, (x, y) => openingBlocked(map, x, y));
         expect(walker.walkTo({ x: door.x, y: door.y }, map.width, map.height), `${map.id}:${door.id}`).toBe(true);
-        const destination = getOpeningMap(door.warp.to);
+        const destination = getOpeningMap(door.warp.to, { roadOpen: true });
         expect(openingBlocked(destination, door.warp.x, door.warp.y), `${map.id}:${door.id} arrival`).toBe(false);
       }
       for (const person of map.people) expect(openingBlocked(map, person.x, person.y, false), `${map.id}:${person.id}`).toBe(false);

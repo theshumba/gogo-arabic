@@ -1,7 +1,7 @@
 /**
  * worldTimeSlice.js — In-game time and per-zone weather system.
  *
- * Tracks a 60-minute real-time cycle divided into four periods:
+ * Projects the canonical game clock into the legacy four schedule periods:
  *   dawn  (0-14)
  *   day   (15-29)
  *   dusk  (30-44)
@@ -106,7 +106,7 @@ export function getActiveNpcs(zoneId, timePeriod) {
 // ── Slice ─────────────────────────────────────────────────────────────────────
 
 const initialState = {
-  /** Current position in the 60-minute real-time cycle (0-59). */
+  /** Compatibility projection of the canonical game clock into the four schedule periods. */
   currentTime: 0,
   /** Weather keyed by zoneId: { oasis_village: 'clear', ... } */
   weatherByZone: {},
@@ -116,7 +116,13 @@ const worldTimeSlice = createSlice({
   name: 'worldTime',
   initialState,
   reducers: {
-    /** Advance the clock by 1 minute (wraps at 60). */
+    projectWorldTime: (state, action) => {
+      const minute = action.payload;
+      if (!Number.isSafeInteger(minute) || minute < 0) return;
+      const hour = Math.floor((minute % 1440) / 60);
+      state.currentTime = hour >= 5 && hour < 7 ? 0 : hour >= 7 && hour < 18 ? 15 : hour >= 18 && hour < 20 ? 30 : 45;
+    },
+    /** Legacy direct action retained for compatibility; runtime uses projectWorldTime. */
     tickWorldTime: (state) => {
       state.currentTime = (state.currentTime + 1) % 60;
     },
@@ -137,7 +143,7 @@ const worldTimeSlice = createSlice({
   },
 });
 
-export const { tickWorldTime, setZoneWeather, setWeatherBatch } = worldTimeSlice.actions;
+export const { tickWorldTime, projectWorldTime, setZoneWeather, setWeatherBatch } = worldTimeSlice.actions;
 
 // ── Selectors ─────────────────────────────────────────────────────────────────
 
