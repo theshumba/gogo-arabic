@@ -1,16 +1,15 @@
+import DistrictTrial from './DistrictTrial.jsx';
 import GroveWord from './NativeWord.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { IS_DEMO } from '../../services/playMode.js';
-import { WORDS, groveProgress, wordModality } from '../../data/opening/learning.js';
-import { GROVE_NUMBERS, GROVE_DISTRICT } from '../../data/oasis/groveCurriculum.js';
+import { WORDS } from '../../data/opening/learning.js';
+import { GROVE_NUMBERS } from '../../data/oasis/groveCurriculum.js';
 import { freshGroves } from '../../data/oasis/journey.js';
 import { requestGroveRing, takeGroveRing, returnGroveRing, seeGroveSeedling, waterGroves, beginGroveCount, hearGroveCount, supportGroveCount, fillGroveBasket, checkGroveBasket, takeGroveBasket, deliverGroveBasket, skipDemoGroves, repeatGroveQuantity } from '../../store/slices/oasisJourneySlice.js';
 import { freshGroveReading } from '../../data/oasis/groveReading.js';
 import { GroveArticle, GroveLabel, GroveTalk } from './GroveStudy.jsx';
-import { startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
-import { setDemoOpeningFact } from '../../store/slices/demoSlice.js';
-import { OpeningWordLesson, OpeningWordImage, OpeningQuestion, shuffled } from './OpeningLesson.jsx';
+import { OpeningWordLesson, OpeningWordImage, shuffled } from './OpeningLesson.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 import styles from './OpeningWorld.module.css';
 
@@ -49,28 +48,6 @@ function HarvestCount({ audio, onTalk, onClose }) {
     <button onClick={onClose}>Leave for now</button><p role="status">{error}</p></>;
 }
 
-function GroveTrial({ audio, onClose }) {
-  const dispatch = useDispatch(), opening = useSelector((state) => state.opening), demo = useSelector((state) => state.demo);
-  const trial = opening.trial?.district === 'groves' ? opening.trial : null, progress = groveProgress(opening);
-  const demoFinish = () => { dispatch(setDemoOpeningFact('grovesPassed')); onClose(); };
-  useEffect(() => {
-    if (!trial?.deadline || trial.status !== 'active') return;
-    const timer = setInterval(() => { if (Date.now() > trial.deadline) dispatch(answerOpeningTrial({ id: trial.words[trial.index], at: Date.now() })); }, 1000);
-    return () => clearInterval(timer);
-  }, [trial, dispatch]);
-  if (!IS_DEMO && trial?.status === 'active') {
-    const id = trial.words[trial.index];
-    return <><p>Groves trial: word {trial.index + 1} of {trial.words.length}. {trial.deadline ? 'Timed trial.' : 'Calm mode, no timer.'}</p><OpeningQuestion key={`${trial.id}:${trial.index}`} id={id} audio={audio} modality={wordModality(opening, id)} context="groves-trial" onAnswer={() => {}} onDone={(answer) => dispatch(answerOpeningTrial(answer))} /></>;
-  }
-  const passed = IS_DEMO ? demo.opening.facts.grovesPassed : opening.facts.grovesPassed;
-  return <><h2>Omar’s Groves trial</h2>{trial?.status === 'not-yet' && <p role="status">Practise {trial.missed.map((id) => WORDS[id].en).join(', ')} before trying again.</p>}
-    {passed ? <p>The Groves trial is complete. Follow the water channel east to the Spring. You can visit the Groves and Spring in either order, and return to your work and visits.</p> : <><p>{progress.taught} of 20 words taught. {progress.strong} strong in independent review.</p><p>The trial needs all twenty taught and 97% strong. Every answer must be right in the way you practised it.</p>
-      {!IS_DEMO && progress.ready && <><button onClick={() => dispatch(startOpeningTrial({ district: 'groves', words: shuffled(GROVE_DISTRICT.words), token: crypto.randomUUID(), at: Date.now(), calm: true }))}>Start calm Groves trial</button><button onClick={() => dispatch(startOpeningTrial({ district: 'groves', words: shuffled(GROVE_DISTRICT.words), token: crypto.randomUUID(), at: Date.now(), calm: false }))}>Start timed Groves trial</button></>}
-      <DemoCheckActions checkId="groves:trial" answer={GROVE_DISTRICT.words.map((id) => WORDS[id].ar).join('، ')} onContinue={demoFinish} onSkip={demoFinish} onCompleteTrial={demoFinish} />
-    </>}
-    <button onClick={() => { if (trial?.status !== 'active') dispatch(leaveOpeningTrial()); onClose(); }}>Continue</button></>;
-}
-
 export default function GrovesMoment({ moment, audio, onClose }) {
   const dispatch = useDispatch(), g = useSelector((state) => state.oasisJourney.groves || freshGroves()), town = useSelector((state) => state.oasisLife.town);
   const activeTrial = useSelector((state) => state.opening.trial?.district === 'groves' && state.opening.trial.status === 'active');
@@ -81,7 +58,7 @@ export default function GrovesMoment({ moment, audio, onClose }) {
   if (moment.activity === 'grove-numbers') return <CountingNotes audio={audio} onClose={onClose} />;
   if (moment.activity === 'grove-count' && stage !== 'word') return <><HarvestCount audio={audio} onTalk={() => setStage('talk')} onClose={onClose} />{IS_DEMO && <button onClick={() => setStage('talk')}>Talk to Omar about the order</button>}<button onClick={() => setStage('word')}>Look at the word for dates</button></>;
   if (moment.activity === 'grove-count' && stage === 'word') return <GroveWord id="tamr" map={moment.map} audio={audio} onClose={onClose} />;
-  if (stage === 'trial' || moment.activity === 'grove-trial') return <GroveTrial audio={audio} onClose={onClose} />;
+  if (stage === 'trial' || moment.activity === 'grove-trial') return <DistrictTrial district="groves" audio={audio} onClose={onClose} />;
   if (moment.activity === 'grove-farmer') return <><h2>Omar</h2><p>{g.harvest.delivered ? 'You brought the counted basket to the storehouse. Thank you. You can keep practising or try the Groves trial.' : 'The seedlings need water from the repaired channel. Then help me count a date order for the storehouse. My counting notes are in the hut beside the crossing.'}</p>
     {g.reading?.labels.length === 3 && g.reading?.articleIndex === 3 && <p>You read our three harvest labels and used my word board. The notes will be here when you return.</p>}
     <button onClick={() => setStage('talk')}>Talk to Omar about the order</button><button onClick={() => setStage('trial')}>Talk about the Groves trial</button><button onClick={onClose}>Continue</button></>;

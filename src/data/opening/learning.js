@@ -2,6 +2,7 @@ import { createEmptyCard, fsrs, generatorParameters, Rating } from 'ts-fsrs';
 import { ALPHABET, DISTRICT } from '../../../experiments/five/shared/data.js';
 import { NATIVE_WORDS as WORDS, NATIVE_LETTERS as LETTERS, nativeLetterFor } from '../oasis/roadCurriculum.js';
 
+import { SPRING_DISTRICT } from '../oasis/springCurriculum.js';
 import { GROVE_DISTRICT } from '../oasis/groveCurriculum.js';
 export { WORDS, LETTERS, DISTRICT };
 export const OPENING_REVIEW_DELAY = 45000;
@@ -59,3 +60,5 @@ export function applyOpeningAnswer(opening, { id, modality, correct, assisted = 
 }
 
 export const groveProgress = (opening, at = Date.now()) => openingProgress(opening, at, GROVE_DISTRICT);
+
+export function springProgress(opening, at = Date.now()) { return openingProgress(opening, at, SPRING_DISTRICT); }

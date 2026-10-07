@@ -12,4 +12,4 @@ One additive Spring record defaults on old journey saves. Validate known phases,
 
 Before runtime changes, generate and inspect full, phone, laptop and monitor stills from the same placement, collision, support and foreground definitions. Stillroom owner records remain untouched. New scenes require owner review; generated Majed voices still require native recordings and qualified review.
 
-This addition connects the Spring and its first finite work. The seven approved letter steps, animals/colours/position curriculum, full dialogue, district trial and later regional story remain to build. It does not complete the Spring or Oasis, change the full-game scope, or certify any teaching outcome.
+This addition connects the Spring and its first finite work. The follow-on study and trial addition is recorded in `spring-learning-addition.md`. Full dialogue, contextual colour/position tasks and the missing-route regional story remain to build. It does not complete the Spring or Oasis, change the full-game scope, or certify any teaching outcome.

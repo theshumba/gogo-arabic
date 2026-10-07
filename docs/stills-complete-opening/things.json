@@ -33942,6 +33942,42 @@
           "note": "support=ground; layer=256"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "spring-fish",
+          "x": 37.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-notes",
+          "kind": "signpost",
+          "x": 40.0,
+          "y": 18.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "spring-notes-table",
+          "kind": "table",
+          "x": 22.0625,
+          "y": 24.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=416"
+        },
+        {
+          "name": "bank-notes",
+          "kind": "journal",
+          "x": 22.6875,
+          "y": 24.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=spring-notes-table; layer=417"
+        },
+        {
           "name": "khadija-table",
           "kind": "table",
           "x": 19.0625,
@@ -35556,6 +35592,15 @@
           "name": "pool-lily",
           "kind": "native-art",
           "x": 32,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "fish-below-stones",
+          "kind": "native-art",
+          "x": 37,
           "y": 15,
           "w": 1,
           "h": 1,
@@ -35987,6 +36032,42 @@
           "note": "support=ground; layer=256"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "spring-fish",
+          "x": 37.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-notes",
+          "kind": "signpost",
+          "x": 40.0,
+          "y": 18.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "spring-notes-table",
+          "kind": "table",
+          "x": 22.0625,
+          "y": 24.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=416"
+        },
+        {
+          "name": "bank-notes",
+          "kind": "journal",
+          "x": 22.6875,
+          "y": 24.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=spring-notes-table; layer=417"
+        },
+        {
           "name": "khadija-table",
           "kind": "table",
           "x": 19.0625,
@@ -37601,6 +37682,15 @@
           "name": "pool-lily",
           "kind": "native-art",
           "x": 32,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "fish-below-stones",
+          "kind": "native-art",
+          "x": 37,
           "y": 15,
           "w": 1,
           "h": 1,
@@ -38032,6 +38122,42 @@
           "note": "support=ground; layer=256"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "spring-fish",
+          "x": 37.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-notes",
+          "kind": "signpost",
+          "x": 40.0,
+          "y": 18.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "spring-notes-table",
+          "kind": "table",
+          "x": 22.0625,
+          "y": 24.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=416"
+        },
+        {
+          "name": "bank-notes",
+          "kind": "journal",
+          "x": 22.6875,
+          "y": 24.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=spring-notes-table; layer=417"
+        },
+        {
           "name": "khadija-table",
           "kind": "table",
           "x": 19.0625,
@@ -39646,6 +39772,15 @@
           "name": "pool-lily",
           "kind": "native-art",
           "x": 32,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "fish-below-stones",
+          "kind": "native-art",
+          "x": 37,
           "y": 15,
           "w": 1,
           "h": 1,
@@ -40077,6 +40212,42 @@
           "note": "support=ground; layer=256"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "spring-fish",
+          "x": 37.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-notes",
+          "kind": "signpost",
+          "x": 40.0,
+          "y": 18.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "spring-notes-table",
+          "kind": "table",
+          "x": 22.0625,
+          "y": 24.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=416"
+        },
+        {
+          "name": "bank-notes",
+          "kind": "journal",
+          "x": 22.6875,
+          "y": 24.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=spring-notes-table; layer=417"
+        },
+        {
           "name": "khadija-table",
           "kind": "table",
           "x": 19.0625,
@@ -41697,6 +41868,15 @@
           "note": "shared ground bounds; jump=none"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "native-art",
+          "x": 37,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
           "name": "Khadija",
           "kind": "person",
           "x": 21,
@@ -41877,6 +42057,24 @@
           "w": 1.0,
           "h": 1.0,
           "note": "support=ground; layer=224"
+        },
+        {
+          "name": "moon-notes-table",
+          "kind": "table",
+          "x": 18.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "moon-notes",
+          "kind": "journal",
+          "x": 18.6875,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=moon-notes-table; layer=177"
         },
         {
           "name": "cave-mouth",
@@ -42916,6 +43114,24 @@
           "note": "support=ground; layer=224"
         },
         {
+          "name": "moon-notes-table",
+          "kind": "table",
+          "x": 18.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "moon-notes",
+          "kind": "journal",
+          "x": 18.6875,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=moon-notes-table; layer=177"
+        },
+        {
           "name": "cave-mouth",
           "kind": "cave-arch",
           "x": 27.0,
@@ -43951,6 +44167,24 @@
           "w": 1.0,
           "h": 1.0,
           "note": "support=ground; layer=224"
+        },
+        {
+          "name": "moon-notes-table",
+          "kind": "table",
+          "x": 18.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "moon-notes",
+          "kind": "journal",
+          "x": 18.6875,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=moon-notes-table; layer=177"
         },
         {
           "name": "cave-mouth",
@@ -44990,6 +45224,24 @@
           "note": "support=ground; layer=224"
         },
         {
+          "name": "moon-notes-table",
+          "kind": "table",
+          "x": 18.0625,
+          "y": 9.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "moon-notes",
+          "kind": "journal",
+          "x": 18.6875,
+          "y": 9.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=moon-notes-table; layer=177"
+        },
+        {
           "name": "cave-mouth",
           "kind": "cave-arch",
           "x": 27.0,
@@ -45989,6 +46241,105 @@
           "w": 0.75,
           "h": 0.875,
           "note": "support=reed-table; layer=193"
+        },
+        {
+          "name": "colour-bench:0",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:1",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:2",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "cloth:red",
+          "kind": "cloth-red",
+          "x": 8.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:blue",
+          "kind": "cloth-blue",
+          "x": 9.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:green",
+          "kind": "cloth-green",
+          "x": 10.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:yellow",
+          "kind": "cloth-yellow",
+          "x": 11.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:white",
+          "kind": "cloth-white",
+          "x": 12.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "cloth:black",
+          "kind": "cloth-black",
+          "x": 13.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "colour-notes-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-notes",
+          "kind": "journal",
+          "x": 15.6875,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-notes-table; layer=289"
         },
         {
           "name": "reed-palm:0",
@@ -47019,6 +47370,105 @@
           "note": "support=reed-table; layer=193"
         },
         {
+          "name": "colour-bench:0",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:1",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:2",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "cloth:red",
+          "kind": "cloth-red",
+          "x": 8.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:blue",
+          "kind": "cloth-blue",
+          "x": 9.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:green",
+          "kind": "cloth-green",
+          "x": 10.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:yellow",
+          "kind": "cloth-yellow",
+          "x": 11.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:white",
+          "kind": "cloth-white",
+          "x": 12.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "cloth:black",
+          "kind": "cloth-black",
+          "x": 13.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "colour-notes-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-notes",
+          "kind": "journal",
+          "x": 15.6875,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-notes-table; layer=289"
+        },
+        {
           "name": "reed-palm:0",
           "kind": "palm",
           "x": 5.5,
@@ -48047,6 +48497,105 @@
           "note": "support=reed-table; layer=193"
         },
         {
+          "name": "colour-bench:0",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:1",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:2",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "cloth:red",
+          "kind": "cloth-red",
+          "x": 8.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:blue",
+          "kind": "cloth-blue",
+          "x": 9.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:green",
+          "kind": "cloth-green",
+          "x": 10.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:yellow",
+          "kind": "cloth-yellow",
+          "x": 11.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:white",
+          "kind": "cloth-white",
+          "x": 12.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "cloth:black",
+          "kind": "cloth-black",
+          "x": 13.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "colour-notes-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-notes",
+          "kind": "journal",
+          "x": 15.6875,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-notes-table; layer=289"
+        },
+        {
           "name": "reed-palm:0",
           "kind": "palm",
           "x": 5.5,
@@ -49073,6 +49622,105 @@
           "w": 0.75,
           "h": 0.875,
           "note": "support=reed-table; layer=193"
+        },
+        {
+          "name": "colour-bench:0",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:1",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:2",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "cloth:red",
+          "kind": "cloth-red",
+          "x": 8.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:blue",
+          "kind": "cloth-blue",
+          "x": 9.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:green",
+          "kind": "cloth-green",
+          "x": 10.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:yellow",
+          "kind": "cloth-yellow",
+          "x": 11.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:white",
+          "kind": "cloth-white",
+          "x": 12.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "cloth:black",
+          "kind": "cloth-black",
+          "x": 13.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "colour-notes-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-notes",
+          "kind": "journal",
+          "x": 15.6875,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-notes-table; layer=289"
         },
         {
           "name": "reed-palm:0",
@@ -71993,6 +72641,42 @@
           "note": "support=ground; layer=256"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "spring-fish",
+          "x": 37.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-notes",
+          "kind": "signpost",
+          "x": 40.0,
+          "y": 18.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "spring-notes-table",
+          "kind": "table",
+          "x": 22.0625,
+          "y": 24.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=416"
+        },
+        {
+          "name": "bank-notes",
+          "kind": "journal",
+          "x": 22.6875,
+          "y": 24.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=spring-notes-table; layer=417"
+        },
+        {
           "name": "khadija-table",
           "kind": "table",
           "x": 19.0625,
@@ -73622,6 +74306,15 @@
           "note": "shared ground bounds; jump=none"
         },
         {
+          "name": "fish-below-stones",
+          "kind": "native-art",
+          "x": 37,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
           "name": "Khadija",
           "kind": "person",
           "x": 21,
@@ -73757,6 +74450,105 @@
           "w": 0.75,
           "h": 0.875,
           "note": "support=reed-table; layer=193"
+        },
+        {
+          "name": "colour-bench:0",
+          "kind": "table",
+          "x": 8.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:1",
+          "kind": "table",
+          "x": 10.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-bench:2",
+          "kind": "table",
+          "x": 12.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "cloth:red",
+          "kind": "cloth-red",
+          "x": 8.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:blue",
+          "kind": "cloth-blue",
+          "x": 9.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:0; layer=289"
+        },
+        {
+          "name": "cloth:green",
+          "kind": "cloth-green",
+          "x": 10.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:yellow",
+          "kind": "cloth-yellow",
+          "x": 11.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:1; layer=289"
+        },
+        {
+          "name": "cloth:white",
+          "kind": "cloth-white",
+          "x": 12.125,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "cloth:black",
+          "kind": "cloth-black",
+          "x": 13.0,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-bench:2; layer=289"
+        },
+        {
+          "name": "colour-notes-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 16.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=288"
+        },
+        {
+          "name": "colour-notes",
+          "kind": "journal",
+          "x": 15.6875,
+          "y": 16.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=colour-notes-table; layer=289"
         },
         {
           "name": "reed-palm:0",
@@ -75073,6 +75865,42 @@
           "w": 1.0,
           "h": 1.0,
           "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-below-stones",
+          "kind": "spring-fish",
+          "x": 37.0,
+          "y": 15.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "fish-notes",
+          "kind": "signpost",
+          "x": 40.0,
+          "y": 18.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "spring-notes-table",
+          "kind": "table",
+          "x": 22.0625,
+          "y": 24.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=416"
+        },
+        {
+          "name": "bank-notes",
+          "kind": "journal",
+          "x": 22.6875,
+          "y": 24.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=spring-notes-table; layer=417"
         },
         {
           "name": "khadija-table",
@@ -76689,6 +77517,15 @@
           "name": "pool-lily",
           "kind": "native-art",
           "x": 32,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "fish-below-stones",
+          "kind": "native-art",
+          "x": 37,
           "y": 15,
           "w": 1,
           "h": 1,

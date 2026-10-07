@@ -1,0 +1,35 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "normalOriginalOpeningFixture": true,
+  "actualTeachingOfTwentyWords": true,
+  "studyPlaces": [
+    "springpool",
+    "reedbanks",
+    "waterfallledge",
+    "caveentry"
+  ],
+  "springFirstBeforeGrovesAndOptionalWork": true,
+  "oneEligibleHaAndNoMultipleUnknownLetters": false,
+  "readerSelfReportGrantsNoLetters": true,
+  "freshTeachingNotTrialReady": true,
+  "delayedIndependentRecallWithControlledClock": true,
+  "failedPerfectTrialDoesNotPass": true,
+  "perfectCalmSpringTrial": true,
+  "reloadMidSpringTrial": true,
+  "duplicateConsequencePrevented": true,
+  "modalMatch": "read",
+  "arbitraryDemoStudyAndTrialCompletion": true,
+  "demoCompletionDoesNotGrantEarlierFactsOrLearning": true,
+  "demoReloadAndScopedReset": true,
+  "normalLocalStorageAndIndexedDBUnchangedInDemo": true,
+  "modelPlaybackMocked": true,
+  "disposableFirefoxSoftwareCanvas": true,
+  "humanLanguageAndAudioReview": "pending",
+  "actualSpokenAssessment": false,
+  "errors": []
+}

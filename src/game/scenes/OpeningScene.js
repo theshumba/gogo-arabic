@@ -204,7 +204,7 @@ export class OpeningScene extends Phaser.Scene {
       this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir }); return;
     }
     const demo = store.getState().demo;
-    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`] || demo.completedChecks[`groves:letter:${step.letter}`]).map((step) => [step.letter, true]));
+    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`] || demo.completedChecks[`groves:letter:${step.letter}`] || demo.completedChecks[`spring:letter:${step.letter}`]).map((step) => [step.letter, true]));
     const word = letterFor('bab', introduced) ? 'bab' : target.warp.to === 'downstairs' && letterFor('bayt', introduced) ? 'bayt' : null;
     const step = demo.profile === 'beginner' && word ? letterFor(word, introduced) : null;
     if (step && !target.kind.startsWith('stairs')) {

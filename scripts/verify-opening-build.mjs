@@ -44,9 +44,18 @@ try {
   await publicWorld.travel('springpool'); await publicWorld.approach('khadija-table'); await click('Reveal answer'); await click('Continue after reveal');
   assert.equal((await publicWorld.journey()).spring.supply, 'delivered'); assert.equal((await publicWorld.journey()).spring.requestHeard, false); assert.deepEqual((await publicWorld.journey()).spring.attempts, []);
   await publicWorld.travel('cavepool'); await publicWorld.approach('echo-notes'); await click('Skip practice'); assert.equal((await publicWorld.journey()).spring.echoVisited, true);
+  for (const [map, marker] of [['reedbanks','colour-notes'],['waterfallledge','moon-notes'],['caveentry','behind-falls-notes'],['springpool','bank-notes']]) {
+    await publicWorld.travel(map); await publicWorld.approach(marker);
+    if (map === 'caveentry') await click('Study the words here');
+    await click('Reveal answer'); await click('Continue after reveal');
+  }
+  await publicWorld.approach('khadija-table'); await click('Talk about the Spring trial'); await click('Complete this trial for the demo');
+  await page.waitForFunction(() => JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo).opening.facts.springPassed === true);
+  assert.deepEqual((await publicWorld.journey()).spring.attempts, []);
   await page.getByRole('button', { name:'Explore the opening', exact:true }).click(); await page.getByRole('button', { name:'Reset this Spring', exact:true }).click();
   await page.waitForFunction(() => JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).spring.supply === 'idle');
   assert.deepEqual((await publicWorld.journey()).spring.attempts, []); assert.equal((await publicWorld.journey()).spring.echoVisited, false);
+  assert.equal(await page.evaluate(() => Boolean(JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo).opening.facts.springPassed)), false);
   assert.deepEqual(errors, []);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
@@ -92,7 +101,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoAndResetReachedThroughPublicControls:true, noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

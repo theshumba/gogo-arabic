@@ -5,7 +5,8 @@ import originalManifest from '../experiments/five/shared/audio/manifest.json' wi
 import roadManifest from '../public/assets/opening/audio/road-manifest.json' with { type: 'json' };
 import groveManifest from '../public/assets/opening/audio/grove-manifest.json' with { type: 'json' };
 import groveReadingManifest from '../public/assets/opening/audio/grove-reading-manifest.json' with { type: 'json' };
-const manifest = { ...originalManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest };
+import springManifest from '../public/assets/opening/audio/spring-manifest.json' with { type: 'json' };
+const manifest = { ...originalManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest };
 const requested = process.env.GOGO_AUDIO_IDS?.split(',');
 
 const base = (process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131').replace(/\/$/, '');

@@ -7,6 +7,7 @@ import voices from '../experiments/five/shared/audio/manifest.json' with { type:
 import groveVoices from '../public/assets/opening/audio/grove-manifest.json' with { type: 'json' };
 import roadVoices from '../public/assets/opening/audio/road-manifest.json' with { type: 'json' };
 import groveReadingVoices from '../public/assets/opening/audio/grove-reading-manifest.json' with { type: 'json' };
+import springVoices from '../public/assets/opening/audio/spring-manifest.json' with { type: 'json' };
 import { townAtMinute, performOasisWork } from '../src/data/oasis/life.js';
 import { advanceTown } from '../src/game/living/simulation.js';
 import { freshGroves } from '../src/data/oasis/journey.js';
@@ -15,6 +16,7 @@ const root = new URL('../public/assets/opening/', import.meta.url);
 await fs.mkdir(root, { recursive: true });
 const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open']);
 const iconAssets = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'water-bowl', jars: 'jar', door: 'house-blue', house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread', raisins: 'raisins', straw: 'straw', seedling: 'seedling', ring: 'ring', sand: 'sand' };
+for (const id of Object.keys(SPRING_ART)) iconAssets[id] = id;
 const wordIcons = Object.fromEntries(Object.entries(WORDS).map(([id, word]) => [id, { asset: word.quantity ? `quantity-${word.quantity}` : iconAssets[word.icon], crop: word.icon === 'door' ? [14, 50, 20, 28] : word.icon === 'oven' ? [0, 0, 32, 48] : null }]));
 for (const icon of Object.values(wordIcons)) required.add(icon.asset);
 for (const map of Object.values(OPENING_PLACEMENTS.maps)) for (const sprite of map.sprites) required.add(sprite.asset);
@@ -28,6 +30,7 @@ await fs.appendFile(new URL('CREDITS.txt', root), 'Northern road: existing Kenmi
 await fs.appendFile(new URL('CREDITS.txt', root), 'Palm Groves: native first cell of the existing Kenmi picnic-basket.png; small original Go-Go ring, seedling, journal, quantity art and carried-basket grips from scripts/build-opening-assets.py and shared placements. Sixteen new local Majed WAV development clips preserve original plant audio; native review and recordings pending.\n');
 await fs.appendFile(new URL('CREDITS.txt', root), 'Groves reading: existing native signposts and painted wall board; eleven newly authored fusha model lines generated locally with Majed. Teacher review and native recordings pending. Grammar facts checked against MSU Elementary Arabic I 5.3; no textbook wording, exercises or media are shipped.\n');
 await fs.appendFile(new URL('CREDITS.txt', root), 'Spring: existing Kenmi desert cliff/waterfall, cave tiles, reeds, lily, water stone, duck and frog at native scale; existing original Khadija cast. Shared source placements and generated derived cells retain provenance. Native review and commercial web-use confirmation remain pending.\n');
+await fs.appendFile(new URL('CREDITS.txt', root), 'Spring study: native Kenmi fish silhouette with its uniform water background removed, original native cloth samples and position/moon teaching diagrams. Nineteen new local Majed word/letter clips from the approved path and existing vocabulary; qualified language and native recording review pending. No external textbook content is shipped.\n');
 const manifest = { ...OPENING_PLACEMENTS, wordIcons, assets: Object.fromEntries([...required].sort().map((id) => [id, { ...OPENING_PLACEMENTS.assets[id], path: `assets/opening/${id}.png` }])) };
 await fs.writeFile(new URL('placements.json', root), JSON.stringify(manifest, null, 2) + '\n');
 const stillStates = {
@@ -72,6 +75,6 @@ await fs.writeFile(new URL('states.json', stillRoot), JSON.stringify(stillStates
 const audioRoot = new URL('audio/', root);
 await fs.mkdir(audioRoot, { recursive: true });
 for (const voice of Object.values(voices)) await fs.copyFile(new URL(`../experiments/five/shared/audio/${voice.file}`, import.meta.url), new URL(voice.file, audioRoot));
-for (const voice of Object.values({ ...roadVoices, ...groveVoices, ...groveReadingVoices })) await fs.access(new URL(voice.file, audioRoot));
-await fs.writeFile(new URL('manifest.json', audioRoot), JSON.stringify({ source: ['experiments/five/tools/make-audio.mjs', 'scripts/build-road-audio.mjs'], voice: 'macOS Majed, generated development audio', nativeReviewed: false, entries: { ...voices, ...roadVoices, ...groveVoices, ...groveReadingVoices } }, null, 2) + '\n');
+for (const voice of Object.values({ ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices })) await fs.access(new URL(voice.file, audioRoot));
+await fs.writeFile(new URL('manifest.json', audioRoot), JSON.stringify({ source: ['experiments/five/tools/make-audio.mjs', 'scripts/build-road-audio.mjs'], voice: 'macOS Majed, generated development audio', nativeReviewed: false, entries: { ...voices, ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices } }, null, 2) + '\n');
 console.log(`Built opening placement contracts: ${Object.keys(manifest.maps).length} maps, ${required.size} native art entries.`);

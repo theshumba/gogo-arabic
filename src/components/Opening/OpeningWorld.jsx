@@ -34,7 +34,7 @@ import VillageMoment from './VillageMoment.jsx';
 import GrovesMoment from './GrovesMoment.jsx';
 import { GROVE_PLACE_NAMES } from '../../data/oasis/grovePlaces.js';
 import { groveObjective, freshGroves } from '../../data/oasis/journey.js';
-import { groveProgress } from '../../data/opening/learning.js';
+import { groveProgress, springProgress } from '../../data/opening/learning.js';
 import { resetDemoGroves } from '../../store/slices/oasisJourneySlice.js';
 import { resetDemoGrovesChecks } from '../../store/slices/demoSlice.js';
 import RoadMoment from './RoadMoment.jsx';
@@ -68,7 +68,7 @@ export default function OpeningWorld() {
   useEffect(() => {
     if (!IS_DEMO) dispatch(startOpening());
     const interacted = (target) => { setMoment(target); setLetter(target.demoLetter ?? null); };
-    const loaded = () => { setReady(true); if (!IS_DEMO && store.getState().opening.trial?.status === 'active') setMoment(store.getState().opening.trial.district === 'groves' ? { id: 'omar', activity: 'grove-farmer', map: 'datefarm', trial: true } : { id: 'tariq', map: 'village' }); };
+    const loaded = () => { setReady(true); if (!IS_DEMO && store.getState().opening.trial?.status === 'active') setMoment(store.getState().opening.trial.district === 'spring' ? { id: 'khadija', activity: 'spring-healer', map: 'springpool', trial: true } : store.getState().opening.trial.district === 'groves' ? { id: 'omar', activity: 'grove-farmer', map: 'datefarm', trial: true } : { id: 'tariq', map: 'village' }); };
     const failed = ({ message }) => setError(message);
     EventBus.on(EVENTS.OPENING_INTERACT, interacted);
     EventBus.on(EVENTS.OPENING_READY, loaded);
@@ -143,7 +143,7 @@ export default function OpeningWorld() {
       </>;
     } else {
       const word = WORDS[moment.word || moment.teach];
-      const introduced = Object.fromEntries(LETTERS.filter((step) => checks[`opening:letter:${step.letter}`] || checks[`road:letter:${step.letter}`] || checks[`groves:letter:${step.letter}`]).map((step) => [step.letter, true]));
+      const introduced = Object.fromEntries(LETTERS.filter((step) => checks[`opening:letter:${step.letter}`] || checks[`road:letter:${step.letter}`] || checks[`groves:letter:${step.letter}`] || checks[`spring:letter:${step.letter}`]).map((step) => [step.letter, true]));
       const nextLetter = WORDS[moment.word] ? letterFor(moment.word, introduced) : null;
       const letterIndex = nextLetter ? LETTERS.indexOf(nextLetter) : -1;
       body = <><h2>{moment.name || word?.en || 'Look closely'}</h2><p>{moment.locked || moment.look || (moment.id === 'noor' ? 'Noor has raisins on the stall beside her.' : 'Someone from the village. Their fuller story is still being connected.')}</p>
@@ -170,6 +170,7 @@ export default function OpeningWorld() {
     {tools && !IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening word book">
       <button className={styles.close} onClick={() => setTools(false)}>Close</button>
       <h2>Your words</h2>{journal}<SpringJournal spring={journey.spring} /><p>Village trial: {progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
+      {facts.roadOpen && <p>Spring trial: {springProgress(opening).taught} of 20 taught. {springProgress(opening).strong} strong in independent review.</p>}
       {facts.roadOpen && <p>Groves trial: {groveProgress(opening).taught} of 20 taught. {groveProgress(opening).strong} strong in independent review.</p>}
       <label><input type="checkbox" checked={opening.showSupport} onChange={(event) => dispatch(setOpeningSupport(event.target.checked))} /> Show pronunciation support</label>
       <div className={styles.wordList}>{Object.entries(opening.words).filter(([, word]) => word.heardAt).map(([id, word]) => <div key={id}>

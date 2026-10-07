@@ -42,7 +42,15 @@
     "furrow": "#75472f",
     "leaf": "#477947",
     "leafLight": "#86a95d",
-    "dough": "#f7d69b"
+    "dough": "#f7d69b",
+    "clothRed": "#b9403b",
+    "clothBlue": "#426ca8",
+    "clothGreen": "#4d8752",
+    "clothYellow": "#e7c253",
+    "clothWhite": "#f5edd8",
+    "clothBlack": "#2e2932",
+    "moonLight": "#f5edd8",
+    "nightSky": "#26334c"
   },
   "assets": {
     "acacia": {
@@ -110,6 +118,42 @@
         16
       ],
       "path": "assets/opening/cave-stone.png"
+    },
+    "cloth-black": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/cloth-black.png"
+    },
+    "cloth-blue": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/cloth-blue.png"
+    },
+    "cloth-green": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/cloth-green.png"
+    },
+    "cloth-red": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/cloth-red.png"
+    },
+    "cloth-white": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/cloth-white.png"
+    },
+    "cloth-yellow": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/cloth-yellow.png"
     },
     "counter": {
       "w": 144,
@@ -252,6 +296,24 @@
       "w": 48,
       "h": 48,
       "path": "assets/opening/pond9.png"
+    },
+    "position-above": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/position-above.png"
+    },
+    "position-behind": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/position-behind.png"
+    },
+    "position-below": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/position-below.png"
     },
     "pot": {
       "w": 16,
@@ -396,6 +458,12 @@
       "source": "desert/tiles/desert-cliff-waterfall-2.png",
       "path": "assets/opening/spring-cliff.png"
     },
+    "spring-colours": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/spring-colours.png"
+    },
     "spring-duck": {
       "w": 32,
       "h": 32,
@@ -414,6 +482,25 @@
       "frames": 3,
       "source": "desert/tiles/desert-cliff-waterfall-2.png",
       "path": "assets/opening/spring-falls.png"
+    },
+    "spring-fish": {
+      "w": 16,
+      "h": 16,
+      "source": "base/tiles/water/fish-animated-tile.png",
+      "crop": [
+        0,
+        0,
+        16,
+        16
+      ],
+      "removeBackground": true,
+      "path": "assets/opening/spring-fish.png"
+    },
+    "spring-fish-study": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/spring-fish-study.png"
     },
     "spring-frog": {
       "w": 32,
@@ -438,6 +525,12 @@
         16
       ],
       "path": "assets/opening/spring-lily.png"
+    },
+    "spring-moon": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-spring-assets.py:generate_study",
+      "path": "assets/opening/spring-moon.png"
     },
     "spring-stone": {
       "w": 16,
@@ -17933,7 +18026,52 @@
           "frames": 1
         },
         {
-          "id": "khadija-table:44",
+          "id": "fish-below-stones:44",
+          "objectId": "fish-below-stones",
+          "asset": "spring-fish",
+          "x": 592,
+          "y": 240,
+          "width": 16,
+          "height": 16,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "fish-notes:45",
+          "objectId": "fish-notes",
+          "asset": "signpost",
+          "x": 640,
+          "y": 288,
+          "width": 16,
+          "height": 16,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "spring-notes-table:46",
+          "objectId": "spring-notes-table",
+          "asset": "table",
+          "x": 353,
+          "y": 395,
+          "width": 30,
+          "height": 21,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "bank-notes:47",
+          "objectId": "bank-notes",
+          "asset": "journal",
+          "x": 363,
+          "y": 391,
+          "width": 12,
+          "height": 10,
+          "depth": 417,
+          "frames": 1,
+          "supportId": "spring-notes-table"
+        },
+        {
+          "id": "khadija-table:48",
           "objectId": "khadija-table",
           "asset": "table",
           "x": 305,
@@ -17944,7 +18082,7 @@
           "frames": 1
         },
         {
-          "id": "spring-delivered-jar:45",
+          "id": "spring-delivered-jar:49",
           "objectId": "spring-delivered-jar",
           "asset": "jar",
           "x": 306,
@@ -17956,7 +18094,7 @@
           "supportId": "khadija-table"
         },
         {
-          "id": "spring-palm:0:46",
+          "id": "spring-palm:0:50",
           "objectId": "spring-palm:0",
           "asset": "palm",
           "x": 248,
@@ -17967,7 +18105,7 @@
           "frames": 1
         },
         {
-          "id": "spring-palm:1:47",
+          "id": "spring-palm:1:51",
           "objectId": "spring-palm:1",
           "asset": "palm",
           "x": 696,
@@ -17978,7 +18116,7 @@
           "frames": 1
         },
         {
-          "id": "spring-palm:2:48",
+          "id": "spring-palm:2:52",
           "objectId": "spring-palm:2",
           "asset": "palm",
           "x": 296,
@@ -17989,7 +18127,7 @@
           "frames": 1
         },
         {
-          "id": "spring-palm:3:49",
+          "id": "spring-palm:3:53",
           "objectId": "spring-palm:3",
           "asset": "palm",
           "x": 744,
@@ -18000,7 +18138,7 @@
           "frames": 1
         },
         {
-          "id": "spring-palm:4:50",
+          "id": "spring-palm:4:54",
           "objectId": "spring-palm:4",
           "asset": "palm",
           "x": 856,
@@ -18011,7 +18149,7 @@
           "frames": 1
         },
         {
-          "id": "spring-palm:5:51",
+          "id": "spring-palm:5:55",
           "objectId": "spring-palm:5",
           "asset": "palm",
           "x": 152,
@@ -18022,7 +18160,7 @@
           "frames": 1
         },
         {
-          "id": "spring-camel:52",
+          "id": "spring-camel:56",
           "objectId": "spring-camel",
           "asset": "camel-rest",
           "x": 688,
@@ -18033,7 +18171,7 @@
           "frames": 1
         },
         {
-          "id": "spring-rock:53",
+          "id": "spring-rock:57",
           "objectId": "spring-rock",
           "asset": "rock",
           "x": 386,
@@ -18044,7 +18182,7 @@
           "frames": 1
         },
         {
-          "id": "boundary:54",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "palm",
           "x": -32,
@@ -18056,7 +18194,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:59",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -18068,7 +18206,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:60",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 2,
@@ -18080,7 +18218,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:61",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 24,
@@ -18092,7 +18230,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:58",
+          "id": "boundary:62",
           "objectId": "boundary",
           "asset": "palm",
           "x": 36,
@@ -18104,7 +18242,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:59",
+          "id": "boundary:63",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 56,
@@ -18116,7 +18254,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:60",
+          "id": "boundary:64",
           "objectId": "boundary",
           "asset": "palm",
           "x": 64,
@@ -18128,7 +18266,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:61",
+          "id": "boundary:65",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 88,
@@ -18140,7 +18278,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:62",
+          "id": "boundary:66",
           "objectId": "boundary",
           "asset": "palm",
           "x": 100,
@@ -18152,7 +18290,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:63",
+          "id": "boundary:67",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 120,
@@ -18164,7 +18302,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:64",
+          "id": "boundary:68",
           "objectId": "boundary",
           "asset": "palm",
           "x": 132,
@@ -18176,7 +18314,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:65",
+          "id": "boundary:69",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 152,
@@ -18188,7 +18326,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:66",
+          "id": "boundary:70",
           "objectId": "boundary",
           "asset": "palm",
           "x": 165,
@@ -18200,58 +18338,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:67",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 184,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:68",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 194,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:69",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 216,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:70",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 227,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
           "id": "boundary:71",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 248,
+          "x": 184,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18263,7 +18353,7 @@
           "id": "boundary:72",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 258,
+          "x": 194,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18275,7 +18365,7 @@
           "id": "boundary:73",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 280,
+          "x": 216,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18287,7 +18377,7 @@
           "id": "boundary:74",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 289,
+          "x": 227,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18299,7 +18389,7 @@
           "id": "boundary:75",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 312,
+          "x": 248,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18311,7 +18401,7 @@
           "id": "boundary:76",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 323,
+          "x": 258,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18323,7 +18413,7 @@
           "id": "boundary:77",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 344,
+          "x": 280,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18335,7 +18425,7 @@
           "id": "boundary:78",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 355,
+          "x": 289,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18347,7 +18437,7 @@
           "id": "boundary:79",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 376,
+          "x": 312,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18359,7 +18449,7 @@
           "id": "boundary:80",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 385,
+          "x": 323,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18371,7 +18461,7 @@
           "id": "boundary:81",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 408,
+          "x": 344,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18382,10 +18472,10 @@
         {
           "id": "boundary:82",
           "objectId": "boundary",
-          "asset": "acacia",
-          "x": 421,
+          "asset": "palm",
+          "x": 355,
           "y": -34,
-          "width": 80,
+          "width": 48,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18395,7 +18485,7 @@
           "id": "boundary:83",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 440,
+          "x": 376,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18407,7 +18497,7 @@
           "id": "boundary:84",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 453,
+          "x": 385,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18419,7 +18509,7 @@
           "id": "boundary:85",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 472,
+          "x": 408,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18430,10 +18520,10 @@
         {
           "id": "boundary:86",
           "objectId": "boundary",
-          "asset": "palm",
-          "x": 485,
+          "asset": "acacia",
+          "x": 421,
           "y": -34,
-          "width": 48,
+          "width": 80,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18443,7 +18533,7 @@
           "id": "boundary:87",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 504,
+          "x": 440,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18455,7 +18545,7 @@
           "id": "boundary:88",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 512,
+          "x": 453,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18467,7 +18557,7 @@
           "id": "boundary:89",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 536,
+          "x": 472,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18478,10 +18568,10 @@
         {
           "id": "boundary:90",
           "objectId": "boundary",
-          "asset": "acacia",
-          "x": 548,
+          "asset": "palm",
+          "x": 485,
           "y": -34,
-          "width": 80,
+          "width": 48,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18491,7 +18581,7 @@
           "id": "boundary:91",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 568,
+          "x": 504,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18503,7 +18593,7 @@
           "id": "boundary:92",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 578,
+          "x": 512,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18515,7 +18605,7 @@
           "id": "boundary:93",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 600,
+          "x": 536,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18526,10 +18616,10 @@
         {
           "id": "boundary:94",
           "objectId": "boundary",
-          "asset": "palm",
-          "x": 613,
+          "asset": "acacia",
+          "x": 548,
           "y": -34,
-          "width": 48,
+          "width": 80,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18539,7 +18629,7 @@
           "id": "boundary:95",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 632,
+          "x": 568,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18551,7 +18641,7 @@
           "id": "boundary:96",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 642,
+          "x": 578,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18563,7 +18653,7 @@
           "id": "boundary:97",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 664,
+          "x": 600,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18575,7 +18665,7 @@
           "id": "boundary:98",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 672,
+          "x": 613,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18587,7 +18677,7 @@
           "id": "boundary:99",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 696,
+          "x": 632,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18599,7 +18689,7 @@
           "id": "boundary:100",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 707,
+          "x": 642,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -18611,7 +18701,7 @@
           "id": "boundary:101",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 728,
+          "x": 664,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18622,10 +18712,10 @@
         {
           "id": "boundary:102",
           "objectId": "boundary",
-          "asset": "acacia",
-          "x": 737,
+          "asset": "palm",
+          "x": 672,
           "y": -34,
-          "width": 80,
+          "width": 48,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18635,7 +18725,7 @@
           "id": "boundary:103",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 760,
+          "x": 696,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18646,10 +18736,10 @@
         {
           "id": "boundary:104",
           "objectId": "boundary",
-          "asset": "acacia",
-          "x": 770,
+          "asset": "palm",
+          "x": 707,
           "y": -34,
-          "width": 80,
+          "width": 48,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18659,7 +18749,7 @@
           "id": "boundary:105",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 792,
+          "x": 728,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18671,7 +18761,7 @@
           "id": "boundary:106",
           "objectId": "boundary",
           "asset": "acacia",
-          "x": 801,
+          "x": 737,
           "y": -34,
           "width": 80,
           "height": 64,
@@ -18683,7 +18773,7 @@
           "id": "boundary:107",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 824,
+          "x": 760,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18694,10 +18784,10 @@
         {
           "id": "boundary:108",
           "objectId": "boundary",
-          "asset": "palm",
-          "x": 834,
+          "asset": "acacia",
+          "x": 770,
           "y": -34,
-          "width": 48,
+          "width": 80,
           "height": 64,
           "depth": 30,
           "frames": 1,
@@ -18707,7 +18797,7 @@
           "id": "boundary:109",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 856,
+          "x": 792,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18719,7 +18809,7 @@
           "id": "boundary:110",
           "objectId": "boundary",
           "asset": "acacia",
-          "x": 865,
+          "x": 801,
           "y": -34,
           "width": 80,
           "height": 64,
@@ -18731,7 +18821,7 @@
           "id": "boundary:111",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 888,
+          "x": 824,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -18741,6 +18831,54 @@
         },
         {
           "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 834,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:113",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 856,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:114",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 865,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:115",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 888,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:116",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 900,
@@ -18752,7 +18890,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:113",
+          "id": "boundary:117",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 920,
@@ -18764,7 +18902,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:114",
+          "id": "boundary:118",
           "objectId": "boundary",
           "asset": "palm",
           "x": 930,
@@ -18776,7 +18914,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:115",
+          "id": "boundary:119",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 952,
@@ -18788,7 +18926,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:116",
+          "id": "boundary:120",
           "objectId": "boundary",
           "asset": "palm",
           "x": 962,
@@ -18800,7 +18938,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:117",
+          "id": "boundary:121",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 984,
@@ -18812,7 +18950,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:118",
+          "id": "boundary:122",
           "objectId": "boundary",
           "asset": "palm",
           "x": 996,
@@ -18824,7 +18962,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:119",
+          "id": "boundary:123",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 1016,
@@ -18836,7 +18974,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:120",
+          "id": "boundary:124",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -18848,7 +18986,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:121",
+          "id": "boundary:125",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 991,
@@ -18860,7 +18998,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:122",
+          "id": "boundary:126",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -18872,7 +19010,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:123",
+          "id": "boundary:127",
           "objectId": "boundary",
           "asset": "palm",
           "x": 991,
@@ -18884,7 +19022,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:124",
+          "id": "boundary:128",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -18896,7 +19034,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:125",
+          "id": "boundary:129",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 989,
@@ -18908,7 +19046,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:126",
+          "id": "boundary:130",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -18920,7 +19058,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:127",
+          "id": "boundary:131",
           "objectId": "boundary",
           "asset": "palm",
           "x": 986,
@@ -18932,7 +19070,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:128",
+          "id": "boundary:132",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -18944,7 +19082,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:129",
+          "id": "boundary:133",
           "objectId": "boundary",
           "asset": "palm",
           "x": 989,
@@ -18956,7 +19094,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:130",
+          "id": "boundary:134",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -18968,7 +19106,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:131",
+          "id": "boundary:135",
           "objectId": "boundary",
           "asset": "palm",
           "x": 988,
@@ -18980,7 +19118,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:132",
+          "id": "boundary:136",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -18992,7 +19130,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:133",
+          "id": "boundary:137",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 990,
@@ -19004,7 +19142,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:134",
+          "id": "boundary:138",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -19016,7 +19154,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:135",
+          "id": "boundary:139",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 987,
@@ -19028,7 +19166,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:136",
+          "id": "boundary:140",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -19040,7 +19178,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:137",
+          "id": "boundary:141",
           "objectId": "boundary",
           "asset": "palm",
           "x": 989,
@@ -19052,7 +19190,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:138",
+          "id": "boundary:142",
           "objectId": "boundary",
           "asset": "palm",
           "x": 989,
@@ -19064,7 +19202,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:139",
+          "id": "boundary:143",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -19076,7 +19214,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:140",
+          "id": "boundary:144",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -19088,7 +19226,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:141",
+          "id": "boundary:145",
           "objectId": "boundary",
           "asset": "palm",
           "x": 990,
@@ -19100,7 +19238,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:142",
+          "id": "boundary:146",
           "objectId": "boundary",
           "asset": "palm",
           "x": -9,
@@ -19112,7 +19250,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:143",
+          "id": "boundary:147",
           "objectId": "boundary",
           "asset": "palm",
           "x": 989,
@@ -19124,7 +19262,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:144",
+          "id": "boundary:148",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -19136,7 +19274,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:145",
+          "id": "boundary:149",
           "objectId": "boundary",
           "asset": "palm",
           "x": 989,
@@ -19148,7 +19286,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:146",
+          "id": "boundary:150",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -19160,7 +19298,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:147",
+          "id": "boundary:151",
           "objectId": "boundary",
           "asset": "palm",
           "x": 987,
@@ -19172,7 +19310,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:148",
+          "id": "boundary:152",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -6,
@@ -19184,7 +19322,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:149",
+          "id": "boundary:153",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 29,
@@ -19196,7 +19334,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:150",
+          "id": "boundary:154",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 61,
@@ -19208,7 +19346,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:151",
+          "id": "boundary:155",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 94,
@@ -19220,7 +19358,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:152",
+          "id": "boundary:156",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 124,
@@ -19232,7 +19370,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:153",
+          "id": "boundary:157",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 154,
@@ -19244,7 +19382,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:154",
+          "id": "boundary:158",
           "objectId": "boundary",
           "asset": "palm",
           "x": 184,
@@ -19256,7 +19394,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:155",
+          "id": "boundary:159",
           "objectId": "boundary",
           "asset": "palm",
           "x": 219,
@@ -19268,7 +19406,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:156",
+          "id": "boundary:160",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 248,
@@ -19280,7 +19418,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:157",
+          "id": "boundary:161",
           "objectId": "boundary",
           "asset": "palm",
           "x": 284,
@@ -19292,7 +19430,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:158",
+          "id": "boundary:162",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 318,
@@ -19304,7 +19442,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:159",
+          "id": "boundary:163",
           "objectId": "boundary",
           "asset": "palm",
           "x": 347,
@@ -19316,7 +19454,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:160",
+          "id": "boundary:164",
           "objectId": "boundary",
           "asset": "palm",
           "x": 376,
@@ -19328,7 +19466,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:161",
+          "id": "boundary:165",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 408,
@@ -19340,7 +19478,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:162",
+          "id": "boundary:166",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 446,
@@ -19352,7 +19490,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:163",
+          "id": "boundary:167",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 479,
@@ -19364,7 +19502,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:164",
+          "id": "boundary:168",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 506,
@@ -19376,7 +19514,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:165",
+          "id": "boundary:169",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 541,
@@ -19388,7 +19526,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:166",
+          "id": "boundary:170",
           "objectId": "boundary",
           "asset": "palm",
           "x": 568,
@@ -19400,7 +19538,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:167",
+          "id": "boundary:171",
           "objectId": "boundary",
           "asset": "palm",
           "x": 600,
@@ -19412,7 +19550,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:168",
+          "id": "boundary:172",
           "objectId": "boundary",
           "asset": "palm",
           "x": 633,
@@ -19424,7 +19562,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:169",
+          "id": "boundary:173",
           "objectId": "boundary",
           "asset": "palm",
           "x": 666,
@@ -19436,7 +19574,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:170",
+          "id": "boundary:174",
           "objectId": "boundary",
           "asset": "palm",
           "x": 702,
@@ -19448,7 +19586,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:171",
+          "id": "boundary:175",
           "objectId": "boundary",
           "asset": "palm",
           "x": 732,
@@ -19460,7 +19598,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:172",
+          "id": "boundary:176",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 763,
@@ -19472,7 +19610,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:173",
+          "id": "boundary:177",
           "objectId": "boundary",
           "asset": "palm",
           "x": 794,
@@ -19484,7 +19622,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:174",
+          "id": "boundary:178",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 831,
@@ -19496,7 +19634,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:175",
+          "id": "boundary:179",
           "objectId": "boundary",
           "asset": "palm",
           "x": 859,
@@ -19508,7 +19646,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:176",
+          "id": "boundary:180",
           "objectId": "boundary",
           "asset": "palm",
           "x": 894,
@@ -19520,7 +19658,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:177",
+          "id": "boundary:181",
           "objectId": "boundary",
           "asset": "palm",
           "x": 923,
@@ -19532,7 +19670,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:178",
+          "id": "boundary:182",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 955,
@@ -19544,7 +19682,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:179",
+          "id": "boundary:183",
           "objectId": "boundary",
           "asset": "palm",
           "x": 987,
@@ -19557,6 +19695,20 @@
         }
       ],
       "collision": [
+        {
+          "id": "fish-notes",
+          "x": 40,
+          "y": 18,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "spring-notes-table",
+          "x": 22,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
         {
           "id": "khadija-table",
           "x": 19,
@@ -20392,6 +20544,68 @@
           }
         },
         {
+          "id": "fish-below-stones",
+          "kind": "native-art",
+          "asset": "spring-fish",
+          "x": 37,
+          "y": 15,
+          "w": 1,
+          "h": 1,
+          "ground": true,
+          "solid": false,
+          "bounds": {
+            "x": 37,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "fish-notes",
+          "kind": "signpost",
+          "x": 40,
+          "y": 18,
+          "activity": "spring-study",
+          "study": "springpool",
+          "look": "A fish swims in the water below the stones. Study the bank words from this dry marker.",
+          "bounds": {
+            "x": 40,
+            "y": 18,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "spring-notes-table",
+          "kind": "table",
+          "x": 22,
+          "y": 25,
+          "w": 2,
+          "bounds": {
+            "x": 22,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "bank-notes",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 22,
+          "y": 25,
+          "on": "spring-notes-table",
+          "offset": 11,
+          "activity": "spring-study",
+          "study": "springpool",
+          "bounds": {
+            "x": 22,
+            "y": 25,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
           "id": "khadija-table",
           "kind": "table",
           "x": 19,
@@ -20596,6 +20810,14 @@
         }
       ],
       "supports": [
+        {
+          "id": "spring-notes-table",
+          "kind": "table",
+          "x": 352,
+          "y": 395,
+          "width": 32,
+          "height": 8
+        },
         {
           "id": "khadija-table",
           "kind": "table",
@@ -20862,7 +21084,30 @@
           "frames": 1
         },
         {
-          "id": "cave-mouth:17",
+          "id": "moon-notes-table:17",
+          "objectId": "moon-notes-table",
+          "asset": "table",
+          "x": 289,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "moon-notes:18",
+          "objectId": "moon-notes",
+          "asset": "journal",
+          "x": 299,
+          "y": 151,
+          "width": 12,
+          "height": 10,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "moon-notes-table"
+        },
+        {
+          "id": "cave-mouth:19",
           "objectId": "cave-mouth",
           "asset": "cave-arch",
           "x": 432,
@@ -20873,7 +21118,7 @@
           "frames": 1
         },
         {
-          "id": "ledge-stone:18",
+          "id": "ledge-stone:20",
           "objectId": "ledge-stone",
           "asset": "rock",
           "x": 482,
@@ -20884,7 +21129,7 @@
           "frames": 1
         },
         {
-          "id": "ledge-palm:0:19",
+          "id": "ledge-palm:0:21",
           "objectId": "ledge-palm:0",
           "asset": "palm",
           "x": 40,
@@ -20895,7 +21140,7 @@
           "frames": 1
         },
         {
-          "id": "ledge-palm:1:20",
+          "id": "ledge-palm:1:22",
           "objectId": "ledge-palm:1",
           "asset": "palm",
           "x": 440,
@@ -20906,7 +21151,7 @@
           "frames": 1
         },
         {
-          "id": "boundary:21",
+          "id": "boundary:23",
           "objectId": "boundary",
           "asset": "palm",
           "x": -32,
@@ -20918,7 +21163,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:22",
+          "id": "boundary:24",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -20930,7 +21175,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:23",
+          "id": "boundary:25",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 2,
@@ -20942,7 +21187,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:24",
+          "id": "boundary:26",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 24,
@@ -20954,7 +21199,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:25",
+          "id": "boundary:27",
           "objectId": "boundary",
           "asset": "palm",
           "x": 36,
@@ -20966,7 +21211,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:26",
+          "id": "boundary:28",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 56,
@@ -20978,7 +21223,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:27",
+          "id": "boundary:29",
           "objectId": "boundary",
           "asset": "palm",
           "x": 64,
@@ -20990,7 +21235,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:28",
+          "id": "boundary:30",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 88,
@@ -21002,7 +21247,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:29",
+          "id": "boundary:31",
           "objectId": "boundary",
           "asset": "palm",
           "x": 100,
@@ -21014,7 +21259,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:30",
+          "id": "boundary:32",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 120,
@@ -21026,7 +21271,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:31",
+          "id": "boundary:33",
           "objectId": "boundary",
           "asset": "palm",
           "x": 132,
@@ -21038,7 +21283,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:32",
+          "id": "boundary:34",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 152,
@@ -21050,7 +21295,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:33",
+          "id": "boundary:35",
           "objectId": "boundary",
           "asset": "palm",
           "x": 165,
@@ -21062,7 +21307,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:34",
+          "id": "boundary:36",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 184,
@@ -21074,7 +21319,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:35",
+          "id": "boundary:37",
           "objectId": "boundary",
           "asset": "palm",
           "x": 194,
@@ -21086,7 +21331,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:36",
+          "id": "boundary:38",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 216,
@@ -21098,7 +21343,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:37",
+          "id": "boundary:39",
           "objectId": "boundary",
           "asset": "palm",
           "x": 227,
@@ -21110,7 +21355,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:38",
+          "id": "boundary:40",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 248,
@@ -21122,7 +21367,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:39",
+          "id": "boundary:41",
           "objectId": "boundary",
           "asset": "palm",
           "x": 258,
@@ -21134,7 +21379,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:40",
+          "id": "boundary:42",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 280,
@@ -21146,7 +21391,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:41",
+          "id": "boundary:43",
           "objectId": "boundary",
           "asset": "palm",
           "x": 289,
@@ -21158,34 +21403,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:42",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 312,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:43",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 323,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
           "id": "boundary:44",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 344,
+          "x": 312,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -21197,7 +21418,7 @@
           "id": "boundary:45",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 355,
+          "x": 323,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -21209,7 +21430,7 @@
           "id": "boundary:46",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 376,
+          "x": 344,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -21221,7 +21442,7 @@
           "id": "boundary:47",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 385,
+          "x": 355,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -21233,7 +21454,7 @@
           "id": "boundary:48",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 408,
+          "x": 376,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -21243,6 +21464,30 @@
         },
         {
           "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 385,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 408,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 421,
@@ -21254,7 +21499,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:50",
+          "id": "boundary:52",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 440,
@@ -21266,7 +21511,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:51",
+          "id": "boundary:53",
           "objectId": "boundary",
           "asset": "palm",
           "x": 453,
@@ -21278,7 +21523,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:52",
+          "id": "boundary:54",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 472,
@@ -21290,7 +21535,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:53",
+          "id": "boundary:55",
           "objectId": "boundary",
           "asset": "palm",
           "x": 485,
@@ -21302,7 +21547,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:54",
+          "id": "boundary:56",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 504,
@@ -21314,7 +21559,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:57",
           "objectId": "boundary",
           "asset": "palm",
           "x": 512,
@@ -21326,7 +21571,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 536,
@@ -21338,7 +21583,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:59",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 548,
@@ -21350,7 +21595,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:58",
+          "id": "boundary:60",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 568,
@@ -21362,7 +21607,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:59",
+          "id": "boundary:61",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -21374,7 +21619,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:60",
+          "id": "boundary:62",
           "objectId": "boundary",
           "asset": "palm",
           "x": 543,
@@ -21386,7 +21631,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:61",
+          "id": "boundary:63",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -21398,7 +21643,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:62",
+          "id": "boundary:64",
           "objectId": "boundary",
           "asset": "palm",
           "x": 538,
@@ -21410,7 +21655,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:63",
+          "id": "boundary:65",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -21422,7 +21667,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:64",
+          "id": "boundary:66",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 539,
@@ -21434,7 +21679,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:65",
+          "id": "boundary:67",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -21446,7 +21691,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:66",
+          "id": "boundary:68",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 539,
@@ -21458,7 +21703,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:67",
+          "id": "boundary:69",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -21470,7 +21715,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:68",
+          "id": "boundary:70",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 539,
@@ -21482,7 +21727,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:69",
+          "id": "boundary:71",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -6,
@@ -21494,7 +21739,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:70",
+          "id": "boundary:72",
           "objectId": "boundary",
           "asset": "palm",
           "x": 540,
@@ -21506,7 +21751,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:71",
+          "id": "boundary:73",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -21518,7 +21763,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:72",
+          "id": "boundary:74",
           "objectId": "boundary",
           "asset": "palm",
           "x": 542,
@@ -21530,7 +21775,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:73",
+          "id": "boundary:75",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -21542,7 +21787,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 543,
@@ -21554,7 +21799,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:75",
+          "id": "boundary:77",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -21566,7 +21811,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:76",
+          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "palm",
           "x": 543,
@@ -21578,7 +21823,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:77",
+          "id": "boundary:79",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -21590,7 +21835,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:78",
+          "id": "boundary:80",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 541,
@@ -21602,7 +21847,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:79",
+          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -21614,7 +21859,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:80",
+          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "palm",
           "x": 538,
@@ -21626,7 +21871,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:81",
+          "id": "boundary:83",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": -6,
@@ -21638,7 +21883,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:82",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "palm",
           "x": 156,
@@ -21650,7 +21895,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:83",
+          "id": "boundary:85",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 188,
@@ -21662,7 +21907,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:84",
+          "id": "boundary:86",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 219,
@@ -21674,7 +21919,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:85",
+          "id": "boundary:87",
           "objectId": "boundary",
           "asset": "palm",
           "x": 253,
@@ -21686,7 +21931,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:86",
+          "id": "boundary:88",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 285,
@@ -21698,7 +21943,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:87",
+          "id": "boundary:89",
           "objectId": "boundary",
           "asset": "palm",
           "x": 312,
@@ -21710,7 +21955,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:88",
+          "id": "boundary:90",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 346,
@@ -21722,7 +21967,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:91",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 376,
@@ -21734,7 +21979,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:90",
+          "id": "boundary:92",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 412,
@@ -21746,7 +21991,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:91",
+          "id": "boundary:93",
           "objectId": "boundary",
           "asset": "palm",
           "x": 444,
@@ -21758,7 +22003,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:92",
+          "id": "boundary:94",
           "objectId": "boundary",
           "asset": "palm",
           "x": 473,
@@ -21770,7 +22015,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:93",
+          "id": "boundary:95",
           "objectId": "boundary",
           "asset": "palm",
           "x": 509,
@@ -21782,7 +22027,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:94",
+          "id": "boundary:96",
           "objectId": "boundary",
           "asset": "palm",
           "x": 541,
@@ -21800,6 +22045,13 @@
           "x": 10,
           "y": 13,
           "width": 1,
+          "height": 1
+        },
+        {
+          "id": "moon-notes-table",
+          "x": 18,
+          "y": 10,
+          "width": 2,
           "height": 1
         },
         {
@@ -22130,6 +22382,36 @@
           }
         },
         {
+          "id": "moon-notes-table",
+          "kind": "table",
+          "x": 18,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 18,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "moon-notes",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 18,
+          "y": 10,
+          "on": "moon-notes-table",
+          "offset": 11,
+          "activity": "spring-study",
+          "study": "waterfallledge",
+          "bounds": {
+            "x": 18,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
           "id": "cave-mouth",
           "kind": "native-art",
           "asset": "cave-arch",
@@ -22225,7 +22507,16 @@
           }
         }
       ],
-      "supports": [],
+      "supports": [
+        {
+          "id": "moon-notes-table",
+          "kind": "table",
+          "x": 288,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        }
+      ],
       "people": [],
       "start": {
         "x": 6,
@@ -22429,7 +22720,135 @@
           "supportId": "reed-table"
         },
         {
-          "id": "reed-palm:0:13",
+          "id": "colour-bench:0:13",
+          "objectId": "colour-bench:0",
+          "asset": "table",
+          "x": 129,
+          "y": 267,
+          "width": 30,
+          "height": 21,
+          "depth": 288,
+          "frames": 1
+        },
+        {
+          "id": "colour-bench:1:14",
+          "objectId": "colour-bench:1",
+          "asset": "table",
+          "x": 161,
+          "y": 267,
+          "width": 30,
+          "height": 21,
+          "depth": 288,
+          "frames": 1
+        },
+        {
+          "id": "colour-bench:2:15",
+          "objectId": "colour-bench:2",
+          "asset": "table",
+          "x": 193,
+          "y": 267,
+          "width": 30,
+          "height": 21,
+          "depth": 288,
+          "frames": 1
+        },
+        {
+          "id": "cloth:red:16",
+          "objectId": "cloth:red",
+          "asset": "cloth-red",
+          "x": 130,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-bench:0"
+        },
+        {
+          "id": "cloth:blue:17",
+          "objectId": "cloth:blue",
+          "asset": "cloth-blue",
+          "x": 144,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-bench:0"
+        },
+        {
+          "id": "cloth:green:18",
+          "objectId": "cloth:green",
+          "asset": "cloth-green",
+          "x": 162,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-bench:1"
+        },
+        {
+          "id": "cloth:yellow:19",
+          "objectId": "cloth:yellow",
+          "asset": "cloth-yellow",
+          "x": 176,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-bench:1"
+        },
+        {
+          "id": "cloth:white:20",
+          "objectId": "cloth:white",
+          "asset": "cloth-white",
+          "x": 194,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-bench:2"
+        },
+        {
+          "id": "cloth:black:21",
+          "objectId": "cloth:black",
+          "asset": "cloth-black",
+          "x": 208,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-bench:2"
+        },
+        {
+          "id": "colour-notes-table:22",
+          "objectId": "colour-notes-table",
+          "asset": "table",
+          "x": 241,
+          "y": 267,
+          "width": 30,
+          "height": 21,
+          "depth": 288,
+          "frames": 1
+        },
+        {
+          "id": "colour-notes:23",
+          "objectId": "colour-notes",
+          "asset": "journal",
+          "x": 251,
+          "y": 263,
+          "width": 12,
+          "height": 10,
+          "depth": 289,
+          "frames": 1,
+          "supportId": "colour-notes-table"
+        },
+        {
+          "id": "reed-palm:0:24",
           "objectId": "reed-palm:0",
           "asset": "palm",
           "x": 88,
@@ -22440,7 +22859,7 @@
           "frames": 1
         },
         {
-          "id": "reed-palm:1:14",
+          "id": "reed-palm:1:25",
           "objectId": "reed-palm:1",
           "asset": "palm",
           "x": 216,
@@ -22451,7 +22870,7 @@
           "frames": 1
         },
         {
-          "id": "reed-palm:2:15",
+          "id": "reed-palm:2:26",
           "objectId": "reed-palm:2",
           "asset": "palm",
           "x": 88,
@@ -22462,7 +22881,7 @@
           "frames": 1
         },
         {
-          "id": "reed-palm:3:16",
+          "id": "reed-palm:3:27",
           "objectId": "reed-palm:3",
           "asset": "palm",
           "x": 552,
@@ -22473,7 +22892,7 @@
           "frames": 1
         },
         {
-          "id": "reed-palm:4:17",
+          "id": "reed-palm:4:28",
           "objectId": "reed-palm:4",
           "asset": "palm",
           "x": 552,
@@ -22484,7 +22903,7 @@
           "frames": 1
         },
         {
-          "id": "boundary:18",
+          "id": "boundary:29",
           "objectId": "boundary",
           "asset": "palm",
           "x": -32,
@@ -22496,7 +22915,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:19",
+          "id": "boundary:30",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -22508,7 +22927,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:20",
+          "id": "boundary:31",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 2,
@@ -22520,7 +22939,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:21",
+          "id": "boundary:32",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 24,
@@ -22532,7 +22951,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:22",
+          "id": "boundary:33",
           "objectId": "boundary",
           "asset": "palm",
           "x": 36,
@@ -22544,7 +22963,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:23",
+          "id": "boundary:34",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 56,
@@ -22556,7 +22975,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:24",
+          "id": "boundary:35",
           "objectId": "boundary",
           "asset": "palm",
           "x": 64,
@@ -22568,7 +22987,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:25",
+          "id": "boundary:36",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 88,
@@ -22580,7 +22999,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:26",
+          "id": "boundary:37",
           "objectId": "boundary",
           "asset": "palm",
           "x": 100,
@@ -22592,7 +23011,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:27",
+          "id": "boundary:38",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 120,
@@ -22604,7 +23023,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:28",
+          "id": "boundary:39",
           "objectId": "boundary",
           "asset": "palm",
           "x": 132,
@@ -22616,7 +23035,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:29",
+          "id": "boundary:40",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 152,
@@ -22628,7 +23047,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:30",
+          "id": "boundary:41",
           "objectId": "boundary",
           "asset": "palm",
           "x": 165,
@@ -22640,7 +23059,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:31",
+          "id": "boundary:42",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 184,
@@ -22652,7 +23071,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:32",
+          "id": "boundary:43",
           "objectId": "boundary",
           "asset": "palm",
           "x": 194,
@@ -22664,7 +23083,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:33",
+          "id": "boundary:44",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 216,
@@ -22676,7 +23095,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:34",
+          "id": "boundary:45",
           "objectId": "boundary",
           "asset": "palm",
           "x": 227,
@@ -22688,7 +23107,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:35",
+          "id": "boundary:46",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 248,
@@ -22700,7 +23119,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:36",
+          "id": "boundary:47",
           "objectId": "boundary",
           "asset": "palm",
           "x": 258,
@@ -22712,7 +23131,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:37",
+          "id": "boundary:48",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 280,
@@ -22724,7 +23143,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:38",
+          "id": "boundary:49",
           "objectId": "boundary",
           "asset": "palm",
           "x": 289,
@@ -22736,7 +23155,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:39",
+          "id": "boundary:50",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 312,
@@ -22748,7 +23167,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:40",
+          "id": "boundary:51",
           "objectId": "boundary",
           "asset": "palm",
           "x": 323,
@@ -22760,7 +23179,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:41",
+          "id": "boundary:52",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 344,
@@ -22772,7 +23191,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:42",
+          "id": "boundary:53",
           "objectId": "boundary",
           "asset": "palm",
           "x": 355,
@@ -22784,7 +23203,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:43",
+          "id": "boundary:54",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 376,
@@ -22796,7 +23215,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:44",
+          "id": "boundary:55",
           "objectId": "boundary",
           "asset": "palm",
           "x": 385,
@@ -22808,7 +23227,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:45",
+          "id": "boundary:56",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 408,
@@ -22820,7 +23239,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:46",
+          "id": "boundary:57",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 421,
@@ -22832,7 +23251,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:47",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 440,
@@ -22844,7 +23263,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:48",
+          "id": "boundary:59",
           "objectId": "boundary",
           "asset": "palm",
           "x": 453,
@@ -22856,7 +23275,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:49",
+          "id": "boundary:60",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 472,
@@ -22868,7 +23287,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:50",
+          "id": "boundary:61",
           "objectId": "boundary",
           "asset": "palm",
           "x": 485,
@@ -22880,7 +23299,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:51",
+          "id": "boundary:62",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 504,
@@ -22892,7 +23311,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:52",
+          "id": "boundary:63",
           "objectId": "boundary",
           "asset": "palm",
           "x": 512,
@@ -22904,7 +23323,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:53",
+          "id": "boundary:64",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 536,
@@ -22916,7 +23335,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:54",
+          "id": "boundary:65",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 548,
@@ -22928,7 +23347,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:66",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 568,
@@ -22940,7 +23359,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:67",
           "objectId": "boundary",
           "asset": "palm",
           "x": 578,
@@ -22952,7 +23371,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:68",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 600,
@@ -22964,7 +23383,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:58",
+          "id": "boundary:69",
           "objectId": "boundary",
           "asset": "palm",
           "x": 613,
@@ -22976,7 +23395,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:59",
+          "id": "boundary:70",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 632,
@@ -22988,7 +23407,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:60",
+          "id": "boundary:71",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -23000,7 +23419,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:61",
+          "id": "boundary:72",
           "objectId": "boundary",
           "asset": "palm",
           "x": 602,
@@ -23012,7 +23431,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:62",
+          "id": "boundary:73",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -23024,7 +23443,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:63",
+          "id": "boundary:74",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 603,
@@ -23036,7 +23455,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:64",
+          "id": "boundary:75",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -23048,7 +23467,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:65",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 603,
@@ -23060,7 +23479,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:66",
+          "id": "boundary:77",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -23072,7 +23491,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:67",
+          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 603,
@@ -23084,7 +23503,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:68",
+          "id": "boundary:79",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 606,
@@ -23096,7 +23515,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:69",
+          "id": "boundary:80",
           "objectId": "boundary",
           "asset": "palm",
           "x": 604,
@@ -23108,7 +23527,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:70",
+          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "palm",
           "x": 604,
@@ -23120,7 +23539,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:71",
+          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "palm",
           "x": 606,
@@ -23132,7 +23551,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:72",
+          "id": "boundary:83",
           "objectId": "boundary",
           "asset": "palm",
           "x": -10,
@@ -23144,7 +23563,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:73",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 607,
@@ -23156,7 +23575,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:85",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -23168,7 +23587,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:75",
+          "id": "boundary:86",
           "objectId": "boundary",
           "asset": "palm",
           "x": 607,
@@ -23180,7 +23599,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:76",
+          "id": "boundary:87",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -23192,7 +23611,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:77",
+          "id": "boundary:88",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 605,
@@ -23204,7 +23623,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:78",
+          "id": "boundary:89",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -23216,7 +23635,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:79",
+          "id": "boundary:90",
           "objectId": "boundary",
           "asset": "palm",
           "x": 602,
@@ -23228,7 +23647,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:80",
+          "id": "boundary:91",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -23240,7 +23659,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:81",
+          "id": "boundary:92",
           "objectId": "boundary",
           "asset": "palm",
           "x": 605,
@@ -23252,7 +23671,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:82",
+          "id": "boundary:93",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -4,
@@ -23264,7 +23683,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:83",
+          "id": "boundary:94",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 27,
@@ -23276,7 +23695,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:84",
+          "id": "boundary:95",
           "objectId": "boundary",
           "asset": "palm",
           "x": 61,
@@ -23288,7 +23707,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:85",
+          "id": "boundary:96",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 93,
@@ -23300,7 +23719,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:86",
+          "id": "boundary:97",
           "objectId": "boundary",
           "asset": "palm",
           "x": 120,
@@ -23312,7 +23731,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:87",
+          "id": "boundary:98",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 154,
@@ -23324,7 +23743,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:88",
+          "id": "boundary:99",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 184,
@@ -23336,7 +23755,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:100",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 220,
@@ -23348,7 +23767,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:90",
+          "id": "boundary:101",
           "objectId": "boundary",
           "asset": "palm",
           "x": 252,
@@ -23360,7 +23779,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:91",
+          "id": "boundary:102",
           "objectId": "boundary",
           "asset": "palm",
           "x": 281,
@@ -23372,7 +23791,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:92",
+          "id": "boundary:103",
           "objectId": "boundary",
           "asset": "palm",
           "x": 317,
@@ -23384,7 +23803,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:93",
+          "id": "boundary:104",
           "objectId": "boundary",
           "asset": "palm",
           "x": 349,
@@ -23396,7 +23815,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:94",
+          "id": "boundary:105",
           "objectId": "boundary",
           "asset": "palm",
           "x": 377,
@@ -23408,7 +23827,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:95",
+          "id": "boundary:106",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 412,
@@ -23420,7 +23839,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:96",
+          "id": "boundary:107",
           "objectId": "boundary",
           "asset": "palm",
           "x": 445,
@@ -23432,7 +23851,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:97",
+          "id": "boundary:108",
           "objectId": "boundary",
           "asset": "palm",
           "x": 476,
@@ -23444,7 +23863,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:98",
+          "id": "boundary:109",
           "objectId": "boundary",
           "asset": "palm",
           "x": 509,
@@ -23456,7 +23875,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:99",
+          "id": "boundary:110",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 538,
@@ -23468,7 +23887,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:100",
+          "id": "boundary:111",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 570,
@@ -23480,7 +23899,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:101",
+          "id": "boundary:112",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 605,
@@ -23504,6 +23923,34 @@
           "id": "reed-table",
           "x": 9,
           "y": 11,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "colour-bench:0",
+          "x": 8,
+          "y": 17,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "colour-bench:1",
+          "x": 10,
+          "y": 17,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "colour-bench:2",
+          "x": 12,
+          "y": 17,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "colour-notes-table",
+          "x": 15,
+          "y": 17,
           "width": 2,
           "height": 1
         },
@@ -23781,6 +24228,183 @@
           }
         },
         {
+          "id": "colour-bench:0",
+          "kind": "table",
+          "x": 8,
+          "y": 17,
+          "w": 2,
+          "activity": "spring-study",
+          "study": "reedbanks",
+          "bounds": {
+            "x": 8,
+            "y": 17,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "colour-bench:1",
+          "kind": "table",
+          "x": 10,
+          "y": 17,
+          "w": 2,
+          "activity": "spring-study",
+          "study": "reedbanks",
+          "bounds": {
+            "x": 10,
+            "y": 17,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "colour-bench:2",
+          "kind": "table",
+          "x": 12,
+          "y": 17,
+          "w": 2,
+          "activity": "spring-study",
+          "study": "reedbanks",
+          "bounds": {
+            "x": 12,
+            "y": 17,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "cloth:red",
+          "kind": "on-surface",
+          "asset": "cloth-red",
+          "x": 8,
+          "y": 17,
+          "on": "colour-bench:0",
+          "offset": 2,
+          "activity": "spring-word",
+          "word": "color_red",
+          "bounds": {
+            "x": 8,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "cloth:blue",
+          "kind": "on-surface",
+          "asset": "cloth-blue",
+          "x": 9,
+          "y": 17,
+          "on": "colour-bench:0",
+          "offset": 16,
+          "activity": "spring-word",
+          "word": "color_blue",
+          "bounds": {
+            "x": 9,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "cloth:green",
+          "kind": "on-surface",
+          "asset": "cloth-green",
+          "x": 10,
+          "y": 17,
+          "on": "colour-bench:1",
+          "offset": 2,
+          "activity": "spring-word",
+          "word": "color_green",
+          "bounds": {
+            "x": 10,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "cloth:yellow",
+          "kind": "on-surface",
+          "asset": "cloth-yellow",
+          "x": 11,
+          "y": 17,
+          "on": "colour-bench:1",
+          "offset": 16,
+          "activity": "spring-word",
+          "word": "color_yellow",
+          "bounds": {
+            "x": 11,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "cloth:white",
+          "kind": "on-surface",
+          "asset": "cloth-white",
+          "x": 12,
+          "y": 17,
+          "on": "colour-bench:2",
+          "offset": 2,
+          "activity": "spring-word",
+          "word": "color_white",
+          "bounds": {
+            "x": 12,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "cloth:black",
+          "kind": "on-surface",
+          "asset": "cloth-black",
+          "x": 13,
+          "y": 17,
+          "on": "colour-bench:2",
+          "offset": 16,
+          "activity": "spring-word",
+          "word": "color_black",
+          "bounds": {
+            "x": 13,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "colour-notes-table",
+          "kind": "table",
+          "x": 15,
+          "y": 17,
+          "w": 2,
+          "bounds": {
+            "x": 15,
+            "y": 17,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "colour-notes",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 15,
+          "y": 17,
+          "on": "colour-notes-table",
+          "offset": 11,
+          "activity": "spring-study",
+          "study": "reedbanks",
+          "bounds": {
+            "x": 15,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
           "id": "reed-palm:0",
           "kind": "palm",
           "x": 6,
@@ -23884,6 +24508,38 @@
           "kind": "table",
           "x": 144,
           "y": 171,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "colour-bench:0",
+          "kind": "table",
+          "x": 128,
+          "y": 267,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "colour-bench:1",
+          "kind": "table",
+          "x": 160,
+          "y": 267,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "colour-bench:2",
+          "kind": "table",
+          "x": 192,
+          "y": 267,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "colour-notes-table",
+          "kind": "table",
+          "x": 240,
+          "y": 267,
           "width": 32,
           "height": 8
         }
@@ -25471,6 +26127,54 @@
     },
     "num_10": {
       "asset": "quantity-10",
+      "crop": null
+    },
+    "taht": {
+      "asset": "position-below",
+      "crop": null
+    },
+    "qamar": {
+      "asset": "spring-moon",
+      "crop": null
+    },
+    "lawn": {
+      "asset": "spring-colours",
+      "crop": null
+    },
+    "fawq": {
+      "asset": "position-above",
+      "crop": null
+    },
+    "khalf": {
+      "asset": "position-behind",
+      "crop": null
+    },
+    "samaka": {
+      "asset": "spring-fish-study",
+      "crop": null
+    },
+    "color_red": {
+      "asset": "cloth-red",
+      "crop": null
+    },
+    "color_blue": {
+      "asset": "cloth-blue",
+      "crop": null
+    },
+    "color_green": {
+      "asset": "cloth-green",
+      "crop": null
+    },
+    "color_yellow": {
+      "asset": "cloth-yellow",
+      "crop": null
+    },
+    "color_white": {
+      "asset": "cloth-white",
+      "crop": null
+    },
+    "color_black": {
+      "asset": "cloth-black",
       "crop": null
     }
   }

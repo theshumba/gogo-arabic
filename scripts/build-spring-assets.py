@@ -25,8 +25,43 @@ def generate_spring(data):
         elif definition.get('crop'):
             x, y, w, h = definition['crop']; art = original.crop((x, y, x + w, y + h))
         else: art = original
+        if definition.get('removeBackground'):
+            background = art.getpixel((0, 0)); pixels = art.load()
+            for y in range(art.height):
+                for x in range(art.width):
+                    if pixels[x, y] == background: pixels[x, y] = (0, 0, 0, 0)
         assert art.size == (definition['w'], definition['h']), (name, art.size)
         art.save(ART / f'{name}.png')
+    generate_study(data['palette'])
+
+def generate_study(p):
+    # Original cloth swatches and native diagrams, no external teaching media.
+    art = Image.open(ART / 'pond9.png').convert('RGBA')
+    art.alpha_composite(Image.open(ART / 'spring-fish.png'), (16, 16))
+    art.save(ART / 'spring-fish-study.png')
+    colours = ['Red', 'Blue', 'Green', 'Yellow', 'White', 'Black']
+    for name in colours:
+        art = Image.new('RGBA', (12, 10)); d = ImageDraw.Draw(art)
+        d.rectangle((0, 1, 11, 9), fill=p['woodInk']); d.rectangle((1, 1, 10, 8), fill=p[f'cloth{name}'])
+        d.line((2, 3, 9, 3), fill=p['clothWhite']); d.line((2, 7, 9, 7), fill=p['woodInk'])
+        art.save(ART / f'cloth-{name.lower()}.png')
+    art = Image.new('RGBA', (48, 48))
+    for i, name in enumerate(colours): art.alpha_composite(Image.open(ART / f'cloth-{name.lower()}.png'), (3 + i % 3 * 15, 11 + i // 3 * 16))
+    art.save(ART / 'spring-colours.png')
+    art = Image.new('RGBA', (48, 48), p['nightSky']); d = ImageDraw.Draw(art)
+    d.ellipse((16, 7, 31, 22), fill=p['moonLight']); d.rectangle((0, 31, 47, 47), fill=p['waterDeep'])
+    for y, width in [(34, 10), (39, 6), (44, 12)]: d.line((24 - width // 2, y, 24 + width // 2, y), fill=p['moonLight'])
+    art.save(ART / 'spring-moon.png')
+    table = Image.open(ART / 'table.png').convert('RGBA'); jar = Image.open(ART / 'water-bowl.png').convert('RGBA')
+    for position in ['above', 'below', 'behind']:
+        art = Image.new('RGBA', (48, 48)); d = ImageDraw.Draw(art)
+        if position == 'behind':
+            art.alpha_composite(jar, (20, 17)); art.alpha_composite(table, (9, 21))
+            d.line((3, 17, 3, 27), fill=p['woodInk']); d.line((2, 17, 5, 17), fill=p['woodInk'])
+        else:
+            art.alpha_composite(table, (9, 16 if position == 'above' else 7))
+            art.alpha_composite(jar, (20, 1 if position == 'above' else 35))
+        art.save(ART / f'position-{position}.png')
 def cave_ground(definition, palette):
     W, H = definition['width'], definition['height']
     art = Image.new('RGBA', (W * 16, H * 16), palette['void'])

@@ -405,6 +405,158 @@
       "voice": "macOS Majed, generated development placeholder",
       "nativeHumanRecording": false,
       "review": "pending-native-review"
+    },
+    "taht": {
+      "file": "taht.wav",
+      "ar": "تَحْتَ",
+      "source": "docs/learning-journey/letter-path.json:steps[13]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "qamar": {
+      "file": "qamar.wav",
+      "ar": "قَمَرٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[14]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "lawn": {
+      "file": "lawn.wav",
+      "ar": "لَوْنٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[15]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "fawq": {
+      "file": "fawq.wav",
+      "ar": "فَوْقَ",
+      "source": "docs/learning-journey/letter-path.json:steps[16]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "khalf": {
+      "file": "khalf.wav",
+      "ar": "خَلْفَ",
+      "source": "authored place-adverb form; docs/complete-game/spring-learning-addition.md#sources",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "samaka": {
+      "file": "samaka.wav",
+      "ar": "سَمَكَةٌ",
+      "source": "src/data/vocabulary.json#fish_animal_1",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "color_red": {
+      "file": "color_red.wav",
+      "ar": "أَحْمَرُ",
+      "source": "src/data/vocabulary.json#color_red; authored masculine nominative teaching form, not a noun-agreement rule",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "color_blue": {
+      "file": "color_blue.wav",
+      "ar": "أَزْرَقُ",
+      "source": "src/data/vocabulary.json#color_blue; authored masculine nominative teaching form, not a noun-agreement rule",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "color_green": {
+      "file": "color_green.wav",
+      "ar": "أَخْضَرُ",
+      "source": "src/data/vocabulary.json#color_green; authored masculine nominative teaching form, not a noun-agreement rule",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "color_yellow": {
+      "file": "color_yellow.wav",
+      "ar": "أَصْفَرُ",
+      "source": "src/data/vocabulary.json#color_yellow; authored masculine nominative teaching form, not a noun-agreement rule",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "color_white": {
+      "file": "color_white.wav",
+      "ar": "أَبْيَضُ",
+      "source": "src/data/vocabulary.json#color_white; authored masculine nominative teaching form, not a noun-agreement rule",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "color_black": {
+      "file": "color_black.wav",
+      "ar": "أَسْوَدُ",
+      "source": "src/data/vocabulary.json#color_black; authored masculine nominative teaching form, not a noun-agreement rule",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_hamza": {
+      "file": "l_hamza.wav",
+      "ar": "هَمْزَة",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_jim": {
+      "file": "l_jim.wav",
+      "ar": "جِيم",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_ha": {
+      "file": "l_ha.wav",
+      "ar": "حَاء",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_qaf": {
+      "file": "l_qaf.wav",
+      "ar": "قَاف",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_waw": {
+      "file": "l_waw.wav",
+      "ar": "وَاو",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_fa": {
+      "file": "l_fa.wav",
+      "ar": "فَاء",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_kaf": {
+      "file": "l_kaf.wav",
+      "ar": "كَاف",
+      "source": "authored letter name from the approved Spring path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
     }
   }
 }

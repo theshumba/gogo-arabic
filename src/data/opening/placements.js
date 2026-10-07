@@ -31,6 +31,7 @@ export const OPENING_PALETTE = {
   waterDeep: '#00b8c7', channelStone: '#c48454', channelEdge: '#f0be8a', channelShade: '#875945',
   ringGold: '#d4a843', ringLight: '#f7d69b', dateInk: '#493025', dateSkin: '#8a5236',
   soil: '#975c3b', furrow: '#75472f', leaf: '#477947', leafLight: '#86a95d', dough: '#f7d69b',
+  clothRed: '#b9403b', clothBlue: '#426ca8', clothGreen: '#4d8752', clothYellow: '#e7c253', clothWhite: '#f5edd8', clothBlack: '#2e2932', moonLight: '#f5edd8', nightSky: '#26334c',
 };
 export const OPENING_PLACE_IDS = Object.keys(mapIds);
 const peopleRows = [...atlas.people.rows, 'yasmin', 'omar', 'khadija'];

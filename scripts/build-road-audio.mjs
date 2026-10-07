@@ -3,12 +3,13 @@ import { writeFileSync, existsSync, readFileSync, renameSync, mkdtempSync } from
 import { GROVE_WORDS } from '../src/data/oasis/groveCurriculum.js';
 import { ROAD_WORDS } from '../src/data/oasis/roadCurriculum.js';
 import { GROVE_READING_AUDIO } from '../src/data/oasis/groveReading.js';
+import { SPRING_AUDIO } from '../src/data/oasis/springCurriculum.js';
 
 // Deliberate offline development command, never a runtime voice dependency or native recording.
 const root = new URL('../public/assets/opening/audio/', import.meta.url);
 const roadLines = { tibn: ROAD_WORDS.tibn, l_nun: { ar: 'نُون', source: 'authored Arabic letter name, pending native review; letter identity src/data/alphabet.json#nun', review: 'pending-native-review' } };
 const groveLines = { ...Object.fromEntries(Object.entries(GROVE_WORDS).filter(([id]) => id !== 'nabta')), ...Object.fromEntries([['l_ta_marbuta', 'تَاء مَرْبُوطَة'], ['l_lam', 'لَام'], ['l_mim', 'مِيم'], ['l_ra', 'رَاء']].map(([id, ar]) => [id, { ar, source: 'authored Arabic letter name from the approved letter path; native review pending' }])) };
-const lines = { ...roadLines, ...groveLines, ...GROVE_READING_AUDIO };
+const lines = { ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -36,4 +37,5 @@ for (const [id, line] of Object.entries(lines)) {
 writeFileSync(new URL('road-manifest.json', root), JSON.stringify(Object.fromEntries(Object.keys(roadLines).map((id) => [id, manifest[id]])), null, 2) + '\n');
 writeFileSync(new URL('grove-manifest.json', root), JSON.stringify(Object.fromEntries(Object.keys(groveLines).map((id) => [id, manifest[id]])), null, 2) + '\n');
 writeFileSync(new URL('grove-reading-manifest.json', root), JSON.stringify(Object.fromEntries(Object.keys(GROVE_READING_AUDIO).map((id) => [id, manifest[id]])), null, 2) + '\n');
+writeFileSync(new URL('spring-manifest.json', root), JSON.stringify(Object.fromEntries(Object.keys(SPRING_AUDIO).map((id) => [id, manifest[id]])), null, 2) + '\n');
 console.log(`${Object.keys(manifest).length} local development clips; native review pending.`);

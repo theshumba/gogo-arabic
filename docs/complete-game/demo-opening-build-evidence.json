@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 344,
+  "openingArtAndVoiceRequests": 392,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 0,
+  "cachedRevalidations": 182,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -30,7 +30,7 @@
     "cavepool"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
-  "productionSpringDeliveryEchoAndResetReachedThroughPublicControls": true,
+  "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
