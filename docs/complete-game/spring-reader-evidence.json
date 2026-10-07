@@ -1,0 +1,56 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "fiveConnectedSpringPlaces": true,
+  "villageTrialRequiredButNoGrovesRepairOrTrial": true,
+  "failedRequestDoesNotCountAsHeard": true,
+  "wrongPlantThenCorrectWater": true,
+  "carriedJarReloadAndSingleTableConsequence": true,
+  "normalWorldCuedAttempts": [
+    {
+      "token": "6fc7cbeb-0257-4e6d-a27a-945c3d69fbe3",
+      "selected": "nabta",
+      "correct": false,
+      "supported": true,
+      "at": 1700000000000,
+      "task": "heard-request-with-world-cues"
+    },
+    {
+      "token": "0dfc3758-05c9-4a91-ae7b-4174d13ae9b1",
+      "selected": "maa",
+      "correct": true,
+      "supported": true,
+      "at": 1700000000000,
+      "task": "heard-request-with-world-cues"
+    }
+  ],
+  "contextWorkDoesNotStrengthenWords": true,
+  "originalOpeningFixture": true,
+  "modelPlaybackMocked": true,
+  "actualHumanAssessment": false,
+  "nativeVoiceReview": "pending",
+  "discoveries": [
+    "ledge",
+    "cave"
+  ],
+  "optionalEchoWithoutMicrophone": true,
+  "speechEvidenceNotAwarded": true,
+  "actualAnimatedFallsFrames": [
+    2,
+    0,
+    1
+  ],
+  "reducedMotionStopsFalls": true,
+  "walkedAllCaveReturnRoutes": true,
+  "arbitraryDemoTravel": true,
+  "demoDeliveryWithoutEarlierFacts": true,
+  "demoSkipCollectThenDelivery": true,
+  "scopedResetPreservesOtherDistricts": true,
+  "normalLocalStorageAndIndexedDBUnchangedInDemo": true,
+  "failedArtRecoveryToCampaign": true,
+  "errors": []
+}

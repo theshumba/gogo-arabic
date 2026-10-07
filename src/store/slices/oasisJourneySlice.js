@@ -1,9 +1,34 @@
+import { freshSpring, SPRING_ECHO_WORDS } from '../../data/oasis/spring.js';
 import { createSlice } from '@reduxjs/toolkit';
 import { freshOasisJourney, freshGroves } from '../../data/oasis/journey.js';
 import { IS_DEMO } from '../../services/playMode.js';
 import { freshGroveReading, GROVE_ARTICLES, GROVE_LABELS, groveReadingReady, groveStudySpec } from '../../data/oasis/groveReading.js';
 const readingOf = (state) => { state.groves ??= freshGroves(); return state.groves.reading ??= freshGroveReading(); };
+const springOf = (state) => state.spring ??= freshSpring();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  requestSpringSupply(state) { const s = springOf(state); if (s.supply === 'idle') s.supply = 'requested'; },
+  hearSpringRequest(state) { const s = springOf(state); if (s.supply === 'requested') s.requestHeard = true; },
+  supportSpringRequest(state) { springOf(state).supported = true; },
+  chooseSpringSupply(state, { payload }) {
+    const s = springOf(state);
+    if (IS_DEMO || s.supply !== 'requested' || !s.requestHeard || !['maa','nabta'].includes(payload?.selected) || typeof payload.token !== 'string' || !payload.token || typeof payload.supported !== 'boolean' || !Number.isFinite(payload.at) || payload.at <= 0 || s.attempts.some((a) => a.token === payload.token)) return;
+    const correct = payload.selected === 'maa';
+    s.attempts = [...s.attempts, { token: payload.token, selected: payload.selected, correct, supported: s.supported || payload.supported, at: payload.at, task: 'heard-request-with-world-cues' }].slice(-24);
+    if (correct) s.supply = 'carrying'; else s.supported = true;
+  },
+  deliverSpringSupply(state) { const s = springOf(state); if (s.supply === 'carrying') s.supply = 'delivered'; },
+  discoverSpringPlace(state, { payload }) { const s = springOf(state); if (['ledge','cave'].includes(payload) && !s.discoveries.includes(payload)) s.discoveries.push(payload); },
+  visitSpringEcho(state) { springOf(state).echoVisited = true; },
+  recordSpringEcho(state, { payload }) { if (!IS_DEMO && SPRING_ECHO_WORDS.includes(payload?.id) && Number.isFinite(payload.at) && payload.at > 0) springOf(state).recorded[payload.id] = payload.at; },
+  skipDemoSpring(state, { payload }) {
+    if (!IS_DEMO) return; const s = springOf(state);
+    if (payload === 'request' && s.supply === 'idle') s.supply = 'requested';
+    if (payload === 'collect' && s.supply !== 'delivered') s.supply = 'carrying';
+    if (payload === 'deliver') s.supply = 'delivered';
+    if (payload === 'echo') s.echoVisited = true;
+    if (['ledge','cave'].includes(payload) && !s.discoveries.includes(payload)) s.discoveries.push(payload);
+  },
+  resetDemoSpring(state) { if (IS_DEMO) state.spring = freshSpring(); },
   introduceRoadRun(state) { state.road.introduced = true; },
   landRoadStep(state, { payload }) {
     if (payload?.map !== 'northroad') return;
@@ -90,4 +115,9 @@ export const checkGroveStudy = (payload) => (dispatch, getState) => {
 export const waterGroves = () => (dispatch, getState) => {
   const state = getState(), map = IS_DEMO ? state.demo.opening?.map : state.opening.map;
   if (map === 'datefarm' && state.oasisLife.town?.channelRepaired) dispatch(waterGroveRows());
+};
+
+export const { requestSpringSupply, hearSpringRequest, supportSpringRequest, chooseSpringSupply, deliverSpringSupply, discoverSpringPlace, visitSpringEcho, recordSpringEcho, skipDemoSpring, resetDemoSpring } = slice.actions;
+export const selectSpringSupply = (payload) => (dispatch, getState) => {
+  if (!IS_DEMO && getState().opening.words.maa?.taughtAt && getState().opening.map === 'reedbanks') dispatch(chooseSpringSupply({ ...payload, supported: getState().opening.profile !== 'beginner' || Boolean(getState().oasisJourney.spring?.supported) }));
 };

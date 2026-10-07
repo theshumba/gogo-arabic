@@ -1,0 +1,15 @@
+# The Spring, connected places and first work
+
+The five stable Spring places follow the approved WORLD-STRUCTURE and fresh Opus Spring/cave compositions. The main pool is 64 by 40 native squares, with a northern cliff, double waterfall, a bounded pool overlapping the waterfall’s lower row and a continuous eastern stepping-stone route. The ledge looks over the falls; the reed banks have a drying shelf and water work; two cave rooms have stone walls, a rimmed pool and the falls visible from behind. All art remains native 16px. Khadija uses her existing original faceless cast. Jars stand on shelves or tables.
+
+The irrigation-channel path connects after the Palm Village trial. It does not require a repaired channel or the Groves trial, preserving the approved choice of district order. Every place has a return path and a safe arrival. The compact ledge’s return marker is on square 6,19, above the phone’s bottom controls; its route passes north of the ledge pool. Demo travel visits each place independently of story state.
+
+Khadija asks for water using the already connected model request. A learner who has not learned water can learn its whole word first. At the reed banks, the heard request identifies the jar rather than the plant. A wrong choice retains the request with help. The real jar leaves its drying shelf, uses the existing four-direction held-jug grips, and reaches Khadija’s supported table once. Reader-visible request text and meaning are recorded as support. The activity records bounded world-cued attempts, with no FSRS strength, XP, assessed speech or duplicated stock. Khadija remembers the help; her healer role gives no medical advice.
+
+The ledge and outer cave have separate remembered discoveries. The inner pool offers the proposed optional echo practice, using existing water, camel and pond model words. Recording and replay are local, unscored and optional. Visiting or skipping that moment creates a story visit only; recording metadata is separate and never grants language strength. A microphone or model failure permits leaving and trying again.
+
+One additive Spring record defaults on old journey saves. Validate known phases, discoveries, words and bounded attempt/recording records; discard unknown fields. Demo skips execute only their own consequences and never create normal attempts. A Spring reset preserves the road, Groves, village, workyard and opening learning.
+
+Before runtime changes, generate and inspect full, phone, laptop and monitor stills from the same placement, collision, support and foreground definitions. Stillroom owner records remain untouched. New scenes require owner review; generated Majed voices still require native recordings and qualified review.
+
+This addition connects the Spring and its first finite work. The seven approved letter steps, animals/colours/position curriculum, full dialogue, district trial and later regional story remain to build. It does not complete the Spring or Oasis, change the full-game scope, or certify any teaching outcome.

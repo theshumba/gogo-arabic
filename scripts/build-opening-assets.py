@@ -2,6 +2,7 @@
 from pathlib import Path
 from PIL import Image, ImageDraw
 import json, sys
+import importlib.util
 
 ROOT = Path(__file__).resolve().parents[1]
 ART = ROOT / 'public/assets/opening'
@@ -12,12 +13,15 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    spec = importlib.util.spec_from_file_location("spring_assets", ROOT / "scripts/build-spring-assets.py")
+    spring_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(spring_assets)
+    spring_assets.generate_spring(DATA)
     # Keep all eight original rows byte-for-byte; append the existing faceless courtyard cast.
     sys.path.insert(0, str(ROOT / 'docs/stills'))
     import sprites
     original = Image.open(ROOT / 'experiments/five/v1-pixel/assets/people.png').convert('RGBA')
     people = Image.new('RGBA', (256, len(DATA['peopleRows']) * 24)); people.alpha_composite(original)
-    for index, key in enumerate(('maryam', 'yusuf'), 8):
+    for index, key in enumerate(('maryam', 'yusuf', 'khadija'), 8):
         for direction_index, direction in enumerate(('down', 'left', 'right', 'up')):
             base = sprites.cast_sprite(key, 'side' if direction in ('left', 'right') else direction)
             if direction == 'left': base = sprites.flip(base)
@@ -166,6 +170,7 @@ def generate():
                     if definition['ground'][y][x] != '.' or (x * 37 + y * 13) % 11: continue
                     if any(item['x'] <= x < item['x'] + item['width'] and item['y'] <= y < item['y'] + item['height'] for item in definition['collision']): continue
                     ground.alpha_composite(image('tuft' if x % 2 else 'tuft2'), (x * 16 + 2, y * 16 + 7))
+        if definition['floor'] == 'cave': ground = spring_assets.cave_ground(definition, P)
         ground.save(ART / f'ground-{map_id}.png')
     # Repaired branches use a second shared ground state, not a blue collision box.
     for map_id, branch in [('backlanes', 'channel'), ('grovechannel', 'feed-south'), ('datefarm', 'seedling-feed')]:
@@ -179,6 +184,6 @@ def generate():
         X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
         draw.rectangle((X + 2, Y + 2, X + W - 3, Y + H - 3), fill=P['furrow'])
         ground.save(ART / f'ground-{map_id}.png')
-    print(f"Built {len(DATA['maps'])} native ground layers, three water states, held jug and ten cast rows.")
+    print(f"Built {len(DATA['maps'])} native ground layers, three water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

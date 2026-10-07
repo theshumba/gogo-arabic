@@ -1,38 +1,19 @@
+import GroveWord from './NativeWord.jsx';
 import { useEffect, useRef, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import { IS_DEMO } from '../../services/playMode.js';
-import { LETTERS, WORDS, groveProgress, nextOpeningLetter, wordModality } from '../../data/opening/learning.js';
-import { nativeLetterFor } from '../../data/oasis/roadCurriculum.js';
+import { WORDS, groveProgress, wordModality } from '../../data/opening/learning.js';
 import { GROVE_NUMBERS, GROVE_DISTRICT } from '../../data/oasis/groveCurriculum.js';
 import { freshGroves } from '../../data/oasis/journey.js';
 import { requestGroveRing, takeGroveRing, returnGroveRing, seeGroveSeedling, waterGroves, beginGroveCount, hearGroveCount, supportGroveCount, fillGroveBasket, checkGroveBasket, takeGroveBasket, deliverGroveBasket, skipDemoGroves, repeatGroveQuantity } from '../../store/slices/oasisJourneySlice.js';
 import { freshGroveReading } from '../../data/oasis/groveReading.js';
 import { GroveArticle, GroveLabel, GroveTalk } from './GroveStudy.jsx';
-import { hearOpeningWord, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
+import { startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { setDemoOpeningFact } from '../../store/slices/demoSlice.js';
-import { OpeningWordLesson, OpeningLetterLesson, OpeningWordImage, OpeningQuestion, shuffled } from './OpeningLesson.jsx';
+import { OpeningWordLesson, OpeningWordImage, OpeningQuestion, shuffled } from './OpeningLesson.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
-import { litWord } from '../../../experiments/five/shared/learning.js';
 import styles from './OpeningWorld.module.css';
 
-function GroveWord({ id, map, audio, onDone, onClose }) {
-  const dispatch = useDispatch();
-  const opening = useSelector((state) => state.opening), demo = useSelector((state) => state.demo);
-  const [stage, setStage] = useState('main'), [step, setStep] = useState(null), [error, setError] = useState('');
-  const known = Object.fromEntries(LETTERS.filter((item) => ['opening', 'road', 'groves'].some((prefix) => demo.completedChecks[`${prefix}:letter:${item.letter}`])).map((item) => [item.letter, true]));
-  const eligible = IS_DEMO ? demo.profile === 'beginner' && nativeLetterFor(id, known) : nextOpeningLetter(opening, id);
-  const finish = () => { onDone?.(); if (eligible) { setStep(eligible); setStage('letter'); } else onClose(); };
-  if (stage === 'letter') return IS_DEMO ? <><h2>One new letter</h2><p className={styles.arabic} lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: litWord(WORDS[id].ar, step.letter) }} /><p>{step.tip}</p>
-    <button onClick={() => audio.play(step.sound).catch((failure) => setError(failure.message))}>Hear this letter</button><p role="status">{error}</p>
-    <DemoCheckActions checkId={`groves:letter:${step.letter}`} answer={`${step.letter}: ${step.name}`} onContinue={onClose} onSkip={onClose} /></>
-    : <OpeningLetterLesson index={LETTERS.indexOf(step)} audio={audio} onDone={onClose} />;
-  if (stage === 'teach') return <OpeningWordLesson id={id} audio={audio} context={map} onDone={finish} />;
-  return <><h2>{WORDS[id].en}</h2><OpeningWordImage id={id} /><p className={styles.arabic} lang="ar" dir="rtl">{WORDS[id].ar}</p>
-    <button onClick={() => audio.play(id).then(() => { if (!IS_DEMO) dispatch(hearOpeningWord({ id, at: Date.now() })); setError(''); }).catch((failure) => setError(failure.message))}>Hear the word</button>
-    {IS_DEMO ? <DemoCheckActions checkId={`groves:word:${id}`} answer={`${WORDS[id].ar}: ${WORDS[id].en}`} onContinue={finish} onSkip={finish} />
-      : <><button onClick={() => setStage('teach')}>Learn this word</button>{opening.words[id]?.taughtAt && <button onClick={finish}>{eligible ? 'Look at one new letter' : 'Continue with this word'}</button>}</>}
-    <button onClick={onClose}>Leave for now</button><p role="status">{error}</p></>;
-}
 
 function CountingNotes({ audio, onClose }) {
   const opening = useSelector((state) => state.opening), [id, setId] = useState(null);
@@ -83,7 +64,7 @@ function GroveTrial({ audio, onClose }) {
   }
   const passed = IS_DEMO ? demo.opening.facts.grovesPassed : opening.facts.grovesPassed;
   return <><h2>Omar’s Groves trial</h2>{trial?.status === 'not-yet' && <p role="status">Practise {trial.missed.map((id) => WORDS[id].en).join(', ')} before trying again.</p>}
-    {passed ? <p>The Groves trial is complete. The Spring is next in the story; its native places are still being built. You can return to your work and visits.</p> : <><p>{progress.taught} of 20 words taught. {progress.strong} strong in independent review.</p><p>The trial needs all twenty taught and 97% strong. Every answer must be right in the way you practised it.</p>
+    {passed ? <p>The Groves trial is complete. Follow the water channel east to the Spring. You can visit the Groves and Spring in either order, and return to your work and visits.</p> : <><p>{progress.taught} of 20 words taught. {progress.strong} strong in independent review.</p><p>The trial needs all twenty taught and 97% strong. Every answer must be right in the way you practised it.</p>
       {!IS_DEMO && progress.ready && <><button onClick={() => dispatch(startOpeningTrial({ district: 'groves', words: shuffled(GROVE_DISTRICT.words), token: crypto.randomUUID(), at: Date.now(), calm: true }))}>Start calm Groves trial</button><button onClick={() => dispatch(startOpeningTrial({ district: 'groves', words: shuffled(GROVE_DISTRICT.words), token: crypto.randomUUID(), at: Date.now(), calm: false }))}>Start timed Groves trial</button></>}
       <DemoCheckActions checkId="groves:trial" answer={GROVE_DISTRICT.words.map((id) => WORDS[id].ar).join('، ')} onContinue={demoFinish} onSkip={demoFinish} onCompleteTrial={demoFinish} />
     </>}

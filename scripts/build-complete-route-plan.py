@@ -149,7 +149,9 @@ story.append({'id':'campaign:ending','requires':[f'{w[0]}:master-scholar' for w 
 assert len(worlds)==24 and len({w['id'] for w in worlds})==24
 assert len([n for n in story if n['id'].endswith(':trial')])==48
 assert len([n for n in story if n['id'].endswith(':master-scholar')])==8
-assert next(e for e in edges if e['to']=='oasis_village:spring:spring-pool')['normalRequires']=='oasis_village:palm_village:trial'
+spring_entry = next(e for e in edges if e['from']=='oasis_village:palm_groves:irrigation-channel' and e['to']=='oasis_village:spring:spring-pool')
+assert spring_entry.get('nativeFactRequired') == 'roadOpen'
+assert all(e.get('nativeFactRequired') not in ['grovesPassed','channelRepaired'] for e in edges if e['to']=='oasis_village:spring:spring-pool')
 assert len(maps)==len({m['id'] for m in maps})
 assert all(30 <= sum(m['zoneId']==w[0] for m in maps) <= 45 for w in campaign)
 assert all(4 <= sum(m['zoneId']==w[0] for m in maps) <= 6 for w in expansions)

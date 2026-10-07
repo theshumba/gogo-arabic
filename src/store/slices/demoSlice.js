@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoSpringChecks(state) { for (const key of Object.keys(state.completedChecks)) if (key.startsWith('spring:')) delete state.completedChecks[key]; },
     resetDemoGrovesChecks(state) {
       for (const key of Object.keys(state.completedChecks)) if (key.startsWith('groves:')) delete state.completedChecks[key];
       if (state.opening?.facts) delete state.opening.facts.grovesPassed;
@@ -49,5 +50,5 @@ const demoSlice = createSlice({
     },
   },
 });
-export const { initializeDemo, setDemoProfile, completeDemoCheck, setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks, resetDemoVillageChecks, resetDemoRoadChecks, resetDemoGrovesChecks } = demoSlice.actions;
+export const { initializeDemo, setDemoProfile, completeDemoCheck, setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks, resetDemoVillageChecks, resetDemoRoadChecks, resetDemoGrovesChecks, resetDemoSpringChecks } = demoSlice.actions;
 export default demoSlice.reducer;

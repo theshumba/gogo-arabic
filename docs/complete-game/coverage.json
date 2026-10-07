@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Nine Palm Village places and seven grove places connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village and Palm Groves, not complete districts.",
+    "runtime": "Nine Palm Village places, seven grove places and five Spring places connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves and the Spring, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -1902,6 +1902,10 @@
           {
             "id": "grove-path",
             "to": "oasis_village:palm_groves:grove-entry"
+          },
+          {
+            "id": "spring-path",
+            "to": "oasis_village:spring:spring-pool"
           }
         ],
         "supports": [
@@ -2084,6 +2088,103 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "oasis_village:spring:spring-pool",
+        "districtId": "oasis_village:spring",
+        "people": [
+          "khadija"
+        ],
+        "portals": [
+          {
+            "id": "channel-return",
+            "to": "oasis_village:palm_groves:irrigation-channel"
+          },
+          {
+            "id": "reed-path",
+            "to": "oasis_village:spring:reed-banks"
+          },
+          {
+            "id": "stone-route",
+            "to": "oasis_village:spring:waterfall-ledge"
+          }
+        ],
+        "supports": [
+          "khadija-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:spring:waterfall-ledge",
+        "districtId": "oasis_village:spring",
+        "people": [],
+        "portals": [
+          {
+            "id": "cave-door",
+            "to": "oasis_village:spring:waterfall-cave-entry"
+          },
+          {
+            "id": "pool-return",
+            "to": "oasis_village:spring:spring-pool"
+          }
+        ],
+        "supports": [],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:spring:reed-banks",
+        "districtId": "oasis_village:spring",
+        "people": [],
+        "portals": [
+          {
+            "id": "spring-return",
+            "to": "oasis_village:spring:spring-pool"
+          }
+        ],
+        "supports": [
+          "drying-shelf",
+          "reed-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:spring:waterfall-cave-entry",
+        "districtId": "oasis_village:spring",
+        "people": [],
+        "portals": [
+          {
+            "id": "inner-cave-door",
+            "to": "oasis_village:spring:waterfall-cave-pool"
+          },
+          {
+            "id": "ledge-return",
+            "to": "oasis_village:spring:waterfall-ledge"
+          }
+        ],
+        "supports": [
+          "cave-notes-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:spring:waterfall-cave-pool",
+        "districtId": "oasis_village:spring",
+        "people": [],
+        "portals": [
+          {
+            "id": "outer-cave-return",
+            "to": "oasis_village:spring:waterfall-cave-entry"
+          }
+        ],
+        "supports": [
+          "echo-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
@@ -2150,6 +2251,23 @@
       "language": "World-cued counts, reading visits and supported article study do not strengthen FSRS. Selected or recorded replies do not assess speech or establish unscripted interaction. Eight district words are reused; language, audio and scene review remain pending.",
       "releaseReady": false
     },
+    "spring": {
+      "source": "src/data/oasis/springPlaces.js",
+      "save": "additive validated oasisJourney.spring leaf",
+      "activities": [
+        "five connected places and return routes, in either Groves/Spring order",
+        "heard water request, wrong-choice help, single held and delivered jar",
+        "remembered ledge and outer-cave discoveries",
+        "optional unscored local echo recording beside existing model words",
+        "independent demo travel, reveal/skip and Spring reset",
+        "animated native waterfall frames with reduced-motion support"
+      ],
+      "evidence": "docs/complete-game/spring-evidence.json",
+      "language": "Existing water/camel/pond words and water request are reused. World-cued supply choices and optional recordings do not grant FSRS strength or speech assessment. New Spring letters, positions, colours, full exchanges and its district trial remain to build.",
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
     "villageVisits": {
       "source": "src/data/oasis/villageLife.js",
       "save": "villageLife leaf in scoped Redux root",
@@ -2167,7 +2285,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Sixteen native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Twenty-one native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

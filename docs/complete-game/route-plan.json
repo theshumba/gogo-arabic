@@ -602,35 +602,45 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:spring",
       "purpose": "Find the missing water route by listening to descriptions and comparing landmarks",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:spring:waterfall-ledge",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:spring",
       "purpose": "Support find the missing water route by listening to descriptions and comparing landmarks at waterfall ledge",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:spring:reed-banks",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:spring",
       "purpose": "Support find the missing water route by listening to descriptions and comparing landmarks at reed banks",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:spring:waterfall-cave-entry",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:spring",
       "purpose": "Support find the missing water route by listening to descriptions and comparing landmarks at waterfall cave entry",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:spring:waterfall-cave-pool",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:spring",
       "purpose": "Support find the missing water route by listening to descriptions and comparing landmarks at waterfall cave pool",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:fountain-lane",
@@ -3039,42 +3049,6 @@
     }
   ],
   "routes": [
-    {
-      "from": "oasis_village:spring:spring-pool",
-      "to": "oasis_village:spring:waterfall-ledge",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:spring:spring-pool",
-      "to": "oasis_village:spring:reed-banks",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:spring:spring-pool",
-      "to": "oasis_village:spring:waterfall-cave-entry",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:spring:spring-pool",
-      "to": "oasis_village:spring:waterfall-cave-pool",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:palm_groves:irrigation-channel",
-      "to": "oasis_village:spring:spring-pool",
-      "normalRequires": "oasis_village:palm_village:trial",
-      "demoRequires": "built-and-safe",
-      "return": true,
-      "source": "docs/LEARNING-JOURNEY.md#the-letter-path-through-the-oasis"
-    },
     {
       "from": "oasis_village:souk:fountain-lane",
       "to": "oasis_village:souk:produce-lane",
@@ -5886,6 +5860,21 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "oasis_village:palm_groves:irrigation-channel",
+      "to": "oasis_village:spring:spring-pool",
+      "kind": "native-door-or-path",
+      "portal": "spring-path",
+      "arrival": {
+        "x": 4,
+        "y": 24,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactRequired": "roadOpen"
+    },
+    {
       "from": "oasis_village:palm_village:pond-edge",
       "to": "oasis_village:palm_village:village-square",
       "kind": "native-door-or-path",
@@ -6047,6 +6036,132 @@
       "arrival": {
         "x": 37,
         "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:spring-pool",
+      "to": "oasis_village:palm_groves:irrigation-channel",
+      "kind": "native-door-or-path",
+      "portal": "channel-return",
+      "arrival": {
+        "x": 51,
+        "y": 17,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:spring-pool",
+      "to": "oasis_village:spring:reed-banks",
+      "kind": "native-door-or-path",
+      "portal": "reed-path",
+      "arrival": {
+        "x": 3,
+        "y": 15,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:spring-pool",
+      "to": "oasis_village:spring:waterfall-ledge",
+      "kind": "native-door-or-path",
+      "portal": "stone-route",
+      "arrival": {
+        "x": 6,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:waterfall-ledge",
+      "to": "oasis_village:spring:waterfall-cave-entry",
+      "kind": "native-door-or-path",
+      "portal": "cave-door",
+      "arrival": {
+        "x": 9,
+        "y": 10,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:waterfall-ledge",
+      "to": "oasis_village:spring:spring-pool",
+      "kind": "native-door-or-path",
+      "portal": "pool-return",
+      "arrival": {
+        "x": 38,
+        "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:reed-banks",
+      "to": "oasis_village:spring:spring-pool",
+      "kind": "native-door-or-path",
+      "portal": "spring-return",
+      "arrival": {
+        "x": 59,
+        "y": 25,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:waterfall-cave-entry",
+      "to": "oasis_village:spring:waterfall-cave-pool",
+      "kind": "native-door-or-path",
+      "portal": "inner-cave-door",
+      "arrival": {
+        "x": 11,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:waterfall-cave-entry",
+      "to": "oasis_village:spring:waterfall-ledge",
+      "kind": "native-door-or-path",
+      "portal": "ledge-return",
+      "arrival": {
+        "x": 27,
+        "y": 10,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:spring:waterfall-cave-pool",
+      "to": "oasis_village:spring:waterfall-cave-entry",
+      "kind": "native-door-or-path",
+      "portal": "outer-cave-return",
+      "arrival": {
+        "x": 9,
+        "y": 4,
         "dir": "down"
       },
       "safeEntry": "see-actual-native-portals",

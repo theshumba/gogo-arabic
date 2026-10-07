@@ -1,4 +1,6 @@
 import fs from 'node:fs/promises';
+import { SPRING_ART } from '../src/data/oasis/springPlaces.js';
+import { freshSpring } from '../src/data/oasis/spring.js';
 import { OPENING_PLACEMENTS } from '../src/data/opening/placements.js';
 import { NATIVE_WORDS as WORDS } from '../src/data/oasis/roadCurriculum.js';
 import voices from '../experiments/five/shared/audio/manifest.json' with { type: 'json' };
@@ -16,7 +18,7 @@ const iconAssets = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp:
 const wordIcons = Object.fromEntries(Object.entries(WORDS).map(([id, word]) => [id, { asset: word.quantity ? `quantity-${word.quantity}` : iconAssets[word.icon], crop: word.icon === 'door' ? [14, 50, 20, 28] : word.icon === 'oven' ? [0, 0, 32, 48] : null }]));
 for (const icon of Object.values(wordIcons)) required.add(icon.asset);
 for (const map of Object.values(OPENING_PLACEMENTS.maps)) for (const sprite of map.sprites) required.add(sprite.asset);
-const generated = new Set(['counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
+const generated = new Set([...Object.keys(SPRING_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
 for (const asset of [...required].sort()) {
   if (!generated.has(asset)) await fs.copyFile(new URL(`../experiments/five/v1-pixel/assets/${asset}.png`, import.meta.url), new URL(`${asset}.png`, root));
 }
@@ -25,6 +27,7 @@ await fs.appendFile(new URL('CREDITS.txt', root), '\nConnected workyard: existin
 await fs.appendFile(new URL('CREDITS.txt', root), 'Northern road: existing Kenmi hay-bales.png and fences.png at native size; original Go-Go low ledge derived from the approved first-road still. New straw/nun clips generated locally with macOS Majed, scripts/build-road-audio.mjs; native review and recordings pending.\n');
 await fs.appendFile(new URL('CREDITS.txt', root), 'Palm Groves: native first cell of the existing Kenmi picnic-basket.png; small original Go-Go ring, seedling, journal, quantity art and carried-basket grips from scripts/build-opening-assets.py and shared placements. Sixteen new local Majed WAV development clips preserve original plant audio; native review and recordings pending.\n');
 await fs.appendFile(new URL('CREDITS.txt', root), 'Groves reading: existing native signposts and painted wall board; eleven newly authored fusha model lines generated locally with Majed. Teacher review and native recordings pending. Grammar facts checked against MSU Elementary Arabic I 5.3; no textbook wording, exercises or media are shipped.\n');
+await fs.appendFile(new URL('CREDITS.txt', root), 'Spring: existing Kenmi desert cliff/waterfall, cave tiles, reeds, lily, water stone, duck and frog at native scale; existing original Khadija cast. Shared source placements and generated derived cells retain provenance. Native review and commercial web-use confirmation remain pending.\n');
 const manifest = { ...OPENING_PLACEMENTS, wordIcons, assets: Object.fromEntries([...required].sort().map((id) => [id, { ...OPENING_PLACEMENTS.assets[id], path: `assets/opening/${id}.png` }])) };
 await fs.writeFile(new URL('placements.json', root), JSON.stringify(manifest, null, 2) + '\n');
 const stillStates = {
@@ -62,6 +65,9 @@ stillStates['farm-watered'] = { map: 'datefarm', journey: { groves: { ...freshGr
 for (const dir of Object.keys(OPENING_PLACEMENTS.orderGrips)) stillStates[`farm-carry-${dir}`] = { map: 'datefarm', life: { town }, player: { x: 24, y: 16, dir }, carryingHarvest: true };
 stillStates['shelter-ring'] = { map: 'groveshelter', player: { x: 13, y: 11, dir: 'up' } };
 stillStates['store-delivered'] = { map: 'datestore', journey: { groves: { ...freshGroves(), harvest: { ...freshGroves().harvest, delivered: true } } }, player: { x: 8, y: 5, dir: 'up' } };
+stillStates['spring-water-delivered'] = { map: 'springpool', journey: { spring: { ...freshSpring(), supply: 'delivered' } }, player: { x: 21, y: 24, dir: 'up' } };
+stillStates['reed-jar-taken'] = { map: 'reedbanks', journey: { spring: { ...freshSpring(), supply: 'carrying' } }, player: { x: 15, y: 12, dir: 'up' }, carryingWater: true };
+stillStates['spring-stones'] = { map: 'springpool', player: { x: 38, y: 14, dir: 'up' } };
 await fs.writeFile(new URL('states.json', stillRoot), JSON.stringify(stillStates, null, 2) + '\n');
 const audioRoot = new URL('audio/', root);
 await fs.mkdir(audioRoot, { recursive: true });

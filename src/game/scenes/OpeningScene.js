@@ -25,11 +25,12 @@ export class OpeningScene extends Phaser.Scene {
   preload() {
     this.loadFailed = false;
     this.load.on('loaderror', (file) => { this.loadFailed = true; EventBus.emit(EVENTS.OPENING_LOAD_FAILED, { message: `Opening art could not load: ${file.key}. Your saved progress is unchanged.` }); });
+    const framed = Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])));
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
       if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
-      if (id === 'people' || id === 'oven') this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : 32, frameHeight: id === 'people' ? 24 : 48 });
+      if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
     }
     for (const id of Object.keys(OPENING_PLACEMENTS.maps)) this.load.image(`opening:ground:${id}`, `${assetRoot}ground-${id}.png`);
@@ -62,7 +63,7 @@ export class OpeningScene extends Phaser.Scene {
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
+    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife, store.getState().oasisJourney);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
@@ -153,9 +154,9 @@ export class OpeningScene extends Phaser.Scene {
     const hasBread = Boolean(facts.bread && !facts.delivered || town?.bag.bread);
     this.breadArt.setVisible(hasBread);
     const waterGrip = OPENING_PLACEMENTS.waterGrips[direction][display.frame];
-    this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && town?.bag.water));
+    this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && (town?.bag.water || store.getState().oasisJourney.spring?.supply === 'carrying')));
     const harvestGrip = OPENING_PLACEMENTS.harvestGrips[direction][display.frame];
-    this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && !town?.bag.water && store.getState().oasisJourney.groves?.harvest.carried));
+    this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
     const camera = this.cameras.main, visibleWidth = this.scale.width / camera.zoom, visibleHeight = this.scale.height / camera.zoom;
     const focusX = this.map.width * 16 < visibleWidth ? this.map.width * 8 : Phaser.Math.Clamp(x + 8, visibleWidth / 2, this.map.width * 16 - visibleWidth / 2);
     const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(groundY + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);
@@ -241,6 +242,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   update(_time, delta) {
     if (!this.walker || this.loadFailed) return;
+    for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : Math.floor(_time / 240) % item.frames);
     if (this.frozen) { this.refreshLife(); this.drawPlayer(); return; }
     if (!document.hidden) this.timeSystem.update(_time, Math.min(delta, 50));
     this.refreshLife();
