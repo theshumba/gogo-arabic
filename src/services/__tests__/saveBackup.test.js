@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest';
 import { saveToSlot, loadSlot, buildBackup, readBackup, SAVE_VERSION } from '../saveManager.js';
+import { freshOpeningLearning, DISTRICT } from '../../data/opening/learning.js';
 
 const storage = {};
 beforeEach(() => {
@@ -30,6 +31,13 @@ describe('saves with a large real-sized state', () => {
 });
 
 describe('backup files', () => {
+  it('round-trips normal opening progress, active trial and one import recovery snapshot', () => {
+    const opening = freshOpeningLearning(); opening.started = true; opening.profile = 'reader';
+    opening.trial = { id: 'trial', status: 'active', index: 3, words: DISTRICT.words, missed: [], startedAt: 1700000000000, deadline: null };
+    opening.importBackup = freshOpeningLearning();
+    const state = { ...bigState(), opening };
+    expect(readBackup(buildBackup(state)).data.opening).toEqual(opening);
+  });
   it('round-trips the game through a backup file and drops transient slices', () => {
     const text = buildBackup(bigState());
     const save = readBackup(text);

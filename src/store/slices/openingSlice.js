@@ -1,0 +1,86 @@
+import { createSlice } from '@reduxjs/toolkit';
+import { freshOpeningLearning, WORDS, LETTERS, DISTRICT, openingProgress, applyOpeningAnswer } from '../../data/opening/learning.js';
+import { importOpeningExperiment } from '../../data/opening/import.js';
+
+const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(), reducers: {
+  startOpening(state) { state.started = true; },
+  importOriginalOpening(state, { payload }) {
+    const next = importOpeningExperiment(payload.text, payload.variant, payload.at);
+    const { importBackup, ...previous } = JSON.parse(JSON.stringify(state));
+    return { ...next, importBackup: previous };
+  },
+  restoreBeforeOpeningImport(state) { if (state.importBackup) return state.importBackup; },
+  setOpeningPosition(state, { payload }) {
+    const { map, position } = payload || {};
+    if (!['bedroom', 'downstairs', 'village', 'bakery'].includes(map) || !Number.isInteger(position?.x) || !Number.isInteger(position?.y) || !['up', 'down', 'left', 'right'].includes(position.dir)) return;
+    state.map = map; state.position = position;
+  },
+  setOpeningProfile(state, { payload }) { if (['beginner', 'letters', 'reader'].includes(payload)) { state.profile = payload; state.showSupport = payload !== 'reader'; } },
+  setOpeningSupport(state, { payload }) { state.showSupport = Boolean(payload); },
+  setOpeningFact(state, { payload }) {
+    if (['errand', 'metMum', 'greetedFatima', 'readSign'].includes(payload)) state.facts[payload] = true;
+    if (payload === 'bread' && state.facts.errand) state.facts.bread = true;
+    if (payload === 'delivered' && state.facts.bread) state.facts.delivered = true;
+  },
+  hearOpeningWord(state, { payload }) {
+    const { id, at } = payload || {};
+    if (!WORDS[id] || !Number.isFinite(at)) return;
+    state.words[id] ??= { modalities: {} };
+    state.words[id].heardAt ??= at;
+  },
+  teachOpeningWord(state, { payload }) {
+    const { id, modality, at, context } = payload || {};
+    if (!WORDS[id] || !['listen', 'read'].includes(modality) || !Number.isFinite(at) || !state.words[id]?.heardAt) return;
+    const word = state.words[id];
+    word.taughtAt ??= at; word.primary ??= modality; word.context ??= context;
+    word.modalities[modality] ??= { taughtAt: at, assisted: 0, independent: 0 };
+  },
+  answerOpeningWord(state, { payload }) { applyOpeningAnswer(state, payload || {}); },
+  recognizeOpeningLetter(state, { payload }) {
+    const { letter, correct } = payload || {};
+    if (correct && LETTERS.some((step) => step.letter === letter)) state.letters[letter] = { recognized: true };
+  },
+  recordOpeningExchange(state, { payload }) {
+    const { id, modality, at } = payload || {};
+    if (!['sabahReply', 'salamReply', 'wantBread', 'shukranJazilan'].includes(id) || !['selected', 'recorded'].includes(modality) || !Number.isFinite(at)) return;
+    state.exchanges[id] ??= {}; state.exchanges[id][modality] = at;
+    // A selected reply or recording is never a pronunciation score or an independent spoken assessment.
+  },
+  recordOpeningVoice(state, { payload }) {
+    if (WORDS[payload.id] && state.words[payload.id]?.taughtAt && Number.isFinite(payload.at)) state.words[payload.id].recordedAt = payload.at;
+  },
+  startOpeningTrial(state, { payload }) {
+    if (state.trial?.status === 'active' || !state.facts.delivered || !openingProgress(state, payload.at).ready) return;
+    const ids = payload.words;
+    if (!Array.isArray(ids) || ids.length !== DISTRICT.words.length || new Set(ids).size !== ids.length || ids.some((id) => !DISTRICT.words.includes(id))) return;
+    state.trial = { id: payload.token, status: 'active', words: ids, index: 0, missed: [], startedAt: payload.at, deadline: payload.calm ? null : payload.at + ids.length * 20000 };
+  },
+  answerOpeningTrial(state, { payload }) {
+    const trial = state.trial;
+    if (trial?.status !== 'active' || trial.words[trial.index] !== payload.id) return;
+    if (trial.deadline && payload.at > trial.deadline) {
+      for (const id of trial.words.slice(trial.index)) {
+        const record = state.words[id].modalities[state.words[id].primary];
+        record.lastCorrect = false; delete record.delayedRecallAt; record.dueAt = payload.at + 30000;
+      }
+      trial.missed.push(...trial.words.slice(trial.index)); trial.index = trial.words.length;
+    }
+    else {
+      const modality = state.words[payload.id]?.primary;
+      if (!applyOpeningAnswer(state, { ...payload, modality, kind: 'trial' })) return;
+      if (!payload.correct || payload.assisted) trial.missed.push(payload.id);
+      trial.index++;
+    }
+    if (trial.index === trial.words.length) {
+      trial.status = trial.missed.length ? 'not-yet' : 'passed';
+      if (trial.status === 'passed') state.facts.roadOpen = true;
+      state.trialHistory = [...state.trialHistory, { id: trial.id, status: trial.status, missed: trial.missed, completedAt: payload.at }].slice(-8);
+    }
+  },
+  leaveOpeningTrial(state) { if (state.trial?.status !== 'active') state.trial = null; },
+} });
+export const { startOpening, setOpeningPosition, setOpeningProfile, setOpeningSupport, setOpeningFact, hearOpeningWord, teachOpeningWord, answerOpeningWord,
+  recognizeOpeningLetter, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } = slice.actions;
+export const { recordOpeningVoice } = slice.actions;
+export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actions;
+export default slice.reducer;

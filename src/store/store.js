@@ -3,6 +3,7 @@ import { persistStore, persistReducer } from 'redux-persist';
 import storage from 'redux-persist/lib/storage';
 import { IS_DEMO, scopedStorage } from '../services/playMode.js';
 import demoReducer from './slices/demoSlice.js';
+import openingReducer from './slices/openingSlice.js';
 import { createDemoGuard } from './demoGuard.js';
 
 import playerReducer from './slices/playerSlice.js';
@@ -228,6 +229,7 @@ const persistConfig = {
   migrate,
   whitelist: [
     ...(IS_DEMO ? ['demo'] : []),
+    ...(!IS_DEMO ? ['opening'] : []),
     'player',
     'quests',
     'alphabet',
@@ -282,6 +284,7 @@ const persistConfig = {
 
 const rootReducer = combineReducers({
   demo: demoReducer,
+  opening: openingReducer,
   player: playerReducer,
   vocabulary: persistedVocabularyReducer, // IndexedDB (nested)
   quests: questReducer,

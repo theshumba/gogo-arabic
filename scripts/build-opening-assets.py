@@ -12,6 +12,11 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    for word_id, icon in DATA['wordIcons'].items():
+        art = image(icon['asset'])
+        if icon['crop']:
+            x, y, width, height = icon['crop']; art = art.crop((x, y, x + width, y + height))
+        art.save(ART / f'word-{word_id}.png')
     counter = Image.new('RGBA', (144, 18)); draw = ImageDraw.Draw(counter)
     draw.rectangle((0, 0, 143, 17), fill=P['woodInk'])
     draw.rectangle((1, 1, 142, 6), fill=P['woodTop'])

@@ -2,8 +2,17 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtRequests": 43,
-  "allOpeningArt200": true,
-  "fourPlacesVisited": true,
+  "openingArtAndVoiceRequests": 180,
+  "allOpeningRequestsSuccessful": true,
+  "audioPartialResponses": 0,
+  "cachedRevalidations": 1,
+  "fourDemoPlacesVisited": true,
+  "normalFreshEntryProfiles": [
+    "beginner",
+    "letters",
+    "reader"
+  ],
+  "actualMutedModelPlayback": true,
+  "practiseModalityMatchesProfile": true,
   "errors": []
 }

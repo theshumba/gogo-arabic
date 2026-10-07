@@ -1,33 +1,40 @@
 import { useEffect, useRef, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { Navigate } from 'react-router-dom';
 import Phaser from 'phaser';
 import { OpeningScene } from '../../game/scenes/OpeningScene.js';
 import { WORDS, PHRASES, LETTERS, DISTRICT } from '../../../experiments/five/shared/data.js';
 import { litWord, letterFor } from '../../../experiments/five/shared/learning.js';
 import { IS_DEMO, modeURL } from '../../services/playMode.js';
-import { persistor } from '../../store/store.js';
+import { store, persistor } from '../../store/store.js';
 import { DEMO_OPENING_DEFAULT, completeDemoCheck, setDemoOpeningFact, resetDemoOpening, setDemoProfile } from '../../store/slices/demoSlice.js';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import { speakArabic, stopSpeech } from '../../services/ttsService.js';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import OpeningNormalMoment from './OpeningNormalMoment.jsx';
+import { createOpeningAudio } from '../../services/openingAudio.js';
+import { startOpening, setOpeningSupport, restoreBeforeOpeningImport } from '../../store/slices/openingSlice.js';
+import OpeningImport from './OpeningImport.jsx';
+import { availableOpeningExperiments } from '../../data/opening/import.js';
+import { openingProgress, openingDueWords, WORDS as NORMAL_WORDS } from '../../data/opening/learning.js';
 import styles from './OpeningWorld.module.css';
 
 const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery" };
 export default function OpeningWorld() {
   const mount = useRef(null), game = useRef(null);
   const dispatch = useDispatch();
-  const profile = useSelector((state) => state.demo.profile);
-  const opening = useSelector((state) => state.demo.opening || DEMO_OPENING_DEFAULT);
+  const profile = useSelector((state) => IS_DEMO ? state.demo.profile : state.opening.profile);
+  const opening = useSelector((state) => IS_DEMO ? state.demo.opening || DEMO_OPENING_DEFAULT : state.opening);
   const checks = useSelector((state) => state.demo.completedChecks);
   const [moment, setMoment] = useState(null), [letter, setLetter] = useState(null);
   const [tools, setTools] = useState(false), [destination, setDestination] = useState('bedroom');
   const [error, setError] = useState(null), [ready, setReady] = useState(false);
+  const [imports, setImports] = useState(false), [hasOriginal] = useState(() => !IS_DEMO && availableOpeningExperiments().length > 0);
+  const audio = useRef(null); audio.current ??= createOpeningAudio();
   useEffect(() => {
-    if (!IS_DEMO) return;
+    if (!IS_DEMO) dispatch(startOpening());
     const interacted = (target) => { setMoment(target); setLetter(target.demoLetter ?? null); };
-    const loaded = () => setReady(true);
+    const loaded = () => { setReady(true); if (!IS_DEMO && store.getState().opening.trial?.status === 'active') setMoment({ id: 'tariq', map: 'village' }); };
     const failed = ({ message }) => setError(message);
     EventBus.on(EVENTS.OPENING_INTERACT, interacted);
     EventBus.on(EVENTS.OPENING_READY, loaded);
@@ -39,28 +46,28 @@ export default function OpeningWorld() {
     if (import.meta.env.DEV) window.__OPENING_GAME__ = instance;
     return () => {
       EventBus.off(EVENTS.OPENING_INTERACT, interacted); EventBus.off(EVENTS.OPENING_READY, loaded); EventBus.off(EVENTS.OPENING_LOAD_FAILED, failed);
-      instance.scene.getScene('OpeningScene')?.shutdown(); instance.destroy(true); game.current = null; stopSpeech();
+      instance.scene.getScene('OpeningScene')?.shutdown(); instance.destroy(true); game.current = null; stopSpeech(); audio.current.stop();
       if (window.__OPENING_GAME__ === instance) delete window.__OPENING_GAME__;
     };
   }, []);
   useEffect(() => {
-    if (!IS_DEMO) return;
     EventBus.emit(EVENTS.OPENING_COMMAND, { command: moment || tools ? 'freeze' : 'close' });
   }, [moment, tools]);
-  if (!IS_DEMO) return <Navigate to="/game" replace />;
   const facts = opening.facts || {};
   const close = () => {
     stopSpeech();
+    audio.current.stop();
     if (moment?.deferredWarp) EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: moment.warp.to, position: { x: moment.warp.x, y: moment.warp.y, dir: moment.warp.dir } });
     setMoment(null); setLetter(null);
   };
   const fact = (id) => { dispatch(setDemoOpeningFact(id)); dispatch(completeDemoCheck(`opening:story:${id}`)); };
-  const returnToWorld = async () => { await persistor.flush(); window.location.assign(modeURL('demo', 'game')); };
+  const returnToWorld = async () => { await persistor.flush(); window.location.assign(modeURL(IS_DEMO ? 'demo' : 'normal', 'game')); };
   const beginBread = () => { setLetter(profile === 'beginner' ? 0 : 3); };
   const takeBread = () => { if (!facts.delivered) { fact('errand'); fact('bread'); } close(); };
   const speak = (ar) => { speakArabic(ar).catch(() => {}); };
   let body = null;
-  if (moment) {
+  if (moment && !IS_DEMO) body = <OpeningNormalMoment key={`${moment.id}:${moment.letterIndex ?? ''}`} moment={moment} audio={audio.current} onClose={close} />;
+  if (moment && IS_DEMO) {
     if (letter !== null) {
       const step = LETTERS[letter];
       const id = letter < 3 ? 'khubz' : step.word;
@@ -86,7 +93,7 @@ export default function OpeningWorld() {
           </>}
         </>;
     } else if (moment.id === 'tariq' || moment.exit) {
-      body = <><h2>Shaykh Tariq</h2><p>{facts.roadOpen ? 'The road is open. You can return to the campaign.' : 'This is the village trial. In normal play, it needs all sixteen words taught, 97% strong and a perfect trial. Those normal learning checks are still being connected here.'}</p>
+      body = <><h2>Shaykh Tariq</h2><p>{facts.roadOpen ? 'The road is open. You can return to the campaign.' : 'This is the village trial. In normal play, it needs all sixteen words taught, 97% strong and a perfect trial.'}</p>
         <DemoCheckActions checkId="opening:trial" answer={DISTRICT.words.map((id) => WORDS[id].ar).join('، ')}
           onContinue={() => { fact('roadOpen'); close(); }} onSkip={() => { fact('roadOpen'); close(); }}
           onCompleteTrial={() => { fact('roadOpen'); close(); }} />
@@ -110,14 +117,32 @@ export default function OpeningWorld() {
       </>;
     }
   }
-  const next = !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : !facts.roadOpen ? "Visit Noor's stall, then talk to Shaykh Tariq at the northern road." : 'The road is open. Continue to the campaign when you are ready.';
+  const progress = !IS_DEMO && openingProgress(opening);
+  const next = !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : facts.roadOpen ? 'The road is open. Continue to the campaign when you are ready.'
+    : !IS_DEMO && profile === 'beginner' && !opening.letters['ي'] ? "Visit Noor's raisin stall beside your home." : !IS_DEMO && progress.taught < progress.total ? 'Explore the village words, then meet Tariq at the northern road.'
+      : !IS_DEMO && !progress.ready ? 'Let the words return for review, then meet Tariq at the northern road.' : 'Talk to Shaykh Tariq at the northern road.';
   return <main className={styles.world}>
     <div ref={mount} className={styles.canvas} aria-label="Opening world" />
-    <button className={styles.toolsButton} onClick={() => setTools(true)}>Explore the opening</button>
+    {(IS_DEMO || hasOriginal || Object.values(opening.words).some((word) => word.heardAt)) && <button className={styles.toolsButton} onClick={() => setTools(true)}>{IS_DEMO ? 'Explore the opening' : 'Word book'}</button>}
     {!moment && !tools && <div className={styles.nextAction}><span>{next}</span><button onClick={() => EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'talk' })}>Look or talk</button></div>}
     {(!ready || error) && <div className={styles.loading} role="status"><p>{error || 'Opening the village...'}</p><button onClick={returnToWorld}>Return to the campaign</button></div>}
-    {tools && <section className={styles.tools} role="dialog" aria-label="Opening exploration controls">
-      <h2>Opening demo</h2><p>Explore four connected places with a separate demo save. Normal learning, the wider Oasis and native review are still being built.</p>
+    {tools && !IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening word book">
+      <button className={styles.close} onClick={() => setTools(false)}>Close</button>
+      <h2>Your village words</h2><p>{progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
+      <label><input type="checkbox" checked={opening.showSupport} onChange={(event) => dispatch(setOpeningSupport(event.target.checked))} /> Show pronunciation support</label>
+      <div className={styles.wordList}>{Object.entries(opening.words).filter(([, word]) => word.heardAt).map(([id, word]) => <div key={id}>
+        <span lang="ar" dir="rtl">{NORMAL_WORDS[id]?.ar}</span><span>{NORMAL_WORDS[id]?.en}</span><span>{word.taughtAt ? 'Taught' : 'Heard'}</span>
+        <button onClick={() => { setTools(false); setMoment({ id: `book:${id}`, word: id, map: opening.map, review: false }); }}>Look and practise</button>
+        {word.taughtAt && <button onClick={() => { setTools(false); setMoment({ id: `review:${id}`, word: id, map: opening.map, review: true }); }}>Practise from memory</button>}
+      </div>)}</div>
+      <p>{openingDueWords(opening).length ? 'Some words are ready to recall.' : 'Walk and explore. A word will return when it is ready for review.'}</p>
+      <button onClick={() => setImports(!imports)}>Bring over an original opening</button>
+      {imports && <OpeningImport onImported={() => { setImports(false); setTools(false); setMoment(null); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: store.getState().opening.map, position: store.getState().opening.position }); }} />}
+      {opening.importBackup && <button onClick={() => { dispatch(restoreBeforeOpeningImport()); setTools(false); setMoment(null); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: store.getState().opening.map, position: store.getState().opening.position }); }}>Restore opening from before import</button>}
+      <button onClick={returnToWorld}>Return to the existing campaign</button>
+    </section>}
+    {tools && IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening exploration controls">
+      <h2>Opening demo</h2><p>Explore four connected places with a separate demo save. The wider Oasis and native review are still being built.</p>
       <label>Opening place <select aria-label="Opening place" value={destination} onChange={(event) => setDestination(event.target.value)}>{Object.entries(names).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></label>
       <button onClick={() => { close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: destination }); }}>Travel</button>
       <label>Learning support <select aria-label="Learning support" value={profile} onChange={(event) => dispatch(setDemoProfile(event.target.value))}><option value="beginner">Beginner</option><option value="letters">I know the letters</option><option value="reader">I can read Arabic</option></select></label>
@@ -125,7 +150,7 @@ export default function OpeningWorld() {
       <button onClick={returnToWorld}>Return to the campaign</button><button onClick={() => setTools(false)}>Close</button>
     </section>}
     {moment && !tools && <section className={styles.moment} role="dialog" aria-label="Opening moment" key={`${moment.id}:${moment.breadReady || false}`}>
-      <button className={styles.close} onClick={close}>Close</button>{body}<p className={styles.note}>Demo visit, no learning record. Native review and recordings pending.</p>
+      <button className={styles.close} onClick={close}>Close</button>{body}<p className={styles.note}>{IS_DEMO ? 'Demo visit, no learning record. Native review and recordings pending.' : 'Development Arabic and generated voice, native review pending.'}</p>
     </section>}
   </main>;
 }

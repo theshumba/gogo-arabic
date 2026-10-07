@@ -20,6 +20,7 @@ import styles from './MainMenu.module.css';
 export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings, onCharacterCreation, onGrammar }) {
   const cards = useSelector((s) => s.vocabulary.fsrsCards);
   const player = useSelector((s) => s.player);
+  const opening = useSelector((s) => s.opening);
   const analytics = useSelector((s) => s.analytics);
   const hasCompletedPlacement = useSelector(selectHasCompletedPlacement);
   const cefrLevel = useSelector(selectCefrLevel);
@@ -125,6 +126,7 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
         <button className={styles.btnGold} onClick={async () => {
           audioManager.playSFX('click');
           if (IS_DEMO) { await persistor.flush(); window.location.assign(modeURL('normal')); }
+          else if (hasCharacter && opening?.started && !opening.facts.roadOpen) { await persistor.flush(); window.location.assign(modeURL('normal', 'opening')); }
           else if (hasCharacter) onStartGame();
           else onCharacterCreation();
         }}>Play normally</button>
@@ -133,6 +135,7 @@ export default function MainMenu({ onStartGame, onAlphabet, onReview, onSettings
           if (IS_DEMO) onStartGame();
           else { await persistor.flush(); window.location.assign(modeURL('demo')); }
         }}>Explore everything</button>
+        {!IS_DEMO && hasCharacter && <button className={styles.btnDark} onClick={async () => { await persistor.flush(); window.location.assign(modeURL('normal', 'opening')); }}>Visit the opening</button>}
         <p className={styles.modeNote}>{IS_DEMO
           ? 'Demo save. Revealed answers and skips never count as learning.'
           : 'Explore everything uses its own save. Your normal game stays separate.'}</p>

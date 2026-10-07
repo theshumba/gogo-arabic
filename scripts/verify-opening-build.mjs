@@ -1,6 +1,7 @@
 import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
+import { OPENING_PLACEMENTS } from '../src/data/opening/placements.js';
 
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3132/gogo-arabic';
 const browser = await firefox.launch({ headless: true });
@@ -28,7 +29,51 @@ try {
   }
   await page.screenshot({ path: '/tmp/gogo-opening-demo/production-prefix-phone.png' });
   assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtRequests: art.length, allOpeningArt200: true, fourPlacesVisited: true, errors };
+  const normalProfiles = [];
+  for (const profile of ['beginner', 'letters', 'reader']) {
+    const normal = await browser.newPage({ viewport: { width: 390, height: 844 } });
+    normal.on('pageerror', (error) => errors.push(error.message));
+    normal.on('response', (response) => { if (response.url().includes('/assets/opening/')) art.push({ url: new URL(response.url()).pathname, status: response.status(), contentRange: response.headers()['content-range'] || null }); });
+    await normal.addInitScript(() => {
+      if (window.AudioContext) window.AudioContext.prototype.resume = () => Promise.resolve();
+      const NativeAudio = window.Audio; window.Audio = function (src) { const audio = new NativeAudio(src); audio.muted = true; return audio; };
+    });
+    await normal.goto(`${base}/?mode=normal`);
+    await normal.getByRole('button', { name: 'Play normally', exact: true }).click();
+    await normal.getByPlaceholder('Enter name').fill('Production opening');
+    await normal.getByRole('button', { name: 'Begin your Arabic learning journey', exact: true }).click();
+    await normal.getByLabel('Opening world', { exact: true }).locator('canvas').waitFor();
+    await normal.getByText('Opening the village...', { exact: true }).waitFor({ state: 'hidden' });
+    const room = OPENING_PLACEMENTS.maps.bedroom;
+    const tap = async (id) => {
+      const root = await normal.evaluate(() => JSON.parse(localStorage.getItem('persist:gogo-arabic') || '{}'));
+      const position = root.opening ? JSON.parse(root.opening).position : room.start;
+      const item = room.interactions.find((item) => item.id === id), zoom = 2, vw = 390 / zoom, vh = 844 / zoom;
+      const clamp = (value, low, high) => Math.min(high, Math.max(low, value));
+      const cx = room.width * 16 < vw ? room.width * 8 : clamp(position.x * 16 + 8, vw / 2, room.width * 16 - vw / 2);
+      const cy = room.height * 16 < vh ? room.height * 8 : clamp(position.y * 16 + 8, vh / 2, room.height * 16 - vh / 2);
+      await normal.mouse.click(195 + (item.x * 16 + 8 - cx) * zoom, 422 + (item.y * 16 + 8 - cy) * zoom);
+      try { await normal.getByRole('dialog', { name: 'Opening moment' }).waitFor(); }
+      catch (error) { await normal.screenshot({ path: `/tmp/gogo-opening-demo/production-normal-${profile}-failure.png` }); console.error('Normal production tap:', { profile, id, position, cx, cy, item }); throw error; }
+    };
+    await tap('mumsign');
+    await normal.getByRole('button', { name: { beginner: 'Not yet', letters: 'Some letters', reader: 'Yes, my home' }[profile], exact: true }).click();
+    await normal.waitForFunction((profile) => JSON.parse(JSON.parse(localStorage.getItem('persist:gogo-arabic')).opening).profile === profile, profile);
+    await tap('bed'); await normal.getByRole('button', { name: 'Learn this word', exact: true }).click();
+    await normal.getByRole('button', { name: 'Hear the word', exact: true }).click();
+    await normal.getByRole('button', { name: 'Choose the word', exact: true }).waitFor();
+    await normal.waitForFunction(() => !Array.from(document.querySelectorAll('button')).find((button) => button.textContent === 'Choose the word')?.disabled);
+    await normal.getByRole('button', { name: 'Choose the word', exact: true }).click();
+    await normal.locator('[data-opening-question="sarir"]').waitFor();
+    assert.equal(await normal.locator('[data-opening-question="sarir"]').getAttribute('data-modality'), profile === 'beginner' ? 'listen' : 'read');
+    await normal.screenshot({ path: `/tmp/gogo-opening-demo/production-normal-${profile}.png` }); normalProfiles.push(profile);
+    await normal.close();
+  }
+  const unexpected = art.filter((entry, index) => !entry.url.startsWith('/gogo-arabic/assets/opening/') || !(entry.status === 200
+    || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
+    || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
+  assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, fourDemoPlacesVisited: true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

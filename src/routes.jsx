@@ -1,5 +1,8 @@
 import { lazy, Suspense, useState } from 'react';
-import { createBrowserRouter, Navigate, useSearchParams } from 'react-router-dom';
+import { createBrowserRouter, Navigate, useNavigate, useSearchParams } from 'react-router-dom';
+import { IS_DEMO } from './services/playMode.js';
+import { store } from './store/store.js';
+import { startOpening } from './store/slices/openingSlice.js';
 import { RouteErrorBoundary } from './components/ErrorBoundary/RouteErrorBoundary.jsx';
 import ErrorBoundary from './components/ErrorBoundary/ErrorBoundary.jsx';
 import NotFoundPage from './components/ErrorBoundary/NotFoundPage.jsx';
@@ -97,13 +100,15 @@ function MainMenuRoute() {
 
 function CharacterCreationRoute() {
   const { goToGame } = useGameNavigation();
+  const navigate = useNavigate();
+  const onDone = () => { if (IS_DEMO) goToGame(); else { store.dispatch(startOpening()); navigate('/opening'); } };
 
   return (
     <PageTransition>
       <CharacterCreationGuard>
         <ErrorBoundary>
           <Suspense fallback={<LoadingScreen />}>
-            <CharacterCreation onDone={goToGame} />
+            <CharacterCreation onDone={onDone} />
           </Suspense>
         </ErrorBoundary>
       </CharacterCreationGuard>

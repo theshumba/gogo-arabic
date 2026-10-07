@@ -18,4 +18,12 @@
 .tools, .loading { inset: 10% 12px auto; max-width: 540px; margin: auto; max-height: 80dvh; }
 .tools label { display: grid; gap: 8px; margin: 12px 0; }
 .tools button { display: block; margin: 12px 0; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.choices button { display: grid; align-items: center; justify-items: center; gap: 8px; flex: 1 1 90px; }
+.choices span[lang="ar"], .choices button[lang="ar"] { font: 30px/1.8 var(--font-arabic-body); }
+.wordImage { image-rendering: pixelated; object-fit: contain; width: 96px; height: 80px; max-width: 100%; }
+.wordList { display: grid; gap: 12px; }
+.wordList > div { border-bottom: 1px solid var(--border-gold); padding: 8px 0; display: grid; gap: 4px; }
+.wordList span[lang="ar"] { font: 24px/1.8 var(--font-arabic-body); }
+.speech { display: grid; gap: 6px; }
 @media (max-width: 500px) { .nextAction { align-items: stretch; flex-direction: column; } .moment { padding: 14px; } }

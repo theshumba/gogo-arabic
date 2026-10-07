@@ -1,0 +1,26 @@
+import manifest from '../../experiments/five/shared/audio/manifest.json' with { type: 'json' };
+
+// Existing generated Majed clips. Native recordings and review remain required before release.
+export function createOpeningAudio() {
+  let current = null, cancel = null;
+  const stop = () => { current?.pause(); cancel?.(); current = null; cancel = null; };
+  return {
+    stop,
+    play(id) {
+      stop();
+      if (!manifest[id]) return Promise.reject(new Error('This model voice is not available.'));
+      return new Promise((resolve, reject) => {
+        const audio = new Audio(`${import.meta.env.BASE_URL}assets/opening/audio/${manifest[id].file}`);
+        current = audio;
+        const finish = (error) => {
+          audio.onended = null; audio.onerror = null;
+          if (current === audio) { current = null; cancel = null; }
+          if (error) reject(error); else resolve();
+        };
+        cancel = () => finish(new Error('Playback stopped.'));
+        audio.onended = () => finish(); audio.onerror = () => finish(new Error('The model voice could not play.'));
+        audio.play().catch(() => finish(new Error('The model voice could not play. Try Hear again.')));
+      });
+    },
+  };
+}

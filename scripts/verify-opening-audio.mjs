@@ -1,0 +1,27 @@
+import { firefox } from 'playwright';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import manifest from '../experiments/five/shared/audio/manifest.json' with { type: 'json' };
+
+const base = (process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131').replace(/\/$/, '');
+const browser = await firefox.launch({ headless: true });
+try {
+  const page = await browser.newPage();
+  await page.goto(`${base}/?mode=normal`);
+  const clips = [];
+  for (const [id, clip] of Object.entries(manifest)) {
+    const result = await page.evaluate(async (url) => {
+      const audio = new Audio(url); audio.muted = true; audio.playbackRate = 4;
+      return new Promise((resolve, reject) => {
+        const timer = setTimeout(() => { audio.pause(); reject(new Error(`Audio timeout: ${url}`)); }, 10000);
+        audio.onerror = () => { clearTimeout(timer); reject(new Error(`Audio decode failed: ${url}, code ${audio.error?.code}`)); };
+        audio.onended = () => { clearTimeout(timer); resolve({ duration: audio.duration, ended: audio.ended, source: audio.currentSrc }); };
+        audio.play().catch((error) => { clearTimeout(timer); reject(error); });
+      });
+    }, `${base}/assets/opening/audio/${clip.file}`);
+    assert.ok(result.ended && Number.isFinite(result.duration) && result.duration > 0); clips.push({ id, ...result });
+  }
+  const result = { browser: 'Firefox', actualMediaPlayback: true, muted: true, playbackRate: 4, clipsDecodedAndEnded: clips.length, source: 'Existing generated macOS Majed voice', nativeHumanReview: 'pending', base, clips };
+  await fs.writeFile('/tmp/gogo-opening-audio-evidence.json', JSON.stringify(result, null, 2) + '\n');
+  console.log(JSON.stringify({ ...result, clips: undefined }));
+} finally { await browser.close(); }

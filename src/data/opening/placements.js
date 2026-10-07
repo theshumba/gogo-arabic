@@ -51,7 +51,7 @@ export function buildOpeningPlacements() {
       const X = object.x * 16, Y = object.y * 16, base = Y + (object.h || 1) * 16, width = (object.w || 1) * 16;
       map.interactions.push({ ...object, bounds: { x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 } });
       if (object.solid !== false && !object.on && !object.ground && !object.wall) map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
-      if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
+      if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', word: 'bab', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
       switch (object.kind) {
         case 'window': place(object, 'window', X - 8, 2, 0); break;
         case 'mumsign': place(object, 'mumsign', X - 7, 9, 0); break;

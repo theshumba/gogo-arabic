@@ -7,6 +7,9 @@ import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import { LETTERS } from '../../../experiments/five/shared/data.js';
 import { letterFor } from '../../../experiments/five/shared/learning.js';
+import { IS_DEMO } from '../../services/playMode.js';
+import { setOpeningPosition } from '../../store/slices/openingSlice.js';
+import { freshOpeningLearning, nextOpeningLetter, openingDueWords } from '../../data/opening/learning.js';
 
 const directionRows = { down: 0, left: 1, right: 2, up: 3 };
 const assetRoot = `${import.meta.env.BASE_URL}assets/opening/`;
@@ -30,7 +33,7 @@ export class OpeningScene extends Phaser.Scene {
     this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE');
     this.input.on('pointerdown', (pointer) => this.tap(Math.floor(pointer.worldX / 16), Math.floor(pointer.worldY / 16)));
     this.commandHandler = ({ command, map, position }) => {
-      if (command === 'close') { this.frozen = false; this.refreshFacts(); }
+      if (command === 'close') { this.frozen = false; this.lastInteraction = null; this.refreshFacts(); }
       if (command === 'freeze') { this.frozen = true; this.walker.path = []; }
       if (command === 'talk') this.talk();
       if (command === 'travel' && OPENING_PLACEMENTS.maps[map]) this.enter(map, position || OPENING_PLACEMENTS.maps[map].start);
@@ -39,15 +42,15 @@ export class OpeningScene extends Phaser.Scene {
     this.resizeHandler = () => this.fitCamera();
     this.scale.on('resize', this.resizeHandler);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, this.shutdown, this);
-    const saved = store.getState().demo.opening || DEMO_OPENING_DEFAULT;
+    const saved = this.openingSave;
     this.enter(OPENING_PLACEMENTS.maps[saved.map] ? saved.map : 'bedroom', saved.position);
   }
   refreshFacts() {
-    const facts = store.getState().demo.opening?.facts || {};
+    const facts = this.openingSave.facts || {};
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    const facts = store.getState().demo.opening?.facts || {};
+    const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
     if (openingBlocked(map, point.x, point.y)) {
@@ -76,7 +79,7 @@ export class OpeningScene extends Phaser.Scene {
     this.breadArt = this.add.image(0, 0, 'opening:bread').setOrigin(0).setVisible(Boolean(facts.bread && !facts.delivered));
     this.displays.push(this.playerArt, this.breadArt);
     this.fitCamera(); this.drawPlayer();
-    store.dispatch(setDemoOpeningPosition({ map: id, position: point }));
+    this.savePosition(id, point);
     EventBus.emit(EVENTS.OPENING_READY, { map: id, name: map.name });
   }
   fitCamera() {
@@ -98,7 +101,7 @@ export class OpeningScene extends Phaser.Scene {
     camera.centerOn(focusX, focusY);
   }
   arrived(position) {
-    store.dispatch(setDemoOpeningPosition({ map: this.map.id, position }));
+    this.savePosition(this.map.id, position);
     const portal = this.map.interactions.find((item) => item.warp && !item.locked && position.x === item.x && position.y === item.y);
     if (portal) { this.portal(portal); return; }
     if (!this.walker.path.length && this.nextInteraction) {
@@ -109,15 +112,26 @@ export class OpeningScene extends Phaser.Scene {
     const person = this.map.people.find((item) => item.x === x && item.y === y);
     if (person) return { ...person, kind: 'person', bounds: { x, y, width: 1, height: 1 } };
     const items = this.map.interactions.filter((item) => x >= item.bounds.x && y >= item.bounds.y && x < item.bounds.x + item.bounds.width && y < item.bounds.y + item.bounds.height);
-    return items.find((item) => item.warp) || items.find((item) => item.on) || items.find((item) => item.word || item.sign || item.teach) || items[0];
+    return items.find((item) => item.warp) || items.find((item) => item.kind === 'door') || items.find((item) => item.on) || items.find((item) => item.word || item.sign || item.teach) || items[0];
   }
   interact(target) {
     if (this.frozen || this.walker.motion || !target) return;
     if (target.warp && !target.locked) { this.portal(target); return; }
     this.frozen = true;
+    this.lastInteraction = target;
     EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id });
   }
   portal(target) {
+    if (!IS_DEMO) {
+      const opening = this.openingSave;
+      const emit = (extra) => { this.frozen = true; EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id, ...extra }); };
+      if (this.map.id === 'bedroom' && !opening.profile) { emit({ profileQuestion: true, deferredWarp: true }); return; }
+      if (target.gate && !opening.facts.errand) { emit({ gateMessage: 'Go and see Mum before leaving for the bakery.' }); return; }
+      const word = nextOpeningLetter(opening, 'bab') ? 'bab' : target.warp.to === 'downstairs' && nextOpeningLetter(opening, 'bayt') ? 'bayt' : null;
+      const step = word && nextOpeningLetter(opening, word);
+      if (step && !target.kind.startsWith('stairs')) { emit({ word, deferredWarp: true, letterIndex: LETTERS.indexOf(step) }); return; }
+      this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir }); return;
+    }
     const demo = store.getState().demo;
     const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`]).map((step) => [step.letter, true]));
     const word = letterFor('bab', introduced) ? 'bab' : target.warp.to === 'downstairs' && letterFor('bayt', introduced) ? 'bayt' : null;
@@ -131,7 +145,12 @@ export class OpeningScene extends Phaser.Scene {
     if (this.frozen || this.walker.motion) return;
     const target = this.targetAt(x, y);
     const position = this.walker.position;
-    if (!openingBlocked(this.map, x, y)) { this.nextInteraction = target?.warp ? target : null; this.walker.walkTo({ x, y }, this.map.width, this.map.height); return; }
+    if (!openingBlocked(this.map, x, y)) {
+      this.nextInteraction = target && (target.warp || target.word || target.teach || target.sign) ? target : null;
+      if (!this.walker.walkTo({ x, y }, this.map.width, this.map.height)) this.nextInteraction = null;
+      if (!this.walker.path.length && this.nextInteraction) { const item = this.nextInteraction; this.nextInteraction = null; this.interact(item); }
+      return;
+    }
     if (!target) return;
     const candidates = [];
     for (let tx = target.bounds.x; tx < target.bounds.x + target.bounds.width; tx++) for (let ty = target.bounds.y; ty < target.bounds.y + target.bounds.height; ty++) {
@@ -159,7 +178,13 @@ export class OpeningScene extends Phaser.Scene {
     else if (this.keys.RIGHT.isDown || this.keys.D.isDown) direction = 'right';
     this.walker.tick(delta, direction); this.drawPlayer();
     if (Phaser.Input.Keyboard.JustDown(this.keys.SPACE)) this.talk();
+    if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now() >= (this.nextReviewAt || 0)) {
+      const id = openingDueWords(this.openingSave)[0];
+      if (id) { this.nextReviewAt = Date.now() + 15000; this.interact({ id: `review:${id}`, word: id, review: true, map: this.map.id }); }
+    }
   }
+  get openingSave() { return IS_DEMO ? store.getState().demo.opening || DEMO_OPENING_DEFAULT : store.getState().opening || freshOpeningLearning(); }
+  savePosition(map, position) { store.dispatch((IS_DEMO ? setDemoOpeningPosition : setOpeningPosition)({ map, position })); }
   shutdown() {
     EventBus.off(EVENTS.OPENING_COMMAND, this.commandHandler);
     this.scale.off('resize', this.resizeHandler);

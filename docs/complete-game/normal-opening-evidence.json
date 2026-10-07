@@ -1,0 +1,451 @@
+{
+  "authority": "Disposable Firefox exercise of the local connected opening. This is not a learner assessment or measured play duration.",
+  "normalProfiles": [
+    {
+      "browser": "Firefox",
+      "viewports": [
+        [
+          390,
+          844
+        ],
+        [
+          1280,
+          800
+        ]
+      ],
+      "profile": "beginner",
+      "freshTitleEntry": true,
+      "realTapJourney": true,
+      "taught": [
+        "bab",
+        "bayt",
+        "bir",
+        "birka",
+        "daqiq",
+        "furn",
+        "jamal",
+        "jarra",
+        "khubz",
+        "maa",
+        "nakhla",
+        "sakhra",
+        "tamr",
+        "tawila",
+        "zabib",
+        "zahra"
+      ],
+      "sixLetters": true,
+      "readingSign": true,
+      "syntheticMicrophoneRecordingAndReplay": true,
+      "microphoneTracksEndedBeforeReload": true,
+      "microphoneDenialAllowsContinue": false,
+      "optionalSpeechNeverScored": true,
+      "wordModalitiesSeparate": true,
+      "modelPlaybackMockedForStoryRun": true,
+      "delayedReadinessTestClock": true,
+      "perfectCalmTrial": true,
+      "reloadMidTrial": true,
+      "roadOpened": true,
+      "duplicateTrialConsequencePrevented": true,
+      "legacyCampaignFieldsUnchangedDuringOpening": true,
+      "failedArtPreservesOpening": true,
+      "returnsAfterFailedArt": true,
+      "errors": [],
+      "screenshots": "/tmp/gogo-opening-normal-beginner"
+    },
+    {
+      "browser": "Firefox",
+      "viewport": [
+        390,
+        844
+      ],
+      "profile": "letters",
+      "freshTitleEntry": true,
+      "realTapJourney": true,
+      "taught": [
+        "bab",
+        "bayt",
+        "bir",
+        "birka",
+        "daqiq",
+        "furn",
+        "jamal",
+        "jarra",
+        "khubz",
+        "maa",
+        "nakhla",
+        "sakhra",
+        "tamr",
+        "tawila",
+        "zabib",
+        "zahra"
+      ],
+      "sixLetters": false,
+      "readingSign": true,
+      "syntheticMicrophoneRecordingAndReplay": false,
+      "microphoneTracksEndedBeforeReload": false,
+      "microphoneDenialAllowsContinue": true,
+      "optionalSpeechNeverScored": true,
+      "wordModalitiesSeparate": true,
+      "modelPlaybackMockedForStoryRun": true,
+      "delayedReadinessTestClock": true,
+      "perfectCalmTrial": true,
+      "reloadMidTrial": true,
+      "roadOpened": true,
+      "legacyCampaignFieldsUnchanged": true,
+      "errors": [],
+      "screenshots": "/tmp/gogo-opening-normal-letters"
+    },
+    {
+      "browser": "Firefox",
+      "viewport": [
+        390,
+        844
+      ],
+      "profile": "reader",
+      "freshTitleEntry": true,
+      "realTapJourney": true,
+      "taught": [
+        "bab",
+        "bayt",
+        "bir",
+        "birka",
+        "daqiq",
+        "furn",
+        "jamal",
+        "jarra",
+        "khubz",
+        "maa",
+        "nakhla",
+        "sakhra",
+        "tamr",
+        "tawila",
+        "zabib",
+        "zahra"
+      ],
+      "sixLetters": false,
+      "readingSign": true,
+      "syntheticMicrophoneRecordingAndReplay": true,
+      "microphoneTracksEndedBeforeReload": true,
+      "microphoneDenialAllowsContinue": false,
+      "optionalSpeechNeverScored": true,
+      "wordModalitiesSeparate": true,
+      "modelPlaybackMockedForStoryRun": true,
+      "delayedReadinessTestClock": true,
+      "perfectCalmTrial": true,
+      "reloadMidTrial": true,
+      "roadOpened": true,
+      "legacyCampaignFieldsUnchanged": true,
+      "errors": [],
+      "screenshots": "/tmp/gogo-opening-normal-reader"
+    }
+  ],
+  "originalSaveImport": {
+    "browser": "Firefox",
+    "directOriginalImport": true,
+    "fileImport": true,
+    "originalProgressFileDownload": true,
+    "invalidFileLeavesProgressUnchanged": true,
+    "restoresPreviousOpening": true,
+    "reloadWhileCarryingImportedBread": true,
+    "importedStrongFlagsCreateNoFSRS": true,
+    "campaignAndOriginalSavesUnchanged": true,
+    "errors": []
+  },
+  "audio": {
+    "browser": "Firefox",
+    "actualMediaPlayback": true,
+    "muted": true,
+    "playbackRate": 4,
+    "clipsDecodedAndEnded": 42,
+    "source": "Existing generated macOS Majed voice",
+    "nativeHumanReview": "pending",
+    "base": "http://127.0.0.1:3131",
+    "clips": [
+      {
+        "id": "sarir",
+        "duration": 1.021678,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/sarir.m4a"
+      },
+      {
+        "id": "kitab",
+        "duration": 0.928798,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/kitab.m4a"
+      },
+      {
+        "id": "nafidha",
+        "duration": 0.882358,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/nafidha.m4a"
+      },
+      {
+        "id": "misbah",
+        "duration": 1.114557,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/misbah.m4a"
+      },
+      {
+        "id": "khizana",
+        "duration": 0.928798,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/khizana.m4a"
+      },
+      {
+        "id": "nabta",
+        "duration": 0.789478,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/nabta.m4a"
+      },
+      {
+        "id": "tawila",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/tawila.m4a"
+      },
+      {
+        "id": "tamr",
+        "duration": 0.743038,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/tamr.m4a"
+      },
+      {
+        "id": "maa",
+        "duration": 0.835918,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/maa.m4a"
+      },
+      {
+        "id": "jarra",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/jarra.m4a"
+      },
+      {
+        "id": "bab",
+        "duration": 0.789478,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/bab.m4a"
+      },
+      {
+        "id": "bayt",
+        "duration": 0.835918,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/bayt.m4a"
+      },
+      {
+        "id": "bir",
+        "duration": 0.835918,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/bir.m4a"
+      },
+      {
+        "id": "nakhla",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/nakhla.m4a"
+      },
+      {
+        "id": "birka",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/birka.m4a"
+      },
+      {
+        "id": "zahra",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/zahra.m4a"
+      },
+      {
+        "id": "jamal",
+        "duration": 0.882358,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/jamal.m4a"
+      },
+      {
+        "id": "sakhra",
+        "duration": 0.743038,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/sakhra.m4a"
+      },
+      {
+        "id": "furn",
+        "duration": 0.789478,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/furn.m4a"
+      },
+      {
+        "id": "daqiq",
+        "duration": 1.021678,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/daqiq.m4a"
+      },
+      {
+        "id": "khubz",
+        "duration": 0.882358,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/khubz.m4a"
+      },
+      {
+        "id": "zabib",
+        "duration": 0.835918,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/zabib.m4a"
+      },
+      {
+        "id": "sabah",
+        "duration": 1.532517,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/sabah.m4a"
+      },
+      {
+        "id": "sabahReply",
+        "duration": 1.439637,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/sabahReply.m4a"
+      },
+      {
+        "id": "salam",
+        "duration": 1.857596,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/salam.m4a"
+      },
+      {
+        "id": "salamReply",
+        "duration": 1.950476,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/salamReply.m4a"
+      },
+      {
+        "id": "shukran",
+        "duration": 0.928798,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/shukran.m4a"
+      },
+      {
+        "id": "wantBread",
+        "duration": 2.275555,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/wantBread.m4a"
+      },
+      {
+        "id": "wantWater",
+        "duration": 2.182675,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/wantWater.m4a"
+      },
+      {
+        "id": "tafaddali",
+        "duration": 1.114557,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/tafaddali.m4a"
+      },
+      {
+        "id": "village",
+        "duration": 1.532517,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/village.m4a"
+      },
+      {
+        "id": "bayti",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/bayti.m4a"
+      },
+      {
+        "id": "maadha",
+        "duration": 1.532517,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/maadha.m4a"
+      },
+      {
+        "id": "hadhaKhubz",
+        "duration": 3.297233,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/hadhaKhubz.m4a"
+      },
+      {
+        "id": "shukranJazilan",
+        "duration": 1.718276,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/shukranJazilan.m4a"
+      },
+      {
+        "id": "tariqTrial",
+        "duration": 5.572789,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/tariqTrial.m4a"
+      },
+      {
+        "id": "l_kha",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/l_kha.m4a"
+      },
+      {
+        "id": "l_ba",
+        "duration": 0.650158,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/l_ba.m4a"
+      },
+      {
+        "id": "l_zay",
+        "duration": 0.650158,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/l_zay.m4a"
+      },
+      {
+        "id": "l_alif",
+        "duration": 0.603718,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/l_alif.m4a"
+      },
+      {
+        "id": "l_ya",
+        "duration": 0.696598,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/l_ya.m4a"
+      },
+      {
+        "id": "l_ta",
+        "duration": 0.557278,
+        "ended": true,
+        "source": "http://127.0.0.1:3131/assets/opening/audio/l_ta.m4a"
+      }
+    ]
+  },
+  "unitEvidence": {
+    "files": 11,
+    "tests": 73,
+    "result": "passed"
+  },
+  "buildEvidence": {
+    "rootBuild": "effaf0cf31eb",
+    "githubPagesPathBuild": "617c55db2329",
+    "result": "passed"
+  },
+  "qualifiedLanguageReview": "pending",
+  "nativeHumanRecordings": "pending",
+  "realPhoneAndController": "not exercised",
+  "worldIntegration": "Four places in Palm Village; wider Oasis and campaign curriculum connection remain incomplete.",
+  "productionPathExercise": {
+    "browser": "Firefox",
+    "localProductionBuild": true,
+    "basePath": "/gogo-arabic/",
+    "openingArtAndVoiceRequests": 180,
+    "allOpeningRequestsSuccessful": true,
+    "audioPartialResponses": 0,
+    "cachedRevalidations": 1,
+    "fourDemoPlacesVisited": true,
+    "normalFreshEntryProfiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "actualMutedModelPlayback": true,
+    "practiseModalityMatchesProfile": true,
+    "errors": []
+  }
+}

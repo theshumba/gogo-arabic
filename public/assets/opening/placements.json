@@ -258,6 +258,11 @@
       "h": 16,
       "path": "assets/opening/wardrobe.png"
     },
+    "water-bowl": {
+      "w": 9,
+      "h": 10,
+      "path": "assets/opening/water-bowl.png"
+    },
     "well": {
       "w": 32,
       "h": 48,
@@ -2027,6 +2032,7 @@
         {
           "id": "home:door:3",
           "kind": "door",
+          "word": "bab",
           "x": 3,
           "y": 7,
           "to": "downstairs",
@@ -2080,6 +2086,7 @@
         {
           "id": "bakery:door:19",
           "kind": "door",
+          "word": "bab",
           "x": 19,
           "y": 8,
           "to": "bakery",
@@ -2102,6 +2109,7 @@
         {
           "id": "bakery:door:16",
           "kind": "door",
+          "word": "bab",
           "x": 16,
           "y": 8,
           "locked": "The storeroom door. It is locked.",
@@ -2139,6 +2147,7 @@
         {
           "id": "neighbour:door:3",
           "kind": "door",
+          "word": "bab",
           "x": 3,
           "y": 16,
           "locked": "The door is shut. Hassan is outside somewhere.",
@@ -3059,5 +3068,105 @@
     "layla",
     "noor",
     "jaddah"
-  ]
+  ],
+  "wordIcons": {
+    "sarir": {
+      "asset": "bed",
+      "crop": null
+    },
+    "kitab": {
+      "asset": "bookshelf",
+      "crop": null
+    },
+    "nafidha": {
+      "asset": "window",
+      "crop": null
+    },
+    "misbah": {
+      "asset": "lamp",
+      "crop": null
+    },
+    "khizana": {
+      "asset": "wardrobe",
+      "crop": null
+    },
+    "nabta": {
+      "asset": "plant",
+      "crop": null
+    },
+    "tawila": {
+      "asset": "table",
+      "crop": null
+    },
+    "tamr": {
+      "asset": "dates",
+      "crop": null
+    },
+    "maa": {
+      "asset": "water-bowl",
+      "crop": null
+    },
+    "jarra": {
+      "asset": "jar",
+      "crop": null
+    },
+    "bab": {
+      "asset": "house-blue",
+      "crop": [
+        14,
+        50,
+        20,
+        28
+      ]
+    },
+    "bayt": {
+      "asset": "house-blue",
+      "crop": null
+    },
+    "bir": {
+      "asset": "well",
+      "crop": null
+    },
+    "nakhla": {
+      "asset": "palm",
+      "crop": null
+    },
+    "birka": {
+      "asset": "pond9",
+      "crop": null
+    },
+    "zahra": {
+      "asset": "flower",
+      "crop": null
+    },
+    "jamal": {
+      "asset": "camel-rest",
+      "crop": null
+    },
+    "sakhra": {
+      "asset": "rock",
+      "crop": null
+    },
+    "furn": {
+      "asset": "oven",
+      "crop": [
+        0,
+        0,
+        32,
+        48
+      ]
+    },
+    "daqiq": {
+      "asset": "sack",
+      "crop": null
+    },
+    "khubz": {
+      "asset": "bread",
+      "crop": null
+    },
+    "zabib": {
+      "asset": "raisins",
+      "crop": null
+    }
+  }
 }

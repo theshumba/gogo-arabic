@@ -1,0 +1,175 @@
+{
+  "source": "experiments/five/tools/make-audio.mjs",
+  "voice": "macOS Majed, generated development audio",
+  "nativeReviewed": false,
+  "entries": {
+    "sarir": {
+      "file": "sarir.m4a",
+      "ar": "سَرِيرٌ"
+    },
+    "kitab": {
+      "file": "kitab.m4a",
+      "ar": "كِتَابٌ"
+    },
+    "nafidha": {
+      "file": "nafidha.m4a",
+      "ar": "نَافِذَةٌ"
+    },
+    "misbah": {
+      "file": "misbah.m4a",
+      "ar": "مِصْبَاحٌ"
+    },
+    "khizana": {
+      "file": "khizana.m4a",
+      "ar": "خِزَانَةٌ"
+    },
+    "nabta": {
+      "file": "nabta.m4a",
+      "ar": "نَبْتَةٌ"
+    },
+    "tawila": {
+      "file": "tawila.m4a",
+      "ar": "طَاوِلَةٌ"
+    },
+    "tamr": {
+      "file": "tamr.m4a",
+      "ar": "تَمْرٌ"
+    },
+    "maa": {
+      "file": "maa.m4a",
+      "ar": "مَاءٌ"
+    },
+    "jarra": {
+      "file": "jarra.m4a",
+      "ar": "جَرَّةٌ"
+    },
+    "bab": {
+      "file": "bab.m4a",
+      "ar": "بَابٌ"
+    },
+    "bayt": {
+      "file": "bayt.m4a",
+      "ar": "بَيْتٌ"
+    },
+    "bir": {
+      "file": "bir.m4a",
+      "ar": "بِئْرٌ"
+    },
+    "nakhla": {
+      "file": "nakhla.m4a",
+      "ar": "نَخْلَةٌ"
+    },
+    "birka": {
+      "file": "birka.m4a",
+      "ar": "بِرْكَةٌ"
+    },
+    "zahra": {
+      "file": "zahra.m4a",
+      "ar": "زَهْرَةٌ"
+    },
+    "jamal": {
+      "file": "jamal.m4a",
+      "ar": "جَمَلٌ"
+    },
+    "sakhra": {
+      "file": "sakhra.m4a",
+      "ar": "صَخْرَةٌ"
+    },
+    "furn": {
+      "file": "furn.m4a",
+      "ar": "فُرْنٌ"
+    },
+    "daqiq": {
+      "file": "daqiq.m4a",
+      "ar": "دَقِيقٌ"
+    },
+    "khubz": {
+      "file": "khubz.m4a",
+      "ar": "خُبْزٌ"
+    },
+    "zabib": {
+      "file": "zabib.m4a",
+      "ar": "زَبِيبٌ"
+    },
+    "sabah": {
+      "file": "sabah.m4a",
+      "ar": "صَبَاحُ الْخَيْرِ"
+    },
+    "sabahReply": {
+      "file": "sabahReply.m4a",
+      "ar": "صَبَاحُ النُّورِ"
+    },
+    "salam": {
+      "file": "salam.m4a",
+      "ar": "السَّلَامُ عَلَيْكُمْ"
+    },
+    "salamReply": {
+      "file": "salamReply.m4a",
+      "ar": "وَعَلَيْكُمُ السَّلَامُ"
+    },
+    "shukran": {
+      "file": "shukran.m4a",
+      "ar": "شُكْرًا"
+    },
+    "wantBread": {
+      "file": "wantBread.m4a",
+      "ar": "أُرِيدُ خُبْزًا مِنْ فَضْلِكِ"
+    },
+    "wantWater": {
+      "file": "wantWater.m4a",
+      "ar": "أُرِيدُ مَاءً مِنْ فَضْلِكِ"
+    },
+    "tafaddali": {
+      "file": "tafaddali.m4a",
+      "ar": "تَفَضَّلِي"
+    },
+    "village": {
+      "file": "village.m4a",
+      "ar": "قَرْيَةُ النَّخِيلِ"
+    },
+    "bayti": {
+      "file": "bayti.m4a",
+      "ar": "بَيْتِي"
+    },
+    "maadha": {
+      "file": "maadha.m4a",
+      "ar": "مَاذَا تُرِيدِينَ؟"
+    },
+    "hadhaKhubz": {
+      "file": "hadhaKhubz.m4a",
+      "ar": "تَفَضَّلِي، هٰذَا خُبْزٌ طَازَجٌ"
+    },
+    "shukranJazilan": {
+      "file": "shukranJazilan.m4a",
+      "ar": "شُكْرًا جَزِيلًا"
+    },
+    "tariqTrial": {
+      "file": "tariqTrial.m4a",
+      "ar": "إِذَا عَرَفْتِ كَلِمَاتِ الْقَرْيَةِ كُلَّهَا، فَتَحْتُ لَكِ الطَّرِيقَ"
+    },
+    "l_kha": {
+      "file": "l_kha.m4a",
+      "ar": "خَاء"
+    },
+    "l_ba": {
+      "file": "l_ba.m4a",
+      "ar": "بَاء"
+    },
+    "l_zay": {
+      "file": "l_zay.m4a",
+      "ar": "زَاي"
+    },
+    "l_alif": {
+      "file": "l_alif.m4a",
+      "ar": "أَلِف"
+    },
+    "l_ya": {
+      "file": "l_ya.m4a",
+      "ar": "يَاء"
+    },
+    "l_ta": {
+      "file": "l_ta.m4a",
+      "ar": "تَاء"
+    }
+  }
+}

@@ -6,7 +6,7 @@ const EVIDENCE_SLICES = new Set([
   'foundation', 'achievements', 'dailyGoals', 'dailyQuest', 'grammar', 'cefrProgress',
   'analytics', 'analyticsEventQueue', 'extendedAnalytics', 'placement', 'reading',
   'writing', 'conversation', 'phonetics', 'idiom', 'leaderboard', 'microReview',
-  'stats', 'miniGames', 'skillTree',
+  'stats', 'miniGames', 'skillTree', 'opening',
 ]);
 const EVIDENCE_ACTIONS = new Set([
   'player/addXP', 'player/incrementWordsLearned', 'player/updateStreak',

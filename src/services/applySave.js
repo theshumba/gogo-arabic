@@ -1,4 +1,5 @@
-import { PLAY_MODE, modeURL } from './playMode.js';
+import { PLAY_MODE, IS_DEMO, modeURL } from './playMode.js';
+import { freshOpeningLearning } from '../data/opening/learning.js';
 import { store, persistor } from '../store/store.js';
 import { loadSave } from '../store/loadSave.js';
 
@@ -8,9 +9,11 @@ import { loadSave } from '../store/loadSave.js';
  * @param {object} data - decoded, migrated slice data from a slot or backup file
  */
 export async function applySave(data) {
-  store.dispatch(loadSave(data));
+  const opening = data.opening || freshOpeningLearning();
+  store.dispatch(loadSave({ ...data, opening }));
   await persistor.flush();
-  window.location.assign(modeURL(PLAY_MODE, 'game'));
+  const destination = !IS_DEMO && opening.started && !opening.facts.roadOpen ? 'opening' : 'game';
+  window.location.assign(modeURL(PLAY_MODE, destination));
 }
 
 /**
