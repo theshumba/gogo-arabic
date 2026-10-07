@@ -9,6 +9,8 @@ import { ZONES, ZONE_ORDER } from '../data/zones.js';
 import quests from '../data/quests.json';
 import { loadSave } from '../store/loadSave.js';
 import { createFreshGameState } from '../store/store.js';
+import { addResource } from '../store/slices/craftingSlice.js';
+import { RESOURCES } from '../data/resources.js';
 
 export const BUILT_WORLDS = ZONE_ORDER.slice(0, 8);
 export const DEMO_MOMENTS = BUILT_WORLDS.map((id) => ({
@@ -30,6 +32,10 @@ export function replenishDemo(store) {
   if (!IS_DEMO) return;
   const amount = Math.max(0, 10000 - store.getState().player.dirhams);
   if (amount) store.dispatch(addDirhams(amount));
+  for (const resourceId of Object.keys(RESOURCES)) {
+    const owned = store.getState().crafting.resources.find((entry) => entry.resourceId === resourceId && entry.quality === 'common')?.quantity || 0;
+    if (owned < 99) store.dispatch(addResource({ resourceId, quantity: 99 - owned, quality: 'common' }));
+  }
 }
 
 // Use the actual quest transition and world-state middleware, once. No quiz-pass or FSRS action.

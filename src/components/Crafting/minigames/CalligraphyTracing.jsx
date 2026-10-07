@@ -5,6 +5,7 @@
  * accuracy calculated via pixel overlap comparison.
  */
 
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { RECIPES } from '../../../data/recipes.js';
@@ -367,6 +368,7 @@ export default function CalligraphyTracing({ recipeId, professionLevel, onComple
           Cancel
         </button>
       </div>
+      <DemoCheckActions answer={targetLetter} checkId={`craft:${recipeId}`} onContinue={() => onComplete(null)} onSkip={() => onComplete(null)} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this activity for the demo" />
     </motion.div>
   );
 }

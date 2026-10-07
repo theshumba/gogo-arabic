@@ -6,6 +6,7 @@
  * Difficulty scales with profession level.
  */
 
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
 import { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { RESOURCES } from '../../../data/resources.js';
@@ -358,6 +359,7 @@ export default function DirectionalPlacement({ recipeId, professionLevel, onComp
           )}
         </motion.div>
       </AnimatePresence>
+      <DemoCheckActions answer={currentTask ? `Row ${currentTask.targetRow + 1}, column ${currentTask.targetCol + 1}` : ''} checkId={`craft:${recipeId}`} onContinue={() => onComplete(null)} onSkip={() => onComplete(null)} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this activity for the demo" />
     </div>
   );
 }

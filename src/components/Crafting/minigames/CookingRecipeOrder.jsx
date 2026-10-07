@@ -5,6 +5,7 @@
  * Accuracy based on first-try correct selections.
  */
 
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
 import { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { RECIPES } from '../../../data/recipes.js';
@@ -282,6 +283,7 @@ export default function CookingRecipeOrder({ recipeId, professionLevel, onComple
       <button onClick={onCancel} className={styles.cancelButton}>
         Cancel
       </button>
+      <DemoCheckActions answer={correctOrder.map((ingredient) => ingredient.nameArabic).join(' → ')} checkId={`craft:${recipeId}`} onContinue={() => onComplete(null)} onSkip={() => onComplete(null)} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this activity for the demo" />
     </motion.div>
   );
 }

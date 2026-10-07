@@ -5,13 +5,13 @@
  * handles completion callbacks with quality/XP/inventory dispatch.
  */
 
-import { useState, useCallback, useEffect } from 'react';
-import { useDispatch, useSelector } from 'react-redux';
+import { useState, useCallback, useEffect, useRef } from 'react';
+import { useDispatch, useSelector, useStore } from 'react-redux';
 import { motion } from 'framer-motion';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import { calculateCraftQuality, calculateXPGain } from '../../utils/craftingLogic.js';
-import { craftItem, addProfessionXP, removeResource } from '../../store/slices/craftingSlice.js';
+import { craftItem, addProfessionXP, removeResource, addResource } from '../../store/slices/craftingSlice.js';
 import { addItem } from '../../store/slices/inventorySlice.js';
 import { RECIPES } from '../../data/recipes.js';
 import { PROFESSIONS } from '../../data/professions.js';
@@ -25,6 +25,8 @@ import PatternMatching from './minigames/PatternMatching.jsx';
 import DirectionalPlacement from './minigames/DirectionalPlacement.jsx';
 
 import styles from './CraftingMiniGame.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
 
 const reduceMotion =
   typeof window !== 'undefined' &&
@@ -59,6 +61,8 @@ const QUALITY_COLORS = {
  */
 export default function CraftingMiniGame({ professionId, recipeId, onComplete, onCancel }) {
   const dispatch = useDispatch();
+  const store = useStore();
+  const completed = useRef(false);
   const [phase, setPhase] = useState('playing'); // 'playing' | 'result'
   const [result, setResult] = useState(null); // { quality, accuracy, xpGained, itemId, itemQuantity }
 
@@ -96,25 +100,32 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
    */
   const handleMiniGameComplete = useCallback(
     (accuracy) => {
+      if (completed.current) return;
       if (!recipe) {
         console.error('[CraftingMiniGame] Invalid recipe:', recipeId);
         return;
       }
+      completed.current = true;
 
       // 1. Calculate quality based on accuracy
-      const quality = calculateCraftQuality(accuracy);
+      const quality = IS_DEMO ? 'demo' : calculateCraftQuality(accuracy);
 
       // 2. Calculate XP gain with accuracy multiplier
-      const xpGained = calculateXPGain(recipe.xpGain, accuracy);
+      const xpGained = IS_DEMO ? 0 : calculateXPGain(recipe.xpGain, accuracy);
+      if (IS_DEMO) dispatch(completeDemoCheck(`craft:${recipeId}`));
 
       // 3. Dispatch craftItem (increments craft count)
       dispatch(craftItem({ recipeId, quality }));
 
       // 4. Dispatch addProfessionXP
-      dispatch(addProfessionXP({ professionId, xp: xpGained }));
+      if (!IS_DEMO) dispatch(addProfessionXP({ professionId, xp: xpGained }));
 
       // 5. Remove consumed ingredients
       recipe.ingredients.forEach((ingredient) => {
+        if (IS_DEMO) {
+          const owned = store.getState().crafting.resources.find((entry) => entry.resourceId === ingredient.resourceId && entry.quality === 'common')?.quantity || 0;
+          if (owned < ingredient.quantity) dispatch(addResource({ resourceId: ingredient.resourceId, quantity: ingredient.quantity - owned, quality: 'common' }));
+        }
         dispatch(
           removeResource({
             resourceId: ingredient.resourceId,
@@ -125,7 +136,8 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
       });
 
       // 6. Add crafted item to inventory
-      dispatch(
+      if (recipe.result.resourceId) dispatch(addResource({ resourceId: recipe.result.resourceId, quantity: recipe.result.quantity, quality: 'common' }));
+      else dispatch(
         addItem({
           itemId: recipe.result.itemId,
           quantity: recipe.result.quantity,
@@ -136,7 +148,8 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
       EventBus.emit(EVENTS.CRAFTING_ITEM_CRAFTED, {
         recipeId,
         quality,
-        accuracy,
+        accuracy: IS_DEMO ? null : accuracy,
+        demo: IS_DEMO,
       });
 
       // 8. Emit SFX based on quality
@@ -149,14 +162,14 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
       // 9. Store result and show result screen
       setResult({
         quality,
-        accuracy,
+        accuracy: IS_DEMO ? null : accuracy,
         xpGained,
         itemId: recipe.result.itemId,
         itemQuantity: recipe.result.quantity,
       });
       setPhase('result');
     },
-    [dispatch, professionId, recipe, recipeId]
+    [dispatch, professionId, recipe, recipeId, store]
   );
 
   /**
@@ -195,7 +208,8 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
 
   return (
     <motion.div
-      className={styles.overlay}
+      data-testid="crafting-minigame"
+      className={`${styles.overlay} ${IS_DEMO ? styles.demoOverlay : ''}`}
       initial={reduceMotion ? { opacity: 1 } : { opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
@@ -217,7 +231,7 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
           animate={{ scale: 1, opacity: 1 }}
           transition={{ duration: reduceMotion ? 0.1 : 0.3 }}
         >
-          <h2 className={styles.resultTitle}>Crafting Complete!</h2>
+          <h2 className={styles.resultTitle}>{IS_DEMO ? 'Demo item prepared' : 'Crafting Complete!'}</h2>
 
           {/* Quality badge */}
           <div
@@ -242,7 +256,7 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
           </div>
 
           {/* XP gained */}
-          <div className={styles.xpGained}>
+          {IS_DEMO ? <p>No practice accuracy or profession XP is recorded.</p> : <><div className={styles.xpGained}>
             <span className={styles.xpLabel}>XP Gained:</span>
             <span className={styles.xpValue}>+{result.xpGained}</span>
           </div>
@@ -252,6 +266,7 @@ export default function CraftingMiniGame({ professionId, recipeId, onComplete, o
             <span className={styles.accuracyLabel}>Accuracy:</span>
             <span className={styles.accuracyValue}>{Math.round(result.accuracy * 100)}%</span>
           </div>
+          </>}
 
           {/* Close button */}
           <button onClick={handleResultClose} className={styles.resultCloseButton}>

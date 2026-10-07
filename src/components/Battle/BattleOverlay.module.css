@@ -113,3 +113,10 @@
   background: #2196F3;
   transition: width 0.3s ease;
 }
+.demoActions {
+  position: absolute;
+  top: 60px;
+  right: 12px;
+  max-width: min(400px, calc(100vw - 24px));
+  pointer-events: auto;
+}

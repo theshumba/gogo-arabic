@@ -1,5 +1,5 @@
 import { useState, useMemo, useEffect } from 'react';
-import { useDispatch } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
 import { addXP } from '../../store/slices/playerSlice.js';
 import { XP_REWARDS } from '../../utils/xpCalculator.js';
 import { shuffle } from '../../utils/shuffle.js';
@@ -7,6 +7,9 @@ import ArabicKeyboard from '../Keyboard/ArabicKeyboard.jsx';
 import HandwritingPractice from './HandwritingPractice.jsx';
 import alphabetData from '../../data/alphabet.json';
 import styles from './AlphabetModule.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 const { letters, groups } = alphabetData;
 
@@ -15,7 +18,8 @@ const STEPS = ['intro', 'forms', 'vowels', 'recognition', 'writing'];
 
 export default function AlphabetModule({ onBack }) {
   const dispatch = useDispatch();
-  const [completedIds, setCompletedIds] = useState(new Set());
+  const demoChecks = useSelector((s) => s.demo.completedChecks);
+  const [completedIds, setCompletedIds] = useState(() => new Set(IS_DEMO ? letters.filter((letter) => demoChecks[`alphabet:${letter.id}`]).map((letter) => letter.id) : []));
   const [selectedGroup, setSelectedGroup] = useState(null);
   const [currentLetterIdx, setCurrentLetterIdx] = useState(0);
   const [step, setStep] = useState(0); // index into STEPS
@@ -48,6 +52,13 @@ export default function AlphabetModule({ onBack }) {
     return shuffle([...distractors, cl]);
   }, [selectedGroup, currentLetterIdx, groupedLetters]);
 
+  const groupLettersList = groupedLetters[selectedGroup] || [];
+  const currentLetter = groupLettersList[currentLetterIdx];
+  // Keep hooks in the same order in both the group and lesson views.
+  useEffect(() => {
+    if (selectedGroup !== null && !currentLetter) setSelectedGroup(null);
+  }, [selectedGroup, currentLetter]);
+
   // Handwriting practice mode
   if (showPractice) {
     return <HandwritingPractice onBack={() => setShowPractice(false)} />;
@@ -68,22 +79,23 @@ export default function AlphabetModule({ onBack }) {
             >
               Practice Writing
             </button>
-            {completedIds.size}/28 letters
+            {completedIds.size}/{letters.length} {IS_DEMO ? 'letter lessons visited in demo' : 'letter lessons'}
           </div>
         </div>
         <div className={styles.body}>
           <div className={styles.groupGrid}>
             {groups.map((g) => {
-              const groupLetters = groupedLetters[g.number] || [];
+              const groupLetters = groupedLetters[g.id] || [];
               const done = groupLetters.filter((l) => completedIds.has(l.id)).length;
               const total = groupLetters.length;
               const isComplete = done === total && total > 0;
               return (
-                <div
-                  key={g.number}
+                <button
+                  type="button"
+                  key={g.id}
                   className={`${styles.groupCard} ${isComplete ? styles.groupCardComplete : ''}`}
                   onClick={() => {
-                    setSelectedGroup(g.number);
+                    setSelectedGroup(g.id);
                     setCurrentLetterIdx(0);
                     setStep(0);
                     setQuizAnswer(null);
@@ -91,14 +103,14 @@ export default function AlphabetModule({ onBack }) {
                     setWritingResult(null);
                   }}
                 >
-                  <div className={styles.groupName}>Group {g.number}: {g.name}</div>
+                  <div className={styles.groupName}>Group {g.id}: {g.name}</div>
                   <div className={styles.groupLetters}>
                     {groupLetters.map((l) => l.letter).join(' ')}
                   </div>
                   <div className={styles.groupProgress}>
                     <div className={styles.groupProgressFill} style={{ width: `${(done / total) * 100}%` }} />
                   </div>
-                </div>
+                </button>
               );
             })}
           </div>
@@ -108,16 +120,6 @@ export default function AlphabetModule({ onBack }) {
   }
 
   // Letter lesson view
-  const groupLettersList = groupedLetters[selectedGroup] || [];
-  const currentLetter = groupLettersList[currentLetterIdx];
-
-  // Guard: if currentLetterIdx overshot the group, reset to group list via effect
-  useEffect(() => {
-    if (selectedGroup !== null && !groupLettersList[currentLetterIdx]) {
-      setSelectedGroup(null);
-    }
-  }, [selectedGroup, groupLettersList, currentLetterIdx]);
-
   if (!currentLetter) {
     return null;
   }
@@ -134,7 +136,8 @@ export default function AlphabetModule({ onBack }) {
       // Letter complete
       if (!completedIds.has(currentLetter.id)) {
         setCompletedIds(new Set([...completedIds, currentLetter.id]));
-        dispatch(addXP(XP_REWARDS.LETTER_LEARNED));
+        if (IS_DEMO) dispatch(completeDemoCheck(`alphabet:${currentLetter.id}`));
+        else dispatch(addXP(XP_REWARDS.LETTER_LEARNED));
       }
       // Next letter or back to group list
       if (currentLetterIdx < groupLettersList.length - 1) {
@@ -156,7 +159,7 @@ export default function AlphabetModule({ onBack }) {
           Back
         </button>
         <div className={styles.title}>
-          {currentLetter.name} — Group {selectedGroup}
+          {currentLetter.name}, Group {selectedGroup}
         </div>
         <div className={styles.headerProgress}>
           {currentLetterIdx + 1}/{groupLettersList.length}
@@ -179,7 +182,7 @@ export default function AlphabetModule({ onBack }) {
           <>
             <div className={styles.bigLetter}>{currentLetter.letter}</div>
             <div className={styles.letterName}>
-              {currentLetter.name} — &ldquo;{currentLetter.transliteration}&rdquo;
+              {currentLetter.name}, &ldquo;{currentLetter.transliteration}&rdquo;
             </div>
             <button className={styles.nextBtn} onClick={goNextStep}>
               Next: Four Forms
@@ -311,6 +314,7 @@ export default function AlphabetModule({ onBack }) {
             )}
           </>
         )}
+        {(currentStep === 'recognition' || currentStep === 'writing') && <DemoCheckActions key={`${currentLetter.id}:${currentStep}`} answer={currentLetter.letter} checkId={`alphabet:${currentLetter.id}:${currentStep}`} onContinue={goNextStep} onSkip={goNextStep} />}
       </div>
     </div>
   );

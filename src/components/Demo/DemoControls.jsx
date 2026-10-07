@@ -4,7 +4,7 @@ import { store, persistor } from '../../store/store.js';
 import { IS_DEMO, modeURL } from '../../services/playMode.js';
 import { BUILT_WORLDS, DEMO_MOMENTS, applyDemoMoment, completeQuestForDemo, replenishDemo } from '../../services/ownerDemo.js';
 import { setDemoProfile } from '../../store/slices/demoSlice.js';
-import { setDemoToolsOpen } from '../../store/slices/uiSlice.js';
+import { setDemoToolsOpen, openRecipeBook } from '../../store/slices/uiSlice.js';
 import { setPaused, advanceTime, selectFormattedTime } from '../../store/slices/timeSlice.js';
 import { ZONES, ZONE_ORDER } from '../../data/zones.js';
 import { INTERIORS } from '../../data/interiors.js';
@@ -92,7 +92,9 @@ export default function DemoControls({ phaserRef }) {
         {localQuests.length > 0 && <><label>Quest in this place<select aria-label="Quest in this place" value={questId || localQuests[0].id} onChange={(e) => setQuestId(e.target.value)}>{localQuests.map((q) => <option key={q.id} value={q.id}>{q.title}</option>)}</select></label>
           <button onClick={() => { completeQuestForDemo(store, localQuests.some((q) => q.id === questId) ? questId : localQuests[0].id); setMessage('Quest bypass recorded for the demo.'); }}>Complete this quest for the demo</button></>}
         <div className={styles.row}><button onClick={() => dispatch(setPaused(!paused))}>{paused ? 'Resume time' : 'Freeze time'}</button><span>{clock}</span><button onClick={() => dispatch(advanceTime(360))}>Advance six hours</button></div>
-        <button onClick={() => { replenishDemo(store); setMessage('Demo coins replenished.'); }}>Replenish demo coins</button>
+        <button onClick={() => { replenishDemo(store); setMessage('Demo coins and craft supplies replenished.'); }}>Replenish demo supplies</button>
+        <button onClick={() => { dispatch(setDemoToolsOpen(false)); dispatch(openRecipeBook()); }}>Open craft activities</button>
+        <div className={styles.row}>{[['alphabet', 'Open alphabet'], ['grammar', 'Open grammar'], ['battle', 'Open word duel']].map(([path, label]) => <button key={path} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', path)); }}>{label}</button>)}</div>
         <button onClick={async () => { await persistor.flush(); window.location.assign(modeURL('demo')); }}>Title and recovery</button>
         {message && <p role="status">{message}</p>}
       </div>

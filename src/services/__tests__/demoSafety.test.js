@@ -2,6 +2,9 @@ import { describe, it, expect, vi } from 'vitest';
 import { scopedStorage, resolvePlayMode } from '../playMode.js';
 import { createDemoGuard } from '../../store/demoGuard.js';
 import { findSafeArrival } from '../../game/systems/safeArrival.js';
+import { configureStore } from '@reduxjs/toolkit';
+import battleReducer, { startBattle, endBattle, recordArabicUsed } from '../../store/slices/battleSlice.js';
+import demoReducer from '../../store/slices/demoSlice.js';
 
 describe('owner demo boundaries', () => {
   it('keeps normal keys byte-for-byte intact through demo reads, writes and reset', () => {
@@ -45,6 +48,21 @@ describe('owner demo boundaries', () => {
     const tile = { x: Math.floor(result.x / 64), y: Math.floor(result.y / 64) };
     expect(blocked.has(`${tile.x},${tile.y}`)).toBe(false);
     expect([result.x % 64, result.y % 64]).toEqual([32, 32]);
+  });
+
+  it('keeps a demo battle consequence without adding accuracy, typed Arabic or reward history', () => {
+    const store = configureStore({ reducer: { battle: battleReducer, demo: demoReducer }, middleware: (getDefault) => getDefault().concat(createDemoGuard(true)) });
+    store.dispatch(startBattle({ bossId: 'library_guardian', bossHP: 100 }));
+    store.dispatch(recordArabicUsed({ word: 'private typed answer', accuracy: 1 }));
+    store.dispatch(endBattle({ victory: true, accuracy: 100, rewards: { xp: 500, dirhams: 300 } }));
+    const first = store.getState();
+    expect(first.battle.bossesDefeated).toEqual(['library_guardian']);
+    expect(first.battle.battleHistory).toEqual([]);
+    expect(first.battle.arabicUsedThisBattle).toEqual([]);
+    expect(first.demo.completedChecks['battle:library_guardian'].evidence).toBe('demo-only');
+    store.dispatch(endBattle({ bossId: 'library_guardian', victory: true, accuracy: 100, rewards: { xp: 500 } }));
+    expect(store.getState().demo.completedChecks).toEqual(first.demo.completedChecks);
+    expect(store.getState().battle.bossesDefeated).toEqual(['library_guardian']);
   });
 
   it('refuses a world with no safe arrival', () => {

@@ -10,6 +10,7 @@ import {
   hasRequiredResources,
 } from '../../utils/craftingLogic.js';
 import styles from './IngredientSelector.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
 
 /**
  * IngredientSelector component
@@ -35,7 +36,8 @@ function IngredientSelector({ recipeId, onCraftAttempt }) {
   // Get displayable ingredients with vocabulary gating
   const displayableIngredients = useMemo(() => {
     if (!recipe) return [];
-    return getDisplayableIngredients(recipeId, fsrsCards, RECIPES, RESOURCES);
+    const ingredients = getDisplayableIngredients(recipeId, fsrsCards, RECIPES, RESOURCES);
+    return IS_DEMO ? ingredients.map((ingredient) => ({ ...ingredient, canUse: true, displayName: RESOURCES[ingredient.resourceId]?.nameArabic || ingredient.resourceId, hint: null })) : ingredients;
   }, [recipeId, fsrsCards, recipe]);
 
   // Check if player has required resources
@@ -60,7 +62,7 @@ function IngredientSelector({ recipeId, onCraftAttempt }) {
 
   // Handle craft click
   const handleCraft = () => {
-    if (canCraft && !hasLockedIngredients) {
+    if (IS_DEMO || (canCraft && !hasLockedIngredients)) {
       onCraftAttempt?.(recipeId);
     }
   };
@@ -165,20 +167,20 @@ function IngredientSelector({ recipeId, onCraftAttempt }) {
       </div>
 
       {/* XP gain */}
-      <div className={styles.xpGain}>
+      {!IS_DEMO && <div className={styles.xpGain}>
         <span className={styles.xpLabel}>XP Gain:</span>
         <span className={styles.xpValue}>+{recipe.xpGain}</span>
-      </div>
+      </div>}
 
       {/* Craft button */}
       <div className={styles.actions}>
         <button
           className={styles.craftButton}
           onClick={handleCraft}
-          disabled={!canCraft || hasLockedIngredients}
+          disabled={!IS_DEMO && (!canCraft || hasLockedIngredients)}
           aria-label="Craft item"
         >
-          {hasLockedIngredients
+          {IS_DEMO ? 'Craft in demo' : hasLockedIngredients
             ? 'Learn Ingredients First'
             : !canCraft
             ? 'Insufficient Resources'

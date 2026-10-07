@@ -11,6 +11,8 @@ import ExerciseStage from './stages/ExerciseStage.jsx';
 import QuizStage from './stages/QuizStage.jsx';
 import CompleteStage from './stages/CompleteStage.jsx';
 import styles from './stages/GrammarStages.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
 
 const XP_REWARDS = { EXERCISE_CORRECT: 5, QUIZ_CORRECT: 10, LESSON_COMPLETE: 50, PERFECT_LESSON: 100 };
 
@@ -128,6 +130,7 @@ export default function GrammarLesson({ lessonId, onBack }) {
       if (currentExerciseIndex < lesson.exercises.length - 1) { setCurrentExerciseIndex(currentExerciseIndex + 1); setMatchedPairs({}); setSelectedMatchIndex(null); } else {
         dispatch(recordExerciseProgress({ lessonId: lesson.id, score: Math.round((exerciseScore / lesson.exercises.length) * 100) }));
         if (lesson.quiz.length === 0) {
+          if (IS_DEMO) dispatch(completeDemoCheck(`grammar:${lesson.id}`));
           const exerciseScorePercent = Math.round((exerciseScore / lesson.exercises.length) * 100);
           dispatch(completeLesson({ lessonId: lesson.id, exerciseScore: exerciseScorePercent, quizScore: 100 }));
           dispatch(addXP(exerciseScore === lesson.exercises.length ? XP_REWARDS.PERFECT_LESSON : XP_REWARDS.LESSON_COMPLETE));
@@ -136,6 +139,7 @@ export default function GrammarLesson({ lessonId, onBack }) {
       }
     } else if (stage === 'quiz') {
       if (currentQuizIndex < lesson.quiz.length - 1) { setCurrentQuizIndex(currentQuizIndex + 1); } else {
+        if (IS_DEMO) dispatch(completeDemoCheck(`grammar:${lesson.id}`));
         const quizScorePercent = Math.round((quizScore / lesson.quiz.length) * 100);
         dispatch(recordQuizProgress({ lessonId: lesson.id, score: quizScorePercent }));
         const exerciseScorePercent = Math.round((exerciseScore / lesson.exercises.length) * 100);
@@ -150,8 +154,8 @@ export default function GrammarLesson({ lessonId, onBack }) {
     case 'explanation': return <ExplanationStage lesson={lesson} formatArabic={formatArabic} onBack={onBack} onNext={() => setStage('examples')} />;
     case 'examples': return <ExamplesStage lesson={lesson} formatArabic={formatArabic} onBack={() => setStage('explanation')} onNext={() => setStage('rules')} />;
     case 'rules': return <RulesStage lesson={lesson} onBack={() => setStage('examples')} onNext={() => setStage('exercises')} />;
-    case 'exercises': return <ExerciseStage lesson={lesson} currentIndex={currentExerciseIndex} score={exerciseScore} answers={exerciseAnswers} matchedPairs={matchedPairs} selectedMatchIndex={selectedMatchIndex} showFeedback={showFeedback} feedbackMessage={feedbackMessage} formatArabic={formatArabic} onAnswerSelect={handleAnswerSelect} onMatchSelect={handleMatchSelect} onNext={handleNext} onQuit={onBack} />;
-    case 'quiz': return <QuizStage lesson={lesson} currentIndex={currentQuizIndex} score={quizScore} answers={quizAnswers} showFeedback={showFeedback} feedbackMessage={feedbackMessage} onAnswerSelect={handleAnswerSelect} onNext={handleNext} onQuit={onBack} />;
+    case 'exercises': return <ExerciseStage key={`${lesson.id}:${currentExerciseIndex}`} lesson={lesson} currentIndex={currentExerciseIndex} score={exerciseScore} answers={exerciseAnswers} matchedPairs={matchedPairs} selectedMatchIndex={selectedMatchIndex} showFeedback={showFeedback} feedbackMessage={feedbackMessage} formatArabic={formatArabic} onAnswerSelect={handleAnswerSelect} onMatchSelect={handleMatchSelect} onNext={handleNext} onQuit={onBack} />;
+    case 'quiz': return <QuizStage key={`${lesson.id}:${currentQuizIndex}`} lesson={lesson} currentIndex={currentQuizIndex} score={quizScore} answers={quizAnswers} showFeedback={showFeedback} feedbackMessage={feedbackMessage} onAnswerSelect={handleAnswerSelect} onNext={handleNext} onQuit={onBack} />;
     case 'complete': return <CompleteStage lesson={lesson} exerciseScore={exerciseScore} quizScore={quizScore} onBack={onBack} />;
     default: return null;
   }

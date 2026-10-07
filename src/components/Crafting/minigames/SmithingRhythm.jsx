@@ -5,6 +5,7 @@
  * Accuracy based on timing precision within window.
  */
 
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { motion } from 'framer-motion';
 import { EventBus } from '../../../utils/eventBus.js';
@@ -311,6 +312,7 @@ export default function SmithingRhythm({ recipeId, professionLevel, onComplete, 
           Cancel
         </button>
       )}
+      <DemoCheckActions answer={'Strike when the pulse lights up.'} checkId={`craft:${recipeId}`} onContinue={() => onComplete(null)} onSkip={() => onComplete(null)} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this activity for the demo" />
     </motion.div>
   );
 }

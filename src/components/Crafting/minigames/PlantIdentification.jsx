@@ -6,6 +6,7 @@
  * Difficulty scales with profession level.
  */
 
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
 import { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { RESOURCES } from '../../../data/resources.js';
@@ -321,6 +322,7 @@ export default function PlantIdentification({ recipeId, professionLevel, onCompl
           )}
         </motion.div>
       </AnimatePresence>
+      <DemoCheckActions answer={RESOURCES[currentQuestion?.targetId]?.nameArabic} checkId={`craft:${recipeId}`} onContinue={() => onComplete(null)} onSkip={() => onComplete(null)} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this activity for the demo" />
     </div>
   );
 }

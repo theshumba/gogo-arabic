@@ -65,6 +65,7 @@ import { CompanionBattleAI } from '../companions/CompanionBattleAI.js';
 import { GrammarComboDetector } from './GrammarComboDetector.js';
 import { CompoundEffectResolver } from './CompoundEffectResolver.js';
 import { MultiTargetManager } from './MultiTargetManager.js';
+import { IS_DEMO } from '../../../services/playMode.js';
 
 const STATES = Object.freeze({
   IDLE: 'IDLE',
@@ -1318,6 +1319,17 @@ export class BattleStateMachine {
       store.dispatch(endBattle(result));
       this.scene.exitBattle(result);
     });
+  }
+
+  completeForDemo() {
+    if (!IS_DEMO || this._demoCompleted) return false;
+    this._demoCompleted = true;
+    this.state = STATES.IDLE;
+    this.magicManager?.resetBattleState();
+    const result = { victory: true, demo: true, accuracy: null, timeElapsed: 0, rewards: { xp: 0, dirhams: 0 }, bossId: store.getState().battle.activeBattle };
+    store.dispatch(endBattle(result));
+    this.scene.exitBattle(result);
+    return true;
   }
 
   _handleDefeat() {

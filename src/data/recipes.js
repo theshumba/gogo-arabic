@@ -1,10 +1,12 @@
 /**
  * recipes.js — Crafting recipe definitions for Phase 31
  *
- * Defines 300+ recipes across 6 professions, distributed across 10 profession levels.
+ * The legacy bank has 100 recipes in calligraphy and cooking. Four starter
+ * entries connect the remaining existing mini-games. Profession depth and
+ * native-language review remain production work.
  * Each recipe specifies ingredients (resourceIds + quantities), result item, and XP gain.
  *
- * Distribution per profession (~50 recipes each):
+ * Distribution in the two legacy banks (50 recipes each):
  * - Levels 1-2: 10 basic recipes (common ingredients)
  * - Levels 3-5: 15 intermediate recipes (uncommon ingredients)
  * - Levels 6-8: 15 advanced recipes (rare ingredients)
@@ -15,6 +17,35 @@
  * RECIPES — Flat object keyed by recipe ID for O(1) lookup
  */
 export const RECIPES = {
+  // Starter activities. Names reuse existing resource/equipment text, not new reviewed Arabic.
+  smith_iron_ingot: {
+    id: 'smith_iron_ingot', professionId: 'blacksmith', nameArabic: 'سبيكة حديدية',
+    nameEnglish: 'Iron Ingot', minLevel: 1,
+    ingredients: [{ resourceId: 'iron_ore', quantity: 3 }, { resourceId: 'coal', quantity: 1 }],
+    result: { itemId: 'iron_ingot', resourceId: 'iron_ingot', quantity: 1, quality: 'common' },
+    xpGain: 10, category: 'materials', reviewStatus: 'pending-native-review',
+  },
+  herbalist_chamomile_bundle: {
+    id: 'herbalist_chamomile_bundle', professionId: 'herbalist', nameArabic: 'بابونج',
+    nameEnglish: 'Sorted Chamomile', minLevel: 1,
+    ingredients: [{ resourceId: 'chamomile', quantity: 3 }],
+    result: { itemId: 'chamomile', resourceId: 'chamomile', quantity: 2, quality: 'common' },
+    xpGain: 10, category: 'materials', reviewStatus: 'pending-native-review',
+  },
+  weaver_simple_kufi: {
+    id: 'weaver_simple_kufi', professionId: 'weaver', nameArabic: 'كوفية بسيطة',
+    nameEnglish: 'Simple Kufi', minLevel: 1,
+    ingredients: [{ resourceId: 'cotton', quantity: 3 }, { resourceId: 'thread_cotton', quantity: 1 }],
+    result: { itemId: 'simple_kufi', quantity: 1, quality: 'common' },
+    xpGain: 10, category: 'clothing', reviewStatus: 'pending-native-review',
+  },
+  builder_bricks: {
+    id: 'builder_bricks', professionId: 'builder', nameArabic: 'طوب',
+    nameEnglish: 'Brick', minLevel: 1,
+    ingredients: [{ resourceId: 'clay', quantity: 3 }, { resourceId: 'mortar', quantity: 1 }],
+    result: { itemId: 'brick', resourceId: 'brick', quantity: 2, quality: 'common' },
+    xpGain: 10, category: 'materials', reviewStatus: 'pending-native-review',
+  },
   // ════════════════════════════════════════════════════════════════════════
   // CALLIGRAPHER RECIPES (50 recipes)
   // ════════════════════════════════════════════════════════════════════════

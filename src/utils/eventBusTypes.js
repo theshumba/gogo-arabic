@@ -216,6 +216,8 @@ export const EVENTS = Object.freeze({
   BATTLE_ARABIC_INPUT: 'react:battle:arabic-input',
   /** React → Phaser: player chose to flee */
   BATTLE_FLEE_REQUESTED: 'react:battle:flee-requested',
+  /** React → Phaser: complete the current encounter in the isolated owner demo. */
+  BATTLE_DEMO_COMPLETE: 'react:battle:demo-complete',
   /** React → Phaser: player used an item */
   BATTLE_ITEM_USED: 'react:battle:item-used',
 

@@ -1,4 +1,4 @@
-import { gameStorage } from '../../services/playMode.js';
+import { gameStorage, IS_DEMO } from '../../services/playMode.js';
 import { useState, useEffect } from 'react';
 import { useSelector } from 'react-redux';
 import { motion } from 'framer-motion';
@@ -15,6 +15,7 @@ export default function GrammarModule({ onBack }) {
   const [newContentToast, setNewContentToast] = useState(null);
   const lessonsByCategory = useSelector(selectLessonsByCategory);
   const overallProgress = useSelector(selectGrammarProgress);
+  const demoChecks = useSelector((s) => s.demo.completedChecks);
 
   useEffect(() => {
     const grammarLessons = Object.values(lessonsByCategory).flat();
@@ -34,12 +35,16 @@ export default function GrammarModule({ onBack }) {
     return <GrammarLesson lessonId={selectedLessonId} onBack={() => setSelectedLessonId(null)} />;
   }
 
-  const filteredLessons = selectedCategory === 'all'
+  const selectedLessons = selectedCategory === 'all'
     ? Object.values(lessonsByCategory).flat()
     : lessonsByCategory[selectedCategory] || [];
+  const filteredLessons = IS_DEMO ? selectedLessons.map((lesson) => ({
+    ...lesson, isUnlocked: true, isCefrLocked: false, isCompleted: false,
+    demoVisited: !!demoChecks[`grammar:${lesson.id}`],
+  })) : selectedLessons;
 
   return (
-    <motion.div className={styles.container} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}>
+    <motion.div data-testid="grammar-module" className={styles.container} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.3 }}>
       <div className={styles.header}>
         <button onClick={onBack} className={styles.pixelBtnDark}>Back</button>
         <div className={styles.title}>Grammar Lessons</div>
@@ -51,10 +56,10 @@ export default function GrammarModule({ onBack }) {
             {newContentToast}
           </motion.div>
         )}
-        <div className={styles.progressBar}>
+        {IS_DEMO ? <p className={styles.demoNote}>All lessons are available. Demo visits do not record grammar mastery.</p> : <div className={styles.progressBar}>
           <div className={styles.progressFill} style={{ width: `${overallProgress}%` }} />
           <div className={styles.progressText}>Overall Progress: {overallProgress}%</div>
-        </div>
+        </div>}
         <div className={styles.categoryTabs}>
           <button onClick={() => setSelectedCategory('all')} className={selectedCategory === 'all' ? styles.categoryTabActive : styles.categoryTab}>All Lessons</button>
           {grammarCategories.map((category) => (
@@ -76,7 +81,7 @@ export default function GrammarModule({ onBack }) {
 }
 
 function LessonCard({ lesson, onClick }) {
-  const badgeText = lesson.isCompleted ? 'Completed' : lesson.isCefrLocked ? `Requires Grammar Tree Level ${lesson.cefrGateLevel}` : lesson.isUnlocked ? 'New' : 'Locked';
+  const badgeText = IS_DEMO ? (lesson.demoVisited ? 'Visited in demo' : 'Explore lesson') : lesson.isCompleted ? 'Completed' : lesson.isCefrLocked ? `Requires Grammar Tree Level ${lesson.cefrGateLevel}` : lesson.isUnlocked ? 'New' : 'Locked';
 
   const cardClass = lesson.isCompleted
     ? styles.lessonCardCompleted
@@ -95,7 +100,9 @@ function LessonCard({ lesson, onClick }) {
     : styles.statusBadgeLocked;
 
   return (
-    <motion.div
+    <motion.button
+      type="button"
+      disabled={!lesson.isUnlocked}
       className={cardClass}
       onClick={lesson.isUnlocked ? onClick : undefined}
       whileTap={lesson.isUnlocked ? { scale: 0.98 } : undefined}
@@ -111,6 +118,6 @@ function LessonCard({ lesson, onClick }) {
           Best Score: {Math.round((lesson.score.exerciseScore + lesson.score.quizScore) / 2)}%<br />Attempts: {lesson.score.attempts}
         </div>
       )}
-    </motion.div>
+    </motion.button>
   );
 }

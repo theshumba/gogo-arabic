@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { createNewCard, reviewCard, getDueCards, getSessionCards, Rating } from '../fsrs.js';
+import { createNewCard, reviewCard, getDueCards, getSessionCards, getRetrievability, Rating } from '../fsrs.js';
 
 describe('createNewCard', () => {
   it('should create a valid FSRS card object', () => {
@@ -202,5 +202,21 @@ describe('Rating export', () => {
     expect(Rating.Hard).toBeDefined();
     expect(Rating.Good).toBeDefined();
     expect(Rating.Easy).toBeDefined();
+  });
+});
+
+describe('retention evidence', () => {
+  it('does not call an exposed or malformed word retained', () => {
+    for (const card of [null, {}, createNewCard(), { reps: 1, stability: 0 }, { reps: 1, stability: 10, last_review: 'invalid' }]) expect(getRetrievability(card)).toBe(0);
+  });
+
+  it('uses the installed FSRS estimate only after an actual review', () => {
+    const reviewed = reviewCard(createNewCard(), Rating.Good).card;
+    const atReview = new Date(reviewed.last_review);
+    const later = new Date(atReview.getTime() + 14 * 86400000);
+    expect(getRetrievability(reviewed, atReview)).toBe(1);
+    expect(getRetrievability(reviewed, later)).toBeGreaterThan(0);
+    expect(getRetrievability(reviewed, later)).toBeLessThan(1);
+    expect(getRetrievability(reviewed, new Date(atReview.getTime() - 1000))).toBe(0);
   });
 });

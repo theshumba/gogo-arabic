@@ -1,9 +1,11 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useBattle } from '../../hooks/useBattle.js';
 import { useFormatArabic } from '../../hooks/useFormatArabic.js';
 import BattleResult from './BattleResult.jsx';
 import styles from './WordDuel.module.css';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import { IS_DEMO } from '../../services/playMode.js';
 
 /**
  * WordDuel - Turn-based word battle component
@@ -21,16 +23,20 @@ export default function WordDuel({ bossId, onClose }) {
     handleAnswer,
     nextRound,
     useHint: activateHint,
+    finishBattle,
   } = useBattle(bossId);
 
   const formatArabic = useFormatArabic();
   const [userInput, setUserInput] = useState('');
   const [bossDialogue, setBossDialogue] = useState('');
   const [showResult, setShowResult] = useState(false);
+  const initialized = useRef(false);
+  const began = useRef(false);
 
   // Initialize battle on mount
   useEffect(() => {
-    if (bossId && !battle.active) {
+    if (bossId && !initialized.current) {
+      initialized.current = true;
       initBattle();
       if (battle.boss?.dialogue?.intro) {
         setBossDialogue(battle.boss.dialogue.intro);
@@ -40,7 +46,8 @@ export default function WordDuel({ bossId, onClose }) {
 
   // Check for battle end
   useEffect(() => {
-    if (!battle.active && battle.boss) {
+    if (battle.active) began.current = true;
+    if (began.current && !battle.active && battle.boss) {
       // Battle ended - show result screen
       setShowResult(true);
     }
@@ -126,10 +133,18 @@ export default function WordDuel({ bossId, onClose }) {
     return (
       <BattleResult
         bossId={bossId}
-        victory={battle.bossHP <= 0 && battle.playerHP > 0}
+        victory={battle.outcome ?? (battle.bossHP <= 0 && battle.playerHP > 0)}
         onClose={onClose}
       />
     );
+  }
+
+  if (IS_DEMO && battle.active && battle.boss && !battle.currentWord) {
+    return <div className={styles.overlay}><div className={styles.battleContainer}>
+      <h2>{battle.boss.name}</h2>
+      <p>This legacy encounter has no authored practice in its category yet.</p>
+      <DemoCheckActions checkId={`battle:${bossId}:no-practice`} onContinue={() => finishBattle(true)} onSkip={() => finishBattle(true)} onCompleteTrial={() => finishBattle(true)} />
+    </div></div>;
   }
 
   if (!battle.active || !battle.boss || !battle.currentWord) {
@@ -172,7 +187,7 @@ export default function WordDuel({ bossId, onClose }) {
         {/* Boss Section */}
         <div className={styles.bossSection}>
           <div className={styles.bossHeader}>
-            <div className={styles.bossSprite}>{battle.boss.sprite}</div>
+            {!IS_DEMO && <div className={styles.bossSprite}>{battle.boss.sprite}</div>}
             <div className={styles.bossInfo}>
               <h2 className={styles.bossName}>{battle.boss.name}</h2>
               <p className={styles.bossNameArabic}>{battle.boss.nameArabic}</p>
@@ -203,9 +218,9 @@ export default function WordDuel({ bossId, onClose }) {
                 🔥 {battle.streak} streak{battle.streak >= 3 ? ' - CRITICAL!' : ''}
               </span>
             )}
-            <span className={`${styles.timer} ${timePercent < 33 ? styles.timerLow : ''}`}>
+            {!IS_DEMO && <span className={`${styles.timer} ${timePercent < 33 ? styles.timerLow : ''}`}>
               {Math.ceil(battle.timeRemaining / 1000)}s
-            </span>
+            </span>}
           </div>
 
           {/* Question Prompt */}
@@ -288,6 +303,7 @@ export default function WordDuel({ bossId, onClose }) {
             </button>
           )}
 
+          <DemoCheckActions key={`${bossId}:${battle.currentWord.id}:${battle.currentRound}`} answer={battle.quizType === 'ar-to-en' || battle.quizType === 'listen' ? battle.currentWord.english : battle.currentWord.arabic} checkId={`battle:${bossId}:practice:${battle.currentWord.id}`} onContinue={nextRound} onSkip={nextRound} onCompleteTrial={() => finishBattle(true)} />
           {/* Feedback */}
           <AnimatePresence mode="wait">
             {battle.feedback && (

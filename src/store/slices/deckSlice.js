@@ -199,7 +199,7 @@ export const selectDeckStats = createSelector(
       }
 
       // Retrievability
-      const ret = data.card ? getRetrievability(data.card, now) : 1.0;
+      const ret = getRetrievability(data.card, now);
       totalRetrievability += ret;
     }
 

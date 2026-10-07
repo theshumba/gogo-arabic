@@ -1,0 +1,34 @@
+{
+  "browser": "Firefox",
+  "letterLessonsVisited": 30,
+  "grammarAvailable": 50,
+  "grammarVisited": [
+    "al-definite",
+    "verb-forms-2-5",
+    "style-variety"
+  ],
+  "wordDuelsCompleted": [
+    "oasis_spirit",
+    "library_guardian",
+    "spice_merchant_king",
+    "farm_elder",
+    "desert_wind_spirit",
+    "mountain_sage",
+    "harbor_master",
+    "royal_vizier"
+  ],
+  "craftsVisited": [
+    "calligrapher",
+    "cook",
+    "blacksmith",
+    "herbalist",
+    "weaver",
+    "builder"
+  ],
+  "suppliesReplenished": true,
+  "phaserEncounterRepeat": true,
+  "noLearningEvidence": true,
+  "normalSaveUnchanged": true,
+  "errors": [],
+  "screenshots": "/tmp/gogo-demo-learning"
+}

@@ -68,14 +68,19 @@ export function getNewCardsForSession(state, maxCards = 5) {
 
 /**
  * Get FSRS retrievability for a card as a 0-1 float.
- * Returns 1.0 for new cards (reps=0).
+ * Unreviewed or malformed cards return zero, not observed retention.
  * @param {Object} card - FSRS card object from vocabulary state
  * @param {Date} [now] - reference date (defaults to current time)
  * @returns {number} 0-1 float (1 = perfectly retained)
  */
 export function getRetrievability(card, now = new Date()) {
-  if (!card || card.reps === 0 || !card.stability) return 1.0;
-  return scheduler.get_retrievability(card, now, false);
+  if (!card || !(Number(card.reps) > 0) || !(Number(card.stability) > 0) || !Number.isFinite(Number(card.stability))) return 0;
+  const reviewedAt = new Date(card.last_review);
+  if (!card.last_review || !Number.isFinite(reviewedAt.getTime()) || !Number.isFinite(now.getTime()) || reviewedAt > now) return 0;
+  try {
+    const retention = scheduler.get_retrievability(card, now, false);
+    return Number.isFinite(retention) ? Math.max(0, Math.min(1, retention)) : 0;
+  } catch { return 0; }
 }
 
 export { Rating };

@@ -5,6 +5,7 @@ import { BOSSES, canChallengeBoss } from '../../data/bosses.js';
 import { selectBossesDefeated } from '../../store/slices/battleSlice.js';
 import { selectUnlockedZones } from '../../store/slices/playerSlice.js';
 import styles from './BossList.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
 
 /**
  * BossList - Display all available bosses and allow player to challenge them
@@ -74,7 +75,7 @@ export default function BossList({ onClose }) {
 
         <div className={styles.bossList}>
           {BOSSES.map((boss) => {
-            const isLocked = !canChallengeBoss(boss.id, unlockedZones);
+            const isLocked = !IS_DEMO && !canChallengeBoss(boss.id, unlockedZones);
             const isDefeated = bossesDefeated.includes(boss.id);
 
             return (
@@ -83,7 +84,7 @@ export default function BossList({ onClose }) {
                 className={`${styles.bossCard} ${isLocked ? styles.bossCardLocked : ''} ${isDefeated ? styles.bossCardDefeated : ''}`}
               >
                 {isDefeated && (
-                  <span className={styles.defeatedBadge}>✓ Defeated</span>
+                  <span className={styles.defeatedBadge}>{IS_DEMO ? 'Completed in demo' : '✓ Defeated'}</span>
                 )}
 
                 <div className={styles.bossSprite}>{boss.sprite}</div>

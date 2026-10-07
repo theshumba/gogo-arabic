@@ -2,6 +2,7 @@ import { useSelector } from 'react-redux';
 import { motion } from 'framer-motion';
 import { getBossById } from '../../data/bosses.js';
 import styles from './BattleResult.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
 
 /**
  * BattleResult - Shows victory/defeat screen after battle
@@ -12,7 +13,7 @@ import styles from './BattleResult.module.css';
  * @param {Function} props.onClose - Callback when user clicks continue
  */
 export default function BattleResult({ bossId, victory, onClose, onReview }) {
-  const boss = getBossById(bossId);
+  const boss = getBossById(bossId) || (IS_DEMO ? { name: 'Demo encounter', nameArabic: '', sprite: '', dialogue: {} } : null);
   const battleHistory = useSelector((s) => s.battle.battleHistory);
 
   if (!boss) return null;
@@ -63,21 +64,21 @@ export default function BattleResult({ bossId, victory, onClose, onReview }) {
         transition={transition}
       >
         <h1 className={`${styles.title} ${victory ? styles.victoryTitle : styles.defeatTitle}`}>
-          {victory ? 'Victory!' : 'Defeated'}
+          {IS_DEMO ? 'Demo trial ended' : victory ? 'Victory!' : 'Defeated'}
         </h1>
 
-        <div className={`${styles.bossSprite} ${victory ? styles.bossSpriteVictory : ''}`}>
+        {!IS_DEMO && <div className={`${styles.bossSprite} ${victory ? styles.bossSpriteVictory : ''}`}>
           {boss.sprite}
-        </div>
+        </div>}
 
         <p className={styles.bossName}>{boss.name}</p>
         <p className={styles.bossNameArabic}>{boss.nameArabic}</p>
 
         <div className={styles.dialogue}>
-          {victory ? boss.dialogue.defeat : boss.dialogue.victory}
+          {IS_DEMO ? 'Your demo can continue. This encounter does not record Arabic mastery or award learning XP.' : victory ? boss.dialogue.defeat : boss.dialogue.victory}
         </div>
 
-        <div className={styles.stats}>
+        {!IS_DEMO && <div className={styles.stats}>
           <div className={styles.statRow}>
             <span className={styles.statLabel}>Accuracy:</span>
             <span className={styles.statValue}>{accuracy}%</span>
@@ -94,9 +95,9 @@ export default function BattleResult({ bossId, victory, onClose, onReview }) {
               {victory ? 'VICTORY' : 'DEFEAT'}
             </span>
           </div>
-        </div>
+        </div>}
 
-        {victory && rewards.xp > 0 && (
+        {!IS_DEMO && victory && rewards.xp > 0 && (
           <div className={styles.rewards}>
             <p className={styles.rewardsTitle}>Rewards Earned</p>
             <div className={styles.rewardRow}>
@@ -120,7 +121,7 @@ export default function BattleResult({ bossId, victory, onClose, onReview }) {
           >
             Continue
           </motion.button>
-          {onReview && (
+          {!IS_DEMO && onReview && (
             <motion.button
               className={styles.reviewBtn}
               onClick={onReview}

@@ -12,6 +12,8 @@ import {
 } from '../../services/handwritingStore.js';
 import alphabetData from '../../data/alphabet.json';
 import styles from './HandwritingPractice.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 const { letters } = alphabetData;
 
@@ -44,6 +46,10 @@ export default function HandwritingPractice({ onBack }) {
   const currentLetter = letters[currentIdx];
 
   const handleAccuracy = useCallback((accuracy) => {
+    if (IS_DEMO) {
+      setLastResult({ accuracy, letterId: currentLetter.id });
+      return;
+    }
     const stats = saveAttempt(currentLetter.id, {
       accuracy,
       strokes: [],
@@ -152,10 +158,11 @@ export default function HandwritingPractice({ onBack }) {
 
           {lastResult && (
             <div className={styles.result} role="status" aria-live="polite">
-              Recorded: {lastResult.accuracy}% accuracy
+              {IS_DEMO ? 'Demo preview, no handwriting record saved' : `Recorded: ${lastResult.accuracy}% accuracy`}
             </div>
           )}
 
+          <DemoCheckActions key={currentLetter.id} answer={currentLetter.forms.isolated} checkId={`handwriting:${currentLetter.id}`} onContinue={goNext} onSkip={goNext} />
           {stats && (
             <div className={styles.statsBar} aria-label={`Stats for ${currentLetter.name}`}>
               <span>Attempts: {stats.attempts}</span>

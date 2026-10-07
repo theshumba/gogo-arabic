@@ -6,6 +6,7 @@
  * Difficulty scales with profession level.
  */
 
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
 import { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import styles from './PatternMatching.module.css';
@@ -344,6 +345,7 @@ export default function PatternMatching({ recipeId, professionLevel, onComplete 
           )}
         </AnimatePresence>
       </div>
+      <DemoCheckActions answer={targetPattern?.map((row) => row.map((shape) => SHAPES[shape].nameArabic).join(', ')).join('; ')} checkId={`craft:${recipeId}`} onContinue={() => onComplete(null)} onSkip={() => onComplete(null)} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this activity for the demo" />
     </div>
   );
 }

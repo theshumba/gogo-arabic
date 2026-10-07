@@ -1,5 +1,7 @@
 import { motion } from 'framer-motion';
 import styles from './GrammarStages.module.css';
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
+import { practiceAnswer } from '../../../services/practiceAnswer.js';
 
 export default function QuizStage({
   lesson, currentIndex, score, answers,
@@ -47,6 +49,7 @@ export default function QuizStage({
           })}
         </div>
 
+        <DemoCheckActions key={`${lesson.id}:${currentIndex}`} answer={practiceAnswer(quizItem)} checkId={`grammar:${lesson.id}:quiz:${currentIndex}`} onContinue={onNext} onSkip={onNext} />
         {showFeedback && (
           <>
             <div className={feedbackClass}>

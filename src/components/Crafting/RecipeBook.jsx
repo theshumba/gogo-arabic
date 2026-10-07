@@ -13,6 +13,7 @@ import { PROFESSIONS } from '../../data/professions.js';
 import { RECIPES } from '../../data/recipes.js';
 import { hasRequiredResources } from '../../utils/craftingLogic.js';
 import styles from './RecipeBook.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
 
 const RARITY_COLORS = {
   common: '#9e9e9e',
@@ -62,7 +63,7 @@ function RecipeBook({ onClose, onSelectRecipe }) {
 
   // Get profession data
   const professionData = PROFESSIONS[selectedProfession];
-  const professionState = professions[selectedProfession] || null;
+  const professionState = IS_DEMO ? { level: professionData.maxLevel, xp: 0 } : professions[selectedProfession] || null;
 
   // Filter recipes for selected profession
   const allProfessionRecipes = useMemo(() => {
@@ -78,10 +79,11 @@ function RecipeBook({ onClose, onSelectRecipe }) {
     // Filter by availability
     if (filter === 'unlocked') {
       filtered = filtered.filter((recipe) =>
-        discoveredRecipes.includes(recipe.id)
+        IS_DEMO || discoveredRecipes.includes(recipe.id)
       );
     } else if (filter === 'craftable') {
       filtered = filtered.filter((recipe) => {
+        if (IS_DEMO) return true;
         if (!discoveredRecipes.includes(recipe.id)) return false;
         const { canCraft } = hasRequiredResources(recipe.id, resources, RECIPES);
         return canCraft;
@@ -104,8 +106,8 @@ function RecipeBook({ onClose, onSelectRecipe }) {
   // Handle recipe click
   const handleRecipeClick = useCallback(
     (recipeId) => {
-      if (discoveredRecipes.includes(recipeId)) {
-        onSelectRecipe?.(recipeId);
+      if (IS_DEMO || discoveredRecipes.includes(recipeId)) {
+        onSelectRecipe?.(recipeId, RECIPES[recipeId].professionId);
       }
     },
     [discoveredRecipes, onSelectRecipe]
@@ -191,7 +193,7 @@ function RecipeBook({ onClose, onSelectRecipe }) {
         <div className={styles.professionTabs}>
           {Object.values(PROFESSIONS).map((profession) => {
             const isSelected = selectedProfession === profession.id;
-            const isLearned = !!professions[profession.id];
+            const isLearned = IS_DEMO || !!professions[profession.id];
 
             return (
               <button
@@ -276,13 +278,13 @@ function RecipeBook({ onClose, onSelectRecipe }) {
             <div className={styles.recipeGrid}>
               <AnimatePresence mode="popLayout">
                 {filteredRecipes.map((recipe, index) => {
-                  const isUnlocked = discoveredRecipes.includes(recipe.id);
+                  const isUnlocked = IS_DEMO || discoveredRecipes.includes(recipe.id);
                   const { canCraft } = hasRequiredResources(
                     recipe.id,
                     resources,
                     RECIPES
                   );
-                  const isCraftable = isUnlocked && canCraft;
+                  const isCraftable = isUnlocked && (IS_DEMO || canCraft);
                   const isLocked = !isUnlocked;
                   const meetsLevel =
                     professionState.level >= recipe.minLevel;
@@ -358,11 +360,12 @@ function RecipeBook({ onClose, onSelectRecipe }) {
         {professionState && (
           <div className={styles.footer}>
             <span className={styles.footerText}>
-              {professionData?.nameEnglish} - Level {professionState.level} -{' '}
+              {IS_DEMO ? `${professionData?.nameEnglish}: demo access to all recipes` : <>{professionData?.nameEnglish} - Level {professionState.level} -{' '}
               {discoveredRecipes.filter(
                 (id) => RECIPES[id]?.professionId === selectedProfession
               ).length}{' '}
               Recipes Unlocked
+              </>}
             </span>
           </div>
         )}

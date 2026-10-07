@@ -16,6 +16,15 @@
   padding: 20px;
 }
 
+.demoOverlay {
+  align-items: flex-start;
+  overflow: auto;
+  box-sizing: border-box;
+  padding-top: max(70px, calc(env(safe-area-inset-top) + 60px));
+}
+.demoOverlay > * { max-width: 100%; box-sizing: border-box; }
+.demoOverlay canvas { max-width: 100%; height: auto; }
+
 .errorContainer {
   background: #1A1A2E;
   border: 2px solid #E2B659;

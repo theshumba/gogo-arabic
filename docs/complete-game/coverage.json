@@ -1714,6 +1714,118 @@
     "approvedOpening": "experiments/five/shared/core.js",
     "campaignIntegration": "pending",
     "qualifiedReview": "pending",
-    "measuredPlaytime": "pending"
+    "measuredPlaytime": "pending",
+    "alphabetLetters": 28,
+    "alphabetLessons": 30,
+    "grammarLessons": 50,
+    "retentionEstimate": "New and malformed cards return zero; independent modality evidence remains pending.",
+    "legacyDuels": [
+      {
+        "id": "oasis_spirit",
+        "category": "greetings",
+        "availablePracticeWords": 33,
+        "releaseReady": false
+      },
+      {
+        "id": "library_guardian",
+        "category": "education",
+        "availablePracticeWords": 0,
+        "releaseReady": false
+      },
+      {
+        "id": "spice_merchant_king",
+        "category": "food",
+        "availablePracticeWords": 42,
+        "releaseReady": false
+      },
+      {
+        "id": "farm_elder",
+        "category": "animals",
+        "availablePracticeWords": 21,
+        "releaseReady": false
+      },
+      {
+        "id": "desert_wind_spirit",
+        "category": "nature",
+        "availablePracticeWords": 43,
+        "releaseReady": false
+      },
+      {
+        "id": "mountain_sage",
+        "category": "family",
+        "availablePracticeWords": 37,
+        "releaseReady": false
+      },
+      {
+        "id": "harbor_master",
+        "category": "directions",
+        "availablePracticeWords": 28,
+        "releaseReady": false
+      },
+      {
+        "id": "royal_vizier",
+        "category": null,
+        "availablePracticeWords": 0,
+        "releaseReady": false
+      }
+    ]
+  },
+  "activities": {
+    "professionDepth": "pending",
+    "recipes": 104,
+    "professions": [
+      {
+        "id": "calligrapher",
+        "recipes": 50,
+        "qualifiedReview": "pending"
+      },
+      {
+        "id": "cook",
+        "recipes": 50,
+        "qualifiedReview": "pending"
+      },
+      {
+        "id": "blacksmith",
+        "recipes": 1,
+        "qualifiedReview": "pending"
+      },
+      {
+        "id": "herbalist",
+        "recipes": 1,
+        "qualifiedReview": "pending"
+      },
+      {
+        "id": "weaver",
+        "recipes": 1,
+        "qualifiedReview": "pending"
+      },
+      {
+        "id": "builder",
+        "recipes": 1,
+        "qualifiedReview": "pending"
+      }
+    ],
+    "starterRecipes": [
+      {
+        "id": "smith_iron_ingot",
+        "professionId": "blacksmith",
+        "reviewStatus": "pending-native-review"
+      },
+      {
+        "id": "herbalist_chamomile_bundle",
+        "professionId": "herbalist",
+        "reviewStatus": "pending-native-review"
+      },
+      {
+        "id": "weaver_simple_kufi",
+        "professionId": "weaver",
+        "reviewStatus": "pending-native-review"
+      },
+      {
+        "id": "builder_bricks",
+        "professionId": "builder",
+        "reviewStatus": "pending-native-review"
+      }
+    ]
   }
 }

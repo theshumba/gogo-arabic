@@ -224,7 +224,7 @@ const battleSlice = createSlice({
 
       // Record battle in history (keep last 20)
       // arabicReview: captures all Arabic words used this battle for PostBattleReview (Plan 32-09/32-10)
-      state.battleHistory.unshift({
+      if (!action.payload.demo) state.battleHistory.unshift({
         bossId: state.activeBattle,
         victory,
         accuracy,

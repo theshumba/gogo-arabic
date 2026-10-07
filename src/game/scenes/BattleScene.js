@@ -83,6 +83,7 @@ export class BattleScene extends Phaser.Scene {
   }
 
   create() {
+    this.events.once(Phaser.Scenes.Events.SHUTDOWN, this.shutdown, this);
     // Initialize subsystems
     this.screenShake = new ScreenShake(this);
     this.arena = new BattleArena(this, this.battleConfig.zone);
@@ -123,11 +124,13 @@ export class BattleScene extends Phaser.Scene {
       // Phase 29 stub
       this.stateMachine.handleAction('item', 0);
     };
+    this._onDemoComplete = () => this.stateMachine?.completeForDemo();
 
     EventBus.on(EVENTS.BATTLE_ACTION_SELECTED, this._onActionSelected);
     EventBus.on(EVENTS.BATTLE_ARABIC_INPUT, this._onArabicInput);
     EventBus.on(EVENTS.BATTLE_FLEE_REQUESTED, this._onFleeRequested);
     EventBus.on(EVENTS.BATTLE_ITEM_USED, this._onItemUsed);
+    EventBus.on(EVENTS.BATTLE_DEMO_COMPLETE, this._onDemoComplete);
 
     // Listen for magic VFX events
     this._onMagicVFXStart = ({ element, rootId, targetIndex }) => {
@@ -179,6 +182,7 @@ export class BattleScene extends Phaser.Scene {
     EventBus.off(EVENTS.BATTLE_ARABIC_INPUT, this._onArabicInput);
     EventBus.off(EVENTS.BATTLE_FLEE_REQUESTED, this._onFleeRequested);
     EventBus.off(EVENTS.BATTLE_ITEM_USED, this._onItemUsed);
+    EventBus.off(EVENTS.BATTLE_DEMO_COMPLETE, this._onDemoComplete);
     EventBus.off(EVENTS.MAGIC_VFX_START, this._onMagicVFXStart);
     EventBus.off(EVENTS.MAGIC_COMBO_TRIGGERED, this._onMagicComboTriggered);
 

@@ -1,6 +1,8 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import styles from './GrammarStages.module.css';
+import DemoCheckActions from '../../Demo/DemoCheckActions.jsx';
+import { practiceAnswer } from '../../../services/practiceAnswer.js';
 
 export default function ExerciseStage({
   lesson, currentIndex, score, answers, matchedPairs, selectedMatchIndex,
@@ -443,6 +445,7 @@ export default function ExerciseStage({
           </>
         )}
 
+        <DemoCheckActions key={`${lesson.id}:${currentIndex}`} answer={practiceAnswer(exercise)} checkId={`grammar:${lesson.id}:exercise:${currentIndex}`} onContinue={onNext} onSkip={onNext} />
         {showFeedback && (
           <>
             <div className={feedbackClass}>{feedbackMessage}</div>

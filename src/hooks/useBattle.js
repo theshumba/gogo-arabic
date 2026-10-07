@@ -10,6 +10,7 @@ import vocabulary from '../data/vocabularyAll.js';
 import { getBossById } from '../data/bosses.js';
 import { EventBus } from '../utils/eventBus.js';
 import { EVENTS } from '../utils/eventBusTypes.js';
+import { IS_DEMO } from '../services/playMode.js';
 
 const HINT_COST = 50;
 const ROUND_TIME_LIMIT = 15000; // 15 seconds per round
@@ -34,8 +35,10 @@ export function useBattle(bossId) {
   const [feedback, setFeedback] = useState(null);
   const [timeRemaining, setTimeRemaining] = useState(ROUND_TIME_LIMIT);
   const [battleStartTime] = useState(Date.now());
+  const [outcome, setOutcome] = useState(null);
 
   const timerRef = useRef(null);
+  const finishedRef = useRef(false);
   const roundStartTimeRef = useRef(null);
 
   const boss = getBossById(bossId);
@@ -43,6 +46,8 @@ export function useBattle(bossId) {
   // Initialize battle
   const initBattle = useCallback(() => {
     if (!boss) return;
+    finishedRef.current = false;
+    setOutcome(null);
 
     // Select words based on boss category and difficulty
     const words = selectBattleWords(
@@ -96,7 +101,7 @@ export function useBattle(bossId) {
 
     // Start round timer
     if (timerRef.current) clearInterval(timerRef.current);
-    timerRef.current = setInterval(() => {
+    if (!IS_DEMO) timerRef.current = setInterval(() => {
       setTimeRemaining((prev) => {
         if (prev <= 100) {
           clearInterval(timerRef.current);
@@ -221,6 +226,8 @@ export function useBattle(bossId) {
 
   // End battle and distribute rewards
   const finishBattle = useCallback((victory) => {
+    if (finishedRef.current || !boss) return;
+    finishedRef.current = true;
     if (timerRef.current) {
       clearInterval(timerRef.current);
       timerRef.current = null;
@@ -233,13 +240,13 @@ export function useBattle(bossId) {
       ? Math.round(((battleState.currentRound - battleState.hintsUsed) / battleState.currentRound) * 100)
       : 0;
 
-    const rewards = victory ? boss.rewards : { xp: 0, dirhams: 0 };
+    const rewards = victory && !IS_DEMO ? boss.rewards : { xp: 0, dirhams: 0 };
 
     if (victory) {
       dispatch(addXP(rewards.xp));
       dispatch(addDirhams(rewards.dirhams));
       EventBus.emit(EVENTS.SFX_QUEST);
-      if (boss.dialogue.defeat) {
+      if (!IS_DEMO && boss.dialogue.defeat) {
         EventBus.emit(EVENTS.BOSS_DIALOGUE, boss.dialogue.defeat);
       }
     } else {
@@ -250,6 +257,7 @@ export function useBattle(bossId) {
     }
 
     dispatch(endBattle({ victory, accuracy, timeElapsed, rewards }));
+    setOutcome(victory);
   }, [boss, battleState, battleStartTime, dispatch]);
 
   // Check for battle end conditions
@@ -269,8 +277,8 @@ export function useBattle(bossId) {
       loadRound();
     }
     // All rounds complete but battle continues (shouldn't happen normally)
-    else if (currentWordIndex >= battleWords.length && battleState.bossHP > 0) {
-      finishBattle(false);
+    else if (currentWordIndex >= battleWords.length && battleState.bossHP > 0 && (!IS_DEMO || battleWords.length > 0)) {
+      finishBattle(IS_DEMO);
     }
   }, [battleState, bossId, feedback, currentWordIndex, battleWords.length, finishBattle, loadRound]);
 
@@ -286,6 +294,7 @@ export function useBattle(bossId) {
   return {
     battle: {
       active: battleState.activeBattle === bossId,
+      outcome,
       boss,
       playerHP: battleState.playerHP,
       bossHP: battleState.bossHP,

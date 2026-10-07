@@ -24,6 +24,7 @@ import { useSelector } from 'react-redux';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import styles from './BattleOverlay.module.css';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 import BattleMenu from './BattleMenu.jsx';
 import BattleArabicInput from './BattleArabicInput.jsx';
@@ -302,6 +303,7 @@ export default function BattleOverlay() {
 
   return (
     <div className={styles.container}>
+      {phase !== 'result' && <div className={styles.demoActions}><DemoCheckActions answer={prompt?.word?.arabic || fleeChallengeData?.word?.arabic} checkId={`encounter:${battleState?.activeBattle}`} onContinue={() => EventBus.emit(EVENTS.BATTLE_DEMO_COMPLETE)} onSkip={() => EventBus.emit(EVENTS.BATTLE_DEMO_COMPLETE)} onCompleteTrial={() => EventBus.emit(EVENTS.BATTLE_DEMO_COMPLETE)} /></div>}
       {/* Phase 32: Status effect bars */}
       {playerEffects && playerEffects.length > 0 && (
         <StatusEffectBar effects={playerEffects} target="player" />

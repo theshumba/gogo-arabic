@@ -7,6 +7,12 @@ try {
   const { ZONES, ZONE_ORDER } = await server.ssrLoadModule('/src/data/zones.js');
   const { INTERIORS } = await server.ssrLoadModule('/src/data/interiors.js');
   const { MAIN_QUESTLINE } = await server.ssrLoadModule('/src/data/mainQuestline.js');
+  const { RECIPES } = await server.ssrLoadModule('/src/data/recipes.js');
+  const { PROFESSIONS } = await server.ssrLoadModule('/src/data/professions.js');
+  const { grammarLessons } = await server.ssrLoadModule('/src/data/grammar.js');
+  const { default: alphabet } = await server.ssrLoadModule('/src/data/alphabet.json');
+  const { BOSSES } = await server.ssrLoadModule('/src/data/bosses.js');
+  const { default: vocabulary } = await server.ssrLoadModule('/src/data/vocabularyAll.js');
   const quests = JSON.parse(await fs.readFile('src/data/quests.json', 'utf8'));
   const campaign = ZONE_ORDER.slice(0, 8);
   const coverage = {
@@ -30,7 +36,15 @@ try {
       runtimeQuestDependencies: quests.map((q) => ({ id: q.id, zone: q.zone, prerequisites: q.prerequisites || [] })),
       authoredMainQuestDependencies: MAIN_QUESTLINE.map((q) => ({ id: q.id, zone: q.zone, prerequisites: q.prerequisites || [] })),
     },
-    learning: { approvedOpening: 'experiments/five/shared/core.js', campaignIntegration: 'pending', qualifiedReview: 'pending', measuredPlaytime: 'pending' },
+    learning: { approvedOpening: 'experiments/five/shared/core.js', campaignIntegration: 'pending', qualifiedReview: 'pending', measuredPlaytime: 'pending',
+      alphabetLetters: alphabet.meta.totalLetters, alphabetLessons: alphabet.letters.length, grammarLessons: grammarLessons.length,
+      retentionEstimate: 'New and malformed cards return zero; independent modality evidence remains pending.',
+      legacyDuels: BOSSES.map((boss) => ({ id: boss.id, category: boss.category, availablePracticeWords: vocabulary.filter((word) => word.category === boss.category).length, releaseReady: false })),
+    },
+    activities: { professionDepth: 'pending', recipes: Object.keys(RECIPES).length,
+      professions: Object.values(PROFESSIONS).map((profession) => ({ id: profession.id, recipes: Object.values(RECIPES).filter((recipe) => recipe.professionId === profession.id).length, qualifiedReview: 'pending' })),
+      starterRecipes: Object.values(RECIPES).filter((recipe) => recipe.reviewStatus).map((recipe) => ({ id: recipe.id, professionId: recipe.professionId, reviewStatus: recipe.reviewStatus })),
+    },
   };
   await fs.mkdir('docs/complete-game', { recursive: true });
   await fs.writeFile('docs/complete-game/coverage.json', JSON.stringify(coverage, null, 2) + '\n');
