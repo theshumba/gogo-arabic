@@ -19,6 +19,7 @@ export const CATALOGUE_SPACES={
   art('catalogue-index-cabinet','cabinet',21,17,3,3,{activity:'catalogue-intro'}),
   ...study('cataloguehall',27,22),
   table('hall-request-table',16,19,{activity:'catalogue-intro'}),item('hall-request-list','catalogue-list',16,19,'hall-request-table','catalogue-intro'),
+  {...door('catalogue-school-path',40,24,'scriptcourt',30,29),requires:['cataloguePassed'],gateMessage:'Finish Dima’s Catalogue word trial before entering Script School.'},
   door('catalogue-binders-return',22,25,'binderyard',32,6),
  ],[{id:'dimacataloguer',x:25,y:20,dir:'left',activity:'catalogue-master'}]),
  shelfcrossing:inside('shelfcrossing',40,28,[

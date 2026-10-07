@@ -1,3 +1,5 @@
+import {freshScriptSchool,applyScriptEvent,scriptRequest,SCRIPT_REQUESTS,SCRIPT_AGREEMENT,SCRIPT_PRACTICE,writtenScriptReply} from '../../data/oasis/scriptSchool.js';
+import {rememberScriptSchool} from './openingSlice.js';
 import {freshCatalogue,applyCatalogueEvent,CATALOGUE_TALK_WORDS,CATALOGUE_POINTING,writtenCatalogueReply} from '../../data/oasis/catalogue.js';
 import {rememberCatalogue} from './openingSlice.js';
 import { freshBinders,applyBindersEvent,BINDERS_TALK_WORDS,BINDER_VOWELS,writtenBinderReply } from '../../data/oasis/binders.js';
@@ -25,6 +27,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  scriptEvent(state,{payload}) {applyScriptEvent(state.scriptSchool??=freshScriptSchool(),payload,IS_DEMO);},
+  resetDemoScriptSchool(state) {if(IS_DEMO)state.scriptSchool=freshScriptSchool();},
   catalogueEvent(state,{payload}) {applyCatalogueEvent(state.catalogue??=freshCatalogue(),payload,IS_DEMO);},
   resetDemoCatalogue(state) {if(IS_DEMO)state.catalogue=freshCatalogue();},
   bindersEvent(state,{payload}) {applyBindersEvent(state.binders??=freshBinders(),payload,IS_DEMO);},
@@ -407,4 +411,24 @@ export const catalogueCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.catalogueEvent(canonical));
  const next=getState().oasisJourney.catalogue;
  if(!IS_DEMO&&next.phase==='reported'&&next.pointing.length===4)dispatch(rememberCatalogue());
+};
+
+export const {resetDemoScriptSchool}=slice.actions;
+export const scriptCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.scriptSchool||freshScriptSchool();
+ if(!event||!IS_DEMO&&!o.facts.cataloguePassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),r=scriptRequest(s),p=SCRIPT_AGREEMENT.find(p=>p.id===event.id),practice=SCRIPT_PRACTICE.find(p=>p.id===event.id);
+ let allowed=false;
+ if(event.type==='start'&&o.map==='scriptcourt')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&r&&o.map===r.map&&taught([...r.words,'wasf','shukran']))allowed=true;
+ if(['assembly-model','assemble'].includes(event.type)&&o.map==='letterworkshop'&&taught(SCRIPT_REQUESTS.flatMap(r=>r.words)))allowed=true;
+ if(['install','return'].includes(event.type)&&o.map===({class:'scriptclass',garden:'practicegarden'})[event.site])allowed=true;
+ if(['agreement-model','agreement'].includes(event.type)&&o.map==='vowelroom'&&p&&taught(p.words))allowed=true;
+ if(event.type==='practice'&&o.map==='scripthome'&&practice&&taught(practice.words))allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenScriptReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.scriptEvent(canonical));
+ const next=getState().oasisJourney.scriptSchool;
+ if(!IS_DEMO&&next.phase==='reported'&&next.agreement.length===4)dispatch(rememberScriptSchool());
 };

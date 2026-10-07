@@ -1,3 +1,4 @@
+import {runScriptProduction} from './script-production-journey.mjs';
 import {runCatalogueProduction} from './catalogue-production-journey.mjs';
 import { freshBinders,binderTurn,binderLine } from '../src/data/oasis/binders.js';
 import { NATIVE_WORDS } from '../src/data/oasis/roadCurriculum.js';
@@ -267,6 +268,7 @@ try {
   }
   assert.equal(await page.evaluate(()=>localStorage.getItem('persist:gogo-arabic')),null);
   await runCatalogueProduction(page,publicWorld);
+  await runScriptProduction(page,publicWorld);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
     const normal = await browser.newPage({ viewport: { width: 390, height: 844 } });

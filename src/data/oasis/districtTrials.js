@@ -1,3 +1,4 @@
+import {SCRIPT_DISTRICT} from './scriptSchoolCurriculum.js';
 import {CATALOGUE_DISTRICT} from './catalogueCurriculum.js';
 import { BINDERS_DISTRICT } from './bindersCurriculum.js';
 import { LIBRARY_ENTRANCE_DISTRICT } from './libraryEntranceCurriculum.js';
@@ -9,7 +10,8 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
-  catalogue:{...CATALOGUE_DISTRICT,fact:'cataloguePassed',requires:['bindersPassed','catalogueReady'],gate:'bindersPassed',title:'Dima’s Catalogue trial',label:'Catalogue',storyMessage:'Find the three requested copies, correct their cards, bring them to the readers and study the four this/that examples first.',after:'Dima remembers your Catalogue work. Return to the readers, the index cards or your reading list whenever you like. The Script School is still being built.'},
+  script:{...SCRIPT_DISTRICT,fact:'scriptPassed',requires:['cataloguePassed','scriptReady'],gate:'cataloguePassed',title:'Tasnim’s Script School trial',label:'Script School',storyMessage:'Prepare the four notes, put them in the class and garden, and study the four agreement examples first.',after:'Tasnim remembers your Script School work. Return to the learners and your practice card whenever you like. The Observatory is still being built.'},
+  catalogue:{...CATALOGUE_DISTRICT,fact:'cataloguePassed',requires:['bindersPassed','catalogueReady'],gate:'bindersPassed',title:'Dima’s Catalogue trial',label:'Catalogue',storyMessage:'Find the three requested copies, correct their cards, bring them to the readers and study the four this/that examples first.',after:'Dima remembers your Catalogue work. Return to the readers, the index cards or your reading list whenever you like. The eastern door leads to Script School.'},
   binders:{...BINDERS_DISTRICT,fact:'bindersPassed',requires:['libraryEntrancePassed','bindersReady'],gate:'libraryEntrancePassed',title:'Farid’s Binders’ Lane trial',label:'Binders',storyMessage:'Finish the practice book, report to Rafiq and study the three mark comparisons first.',after:'Farid remembers your book and word work. You can revisit the press, compare the page marks or change your bookmark at Salwa’s home. The northeastern yard path now leads to the Catalogue hall.'},
   libraryEntrance:{...LIBRARY_ENTRANCE_DISTRICT,fact:'libraryEntrancePassed',requires:['oasisMasterPassed','libraryEntranceReady'],gate:'oasisMasterPassed',title:'Huda’s Library entrance trial',label:'Library entrance',storyMessage:'Register your arrival, help the three visitors and study the joined-word board first.',after:'The entrance trial is complete. Huda remembers the visitors and your word work. Return to their rooms whenever you like. The western court path now leads to the binders’ yard.'},
   oasisMaster:{words:OASIS_MASTER_WORDS,strong:0.97,fact:'oasisMasterPassed',requires:OASIS_MASTER_FACTS,gate:'caravanPassed',title:'Nabil’s Oasis scholar challenge',label:'Oasis scholar',storyMessage:'Pass all six district trials before meeting this world challenge.',after:'The Oasis scholar challenge is passed. Collect the first manuscript page from Nabil’s folio beside the standing stones, then follow the northern path to the Library entrance court.'},
@@ -23,6 +25,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  script:{id:'tasnimteacher',activity:'script-master',map:'scriptcourt',trial:true},
   catalogue:{id:'dimacataloguer',activity:'catalogue-master',map:'cataloguehall',trial:true},
   binders:{id:'faridbinder',activity:'binders-master',map:'bindingworkshop',trial:true},
   libraryEntrance:{id:'hudaregistrar',activity:'library-register',map:'librarycourt',trial:true},

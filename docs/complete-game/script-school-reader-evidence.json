@@ -1,0 +1,32 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "earlierCampaignFixtureAndOlderBackupDefault": true,
+  "actualCatalogueConnectionAndSixPlaces": true,
+  "twentyWholeWordLessons": true,
+  "failedWordRequestReplyAndRepeatCannotAdvance": true,
+  "sixteenTurnsFourActualRepeatsWrongReplyAndDeniedRecording": true,
+  "laterFamiliarWritingBeforeCurrentHelp": true,
+  "fourNotesPublicBackupRestore": true,
+  "wrongAdjectiveRecovery": true,
+  "twoActualSitesWithVisibleNotesAndRememberedReturns": true,
+  "partialInstallationReload": true,
+  "fourSupportedAgreementExamples": true,
+  "personalPracticeCardReload": true,
+  "storyPreservesWordLetterTrialEvidence": true,
+  "freshCardsRefuseThenTwentyActualRecallControls": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "actualCatalogueReturn": true,
+  "independentDemoTalkAssemblySkipsAndStudyReveal": true,
+  "demoTrialReloadScopedResetPreservesCatalogueAndFirstPage": true,
+  "normalLocalStorageAndIndexedDBPreserved": true,
+  "failedScriptArtRecovers": true,
+  "controlledClockAndMediaEnds": true,
+  "qualifiedReviewDurationSpeakingAndTransferComplete": false,
+  "errors": [],
+  "sourceBuild": "2a4db6eb448b"
+}

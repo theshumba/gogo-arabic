@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Fifty-six native places across six intermediate Oasis districts and the Library entrance and Binders’ Lane connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Sixty-eight native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue and Script School are connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -3054,6 +3054,10 @@
             "to": "ancient_library:catalogue:copy-desk"
           },
           {
+            "id": "catalogue-school-path",
+            "to": "ancient_library:script:school-court"
+          },
+          {
             "id": "catalogue-binders-return",
             "to": "ancient_library:binders:binders-yard"
           }
@@ -3169,14 +3173,148 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "ancient_library:script:school-court",
+        "districtId": "ancient_library:script",
+        "people": [
+          "tasnimteacher"
+        ],
+        "portals": [
+          {
+            "id": "script-class-front:door:29",
+            "to": "ancient_library:script:script-class"
+          },
+          {
+            "id": "vowel-room-front:door:9",
+            "to": "ancient_library:script:vowel-room"
+          },
+          {
+            "id": "letter-workshop-front:door:45",
+            "to": "ancient_library:script:letter-workshop"
+          },
+          {
+            "id": "script-home-front:door:9",
+            "to": "ancient_library:script:teacher-home"
+          },
+          {
+            "id": "script-catalogue-return",
+            "to": "ancient_library:catalogue:catalogue-hall"
+          },
+          {
+            "id": "script-garden-path",
+            "to": "ancient_library:script:practice-garden"
+          }
+        ],
+        "supports": [
+          "script-notes-table:scriptcourt"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:script:practice-garden",
+        "districtId": "ancient_library:script",
+        "people": [
+          "wafalearner"
+        ],
+        "portals": [
+          {
+            "id": "practice-school-return",
+            "to": "ancient_library:script:school-court"
+          }
+        ],
+        "supports": [
+          "garden-card-table",
+          "garden-board-note-table",
+          "script-notes-table:practicegarden"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:script:script-class",
+        "districtId": "ancient_library:script",
+        "people": [
+          "salimlearner"
+        ],
+        "portals": [
+          {
+            "id": "script-class-return",
+            "to": "ancient_library:script:school-court"
+          }
+        ],
+        "supports": [
+          "class-pen-table",
+          "class-notebook-table",
+          "script-notes-table:scriptclass"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:script:vowel-room",
+        "districtId": "ancient_library:script",
+        "people": [
+          "yusravowels"
+        ],
+        "portals": [
+          {
+            "id": "vowel-court-return",
+            "to": "ancient_library:script:school-court"
+          }
+        ],
+        "supports": [
+          "script-agreement-table",
+          "script-notes-table:vowelroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:script:letter-workshop",
+        "districtId": "ancient_library:script",
+        "people": [
+          "najwawriter"
+        ],
+        "portals": [
+          {
+            "id": "letter-court-return",
+            "to": "ancient_library:script:school-court"
+          }
+        ],
+        "supports": [
+          "letter-assembly-table",
+          "letter-tools-table",
+          "script-notes-table:letterworkshop"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:script:teacher-home",
+        "districtId": "ancient_library:script",
+        "people": [],
+        "portals": [
+          {
+            "id": "script-home-return",
+            "to": "ancient_library:script:school-court"
+          }
+        ],
+        "supports": [
+          "script-practice-table",
+          "script-notes-table:scripthome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "284 generated Majed development model entries across the native curriculum and dialogue, including thirty-two Catalogue models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "320 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School models. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -3425,6 +3563,41 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "scriptSchool": {
+      "source": "src/data/oasis/scriptSchoolPlaces.js",
+      "curriculum": "src/data/oasis/scriptSchoolCurriculum.js",
+      "story": "src/data/oasis/scriptSchool.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 4,
+      "newDefinitions": 16,
+      "nativeDistinctWords": 151,
+      "developmentModels": 36,
+      "save": "bounded additive oasisJourney.scriptSchool; older backups default it",
+      "activities": [
+        "four requests from two learners, sixteen turns and four actual repeated descriptions",
+        "familiar written confirmation before current answer help",
+        "four noun/adjective notes with matching endings",
+        "two physical installations with visible notes and remembered returns",
+        "four supported agreement examples",
+        "changeable personal practice card",
+        "independent demo conversation/note skips, reveal, trial and scoped reset"
+      ],
+      "trial": "actual Catalogue pass, both installations, four supported examples, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/script-school-evidence.json",
+      "readerEvidence": "docs/complete-game/script-school-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/script-school-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/script-school-build-evidence.json",
+      "assessment": "authored world-cued practice; no story FSRS, pronunciation or unfamiliar-transfer claim",
+      "remaining": [
+        "two further Library districts, scholar/page, regional depth and real worker routines",
+        "35 further Oasis definitions and regional depth",
+        "qualified/native and owner review, human learner assessment"
+      ],
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
     "catalogue": {
       "source": "src/data/oasis/cataloguePlaces.js",
       "curriculum": "src/data/oasis/catalogueCurriculum.js",
@@ -3539,7 +3712,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Fifty native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Sixty-eight native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

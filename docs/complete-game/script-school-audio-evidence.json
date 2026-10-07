@@ -1,0 +1,229 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 36,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "tawil",
+      "duration": 0.773288,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tawil.wav"
+    },
+    {
+      "id": "qasir",
+      "duration": 0.805442,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/qasir.wav"
+    },
+    {
+      "id": "jamil",
+      "duration": 0.883401,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/jamil.wav"
+    },
+    {
+      "id": "nazif",
+      "duration": 0.892653,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/nazif.wav"
+    },
+    {
+      "id": "wasikh",
+      "duration": 0.738503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/wasikh.wav"
+    },
+    {
+      "id": "wadih",
+      "duration": 0.877914,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/wadih.wav"
+    },
+    {
+      "id": "sahl",
+      "duration": 0.770884,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/sahl.wav"
+    },
+    {
+      "id": "saab",
+      "duration": 0.830975,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/saab.wav"
+    },
+    {
+      "id": "daftar",
+      "duration": 0.669478,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/daftar.wav"
+    },
+    {
+      "id": "lawha",
+      "duration": 0.621043,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/lawha.wav"
+    },
+    {
+      "id": "mimha",
+      "duration": 0.842404,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mimha.wav"
+    },
+    {
+      "id": "tabashir",
+      "duration": 0.877778,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tabashir.wav"
+    },
+    {
+      "id": "satr",
+      "duration": 0.782494,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/satr.wav"
+    },
+    {
+      "id": "nuqta",
+      "duration": 0.567528,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/nuqta.wav"
+    },
+    {
+      "id": "shakl",
+      "duration": 0.807982,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/shakl.wav"
+    },
+    {
+      "id": "dars",
+      "duration": 0.762404,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dars.wav"
+    },
+    {
+      "id": "scDescribe",
+      "duration": 0.935283,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scDescribe.wav"
+    },
+    {
+      "id": "scNeedPen",
+      "duration": 1.777234,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNeedPen.wav"
+    },
+    {
+      "id": "scNeedNotebook",
+      "duration": 1.812063,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNeedNotebook.wav"
+    },
+    {
+      "id": "scNeedCard",
+      "duration": 1.904943,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNeedCard.wav"
+    },
+    {
+      "id": "scNeedBoard",
+      "duration": 1.754014,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNeedBoard.wav"
+    },
+    {
+      "id": "scLongPen",
+      "duration": 1.420771,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scLongPen.wav"
+    },
+    {
+      "id": "scShortPen",
+      "duration": 1.432381,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scShortPen.wav"
+    },
+    {
+      "id": "scNewNotebook",
+      "duration": 1.470476,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNewNotebook.wav"
+    },
+    {
+      "id": "scOldNotebook",
+      "duration": 1.447256,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scOldNotebook.wav"
+    },
+    {
+      "id": "scBigCard",
+      "duration": 1.724127,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scBigCard.wav"
+    },
+    {
+      "id": "scSmallCard",
+      "duration": 1.793787,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scSmallCard.wav"
+    },
+    {
+      "id": "scCleanBoard",
+      "duration": 1.618866,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scCleanBoard.wav"
+    },
+    {
+      "id": "scDirtyBoard",
+      "duration": 1.607256,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scDirtyBoard.wav"
+    },
+    {
+      "id": "scBigBook",
+      "duration": 1.561995,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scBigBook.wav"
+    },
+    {
+      "id": "scSmallBook",
+      "duration": 1.631655,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scSmallBook.wav"
+    },
+    {
+      "id": "scNewBook",
+      "duration": 1.585215,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNewBook.wav"
+    },
+    {
+      "id": "scNewCard",
+      "duration": 1.770567,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scNewCard.wav"
+    },
+    {
+      "id": "scEasyLesson",
+      "duration": 1.412562,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scEasyLesson.wav"
+    },
+    {
+      "id": "scClearLine",
+      "duration": 1.548662,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scClearLine.wav"
+    },
+    {
+      "id": "scBeautifulShape",
+      "duration": 1.539365,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/scBeautifulShape.wav"
+    }
+  ],
+  "sourceBuild": "1a27c6aefc78"
+}

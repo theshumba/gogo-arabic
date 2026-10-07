@@ -1,0 +1,29 @@
+{
+  "browser": "Firefox",
+  "localProductionBuild": true,
+  "buildVersion": "1a27c6aefc78",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "sixteenTurnsFourActualRepeatsAndWrittenReplies": true,
+  "actualRenderedFirstConfirmationPositions": [
+    1,
+    0,
+    1,
+    0
+  ],
+  "allNativePlaces": 68,
+  "fourMatchingAdjectiveNotes": true,
+  "twoActualInstallationsAndRememberedReturns": true,
+  "agreementRevealAndPersonalPracticeCard": true,
+  "trialReloadIndependentSkipsAndScopedReset": true,
+  "resetPreservesCatalogueAndFirstPage": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 618,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "qualifiedLanguageAndHumanLearnerReview": "pending",
+  "broaderFullRunContext": "The linked earlier full activity run predates Script School. This final build covers all 68 place arrivals and the complete new district through public controls."
+}

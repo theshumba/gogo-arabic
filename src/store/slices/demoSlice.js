@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoScriptChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('script:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.scriptPassed;},
     resetDemoCatalogueChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('catalogue:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.cataloguePassed;},
     resetDemoBindersChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('binders:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.bindersPassed;},
     resetDemoLibraryEntranceChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('library:')||key.startsWith('libraryEntrance:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.libraryEntrancePassed;},
@@ -66,3 +67,5 @@ export const {resetDemoLibraryEntranceChecks}=demoSlice.actions;
 export const {resetDemoBindersChecks}=demoSlice.actions;
 
 export const {resetDemoCatalogueChecks}=demoSlice.actions;
+
+export const {resetDemoScriptChecks}=demoSlice.actions;
