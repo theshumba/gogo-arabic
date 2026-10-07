@@ -1,0 +1,98 @@
+{
+  "springRouteProblem": {
+    "file": "springRouteProblem.wav",
+    "ar": "الْمَاءُ لَا يَصِلُ إِلَى النَّبْتَةِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteHelp": {
+    "file": "springRouteHelp.wav",
+    "ar": "أُسَاعِدُكِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteThanks": {
+    "file": "springRouteThanks.wav",
+    "ar": "لَا، شُكْرًا.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteLook": {
+    "file": "springRouteLook.wav",
+    "ar": "اِبْحَثِي عَنِ الْمَاءِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteWhere": {
+    "file": "springRouteWhere.wav",
+    "ar": "أَيْنَ أَبْحَثُ؟",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteBehind": {
+    "file": "springRouteBehind.wav",
+    "ar": "اِبْحَثِي خَلْفَ الشَّلَّالِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteRepeat": {
+    "file": "springRouteRepeat.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteBlue": {
+    "file": "springRouteBlue.wav",
+    "ar": "اللَّوْنُ أَزْرَقُ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteBelowStones": {
+    "file": "springRouteBelowStones.wav",
+    "ar": "تَحْتَ الْحِجَارَةِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteAbovePool": {
+    "file": "springRouteAbovePool.wav",
+    "ar": "فَوْقَ الْبِرْكَةِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteBehindFalls": {
+    "file": "springRouteBehindFalls.wav",
+    "ar": "خَلْفَ الشَّلَّالِ.",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "springRouteReport": {
+    "file": "springRouteReport.wav",
+    "ar": "أَيْنَ وَجَدْتِ الْمَاءَ؟",
+    "source": "Original Go-Go Spring route dialogue, pending qualified/native review; grammar references docs/complete-game/spring-route-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

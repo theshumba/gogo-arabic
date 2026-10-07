@@ -39,6 +39,15 @@ def generate_study(p):
     art = Image.open(ART / 'pond9.png').convert('RGBA')
     art.alpha_composite(Image.open(ART / 'spring-fish.png'), (16, 16))
     art.save(ART / 'spring-fish-study.png')
+    for name in ['red','green','blue','blue-open']:
+        art = Image.new('RGBA', (16, 16)); d = ImageDraw.Draw(art)
+        d.rectangle((0, 0, 15, 15), fill=p['channelStone']); d.rectangle((2, 2, 13, 13), fill=p['channelInk'])
+        if name != 'blue-open':
+            d.rectangle((3, 3, 12, 12), fill=p['woodSide'])
+            for y in [4, 8, 11]: d.line((3, y, 12, y), fill=p['woodLight'])
+        else: d.rectangle((4, 8, 11, 15), fill=p['water'])
+        d.rectangle((5, 1, 10, 4), fill=p['cloth' + name.split('-')[0].title()]); d.line((5, 1, 10, 1), fill=p['clothWhite'])
+        art.save(ART / f'spring-outlet-{name}.png')
     colours = ['Red', 'Blue', 'Green', 'Yellow', 'White', 'Black']
     for name in colours:
         art = Image.new('RGBA', (12, 10)); d = ImageDraw.Draw(art)

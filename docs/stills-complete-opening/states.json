@@ -994,7 +994,20 @@
         "discoveries": [],
         "echoVisited": false,
         "recorded": {},
-        "attempts": []
+        "attempts": [],
+        "route": {
+          "phase": "idle",
+          "talkIndex": 0,
+          "heard": false,
+          "repliesHeard": [],
+          "supported": false,
+          "surveyed": [],
+          "attempts": [],
+          "repetitions": 0,
+          "recorded": {},
+          "reportHeard": false,
+          "openedAt": null
+        }
       }
     },
     "player": {
@@ -1013,7 +1026,20 @@
         "discoveries": [],
         "echoVisited": false,
         "recorded": {},
-        "attempts": []
+        "attempts": [],
+        "route": {
+          "phase": "idle",
+          "talkIndex": 0,
+          "heard": false,
+          "repliesHeard": [],
+          "supported": false,
+          "surveyed": [],
+          "attempts": [],
+          "repetitions": 0,
+          "recorded": {},
+          "reportHeard": false,
+          "openedAt": null
+        }
       }
     },
     "player": {
@@ -1022,6 +1048,86 @@
       "dir": "up"
     },
     "carryingWater": true
+  },
+  "ledge-route": {
+    "map": "waterfallledge",
+    "player": {
+      "x": 25,
+      "y": 14,
+      "dir": "left"
+    }
+  },
+  "reed-route-dry": {
+    "map": "reedbanks",
+    "player": {
+      "x": 19,
+      "y": 21,
+      "dir": "down"
+    }
+  },
+  "reed-route-wet": {
+    "map": "reedbanks",
+    "journey": {
+      "spring": {
+        "supply": "idle",
+        "requestHeard": false,
+        "supported": false,
+        "discoveries": [],
+        "echoVisited": false,
+        "recorded": {},
+        "attempts": [],
+        "route": {
+          "phase": "opened",
+          "talkIndex": 0,
+          "heard": false,
+          "repliesHeard": [],
+          "supported": false,
+          "surveyed": [],
+          "attempts": [],
+          "repetitions": 0,
+          "recorded": {},
+          "reportHeard": false,
+          "openedAt": 1
+        }
+      }
+    },
+    "player": {
+      "x": 19,
+      "y": 21,
+      "dir": "down"
+    }
+  },
+  "cave-route-open": {
+    "map": "cavepool",
+    "journey": {
+      "spring": {
+        "supply": "idle",
+        "requestHeard": false,
+        "supported": false,
+        "discoveries": [],
+        "echoVisited": false,
+        "recorded": {},
+        "attempts": [],
+        "route": {
+          "phase": "opened",
+          "talkIndex": 0,
+          "heard": false,
+          "repliesHeard": [],
+          "supported": false,
+          "surveyed": [],
+          "attempts": [],
+          "repetitions": 0,
+          "recorded": {},
+          "reportHeard": false,
+          "openedAt": 1
+        }
+      }
+    },
+    "player": {
+      "x": 9,
+      "y": 7,
+      "dir": "left"
+    }
   },
   "spring-stones": {
     "map": "springpool",

@@ -5,6 +5,7 @@ import { freshSpring, SPRING_ECHO_WORDS } from '../../data/oasis/spring.js';
 import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { WORDS } from '../../data/opening/learning.js';
 import { SPRING_STUDY, SPRING_COLOURS } from '../../data/oasis/springCurriculum.js';
+import SpringRoute from './SpringRoute.jsx';
 import DistrictTrial from './DistrictTrial.jsx';
 import { OpeningWordImage } from './OpeningLesson.jsx';
 import { requestSpringSupply, hearSpringRequest, supportSpringRequest, selectSpringSupply, deliverSpringSupply, discoverSpringPlace, visitSpringEcho, recordSpringEcho, skipDemoSpring } from '../../store/slices/oasisJourneySlice.js';
@@ -15,6 +16,7 @@ import styles from './OpeningWorld.module.css';
 
 export default function SpringMoment({ moment, audio, onClose }) {
   const dispatch = useDispatch(), spring = useSelector((s) => s.oasisJourney.spring || freshSpring()), opening = useSelector((s) => s.opening), demo = useSelector((s) => s.demo);
+  const [route, setRoute] = useState(moment.activity.startsWith('spring-route-'));
   const [word, setWord] = useState(null), [echo, setEcho] = useState(null), [error, setError] = useState(''), [busy, setBusy] = useState(false);
   const [study, setStudy] = useState(moment.activity === 'spring-study' ? moment.study : null);
   const [trial, setTrial] = useState(moment.trial || opening.trial?.district === 'spring' && opening.trial.status === 'active');
@@ -30,6 +32,7 @@ export default function SpringMoment({ moment, audio, onClose }) {
   const request = <><button disabled={busy} onClick={() => play('wantWater', () => dispatch(hearSpringRequest()))}>Hear Khadija’s request</button>
     {(spring.supported || (IS_DEMO ? demo.profile : opening.profile) !== 'beginner') && <><p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.wantWater.ar}</p><p>{PHRASES.wantWater.en}</p></>}
     <button onClick={() => dispatch(supportSpringRequest())}>Show the request and meaning</button></>;
+  if (route) return <SpringRoute moment={moment} audio={audio} onClose={onClose} />;
   if (trial) return <DistrictTrial district="spring" audio={audio} onClose={onClose} />;
   if (word) return <NativeWord key={word} id={word} scope="spring" map={moment.map} audio={audio} onClose={study ? () => setWord(null) : onClose} />;
   if (study) {
@@ -60,6 +63,7 @@ export default function SpringMoment({ moment, audio, onClose }) {
     <DemoCheckActions checkId="spring:collect" answer="مَاءٌ: water. Carry the jar from the drying shelf to Khadija’s table." onContinue={() => doneDemo('collect')} onSkip={() => doneDemo('collect')} />
     <button onClick={onClose}>Continue</button><p role="status">{error}</p></>;
   return <><h2>Khadija beside the Spring</h2>
+    <button onClick={() => setRoute(true)}>Find the missing water route</button>
     <button onClick={() => setTrial(true)}>Talk about the Spring trial</button><button onClick={() => setStudy('springpool')}>Study the bank words</button>
     {supply === 'idle' ? <><p>A clean water jar is drying at the reed banks. Khadija keeps a clear table here for it.</p><button onClick={() => dispatch(requestSpringSupply())}>Help Khadija</button></>
       : supply === 'requested' ? <>{request}<p>Choose the supply at the reed banks, east of the pool.</p>{!IS_DEMO && !opening.words.maa?.taughtAt && <button onClick={() => setWord('maa')}>Learn the water word</button>}</>

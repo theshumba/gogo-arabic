@@ -173,7 +173,7 @@ def generate():
         if definition['floor'] == 'cave': ground = spring_assets.cave_ground(definition, P)
         ground.save(ART / f'ground-{map_id}.png')
     # Repaired branches use a second shared ground state, not a blue collision box.
-    for map_id, branch in [('backlanes', 'channel'), ('grovechannel', 'feed-south'), ('datefarm', 'seedling-feed')]:
+    for map_id, branch in [('backlanes', 'channel'), ('grovechannel', 'feed-south'), ('datefarm', 'seedling-feed'), ('reedbanks', 'reed-feed')]:
         ground = Image.open(ART / f'ground-{map_id}.png').convert('RGBA')
         if map_id == 'grovechannel':
             draw = ImageDraw.Draw(ground); draw.rectangle((35 * 16 + 3, 19 * 16, 36 * 16 - 4, 21 * 16 + 3), fill=P['water'])
@@ -183,7 +183,14 @@ def generate():
         item = next(item for item in DATA['maps'][map_id]['interactions'] if item['id'] == branch)
         X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
         draw.rectangle((X + 2, Y + 2, X + W - 3, Y + H - 3), fill=P['furrow'])
+        if map_id == 'reedbanks':
+            for target in ['reed-bed-feed', 'reed-route-bed']:
+                item = next(i for i in DATA['maps'][map_id]['interactions'] if i['id'] == target)
+                X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
+                draw.rectangle((X + 2, Y + 2, X + W - 3, Y + H - 3), fill=P['furrow'] if target.endswith('feed') else P['soil'])
+                if target == 'reed-route-bed':
+                    for y in range(Y + 8, Y + H - 3, 12): draw.line((X + 3, y, X + W - 4, y), fill=P['furrow'])
         ground.save(ART / f'ground-{map_id}.png')
-    print(f"Built {len(DATA['maps'])} native ground layers, three water states, held jug and {len(DATA['peopleRows'])} cast rows.")
+    print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

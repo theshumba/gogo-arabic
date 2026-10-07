@@ -56,6 +56,18 @@ try {
   await page.waitForFunction(() => JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).spring.supply === 'idle');
   assert.deepEqual((await publicWorld.journey()).spring.attempts, []); assert.equal((await publicWorld.journey()).spring.echoVisited, false);
   assert.equal(await page.evaluate(() => Boolean(JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo).opening.facts.springPassed)), false);
+  await publicWorld.travel('springpool'); await publicWorld.approach('khadija-table'); await click('Find the missing water route'); await click('Skip practice');
+  assert.equal((await publicWorld.journey()).spring.route.phase,'searching'); assert.deepEqual((await publicWorld.journey()).spring.route.attempts,[]);
+  await page.getByRole('button',{ name:'Explore the opening',exact:true }).click(); await page.getByRole('button',{ name:'Reset this Spring',exact:true }).click();
+  await publicWorld.travel('cavepool'); await publicWorld.approach('route-outlet:cave'); await click('Open this source for the demo');
+  const source=(await publicWorld.journey()).spring.route; assert.equal(source.phase,'opened'); assert.equal(source.talkIndex,0); assert.deepEqual(source.surveyed,[]); assert.deepEqual(source.attempts,[]);
+  await page.reload(); await page.getByRole('button',{ name:'Explore the opening',exact:true }).waitFor(); await page.getByLabel('Opening world',{ exact:true }).locator('canvas').waitFor(); await page.getByText('Opening the village...',{ exact:true }).waitFor({ state:'hidden' }); await page.waitForTimeout(100);
+  await publicWorld.approach('route-outlet:cave'); await moment().getByText('This gate is open. Water is flowing to the reed-bank planting bed.',{ exact:true }).waitFor(); await click('Back to the Spring');
+  await publicWorld.travel('reedbanks'); await publicWorld.approach('reed-route-bed'); await moment().getByText('Water flows from the pool into the planting bed. The seedlings stand in watered soil.',{ exact:true }).waitFor(); await click('Back to the Spring');
+  await publicWorld.travel('springpool'); await publicWorld.approach('khadija-table'); await click('Find the missing water route'); await click('Skip practice'); assert.equal((await publicWorld.journey()).spring.route.phase,'returned');
+  await publicWorld.approach('khadija-table'); await click('Find the missing water route'); await moment().getByRole('heading',{ name:'Khadija remembers the route',exact:true }).waitFor(); await click('Back to the Spring');
+  await page.getByRole('button',{ name:'Explore the opening',exact:true }).click(); await page.getByRole('button',{ name:'Reset this Spring',exact:true }).click();
+  assert.equal((await publicWorld.journey()).spring.route.phase,'idle');
   assert.deepEqual(errors, []);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
@@ -101,7 +113,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

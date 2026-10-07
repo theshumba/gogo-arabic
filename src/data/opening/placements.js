@@ -208,6 +208,8 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
   };
   if (id === 'springpool' && spring.supply !== 'delivered') remove('spring-delivered-jar');
   if (id === 'reedbanks' && ['carrying','delivered'].includes(spring.supply)) remove('spring-water-jar');
+  if (id === 'reedbanks') map.groundState = ['opened','returned'].includes(spring.route?.phase) ? 'wet' : 'dry';
+  if (id === 'cavepool' && ['opened','returned'].includes(spring.route?.phase)) map.sprites.find((s) => s.objectId === 'route-outlet:cave').asset = 'spring-outlet-blue-open';
   if (id === 'pondedge' && !village.pond.complete) remove('picnic-rug', 'picnic-dates');
   if (id === 'salmahome' && village.host.waterServed) move('water-jar', 'visitors-table', 14);
   if (id === 'noorhome') {

@@ -213,6 +213,6 @@ export default function OpeningWorld() {
 }
 
 function SpringJournal({ spring }) {
-  if (!spring || spring.supply === 'idle' && !spring.discoveries.length && !spring.echoVisited) return null;
-  return <><h3>The Spring</h3><p>Water jar: {spring.supply === 'delivered' ? 'On Khadija’s table.' : spring.supply === 'carrying' ? 'Carry it to Khadija’s table.' : 'Look on the reed-bank drying shelf.'}</p><p>{spring.discoveries.includes('ledge') && 'Waterfall ledge found. '}{spring.discoveries.includes('cave') && 'Outer cave found. '}{spring.echoVisited && 'Echo pool visited. Speaking stays optional.'}</p></>;
+  if (!spring || spring.supply === 'idle' && !spring.discoveries.length && !spring.echoVisited && (!spring.route || spring.route.phase === 'idle')) return null;
+  return <><h3>The Spring</h3>{spring.route && spring.route.phase !== 'idle' && <p>Water route: {spring.route.phase === 'returned' ? 'Blue, behind the waterfall. Khadija remembers your report.' : spring.route.phase === 'opened' ? 'The reed-bank bed has water. Report to Khadija.' : spring.route.phase === 'searching' ? `${spring.route.surveyed.length} of 3 outlets compared.` : `Khadija’s conversation: ${spring.route.talkIndex} of 4 turns.`}</p>}<p>Water jar: {spring.supply === 'delivered' ? 'On Khadija’s table.' : spring.supply === 'carrying' ? 'Carry it to Khadija’s table.' : 'Look on the reed-bank drying shelf.'}</p><p>{spring.discoveries.includes('ledge') && 'Waterfall ledge found. '}{spring.discoveries.includes('cave') && 'Outer cave found. '}{spring.echoVisited && 'Echo pool visited. Speaking stays optional.'}</p></>;
 }

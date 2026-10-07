@@ -1,3 +1,4 @@
+import { SPRING_OUTLETS } from './springRoute.js';
 // Native placement contracts, derived from the approved fresh Opus Spring and cave.
 const districtId = 'oasis_village:spring';
 export const SPRING_MAP_IDS = { springpool: `${districtId}:spring-pool`, waterfallledge: `${districtId}:waterfall-ledge`, reedbanks: `${districtId}:reed-banks`, caveentry: `${districtId}:waterfall-cave-entry`, cavepool: `${districtId}:waterfall-cave-pool` };
@@ -13,6 +14,7 @@ const tree = (id, x, y) => ({ id, kind: 'palm', x, y, w: 2, word: 'nakhla' });
 const cliff = (w, y = 2) => Array.from({ length: Math.ceil((w - 4) / 2) }, (_, i) => art(`cliff:${i}`, 'spring-cliff', 2 + i * 2, y, 2, 5, { ground: true, solid: false }));
 const waterPath = 'base/outdoor-decoration/outdoor-decor-animations/water-decor-animations';
 export const SPRING_ART = {
+  ...Object.fromEntries(['red','green','blue','blue-open'].map((id) => [`spring-outlet-${id}`, { w: 16, h: 16, original: 'scripts/build-spring-assets.py:generate_study' }])),
   'spring-fish': { w: 16, h: 16, source: 'base/tiles/water/fish-animated-tile.png', crop: [0, 0, 16, 16], removeBackground: true },
   ...Object.fromEntries(['moon','colours','fish-study','position-above','position-below','position-behind'].map((id) => [id.startsWith('position-') ? id : `spring-${id}`, { w: 48, h: 48, original: 'scripts/build-spring-assets.py:generate_study' }])),
   ...Object.fromEntries(['red','blue','green','yellow','white','black'].map((id) => [`cloth-${id}`, { w: 12, h: 10, original: 'scripts/build-spring-assets.py:generate_study' }])),
@@ -27,16 +29,19 @@ export const SPRING_ART = {
   'cave-stone': { w: 16, h: 16, source: 'base/outdoor-decoration/cave-decorations.png', crop: [0, 16, 16, 16] },
   'cave-falls': { w: 96, h: 16, frames: 3, source: 'desert/tiles/desert-cliff-waterfall-2.png' },
 };
+const outlet = (map) => SPRING_OUTLETS.filter((o) => o.map === map).map((o) => art(`route-outlet:${o.id}`, `spring-outlet-${o.colour}`, o.x, o.y, 1, 1, { activity: 'spring-route-outlet', outlet: o.id, ground: o.id === 'cave' }));
 const stones = Array.from({ length: 11 }, (_, i) => art(`stepping-stone:${i}`, 'spring-stone', 38, 8 + i, 1, 1, { solid: false, ground: true }));
 export const SPRING_SPACES = {
   springpool: { name: SPRING_PLACE_NAMES.springpool, districtId, w: 64, h: 40, interior: false, floor: 'sand', start: { x: 31, y: 23, dir: 'up' },
     boundaryOpenings: [{ x: 0, y: 22, w: 5, h: 5 }, { x: 59, y: 24, w: 5, h: 5 }],
-    ground: ground(64, 40, [[0, 23, 33, 3], [30, 20, 3, 15], [39, 8, 4, 12], [32, 24, 32, 3]], [[24, 6, 15, 13]], [[2, 2, 60, 5]]).map((row, y) => y >= 8 && y <= 18 ? row.slice(0, 38) + '=' + row.slice(39) : row),
+    ground: ground(64, 40, [[0, 23, 33, 3], [30, 20, 3, 15], [39, 8, 4, 12], [32, 24, 32, 3]], [[24, 6, 15, 13], [38, 19, 1, 1]], [[2, 2, 60, 5]]).map((row, y) => y >= 8 && y <= 18 ? row.slice(0, 38) + '=' + row.slice(39) : row),
     objects: [
       { id: 'spring-water', kind: 'pond', x: 24, y: 6, w: 15, h: 13, ground: true, word: 'maa', activity: 'spring-word', look: 'The double waterfall reaches this pool. Follow the dry bank and eastern stones.' },
       ...cliff(64).filter((p) => p.x < 28 || p.x > 34),
       art('double-waterfall', 'spring-falls', 28, 2, 6, 5, { frames: 3, animated: true, solid: false, ground: true }),
       ...stones,
+      { id: 'stones-outlet-feed', kind: 'channel', x: 38, y: 19, w: 1, h: 1, ground: true },
+      ...outlet('springpool'),
       ...[[24, 17], [25, 7], [37, 16], [36, 19]].map(([x, y], i) => art(`pool-reed:${i}`, 'spring-cattail', x, y, 1, 1, { ground: true, solid: false })),
       art('pool-duck', 'spring-duck', 28, 14, 2, 2, { ground: true, solid: false, look: 'A Kenmi duck swims away from the stepping stones.' }),
       art('pool-lily', 'spring-lily', 32, 15, 1, 1, { ground: true, solid: false }),
@@ -55,10 +60,12 @@ export const SPRING_SPACES = {
     ], people: [{ id: 'khadija', x: 21, y: 23, dir: 'left', activity: 'spring-healer' }],
   },
   waterfallledge: { name: SPRING_PLACE_NAMES.waterfallledge, districtId, w: 36, h: 26, interior: false, floor: 'sand', start: { x: 6, y: 18, dir: 'up' },
-    boundaryOpenings: [{ x: 4, y: 21, w: 5, h: 5 }], ground: ground(36, 26, [[5, 11, 3, 15], [5, 11, 24, 3]], [[13, 16, 12, 5]], [[2, 2, 32, 5]]),
+    boundaryOpenings: [{ x: 4, y: 21, w: 5, h: 5 }], ground: ground(36, 26, [[5, 11, 3, 15], [5, 11, 24, 3]], [[13, 16, 12, 5], [24, 15, 1, 1]], [[2, 2, 32, 5]]),
     objects: [
       ...cliff(36),
       { id: 'ledge-pool', kind: 'pond', x: 13, y: 16, w: 12, h: 5, ground: true, word: 'birka', activity: 'spring-word' },
+      { id: 'ledge-outlet-feed', kind: 'channel', x: 24, y: 15, w: 1, h: 1, ground: true },
+      ...outlet('waterfallledge'),
       { id: 'ledge-view', kind: 'signpost', x: 10, y: 13, activity: 'spring-discovery', discovery: 'ledge', look: 'The stepping stones connect the pool to this quiet ledge. The cave entrance is east along the cliff.' },
       { id: 'moon-notes-table', kind: 'table', x: 18, y: 10, w: 2 },
       { id: 'moon-notes', kind: 'on-surface', asset: 'journal', x: 18, y: 10, on: 'moon-notes-table', offset: 11, activity: 'spring-study', study: 'waterfallledge' },
@@ -70,8 +77,11 @@ export const SPRING_SPACES = {
     ], people: [],
   },
   reedbanks: { name: SPRING_PLACE_NAMES.reedbanks, districtId, w: 40, h: 30, interior: false, floor: 'sand', start: { x: 3, y: 15, dir: 'right' },
-    boundaryOpenings: [{ x: 0, y: 13, w: 5, h: 5 }], ground: ground(40, 30, [[0, 14, 32, 3], [13, 8, 3, 15]], [[22, 7, 12, 15]]),
+    boundaryOpenings: [{ x: 0, y: 13, w: 5, h: 5 }], ground: ground(40, 30, [[0, 14, 32, 3], [13, 8, 3, 15]], [[22, 7, 12, 15], [17, 20, 5, 1], [17, 21, 1, 1]]),
     objects: [
+      { id: 'reed-feed', kind: 'channel', x: 17, y: 20, w: 5, h: 1, ground: true },
+      { id: 'reed-bed-feed', kind: 'channel', x: 17, y: 21, w: 1, h: 1, ground: true },
+      { id: 'reed-route-bed', kind: 'garden', x: 17, y: 22, w: 3, h: 2, activity: 'spring-route-garden' },
       { id: 'reed-pool', kind: 'pond', x: 22, y: 7, w: 12, h: 15, ground: true, word: 'birka', activity: 'spring-word' },
       ...[[22, 9], [22, 12], [22, 18], [24, 22], [32, 22], [33, 9], [33, 18]].map(([x, y], i) => art(`reed:${i}`, 'spring-cattail', x, y, 1, 1, { ground: true, solid: false })),
       art('reed-frog', 'spring-frog', 25, 18, 2, 2, { ground: true, solid: false, look: 'A frog sits beside a lily, clear of the working shelf.' }),
@@ -104,6 +114,7 @@ export const SPRING_SPACES = {
   cavepool: { name: SPRING_PLACE_NAMES.cavepool, districtId, w: 22, h: 16, interior: true, floor: 'cave', start: { x: 11, y: 11, dir: 'up' },
     ground: ground(22, 16, [[10, 2, 3, 12]], [[3, 5, 5, 5]]),
     objects: [
+      ...outlet('cavepool'),
       { id: 'echo-water', kind: 'pond', x: 3, y: 5, w: 5, h: 5, ground: true, word: 'maa', activity: 'spring-echo', look: 'A quiet place behind the falls. Try a model word and replay yourself if you wish.' },
       { id: 'echo-table', kind: 'table', x: 14, y: 5, w: 2 },
       { id: 'echo-notes', kind: 'on-surface', asset: 'journal', x: 14, y: 5, on: 'echo-table', offset: 11, activity: 'spring-echo' },

@@ -28,13 +28,13 @@ export class OpeningScene extends Phaser.Scene {
     const framed = Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])));
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open'].includes(id)) continue;
+      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
     }
     for (const id of Object.keys(OPENING_PLACEMENTS.maps)) this.load.image(`opening:ground:${id}`, `${assetRoot}ground-${id}.png`);
-    for (const id of ['backlanes', 'grovechannel', 'datefarm']) this.load.image(`opening:ground:${id}:wet`, `${assetRoot}ground-${id}-wet.png`);
+    for (const id of ['backlanes', 'grovechannel', 'datefarm', 'reedbanks']) this.load.image(`opening:ground:${id}:wet`, `${assetRoot}ground-${id}-wet.png`);
   }
   create() {
     if (this.loadFailed) return;

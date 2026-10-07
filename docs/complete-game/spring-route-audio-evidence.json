@@ -1,0 +1,84 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 12,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "springRouteProblem",
+      "duration": 2.467755,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteProblem.wav"
+    },
+    {
+      "id": "springRouteHelp",
+      "duration": 0.889025,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteHelp.wav"
+    },
+    {
+      "id": "springRouteThanks",
+      "duration": 1.388753,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteThanks.wav"
+    },
+    {
+      "id": "springRouteLook",
+      "duration": 1.811791,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteLook.wav"
+    },
+    {
+      "id": "springRouteWhere",
+      "duration": 0.988299,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteWhere.wav"
+    },
+    {
+      "id": "springRouteBehind",
+      "duration": 2.299637,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteBehind.wav"
+    },
+    {
+      "id": "springRouteRepeat",
+      "duration": 1.92839,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteRepeat.wav"
+    },
+    {
+      "id": "springRouteBlue",
+      "duration": 1.406893,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteBlue.wav"
+    },
+    {
+      "id": "springRouteBelowStones",
+      "duration": 1.214286,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteBelowStones.wav"
+    },
+    {
+      "id": "springRouteAbovePool",
+      "duration": 1.178503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteAbovePool.wav"
+    },
+    {
+      "id": "springRouteBehindFalls",
+      "duration": 1.449252,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteBehindFalls.wav"
+    },
+    {
+      "id": "springRouteReport",
+      "duration": 1.824218,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/springRouteReport.wav"
+    }
+  ]
+}

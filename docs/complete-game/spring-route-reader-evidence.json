@@ -1,0 +1,31 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "completedOriginalOpeningFixture": true,
+  "controlledReviewClock": true,
+  "selectedModelConversation": true,
+  "followUpAndActualRepeatedClarification": true,
+  "failedClarificationDoesNotAdvance": true,
+  "microphoneDenialContinues": true,
+  "actualRequiredWordTeaching": true,
+  "allThreeActualMapComparisons": true,
+  "wrongSourceAndReportRecover": true,
+  "sourceAndGardenProjection": true,
+  "conversationSurveyAndOutcomeReload": true,
+  "finiteRememberedOutcome": true,
+  "storyDoesNotAlterWordLettersOrTrial": true,
+  "optionalJarAndGrovesNotRequired": true,
+  "arbitraryDemoSurveyOpenReportResetAndTalkSkip": true,
+  "noFabricatedDemoAttemptsOrLearning": true,
+  "failedRouteArtRecoveryToCampaign": true,
+  "normalLocalStorageAndIndexedDBUnchanged": true,
+  "modelPlaybackMocked": true,
+  "disposableFirefoxSoftwareCanvas": true,
+  "nativeLanguageAudioAndSceneReview": "pending",
+  "assessedSpeech": false,
+  "errors": []
+}

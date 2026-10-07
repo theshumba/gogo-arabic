@@ -2199,7 +2199,7 @@
     "trial": "Normal village: all sixteen taught; Groves and Spring: twenty taught in each; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter Majed placeholder clips; native human recordings/review pending.",
+    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter and twelve Spring route/dialogue Majed placeholder clips; native human recordings/review pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -2263,7 +2263,9 @@
       "curriculum": "src/data/oasis/springCurriculum.js",
       "learningEvidence": "docs/complete-game/spring-learning-evidence.json",
       "nativeDistinctWords": 47,
-      "save": "additive validated oasisJourney.spring leaf",
+      "route": "src/data/oasis/springRoute.js",
+      "routeEvidence": "docs/complete-game/spring-route-evidence.json",
+      "save": "additive validated oasisJourney.spring leaf with bounded route record",
       "activities": [
         "five connected places and return routes, in either Groves/Spring order",
         "heard water request, wrong-choice help, single held and delivered jar",
@@ -2273,10 +2275,13 @@
         "animated native waterfall frames with reduced-motion support",
         "four contextual study spots with twenty district words, twelve new definitions and seven eligible letter steps",
         "supported cloth samples, native position diagrams and moon notes",
-        "perfect twenty-word Spring trial and independent district completion"
+        "perfect twenty-word Spring trial and independent district completion",
+        "four-turn modelled conversation, follow-up and actual replay for clarification",
+        "three painted outlets compared by taught position and colour words",
+        "finite source opening, watered reed-bank bed and remembered return report"
       ],
       "evidence": "docs/complete-game/spring-evidence.json",
-      "language": "Existing water/camel/pond words and water request are reused. World-cued supply choices and optional recordings do not grant FSRS strength or speech assessment. Spring words and its seven single-unknown letter steps use the existing teaching/review foundation; delayed independent recall and the practised modality gate its twenty-word trial. The missing-route story, contextual position/colour tasks and full clarification exchange remain to build.",
+      "language": "Existing water/camel/pond words and water request are reused. World-cued supply choices and optional recordings do not grant FSRS strength or speech assessment. Spring words and its seven single-unknown letter steps use the existing teaching/review foundation; delayed independent recall and the practised modality gate its twenty-word trial. The route conversation introduces supported complete reply models; all three landmark/colour comparisons require taught words and completed model playback. Context selections and optional local recording metadata do not change word/letter/trial evidence or assess speech. Twelve original dialogue clips and text remain pending qualified/native review. Less-supported production and unfamiliar transfer remain required.",
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",
       "releaseReady": false

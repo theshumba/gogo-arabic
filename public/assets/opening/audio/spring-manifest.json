@@ -34,7 +34,7 @@
   "khalf": {
     "file": "khalf.wav",
     "ar": "خَلْفَ",
-    "source": "authored place-adverb form; docs/complete-game/spring-learning-addition.md#sources",
+    "source": "authored place-adverb form; docs/complete-game/spring-learning-addition.md",
     "voice": "macOS Majed, generated development placeholder",
     "nativeHumanRecording": false,
     "review": "pending-native-review"

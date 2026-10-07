@@ -1,3 +1,4 @@
+import { freshSpringRoute, SPRING_ROUTE_TALK, SPRING_OUTLETS, springRouteReady, routeAnswer } from '../../data/oasis/springRoute.js';
 import { freshSpring, SPRING_ECHO_WORDS } from '../../data/oasis/spring.js';
 import { createSlice } from '@reduxjs/toolkit';
 import { freshOasisJourney, freshGroves } from '../../data/oasis/journey.js';
@@ -5,7 +6,32 @@ import { IS_DEMO } from '../../services/playMode.js';
 import { freshGroveReading, GROVE_ARTICLES, GROVE_LABELS, groveReadingReady, groveStudySpec } from '../../data/oasis/groveReading.js';
 const readingOf = (state) => { state.groves ??= freshGroves(); return state.groves.reading ??= freshGroveReading(); };
 const springOf = (state) => state.spring ??= freshSpring();
+const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  beginSpringRoute(state) { const r = routeOf(state); if (r.phase === 'idle') r.phase = 'talking'; },
+  hearSpringRoute(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'talking' && r.talkIndex === payload) r.heard = true; if (r.phase === 'opened' && payload === 'report') r.reportHeard = true; },
+  hearSpringReply(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'talking' && SPRING_ROUTE_TALK[r.talkIndex]?.choices.includes(payload) && !r.repliesHeard.includes(payload)) r.repliesHeard.push(payload); },
+  supportSpringRoute(state) { routeOf(state).supported = true; },
+  surveySpringOutlet(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'searching' && SPRING_OUTLETS.some((o) => o.id === payload) && !r.surveyed.includes(payload)) r.surveyed.push(payload); },
+  answerSpringRoute(state, { payload }) {
+    if (IS_DEMO) return; const r = routeOf(state), { kind, id, selected, token, at } = payload || {}, spec = routeAnswer(kind,id);
+    if (!spec || !spec.choices.includes(selected) || typeof token !== 'string' || !token || !Number.isFinite(at) || at <= 0 || r.attempts.some((a) => a.token === token)) return;
+    if (kind === 'talk' && (r.phase !== 'talking' || String(r.talkIndex) !== id || !r.heard || r.repliesHeard.length !== 2) || kind === 'outlet' && (r.phase !== 'searching' || r.surveyed.length !== 3) || kind === 'report' && (r.phase !== 'opened' || !r.reportHeard)) return;
+    const correct = selected === spec.answer;
+    r.attempts = [...r.attempts, { kind, id, selected, correct, token, at, supported: true, task: 'modelled-spring-context' }].slice(-24);
+    if (!correct) { r.supported = true; return; }
+    if (kind === 'talk') { if (spec.repeat) r.repetitions = Math.min(20,r.repetitions + 1); r.talkIndex++; r.heard = false; r.repliesHeard = []; r.supported = false; if (r.talkIndex === 4) r.phase = 'searching'; }
+    if (kind === 'outlet') { r.phase = 'opened'; r.openedAt = at; }
+    if (kind === 'report') r.phase = 'returned';
+  },
+  recordSpringReply(state, { payload }) { if (!IS_DEMO && ['springRouteHelp','springRouteWhere','springRouteRepeat'].includes(payload?.id) && Number.isFinite(payload.at) && payload.at > 0) routeOf(state).recorded[payload.id] = payload.at; },
+  skipDemoSpringRoute(state, { payload }) {
+    if (!IS_DEMO) return; const r = routeOf(state);
+    if (payload === 'talk' && ['idle','talking'].includes(r.phase)) { r.phase = 'searching'; r.talkIndex = 4; r.heard = false; r.repliesHeard = []; }
+    if (payload?.startsWith('survey:')) { const id = payload.slice(7); if (SPRING_OUTLETS.some((o) => o.id === id) && !r.surveyed.includes(id)) r.surveyed.push(id); }
+    if (payload === 'open' && !['opened','returned'].includes(r.phase)) { r.phase = 'opened'; r.openedAt = Date.now(); }
+    if (payload === 'report' && r.phase === 'opened') r.phase = 'returned';
+  },
   requestSpringSupply(state) { const s = springOf(state); if (s.supply === 'idle') s.supply = 'requested'; },
   hearSpringRequest(state) { const s = springOf(state); if (s.supply === 'requested') s.requestHeard = true; },
   supportSpringRequest(state) { springOf(state).supported = true; },
@@ -120,4 +146,15 @@ export const waterGroves = () => (dispatch, getState) => {
 export const { requestSpringSupply, hearSpringRequest, supportSpringRequest, chooseSpringSupply, deliverSpringSupply, discoverSpringPlace, visitSpringEcho, recordSpringEcho, skipDemoSpring, resetDemoSpring } = slice.actions;
 export const selectSpringSupply = (payload) => (dispatch, getState) => {
   if (!IS_DEMO && getState().opening.words.maa?.taughtAt && getState().opening.map === 'reedbanks') dispatch(chooseSpringSupply({ ...payload, supported: getState().opening.profile !== 'beginner' || Boolean(getState().oasisJourney.spring?.supported) }));
+};
+
+export const { beginSpringRoute, hearSpringRoute, hearSpringReply, supportSpringRoute, surveySpringOutlet, answerSpringRoute, recordSpringReply, skipDemoSpringRoute } = slice.actions;
+export const observeSpringOutlet = (id) => (dispatch,getState) => {
+  const s = getState(), outlet = SPRING_OUTLETS.find((o) => o.id === id);
+  if (!IS_DEMO && outlet?.map === s.opening.map && springRouteReady(s.opening)) dispatch(surveySpringOutlet(id));
+};
+export const checkSpringRoute = (payload) => (dispatch,getState) => {
+  if (IS_DEMO) return; const s = getState();
+  if (payload.kind === 'talk' && s.opening.map !== 'springpool' || payload.kind === 'report' && (s.opening.map !== 'springpool' || !s.opening.words[payload.selected]?.taughtAt) || payload.kind === 'outlet' && (!springRouteReady(s.opening) || SPRING_OUTLETS.find((o) => o.id === payload.selected)?.map !== s.opening.map)) return;
+  dispatch(answerSpringRoute(payload));
 };
