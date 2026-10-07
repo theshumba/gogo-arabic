@@ -1,0 +1,18 @@
+{
+  "tibn": {
+    "file": "tibn.wav",
+    "ar": "تِبْنٌ",
+    "source": "docs/learning-journey/letter-path.json:steps[6]",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "l_nun": {
+    "file": "l_nun.wav",
+    "ar": "نُون",
+    "source": "authored Arabic letter name, pending native review; letter identity src/data/alphabet.json#nun",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

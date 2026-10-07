@@ -44,6 +44,7 @@ def render():
             view = Image.new('RGBA', (native_w, native_h), data['palette']['void']); view.alpha_composite(base, (-camera_x, -camera_y))
             filename = f'{state_id}-{label}.png'; view.resize((native_w * zoom, native_h * zoom), Image.Resampling.NEAREST).crop((0, 0, width, height)).save(OUT / filename)
             things = [{'name': item['objectId'], 'kind': item['asset'], 'x': item['x'] / 16, 'y': item['y'] / 16, 'w': item['width'] / 16, 'h': item['height'] / 16, 'note': f"support={item.get('supportId', 'ground')}; layer={item['depth']}"} for item in definition['sprites']]
+            things += [{'name': item['id'], 'kind': item['kind'], 'x': item['x'], 'y': item['y'], 'w': item.get('w', 1), 'h': item.get('h', 1), 'note': f"shared ground bounds; jump={item.get('jumpDirection', 'none')}"} for item in definition['interactions'] if item.get('ground') or item['kind'] in ('channel', 'garden', 'bridge')]
             things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'} for npc in definition['people']]
             things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
             if state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder'):

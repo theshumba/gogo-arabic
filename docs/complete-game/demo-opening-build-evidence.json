@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 240,
+  "openingArtAndVoiceRequests": 248,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 0,
+  "cachedRevalidations": 1,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -17,7 +17,8 @@
     "pondedge",
     "salmahome",
     "noorhome",
-    "hassanhome"
+    "hassanhome",
+    "northroad"
   ],
   "normalFreshEntryProfiles": [
     "beginner",
@@ -27,5 +28,6 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "buildHash": "e8ab1f5af36c"
+  "build": "a0f2cbcbd44f",
+  "precacheFiles": 2041
 }

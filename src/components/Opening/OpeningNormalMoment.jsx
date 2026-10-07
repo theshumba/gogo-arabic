@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
-import { PHRASES, LETTERS } from '../../../experiments/five/shared/data.js';
+import { PHRASES } from '../../../experiments/five/shared/data.js';
 import { unknownIn } from '../../../experiments/five/shared/learning.js';
-import { WORDS, DISTRICT, openingProgress, knownOpeningLetters, nextOpeningLetter, wordModality } from '../../data/opening/learning.js';
+import { WORDS, LETTERS, DISTRICT, openingProgress, knownOpeningLetters, nextOpeningLetter, wordModality } from '../../data/opening/learning.js';
 import { setOpeningProfile, setOpeningFact, hearOpeningWord, teachOpeningWord, recordOpeningExchange, startOpeningTrial, answerOpeningTrial, leaveOpeningTrial } from '../../store/slices/openingSlice.js';
 import { OpeningWordLesson, OpeningLetterLesson, OpeningQuestion, shuffled } from './OpeningLesson.jsx';
 import OpeningSpeech from './OpeningSpeech.jsx';

@@ -1,0 +1,30 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 2,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "tibn",
+      "duration": 0.552517,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tibn.wav"
+    },
+    {
+      "id": "l_nun",
+      "duration": 0.555918,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_nun.wav"
+    }
+  ],
+  "localProductionBuild": true,
+  "build": "a0f2cbcbd44f",
+  "sources": [
+    "scripts/build-road-audio.mjs",
+    "public/assets/opening/audio/road-manifest.json"
+  ]
+}

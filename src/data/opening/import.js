@@ -1,5 +1,6 @@
 import { ALPHABET } from '../../../experiments/five/shared/data.js';
-import { freshOpeningLearning, WORDS, DISTRICT, OPENING_REVIEW_DELAY } from './learning.js';
+import { freshOpeningLearning, DISTRICT, OPENING_REVIEW_DELAY } from './learning.js';
+import { WORDS } from '../../../experiments/five/shared/data.js';
 import { getOpeningMap, openingBlocked } from './placements.js';
 
 export const OPENING_VARIANTS = { 'v1-pixel': 'DS pixel', 'v2-hd2d': 'HD-2D', 'v3-toon': 'Toon', 'v4-chunky': 'Chunky', 'v5-storybook': 'Storybook' };

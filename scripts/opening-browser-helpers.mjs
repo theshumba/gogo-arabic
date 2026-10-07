@@ -105,5 +105,5 @@ async function travel(map) {
 }
 
 const close = () => page.getByRole('dialog', { name: 'Opening moment' }).getByRole('button', { name: 'Close', exact: true }).click();
-return { state, flush, sceneState, normalSave, ready, approach, moment, skip, travel, close };
+return { state, flush, sceneState, normalSave, ready, approach, moment, skip, travel, close, tap, screenPoint, settle };
 }

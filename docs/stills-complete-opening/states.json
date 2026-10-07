@@ -21,6 +21,22 @@
       "dir": "up"
     }
   },
+  "northroad-ledge": {
+    "map": "northroad",
+    "player": {
+      "x": 12,
+      "y": 17,
+      "dir": "down"
+    }
+  },
+  "northroad-camel-gate": {
+    "map": "northroad",
+    "player": {
+      "x": 19,
+      "y": 9,
+      "dir": "up"
+    }
+  },
   "bakery-carry-down": {
     "map": "bakery",
     "player": {

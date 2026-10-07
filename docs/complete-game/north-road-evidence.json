@@ -1,0 +1,49 @@
+{
+  "browser": "Firefox",
+  "viewport": [
+    390,
+    844
+  ],
+  "profile": "beginner",
+  "practisedModality": "listen",
+  "readerProfileGrantsNoVerifiedLetters": false,
+  "explicitCompletedOriginalFixture": true,
+  "realGatedVillageRoadAndGroveAndWorkyardReturns": true,
+  "realRunToggleAndShiftAndSixLandedSteps": true,
+  "supportedStrawLessonOptionalSpeechContinue": true,
+  "strawAssistedWithoutMastery": true,
+  "wrongNunChoiceNoGrant": true,
+  "nunOnlyAfterOneUnknownAndTaughtWord": true,
+  "reloadBeforeLetter": true,
+  "midHopLastLandedSave": {
+    "position": {
+      "x": 12,
+      "y": 17,
+      "dir": "down"
+    },
+    "display": {
+      "x": 12,
+      "y": 17.3754125,
+      "lift": 3,
+      "frame": 0
+    },
+    "saved": {
+      "x": 12,
+      "y": 17,
+      "dir": "left"
+    }
+  },
+  "actualJumpAndReverseBumpAndWesternReturn": true,
+  "titleResume": "backlanes",
+  "originalWordsAndCampaignAndSourceSaveUnchanged": true,
+  "demoTravelNoEarlierFacts": true,
+  "demoRevealAndSkipExecuteConsequences": true,
+  "demoCannotGrantEarlierLetters": true,
+  "demoOwnResetAndNormalStorageIsolation": true,
+  "media": "mocked ended events in this story harness; actual decoder exercise is separate",
+  "resetComparisonClock": "frozen through the actual demo time control",
+  "nativeReview": "pending",
+  "errors": [],
+  "screenshots": "/tmp/gogo-north-road",
+  "bothVillageAndWorkyardEntriesAndSouthernReturns": true
+}

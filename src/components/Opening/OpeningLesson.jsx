@@ -15,7 +15,7 @@ export function OpeningWordImage({ id }) { return <img className={styles.wordIma
 
 export function OpeningQuestion({ id, audio, modality, context, forceAssisted = false, onDone, onAnswer }) {
   const dispatch = useDispatch(), token = useRef(crypto.randomUUID());
-  const [choices] = useState(() => shuffled([id, ...shuffled(Object.keys(WORDS).filter((other) => other !== id && WORDS[other].icon !== WORDS[id].icon)).slice(0, 2)]));
+  const [choices] = useState(() => shuffled([id, ...shuffled(Object.keys(WORDS).filter((other) => other !== id && (id !== 'tibn' ? other !== 'tibn' : true) && WORDS[other].icon !== WORDS[id].icon)).slice(0, 2)]));
   const [assisted, setAssisted] = useState(forceAssisted), [played, setPlayed] = useState(modality === 'read'), [feedback, setFeedback] = useState(null), [error, setError] = useState('');
   const answer = (chosen) => {
     if (feedback || !played) return;

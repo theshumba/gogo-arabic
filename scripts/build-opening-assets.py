@@ -48,6 +48,7 @@ def generate():
     draw.rectangle((0, 0, 2, 15), fill=P['woodSide']); draw.rectangle((13, 0, 15, 15), fill=P['woodSide']); draw.line((0, 0, 15, 0), fill=P['woodLight']); opened.save(ART / 'sluice-open.png')
     cold = image('oven').crop((0, 0, 32, 48)); draw = ImageDraw.Draw(cold)
     draw.rectangle((0, 0, 31, 11), fill=(0, 0, 0, 0)); draw.rectangle((11, 34, 22, 39), fill=P['channelInk']); cold.save(ART / 'oven-cold.png')
+    Image.open(ROOT / 'public/assets/kenmi/base/outdoor-decoration/hay-bales.png').convert('RGBA').crop((0, 0, 16, 16)).save(ART / 'straw.png')
     for word_id, icon in DATA['wordIcons'].items():
         art = image(icon['asset'])
         if icon['crop']:
@@ -94,6 +95,17 @@ def generate():
                         if x + 1 < definition['width'] and row[x + 1] != '=': draw.line((x * 16 + 15, y * 16, x * 16 + 15, y * 16 + 15), fill=P['pathEdge'])
             pond = image('pond9')
             for item in definition['interactions']:
+                if item['kind'] == 'ledge':
+                    X, Y, W = item['x'] * 16, item['y'] * 16, item['w'] * 16
+                    draw.rectangle((X, Y, X + W - 1, Y + 3), fill=P['ledgeTop'])
+                    draw.rectangle((X, Y + 4, X + W - 1, Y + 5), fill=P['ledgeSide'])
+                    continue
+                if item['kind'].startswith('fence-'):
+                    sheet = Image.open(ROOT / 'public/assets/kenmi/base/outdoor-decoration/fences.png').convert('RGBA')
+                    tile = sheet.crop((32, 0, 48, 16)) if item['kind'] == 'fence-horizontal' else sheet.crop((0, 16, 16, 32))
+                    for dy in range(item.get('h', 1)):
+                        for dx in range(item.get('w', 1)): ground.alpha_composite(tile, ((item['x'] + dx) * 16, (item['y'] + dy) * 16))
+                    continue
                 X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
                 if item['kind'] == 'channel':
                     draw.rectangle((X, Y, X + W - 1, Y + H - 1), fill=P['channelStone'])

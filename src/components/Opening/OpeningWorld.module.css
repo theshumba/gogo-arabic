@@ -7,6 +7,7 @@
 .toolsButton { position: absolute; top: max(12px, env(safe-area-inset-top)); right: 12px; }
 .nextAction { position: absolute; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); background: var(--surface-parchment); border: 2px solid var(--border-gold); padding: 12px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
 .nextAction button { flex-shrink: 0; }
+.movementControls { display: flex; gap: 8px; flex-shrink: 0; }
 .moment, .tools, .loading { position: absolute; box-sizing: border-box; background: var(--surface-parchment); border: 3px solid var(--border-gold); padding: 20px; overflow: auto; }
 .moment { bottom: max(12px, env(safe-area-inset-bottom)); left: 12px; right: 12px; max-height: 58dvh; max-width: 800px; margin: auto; }
 .moment h2 { font-size: 20px; margin-top: 0; }

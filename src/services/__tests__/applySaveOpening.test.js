@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
+import { freshOasisJourney } from '../../data/oasis/journey.js';
 import { freshOpeningLearning } from '../../data/opening/learning.js';
 const calls = vi.hoisted(() => ({ dispatch: vi.fn(), flush: vi.fn(() => Promise.resolve()) }));
 vi.mock('../../store/store.js', () => ({ store: { dispatch: calls.dispatch }, persistor: { flush: calls.flush } }));
@@ -10,6 +11,7 @@ describe('opening save recovery destination', () => {
     const assign = vi.fn(); vi.stubGlobal('window', { location: { assign } });
     await applySave({ player: { name: 'Old player' } });
     expect(calls.dispatch.mock.calls[0][0].payload.opening).toEqual(freshOpeningLearning());
+    expect(calls.dispatch.mock.calls[0][0].payload.oasisJourney).toEqual(freshOasisJourney());
     expect(assign).toHaveBeenCalledWith('/game');
   });
   it('resumes a loaded unfinished opening after persistence has completed', async () => {

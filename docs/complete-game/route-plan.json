@@ -548,7 +548,9 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:palm_groves",
       "purpose": "Support coordinate a harvest and redirect water before sharing the dates at grove path",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:date-farm",
@@ -5642,14 +5644,15 @@
       "source": "src/data/opening/placements.js"
     },
     {
-      "from": "oasis_village:palm_groves:grove-entry",
-      "to": "oasis_village:palm_groves:grove-path",
+      "from": "oasis_village:palm_groves:grove-path",
+      "to": "oasis_village:palm_groves:grove-entry",
       "return": true,
       "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js"
     },
     {
-      "from": "oasis_village:palm_groves:grove-path",
+      "from": "oasis_village:palm_groves:grove-entry",
       "to": "oasis_village:palm_groves:date-farm",
       "return": true,
       "kind": "local-door-or-path",
@@ -5686,7 +5689,7 @@
     },
     {
       "from": "oasis_village:palm_village:village-square",
-      "to": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:grove-path",
       "normalRequires": "oasis_village:palm_village:trial",
       "demoRequires": "built-and-safe",
       "return": true,
@@ -5696,7 +5699,7 @@
     },
     {
       "from": "oasis_village:palm_village:back-lanes",
-      "to": "oasis_village:palm_groves:grove-entry",
+      "to": "oasis_village:palm_groves:grove-path",
       "normalRequires": "oasis_village:palm_village:trial",
       "demoRequires": "built-and-safe",
       "return": true,

@@ -3,7 +3,8 @@
   "source": [
     "experiments/five/shared/data.js",
     "src/data/oasis/places.js",
-    "src/data/oasis/villagePlaces.js"
+    "src/data/oasis/villagePlaces.js",
+    "src/data/oasis/roadPlaces.js"
   ],
   "palette": {
     "sand": "#e4a066",
@@ -13,6 +14,8 @@
     "boundaryGround": "#c98652",
     "void": "#16121c",
     "wallEdge": "#b0704a",
+    "ledgeTop": "#b0704a",
+    "ledgeSide": "#784830",
     "woodInk": "#2c1815",
     "woodTop": "#d9a46e",
     "woodLight": "#f0c48e",
@@ -276,6 +279,11 @@
       "w": 48,
       "h": 48,
       "path": "assets/opening/stall-orange.png"
+    },
+    "straw": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/straw.png"
     },
     "table": {
       "w": 30,
@@ -2352,9 +2360,9 @@
           "exit": true,
           "gate": "roadOpen",
           "warp": {
-            "to": "groveentry",
-            "x": 31,
-            "y": 32,
+            "to": "northroad",
+            "x": 12,
+            "y": 26,
             "dir": "up"
           },
           "bounds": {
@@ -4413,9 +4421,9 @@
           "y": 3,
           "solid": false,
           "warp": {
-            "to": "groveentry",
-            "x": 31,
-            "y": 32,
+            "to": "northroad",
+            "x": 12,
+            "y": 26,
             "dir": "up"
           },
           "gate": "roadOpen",
@@ -7142,9 +7150,9 @@
           "y": 34,
           "solid": false,
           "warp": {
-            "to": "village",
-            "x": 11,
-            "y": 2,
+            "to": "northroad",
+            "x": 12,
+            "y": 4,
             "dir": "down"
           },
           "bounds": {
@@ -11727,6 +11735,1676 @@
         "audio": "existing-generated-Majed-clips; native-recordings-pending"
       },
       "variants": {}
+    },
+    "northroad": {
+      "id": "northroad",
+      "mapId": "oasis_village:palm_groves:grove-path",
+      "districtId": "oasis_village:palm_groves",
+      "name": "The northern road",
+      "width": 32,
+      "height": 36,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBB==BBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBB==BBBBBBBBBBBBBBBBBB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........========..........BB",
+        "BB..........========..........BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB.......=====................BB",
+        "BB.......=====................BB",
+        "BB.......==.==................BB",
+        "BB.......==...................BB",
+        "BB.......==.==................BB",
+        "BB.......==.==................BB",
+        "BB.......==.==................BB",
+        "BB.......==.==................BB",
+        "BB.......==.==................BB",
+        "BB.......==.==................BB",
+        "BB.......==.==................BB",
+        "BB.......=====................BB",
+        "BB.......=====................BB",
+        "BB..==========................BB",
+        "BB..==========................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BB..........==................BB",
+        "BBBBBBBBBBBB==BBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBB==BBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "running-post:0",
+          "objectId": "running-post",
+          "asset": "signpost",
+          "x": 224,
+          "y": 400,
+          "width": 16,
+          "height": 16,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "camel:1",
+          "objectId": "camel",
+          "asset": "camel-rest",
+          "x": 320,
+          "y": 82,
+          "width": 48,
+          "height": 32,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "feed-stand:2",
+          "objectId": "feed-stand",
+          "asset": "dresser",
+          "x": 272,
+          "y": 112,
+          "width": 32,
+          "height": 16,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "gate-straw:3",
+          "objectId": "gate-straw",
+          "asset": "straw",
+          "x": 277,
+          "y": 102,
+          "width": 16,
+          "height": 16,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "feed-stand"
+        },
+        {
+          "id": "road-palm:0:4",
+          "objectId": "road-palm:0",
+          "asset": "palm",
+          "x": 40,
+          "y": 32,
+          "width": 48,
+          "height": 64,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:1:5",
+          "objectId": "road-palm:1",
+          "asset": "palm",
+          "x": 56,
+          "y": 160,
+          "width": 48,
+          "height": 64,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:2:6",
+          "objectId": "road-palm:2",
+          "asset": "palm",
+          "x": 40,
+          "y": 304,
+          "width": 48,
+          "height": 64,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:3:7",
+          "objectId": "road-palm:3",
+          "asset": "palm",
+          "x": 72,
+          "y": 416,
+          "width": 48,
+          "height": 64,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:4:8",
+          "objectId": "road-palm:4",
+          "asset": "palm",
+          "x": 408,
+          "y": 32,
+          "width": 48,
+          "height": 64,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:5:9",
+          "objectId": "road-palm:5",
+          "asset": "palm",
+          "x": 424,
+          "y": 144,
+          "width": 48,
+          "height": 64,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:6:10",
+          "objectId": "road-palm:6",
+          "asset": "palm",
+          "x": 424,
+          "y": 336,
+          "width": 48,
+          "height": 64,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "road-palm:7:11",
+          "objectId": "road-palm:7",
+          "asset": "palm",
+          "x": 376,
+          "y": 448,
+          "width": 48,
+          "height": 64,
+          "depth": 512,
+          "frames": 1
+        },
+        {
+          "id": "road-rock:0:12",
+          "objectId": "road-rock:0",
+          "asset": "rock",
+          "x": 114,
+          "y": 116,
+          "width": 13,
+          "height": 12,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "road-rock:1:13",
+          "objectId": "road-rock:1",
+          "asset": "rock",
+          "x": 98,
+          "y": 308,
+          "width": 13,
+          "height": 12,
+          "depth": 320,
+          "frames": 1
+        },
+        {
+          "id": "road-rock:2:14",
+          "objectId": "road-rock:2",
+          "asset": "rock",
+          "x": 98,
+          "y": 388,
+          "width": 13,
+          "height": 12,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "road-rock:3:15",
+          "objectId": "road-rock:3",
+          "asset": "rock",
+          "x": 386,
+          "y": 244,
+          "width": 13,
+          "height": 12,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "road-rock:4:16",
+          "objectId": "road-rock:4",
+          "asset": "rock",
+          "x": 402,
+          "y": 340,
+          "width": 13,
+          "height": 12,
+          "depth": 352,
+          "frames": 1
+        },
+        {
+          "id": "road-rock:5:17",
+          "objectId": "road-rock:5",
+          "asset": "rock",
+          "x": 322,
+          "y": 468,
+          "width": 13,
+          "height": 12,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -32,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 2,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 24,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 36,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 56,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 64,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 88,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 100,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 120,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 260,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 280,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 293,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 312,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 322,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 344,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 355,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 376,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 386,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 408,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 417,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 440,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 451,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 472,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 483,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 504,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -9,
+          "y": -2,
+          "width": 48,
+          "height": 64,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 479,
+          "y": 14,
+          "width": 32,
+          "height": 48,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -5,
+          "y": 30,
+          "width": 48,
+          "height": 64,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 479,
+          "y": 30,
+          "width": 48,
+          "height": 64,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -10,
+          "y": 62,
+          "width": 48,
+          "height": 64,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 478,
+          "y": 78,
+          "width": 32,
+          "height": 48,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 94,
+          "width": 48,
+          "height": 64,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 479,
+          "y": 94,
+          "width": 48,
+          "height": 64,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 126,
+          "width": 48,
+          "height": 64,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 474,
+          "y": 126,
+          "width": 48,
+          "height": 64,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 158,
+          "width": 48,
+          "height": 64,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 475,
+          "y": 174,
+          "width": 32,
+          "height": 48,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": 206,
+          "width": 32,
+          "height": 48,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 475,
+          "y": 206,
+          "width": 32,
+          "height": 48,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 222,
+          "width": 48,
+          "height": 64,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 475,
+          "y": 238,
+          "width": 32,
+          "height": 48,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -6,
+          "y": 270,
+          "width": 32,
+          "height": 48,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 476,
+          "y": 254,
+          "width": 48,
+          "height": 64,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 286,
+          "width": 48,
+          "height": 64,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 478,
+          "y": 286,
+          "width": 48,
+          "height": 64,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -10,
+          "y": 318,
+          "width": 48,
+          "height": 64,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 479,
+          "y": 334,
+          "width": 32,
+          "height": 48,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 350,
+          "width": 48,
+          "height": 64,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 479,
+          "y": 350,
+          "width": 48,
+          "height": 64,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -6,
+          "y": 382,
+          "width": 48,
+          "height": 64,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 477,
+          "y": 398,
+          "width": 32,
+          "height": 48,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 414,
+          "width": 48,
+          "height": 64,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 474,
+          "y": 414,
+          "width": 48,
+          "height": 64,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": 462,
+          "width": 32,
+          "height": 48,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 477,
+          "y": 446,
+          "width": 48,
+          "height": 64,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 478,
+          "width": 48,
+          "height": 64,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 476,
+          "y": 478,
+          "width": 48,
+          "height": 64,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -3,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 29,
+          "y": 518,
+          "width": 32,
+          "height": 48,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 56,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 90,
+          "y": 550,
+          "width": 32,
+          "height": 16,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 280,
+          "y": 518,
+          "width": 32,
+          "height": 48,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 316,
+          "y": 518,
+          "width": 32,
+          "height": 48,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 348,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 377,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 413,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 445,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 473,
+          "y": 502,
+          "width": 48,
+          "height": 64,
+          "depth": 566,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "running-post",
+          "x": 14,
+          "y": 25,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "return-ledge",
+          "x": 11,
+          "y": 18,
+          "width": 13,
+          "height": 1
+        },
+        {
+          "id": "pen-top",
+          "x": 16,
+          "y": 3,
+          "width": 8,
+          "height": 1
+        },
+        {
+          "id": "pen-west",
+          "x": 16,
+          "y": 4,
+          "width": 1,
+          "height": 6
+        },
+        {
+          "id": "pen-east",
+          "x": 23,
+          "y": 4,
+          "width": 1,
+          "height": 6
+        },
+        {
+          "id": "pen-front-west",
+          "x": 16,
+          "y": 10,
+          "width": 3,
+          "height": 1
+        },
+        {
+          "id": "pen-front-east",
+          "x": 21,
+          "y": 10,
+          "width": 3,
+          "height": 1
+        },
+        {
+          "id": "camel",
+          "x": 20,
+          "y": 5,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "feed-stand",
+          "x": 17,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:0",
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:1",
+          "x": 4,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:2",
+          "x": 3,
+          "y": 22,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:3",
+          "x": 5,
+          "y": 29,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:4",
+          "x": 26,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:5",
+          "x": 27,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:6",
+          "x": 27,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-palm:7",
+          "x": 24,
+          "y": 31,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "road-rock:0",
+          "x": 7,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "road-rock:1",
+          "x": 6,
+          "y": 19,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "road-rock:2",
+          "x": 6,
+          "y": 24,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "road-rock:3",
+          "x": 24,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "road-rock:4",
+          "x": 25,
+          "y": 21,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "road-rock:5",
+          "x": 20,
+          "y": 29,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "running-post",
+          "kind": "signpost",
+          "x": 14,
+          "y": 25,
+          "activity": "road-running",
+          "look": "A long path is a good place to practise running.",
+          "bounds": {
+            "x": 14,
+            "y": 25,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "return-ledge",
+          "kind": "ledge",
+          "x": 11,
+          "y": 18,
+          "w": 13,
+          "h": 1,
+          "ground": true,
+          "jumpDirection": "down",
+          "activity": "road-ledge",
+          "look": "A low ledge. Walk around its western end to go up; hop down on the return.",
+          "bounds": {
+            "x": 11,
+            "y": 18,
+            "width": 13,
+            "height": 1
+          }
+        },
+        {
+          "id": "pen-top",
+          "kind": "fence-horizontal",
+          "x": 16,
+          "y": 3,
+          "w": 8,
+          "h": 1,
+          "ground": true,
+          "look": "The camel rests within this wooden pen.",
+          "bounds": {
+            "x": 16,
+            "y": 3,
+            "width": 8,
+            "height": 1
+          }
+        },
+        {
+          "id": "pen-west",
+          "kind": "fence-vertical",
+          "x": 16,
+          "y": 4,
+          "w": 1,
+          "h": 6,
+          "ground": true,
+          "bounds": {
+            "x": 16,
+            "y": 4,
+            "width": 1,
+            "height": 6
+          }
+        },
+        {
+          "id": "pen-east",
+          "kind": "fence-vertical",
+          "x": 23,
+          "y": 4,
+          "w": 1,
+          "h": 6,
+          "ground": true,
+          "bounds": {
+            "x": 23,
+            "y": 4,
+            "width": 1,
+            "height": 6
+          }
+        },
+        {
+          "id": "pen-front-west",
+          "kind": "fence-horizontal",
+          "x": 16,
+          "y": 10,
+          "w": 3,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 16,
+            "y": 10,
+            "width": 3,
+            "height": 1
+          }
+        },
+        {
+          "id": "pen-front-east",
+          "kind": "fence-horizontal",
+          "x": 21,
+          "y": 10,
+          "w": 3,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 21,
+            "y": 10,
+            "width": 3,
+            "height": 1
+          }
+        },
+        {
+          "id": "camel",
+          "kind": "camel",
+          "x": 20,
+          "y": 5,
+          "w": 3,
+          "h": 2,
+          "word": "jamal",
+          "look": "The camel rests beside the grove gate.",
+          "bounds": {
+            "x": 20,
+            "y": 5,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "feed-stand",
+          "kind": "storage-shelf",
+          "x": 17,
+          "y": 7,
+          "w": 2,
+          "activity": "road-straw",
+          "look": "Straw rests above the sand on the feed stand.",
+          "bounds": {
+            "x": 17,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "gate-straw",
+          "kind": "on-surface",
+          "asset": "straw",
+          "x": 17,
+          "y": 7,
+          "word": "tibn",
+          "on": "feed-stand",
+          "offset": 5,
+          "activity": "road-straw",
+          "look": "Straw for the camel, ready on the feed stand.",
+          "bounds": {
+            "x": 17,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:0",
+          "kind": "palm",
+          "x": 3,
+          "y": 5,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 3,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:1",
+          "kind": "palm",
+          "x": 4,
+          "y": 13,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 4,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:2",
+          "kind": "palm",
+          "x": 3,
+          "y": 22,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 3,
+            "y": 22,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:3",
+          "kind": "palm",
+          "x": 5,
+          "y": 29,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 5,
+            "y": 29,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:4",
+          "kind": "palm",
+          "x": 26,
+          "y": 5,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 26,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:5",
+          "kind": "palm",
+          "x": 27,
+          "y": 12,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 27,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:6",
+          "kind": "palm",
+          "x": 27,
+          "y": 24,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 27,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-palm:7",
+          "kind": "palm",
+          "x": 24,
+          "y": 31,
+          "w": 2,
+          "word": "nakhla",
+          "bounds": {
+            "x": 24,
+            "y": 31,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-rock:0",
+          "kind": "rock",
+          "x": 7,
+          "y": 7,
+          "word": "sakhra",
+          "bounds": {
+            "x": 7,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-rock:1",
+          "kind": "rock",
+          "x": 6,
+          "y": 19,
+          "word": "sakhra",
+          "bounds": {
+            "x": 6,
+            "y": 19,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-rock:2",
+          "kind": "rock",
+          "x": 6,
+          "y": 24,
+          "word": "sakhra",
+          "bounds": {
+            "x": 6,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-rock:3",
+          "kind": "rock",
+          "x": 24,
+          "y": 15,
+          "word": "sakhra",
+          "bounds": {
+            "x": 24,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-rock:4",
+          "kind": "rock",
+          "x": 25,
+          "y": 21,
+          "word": "sakhra",
+          "bounds": {
+            "x": 25,
+            "y": 21,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "road-rock:5",
+          "kind": "rock",
+          "x": 20,
+          "y": 29,
+          "word": "sakhra",
+          "bounds": {
+            "x": 20,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "grove-gate",
+          "kind": "exit",
+          "x": 12,
+          "y": 3,
+          "solid": false,
+          "warp": {
+            "to": "groveentry",
+            "x": 31,
+            "y": 32,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 12,
+            "y": 3,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "village-return",
+          "kind": "exit",
+          "x": 12,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "village",
+            "x": 11,
+            "y": 2,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 12,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "workyard-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 28,
+          "solid": false,
+          "warp": {
+            "to": "backlanes",
+            "x": 31,
+            "y": 5,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 28,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "feed-stand",
+          "kind": "shelf",
+          "x": 272,
+          "y": 112,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [],
+      "start": {
+        "x": 12,
+        "y": 26,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-first-road; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
     }
   },
   "breadGrips": {
@@ -12156,6 +13834,10 @@
     },
     "zabib": {
       "asset": "raisins",
+      "crop": null
+    },
+    "tibn": {
+      "asset": "straw",
       "crop": null
     }
   }

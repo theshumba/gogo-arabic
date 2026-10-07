@@ -1,7 +1,10 @@
 import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import manifest from '../experiments/five/shared/audio/manifest.json' with { type: 'json' };
+import originalManifest from '../experiments/five/shared/audio/manifest.json' with { type: 'json' };
+import roadManifest from '../public/assets/opening/audio/road-manifest.json' with { type: 'json' };
+const manifest = { ...originalManifest, ...roadManifest };
+const requested = process.env.GOGO_AUDIO_IDS?.split(',');
 
 const base = (process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131').replace(/\/$/, '');
 const browser = await firefox.launch({ headless: true });
@@ -9,7 +12,7 @@ try {
   const page = await browser.newPage();
   await page.goto(`${base}/?mode=normal`);
   const clips = [];
-  for (const [id, clip] of Object.entries(manifest)) {
+  for (const [id, clip] of Object.entries(manifest).filter(([id]) => !requested || requested.includes(id))) {
     const result = await page.evaluate(async (url) => {
       const audio = new Audio(url); audio.muted = true; audio.playbackRate = 4;
       return new Promise((resolve, reject) => {
@@ -21,7 +24,7 @@ try {
     }, `${base}/assets/opening/audio/${clip.file}`);
     assert.ok(result.ended && Number.isFinite(result.duration) && result.duration > 0); clips.push({ id, ...result });
   }
-  const result = { browser: 'Firefox', actualMediaPlayback: true, muted: true, playbackRate: 4, clipsDecodedAndEnded: clips.length, source: 'Existing generated macOS Majed voice', nativeHumanReview: 'pending', base, clips };
+  const result = { browser: 'Firefox', actualMediaPlayback: true, muted: true, playbackRate: 4, clipsDecodedAndEnded: clips.length, source: 'Generated macOS Majed development voice; per-clip provenance in source manifests', nativeHumanReview: 'pending', base, clips };
   await fs.writeFile('/tmp/gogo-opening-audio-evidence.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify({ ...result, clips: undefined }));
 } finally { await browser.close(); }

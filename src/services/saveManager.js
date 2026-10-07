@@ -1,6 +1,7 @@
 import { gameStorage, PLAY_MODE } from './playMode.js';
 import { validateOasisLife } from '../data/oasis/save.js';
 import { validateVillageLife } from '../data/oasis/villageLife.js';
+import { validateOasisJourney } from '../data/oasis/journey.js';
 /**
  * saveManager.js — 3-slot save system with encoding and migration support
  *
@@ -236,6 +237,7 @@ export function migrateState(saveData) {
   let state = saveData.data;
   let version = saveData.version;
   if (!state || typeof state !== 'object' || Array.isArray(state)) throw new Error('This save does not contain a game record.');
+  if (state.oasisJourney !== undefined) state = { ...state, oasisJourney: validateOasisJourney(state.oasisJourney) };
   if (state.oasisLife !== undefined) validateOasisLife(state.oasisLife);
   if (state.villageLife !== undefined) state = { ...state, villageLife: validateVillageLife(state.villageLife) };
 

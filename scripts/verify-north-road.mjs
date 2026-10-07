@@ -1,0 +1,94 @@
+import { firefox } from 'playwright';
+import assert from 'node:assert/strict';
+import fs from 'node:fs/promises';
+import { DISTRICT, LETTERS } from '../experiments/five/shared/data.js';
+import { openingBrowser } from './opening-browser-helpers.mjs';
+const profile = process.env.GOGO_PROFILE || 'beginner'; assert.ok(['beginner', 'reader'].includes(profile));
+const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131', output = profile === 'beginner' ? '/tmp/gogo-north-road' : '/tmp/gogo-north-road-reader';
+await fs.mkdir(output, { recursive: true });
+const browser = await firefox.launch({ headless: true }), page = await browser.newPage({ viewport: { width: 390, height: 844 } });
+page.setDefaultTimeout(30000);
+const errors = []; page.on('pageerror', (error) => errors.push(error.message));
+const source = { space: 'village', x: 20, y: 10, dir: 'right', flags: { metMum: true, gotErrand: true, hasBread: true, gaveBread: true, tariqOpen: true, greetedFatima: true }, carrying: null, level: profile === 'beginner' ? 'new' : 'reads', words: Object.fromEntries(DISTRICT.words.map((id) => [id, 'learned'])), letters: profile === 'beginner' ? Object.fromEntries(LETTERS.map(({ letter }) => [letter, 'learned'])) : {}, strong: {}, how: Object.fromEntries(DISTRICT.words.map((id) => [id, profile === 'beginner' ? 'listen' : 'read'])), due: {} };
+await page.addInitScript((source) => {
+  Date.now = () => 1700000000000;
+  if (window.AudioContext) window.AudioContext.prototype.resume = () => Promise.resolve();
+  HTMLMediaElement.prototype.play = function () { setTimeout(() => this.dispatchEvent(new Event('ended')), 5); return Promise.resolve(); };
+  if (!localStorage.getItem('gogo-five-learning-v1-pixel')) localStorage.setItem('gogo-five-learning-v1-pixel', JSON.stringify(source));
+}, source);
+const { state, flush, ready, approach, moment, travel, close, tap, sceneState, normalSave } = openingBrowser(page);
+const dialog = () => page.getByRole('dialog', { name: 'Opening moment' });
+const click = (name) => dialog().getByRole('button', { name, exact: true }).click();
+try {
+  await page.goto(`${base}/?mode=normal`); await page.getByRole('button', { name: 'Play normally', exact: true }).click();
+  await page.getByPlaceholder('Enter name').fill('Road learner'); await page.getByRole('button', { name: 'Begin your Arabic learning journey', exact: true }).click(); await ready('bedroom');
+  await page.getByRole('button', { name: 'Word book', exact: true }).click(); await page.getByRole('button', { name: 'Bring over an original opening', exact: true }).click();
+  await page.getByRole('button', { name: 'DS pixel save', exact: true }).click(); await page.getByRole('button', { name: 'Use this opening save', exact: true }).click(); await ready('village');
+  const baseline = await state(); await approach('exit'); await ready('northroad');
+  assert.equal((await state()).oasisJourney.road.introduced, false);
+  await approach('running-post'); await moment(); await click('Try running');
+  await page.getByRole('button', { name: 'Run', exact: true }).click();
+  await approach('gate-straw'); await moment(); assert.equal((await state()).oasisJourney.road.runSteps, 6);
+  await page.screenshot({ path: `${output}/normal-straw-phone.png` });
+  await click('Learn the word for straw'); await click('Hear the word'); await click('Choose the word');
+  if (profile === 'beginner') await click('Hear the question');
+  await dialog().locator('[data-opening-question="tibn"]').getByRole('button', { name: profile === 'beginner' ? 'straw' : 'تِبْنٌ', exact: true }).click(); await click('Continue'); await click('Continue');
+  if (profile === 'beginner') {
+    await dialog().getByRole('heading', { name: 'One new letter in this word', exact: true }).waitFor();
+    assert.equal((await state()).opening.letters['ن'], undefined); await flush(); await page.reload(); await ready('northroad');
+    await approach('gate-straw'); await moment(); await click('Look at one new letter'); await click('Hear this letter');
+    await click('ب'); assert.equal((await state()).opening.letters['ن'], undefined); await click('ن'); await click('Continue');
+    assert.equal((await state()).opening.letters['ن'].recognized, true);
+  } else {
+    assert.deepEqual((await state()).opening.letters, {}); await flush(); await page.reload(); await ready('northroad');
+  }
+  const modality = profile === 'beginner' ? 'listen' : 'read';
+  assert.equal((await state()).opening.words.tibn.primary, modality); assert.equal((await state()).opening.words.tibn.recordedAt, undefined);
+  assert.equal((await state()).opening.words.tibn.modalities[modality].card, undefined); console.log(`${profile} straw lesson survives reload without invented speech or mastery`);
+  await approach('return-ledge'); await moment(); await click('Follow the path'); await tap(12, 17);
+  await page.keyboard.down('ArrowDown'); await page.waitForFunction(() => window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.motion?.kind === 'jump'); await page.keyboard.up('ArrowDown');
+  await page.waitForFunction(() => window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.motion?.elapsed > 100);
+  const mid = await page.evaluate(() => { const scene = window.__OPENING_GAME__.scene.getScene('OpeningScene'); return { position: scene.walker.position, display: scene.walker.display, saved: window.__GOGO_STORE__.getState().opening.position }; });
+  assert.equal(mid.position.y, 17); assert.equal(mid.saved.y, 17); assert.ok(mid.display.lift > 0);
+  await flush(); await page.reload(); await ready('northroad'); assert.equal((await sceneState()).position.y, 17);
+  await page.keyboard.down('ArrowDown'); await page.waitForFunction(() => window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.motion?.kind === 'jump'); await page.keyboard.up('ArrowDown');
+  await page.waitForFunction(() => window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.position.y === 19);
+  assert.equal((await state()).oasisJourney.road.ledgeCrossed, true);
+  await page.keyboard.down('ArrowUp'); await page.waitForFunction(() => window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.bumpMs > 0); await page.keyboard.up('ArrowUp');
+  assert.equal((await sceneState()).position.y, 19); await page.screenshot({ path: `${output}/normal-ledge-phone.png` });
+  await tap(9, 19);
+  await page.keyboard.down('Shift'); await page.keyboard.down('ArrowUp'); await page.waitForFunction(() => window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.motion?.running === true);
+  await page.keyboard.up('ArrowUp'); await page.keyboard.up('Shift'); await page.waitForFunction(() => !window.__OPENING_GAME__.scene.getScene('OpeningScene').walker.motion);
+  await tap(9, 17); await tap(12, 17); console.log('Run, Shift, directed hop, reverse bump and mid-hop reload exercised');
+  await approach('grove-gate'); await ready('groveentry'); await approach('village-road'); await ready('northroad');
+  await approach('workyard-return'); await ready('backlanes');
+  await approach('groves-path'); await ready('northroad'); await approach('village-return'); await ready('village');
+  await approach('workyard-path'); await ready('backlanes');
+  await flush(); await page.goto(`${base}/?mode=normal`); await page.getByRole('button', { name: 'Play normally', exact: true }).click(); await ready('backlanes');
+  const normal = await state(); assert.deepEqual(Object.fromEntries(DISTRICT.words.map((id) => [id, normal.opening.words[id]])), baseline.opening.words);
+  for (const key of ['player', 'quests', 'vocabulary', 'alphabet', 'grammar']) assert.deepEqual(normal[key], baseline[key]);
+  assert.equal(await page.evaluate(() => localStorage.getItem('gogo-five-learning-v1-pixel')), JSON.stringify(source));
+  const normalSnapshot = await normalSave();
+  await page.goto(`${base}/opening?mode=demo`); await ready('bedroom'); const facts = (await state()).demo.opening.facts;
+  await travel('northroad'); assert.deepEqual((await state()).demo.opening.facts, facts);
+  await approach('gate-straw'); await moment(); await click('Reveal answer'); await click('Continue after reveal');
+  assert.equal((await state()).oasisJourney.road.strawFound, true); assert.equal((await state()).demo.completedChecks['road:letter:ن'], undefined);
+  // Demo checks explicitly mark earlier supported visits, without recording normal letters.
+  await page.evaluate((letters) => letters.forEach((letter) => window.__GOGO_STORE__.dispatch({ type: 'demo/completeDemoCheck', payload: `opening:letter:${letter}` })), LETTERS.map(({ letter }) => letter));
+  await approach('gate-straw'); await moment(); await click('Skip practice'); await click('Reveal answer'); await click('Continue after reveal');
+  assert.ok((await state()).demo.completedChecks['road:letter:ن']);
+  await travel('northroad'); await approach('running-post'); await moment(); await click('Skip practice');
+  await approach('return-ledge'); await moment(); await click('Reveal answer'); await click('Continue after reveal');
+  await page.getByRole('button', { name: 'Explore the opening', exact: true }).click(); await page.getByRole('button', { name: 'Freeze time', exact: true }).click();
+  const beforeReset = await state(); assert.equal(beforeReset.time.isPaused, true);
+  await page.evaluate(() => window.__GOGO_STORE__.dispatch({ type: 'demo/completeDemoCheck', payload: 'reading:road-sentinel' }));
+  await page.getByRole('button', { name: 'Reset this road', exact: true }).click(); await ready('northroad');
+  assert.deepEqual((await state()).oasisJourney.road, { introduced: false, runSteps: 0, ledgeCrossed: false, strawFound: false });
+  assert.deepEqual((await state()).demo.opening.facts, facts); assert.deepEqual((await state()).villageLife, beforeReset.villageLife); assert.deepEqual((await state()).oasisLife, beforeReset.oasisLife);
+  assert.ok((await state()).demo.completedChecks['reading:road-sentinel']); assert.ok((await state()).demo.completedChecks['opening:letter:ب']);
+  assert.ok(!Object.keys((await state()).demo.completedChecks).some((key) => key.startsWith('road:')));
+  await flush(); assert.deepEqual(await normalSave(), normalSnapshot); assert.deepEqual(errors, []);
+  const result = { browser: 'Firefox', viewport: [390, 844], profile, practisedModality: modality, readerProfileGrantsNoVerifiedLetters: profile === 'reader', explicitCompletedOriginalFixture: true, realGatedVillageRoadAndGroveAndWorkyardReturns: true, bothVillageAndWorkyardEntriesAndSouthernReturns: true, realRunToggleAndShiftAndSixLandedSteps: true, supportedStrawLessonOptionalSpeechContinue: true, strawAssistedWithoutMastery: true, wrongNunChoiceNoGrant: profile === 'beginner' ? true : null, nunOnlyAfterOneUnknownAndTaughtWord: profile === 'beginner' ? true : null, reloadBeforeLetter: profile === 'beginner' ? true : null, midHopLastLandedSave: mid, actualJumpAndReverseBumpAndWesternReturn: true, titleResume: 'backlanes', originalWordsAndCampaignAndSourceSaveUnchanged: true, demoTravelNoEarlierFacts: true, demoRevealAndSkipExecuteConsequences: true, demoCannotGrantEarlierLetters: true, demoOwnResetAndNormalStorageIsolation: true, media: 'mocked ended events in this story harness; actual decoder exercise is separate', resetComparisonClock: 'frozen through the actual demo time control', nativeReview: 'pending', errors, screenshots: output };
+  await fs.writeFile(`${output}/result.json`, JSON.stringify(result, null, 2) + '\n'); console.log(JSON.stringify(result));
+} catch (error) { await page.screenshot({ path: `${output}/failure.png` }).catch(() => {}); console.error('North road failed:', error.message, await sceneState(), errors); throw error; }
+finally { await browser.close(); }

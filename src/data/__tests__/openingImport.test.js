@@ -52,6 +52,10 @@ describe('explicit original opening import', () => {
     expect(availableOpeningExperiments(storage)).toHaveLength(1); expect(calls).toHaveLength(5);
     expect(calls.every((key) => key.startsWith('gogo-five-learning-'))).toBe(true);
   });
+  it('refuses a new road word forged into an original four-place save', () => {
+    const value = original(); value.words.tibn = 'learned';
+    expect(() => importOpeningExperiment(JSON.stringify(value), 'v1-pixel', at)).toThrow();
+  });
   it('does not prevent entry when browser storage access is denied', () => {
     expect(availableOpeningExperiments({ getItem() { throw new Error('Storage denied'); } })).toEqual([]);
   });

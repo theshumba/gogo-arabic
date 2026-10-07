@@ -5,8 +5,9 @@ import { store } from '../../store/store.js';
 import { DEMO_OPENING_DEFAULT, setDemoOpeningPosition } from '../../store/slices/demoSlice.js';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
-import { LETTERS } from '../../../experiments/five/shared/data.js';
-import { letterFor } from '../../../experiments/five/shared/learning.js';
+import { NATIVE_LETTERS as LETTERS, nativeLetterFor as letterFor } from '../../data/oasis/roadCurriculum.js';
+import { roadTransition } from '../../data/oasis/roadPlaces.js';
+import { landRoadStep } from '../../store/slices/oasisJourneySlice.js';
 import { IS_DEMO } from '../../services/playMode.js';
 import { setOpeningPosition } from '../../store/slices/openingSlice.js';
 import { freshOpeningLearning, nextOpeningLetter, openingDueWords } from '../../data/opening/learning.js';
@@ -38,12 +39,15 @@ export class OpeningScene extends Phaser.Scene {
     if (this.loadFailed) return;
     this.frozen = false; this.displays = []; this.nextInteraction = null;
     this.timeSystem = new TimeSystem(this);
-    this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE');
+    this.runToggle = false;
+    this.keys = this.input.keyboard.addKeys('UP,DOWN,LEFT,RIGHT,W,A,S,D,SPACE,SHIFT');
     this.input.on('pointerdown', (pointer) => this.tap(Math.floor(pointer.worldX / 16), Math.floor(pointer.worldY / 16)));
     this.commandHandler = ({ command, map, position }) => {
       if (command === 'close') { this.frozen = false; this.lastInteraction = null; this.refreshFacts(); this.refreshLife(); }
       if (command === 'freeze') { this.frozen = true; this.walker.path = []; }
       if (command === 'talk') this.talk();
+      if (command === 'run') this.runToggle = !this.runToggle;
+      if (command === 'walk') this.runToggle = false;
       if (command === 'travel' && OPENING_PLACEMENTS.maps[map]) this.enter(map, position || OPENING_PLACEMENTS.maps[map].start);
     };
     EventBus.on(EVENTS.OPENING_COMMAND, this.commandHandler);
@@ -58,7 +62,7 @@ export class OpeningScene extends Phaser.Scene {
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
+    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad'].includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
@@ -79,7 +83,7 @@ export class OpeningScene extends Phaser.Scene {
     this.factStamp = JSON.stringify(facts);
     this.groundArt = this.add.image(0, 0, `opening:ground:${id}${map.groundState === 'wet' ? ':wet' : ''}`).setOrigin(0).setDepth(-100);
     this.displays.push(this.groundArt); this.objectArts = new Map(); this.peopleArts = new Map();
-    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers) || Boolean(this.workers?.occupied(x, y)), (arrived) => this.arrived(arrived));
+    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers) || Boolean(this.workers?.occupied(x, y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
     this.createPeople(map);
     this.drawMapObjects(map);
     this.playerArt = this.add.image(point.x * 16, point.y * 16 - 8, 'opening:people', directionRows[point.dir] * 4).setOrigin(0);
@@ -137,8 +141,8 @@ export class OpeningScene extends Phaser.Scene {
   drawPlayer() {
     if (!this.walker || !this.playerArt) return;
     const display = this.walker.display, direction = this.walker.position.dir;
-    const x = Math.round(display.x * 16), y = Math.round(display.y * 16) - 8;
-    this.playerArt.setPosition(x, y).setFrame(directionRows[direction] * 4 + display.frame).setDepth(y + 24);
+    const x = Math.round(display.x * 16), groundY = Math.round(display.y * 16) - 8, y = groundY - display.lift;
+    this.playerArt.setPosition(x, y).setFrame(directionRows[direction] * 4 + display.frame).setDepth(groundY + 24);
     const town = store.getState().oasisLife.town, facts = this.openingSave.facts;
     const grip = (town?.bag.bread ? OPENING_PLACEMENTS.orderGrips : OPENING_PLACEMENTS.breadGrips)[direction][display.frame];
     const breadTexture = town?.bag.bread ? 'opening:bread-order' : 'opening:bread';
@@ -150,11 +154,12 @@ export class OpeningScene extends Phaser.Scene {
     this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasBread && town?.bag.water));
     const camera = this.cameras.main, visibleWidth = this.scale.width / camera.zoom, visibleHeight = this.scale.height / camera.zoom;
     const focusX = this.map.width * 16 < visibleWidth ? this.map.width * 8 : Phaser.Math.Clamp(x + 8, visibleWidth / 2, this.map.width * 16 - visibleWidth / 2);
-    const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(y + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);
+    const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(groundY + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);
     camera.centerOn(focusX, focusY);
   }
-  arrived(position) {
+  arrived(position, movement) {
     this.savePosition(this.map.id, position);
+    if (this.map.id === 'northroad') store.dispatch(landRoadStep({ map: this.map.id, ...movement }));
     const portal = this.map.interactions.find((item) => item.warp && !item.locked && position.x === item.x && position.y === item.y);
     if (portal) { this.portal(portal); return; }
     if (!this.walker.path.length && this.nextInteraction) {
@@ -194,7 +199,7 @@ export class OpeningScene extends Phaser.Scene {
       this.enter(target.warp.to, { x: target.warp.x, y: target.warp.y, dir: target.warp.dir }); return;
     }
     const demo = store.getState().demo;
-    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`]).map((step) => [step.letter, true]));
+    const introduced = Object.fromEntries(LETTERS.filter((step) => demo.completedChecks[`opening:letter:${step.letter}`] || demo.completedChecks[`road:letter:${step.letter}`]).map((step) => [step.letter, true]));
     const word = letterFor('bab', introduced) ? 'bab' : target.warp.to === 'downstairs' && letterFor('bayt', introduced) ? 'bayt' : null;
     const step = demo.profile === 'beginner' && word ? letterFor(word, introduced) : null;
     if (step && !target.kind.startsWith('stairs')) {
@@ -240,7 +245,8 @@ export class OpeningScene extends Phaser.Scene {
     else if (this.keys.DOWN.isDown || this.keys.S.isDown) direction = 'down';
     else if (this.keys.LEFT.isDown || this.keys.A.isDown) direction = 'left';
     else if (this.keys.RIGHT.isDown || this.keys.D.isDown) direction = 'right';
-    this.walker.tick(delta, direction); this.drawPlayer();
+    const running = store.getState().oasisJourney.road.introduced && !this.map.interior && (this.runToggle || this.keys.SHIFT.isDown);
+    this.walker.tick(delta, direction, running); this.drawPlayer();
     if (this.workers) {
       this.workers.tick(delta, oasisWorkerGoals(store.getState().oasisLife.town, this.map.workplaces));
       for (const [id, walker] of this.workers.walkers) {

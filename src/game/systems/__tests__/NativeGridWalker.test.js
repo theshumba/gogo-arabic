@@ -28,4 +28,27 @@ describe('native grid movement', () => {
     tickUntilRest(walker); expect(walker.position).toMatchObject({ x: 2, y: 1 });
     expect(walker.walkTo({ x: 1, y: 1 }, 3, 3)).toBe(false);
   });
+  it('latches walk or run duration at departure and saves only a landed square', () => {
+    const arrived = vi.fn(), walker = new NativeGridWalker({ x: 1, y: 1, dir: 'right' }, () => false, arrived);
+    walker.step('right', true); walker.tick(50, null, false);
+    expect(walker.motion.duration).toBe(GRID_FEEL.runMs); expect(walker.position.x).toBe(1);
+    expect(walker.display.x).toBeGreaterThan(1);
+    tickUntilRest(walker); expect(arrived).toHaveBeenLastCalledWith({ x: 2, y: 1, dir: 'right' }, { running: true, kind: 'step' });
+    walker.step('right', false); walker.tick(50, null, true);
+    expect(walker.motion.duration).toBe(GRID_FEEL.stepMs);
+    expect(GRID_FEEL.stepMs / GRID_FEEL.runMs).toBe(2);
+  });
+  it('routes a directed two-square hop, rejects an occupied landing and cannot jump backwards', () => {
+    const transition = (from, direction) => from.x === 1 && from.y === 0 && direction === 'down' ? { x: 1, y: 2, kind: 'jump' } : null;
+    const blocked = (x, y) => x !== 1 || y === 1 || y < 0 || y > 2;
+    const walker = new NativeGridWalker({ x: 1, y: 0, dir: 'down' }, blocked, () => {}, transition);
+    expect(walker.walkTo({ x: 1, y: 2 }, 3, 3)).toBe(true); walker.tick(16);
+    expect(walker.motion.kind).toBe('jump'); expect(walker.motion.duration).toBe(GRID_FEEL.jumpMs);
+    for (let index = 0; index < 5; index++) walker.tick(50);
+    expect(walker.display.lift).toBeGreaterThan(0); expect(walker.position.y).toBe(0);
+    tickUntilRest(walker); expect(walker.position.y).toBe(2);
+    expect(walker.step('up')).toBe(false); expect(walker.walkTo({ x: 1, y: 0 }, 3, 3)).toBe(false);
+    const occupied = new NativeGridWalker({ x: 1, y: 0, dir: 'down' }, (x, y) => blocked(x, y) || y === 2, () => {}, transition);
+    expect(occupied.step('down')).toBe(false); expect(occupied.position.y).toBe(0);
+  });
 });

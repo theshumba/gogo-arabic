@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import { useDispatch, useSelector } from 'react-redux';
 import Phaser from 'phaser';
 import { OpeningScene } from '../../game/scenes/OpeningScene.js';
-import { WORDS, PHRASES, LETTERS, DISTRICT } from '../../../experiments/five/shared/data.js';
-import { litWord, letterFor } from '../../../experiments/five/shared/learning.js';
+import { PHRASES, DISTRICT } from '../../../experiments/five/shared/data.js';
+import { NATIVE_WORDS as WORDS, NATIVE_LETTERS as LETTERS, nativeLetterFor as letterFor } from '../../data/oasis/roadCurriculum.js';
+import { litWord } from '../../../experiments/five/shared/learning.js';
 import { IS_DEMO, modeURL } from '../../services/playMode.js';
 import { store, persistor } from '../../store/store.js';
 import { DEMO_OPENING_DEFAULT, completeDemoCheck, setDemoOpeningFact, resetDemoOpening, resetDemoOasisChecks, setDemoProfile } from '../../store/slices/demoSlice.js';
@@ -25,12 +26,17 @@ import { advanceTime, setPaused } from '../../store/slices/timeSlice.js';
 import OasisWorkMoment from './OasisWorkMoment.jsx';
 import OasisImport from './OasisImport.jsx';
 import VillageMoment from './VillageMoment.jsx';
+import RoadMoment from './RoadMoment.jsx';
+import { ROAD_PLACE_NAMES } from '../../data/oasis/roadPlaces.js';
+import { roadObjective } from '../../data/oasis/journey.js';
+import { resetDemoRoad } from '../../store/slices/oasisJourneySlice.js';
+import { resetDemoRoadChecks } from '../../store/slices/demoSlice.js';
 import { VILLAGE_PLACE_NAMES } from '../../data/oasis/villagePlaces.js';
 import { villageObjective } from '../../data/oasis/villageLife.js';
 import { resetDemoVillageVisits } from '../../store/slices/villageLifeSlice.js';
 import { resetDemoVillageChecks } from '../../store/slices/demoSlice.js';
 
-const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery", ...OASIS_PLACE_NAMES, ...VILLAGE_PLACE_NAMES };
+const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery", ...OASIS_PLACE_NAMES, ...VILLAGE_PLACE_NAMES, ...ROAD_PLACE_NAMES };
 export default function OpeningWorld() {
   const mount = useRef(null), game = useRef(null);
   const dispatch = useDispatch();
@@ -39,6 +45,8 @@ export default function OpeningWorld() {
   const checks = useSelector((state) => state.demo.completedChecks);
   const life = useSelector((state) => state.oasisLife);
   const villageLife = useSelector((state) => state.villageLife);
+  const journey = useSelector((state) => state.oasisJourney);
+  const [running, setRunning] = useState(false);
   const paused = useSelector((state) => state.time.isPaused);
   const [moment, setMoment] = useState(null), [letter, setLetter] = useState(null);
   const [tools, setTools] = useState(false), [destination, setDestination] = useState('bedroom');
@@ -81,7 +89,7 @@ export default function OpeningWorld() {
   const takeBread = () => { if (!facts.delivered) { fact('errand'); fact('bread'); } close(); };
   const speak = (ar) => { speakArabic(ar).catch(() => {}); };
   let body = null;
-  if (moment?.activity) body = <VillageMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
+  if (moment?.activity) body = moment.activity.startsWith('road-') ? <RoadMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : <VillageMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
   if (moment?.work) body = <OasisWorkMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
   if (moment && !IS_DEMO && !moment.work && !moment.activity) body = <OpeningNormalMoment key={`${moment.id}:${moment.letterIndex ?? ''}`} moment={moment} audio={audio.current} onClose={close} />;
   if (moment && IS_DEMO && !moment.work && !moment.activity) {
@@ -122,7 +130,7 @@ export default function OpeningWorld() {
       </>;
     } else {
       const word = WORDS[moment.word || moment.teach];
-      const introduced = Object.fromEntries(LETTERS.filter((step) => checks[`opening:letter:${step.letter}`]).map((step) => [step.letter, true]));
+      const introduced = Object.fromEntries(LETTERS.filter((step) => checks[`opening:letter:${step.letter}`] || checks[`road:letter:${step.letter}`]).map((step) => [step.letter, true]));
       const nextLetter = WORDS[moment.word] ? letterFor(moment.word, introduced) : null;
       const letterIndex = nextLetter ? LETTERS.indexOf(nextLetter) : -1;
       body = <><h2>{moment.name || word?.en || 'Look closely'}</h2><p>{moment.locked || moment.look || (moment.id === 'noor' ? 'Noor has raisins on the stall beside her.' : 'Someone from the village. Their fuller story is still being connected.')}</p>
@@ -135,18 +143,18 @@ export default function OpeningWorld() {
     }
   }
   const progress = !IS_DEMO && openingProgress(opening);
-  const next = villageObjective(opening.map, villageLife, life.town, life.deliveryMinute) || (['backlanes', 'groveentry', 'grovechannel'].includes(opening.map) ? oasisObjective(life.town, IS_DEMO || facts.roadOpen)
+  const next = roadObjective(opening.map, journey) || villageObjective(opening.map, villageLife, life.town, life.deliveryMinute) || (['backlanes', 'groveentry', 'grovechannel'].includes(opening.map) ? oasisObjective(life.town, IS_DEMO || facts.roadOpen)
     : !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : facts.roadOpen ? 'Visit the workyard on the eastern path, or follow the northern road into the groves.'
     : !IS_DEMO && profile === 'beginner' && !opening.letters['ي'] ? "Visit Noor's raisin stall beside your home." : !IS_DEMO && progress.taught < progress.total ? 'Explore the village words, then meet Tariq at the northern road.'
       : !IS_DEMO && !progress.ready ? 'Let the words return for review, then meet Tariq at the northern road.' : 'Talk to Shaykh Tariq at the northern road.');
   return <main className={styles.world}>
     <div ref={mount} className={styles.canvas} aria-label="Opening world" />
     {(IS_DEMO || hasOriginal || Object.values(opening.words).some((word) => word.heardAt)) && <button className={styles.toolsButton} onClick={() => setTools(true)}>{IS_DEMO ? 'Explore the opening' : 'Word book'}</button>}
-    {!moment && !tools && <div className={styles.nextAction}><span>{next}</span><button onClick={() => EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'talk' })}>Look or talk</button></div>}
+    {!moment && !tools && <div className={styles.nextAction}><span>{next}</span><div className={styles.movementControls}>{journey.road.introduced && !['bedroom', 'downstairs', 'bakery', 'salmahome', 'noorhome', 'hassanhome'].includes(opening.map) && <button aria-pressed={running} onClick={() => { setRunning(!running); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'run' }); }}>{running ? 'Walk' : 'Run'}</button>}<button onClick={() => EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'talk' })}>Look or talk</button></div></div>}
     {(!ready || error) && <div className={styles.loading} role="status"><p>{error || 'Opening the village...'}</p><button onClick={returnToWorld}>Return to the campaign</button></div>}
     {tools && !IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening word book">
       <button className={styles.close} onClick={() => setTools(false)}>Close</button>
-      <h2>Your village words</h2><p>{progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
+      <h2>Your words</h2><p>Village trial: {progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
       <label><input type="checkbox" checked={opening.showSupport} onChange={(event) => dispatch(setOpeningSupport(event.target.checked))} /> Show pronunciation support</label>
       <div className={styles.wordList}>{Object.entries(opening.words).filter(([, word]) => word.heardAt).map(([id, word]) => <div key={id}>
         <span lang="ar" dir="rtl">{NORMAL_WORDS[id]?.ar}</span><span>{NORMAL_WORDS[id]?.en}</span><span>{word.taughtAt ? 'Taught' : 'Heard'}</span>
@@ -169,6 +177,7 @@ export default function OpeningWorld() {
       <label>Learning support <select aria-label="Learning support" value={profile} onChange={(event) => dispatch(setDemoProfile(event.target.value))}><option value="beginner">Beginner</option><option value="letters">I know the letters</option><option value="reader">I can read Arabic</option></select></label>
       <button onClick={() => { dispatch(resetDemoOpening()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'bedroom' }); }}>Reset this opening</button>
       <button onClick={() => { dispatch(resetDemoVillageVisits()); dispatch(resetDemoVillageChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'pondedge' }); }}>Reset these village visits</button>
+      <button onClick={() => { dispatch(resetDemoRoad()); dispatch(resetDemoRoadChecks()); setRunning(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'walk' }); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'northroad' }); }}>Reset this road</button>
       {life.town && <><button onClick={() => dispatch(setPaused(!paused))}>{paused ? 'Resume time' : 'Freeze time'}</button>
         <button onClick={() => dispatch(advanceTime(60))}>Advance one hour</button>
         <button onClick={() => dispatch(supplyDemoOasisWork())}>Stock the demo workyard</button>

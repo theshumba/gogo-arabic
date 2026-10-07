@@ -1,36 +1,41 @@
 // Measured opening movement, applied to native 16 px placement grids.
-export const GRID_FEEL = { stepMs: 1000 * 16 / 60, turnMs: 1000 * 8 / 60, bumpMs: 1000 * 32 / 60 };
+export const GRID_FEEL = { stepMs: 1000 * 16 / 60, runMs: 1000 * 8 / 60, jumpMs: 1000 * 32 / 60, turnMs: 1000 * 8 / 60, bumpMs: 1000 * 32 / 60 };
 export const GRID_DIRECTIONS = { down: [0, 1], left: [-1, 0], right: [1, 0], up: [0, -1] };
 
 export class NativeGridWalker {
-  constructor(position, blocked, arrived = () => {}) {
+  constructor(position, blocked, arrived = () => {}, transition = () => null) {
     this.position = { ...position };
     this.blocked = blocked;
     this.arrived = arrived;
+    this.transition = transition;
     this.motion = null;
     this.heldMs = 0;
     this.heldDirection = null;
     this.bumpMs = 0;
     this.path = [];
   }
-  step(direction) {
-    if (this.motion || !GRID_DIRECTIONS[direction]) return false;
+  destination(from, direction) {
     const [dx, dy] = GRID_DIRECTIONS[direction];
+    return this.transition(from, direction) || { x: from.x + dx, y: from.y + dy, kind: 'step' };
+  }
+  step(direction, running = false) {
+    if (this.motion || !GRID_DIRECTIONS[direction]) return false;
     const { x, y } = this.position;
+    const destination = this.destination(this.position, direction);
     this.position.dir = direction;
-    if (this.blocked(x + dx, y + dy)) { this.bumpMs = GRID_FEEL.bumpMs; this.path = []; return false; }
-    this.motion = { from: { x, y }, to: { x: x + dx, y: y + dy }, elapsed: 0 };
+    if (this.blocked(destination.x, destination.y)) { this.bumpMs = GRID_FEEL.bumpMs; this.path = []; return false; }
+    this.motion = { from: { x, y }, to: { x: destination.x, y: destination.y }, elapsed: 0, kind: destination.kind, running: Boolean(running && destination.kind !== 'jump'), duration: destination.kind === 'jump' ? GRID_FEEL.jumpMs : running ? GRID_FEEL.runMs : GRID_FEEL.stepMs };
     return true;
   }
-  tick(delta, direction = null) {
+  tick(delta, direction = null, running = false) {
     const dt = Math.max(0, Math.min(delta, 50));
     if (this.motion) {
-      this.motion.elapsed = Math.min(GRID_FEEL.stepMs, this.motion.elapsed + dt);
-      if (this.motion.elapsed >= GRID_FEEL.stepMs) {
-        const destination = this.motion.to;
+      this.motion.elapsed = Math.min(this.motion.duration, this.motion.elapsed + dt);
+      if (this.motion.elapsed >= this.motion.duration) {
+        const destination = this.motion.to, movement = { running: this.motion.running, kind: this.motion.kind };
         this.position = { ...this.position, ...destination };
         this.motion = null;
-        this.arrived({ ...this.position });
+        this.arrived({ ...this.position }, movement);
       }
       return;
     }
@@ -44,17 +49,17 @@ export class NativeGridWalker {
     if (direction) {
       this.path = [];
       if (this.turning && this.heldMs < GRID_FEEL.turnMs) return;
-      this.step(direction);
+      this.step(direction, running);
     } else if (this.path.length) {
       const next = this.path.shift();
       const dx = next.x - this.position.x, dy = next.y - this.position.y;
-      this.step(dx < 0 ? 'left' : dx > 0 ? 'right' : dy < 0 ? 'up' : 'down');
+      this.step(dx < 0 ? 'left' : dx > 0 ? 'right' : dy < 0 ? 'up' : 'down', running);
     }
   }
   get display() {
-    if (!this.motion) return { x: this.position.x, y: this.position.y, frame: this.bumpMs > 0 ? 1 : 0 };
-    const ratio = this.motion.elapsed / GRID_FEEL.stepMs;
-    return { x: this.motion.from.x + (this.motion.to.x - this.motion.from.x) * ratio, y: this.motion.from.y + (this.motion.to.y - this.motion.from.y) * ratio, frame: Math.floor(ratio * 4) % 4 };
+    if (!this.motion) return { x: this.position.x, y: this.position.y, lift: 0, frame: this.bumpMs > 0 ? 1 : 0 };
+    const ratio = this.motion.elapsed / this.motion.duration;
+    return { x: this.motion.from.x + (this.motion.to.x - this.motion.from.x) * ratio, y: this.motion.from.y + (this.motion.to.y - this.motion.from.y) * ratio, lift: this.motion.kind === 'jump' ? Math.round(Math.sin(Math.PI * ratio) * 6) : 0, frame: Math.floor(ratio * 4) % 4 };
   }
   // A tap follows collision-valid orthogonal squares, never a straight line through furniture.
   walkTo(target, width, height) {
@@ -63,8 +68,8 @@ export class NativeGridWalker {
     for (let index = 0; index < pending.length; index++) {
       const current = pending[index];
       if (`${current.x},${current.y}` === key) break;
-      for (const [dx, dy] of Object.values(GRID_DIRECTIONS)) {
-        const point = { x: current.x + dx, y: current.y + dy }, id = `${point.x},${point.y}`;
+      for (const direction of Object.keys(GRID_DIRECTIONS)) {
+        const point = this.destination(current, direction), id = `${point.x},${point.y}`;
         if (point.x < 0 || point.y < 0 || point.x >= width || point.y >= height || previous.has(id) || this.blocked(point.x, point.y)) continue;
         previous.set(id, `${current.x},${current.y}`); pending.push(point);
       }

@@ -115,11 +115,11 @@ for start,end in [('home-bedroom','home-downstairs'),('home-downstairs','village
  edge={'from':palm+start,'to':palm+end,'return':True,'kind':'door' if end in ['home-downstairs','village-square','noor-home','salma-home','hassan-home','fatima-bakery'] else 'path','safeEntry':'required-before-playable'}
  if end in ['back-lanes','pond-edge','noor-home','salma-home','hassan-home']:edge['normalRequires']='opening:bread-delivered'
  edges.append(edge)
-for start,end in [('grove-entry','grove-path'),('grove-path','date-farm'),('grove-entry','irrigation-channel'),('irrigation-channel','grove-shelter'),('date-farm','farmer-hut'),('date-farm','date-storehouse')]:
+for start,end in [('grove-path','grove-entry'),('grove-entry','date-farm'),('grove-entry','irrigation-channel'),('irrigation-channel','grove-shelter'),('date-farm','farmer-hut'),('date-farm','date-storehouse')]:
  edges.append({'from':grove+start,'to':grove+end,'return':True,'kind':'local-door-or-path','safeEntry':'required-before-playable'})
 for start in ['village-square','back-lanes']:
- edges.append({'from':palm+start,'to':grove+'grove-entry','normalRequires':'oasis_village:palm_village:trial','demoRequires':'built-and-safe','return':True,'kind':'path'})
-built={palm+place for place in ['home-bedroom','home-downstairs','village-square','fatima-bakery','back-lanes','pond-edge','noor-home','salma-home','hassan-home']} | {grove+'grove-entry',grove+'irrigation-channel'}
+ edges.append({'from':palm+start,'to':grove+'grove-path','normalRequires':'oasis_village:palm_village:trial','demoRequires':'built-and-safe','return':True,'kind':'path'})
+built={palm+place for place in ['home-bedroom','home-downstairs','village-square','fatima-bakery','back-lanes','pond-edge','noor-home','salma-home','hassan-home']} | {grove+'grove-path',grove+'grove-entry',grove+'irrigation-channel'}
 for entry in maps:
  if entry['id'] in built:entry['status']='native-connected-intermediate';entry['sceneReview']='new-placement-review-pending';entry['languageReview']='pending'
 for edge in edges:

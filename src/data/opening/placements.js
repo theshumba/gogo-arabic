@@ -4,11 +4,13 @@ import { OASIS_SPACES, OASIS_MAP_IDS } from '../oasis/places.js';
 import { VILLAGE_SPACES, VILLAGE_MAP_IDS } from '../oasis/villagePlaces.js';
 import { freshVillageLife } from '../oasis/villageLife.js';
 import { householdBreadServed } from '../oasis/life.js';
+import { ROAD_SPACES, ROAD_MAP_IDS } from '../oasis/roadPlaces.js';
 
 // Stable planned map IDs. The compact opening remains part of Palm Village, not four districts.
 const mapIds = {
   ...OASIS_MAP_IDS,
   ...VILLAGE_MAP_IDS,
+  ...ROAD_MAP_IDS,
   bedroom: 'oasis_village:palm_village:home-bedroom',
   downstairs: 'oasis_village:palm_village:home-downstairs',
   village: 'oasis_village:palm_village:village-square',
@@ -16,7 +18,7 @@ const mapIds = {
 };
 export const OPENING_PALETTE = {
   sand: '#e4a066', sandDetail: '#d38f58', path: '#ecb47f', pathEdge: '#dca06a',
-  boundaryGround: '#c98652', void: '#16121c', wallEdge: '#b0704a',
+  boundaryGround: '#c98652', void: '#16121c', wallEdge: '#b0704a', ledgeTop: '#b0704a', ledgeSide: '#784830',
   woodInk: '#2c1815', woodTop: '#d9a46e', woodLight: '#f0c48e', woodSide: '#8a5236', woodGrain: '#6e3f2a',
   mat: '#a64232', matTrim: '#d4a843', stepTrim: '#c88c60',
   water: '#00d1e0', waterLight: '#74edf2', channelRim: '#f3ddb2', channelInk: '#493025',
@@ -37,14 +39,15 @@ export const ORDER_GRIPS = Object.fromEntries(Object.entries(BREAD_GRIPS).map(([
 
 function random(seed) { let value = seed >>> 0; return () => ((value = (value * 1664525 + 1013904223) >>> 0) / 4294967296); }
 export function buildOpeningPlacements() {
-  const assets = { ...atlas, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
+  const assets = { ...atlas, straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
   const maps = {};
   const spaces = {
     ...SPACES,
     ...OASIS_SPACES,
     ...VILLAGE_SPACES,
+    ...ROAD_SPACES,
     backlanes: { ...OASIS_SPACES.backlanes, objects: [
-      ...OASIS_SPACES.backlanes.objects.map((item) => item.id === 'yard-palm:0' ? { ...item, x: 2, y: 11 } : item.id === 'yard-palm:1' ? { ...item, x: 10, y: 2 } : item),
+      ...OASIS_SPACES.backlanes.objects.map((item) => item.id === 'groves-path' ? { ...item, warp: { to: 'northroad', x: 12, y: 26, dir: 'up' } } : item.id === 'yard-palm:0' ? { ...item, x: 2, y: 11 } : item.id === 'yard-palm:1' ? { ...item, x: 10, y: 2 } : item),
       { id: 'noor-house', kind: 'house-home', x: 5, y: 4, w: 4, h: 4, word: 'bayt', look: 'Noor prepares her stall goods in this room.', doors: [{ x: 5, y: 7, to: 'noorhome', ax: 5, ay: 8, dir: 'up', gate: 'delivered', gateLabel: "Noor's room" }] },
       { id: 'salma-house', kind: 'house-home', x: 23, y: 2, w: 4, h: 4, word: 'bayt', look: 'Jaddah keeps a table ready for visitors.', doors: [{ x: 23, y: 5, to: 'salmahome', ax: 6, ay: 8, dir: 'up', gate: 'delivered', gateLabel: "Jaddah's home" }] },
     ] },
@@ -54,7 +57,7 @@ export function buildOpeningPlacements() {
     ] },
     village: { ...SPACES.village, boundaryOpenings: [{ x: 10, y: 0, w: 4, h: 3 }, { x: 20, y: 9, w: 4, h: 3 }, { x: 10, y: 16, w: 4, h: 3 }],
       ground: SPACES.village.ground.map((row, y) => y === 10 || y === 11 ? row.slice(0, 20) + '====' : y >= 16 ? row.slice(0, 11) + '==' + row.slice(13) : row),
-      objects: [...SPACES.village.objects.map((object) => object.exit ? { ...object, gate: 'roadOpen', warp: { to: 'groveentry', x: 31, y: 32, dir: 'up' } } : object.id === 'palm2' ? { ...object, y: 14 } : object),
+      objects: [...SPACES.village.objects.map((object) => object.exit ? { ...object, gate: 'roadOpen', warp: { to: 'northroad', x: 12, y: 26, dir: 'up' } } : object.id === 'palm2' ? { ...object, y: 14 } : object),
         { id: 'workyard-path', kind: 'exit', x: 22, y: 10, solid: false, gate: 'delivered', warp: { to: 'backlanes', x: 3, y: 15, dir: 'right' } },
         { id: 'pond-path', kind: 'exit', x: 11, y: 16, solid: false, gate: 'delivered', gateLabel: 'The pond path', warp: { to: 'pondedge', x: 11, y: 10, dir: 'right' } }],
       people: SPACES.village.people.map((person) => person.id === 'noor' ? { ...person, x: 10, y: 5, dir: 'left' } : person) },
@@ -64,7 +67,7 @@ export function buildOpeningPlacements() {
       squarePx: 16, floor: definition.floor || 'sand', interior: definition.interior, ground: definition.ground,
       sprites: [], collision: [], interactions: [], supports: [], people: [], start: definition.start || { x: id === 'village' ? 3 : 6, y: id === 'village' ? 8 : 6, dir: 'down' },
       workplaces: definition.workplaces || null,
-      review: { composition: VILLAGE_SPACES[id] ? 'derived-from-approved-Sonnet-interior-and-village; new-placements-await-owner-review' : OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'existing-generated-Majed-clips; native-recordings-pending' } };
+      review: { composition: ROAD_SPACES[id] ? 'derived-from-approved-Sonnet-first-road; new-placements-await-owner-review' : VILLAGE_SPACES[id] ? 'derived-from-approved-Sonnet-interior-and-village; new-placements-await-owner-review' : OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'existing-generated-Majed-clips; native-recordings-pending' } };
     map.variants = id === 'village' ? { roadOpen: [{ id: 'camel', x: 14, y: 2 }, { id: 'tariq', x: 10, y: 2, dir: 'right' }] }
       : id === 'downstairs' ? { delivered: [{ addSprite: { id: 'delivered-bread', objectId: 'table-bread', asset: 'bread', x: 84, y: 61, width: assets.bread.w, height: assets.bread.h, depth: 81, frames: 1, supportId: 'table' } }] } : {};
     const place = (object, asset, x, y, depth, extra = {}) => {
@@ -79,7 +82,7 @@ export function buildOpeningPlacements() {
     for (const object of definition.objects) {
       const X = object.x * 16, Y = object.y * 16, base = Y + (object.h || 1) * 16, width = (object.w || 1) * 16;
       map.interactions.push({ ...object, bounds: { x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 } });
-      if (object.solid !== false && !object.on && !object.ground && !object.wall && object.kind !== 'channel') map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
+      if (object.kind === 'ledge' || object.kind.startsWith('fence-') || object.solid !== false && !object.on && !object.ground && !object.wall && object.kind !== 'channel') map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
       if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', word: 'bab', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
       switch (object.kind) {
         case 'window': place(object, 'window', X - 8, 2, 0); break;
@@ -90,7 +93,7 @@ export function buildOpeningPlacements() {
         case 'flowers': place(object, object.x % 2 ? 'flower' : 'flower2', X, Y, 0); break;
         case 'pond': break; // Nine-sliced in the shared ground layer.
         case 'exit': break;
-        case 'channel': case 'garden': case 'bridge': break; // Rasterised from these same bounds.
+        case 'channel': case 'garden': case 'bridge': case 'ledge': case 'fence-horizontal': case 'fence-vertical': break; // Rasterised from these same bounds.
         case 'sluice': bottom(object, 'sluice'); break;
         case 'bookshelf': case 'lamp': case 'plant': case 'bed': case 'wardrobe': case 'well': case 'signpost': case 'palm': case 'palm-small': case 'rock': bottom(object, object.kind); break;
         case 'table': bottom(object, 'table'); map.supports.push({ id: object.id, kind: 'table', x: X, y: base - assets.table.h, width, height: 8 }); break;
@@ -137,7 +140,8 @@ export function buildOpeningPlacements() {
   }
   maps.village.interactions.find((item) => item.id === 'neighbour:door:3').locked = null;
   Object.assign(maps.village.interactions.find((item) => item.id === 'neighbour:door:3'), { gate: 'delivered', gateLabel: "Hassan's home", warp: { to: 'hassanhome', x: 6, y: 8, dir: 'up' } });
-  return { version: 1, source: ['experiments/five/shared/data.js', 'src/data/oasis/places.js', 'src/data/oasis/villagePlaces.js'], palette: OPENING_PALETTE, assets, maps, breadGrips: BREAD_GRIPS, waterGrips: WATER_GRIPS, orderGrips: ORDER_GRIPS, peopleRows };
+  Object.assign(maps.groveentry.interactions.find((item) => item.id === 'village-road'), { warp: { to: 'northroad', x: 12, y: 4, dir: 'down' } });
+  return { version: 1, source: ['experiments/five/shared/data.js', 'src/data/oasis/places.js', 'src/data/oasis/villagePlaces.js', 'src/data/oasis/roadPlaces.js'], palette: OPENING_PALETTE, assets, maps, breadGrips: BREAD_GRIPS, waterGrips: WATER_GRIPS, orderGrips: ORDER_GRIPS, peopleRows };
 }
 export const OPENING_PLACEMENTS = buildOpeningPlacements();
 

@@ -1,4 +1,6 @@
-import manifest from '../../experiments/five/shared/audio/manifest.json' with { type: 'json' };
+import openingManifest from '../../experiments/five/shared/audio/manifest.json' with { type: 'json' };
+import roadManifest from '../../public/assets/opening/audio/road-manifest.json' with { type: 'json' };
+const manifest = { ...openingManifest, ...roadManifest };
 
 // Existing generated Majed clips. Native recordings and review remain required before release.
 export function createOpeningAudio() {

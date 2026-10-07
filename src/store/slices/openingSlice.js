@@ -1,5 +1,5 @@
 import { createSlice } from '@reduxjs/toolkit';
-import { freshOpeningLearning, WORDS, LETTERS, DISTRICT, openingProgress, applyOpeningAnswer } from '../../data/opening/learning.js';
+import { freshOpeningLearning, WORDS, LETTERS, DISTRICT, openingProgress, applyOpeningAnswer, nextOpeningLetter } from '../../data/opening/learning.js';
 import { importOpeningExperiment } from '../../data/opening/import.js';
 import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
 
@@ -39,6 +39,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   answerOpeningWord(state, { payload }) { applyOpeningAnswer(state, payload || {}); },
   recognizeOpeningLetter(state, { payload }) {
     const { letter, correct } = payload || {};
+    if (letter === 'ن' && (!state.words.tibn?.taughtAt || nextOpeningLetter(state, 'tibn')?.letter !== 'ن')) return;
     if (correct && LETTERS.some((step) => step.letter === letter)) state.letters[letter] = { recognized: true };
   },
   recordOpeningExchange(state, { payload }) {

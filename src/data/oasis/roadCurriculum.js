@@ -1,0 +1,14 @@
+import { WORDS as OPENING_WORDS, LETTERS as OPENING_LETTERS } from '../../../experiments/five/shared/data.js';
+import { unknownIn } from '../../../experiments/five/shared/learning.js';
+
+// Approved next step, copied from docs/learning-journey/letter-path.json. Native review is pending.
+export const ROAD_WORDS = { tibn: { ar: 'تِبْنٌ', tr: 'tibn', en: 'straw', icon: 'straw', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' } };
+export const ROAD_LETTERS = [{ letter: 'ن', name: 'nūn', sound: 'l_nun', word: 'tibn', twin: 'ب', tip: 'One dot above. ب has its dot below.', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' }];
+export const NATIVE_WORDS = { ...OPENING_WORDS, ...ROAD_WORDS };
+export const NATIVE_LETTERS = [...OPENING_LETTERS, ...ROAD_LETTERS];
+export function nativeLetterFor(id, known) {
+  const step = NATIVE_LETTERS.find((item) => item.word === id && !known[item.letter]);
+  if (!step || !NATIVE_WORDS[id]) return null;
+  const unknown = unknownIn(NATIVE_WORDS[id].ar, known);
+  return unknown.length === 1 && unknown[0] === step.letter ? step : null;
+}

@@ -1,6 +1,6 @@
 import { createEmptyCard, fsrs, generatorParameters, Rating } from 'ts-fsrs';
-import { WORDS, LETTERS, ALPHABET, DISTRICT } from '../../../experiments/five/shared/data.js';
-import { letterFor } from '../../../experiments/five/shared/learning.js';
+import { ALPHABET, DISTRICT } from '../../../experiments/five/shared/data.js';
+import { NATIVE_WORDS as WORDS, NATIVE_LETTERS as LETTERS, nativeLetterFor } from '../oasis/roadCurriculum.js';
 
 export { WORDS, LETTERS, DISTRICT };
 export const OPENING_REVIEW_DELAY = 45000;
@@ -14,7 +14,8 @@ export function knownOpeningLetters(opening) {
   return opening.profile && opening.profile !== 'beginner' ? Object.fromEntries(ALPHABET.map((letter) => [letter, true])) : opening.letters;
 }
 export function nextOpeningLetter(opening, id) {
-  return opening.profile === 'beginner' ? letterFor(id, knownOpeningLetters(opening)) : null;
+  if (id === 'tibn' && (!opening.facts.roadOpen || !opening.words?.tibn?.taughtAt)) return null;
+  return opening.profile === 'beginner' ? nativeLetterFor(id, knownOpeningLetters(opening)) : null;
 }
 export function wordModality(opening, id) { return opening.words[id]?.primary || (opening.profile === 'beginner' || !opening.profile ? 'listen' : 'read'); }
 export function modalityStrength(record, at = Date.now()) {
@@ -30,7 +31,7 @@ export function openingProgress(opening, at = Date.now()) {
     ready: taught.length === DISTRICT.words.length && strong.length / DISTRICT.words.length >= DISTRICT.strong };
 }
 export function openingDueWords(opening, at = Date.now()) {
-  return DISTRICT.words.filter((id) => {
+  return Object.keys(WORDS).filter((id) => {
     const word = opening.words[id], record = word?.modalities?.[wordModality(opening, id)];
     return word?.taughtAt && (record?.dueAt ?? word.taughtAt + OPENING_REVIEW_DELAY) <= at;
   }).sort((a, b) => (opening.words[a].modalities?.[wordModality(opening, a)]?.dueAt || 0) - (opening.words[b].modalities?.[wordModality(opening, b)]?.dueAt || 0));

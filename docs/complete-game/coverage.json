@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Nine Palm Village places and two grove places connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village and Palm Groves, not complete districts.",
+    "runtime": "Nine Palm Village places and three grove places connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village and Palm Groves, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -1781,7 +1781,7 @@
           },
           {
             "id": "exit",
-            "to": "oasis_village:palm_groves:grove-entry"
+            "to": "oasis_village:palm_groves:grove-path"
           },
           {
             "id": "workyard-path",
@@ -1832,7 +1832,7 @@
           },
           {
             "id": "groves-path",
-            "to": "oasis_village:palm_groves:grove-entry"
+            "to": "oasis_village:palm_groves:grove-path"
           },
           {
             "id": "noor-house:door:5",
@@ -1862,7 +1862,7 @@
         "portals": [
           {
             "id": "village-road",
-            "to": "oasis_village:palm_village:village-square"
+            "to": "oasis_village:palm_groves:grove-path"
           },
           {
             "id": "workyard-road",
@@ -1973,6 +1973,30 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_groves:grove-path",
+        "districtId": "oasis_village:palm_groves",
+        "people": [],
+        "portals": [
+          {
+            "id": "grove-gate",
+            "to": "oasis_village:palm_groves:grove-entry"
+          },
+          {
+            "id": "village-return",
+            "to": "oasis_village:palm_village:village-square"
+          },
+          {
+            "id": "workyard-return",
+            "to": "oasis_village:palm_village:back-lanes"
+          }
+        ],
+        "supports": [
+          "feed-stand"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
@@ -1980,7 +2004,7 @@
     "trial": "Normal: all sixteen taught, 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "42 existing generated Majed clips; native human recordings/review pending.",
+    "modelVoice": "42 existing and two locally generated Majed placeholder clips; native human recordings/review pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -1990,6 +2014,19 @@
       "language": "Heard complete requests have separate world-cued attempt records; no word FSRS or speech score",
       "demoBrowserEvidence": "docs/complete-game/oasis-work-evidence.json",
       "normalBrowserEvidence": "docs/complete-game/oasis-work-normal-evidence.json",
+      "nativeReview": "pending"
+    },
+    "northRoad": {
+      "source": "src/data/oasis/roadPlaces.js",
+      "curriculum": "src/data/oasis/roadCurriculum.js",
+      "save": "oasisJourney story/control leaf plus opening word/letter evidence",
+      "activities": [
+        "running sign, phone toggle and held Shift",
+        "directed ledge hop with checked landing and western return",
+        "supported straw and eligible seventh letter nun"
+      ],
+      "evidence": "docs/complete-game/north-road-evidence.json",
+      "villageTrial": "unchanged sixteen words",
       "nativeReview": "pending"
     },
     "villageVisits": {
@@ -2009,7 +2046,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Eleven native places connected in normal/demo with additive opening/work/village saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Twelve native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
