@@ -1,0 +1,3063 @@
+{
+  "version": 1,
+  "source": "experiments/five/shared/data.js",
+  "palette": {
+    "sand": "#e4a066",
+    "sandDetail": "#d38f58",
+    "path": "#ecb47f",
+    "pathEdge": "#dca06a",
+    "boundaryGround": "#c98652",
+    "void": "#16121c",
+    "wallEdge": "#b0704a",
+    "woodInk": "#2c1815",
+    "woodTop": "#d9a46e",
+    "woodLight": "#f0c48e",
+    "woodSide": "#8a5236",
+    "woodGrain": "#6e3f2a",
+    "mat": "#a64232",
+    "matTrim": "#d4a843",
+    "stepTrim": "#c88c60"
+  },
+  "assets": {
+    "acacia": {
+      "w": 80,
+      "h": 64,
+      "path": "assets/opening/acacia.png"
+    },
+    "bed": {
+      "w": 14,
+      "h": 31,
+      "path": "assets/opening/bed.png"
+    },
+    "bookshelf": {
+      "w": 14,
+      "h": 30,
+      "path": "assets/opening/bookshelf.png"
+    },
+    "bread": {
+      "w": 10,
+      "h": 8,
+      "path": "assets/opening/bread.png"
+    },
+    "camel-rest": {
+      "w": 48,
+      "h": 32,
+      "path": "assets/opening/camel-rest.png"
+    },
+    "counter": {
+      "w": 144,
+      "h": 18,
+      "path": "assets/opening/counter.png"
+    },
+    "dates": {
+      "w": 11,
+      "h": 10,
+      "path": "assets/opening/dates.png"
+    },
+    "doormat": {
+      "w": 32,
+      "h": 6,
+      "path": "assets/opening/doormat.png"
+    },
+    "dresser": {
+      "w": 32,
+      "h": 16,
+      "path": "assets/opening/dresser.png"
+    },
+    "floor-tile": {
+      "w": 32,
+      "h": 32,
+      "path": "assets/opening/floor-tile.png"
+    },
+    "floor-wood": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/floor-wood.png"
+    },
+    "flower": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/flower.png"
+    },
+    "flower2": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/flower2.png"
+    },
+    "house-arch": {
+      "w": 128,
+      "h": 112,
+      "path": "assets/opening/house-arch.png"
+    },
+    "house-blue": {
+      "w": 80,
+      "h": 80,
+      "path": "assets/opening/house-blue.png"
+    },
+    "house-tall": {
+      "w": 96,
+      "h": 128,
+      "path": "assets/opening/house-tall.png"
+    },
+    "jar": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/jar.png"
+    },
+    "lamp": {
+      "w": 11,
+      "h": 27,
+      "path": "assets/opening/lamp.png"
+    },
+    "mumsign": {
+      "w": 14,
+      "h": 11,
+      "path": "assets/opening/mumsign.png"
+    },
+    "oven": {
+      "w": 512,
+      "h": 48,
+      "frames": 16,
+      "frame": [
+        32,
+        48
+      ],
+      "path": "assets/opening/oven.png"
+    },
+    "palm": {
+      "w": 48,
+      "h": 64,
+      "path": "assets/opening/palm.png"
+    },
+    "palm-small": {
+      "w": 32,
+      "h": 48,
+      "path": "assets/opening/palm-small.png"
+    },
+    "people": {
+      "w": 256,
+      "h": 192,
+      "rows": [
+        "amal",
+        "umm",
+        "fatima",
+        "tariq",
+        "hassan",
+        "layla",
+        "noor",
+        "jaddah"
+      ],
+      "frame": [
+        16,
+        24
+      ],
+      "path": "assets/opening/people.png"
+    },
+    "plant": {
+      "w": 13,
+      "h": 25,
+      "path": "assets/opening/plant.png"
+    },
+    "pond9": {
+      "w": 48,
+      "h": 48,
+      "path": "assets/opening/pond9.png"
+    },
+    "pot": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/pot.png"
+    },
+    "rack": {
+      "w": 14,
+      "h": 30,
+      "path": "assets/opening/rack.png"
+    },
+    "raisins": {
+      "w": 9,
+      "h": 10,
+      "path": "assets/opening/raisins.png"
+    },
+    "rock": {
+      "w": 13,
+      "h": 12,
+      "path": "assets/opening/rock.png"
+    },
+    "rock-big": {
+      "w": 32,
+      "h": 16,
+      "path": "assets/opening/rock-big.png"
+    },
+    "rug-blue": {
+      "w": 48,
+      "h": 32,
+      "path": "assets/opening/rug-blue.png"
+    },
+    "rug-green": {
+      "w": 48,
+      "h": 32,
+      "path": "assets/opening/rug-green.png"
+    },
+    "rug-red": {
+      "w": 48,
+      "h": 32,
+      "path": "assets/opening/rug-red.png"
+    },
+    "sack": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/sack.png"
+    },
+    "signpost": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/signpost.png"
+    },
+    "stairs-down": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/stairs-down.png"
+    },
+    "stairs-up": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/stairs-up.png"
+    },
+    "stall-orange": {
+      "w": 48,
+      "h": 48,
+      "path": "assets/opening/stall-orange.png"
+    },
+    "table": {
+      "w": 30,
+      "h": 21,
+      "path": "assets/opening/table.png"
+    },
+    "tuft": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/tuft.png"
+    },
+    "tuft2": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/tuft2.png"
+    },
+    "wall": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/wall.png"
+    },
+    "wall-trim": {
+      "w": 16,
+      "h": 4,
+      "path": "assets/opening/wall-trim.png"
+    },
+    "wardrobe": {
+      "w": 16,
+      "h": 16,
+      "path": "assets/opening/wardrobe.png"
+    },
+    "well": {
+      "w": 32,
+      "h": 48,
+      "path": "assets/opening/well.png"
+    },
+    "window": {
+      "w": 12,
+      "h": 16,
+      "path": "assets/opening/window.png"
+    }
+  },
+  "maps": {
+    "bedroom": {
+      "id": "bedroom",
+      "mapId": "oasis_village:palm_village:home-bedroom",
+      "districtId": "oasis_village:palm_village",
+      "name": "Your room",
+      "width": 10,
+      "height": 8,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "##########",
+        "##########",
+        "..........",
+        "..........",
+        "..........",
+        "..........",
+        "..........",
+        ".........."
+      ],
+      "sprites": [
+        {
+          "id": "shelf:0",
+          "objectId": "shelf",
+          "asset": "bookshelf",
+          "x": 17,
+          "y": 18,
+          "width": 14,
+          "height": 30,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "wardrobe:1",
+          "objectId": "wardrobe",
+          "asset": "wardrobe",
+          "x": 32,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "lamp:2",
+          "objectId": "lamp",
+          "asset": "lamp",
+          "x": 83,
+          "y": 21,
+          "width": 11,
+          "height": 27,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "bed:3",
+          "objectId": "bed",
+          "asset": "bed",
+          "x": 129,
+          "y": 33,
+          "width": 14,
+          "height": 31,
+          "depth": 64,
+          "frames": 1
+        },
+        {
+          "id": "win1:4",
+          "objectId": "win1",
+          "asset": "window",
+          "x": 56,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "win2:5",
+          "objectId": "win2",
+          "asset": "window",
+          "x": 104,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "plant:6",
+          "objectId": "plant",
+          "asset": "plant",
+          "x": 18,
+          "y": 103,
+          "width": 13,
+          "height": 25,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "mumsign:7",
+          "objectId": "mumsign",
+          "asset": "mumsign",
+          "x": 41,
+          "y": 9,
+          "width": 14,
+          "height": 11,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "rug:8",
+          "objectId": "rug",
+          "asset": "rug-green",
+          "x": 56,
+          "y": 64,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "stairs:9",
+          "objectId": "stairs",
+          "asset": "stairs-down",
+          "x": 128,
+          "y": 112,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "shelf",
+          "x": 1,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "wardrobe",
+          "x": 2,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "lamp",
+          "x": 5,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "bed",
+          "x": 8,
+          "y": 2,
+          "width": 1,
+          "height": 2
+        },
+        {
+          "id": "plant",
+          "x": 1,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "shelf",
+          "kind": "bookshelf",
+          "x": 1,
+          "y": 2,
+          "word": "kitab",
+          "look": "Your books. The one on top has a camel on the cover.",
+          "bounds": {
+            "x": 1,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "wardrobe",
+          "kind": "wardrobe",
+          "x": 2,
+          "y": 2,
+          "word": "khizana",
+          "look": "Your clothes, folded the way Mum likes.",
+          "bounds": {
+            "x": 2,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "lamp",
+          "kind": "lamp",
+          "x": 5,
+          "y": 2,
+          "word": "misbah",
+          "look": "A small oil lamp on the side table. It is still warm.",
+          "bounds": {
+            "x": 5,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "bed",
+          "kind": "bed",
+          "x": 8,
+          "y": 2,
+          "w": 1,
+          "h": 2,
+          "word": "sarir",
+          "look": "Your bed. Still a little warm.",
+          "bounds": {
+            "x": 8,
+            "y": 2,
+            "width": 1,
+            "height": 2
+          }
+        },
+        {
+          "id": "win1",
+          "kind": "window",
+          "x": 4,
+          "y": 1,
+          "wall": true,
+          "word": "nafidha",
+          "look": "Morning light. You can hear the palms outside.",
+          "bounds": {
+            "x": 4,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "win2",
+          "kind": "window",
+          "x": 7,
+          "y": 1,
+          "wall": true,
+          "word": "nafidha",
+          "look": "The village is waking up.",
+          "bounds": {
+            "x": 7,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "plant",
+          "kind": "plant",
+          "x": 1,
+          "y": 7,
+          "word": "nabta",
+          "look": "A plant you water every evening.",
+          "bounds": {
+            "x": 1,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "mumsign",
+          "kind": "mumsign",
+          "x": 3,
+          "y": 1,
+          "wall": true,
+          "sign": true,
+          "look": "A sign Mum painted for your wall.",
+          "bounds": {
+            "x": 3,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "rug",
+          "kind": "rug",
+          "x": 4,
+          "y": 4,
+          "w": 2,
+          "h": 2,
+          "solid": false,
+          "colour": "green",
+          "bounds": {
+            "x": 4,
+            "y": 4,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "stairs",
+          "kind": "stairs-down",
+          "x": 8,
+          "y": 7,
+          "solid": false,
+          "warp": {
+            "to": "downstairs",
+            "x": 2,
+            "y": 2,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 8,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [],
+      "people": [],
+      "start": {
+        "x": 7,
+        "y": 3,
+        "dir": "down"
+      },
+      "review": {
+        "composition": "derived-from-approved-opening; routine-corrections-inspected",
+        "language": "pending-native-review",
+        "audio": "provisional-device-speech"
+      },
+      "variants": {}
+    },
+    "downstairs": {
+      "id": "downstairs",
+      "mapId": "oasis_village:palm_village:home-downstairs",
+      "districtId": "oasis_village:palm_village",
+      "name": "Downstairs",
+      "width": 12,
+      "height": 8,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "############",
+        "############",
+        "............",
+        "............",
+        "............",
+        "............",
+        "............",
+        "............"
+      ],
+      "sprites": [
+        {
+          "id": "stairs:0",
+          "objectId": "stairs",
+          "asset": "stairs-up",
+          "x": 16,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "shelfjars:1",
+          "objectId": "shelfjars",
+          "asset": "dresser",
+          "x": 64,
+          "y": 32,
+          "width": 32,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "shelfjars:2",
+          "objectId": "shelfjars",
+          "asset": "jar",
+          "x": 68,
+          "y": 23,
+          "width": 16,
+          "height": 16,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "shelfjars:dresser"
+        },
+        {
+          "id": "shelfjars:3",
+          "objectId": "shelfjars",
+          "asset": "pot",
+          "x": 80,
+          "y": 23,
+          "width": 16,
+          "height": 16,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "shelfjars:dresser"
+        },
+        {
+          "id": "waterjar:4",
+          "objectId": "waterjar",
+          "asset": "jar",
+          "x": 162,
+          "y": 23,
+          "width": 16,
+          "height": 16,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "water-stand"
+        },
+        {
+          "id": "sack:5",
+          "objectId": "sack",
+          "asset": "sack",
+          "x": 176,
+          "y": 23,
+          "width": 16,
+          "height": 16,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "water-stand"
+        },
+        {
+          "id": "table:6",
+          "objectId": "table",
+          "asset": "table",
+          "x": 81,
+          "y": 59,
+          "width": 30,
+          "height": 21,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "dates:7",
+          "objectId": "dates",
+          "asset": "dates",
+          "x": 98,
+          "y": 59,
+          "width": 11,
+          "height": 10,
+          "depth": 81,
+          "frames": 1,
+          "supportId": "table"
+        },
+        {
+          "id": "win1:8",
+          "objectId": "win1",
+          "asset": "window",
+          "x": 24,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "win2:9",
+          "objectId": "win2",
+          "asset": "window",
+          "x": 136,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "plant:10",
+          "objectId": "plant",
+          "asset": "plant",
+          "x": 178,
+          "y": 103,
+          "width": 13,
+          "height": 25,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "rug:11",
+          "objectId": "rug",
+          "asset": "rug-red",
+          "x": 72,
+          "y": 80,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "mat:12",
+          "objectId": "mat",
+          "asset": "doormat",
+          "x": 88,
+          "y": 121,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "water-stand:13",
+          "objectId": "water-stand",
+          "asset": "dresser",
+          "x": 160,
+          "y": 32,
+          "width": 32,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "shelfjars",
+          "x": 4,
+          "y": 2,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "table",
+          "x": 5,
+          "y": 4,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "plant",
+          "x": 11,
+          "y": 7,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "water-stand",
+          "x": 10,
+          "y": 2,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "stairs",
+          "kind": "stairs-up",
+          "x": 1,
+          "y": 2,
+          "solid": false,
+          "warp": {
+            "to": "bedroom",
+            "x": 7,
+            "y": 7,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 1,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "shelfjars",
+          "kind": "jars",
+          "x": 4,
+          "y": 2,
+          "w": 2,
+          "word": "jarra",
+          "look": "Jars of olives, lentils and spices.",
+          "bounds": {
+            "x": 4,
+            "y": 2,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "waterjar",
+          "kind": "waterjar",
+          "x": 10,
+          "y": 2,
+          "word": "maa",
+          "look": "A clay jar of cool water.",
+          "on": "water-stand",
+          "bounds": {
+            "x": 10,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "sack",
+          "kind": "sacks",
+          "x": 11,
+          "y": 2,
+          "look": "Sacks of rice and barley.",
+          "on": "water-stand",
+          "bounds": {
+            "x": 11,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "table",
+          "kind": "table",
+          "x": 5,
+          "y": 4,
+          "w": 2,
+          "word": "tawila",
+          "look": "Breakfast is laid out, but the bread basket is empty.",
+          "bounds": {
+            "x": 5,
+            "y": 4,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "dates",
+          "kind": "dates",
+          "x": 6,
+          "y": 4,
+          "on": "table",
+          "word": "tamr",
+          "look": "A bowl of sweet dates from the grove.",
+          "bounds": {
+            "x": 6,
+            "y": 4,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "win1",
+          "kind": "window",
+          "x": 2,
+          "y": 1,
+          "wall": true,
+          "word": "nafidha",
+          "look": "Sunlight on the floor.",
+          "bounds": {
+            "x": 2,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "win2",
+          "kind": "window",
+          "x": 9,
+          "y": 1,
+          "wall": true,
+          "word": "nafidha",
+          "look": "You can see the well from here.",
+          "bounds": {
+            "x": 9,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "plant",
+          "kind": "plant",
+          "x": 11,
+          "y": 7,
+          "word": "nabta",
+          "look": "Mum’s favourite plant.",
+          "bounds": {
+            "x": 11,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "rug",
+          "kind": "rug",
+          "x": 5,
+          "y": 5,
+          "w": 2,
+          "h": 1,
+          "solid": false,
+          "colour": "red",
+          "bounds": {
+            "x": 5,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "mat",
+          "kind": "doormat",
+          "x": 6,
+          "y": 7,
+          "solid": false,
+          "warp": {
+            "to": "village",
+            "x": 3,
+            "y": 8,
+            "dir": "down"
+          },
+          "gate": "gotErrand",
+          "bounds": {
+            "x": 6,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "water-stand",
+          "kind": "storage-shelf",
+          "x": 10,
+          "y": 2,
+          "w": 2,
+          "look": "Water and grain kept together on the kitchen shelf.",
+          "bounds": {
+            "x": 10,
+            "y": 2,
+            "width": 2,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "shelfjars:dresser",
+          "kind": "shelf",
+          "x": 64,
+          "y": 32,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "table",
+          "kind": "table",
+          "x": 80,
+          "y": 59,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "water-stand",
+          "kind": "shelf",
+          "x": 160,
+          "y": 32,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "umm",
+          "x": 7,
+          "y": 4,
+          "dir": "left",
+          "name": "Mum",
+          "look": "umm",
+          "frame": 20,
+          "width": 16,
+          "height": 24,
+          "xPx": 112,
+          "yPx": 56,
+          "depth": 80
+        }
+      ],
+      "start": {
+        "x": 6,
+        "y": 6,
+        "dir": "down"
+      },
+      "review": {
+        "composition": "derived-from-approved-opening; routine-corrections-inspected",
+        "language": "pending-native-review",
+        "audio": "provisional-device-speech"
+      },
+      "variants": {
+        "delivered": [
+          {
+            "addSprite": {
+              "id": "delivered-bread",
+              "objectId": "table-bread",
+              "asset": "bread",
+              "x": 84,
+              "y": 61,
+              "width": 10,
+              "height": 8,
+              "depth": 81,
+              "frames": 1,
+              "supportId": "table"
+            }
+          }
+        ]
+      }
+    },
+    "village": {
+      "id": "village",
+      "mapId": "oasis_village:palm_village:village-square",
+      "districtId": "oasis_village:palm_village",
+      "name": "Palm Village",
+      "width": 24,
+      "height": 19,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBB==BBBBBBBBBBB",
+        "BBBBBBBBBBB==BBBBBBBBBBB",
+        "BB.........==.........BB",
+        "BB.........==.........BB",
+        "BB.........==.........BB",
+        "BB.........==.........BB",
+        "BB.........==.........BB",
+        "BB.........==.........BB",
+        "BB.=.......==.........BB",
+        "BB.=================..BB",
+        "BB.........==.........BB",
+        "BB.........==.........BB",
+        "BB.........==.~~~~~~..BB",
+        "BB............~~~~~~..BB",
+        "BB............~~~~~~..BB",
+        "BB............~~~~~~..BB",
+        "BB....................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "home:0",
+          "objectId": "home",
+          "asset": "house-blue",
+          "x": 36,
+          "y": 52,
+          "width": 80,
+          "height": 80,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "bakery:1",
+          "objectId": "bakery",
+          "asset": "house-arch",
+          "x": 220,
+          "y": 36,
+          "width": 128,
+          "height": 112,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "neighbour:2",
+          "objectId": "neighbour",
+          "asset": "house-tall",
+          "x": 40,
+          "y": 148,
+          "width": 96,
+          "height": 128,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "stall:3",
+          "objectId": "stall",
+          "asset": "stall-orange",
+          "x": 112,
+          "y": 48,
+          "width": 48,
+          "height": 48,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "raisins:4",
+          "objectId": "raisins",
+          "asset": "raisins",
+          "x": 132,
+          "y": 75,
+          "width": 9,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "stall"
+        },
+        {
+          "id": "jars:5",
+          "objectId": "jars",
+          "asset": "jar",
+          "x": 110,
+          "y": 96,
+          "width": 16,
+          "height": 16,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "jars:6",
+          "objectId": "jars",
+          "asset": "pot",
+          "x": 118,
+          "y": 97,
+          "width": 16,
+          "height": 16,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "well:7",
+          "objectId": "well",
+          "asset": "well",
+          "x": 144,
+          "y": 160,
+          "width": 32,
+          "height": 48,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "oven:8",
+          "objectId": "oven",
+          "asset": "oven",
+          "x": 200,
+          "y": 80,
+          "width": 32,
+          "height": 48,
+          "depth": 128,
+          "frames": 16
+        },
+        {
+          "id": "sign:9",
+          "objectId": "sign",
+          "asset": "signpost",
+          "x": 208,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "camel:10",
+          "objectId": "camel",
+          "asset": "camel-rest",
+          "x": 184,
+          "y": 2,
+          "width": 48,
+          "height": 32,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "palm1:11",
+          "objectId": "palm1",
+          "asset": "palm",
+          "x": 96,
+          "y": -16,
+          "width": 48,
+          "height": 64,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "palm2:12",
+          "objectId": "palm2",
+          "asset": "palm",
+          "x": 320,
+          "y": 128,
+          "width": 48,
+          "height": 64,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "palm3:13",
+          "objectId": "palm3",
+          "asset": "palm",
+          "x": 176,
+          "y": 192,
+          "width": 48,
+          "height": 64,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "rock1:14",
+          "objectId": "rock1",
+          "asset": "rock",
+          "x": 322,
+          "y": 260,
+          "width": 13,
+          "height": 12,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "rock2:15",
+          "objectId": "rock2",
+          "asset": "rock",
+          "x": 146,
+          "y": 260,
+          "width": 13,
+          "height": 12,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "flowers1:16",
+          "objectId": "flowers1",
+          "asset": "flower",
+          "x": 240,
+          "y": 256,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "flowers2:17",
+          "objectId": "flowers2",
+          "asset": "flower2",
+          "x": 256,
+          "y": 256,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "flowers3:18",
+          "objectId": "flowers3",
+          "asset": "flower2",
+          "x": 32,
+          "y": 144,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -32,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 2,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 24,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 36,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 56,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 64,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 88,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 100,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 120,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 132,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 152,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 229,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 248,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 258,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 280,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 291,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 312,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 322,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 344,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 353,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 376,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": -2,
+          "width": 48,
+          "height": 64,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 349,
+          "y": -2,
+          "width": 48,
+          "height": 64,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -9,
+          "y": 30,
+          "width": 48,
+          "height": 64,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 351,
+          "y": 46,
+          "width": 32,
+          "height": 48,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -5,
+          "y": 62,
+          "width": 48,
+          "height": 64,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 351,
+          "y": 62,
+          "width": 48,
+          "height": 64,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -10,
+          "y": 94,
+          "width": 48,
+          "height": 64,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 350,
+          "y": 110,
+          "width": 32,
+          "height": 48,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 126,
+          "width": 48,
+          "height": 64,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 351,
+          "y": 126,
+          "width": 48,
+          "height": 64,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 158,
+          "width": 48,
+          "height": 64,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 346,
+          "y": 158,
+          "width": 48,
+          "height": 64,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 190,
+          "width": 48,
+          "height": 64,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 347,
+          "y": 206,
+          "width": 32,
+          "height": 48,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": -5,
+          "y": 278,
+          "width": 32,
+          "height": 16,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 26,
+          "y": 278,
+          "width": 32,
+          "height": 16,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 59,
+          "y": 230,
+          "width": 48,
+          "height": 64,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 89,
+          "y": 278,
+          "width": 32,
+          "height": 16,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 125,
+          "y": 278,
+          "width": 32,
+          "height": 16,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 155,
+          "y": 230,
+          "width": 48,
+          "height": 64,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 187,
+          "y": 230,
+          "width": 48,
+          "height": 64,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 222,
+          "y": 246,
+          "width": 32,
+          "height": 48,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 249,
+          "y": 230,
+          "width": 48,
+          "height": 64,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 287,
+          "y": 278,
+          "width": 32,
+          "height": 16,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 317,
+          "y": 246,
+          "width": 32,
+          "height": 48,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 351,
+          "y": 230,
+          "width": 48,
+          "height": 64,
+          "depth": 294,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "home",
+          "x": 3,
+          "y": 4,
+          "width": 4,
+          "height": 4
+        },
+        {
+          "id": "bakery",
+          "x": 14,
+          "y": 3,
+          "width": 7,
+          "height": 6
+        },
+        {
+          "id": "neighbour",
+          "x": 3,
+          "y": 10,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "stall",
+          "x": 7,
+          "y": 5,
+          "width": 3,
+          "height": 1
+        },
+        {
+          "id": "jars",
+          "x": 7,
+          "y": 6,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "well",
+          "x": 9,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "oven",
+          "x": 13,
+          "y": 6,
+          "width": 1,
+          "height": 2
+        },
+        {
+          "id": "sign",
+          "x": 13,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "camel",
+          "x": 12,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "palm1",
+          "x": 7,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "palm2",
+          "x": 21,
+          "y": 11,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "palm3",
+          "x": 12,
+          "y": 15,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "rock1",
+          "x": 20,
+          "y": 16,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "rock2",
+          "x": 9,
+          "y": 16,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "home",
+          "kind": "house-home",
+          "x": 3,
+          "y": 4,
+          "w": 4,
+          "h": 4,
+          "word": "bayt",
+          "look": "Your home.",
+          "doors": [
+            {
+              "x": 3,
+              "y": 7,
+              "to": "downstairs",
+              "ax": 6,
+              "ay": 6,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 3,
+            "y": 4,
+            "width": 4,
+            "height": 4
+          }
+        },
+        {
+          "id": "home:door:3",
+          "kind": "door",
+          "x": 3,
+          "y": 7,
+          "to": "downstairs",
+          "ax": 6,
+          "ay": 6,
+          "dir": "up",
+          "warp": {
+            "to": "downstairs",
+            "x": 6,
+            "y": 6,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 3,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "bakery",
+          "kind": "house-bakery",
+          "x": 14,
+          "y": 3,
+          "w": 7,
+          "h": 6,
+          "word": "bayt",
+          "look": "Fatima’s bakery. It smells wonderful.",
+          "doors": [
+            {
+              "x": 19,
+              "y": 8,
+              "to": "bakery",
+              "ax": 6,
+              "ay": 6,
+              "dir": "up"
+            },
+            {
+              "x": 16,
+              "y": 8,
+              "locked": "The storeroom door. It is locked."
+            }
+          ],
+          "bounds": {
+            "x": 14,
+            "y": 3,
+            "width": 7,
+            "height": 6
+          }
+        },
+        {
+          "id": "bakery:door:19",
+          "kind": "door",
+          "x": 19,
+          "y": 8,
+          "to": "bakery",
+          "ax": 6,
+          "ay": 6,
+          "dir": "up",
+          "warp": {
+            "to": "bakery",
+            "x": 6,
+            "y": 6,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 19,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "bakery:door:16",
+          "kind": "door",
+          "x": 16,
+          "y": 8,
+          "locked": "The storeroom door. It is locked.",
+          "warp": null,
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "neighbour",
+          "kind": "house-neighbour",
+          "x": 3,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "word": "bayt",
+          "look": "Hassan’s house.",
+          "doors": [
+            {
+              "x": 3,
+              "y": 16,
+              "locked": "The door is shut. Hassan is outside somewhere."
+            }
+          ],
+          "bounds": {
+            "x": 3,
+            "y": 10,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "neighbour:door:3",
+          "kind": "door",
+          "x": 3,
+          "y": 16,
+          "locked": "The door is shut. Hassan is outside somewhere.",
+          "warp": null,
+          "bounds": {
+            "x": 3,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "stall",
+          "kind": "stall",
+          "x": 7,
+          "y": 5,
+          "w": 3,
+          "look": "Noor’s stall: pots, cloth and little brass bells.",
+          "bounds": {
+            "x": 7,
+            "y": 5,
+            "width": 3,
+            "height": 1
+          }
+        },
+        {
+          "id": "raisins",
+          "kind": "raisins",
+          "x": 8,
+          "y": 5,
+          "on": "stall",
+          "word": "zabib",
+          "look": "A bowl of raisins on Noor’s stall, dried in the sun.",
+          "bounds": {
+            "x": 8,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "jars",
+          "kind": "jars-out",
+          "x": 7,
+          "y": 6,
+          "word": "jarra",
+          "look": "Clay jars waiting to be sold.",
+          "bounds": {
+            "x": 7,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "well",
+          "kind": "well",
+          "x": 9,
+          "y": 12,
+          "w": 2,
+          "word": "bir",
+          "look": "The village well. The water is deep and cold.",
+          "bounds": {
+            "x": 9,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "oven",
+          "kind": "oven-out",
+          "x": 13,
+          "y": 6,
+          "h": 2,
+          "word": "furn",
+          "look": "Fatima’s outdoor oven. It is hot.",
+          "bounds": {
+            "x": 13,
+            "y": 6,
+            "width": 1,
+            "height": 2
+          }
+        },
+        {
+          "id": "sign",
+          "kind": "signpost",
+          "x": 13,
+          "y": 2,
+          "look": "North: the road to the Oasis. South: Palm Village.",
+          "bounds": {
+            "x": 13,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "camel",
+          "kind": "camel",
+          "x": 12,
+          "y": 1,
+          "w": 2,
+          "word": "jamal",
+          "look": "A camel, resting right across the road.",
+          "bounds": {
+            "x": 12,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "palm1",
+          "kind": "palm",
+          "x": 7,
+          "y": 2,
+          "word": "nakhla",
+          "look": "A tall date palm.",
+          "bounds": {
+            "x": 7,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "palm2",
+          "kind": "palm",
+          "x": 21,
+          "y": 11,
+          "word": "nakhla",
+          "look": "A date palm by the water.",
+          "bounds": {
+            "x": 21,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "palm3",
+          "kind": "palm",
+          "x": 12,
+          "y": 15,
+          "word": "nakhla",
+          "look": "A young palm.",
+          "bounds": {
+            "x": 12,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "rock1",
+          "kind": "rock",
+          "x": 20,
+          "y": 16,
+          "word": "sakhra",
+          "look": "A smooth warm rock.",
+          "bounds": {
+            "x": 20,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "rock2",
+          "kind": "rock",
+          "x": 9,
+          "y": 16,
+          "word": "sakhra",
+          "look": "A rock. Something small lives under it.",
+          "bounds": {
+            "x": 9,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "flowers1",
+          "kind": "flowers",
+          "x": 15,
+          "y": 16,
+          "solid": false,
+          "word": "zahra",
+          "look": "Little desert flowers.",
+          "bounds": {
+            "x": 15,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "flowers2",
+          "kind": "flowers",
+          "x": 16,
+          "y": 16,
+          "solid": false,
+          "word": "zahra",
+          "look": "Yellow flowers by the pond.",
+          "bounds": {
+            "x": 16,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "flowers3",
+          "kind": "flowers",
+          "x": 2,
+          "y": 9,
+          "solid": false,
+          "word": "zahra",
+          "look": "Flowers by your door.",
+          "bounds": {
+            "x": 2,
+            "y": 9,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "pond",
+          "kind": "pond",
+          "x": 14,
+          "y": 12,
+          "w": 6,
+          "h": 4,
+          "word": "birka",
+          "look": "The pond. Little fish dart under the surface.",
+          "ground": true,
+          "bounds": {
+            "x": 14,
+            "y": 12,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "id": "exit",
+          "kind": "exit",
+          "x": 11,
+          "y": 0,
+          "w": 2,
+          "solid": false,
+          "exit": true,
+          "bounds": {
+            "x": 11,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "stall",
+          "kind": "stall",
+          "x": 112,
+          "y": 75,
+          "width": 48,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "tariq",
+          "x": 11,
+          "y": 1,
+          "dir": "down",
+          "name": "Shaykh Tariq",
+          "look": "tariq",
+          "frame": 48,
+          "width": 16,
+          "height": 24,
+          "xPx": 176,
+          "yPx": 8,
+          "depth": 32
+        },
+        {
+          "id": "noor",
+          "x": 10,
+          "y": 5,
+          "dir": "left",
+          "name": "Noor",
+          "look": "noor",
+          "frame": 100,
+          "width": 16,
+          "height": 24,
+          "xPx": 160,
+          "yPx": 72,
+          "depth": 96
+        },
+        {
+          "id": "jaddah",
+          "x": 10,
+          "y": 7,
+          "dir": "left",
+          "name": "Jaddah Salma",
+          "look": "jaddah",
+          "frame": 116,
+          "width": 16,
+          "height": 24,
+          "xPx": 160,
+          "yPx": 104,
+          "depth": 128
+        },
+        {
+          "id": "hassan",
+          "x": 16,
+          "y": 10,
+          "dir": "left",
+          "wander": {
+            "x0": 13,
+            "y0": 10,
+            "x1": 20,
+            "y1": 11
+          },
+          "name": "Hassan",
+          "look": "hassan",
+          "frame": 68,
+          "width": 16,
+          "height": 24,
+          "xPx": 256,
+          "yPx": 152,
+          "depth": 176
+        },
+        {
+          "id": "layla",
+          "x": 8,
+          "y": 14,
+          "dir": "down",
+          "wander": {
+            "x0": 8,
+            "y0": 13,
+            "x1": 12,
+            "y1": 15
+          },
+          "name": "Layla",
+          "look": "layla",
+          "frame": 80,
+          "width": 16,
+          "height": 24,
+          "xPx": 128,
+          "yPx": 216,
+          "depth": 240
+        }
+      ],
+      "start": {
+        "x": 3,
+        "y": 8,
+        "dir": "down"
+      },
+      "review": {
+        "composition": "derived-from-approved-opening; routine-corrections-inspected",
+        "language": "pending-native-review",
+        "audio": "provisional-device-speech"
+      },
+      "variants": {
+        "roadOpen": [
+          {
+            "id": "camel",
+            "x": 14,
+            "y": 2
+          },
+          {
+            "id": "tariq",
+            "x": 10,
+            "y": 2,
+            "dir": "right"
+          }
+        ]
+      }
+    },
+    "bakery": {
+      "id": "bakery",
+      "mapId": "oasis_village:palm_village:fatima-bakery",
+      "districtId": "oasis_village:palm_village",
+      "name": "Fatima’s bakery",
+      "width": 12,
+      "height": 8,
+      "squarePx": 16,
+      "floor": "tile",
+      "interior": true,
+      "ground": [
+        "############",
+        "############",
+        "............",
+        "............",
+        "............",
+        "............",
+        "............",
+        "............"
+      ],
+      "sprites": [
+        {
+          "id": "oven:0",
+          "objectId": "oven",
+          "asset": "oven",
+          "x": 16,
+          "y": 16,
+          "width": 32,
+          "height": 48,
+          "depth": 64,
+          "frames": 16
+        },
+        {
+          "id": "counter:1",
+          "objectId": "counter",
+          "asset": "counter",
+          "x": 48,
+          "y": 62,
+          "width": 144,
+          "height": 18,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "loaves:2",
+          "objectId": "loaves",
+          "asset": "bread",
+          "x": 94,
+          "y": 55,
+          "width": 10,
+          "height": 8,
+          "depth": 81,
+          "frames": 1,
+          "supportId": "counter"
+        },
+        {
+          "id": "loaves:3",
+          "objectId": "loaves",
+          "asset": "bread",
+          "x": 102,
+          "y": 56,
+          "width": 10,
+          "height": 8,
+          "depth": 81,
+          "frames": 1,
+          "supportId": "counter"
+        },
+        {
+          "id": "loaves:4",
+          "objectId": "loaves",
+          "asset": "bread",
+          "x": 110,
+          "y": 55,
+          "width": 10,
+          "height": 8,
+          "depth": 81,
+          "frames": 1,
+          "supportId": "counter"
+        },
+        {
+          "id": "flour:5",
+          "objectId": "flour",
+          "asset": "sack",
+          "x": 144,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "flour:6",
+          "objectId": "flour",
+          "asset": "sack",
+          "x": 160,
+          "y": 31,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "rack:7",
+          "objectId": "rack",
+          "asset": "rack",
+          "x": 176,
+          "y": 16,
+          "width": 14,
+          "height": 30,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "rack:8",
+          "objectId": "rack",
+          "asset": "bread",
+          "x": 175,
+          "y": 22,
+          "width": 10,
+          "height": 8,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "rack"
+        },
+        {
+          "id": "rack:9",
+          "objectId": "rack",
+          "asset": "bread",
+          "x": 181,
+          "y": 22,
+          "width": 10,
+          "height": 8,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "rack"
+        },
+        {
+          "id": "rack:10",
+          "objectId": "rack",
+          "asset": "bread",
+          "x": 177,
+          "y": 30,
+          "width": 10,
+          "height": 8,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "rack"
+        },
+        {
+          "id": "rack:11",
+          "objectId": "rack",
+          "asset": "bread",
+          "x": 182,
+          "y": 30,
+          "width": 10,
+          "height": 8,
+          "depth": 49,
+          "frames": 1,
+          "supportId": "rack"
+        },
+        {
+          "id": "win1:12",
+          "objectId": "win1",
+          "asset": "window",
+          "x": 56,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "win2:13",
+          "objectId": "win2",
+          "asset": "window",
+          "x": 120,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "rug:14",
+          "objectId": "rug",
+          "asset": "rug-blue",
+          "x": 72,
+          "y": 96,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "mat:15",
+          "objectId": "mat",
+          "asset": "doormat",
+          "x": 88,
+          "y": 121,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "oven",
+          "x": 1,
+          "y": 2,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "counter",
+          "x": 3,
+          "y": 4,
+          "width": 9,
+          "height": 1
+        },
+        {
+          "id": "flour",
+          "x": 9,
+          "y": 2,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "rack",
+          "x": 11,
+          "y": 2,
+          "width": 1,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "oven",
+          "kind": "oven",
+          "x": 1,
+          "y": 2,
+          "w": 2,
+          "h": 2,
+          "word": "furn",
+          "look": "The big bread oven. You can feel the heat from here.",
+          "bounds": {
+            "x": 1,
+            "y": 2,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "counter",
+          "kind": "counter",
+          "x": 3,
+          "y": 4,
+          "w": 9,
+          "counter": true,
+          "look": "The counter, dusted with flour.",
+          "bounds": {
+            "x": 3,
+            "y": 4,
+            "width": 9,
+            "height": 1
+          }
+        },
+        {
+          "id": "loaves",
+          "kind": "bread",
+          "x": 6,
+          "y": 4,
+          "on": "counter",
+          "counter": true,
+          "look": "Round loaves, still steaming.",
+          "teach": "khubz",
+          "bounds": {
+            "x": 6,
+            "y": 4,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "flour",
+          "kind": "sacks",
+          "x": 9,
+          "y": 2,
+          "w": 2,
+          "word": "daqiq",
+          "look": "Sacks of flour. That is what bread is made from.",
+          "bounds": {
+            "x": 9,
+            "y": 2,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "rack",
+          "kind": "breadrack",
+          "x": 11,
+          "y": 2,
+          "look": "A rack of loaves cooling.",
+          "teach": "khubz",
+          "bounds": {
+            "x": 11,
+            "y": 2,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "win1",
+          "kind": "window",
+          "x": 4,
+          "y": 1,
+          "wall": true,
+          "word": "nafidha",
+          "look": "Steam drifts past the window.",
+          "bounds": {
+            "x": 4,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "win2",
+          "kind": "window",
+          "x": 8,
+          "y": 1,
+          "wall": true,
+          "word": "nafidha",
+          "look": "You can see the camel from here.",
+          "bounds": {
+            "x": 8,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "rug",
+          "kind": "rug",
+          "x": 5,
+          "y": 6,
+          "w": 2,
+          "h": 1,
+          "solid": false,
+          "colour": "blue",
+          "bounds": {
+            "x": 5,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "mat",
+          "kind": "doormat",
+          "x": 6,
+          "y": 7,
+          "solid": false,
+          "warp": {
+            "to": "village",
+            "x": 19,
+            "y": 9,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 6,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "counter",
+          "kind": "counter",
+          "x": 48,
+          "y": 62,
+          "width": 144,
+          "height": 8
+        },
+        {
+          "id": "rack",
+          "kind": "rack",
+          "x": 176,
+          "y": 16,
+          "width": 16,
+          "height": 24
+        }
+      ],
+      "people": [
+        {
+          "id": "fatima",
+          "x": 5,
+          "y": 3,
+          "dir": "down",
+          "name": "Fatima",
+          "look": "fatima",
+          "frame": 32,
+          "width": 16,
+          "height": 24,
+          "xPx": 80,
+          "yPx": 40,
+          "depth": 64
+        }
+      ],
+      "start": {
+        "x": 6,
+        "y": 6,
+        "dir": "down"
+      },
+      "review": {
+        "composition": "derived-from-approved-opening; routine-corrections-inspected",
+        "language": "pending-native-review",
+        "audio": "provisional-device-speech"
+      },
+      "variants": {}
+    }
+  },
+  "breadGrips": {
+    "down": [
+      {
+        "x": 3,
+        "y": 14,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": 3,
+        "y": 14,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": 3,
+        "y": 14,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": 3,
+        "y": 14,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "left": [
+      {
+        "x": -1,
+        "y": 14,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": -1,
+        "y": 14,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": -1,
+        "y": 14,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": -1,
+        "y": 14,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "right": [
+      {
+        "x": 7,
+        "y": 14,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": 7,
+        "y": 14,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": 7,
+        "y": 14,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": 7,
+        "y": 14,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "up": [
+      {
+        "x": 4,
+        "y": 12,
+        "layer": "behind",
+        "frame": 0
+      },
+      {
+        "x": 4,
+        "y": 12,
+        "layer": "behind",
+        "frame": 1
+      },
+      {
+        "x": 4,
+        "y": 12,
+        "layer": "behind",
+        "frame": 2
+      },
+      {
+        "x": 4,
+        "y": 12,
+        "layer": "behind",
+        "frame": 3
+      }
+    ]
+  },
+  "peopleRows": [
+    "amal",
+    "umm",
+    "fatima",
+    "tariq",
+    "hassan",
+    "layla",
+    "noor",
+    "jaddah"
+  ]
+}

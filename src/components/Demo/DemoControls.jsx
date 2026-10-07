@@ -100,6 +100,7 @@ export default function DemoControls({ phaserRef }) {
         <div className={styles.row}>{['reading', 'writing', 'conversation', 'poetry', 'listening', 'idiom'].map((activity) => <button key={activity} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', `demo-practice?activity=${activity}`)); }}>Open {activity} practice</button>)}</div>
         <button onClick={() => { dispatch(setDemoToolsOpen(false)); EventBus.emit(EVENTS.CALLIGRAPHY_LAUNCH_REQUESTED, { letterId: 'alif' }); }}>Open tracing practice</button>
         <button onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', 'mini-games/arcade')); }}>Open mini-games</button>
+        <button onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', 'opening')); }}>Open the opening</button>
         <button onClick={async () => { await persistor.flush(); window.location.assign(modeURL('demo')); }}>Title and recovery</button>
         {message && <p role="status">{message}</p>}
       </div>

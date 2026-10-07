@@ -1,0 +1,51 @@
+"""Opening stills from the exact placement and ground contracts used at runtime."""
+from pathlib import Path
+from PIL import Image
+import json, sys
+ROOT = Path(__file__).resolve().parents[2]
+ART = ROOT / 'public/assets/opening'
+OUT = ROOT / 'docs/stills-complete-opening/png'
+
+def render():
+    data = json.loads((ART / 'placements.json').read_text())
+    OUT.mkdir(parents=True, exist_ok=True)
+    screens = {}
+    states = {key: {'map': value, 'player': value['start']} for key, value in data['maps'].items()}
+    states.update(json.loads((OUT.parent / 'states.json').read_text()))
+    for state_id, state in states.items():
+        definition = state['map']; map_id = definition['id']
+        base = Image.open(ART / f'ground-{map_id}.png').convert('RGBA')
+        items = []
+        for sprite in definition['sprites']:
+            art = Image.open(ART / f"{sprite['asset']}.png").convert('RGBA')
+            if sprite['frames'] > 1: art = art.crop((0, 0, sprite['width'], sprite['height']))
+            items.append((sprite['depth'], sprite['x'], sprite['y'], art))
+        people = Image.open(ART / 'people.png').convert('RGBA')
+        def person(frame): return people.crop(((frame % 16) * 16, (frame // 16) * 24, (frame % 16 + 1) * 16, (frame // 16 + 1) * 24))
+        for npc in definition['people']: items.append((npc['depth'], npc['xPx'], npc['yPx'], person(npc['frame'])))
+        start = state['player']; direction = start.get('dir', 'down')
+        frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]
+        player_x, player_y, player_depth = start['x'] * 16, start['y'] * 16 - 8, (start['y'] + 1) * 16
+        items.append((player_depth, player_x, player_y, person(frame)))
+        if state.get('carrying'):
+            grip = data['breadGrips'][direction][0]
+            items.append((player_depth + (1 if grip['layer'] == 'front' else -1), player_x + grip['x'], player_y + grip['y'], Image.open(ART / 'bread.png').convert('RGBA')))
+        for _, x, y, art in sorted(items, key=lambda item: item[0]): base.alpha_composite(art, (round(x), round(y)))
+        views = [('full', base.width * 4, base.height * 4, 4), ('phone', 390, 844, 2), ('laptop', 1280, 768, 4), ('monitor', 1920, 1080, 4)] if state_id in data['maps'] else [('laptop', 1280, 768, 4)]
+        for label, width, height, zoom in views:
+            native_w, native_h = (width + zoom - 1) // zoom, (height + zoom - 1) // zoom
+            camera_x = round(max(0, min(start['x'] * 16 + 8 - native_w / 2, base.width - native_w))) if base.width > native_w else round((base.width - native_w) / 2)
+            camera_y = round(max(0, min(start['y'] * 16 + 8 - native_h / 2, base.height - native_h))) if base.height > native_h else round((base.height - native_h) / 2)
+            if label == 'full': camera_x = camera_y = 0
+            view = Image.new('RGBA', (native_w, native_h), data['palette']['void']); view.alpha_composite(base, (-camera_x, -camera_y))
+            filename = f'{state_id}-{label}.png'; view.resize((native_w * zoom, native_h * zoom), Image.Resampling.NEAREST).crop((0, 0, width, height)).save(OUT / filename)
+            things = [{'name': item['objectId'], 'kind': item['asset'], 'x': item['x'] / 16, 'y': item['y'] / 16, 'w': item['width'] / 16, 'h': item['height'] / 16, 'note': f"support={item.get('supportId', 'ground')}; layer={item['depth']}"} for item in definition['sprites']]
+            things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'} for npc in definition['people']]
+            things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
+            if state.get('carrying'):
+                things.append({'name': 'carried bread', 'kind': 'bread', 'x': (player_x + grip['x']) / 16, 'y': (player_y + grip['y']) / 16, 'w': data['assets']['bread']['w'] / 16, 'h': data['assets']['bread']['h'] / 16, 'note': f"Amal's {direction} grip; {grip['layer']}"})
+            screens[filename] = {'label': f"{definition['name']}, {label}", 'squarePx': 16, 'zoom': zoom, 'camera': [camera_x, camera_y], 'things': things}
+    (OUT.parent / 'things.json').write_text(json.dumps({'screens': screens}, indent=2) + '\n')
+    print(f'Rendered {len(screens)} opening stills from shared placements.')
+
+if __name__ == '__main__': render()

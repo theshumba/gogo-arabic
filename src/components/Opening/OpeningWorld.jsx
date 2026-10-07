@@ -1,0 +1,131 @@
+import { useEffect, useRef, useState } from 'react';
+import { useDispatch, useSelector } from 'react-redux';
+import { Navigate } from 'react-router-dom';
+import Phaser from 'phaser';
+import { OpeningScene } from '../../game/scenes/OpeningScene.js';
+import { WORDS, PHRASES, LETTERS, DISTRICT } from '../../../experiments/five/shared/data.js';
+import { litWord, letterFor } from '../../../experiments/five/shared/learning.js';
+import { IS_DEMO, modeURL } from '../../services/playMode.js';
+import { persistor } from '../../store/store.js';
+import { DEMO_OPENING_DEFAULT, completeDemoCheck, setDemoOpeningFact, resetDemoOpening, setDemoProfile } from '../../store/slices/demoSlice.js';
+import { EventBus } from '../../utils/eventBus.js';
+import { EVENTS } from '../../utils/eventBusTypes.js';
+import { speakArabic, stopSpeech } from '../../services/ttsService.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import styles from './OpeningWorld.module.css';
+
+const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery" };
+export default function OpeningWorld() {
+  const mount = useRef(null), game = useRef(null);
+  const dispatch = useDispatch();
+  const profile = useSelector((state) => state.demo.profile);
+  const opening = useSelector((state) => state.demo.opening || DEMO_OPENING_DEFAULT);
+  const checks = useSelector((state) => state.demo.completedChecks);
+  const [moment, setMoment] = useState(null), [letter, setLetter] = useState(null);
+  const [tools, setTools] = useState(false), [destination, setDestination] = useState('bedroom');
+  const [error, setError] = useState(null), [ready, setReady] = useState(false);
+  useEffect(() => {
+    if (!IS_DEMO) return;
+    const interacted = (target) => { setMoment(target); setLetter(target.demoLetter ?? null); };
+    const loaded = () => setReady(true);
+    const failed = ({ message }) => setError(message);
+    EventBus.on(EVENTS.OPENING_INTERACT, interacted);
+    EventBus.on(EVENTS.OPENING_READY, loaded);
+    EventBus.on(EVENTS.OPENING_LOAD_FAILED, failed);
+    const instance = new Phaser.Game({ type: Phaser.AUTO, parent: mount.current, width: window.innerWidth, height: window.innerHeight,
+      pixelArt: true, antialias: false, roundPixels: true, render: { pixelArt: true, antialias: false, roundPixels: true },
+      scale: { mode: Phaser.Scale.RESIZE, autoCenter: Phaser.Scale.NO_CENTER }, scene: [OpeningScene], audio: { noAudio: true } });
+    game.current = instance;
+    if (import.meta.env.DEV) window.__OPENING_GAME__ = instance;
+    return () => {
+      EventBus.off(EVENTS.OPENING_INTERACT, interacted); EventBus.off(EVENTS.OPENING_READY, loaded); EventBus.off(EVENTS.OPENING_LOAD_FAILED, failed);
+      instance.scene.getScene('OpeningScene')?.shutdown(); instance.destroy(true); game.current = null; stopSpeech();
+      if (window.__OPENING_GAME__ === instance) delete window.__OPENING_GAME__;
+    };
+  }, []);
+  useEffect(() => {
+    if (!IS_DEMO) return;
+    EventBus.emit(EVENTS.OPENING_COMMAND, { command: moment || tools ? 'freeze' : 'close' });
+  }, [moment, tools]);
+  if (!IS_DEMO) return <Navigate to="/game" replace />;
+  const facts = opening.facts || {};
+  const close = () => {
+    stopSpeech();
+    if (moment?.deferredWarp) EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: moment.warp.to, position: { x: moment.warp.x, y: moment.warp.y, dir: moment.warp.dir } });
+    setMoment(null); setLetter(null);
+  };
+  const fact = (id) => { dispatch(setDemoOpeningFact(id)); dispatch(completeDemoCheck(`opening:story:${id}`)); };
+  const returnToWorld = async () => { await persistor.flush(); window.location.assign(modeURL('demo', 'game')); };
+  const beginBread = () => { setLetter(profile === 'beginner' ? 0 : 3); };
+  const takeBread = () => { if (!facts.delivered) { fact('errand'); fact('bread'); } close(); };
+  const speak = (ar) => { speakArabic(ar).catch(() => {}); };
+  let body = null;
+  if (moment) {
+    if (letter !== null) {
+      const step = LETTERS[letter];
+      const id = letter < 3 ? 'khubz' : step.word;
+      const next = () => { if (letter < 2) setLetter(letter + 1); else if (letter >= 3) close(); else { setLetter(null); setMoment({ ...moment, breadReady: true }); } };
+      body = <>
+        <h2>{letter < 3 ? 'Fatima shows one letter' : 'One new letter in this word'}</h2>
+        <p className={styles.arabic} lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: litWord(WORDS[id].ar, step.letter) }} />
+        <p>{step.tip}</p><button onClick={() => speak(WORDS[id].ar)}>Hear the complete word</button>
+        <DemoCheckActions key={`letter:${letter}`} checkId={`opening:letter:${step.letter}`} answer={`${step.letter}: ${step.name}`}
+          onContinue={next} onSkip={next} />
+      </>;
+    } else if (moment.id === 'umm') {
+      body = facts.delivered ? <><h2>Mum</h2><p>The bread is on the breakfast table. Look at the sign in your room, then find Noor and Shaykh Tariq outside.</p><button onClick={close}>Continue</button></>
+        : facts.bread ? <><h2>Mum</h2><p>You brought the bread home. Breakfast is ready.</p><button onClick={() => { fact('delivered'); close(); }}>Give Mum the bread</button></>
+        : <><h2>Mum</h2><p>Good morning, Amal. Would you bring a loaf from Fatima's bakery? The front door is the mat at the bottom of this room.</p><button onClick={() => { fact('errand'); close(); }}>I'll bring the bread</button></>;
+    } else if (moment.id === 'fatima' || moment.map === 'bakery' && ['counter', 'loaves', 'rack'].includes(moment.id)) {
+      body = moment.breadReady || facts.bread ? <><h2>Fatima</h2><p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.hadhaKhubz.ar}</p><p>{PHRASES.hadhaKhubz.en}</p><button onClick={() => speak(PHRASES.hadhaKhubz.ar)}>Hear Fatima</button><button onClick={takeBread}>{facts.delivered ? 'Continue' : 'Take the bread home'}</button></>
+        : <><h2>Fatima</h2><p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.maadha.ar}</p>{profile !== 'reader' && <p>{PHRASES.maadha.en}</p>}
+          <button onClick={() => speak(PHRASES.maadha.ar)}>Hear Fatima</button>
+          {profile === 'beginner' ? <button onClick={beginBread}>Show me the word for bread</button> : <>
+            <p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.wantBread.ar}</p>{profile === 'letters' && <><p>{PHRASES.wantBread.en}</p><p>{PHRASES.wantBread.tr}</p></>}
+            <DemoCheckActions checkId="opening:bread-request" answer={`${PHRASES.wantBread.ar}: ${PHRASES.wantBread.en}`} onContinue={() => setMoment({ ...moment, breadReady: true })} onSkip={() => setMoment({ ...moment, breadReady: true })} />
+          </>}
+        </>;
+    } else if (moment.id === 'tariq' || moment.exit) {
+      body = <><h2>Shaykh Tariq</h2><p>{facts.roadOpen ? 'The road is open. You can return to the campaign.' : 'This is the village trial. In normal play, it needs all sixteen words taught, 97% strong and a perfect trial. Those normal learning checks are still being connected here.'}</p>
+        <DemoCheckActions checkId="opening:trial" answer={DISTRICT.words.map((id) => WORDS[id].ar).join('، ')}
+          onContinue={() => { fact('roadOpen'); close(); }} onSkip={() => { fact('roadOpen'); close(); }}
+          onCompleteTrial={() => { fact('roadOpen'); close(); }} />
+        {facts.roadOpen && <button onClick={returnToWorld}>Continue to the campaign</button>}
+      </>;
+    } else if (moment.id === 'mumsign') {
+      body = <><h2>Mum's sign</h2><p className={styles.arabic} lang="ar" dir="rtl">{PHRASES.bayti.ar}</p>
+        <DemoCheckActions checkId="opening:sign" answer={PHRASES.bayti.en} onContinue={close} onSkip={close} />
+      </>;
+    } else {
+      const word = WORDS[moment.word || moment.teach];
+      const introduced = Object.fromEntries(LETTERS.filter((step) => checks[`opening:letter:${step.letter}`]).map((step) => [step.letter, true]));
+      const nextLetter = WORDS[moment.word] ? letterFor(moment.word, introduced) : null;
+      const letterIndex = nextLetter ? LETTERS.indexOf(nextLetter) : -1;
+      body = <><h2>{moment.name || word?.en || 'Look closely'}</h2><p>{moment.locked || moment.look || (moment.id === 'noor' ? 'Noor has raisins on the stall beside her.' : 'Someone from the village. Their fuller story is still being connected.')}</p>
+        {word && <><p className={styles.arabic} lang="ar" dir="rtl">{word.ar}</p>{profile !== 'reader' && <p>{word.tr}</p>}<button onClick={() => speak(word.ar)}>Hear the word</button>
+          {profile === 'beginner' && letterIndex >= 3 && <button onClick={() => setLetter(letterIndex)}>Look at one new letter</button>}
+          <DemoCheckActions key={moment.id} checkId={`opening:word:${moment.word || moment.teach}`} answer={word.en} onContinue={close} onSkip={close} />
+        </>}
+        {!word && <button onClick={close}>Continue</button>}
+      </>;
+    }
+  }
+  const next = !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : !facts.roadOpen ? "Visit Noor's stall, then talk to Shaykh Tariq at the northern road." : 'The road is open. Continue to the campaign when you are ready.';
+  return <main className={styles.world}>
+    <div ref={mount} className={styles.canvas} aria-label="Opening world" />
+    <button className={styles.toolsButton} onClick={() => setTools(true)}>Explore the opening</button>
+    {!moment && !tools && <div className={styles.nextAction}><span>{next}</span><button onClick={() => EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'talk' })}>Look or talk</button></div>}
+    {(!ready || error) && <div className={styles.loading} role="status"><p>{error || 'Opening the village...'}</p><button onClick={returnToWorld}>Return to the campaign</button></div>}
+    {tools && <section className={styles.tools} role="dialog" aria-label="Opening exploration controls">
+      <h2>Opening demo</h2><p>Explore four connected places with a separate demo save. Normal learning, the wider Oasis and native review are still being built.</p>
+      <label>Opening place <select aria-label="Opening place" value={destination} onChange={(event) => setDestination(event.target.value)}>{Object.entries(names).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></label>
+      <button onClick={() => { close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: destination }); }}>Travel</button>
+      <label>Learning support <select aria-label="Learning support" value={profile} onChange={(event) => dispatch(setDemoProfile(event.target.value))}><option value="beginner">Beginner</option><option value="letters">I know the letters</option><option value="reader">I can read Arabic</option></select></label>
+      <button onClick={() => { dispatch(resetDemoOpening()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'bedroom' }); }}>Reset this opening</button>
+      <button onClick={returnToWorld}>Return to the campaign</button><button onClick={() => setTools(false)}>Close</button>
+    </section>}
+    {moment && !tools && <section className={styles.moment} role="dialog" aria-label="Opening moment" key={`${moment.id}:${moment.breadReady || false}`}>
+      <button className={styles.close} onClick={close}>Close</button>{body}<p className={styles.note}>Demo visit, no learning record. Native review and recordings pending.</p>
+    </section>}
+  </main>;
+}

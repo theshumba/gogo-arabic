@@ -1,0 +1,9 @@
+{
+  "browser": "Firefox",
+  "localProductionBuild": true,
+  "basePath": "/gogo-arabic/",
+  "openingArtRequests": 43,
+  "allOpeningArt200": true,
+  "fourPlacesVisited": true,
+  "errors": []
+}

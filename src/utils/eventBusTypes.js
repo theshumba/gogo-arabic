@@ -461,6 +461,10 @@ export const EVENTS = Object.freeze({
   CALLIGRAPHY_LAUNCH_REQUESTED: 'react:calligraphy:launch-requested',
   CALLIGRAPHY_READY: 'phaser:calligraphy:ready',
   CALLIGRAPHY_DEMO_CONTROL: 'react:calligraphy:demo-control',
+  OPENING_READY: 'phaser:opening:ready',
+  OPENING_INTERACT: 'phaser:opening:interact',
+  OPENING_COMMAND: 'react:opening:command',
+  OPENING_LOAD_FAILED: 'phaser:opening:load-failed',
 
   // ────────────────────────────────────────────────
   // SYSTEM — AutoSave, stats, sub-areas (Phase 36)

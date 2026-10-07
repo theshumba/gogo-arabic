@@ -1,0 +1,5988 @@
+{
+  "screens": {
+    "bedroom-full.png": {
+      "label": "Your room, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "shelf",
+          "kind": "bookshelf",
+          "x": 1.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 2.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 5.1875,
+          "y": 1.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 8.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 6.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 1.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "mumsign",
+          "kind": "mumsign",
+          "x": 2.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 3.5,
+          "y": 4.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "stairs",
+          "kind": "stairs-down",
+          "x": 8.0,
+          "y": 7.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 7,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bedroom-phone.png": {
+      "label": "Your room, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        -18,
+        -147
+      ],
+      "things": [
+        {
+          "name": "shelf",
+          "kind": "bookshelf",
+          "x": 1.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 2.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 5.1875,
+          "y": 1.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 8.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 6.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 1.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "mumsign",
+          "kind": "mumsign",
+          "x": 2.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 3.5,
+          "y": 4.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "stairs",
+          "kind": "stairs-down",
+          "x": 8.0,
+          "y": 7.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 7,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bedroom-laptop.png": {
+      "label": "Your room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -80,
+        -32
+      ],
+      "things": [
+        {
+          "name": "shelf",
+          "kind": "bookshelf",
+          "x": 1.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 2.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 5.1875,
+          "y": 1.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 8.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 6.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 1.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "mumsign",
+          "kind": "mumsign",
+          "x": 2.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 3.5,
+          "y": 4.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "stairs",
+          "kind": "stairs-down",
+          "x": 8.0,
+          "y": 7.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 7,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bedroom-monitor.png": {
+      "label": "Your room, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -160,
+        -71
+      ],
+      "things": [
+        {
+          "name": "shelf",
+          "kind": "bookshelf",
+          "x": 1.0625,
+          "y": 1.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "wardrobe",
+          "kind": "wardrobe",
+          "x": 2.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "lamp",
+          "kind": "lamp",
+          "x": 5.1875,
+          "y": 1.3125,
+          "w": 0.6875,
+          "h": 1.6875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "bed",
+          "kind": "bed",
+          "x": 8.0625,
+          "y": 2.0625,
+          "w": 0.875,
+          "h": 1.9375,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 6.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 1.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "mumsign",
+          "kind": "mumsign",
+          "x": 2.5625,
+          "y": 0.5625,
+          "w": 0.875,
+          "h": 0.6875,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-green",
+          "x": 3.5,
+          "y": 4.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "stairs",
+          "kind": "stairs-down",
+          "x": 8.0,
+          "y": 7.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 7,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "downstairs-full.png": {
+      "label": "Downstairs, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "stairs",
+          "kind": "stairs-up",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "dresser",
+          "x": 4.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "jar",
+          "x": 4.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "pot",
+          "x": 5.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "waterjar",
+          "kind": "jar",
+          "x": 10.125,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "sack",
+          "kind": "sack",
+          "x": 11.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "table",
+          "kind": "table",
+          "x": 5.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "dates",
+          "kind": "dates",
+          "x": 6.125,
+          "y": 3.6875,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=table; layer=81"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 8.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 4.5,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "water-stand",
+          "kind": "dresser",
+          "x": 10.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "Mum",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "downstairs-phone.png": {
+      "label": "Downstairs, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        -2,
+        -147
+      ],
+      "things": [
+        {
+          "name": "stairs",
+          "kind": "stairs-up",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "dresser",
+          "x": 4.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "jar",
+          "x": 4.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "pot",
+          "x": 5.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "waterjar",
+          "kind": "jar",
+          "x": 10.125,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "sack",
+          "kind": "sack",
+          "x": 11.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "table",
+          "kind": "table",
+          "x": 5.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "dates",
+          "kind": "dates",
+          "x": 6.125,
+          "y": 3.6875,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=table; layer=81"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 8.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 4.5,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "water-stand",
+          "kind": "dresser",
+          "x": 10.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "Mum",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "downstairs-laptop.png": {
+      "label": "Downstairs, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "stairs",
+          "kind": "stairs-up",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "dresser",
+          "x": 4.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "jar",
+          "x": 4.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "pot",
+          "x": 5.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "waterjar",
+          "kind": "jar",
+          "x": 10.125,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "sack",
+          "kind": "sack",
+          "x": 11.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "table",
+          "kind": "table",
+          "x": 5.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "dates",
+          "kind": "dates",
+          "x": 6.125,
+          "y": 3.6875,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=table; layer=81"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 8.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 4.5,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "water-stand",
+          "kind": "dresser",
+          "x": 10.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "Mum",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "downstairs-monitor.png": {
+      "label": "Downstairs, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -144,
+        -71
+      ],
+      "things": [
+        {
+          "name": "stairs",
+          "kind": "stairs-up",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "dresser",
+          "x": 4.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "jar",
+          "x": 4.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "pot",
+          "x": 5.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "waterjar",
+          "kind": "jar",
+          "x": 10.125,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "sack",
+          "kind": "sack",
+          "x": 11.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "table",
+          "kind": "table",
+          "x": 5.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "dates",
+          "kind": "dates",
+          "x": 6.125,
+          "y": 3.6875,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=table; layer=81"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 8.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 4.5,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "water-stand",
+          "kind": "dresser",
+          "x": 10.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "Mum",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "village-full.png": {
+      "label": "Palm Village, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "home",
+          "kind": "house-blue",
+          "x": 2.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "bakery",
+          "kind": "house-arch",
+          "x": 13.75,
+          "y": 2.25,
+          "w": 8.0,
+          "h": 7.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "neighbour",
+          "kind": "house-tall",
+          "x": 2.5,
+          "y": 9.25,
+          "w": 6.0,
+          "h": 8.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "stall",
+          "kind": "stall-orange",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "raisins",
+          "kind": "raisins",
+          "x": 8.25,
+          "y": 4.6875,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=stall; layer=97"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 6.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 7.375,
+          "y": 6.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "well",
+          "kind": "well",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 12.5,
+          "y": 5.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "sign",
+          "kind": "signpost",
+          "x": 13.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "camel",
+          "kind": "camel-rest",
+          "x": 11.5,
+          "y": 0.125,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "palm1",
+          "kind": "palm",
+          "x": 6.0,
+          "y": -1.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm2",
+          "kind": "palm",
+          "x": 20.0,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "palm3",
+          "kind": "palm",
+          "x": 11.0,
+          "y": 12.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "rock1",
+          "kind": "rock",
+          "x": 20.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "rock2",
+          "kind": "rock",
+          "x": 9.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "flowers1",
+          "kind": "flower",
+          "x": 15.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers2",
+          "kind": "flower2",
+          "x": 16.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers3",
+          "kind": "flower2",
+          "x": 2.0,
+          "y": 9.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.9375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.875,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.625,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.6875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": -0.3125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 7.8125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 11.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.875,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.5625,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 17.9375,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.8125,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "Shaykh Tariq",
+          "kind": "person",
+          "x": 11,
+          "y": 0.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Noor",
+          "kind": "person",
+          "x": 10,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 10,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 16,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 3,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "village-phone.png": {
+      "label": "Palm Village, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        0,
+        -59
+      ],
+      "things": [
+        {
+          "name": "home",
+          "kind": "house-blue",
+          "x": 2.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "bakery",
+          "kind": "house-arch",
+          "x": 13.75,
+          "y": 2.25,
+          "w": 8.0,
+          "h": 7.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "neighbour",
+          "kind": "house-tall",
+          "x": 2.5,
+          "y": 9.25,
+          "w": 6.0,
+          "h": 8.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "stall",
+          "kind": "stall-orange",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "raisins",
+          "kind": "raisins",
+          "x": 8.25,
+          "y": 4.6875,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=stall; layer=97"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 6.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 7.375,
+          "y": 6.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "well",
+          "kind": "well",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 12.5,
+          "y": 5.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "sign",
+          "kind": "signpost",
+          "x": 13.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "camel",
+          "kind": "camel-rest",
+          "x": 11.5,
+          "y": 0.125,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "palm1",
+          "kind": "palm",
+          "x": 6.0,
+          "y": -1.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm2",
+          "kind": "palm",
+          "x": 20.0,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "palm3",
+          "kind": "palm",
+          "x": 11.0,
+          "y": 12.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "rock1",
+          "kind": "rock",
+          "x": 20.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "rock2",
+          "kind": "rock",
+          "x": 9.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "flowers1",
+          "kind": "flower",
+          "x": 15.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers2",
+          "kind": "flower2",
+          "x": 16.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers3",
+          "kind": "flower2",
+          "x": 2.0,
+          "y": 9.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.9375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.875,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.625,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.6875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": -0.3125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 7.8125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 11.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.875,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.5625,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 17.9375,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.8125,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "Shaykh Tariq",
+          "kind": "person",
+          "x": 11,
+          "y": 0.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Noor",
+          "kind": "person",
+          "x": 10,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 10,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 16,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 3,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "village-laptop.png": {
+      "label": "Palm Village, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        40
+      ],
+      "things": [
+        {
+          "name": "home",
+          "kind": "house-blue",
+          "x": 2.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "bakery",
+          "kind": "house-arch",
+          "x": 13.75,
+          "y": 2.25,
+          "w": 8.0,
+          "h": 7.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "neighbour",
+          "kind": "house-tall",
+          "x": 2.5,
+          "y": 9.25,
+          "w": 6.0,
+          "h": 8.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "stall",
+          "kind": "stall-orange",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "raisins",
+          "kind": "raisins",
+          "x": 8.25,
+          "y": 4.6875,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=stall; layer=97"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 6.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 7.375,
+          "y": 6.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "well",
+          "kind": "well",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 12.5,
+          "y": 5.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "sign",
+          "kind": "signpost",
+          "x": 13.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "camel",
+          "kind": "camel-rest",
+          "x": 11.5,
+          "y": 0.125,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "palm1",
+          "kind": "palm",
+          "x": 6.0,
+          "y": -1.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm2",
+          "kind": "palm",
+          "x": 20.0,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "palm3",
+          "kind": "palm",
+          "x": 11.0,
+          "y": 12.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "rock1",
+          "kind": "rock",
+          "x": 20.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "rock2",
+          "kind": "rock",
+          "x": 9.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "flowers1",
+          "kind": "flower",
+          "x": 15.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers2",
+          "kind": "flower2",
+          "x": 16.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers3",
+          "kind": "flower2",
+          "x": 2.0,
+          "y": 9.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.9375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.875,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.625,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.6875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": -0.3125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 7.8125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 11.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.875,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.5625,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 17.9375,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.8125,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "Shaykh Tariq",
+          "kind": "person",
+          "x": 11,
+          "y": 0.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Noor",
+          "kind": "person",
+          "x": 10,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 10,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 16,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 3,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "village-monitor.png": {
+      "label": "Palm Village, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -48,
+        1
+      ],
+      "things": [
+        {
+          "name": "home",
+          "kind": "house-blue",
+          "x": 2.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "bakery",
+          "kind": "house-arch",
+          "x": 13.75,
+          "y": 2.25,
+          "w": 8.0,
+          "h": 7.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "neighbour",
+          "kind": "house-tall",
+          "x": 2.5,
+          "y": 9.25,
+          "w": 6.0,
+          "h": 8.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "stall",
+          "kind": "stall-orange",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "raisins",
+          "kind": "raisins",
+          "x": 8.25,
+          "y": 4.6875,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=stall; layer=97"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 6.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 7.375,
+          "y": 6.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "well",
+          "kind": "well",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 12.5,
+          "y": 5.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "sign",
+          "kind": "signpost",
+          "x": 13.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "camel",
+          "kind": "camel-rest",
+          "x": 11.5,
+          "y": 0.125,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "palm1",
+          "kind": "palm",
+          "x": 6.0,
+          "y": -1.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm2",
+          "kind": "palm",
+          "x": 20.0,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "palm3",
+          "kind": "palm",
+          "x": 11.0,
+          "y": 12.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "rock1",
+          "kind": "rock",
+          "x": 20.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "rock2",
+          "kind": "rock",
+          "x": 9.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "flowers1",
+          "kind": "flower",
+          "x": 15.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers2",
+          "kind": "flower2",
+          "x": 16.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers3",
+          "kind": "flower2",
+          "x": 2.0,
+          "y": 9.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.9375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.875,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.625,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.6875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": -0.3125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 7.8125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 11.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.875,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.5625,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 17.9375,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.8125,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "Shaykh Tariq",
+          "kind": "person",
+          "x": 11,
+          "y": 0.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Noor",
+          "kind": "person",
+          "x": 10,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 10,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 16,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 3,
+          "y": 7.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bakery-full.png": {
+      "label": "Fatima\u2019s bakery, full",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        0,
+        0
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bakery-phone.png": {
+      "label": "Fatima\u2019s bakery, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        -2,
+        -147
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bakery-laptop.png": {
+      "label": "Fatima\u2019s bakery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bakery-monitor.png": {
+      "label": "Fatima\u2019s bakery, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -144,
+        -71
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "downstairs-delivered-laptop.png": {
+      "label": "Downstairs, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "stairs",
+          "kind": "stairs-up",
+          "x": 1.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "dresser",
+          "x": 4.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "jar",
+          "x": 4.25,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "shelfjars",
+          "kind": "pot",
+          "x": 5.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=shelfjars:dresser; layer=49"
+        },
+        {
+          "name": "waterjar",
+          "kind": "jar",
+          "x": 10.125,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "sack",
+          "kind": "sack",
+          "x": 11.0,
+          "y": 1.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=water-stand; layer=49"
+        },
+        {
+          "name": "table",
+          "kind": "table",
+          "x": 5.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "dates",
+          "kind": "dates",
+          "x": 6.125,
+          "y": 3.6875,
+          "w": 0.6875,
+          "h": 0.625,
+          "note": "support=table; layer=81"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 1.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 8.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "plant",
+          "kind": "plant",
+          "x": 11.125,
+          "y": 6.4375,
+          "w": 0.8125,
+          "h": 1.5625,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-red",
+          "x": 4.5,
+          "y": 5.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "water-stand",
+          "kind": "dresser",
+          "x": 10.0,
+          "y": 2.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "table-bread",
+          "kind": "bread",
+          "x": 5.25,
+          "y": 3.8125,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=table; layer=81"
+        },
+        {
+          "name": "Mum",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 7,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "village-road-open-laptop.png": {
+      "label": "Palm Village, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        24,
+        0
+      ],
+      "things": [
+        {
+          "name": "home",
+          "kind": "house-blue",
+          "x": 2.25,
+          "y": 3.25,
+          "w": 5.0,
+          "h": 5.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "bakery",
+          "kind": "house-arch",
+          "x": 13.75,
+          "y": 2.25,
+          "w": 8.0,
+          "h": 7.0,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "neighbour",
+          "kind": "house-tall",
+          "x": 2.5,
+          "y": 9.25,
+          "w": 6.0,
+          "h": 8.0,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "stall",
+          "kind": "stall-orange",
+          "x": 7.0,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "raisins",
+          "kind": "raisins",
+          "x": 8.25,
+          "y": 4.6875,
+          "w": 0.5625,
+          "h": 0.625,
+          "note": "support=stall; layer=97"
+        },
+        {
+          "name": "jars",
+          "kind": "jar",
+          "x": 6.875,
+          "y": 6.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "jars",
+          "kind": "pot",
+          "x": 7.375,
+          "y": 6.0625,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "well",
+          "kind": "well",
+          "x": 9.0,
+          "y": 10.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=208"
+        },
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 12.5,
+          "y": 5.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "sign",
+          "kind": "signpost",
+          "x": 13.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "camel",
+          "kind": "camel-rest",
+          "x": 13.5,
+          "y": 1.125,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm1",
+          "kind": "palm",
+          "x": 6.0,
+          "y": -1.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "palm2",
+          "kind": "palm",
+          "x": 20.0,
+          "y": 8.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "palm3",
+          "kind": "palm",
+          "x": 11.0,
+          "y": 12.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=256"
+        },
+        {
+          "name": "rock1",
+          "kind": "rock",
+          "x": 20.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "rock2",
+          "kind": "rock",
+          "x": 9.125,
+          "y": 16.25,
+          "w": 0.8125,
+          "h": 0.75,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "flowers1",
+          "kind": "flower",
+          "x": 15.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers2",
+          "kind": "flower2",
+          "x": 16.0,
+          "y": 16.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "flowers3",
+          "kind": "flower2",
+          "x": 2.0,
+          "y": 9.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5625,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.9375,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.3125,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 3.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.625,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.875,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.625,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.6875,
+          "y": 12.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": -0.3125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 1.625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 5.5625,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 7.8125,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 9.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 11.6875,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.875,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.5625,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 17.9375,
+          "y": 17.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.8125,
+          "y": 15.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.9375,
+          "y": 14.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=294"
+        },
+        {
+          "name": "Shaykh Tariq",
+          "kind": "person",
+          "x": 10,
+          "y": 1.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Noor",
+          "kind": "person",
+          "x": 10,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Jaddah Salma",
+          "kind": "person",
+          "x": 10,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Hassan",
+          "kind": "person",
+          "x": 16,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Layla",
+          "kind": "person",
+          "x": 8,
+          "y": 13.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 11,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "bakery-carry-down-laptop.png": {
+      "label": "Fatima\u2019s bakery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "carried bread",
+          "kind": "bread",
+          "x": 6.1875,
+          "y": 6.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "Amal's down grip; front"
+        }
+      ]
+    },
+    "bakery-carry-left-laptop.png": {
+      "label": "Fatima\u2019s bakery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "carried bread",
+          "kind": "bread",
+          "x": 5.9375,
+          "y": 6.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "Amal's left grip; front"
+        }
+      ]
+    },
+    "bakery-carry-right-laptop.png": {
+      "label": "Fatima\u2019s bakery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "carried bread",
+          "kind": "bread",
+          "x": 6.4375,
+          "y": 6.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "Amal's right grip; front"
+        }
+      ]
+    },
+    "bakery-carry-up-laptop.png": {
+      "label": "Fatima\u2019s bakery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -64,
+        -32
+      ],
+      "things": [
+        {
+          "name": "oven",
+          "kind": "oven",
+          "x": 1.0,
+          "y": 1.0,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 3.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 5.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.375,
+          "y": 3.5,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "loaves",
+          "kind": "bread",
+          "x": 6.875,
+          "y": 3.4375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=counter; layer=81"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 9.0,
+          "y": 2.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "flour",
+          "kind": "sack",
+          "x": 10.0,
+          "y": 1.9375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "rack",
+          "x": 11.0,
+          "y": 1.0,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 10.9375,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.3125,
+          "y": 1.375,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.0625,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "rack",
+          "kind": "bread",
+          "x": 11.375,
+          "y": 1.875,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "support=rack; layer=49"
+        },
+        {
+          "name": "win1",
+          "kind": "window",
+          "x": 3.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "win2",
+          "kind": "window",
+          "x": 7.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "rug",
+          "kind": "rug-blue",
+          "x": 4.5,
+          "y": 6.0,
+          "w": 3.0,
+          "h": 2.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "mat",
+          "kind": "doormat",
+          "x": 5.5,
+          "y": 7.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Fatima",
+          "kind": "person",
+          "x": 5,
+          "y": 2.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 6,
+          "y": 5.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "carried bread",
+          "kind": "bread",
+          "x": 6.25,
+          "y": 6.25,
+          "w": 0.625,
+          "h": 0.5,
+          "note": "Amal's up grip; behind"
+        }
+      ]
+    }
+  }
+}

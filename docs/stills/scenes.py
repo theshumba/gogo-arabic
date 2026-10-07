@@ -413,6 +413,11 @@ def emotes_sheet():
 
 
 if __name__ == '__main__':
+    import sys
+    if '--opening' in sys.argv:
+        from opening import render
+        render()
+        raise SystemExit(0)
     OUT.mkdir(exist_ok=True)
     for style in ('g',):
         bedroom(style); downstairs(style); village(style); route(style); shop(style)

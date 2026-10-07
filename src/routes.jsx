@@ -43,6 +43,7 @@ const WordSearchGame = lazy(() => import('./components/MiniGames/WordSearchGame.
 const MemoryMatchGame = lazy(() => import('./components/MiniGames/MemoryMatchGame.jsx'));
 const ReadingExercise = lazy(() => import('./components/Reading/ReadingExercise.jsx'));
 const DemoPractice = lazy(() => import('./components/Demo/DemoPractice.jsx'));
+const OpeningWorld = lazy(() => import('./components/Opening/OpeningWorld.jsx'));
 const RootExplorer = lazy(() => import('./components/Roots/RootExplorer.jsx'));
 
 // Disconnected systems — now wired in
@@ -455,6 +456,11 @@ export const router = createBrowserRouter([
   {
     path: '/battle',
     element: <BattleRoute />,
+    errorElement: <RouteErrorBoundary />,
+  },
+  {
+    path: '/opening',
+    element: <ErrorBoundary><Suspense fallback={<LoadingScreen />}><OpeningWorld /></Suspense></ErrorBoundary>,
     errorElement: <RouteErrorBoundary />,
   },
   {

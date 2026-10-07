@@ -1,0 +1,39 @@
+{
+  "browser": "Firefox",
+  "viewports": [
+    [
+      390,
+      844
+    ],
+    [
+      1280,
+      800
+    ]
+  ],
+  "beginnerLetters": [
+    "opening:letter:خ",
+    "opening:letter:ب",
+    "opening:letter:ز",
+    "opening:letter:ا",
+    "opening:letter:ي",
+    "opening:letter:ت"
+  ],
+  "profiles": [
+    "beginner",
+    "letters",
+    "reader"
+  ],
+  "realTapJourney": true,
+  "carriedWorldBread": true,
+  "deliveredTableBread": true,
+  "roadMovedPeopleAndCamel": true,
+  "reloadWhileCarrying": true,
+  "arbitraryTravelPreservesFacts": true,
+  "resetPreservesOtherDemoChecks": true,
+  "failedArtPreservesPlace": true,
+  "returnedAfterFailedArt": true,
+  "normalSaveUnchanged": true,
+  "noLearningEvidence": true,
+  "errors": [],
+  "screenshots": "/tmp/gogo-opening-demo"
+}

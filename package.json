@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "python3 scripts/build-living-courtyard.py && vite build && node scripts/generate-precache.mjs",
+    "build": "node scripts/build-opening.mjs && python3 scripts/build-opening-assets.py && python3 scripts/build-living-courtyard.py && vite build && node scripts/generate-precache.mjs",
     "build:analyze": "ANALYZE=true vite build",
     "preview": "vite preview",
     "server": "node server/src/server.js",

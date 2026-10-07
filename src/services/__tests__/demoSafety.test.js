@@ -4,12 +4,33 @@ import { createDemoGuard } from '../../store/demoGuard.js';
 import { findSafeArrival } from '../../game/systems/safeArrival.js';
 import { configureStore } from '@reduxjs/toolkit';
 import battleReducer, { startBattle, endBattle, recordArabicUsed } from '../../store/slices/battleSlice.js';
-import demoReducer from '../../store/slices/demoSlice.js';
+import demoReducer, { setDemoOpeningPosition, setDemoOpeningFact, resetDemoOpening, completeDemoCheck } from '../../store/slices/demoSlice.js';
 import poetryReducer, { startPoetryBattle, endPoetryBattle, submitPlayerAnswer } from '../../store/slices/poetrySlice.js';
 import miniGameReducer, { recordNumberScore, selectMiniGameStats } from '../../store/slices/miniGameSlice.js';
 import arenaReducer, { startArenaChallenge, completeArenaWave, endArenaChallenge, submitArenaScore, recordPuzzleSolve } from '../../store/slices/arenaSlice.js';
 
 describe('owner demo boundaries', () => {
+  it('initializes the opening in an older demo and retains unrelated visits on a local reset', () => {
+    const older = { version: 1, initialized: true, profile: 'reader', completedChecks: {} };
+    let state = demoReducer(older, setDemoOpeningFact('bread'));
+    state = demoReducer(state, completeDemoCheck('opening:story:bread'));
+    state = demoReducer(state, completeDemoCheck('reading:kept'));
+    state = demoReducer(state, setDemoOpeningPosition({ map: 'bakery', position: { x: 6, y: 6, dir: 'up' } }));
+    expect(state.opening).toMatchObject({ map: 'bakery', facts: { bread: true } });
+    state = demoReducer(state, resetDemoOpening());
+    expect(state.opening).toEqual({ map: 'bedroom', position: { x: 7, y: 3, dir: 'down' }, facts: {} });
+    expect(state.profile).toBe('reader'); expect(state.completedChecks['reading:kept']).toBeDefined();
+    expect(state.completedChecks['opening:story:bread']).toBeUndefined();
+  });
+  it('refuses unknown opening places, non-square positions and invented story facts', () => {
+    const state = demoReducer(undefined, { type: 'init' });
+    for (const payload of [
+      { map: 'unknown', position: { x: 1, y: 1, dir: 'down' } },
+      { map: 'bakery', position: { x: 1.5, y: 1, dir: 'down' } },
+      { map: 'bakery', position: { x: 1, y: 1, dir: 'diagonal' } },
+    ]) expect(demoReducer(state, setDemoOpeningPosition(payload))).toBe(state);
+    expect(demoReducer(state, setDemoOpeningFact('pretend-mastery'))).toBe(state);
+  });
   it('keeps normal keys byte-for-byte intact through demo reads, writes and reset', () => {
     const values = new Map([['persist:gogo-arabic', 'normal save'], ['gogo_save_1', 'normal slot']]);
     const raw = { getItem: (k) => values.get(k) ?? null, setItem: (k, v) => values.set(k, v), removeItem: (k) => values.delete(k) };

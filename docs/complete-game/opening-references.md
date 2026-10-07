@@ -21,4 +21,3 @@ Source: https://store.steampowered.com/app/1062140/
 Choice: unreviewed. Scene: Village, Buildings, Conversation.
 Image: /Users/theshumba/Documents/GitHub/gogo-arabic/docs/reference-library/media/1062140-001.jpg
 Source: https://store.steampowered.com/app/1062140/
-

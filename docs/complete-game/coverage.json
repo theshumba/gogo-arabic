@@ -1710,9 +1710,101 @@
       }
     ]
   },
+  "opening": {
+    "route": "/opening?mode=demo",
+    "sharedPlacements": "src/data/opening/placements.js",
+    "runtime": "Demo only; normal first-hour learning and wider Oasis integration remain pending.",
+    "connectedDemoMaps": [
+      {
+        "id": "oasis_village:palm_village:home-bedroom",
+        "districtId": "oasis_village:palm_village",
+        "people": [],
+        "portals": [
+          {
+            "id": "stairs",
+            "to": "oasis_village:palm_village:home-downstairs"
+          }
+        ],
+        "supports": [],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:home-downstairs",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "umm"
+        ],
+        "portals": [
+          {
+            "id": "stairs",
+            "to": "oasis_village:palm_village:home-bedroom"
+          },
+          {
+            "id": "mat",
+            "to": "oasis_village:palm_village:village-square"
+          }
+        ],
+        "supports": [
+          "shelfjars:dresser",
+          "table",
+          "water-stand"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:village-square",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "tariq",
+          "noor",
+          "jaddah",
+          "hassan",
+          "layla"
+        ],
+        "portals": [
+          {
+            "id": "home:door:3",
+            "to": "oasis_village:palm_village:home-downstairs"
+          },
+          {
+            "id": "bakery:door:19",
+            "to": "oasis_village:palm_village:fatima-bakery"
+          }
+        ],
+        "supports": [
+          "stall"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:palm_village:fatima-bakery",
+        "districtId": "oasis_village:palm_village",
+        "people": [
+          "fatima"
+        ],
+        "portals": [
+          {
+            "id": "mat",
+            "to": "oasis_village:palm_village:village-square"
+          }
+        ],
+        "supports": [
+          "counter",
+          "rack"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      }
+    ],
+    "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
+    "trial": "Demo consequence only; normal all-sixteen-taught, 97%-strong and perfect-answer checks remain pending here."
+  },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "pending",
+    "campaignIntegration": "Four opening maps and the bread errand connected in demo; normal learning integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

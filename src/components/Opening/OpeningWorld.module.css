@@ -1,0 +1,21 @@
+@import '../../styles/variables.css';
+.world { position: fixed; inset: 0; background: var(--surface-wood-deep); overflow: hidden; color: var(--ink-primary); font: 16px/1.5 sans-serif; }
+.canvas { position: absolute; inset: 0; }
+.canvas canvas { image-rendering: pixelated; }
+.world button, .world select { color: var(--ink-primary); background: var(--surface-parchment-light); border: 2px solid var(--border-gold-dark); padding: 10px 12px; font: inherit; cursor: pointer; }
+.world button:focus-visible, .world select:focus-visible { outline: 3px solid var(--border-gold-light); outline-offset: 3px; }
+.toolsButton { position: absolute; top: max(12px, env(safe-area-inset-top)); right: 12px; }
+.nextAction { position: absolute; left: 12px; right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); background: var(--surface-parchment); border: 2px solid var(--border-gold); padding: 12px; display: flex; justify-content: space-between; gap: 12px; align-items: center; }
+.nextAction button { flex-shrink: 0; }
+.moment, .tools, .loading { position: absolute; box-sizing: border-box; background: var(--surface-parchment); border: 3px solid var(--border-gold); padding: 20px; overflow: auto; }
+.moment { bottom: max(12px, env(safe-area-inset-bottom)); left: 12px; right: 12px; max-height: 58dvh; max-width: 800px; margin: auto; }
+.moment h2 { font-size: 20px; margin-top: 0; }
+.moment button { margin: 4px; }
+.moment :global(.lit) { color: var(--color-error); background: var(--surface-parchment-light); }
+.arabic { font: 36px/1.7 var(--font-arabic-body); text-align: right; }
+.note { font-size: 13px; }
+.close { float: right; }
+.tools, .loading { inset: 10% 12px auto; max-width: 540px; margin: auto; max-height: 80dvh; }
+.tools label { display: grid; gap: 8px; margin: 12px 0; }
+.tools button { display: block; margin: 12px 0; }
+@media (max-width: 500px) { .nextAction { align-items: stretch; flex-direction: column; } .moment { padding: 14px; } }

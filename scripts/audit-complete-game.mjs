@@ -18,6 +18,7 @@ try {
   const { ARABIC_LETTERS, WRITING_EXERCISES } = await server.ssrLoadModule('/src/data/arabicWritingData.js');
   const { POEMS } = await server.ssrLoadModule('/src/data/poems.js');
   const { POETRY_DEMO_PREVIEWS } = await server.ssrLoadModule('/src/services/poetryPreview.js');
+  const { OPENING_PLACEMENTS } = await server.ssrLoadModule('/src/data/opening/placements.js');
   const quests = JSON.parse(await fs.readFile('src/data/quests.json', 'utf8'));
   const campaign = ZONE_ORDER.slice(0, 8);
   const coverage = {
@@ -41,7 +42,15 @@ try {
       runtimeQuestDependencies: quests.map((q) => ({ id: q.id, zone: q.zone, prerequisites: q.prerequisites || [] })),
       authoredMainQuestDependencies: MAIN_QUESTLINE.map((q) => ({ id: q.id, zone: q.zone, prerequisites: q.prerequisites || [] })),
     },
-    learning: { approvedOpening: 'experiments/five/shared/core.js', campaignIntegration: 'pending', qualifiedReview: 'pending', measuredPlaytime: 'pending',
+    opening: { route: '/opening?mode=demo', sharedPlacements: 'src/data/opening/placements.js',
+      runtime: 'Demo only; normal first-hour learning and wider Oasis integration remain pending.',
+      connectedDemoMaps: Object.values(OPENING_PLACEMENTS.maps).map((map) => ({ id: map.mapId, districtId: map.districtId,
+        people: map.people.map((person) => person.id), portals: map.interactions.filter((item) => item.warp).map((item) => ({ id: item.id, to: OPENING_PLACEMENTS.maps[item.warp.to].mapId })),
+        supports: map.supports.map((item) => item.id), languageReview: map.review.language, releaseReady: false })),
+      browserEvidence: 'docs/complete-game/demo-opening-evidence.json',
+      trial: 'Demo consequence only; normal all-sixteen-taught, 97%-strong and perfect-answer checks remain pending here.',
+    },
+    learning: { approvedOpening: 'experiments/five/shared/core.js', campaignIntegration: 'Four opening maps and the bread errand connected in demo; normal learning integration pending.', qualifiedReview: 'pending', measuredPlaytime: 'pending',
       alphabetLetters: alphabet.meta.totalLetters, alphabetLessons: alphabet.letters.length, grammarLessons: grammarLessons.length,
       existingPracticeBanks: { readingPassages: READING_PASSAGES.length, conversationScenarios: conversationScenarios.length,
         writingLetters: ARABIC_LETTERS.length, writingWords: WRITING_EXERCISES.connected.length, writingPhrases: WRITING_EXERCISES.phrases.length,
