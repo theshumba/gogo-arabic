@@ -426,6 +426,78 @@
     },
     "settledWorkers": true
   },
+  "caravan-gateway": {
+    "map": "dunewest",
+    "player": {
+      "x": 31,
+      "y": 11,
+      "dir": "up"
+    }
+  },
+  "caravan-route-ready": {
+    "map": "dunewest",
+    "journey": {
+      "caravan": {
+        "phase": "reported",
+        "seen": [
+          "camp",
+          "fort",
+          "return"
+        ],
+        "heard": [],
+        "helped": [],
+        "checked": [
+          "camp",
+          "fort",
+          "return"
+        ],
+        "attempts": []
+      }
+    },
+    "player": {
+      "x": 33,
+      "y": 22,
+      "dir": "up"
+    }
+  },
+  "caravan-cellar-checked": {
+    "map": "fortcellar",
+    "journey": {
+      "caravan": {
+        "phase": "checking",
+        "seen": [
+          "return"
+        ],
+        "heard": [],
+        "helped": [],
+        "checked": [
+          "return"
+        ],
+        "attempts": []
+      }
+    },
+    "player": {
+      "x": 5,
+      "y": 8,
+      "dir": "up"
+    }
+  },
+  "caravan-pens": {
+    "map": "camelcamp",
+    "player": {
+      "x": 20,
+      "y": 20,
+      "dir": "up"
+    }
+  },
+  "caravan-fort": {
+    "map": "fortruins",
+    "player": {
+      "x": 22,
+      "y": 20,
+      "dir": "up"
+    }
+  },
   "pond-picnic": {
     "map": "pondedge",
     "villageLife": {

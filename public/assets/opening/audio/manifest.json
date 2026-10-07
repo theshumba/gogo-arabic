@@ -1181,6 +1181,158 @@
       "voice": "macOS Majed, generated development placeholder",
       "nativeHumanRecording": false,
       "review": "pending-native-review"
+    },
+    "hisan": {
+      "file": "hisan.wav",
+      "ar": "حِصَانٌ",
+      "source": "src/data/vocabulary.json#horse_1; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "habl": {
+      "file": "habl.wav",
+      "ar": "حَبْلٌ",
+      "source": "src/data/vocabulary.json#weak_1.exampleSentence; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "shams": {
+      "file": "shams.wav",
+      "ar": "شَمْسٌ",
+      "source": "src/data/vocabulary.json#sun_w14; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "rih": {
+      "file": "rih.wav",
+      "ar": "رِيحٌ",
+      "source": "src/data/vocabulary.json#wind_w26; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "matar": {
+      "file": "matar.wav",
+      "ar": "مَطَرٌ",
+      "source": "src/data/vocabulary.json#rain_w25; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "sahab": {
+      "file": "sahab.wav",
+      "ar": "سَحَابٌ",
+      "source": "authored collective noun; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "shamal": {
+      "file": "shamal.wav",
+      "ar": "شَمَالٌ",
+      "source": "src/data/vocabulary.json#north_1; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "janub": {
+      "file": "janub.wav",
+      "ar": "جَنُوبٌ",
+      "source": "src/data/vocabulary.json#south_1; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "sharq": {
+      "file": "sharq.wav",
+      "ar": "شَرْقٌ",
+      "source": "src/data/vocabulary.json#east_1; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "gharb": {
+      "file": "gharb.wav",
+      "ar": "غَرْبٌ",
+      "source": "src/data/vocabulary.json#west_1; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "khayma": {
+      "file": "khayma.wav",
+      "ar": "خَيْمَةٌ",
+      "source": "authored noun; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "hisn": {
+      "file": "hisn.wav",
+      "ar": "حِصْنٌ",
+      "source": "authored noun; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "rihla": {
+      "file": "rihla.wav",
+      "ar": "رِحْلَةٌ",
+      "source": "src/data/vocabulary.json#bismillah.exampleSentence; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "musafir": {
+      "file": "musafir.wav",
+      "ar": "مُسَافِرٌ",
+      "source": "authored noun; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "jiha": {
+      "file": "jiha.wav",
+      "ar": "جِهَةٌ",
+      "source": "authored noun; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "harr": {
+      "file": "harr.wav",
+      "ar": "حَارٌّ",
+      "source": "src/data/vocabulary.json#sand_w17.exampleSentence; authored fully vowelled nominative teaching form",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "caravanCluecamp": {
+      "file": "caravanCluecamp.wav",
+      "ar": "الْخَيْمَةُ فِي الْغَرْبِ.",
+      "source": "authored fusha location sentence; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "caravanCluefort": {
+      "file": "caravanCluefort.wav",
+      "ar": "الْحِصْنُ فِي الشَّمَالِ.",
+      "source": "authored fusha location sentence; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "caravanCluereturn": {
+      "file": "caravanCluereturn.wav",
+      "ar": "الْبَابُ فِي الْجَنُوبِ.",
+      "source": "authored fusha location sentence; qualified/native review pending",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
     }
   }
 }

@@ -1,0 +1,126 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 19,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "hisan",
+      "duration": 0.931973,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/hisan.wav"
+    },
+    {
+      "id": "habl",
+      "duration": 0.74322,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/habl.wav"
+    },
+    {
+      "id": "shams",
+      "duration": 0.831202,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/shams.wav"
+    },
+    {
+      "id": "rih",
+      "duration": 0.698639,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/rih.wav"
+    },
+    {
+      "id": "matar",
+      "duration": 0.784308,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/matar.wav"
+    },
+    {
+      "id": "sahab",
+      "duration": 0.770884,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/sahab.wav"
+    },
+    {
+      "id": "shamal",
+      "duration": 0.905896,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/shamal.wav"
+    },
+    {
+      "id": "janub",
+      "duration": 0.883401,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/janub.wav"
+    },
+    {
+      "id": "sharq",
+      "duration": 0.807982,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/sharq.wav"
+    },
+    {
+      "id": "gharb",
+      "duration": 0.721814,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/gharb.wav"
+    },
+    {
+      "id": "khayma",
+      "duration": 0.603084,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/khayma.wav"
+    },
+    {
+      "id": "hisn",
+      "duration": 0.676553,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/hisn.wav"
+    },
+    {
+      "id": "rihla",
+      "duration": 0.558776,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/rihla.wav"
+    },
+    {
+      "id": "musafir",
+      "duration": 1.086259,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/musafir.wav"
+    },
+    {
+      "id": "jiha",
+      "duration": 0.489161,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/jiha.wav"
+    },
+    {
+      "id": "harr",
+      "duration": 0.723039,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/harr.wav"
+    },
+    {
+      "id": "caravanCluecamp",
+      "duration": 1.8239,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caravanCluecamp.wav"
+    },
+    {
+      "id": "caravanCluefort",
+      "duration": 1.71941,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caravanCluefort.wav"
+    },
+    {
+      "id": "caravanCluereturn",
+      "duration": 1.591474,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/caravanCluereturn.wav"
+    }
+  ]
+}

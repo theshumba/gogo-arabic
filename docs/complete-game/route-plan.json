@@ -728,98 +728,126 @@
       "zoneId": "oasis_village",
       "districtId": "oasis_village:scholars_quarter",
       "purpose": "Read the town records and connect their words to places already visited",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:school-garden",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:scholars_quarter",
       "purpose": "Support read the town records and connect their words to places already visited at school garden",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:kuttab",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:scholars_quarter",
       "purpose": "Support read the town records and connect their words to places already visited at kuttab",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:ibrahim-library",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:scholars_quarter",
       "purpose": "Support read the town records and connect their words to places already visited at ibrahim library",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:scholar-house",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:scholars_quarter",
       "purpose": "Support read the town records and connect their words to places already visited at scholar house",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:writing-room",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:scholars_quarter",
       "purpose": "Support read the town records and connect their words to places already visited at writing room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:dune-route-west",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Plan the caravan departure and prove the language needed for the road",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:dune-route-east",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at dune route east",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:camel-pens",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at camel pens",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:old-fort-ruins",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at old fort ruins",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:library-border",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at library border",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:traveller-tent",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at traveller tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:caravan-tent",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at caravan tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:fort-cellar",
       "zoneId": "oasis_village",
       "districtId": "oasis_village:caravan_road",
       "purpose": "Support plan the caravan departure and prove the language needed for the road at fort cellar",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:entrance-court",
@@ -3067,104 +3095,6 @@
     }
   ],
   "routes": [
-    {
-      "from": "oasis_village:scholars_quarter:mosque-courtyard",
-      "to": "oasis_village:scholars_quarter:school-garden",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:scholars_quarter:mosque-courtyard",
-      "to": "oasis_village:scholars_quarter:kuttab",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:scholars_quarter:mosque-courtyard",
-      "to": "oasis_village:scholars_quarter:ibrahim-library",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:scholars_quarter:mosque-courtyard",
-      "to": "oasis_village:scholars_quarter:scholar-house",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:scholars_quarter:mosque-courtyard",
-      "to": "oasis_village:scholars_quarter:writing-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:souk:fountain-lane",
-      "to": "oasis_village:scholars_quarter:mosque-courtyard",
-      "normalRequires": "oasis_village:souk:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:dune-route-east",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:camel-pens",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:old-fort-ruins",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:library-border",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:traveller-tent",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:caravan-tent",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:caravan_road:dune-route-west",
-      "to": "oasis_village:caravan_road:fort-cellar",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "oasis_village:scholars_quarter:mosque-courtyard",
-      "to": "oasis_village:caravan_road:dune-route-west",
-      "normalRequires": "oasis_village:scholars_quarter:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
     {
       "from": "ancient_library:entrance:entrance-court",
       "to": "ancient_library:entrance:reader-lane",
@@ -6274,6 +6204,23 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "oasis_village:souk:fountain-lane",
+      "to": "oasis_village:scholars_quarter:mosque-courtyard",
+      "kind": "native-door-or-path",
+      "portal": "scholars-path",
+      "arrival": {
+        "x": 5,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "soukPassed"
+      ]
+    },
+    {
       "from": "oasis_village:souk:produce-lane",
       "to": "oasis_village:souk:fountain-lane",
       "kind": "native-door-or-path",
@@ -6407,6 +6354,387 @@
       "arrival": {
         "x": 42,
         "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:mosque-courtyard",
+      "to": "oasis_village:scholars_quarter:kuttab",
+      "kind": "native-door-or-path",
+      "portal": "school-front:door:19",
+      "arrival": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:mosque-courtyard",
+      "to": "oasis_village:scholars_quarter:ibrahim-library",
+      "kind": "native-door-or-path",
+      "portal": "library-front:door:40",
+      "arrival": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:mosque-courtyard",
+      "to": "oasis_village:souk:fountain-lane",
+      "kind": "native-door-or-path",
+      "portal": "souk-return",
+      "arrival": {
+        "x": 30,
+        "y": 31,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:mosque-courtyard",
+      "to": "oasis_village:scholars_quarter:school-garden",
+      "kind": "native-door-or-path",
+      "portal": "garden-path",
+      "arrival": {
+        "x": 3,
+        "y": 16,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:mosque-courtyard",
+      "to": "oasis_village:caravan_road:dune-route-west",
+      "kind": "native-door-or-path",
+      "portal": "caravan-path",
+      "arrival": {
+        "x": 31,
+        "y": 35,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "scholarsPassed"
+      ]
+    },
+    {
+      "from": "oasis_village:scholars_quarter:school-garden",
+      "to": "oasis_village:scholars_quarter:scholar-house",
+      "kind": "native-door-or-path",
+      "portal": "scholar-home-front:door:26",
+      "arrival": {
+        "x": 7,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:school-garden",
+      "to": "oasis_village:scholars_quarter:mosque-courtyard",
+      "kind": "native-door-or-path",
+      "portal": "courtyard-return",
+      "arrival": {
+        "x": 52,
+        "y": 23,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:kuttab",
+      "to": "oasis_village:scholars_quarter:mosque-courtyard",
+      "kind": "native-door-or-path",
+      "portal": "school-exit",
+      "arrival": {
+        "x": 19,
+        "y": 17,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:ibrahim-library",
+      "to": "oasis_village:scholars_quarter:writing-room",
+      "kind": "native-door-or-path",
+      "portal": "writing-room-stairs",
+      "arrival": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:ibrahim-library",
+      "to": "oasis_village:scholars_quarter:mosque-courtyard",
+      "kind": "native-door-or-path",
+      "portal": "library-exit",
+      "arrival": {
+        "x": 40,
+        "y": 17,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:scholar-house",
+      "to": "oasis_village:scholars_quarter:school-garden",
+      "kind": "native-door-or-path",
+      "portal": "home-exit",
+      "arrival": {
+        "x": 26,
+        "y": 12,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:scholars_quarter:writing-room",
+      "to": "oasis_village:scholars_quarter:ibrahim-library",
+      "kind": "native-door-or-path",
+      "portal": "writing-room-exit",
+      "arrival": {
+        "x": 15,
+        "y": 12,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-west",
+      "to": "oasis_village:caravan_road:traveller-tent",
+      "kind": "native-door-or-path",
+      "portal": "traveller-tent-front:door:14",
+      "arrival": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-west",
+      "to": "oasis_village:caravan_road:caravan-tent",
+      "kind": "native-door-or-path",
+      "portal": "route-tent-front:door:24",
+      "arrival": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-west",
+      "to": "oasis_village:scholars_quarter:mosque-courtyard",
+      "kind": "native-door-or-path",
+      "portal": "quarter-return",
+      "arrival": {
+        "x": 59,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-west",
+      "to": "oasis_village:caravan_road:library-border",
+      "kind": "native-door-or-path",
+      "portal": "border-road",
+      "arrival": {
+        "x": 24,
+        "y": 22,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-west",
+      "to": "oasis_village:caravan_road:dune-route-east",
+      "kind": "native-door-or-path",
+      "portal": "eastern-road",
+      "arrival": {
+        "x": 4,
+        "y": 24,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-west",
+      "to": "oasis_village:caravan_road:camel-pens",
+      "kind": "native-door-or-path",
+      "portal": "pens-path",
+      "arrival": {
+        "x": 42,
+        "y": 20,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-east",
+      "to": "oasis_village:caravan_road:dune-route-west",
+      "kind": "native-door-or-path",
+      "portal": "western-return",
+      "arrival": {
+        "x": 57,
+        "y": 26,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:dune-route-east",
+      "to": "oasis_village:caravan_road:old-fort-ruins",
+      "kind": "native-door-or-path",
+      "portal": "fort-path",
+      "arrival": {
+        "x": 22,
+        "y": 26,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:camel-pens",
+      "to": "oasis_village:caravan_road:dune-route-west",
+      "kind": "native-door-or-path",
+      "portal": "camp-return",
+      "arrival": {
+        "x": 6,
+        "y": 26,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:old-fort-ruins",
+      "to": "oasis_village:caravan_road:fort-cellar",
+      "kind": "native-door-or-path",
+      "portal": "fort-door:door:22",
+      "arrival": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:old-fort-ruins",
+      "to": "oasis_village:caravan_road:dune-route-east",
+      "kind": "native-door-or-path",
+      "portal": "dunes-return",
+      "arrival": {
+        "x": 29,
+        "y": 5,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:library-border",
+      "to": "oasis_village:caravan_road:dune-route-west",
+      "kind": "native-door-or-path",
+      "portal": "camp-road-return",
+      "arrival": {
+        "x": 31,
+        "y": 5,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:traveller-tent",
+      "to": "oasis_village:caravan_road:dune-route-west",
+      "kind": "native-door-or-path",
+      "portal": "traveller-exit",
+      "arrival": {
+        "x": 14,
+        "y": 17,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:caravan-tent",
+      "to": "oasis_village:caravan_road:dune-route-west",
+      "kind": "native-door-or-path",
+      "portal": "caravan-tent-exit",
+      "arrival": {
+        "x": 24,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "oasis_village:caravan_road:fort-cellar",
+      "to": "oasis_village:caravan_road:old-fort-ruins",
+      "kind": "native-door-or-path",
+      "portal": "cellar-exit",
+      "arrival": {
+        "x": 22,
+        "y": 18,
         "dir": "down"
       },
       "safeEntry": "see-actual-native-portals",

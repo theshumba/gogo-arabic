@@ -677,6 +677,10 @@ G_CAST['maryam_weaver'] = dict(G_CAST['maryam'], h=(58,64,128), H=(38,42,92), g=
 G_CAST['ibrahim_librarian'] = dict(G_CAST['ibrahim'], h=(215,192,153), H=(158,133,98), g=(53,93,69), G=(35,65,46), p=(239,222,177))
 G_CAST['samira_teacher'] = dict(G_CAST['maryam'], head='khimar', h=(117,62,97), H=(83,41,68), g=(216,197,161), G=(164,144,112), p=(117,62,97))
 G_CAST['sami_student'] = dict(G_CAST['khalid'], child=False, head='kufi', skin='tan', h=(231,220,187), H=(185,169,132), g=(64,101,126), G=(42,69,87))
+G_CAST['rashid_captain'] = dict(G_CAST['rashid'], g=(99,62,47), G=(69,40,30), p=(235,204,148))
+G_CAST['suhayb_caravan'] = dict(G_CAST['omar'], head='shemagh', skin='medium', h=(222,195,141), H=(170,137,89), g=(62,90,85), G=(39,62,58), p=(133,59,49))
+G_CAST['amina_caravan'] = dict(G_CAST['khadija'], h=(194,128,84), H=(145,87,52), g=(77,98,111), G=(48,64,75), p=(227,202,162))
+G_CAST['safiya_traveller'] = dict(G_CAST['noor'], head='shayla', skin='deep', h=(91,65,116), H=(61,43,79), g=(194,168,126), G=(139,115,80), extras=['tail'])
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 

@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 1570,
+  "openingArtAndVoiceRequests": 2023,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 0,
+  "cachedRevalidations": 75,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -42,7 +42,15 @@
     "kuttab",
     "ibrahimlibrary",
     "scholarhome",
-    "writingroom"
+    "writingroom",
+    "dunewest",
+    "duneeast",
+    "camelcamp",
+    "fortruins",
+    "libraryborder",
+    "travellertent",
+    "caravantent",
+    "fortcellar"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
@@ -53,6 +61,10 @@
   "productionScholarsWritingDotAndClear": true,
   "productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal": true,
   "productionGazelleGhaynAndQuarterTrialSkipReloadAndReset": true,
+  "productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset": true,
+  "productionCaravanDirectionModelAndDeniedRecording": true,
+  "productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt": true,
+  "productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -65,5 +77,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "5be14f9770ef"
+  "builtGameHash": "bba96adba38a"
 }

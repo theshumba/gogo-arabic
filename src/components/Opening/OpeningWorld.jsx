@@ -1,3 +1,9 @@
+import CaravanMoment from './CaravanMoment.jsx';
+import { CARAVAN_PLACE_NAMES } from '../../data/oasis/caravanPlaces.js';
+import { CARAVAN_DISTRICT } from '../../data/oasis/caravanCurriculum.js';
+import { caravanObjective } from '../../data/oasis/caravan.js';
+import { resetDemoCaravan } from '../../store/slices/oasisJourneySlice.js';
+import { resetDemoCaravanChecks } from '../../store/slices/demoSlice.js';
 import ScholarsMoment from './ScholarsMoment.jsx';
 import { SCHOLARS_PLACE_NAMES } from '../../data/oasis/scholarsPlaces.js';
 import { SCHOLARS_DISTRICT } from '../../data/oasis/scholarsCurriculum.js';
@@ -59,7 +65,7 @@ import { villageObjective } from '../../data/oasis/villageLife.js';
 import { resetDemoVillageVisits } from '../../store/slices/villageLifeSlice.js';
 import { resetDemoVillageChecks } from '../../store/slices/demoSlice.js';
 
-const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery", ...OASIS_PLACE_NAMES, ...VILLAGE_PLACE_NAMES, ...ROAD_PLACE_NAMES, ...GROVE_PLACE_NAMES, ...SPRING_PLACE_NAMES, ...SOUK_PLACE_NAMES, ...SCHOLARS_PLACE_NAMES };
+const names = { bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery", ...OASIS_PLACE_NAMES, ...VILLAGE_PLACE_NAMES, ...ROAD_PLACE_NAMES, ...GROVE_PLACE_NAMES, ...SPRING_PLACE_NAMES, ...SOUK_PLACE_NAMES, ...SCHOLARS_PLACE_NAMES, ...CARAVAN_PLACE_NAMES };
 export default function OpeningWorld() {
   const mount = useRef(null), game = useRef(null);
   const dispatch = useDispatch();
@@ -114,7 +120,7 @@ export default function OpeningWorld() {
   const takeBread = () => { if (!facts.delivered) { fact('errand'); fact('bread'); } close(); };
   const speak = (ar) => { speakArabic(ar).catch(() => {}); };
   let body = null;
-  if (moment?.activity) body = moment.activity.startsWith('scholars-') ? <ScholarsMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('souk-') ? <SoukMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('spring-') ? <SpringMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('grove-') ? <GrovesMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('road-') ? <RoadMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : <VillageMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
+  if (moment?.activity) body = moment.activity.startsWith('caravan-') ? <CaravanMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('scholars-') ? <ScholarsMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('souk-') ? <SoukMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('spring-') ? <SpringMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('grove-') ? <GrovesMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : moment.activity.startsWith('road-') ? <RoadMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} /> : <VillageMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
   if (moment?.work) body = <OasisWorkMoment key={`${moment.id}:${moment.map}`} moment={moment} audio={audio.current} onClose={close} />;
   if (moment && !IS_DEMO && !moment.work && !moment.activity) body = <OpeningNormalMoment key={`${moment.id}:${moment.letterIndex ?? ''}`} moment={moment} audio={audio.current} onClose={close} />;
   if (moment && IS_DEMO && !moment.work && !moment.activity) {
@@ -172,7 +178,7 @@ export default function OpeningWorld() {
   const progress = !IS_DEMO && openingProgress(opening);
   const g = journey.groves || freshGroves();
   const journal = (g.request || g.ring !== 'missing') && <><h3>Your journal</h3><p>Jaddah’s ring: {g.ring === 'returned' ? 'Returned to her home.' : g.ring === 'carried' ? 'Found. Bring it to Jaddah at home.' : 'Look on the resting table on the sheltered path west of the date farm.'}</p></>;
-  const next = scholarsObjective(opening.map,journey.scholars) || soukObjective(opening.map, journey.souk) || springObjective(opening.map, journey.spring) || groveObjective(opening.map, journey, life.town) || roadObjective(opening.map, journey) || villageObjective(opening.map, villageLife, life.town, life.deliveryMinute) || (['backlanes', 'groveentry', 'grovechannel'].includes(opening.map) ? oasisObjective(life.town, IS_DEMO || facts.roadOpen)
+  const next = caravanObjective(opening.map,journey.caravan) || scholarsObjective(opening.map,journey.scholars) || soukObjective(opening.map, journey.souk) || springObjective(opening.map, journey.spring) || groveObjective(opening.map, journey, life.town) || roadObjective(opening.map, journey) || villageObjective(opening.map, villageLife, life.town, life.deliveryMinute) || (['backlanes', 'groveentry', 'grovechannel'].includes(opening.map) ? oasisObjective(life.town, IS_DEMO || facts.roadOpen)
     : !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : facts.roadOpen ? 'Visit the workyard on the eastern path, or follow the northern road into the groves.'
     : !IS_DEMO && profile === 'beginner' && !opening.letters['ي'] ? "Visit Noor's raisin stall beside your home." : !IS_DEMO && progress.taught < progress.total ? 'Explore the village words, then meet Tariq at the northern road.'
       : !IS_DEMO && !progress.ready ? 'Let the words return for review, then meet Tariq at the northern road.' : 'Talk to Shaykh Tariq at the northern road.');
@@ -183,10 +189,11 @@ export default function OpeningWorld() {
     {(!ready || error) && <div className={styles.loading} role="status"><p>{error || 'Opening the village...'}</p><button onClick={returnToWorld}>Return to the campaign</button></div>}
     {tools && !IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening word book">
       <button className={styles.close} onClick={() => setTools(false)}>Close</button>
-      <h2>Your words</h2>{journal}<SpringJournal spring={journey.spring} /><SoukJournal souk={journey.souk} /><ScholarsJournal scholars={journey.scholars} /><p>Village trial: {progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
+      <h2>Your words</h2>{journal}<SpringJournal spring={journey.spring} /><SoukJournal souk={journey.souk} /><ScholarsJournal scholars={journey.scholars} /><CaravanJournal route={journey.caravan} /><p>Village trial: {progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
       {facts.roadOpen && <p>Spring trial: {springProgress(opening).taught} of 20 taught. {springProgress(opening).strong} strong in independent review.</p>}
       {facts.roadOpen && <p>Groves trial: {groveProgress(opening).taught} of 20 taught. {groveProgress(opening).strong} strong in independent review.</p>}
       {facts.soukPassed && <p>Quarter trial: {openingProgress(opening,Date.now(),SCHOLARS_DISTRICT).taught} of 20 taught. {openingProgress(opening,Date.now(),SCHOLARS_DISTRICT).strong} strong in independent review.</p>}
+      {facts.scholarsPassed&&<p>Caravan trial: {openingProgress(opening,Date.now(),CARAVAN_DISTRICT).taught} of 24 taught. {openingProgress(opening,Date.now(),CARAVAN_DISTRICT).strong} strong in independent review.</p>}
       <label><input type="checkbox" checked={opening.showSupport} onChange={(event) => dispatch(setOpeningSupport(event.target.checked))} /> Show pronunciation support</label>
       <div className={styles.wordList}>{Object.entries(opening.words).filter(([, word]) => word.heardAt).map(([id, word]) => <div key={id}>
         <span lang="ar" dir="rtl">{NORMAL_WORDS[id]?.ar}</span><span>{NORMAL_WORDS[id]?.en}</span><span>{word.taughtAt ? 'Taught' : 'Heard'}</span>
@@ -203,12 +210,13 @@ export default function OpeningWorld() {
       <button onClick={returnToWorld}>Return to the existing campaign</button>
     </section>}
     {tools && IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening exploration controls">
-      <h2>Opening demo</h2>{journal}<SpringJournal spring={journey.spring} /><SoukJournal souk={journey.souk} /><ScholarsJournal scholars={journey.scholars} /><p>Explore the connected village, neighbour homes, pond, Groves, Spring, Souk and Scholars’ Quarter with a separate demo save. The full Oasis and native review are still being built.</p>
+      <h2>Opening demo</h2>{journal}<SpringJournal spring={journey.spring} /><SoukJournal souk={journey.souk} /><ScholarsJournal scholars={journey.scholars} /><CaravanJournal route={journey.caravan} /><p>Explore the connected village, neighbour homes, pond, Groves, Spring, Souk and Scholars’ Quarter and Caravan Road with a separate demo save. The full Oasis and native review are still being built.</p>
       <label>Opening place <select aria-label="Opening place" value={destination} onChange={(event) => setDestination(event.target.value)}>{Object.entries(names).map(([id, name]) => <option key={id} value={id}>{name}</option>)}</select></label>
       <button onClick={() => { close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: destination }); }}>Travel</button>
       <label>Learning support <select aria-label="Learning support" value={profile} onChange={(event) => dispatch(setDemoProfile(event.target.value))}><option value="beginner">Beginner</option><option value="letters">I know the letters</option><option value="reader">I can read Arabic</option></select></label>
       <button onClick={() => { dispatch(resetDemoOpening()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'bedroom' }); }}>Reset this opening</button>
       <button onClick={() => { dispatch(resetDemoVillageVisits()); dispatch(resetDemoVillageChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'pondedge' }); }}>Reset these village visits</button>
+      <button onClick={() => {dispatch(resetDemoCaravan());dispatch(resetDemoCaravanChecks());close();setTools(false);EventBus.emit(EVENTS.OPENING_COMMAND,{command:'travel',map:'dunewest'});}}>Reset this Caravan Road</button>
       <button onClick={() => { dispatch(resetDemoScholars()); dispatch(resetDemoScholarsChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'scholarscourtyard' }); }}>Reset this Scholars’ Quarter</button>
       <button onClick={() => { dispatch(resetDemoSouk()); dispatch(resetDemoSoukChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command:'travel',map:'souksquare' }); }}>Reset this Souk</button>
       <button onClick={() => { dispatch(resetDemoSpring()); dispatch(resetDemoSpringChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: "travel", map: "springpool" }); }}>Reset this Spring</button>
@@ -245,3 +253,5 @@ function ScholarsJournal({scholars}) {
   if(!scholars||!scholars.introduced&&!scholars.quranPages.length&&(!scholars.townRecords||scholars.townRecords.phase==='idle'))return null;
   return <><h3>The library catalogue</h3><p>{scholars.stage==='reported'?'Ibrahim remembers the repaired book, pen and gold labels.':scholars.stage==='ready'?'Three labels are ready. Tell Ibrahim in his library.':`${scholars.labels.length} of 3 labels repaired at the library desks.`}</p><p>{scholars.quranPages.length} of 3 familiar Quran word pages visited.</p>{scholars.townRecords&&scholars.townRecords.phase!=='idle'&&<><h3>The town records</h3><p>{scholars.townRecords.phase==='reported'?'Ibrahim remembers water at the well, bread at the market and pens at the school.':`${scholars.townRecords.confirmed.length} of 3 place records written. ${scholars.townRecords.observed.length} places observed.`}</p></>}</>;
 }
+
+function CaravanJournal({route}){if(!route||route.phase==='idle')return null;return <><h3>Rashid’s route check</h3><p>{route.phase==='reported'?'Rashid remembers the three checked landmarks on the route board.':`${route.checked.length} of 3 markers checked. Visit the camp, eastern dunes and fort cellar, then return to Rashid.`}</p></>;}

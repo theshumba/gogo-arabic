@@ -1,0 +1,9 @@
+# Caravan Road connection
+
+All eight planned places connect after the actual Quarter trial: western and eastern dunes, camel pens, fort ruins and cellar, two tents and the library border. Two standing stones frame the main path. Existing Kenmi tents/camels/horse/ruins and the VectoRaith cart stay at native scale. Four distinct faceless cast variants and small supported route/weather diagrams use the shared builder; new placements await owner review.
+
+Three finite landmark checks use an actual heard clue beside the tent, fort turn and cellar return. Familiar direction writing can precede answer help; choices and restored meanings count as support. Checked signs change in the world, and Rashid remembers the report on his route board. Canonical IDs and bounded attempts persist; raw writing never enters Redux. These world-cued checks remain separate from FSRS, letters and speech.
+
+Eight study spots teach 24 district words, including 16 added definitions. Rashid’s trial retains all words taught, delayed independent strength, 97% strength, perfect answers and calm/timed settings. Its normal gates include the Quarter pass and reported route check. Demo can travel, inspect, skip signs or the full route, report, complete the trial, reload and reset this Road independently of earlier progress. A correct familiar written direction or restored choice also checks its marker through the story-only skip, without a learning attempt.
+
+The multi-turn departure exchange, changing travel circumstances, broader district/regional story, Oasis master scholar, manuscript page and connected Ancient Library journey remain unfinished. Exact fusha and nineteen generated Majed development models await qualified/native review; no human duration, conversational outcome or unfamiliar transfer is established.

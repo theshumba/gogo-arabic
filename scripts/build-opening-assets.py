@@ -22,6 +22,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('scholars_assets', ROOT / 'scripts/build-scholars-assets.py')
     scholars_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(scholars_assets)
     scholars_assets.generate(DATA)
+    spec = importlib.util.spec_from_file_location('caravan_assets', ROOT / 'scripts/build-caravan-assets.py')
+    caravan_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(caravan_assets)
+    caravan_assets.generate(DATA)
     # Keep all eight original rows byte-for-byte; append the existing faceless courtyard cast.
     sys.path.insert(0, str(ROOT / 'docs/stills'))
     import sprites

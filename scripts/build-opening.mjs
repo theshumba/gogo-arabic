@@ -1,3 +1,6 @@
+import { freshCaravan } from '../src/data/oasis/caravan.js';
+import { CARAVAN_ART } from '../src/data/oasis/caravanPlaces.js';
+import caravanVoices from '../public/assets/opening/audio/caravan-manifest.json' with {type:'json'};
 import { freshScholars } from '../src/data/oasis/scholars.js';
 import scholarsVoices from '../public/assets/opening/audio/scholars-manifest.json' with {type:'json'};
 import { SCHOLARS_ART } from '../src/data/oasis/scholarsPlaces.js';
@@ -23,13 +26,13 @@ import { freshGroves } from '../src/data/oasis/journey.js';
 import { freshVillageLife } from '../src/data/oasis/villageLife.js';
 const root = new URL('../public/assets/opening/', import.meta.url);
 await fs.mkdir(root, { recursive: true });
-const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school']);
+const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready']);
 const iconAssets = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'water-bowl', jars: 'jar', door: 'house-blue', house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread', raisins: 'raisins', straw: 'straw', seedling: 'seedling', ring: 'ring', sand: 'sand' };
-for (const id of Object.keys({...SPRING_ART,...SOUK_ART,...SCHOLARS_ART})) iconAssets[id] = id;
+for (const id of Object.keys({...SPRING_ART,...SOUK_ART,...SCHOLARS_ART,...CARAVAN_ART})) iconAssets[id] = id;
 const wordIcons = Object.fromEntries(Object.entries(WORDS).map(([id, word]) => [id, { asset: word.quantity ? `quantity-${word.quantity}` : iconAssets[word.icon], crop: word.icon === 'door' ? [14, 50, 20, 28] : word.icon === 'oven' ? [0, 0, 32, 48] : word.icon === 'scholars-gazelle' ? [0,0,32,32] : null }]));
 for (const icon of Object.values(wordIcons)) required.add(icon.asset);
 for (const map of Object.values(OPENING_PLACEMENTS.maps)) for (const sprite of map.sprites) required.add(sprite.asset);
-const generated = new Set([...Object.keys(SPRING_ART),...Object.keys(SOUK_ART),...Object.keys(SCHOLARS_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
+const generated = new Set([...Object.keys(SPRING_ART),...Object.keys(SOUK_ART),...Object.keys(SCHOLARS_ART),...Object.keys(CARAVAN_ART),'counter', 'stairs-up', 'stairs-down', 'doormat', 'carried-water', 'bread-order', 'dough', 'sluice', 'sluice-open', 'oven-cold', 'straw', 'seedling', 'ring', 'journal', 'date-basket', 'sand', ...Array.from({ length: 10 }, (_, i) => `quantity-${i + 1}`)]);
 for (const asset of [...required].sort()) {
   if (!generated.has(asset)) await fs.copyFile(new URL(`../experiments/five/v1-pixel/assets/${asset}.png`, import.meta.url), new URL(`${asset}.png`, root));
 }
@@ -45,6 +48,7 @@ await fs.appendFile(new URL('CREDITS.txt',root),'Souk price cards: four original
 await fs.appendFile(new URL('CREDITS.txt',root),'Scholars’ Quarter: existing native VectoRaith mosque, minaret, houses and bench; original faceless librarian, teacher and apprentice; small original native study props from scripts/build-scholars-assets.py. Original four-pose native gazelle grids use the retained Kenmi horse/camel scale as reference, not their pixels or the rejected animal batch. Owner review of the new animal remains pending. Twelve local Majed word/letter clips, pending qualified/native review.\n');
 await fs.appendFile(new URL('CREDITS.txt',root),'Town-record room: native supported paper and three original record variants, existing school/library art and cast. Five further nouns and nine original fusha dialogue models, generated locally with Majed and pending qualified/native review. Raw writing is never saved or scored.\n');
 const manifest = { ...OPENING_PLACEMENTS, wordIcons, assets: Object.fromEntries([...required].sort().map((id) => [id, { ...OPENING_PLACEMENTS.assets[id], path: `assets/opening/${id}.png` }])) };
+await fs.appendFile(new URL('CREDITS.txt',root),'Caravan Road: existing native Kenmi tents, camels, horse, obelisks and fort cuts; VectoRaith covered cart; four original faceless cast variants and small original route/weather diagrams. Nineteen local Majed teaching models, pending qualified/native review. External reference media and textbook content are not bundled.\n');
 await fs.writeFile(new URL('placements.json', root), JSON.stringify(manifest, null, 2) + '\n');
 const stillStates = {
   'downstairs-delivered': { map: 'downstairs', facts: { delivered: true }, player: { x: 7, y: 5, dir: 'up' } },
@@ -70,6 +74,11 @@ stillStates['channel-blocked'] = { map: 'grovechannel', life: { town }, player: 
 town = performOasisWork(town, 'repair', 'grovechannel').state;
 stillStates['channel-repaired'] = { map: 'grovechannel', life: { town }, player: { x: 33, y: 18, dir: 'right' } };
 stillStates['workyard-repaired'] = { map: 'backlanes', life: { town }, player: { x: 26, y: 22, dir: 'right' }, settledWorkers: true };
+stillStates['caravan-gateway']={map:'dunewest',player:{x:31,y:11,dir:'up'}};
+stillStates['caravan-route-ready']={map:'dunewest',journey:{caravan:{...freshCaravan(),phase:'reported',seen:['camp','fort','return'],checked:['camp','fort','return']}},player:{x:33,y:22,dir:'up'}};
+stillStates['caravan-cellar-checked']={map:'fortcellar',journey:{caravan:{...freshCaravan(),phase:'checking',seen:['return'],checked:['return']}},player:{x:5,y:8,dir:'up'}};
+stillStates['caravan-pens']={map:'camelcamp',player:{x:20,y:20,dir:'up'}};
+stillStates['caravan-fort']={map:'fortruins',player:{x:22,y:20,dir:'up'}};
 const stillRoot = new URL('../docs/stills-complete-opening/', import.meta.url);
 const villageVisit = freshVillageLife();
 villageVisit.pond = { ...villageVisit.pond, order: ['birka', 'nakhla', 'sakhra'], index: 3, complete: true };
@@ -102,6 +111,6 @@ await fs.appendFile(new URL('CREDITS.txt', root), '\nSpring route: original 16px
 const audioRoot = new URL('audio/', root);
 await fs.mkdir(audioRoot, { recursive: true });
 for (const voice of Object.values(voices)) await fs.copyFile(new URL(`../experiments/five/shared/audio/${voice.file}`, import.meta.url), new URL(voice.file, audioRoot));
-for (const voice of Object.values({ ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices, ...soukVoices, ...marketVoices, ...scholarsVoices })) await fs.access(new URL(voice.file, audioRoot));
-await fs.writeFile(new URL('manifest.json', audioRoot), JSON.stringify({ source: ['experiments/five/tools/make-audio.mjs', 'scripts/build-road-audio.mjs'], voice: 'macOS Majed, generated development audio', nativeReviewed: false, entries: { ...voices, ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices, ...soukVoices, ...marketVoices, ...scholarsVoices } }, null, 2) + '\n');
+for (const voice of Object.values({ ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices, ...soukVoices, ...marketVoices, ...scholarsVoices, ...caravanVoices })) await fs.access(new URL(voice.file, audioRoot));
+await fs.writeFile(new URL('manifest.json', audioRoot), JSON.stringify({ source: ['experiments/five/tools/make-audio.mjs', 'scripts/build-road-audio.mjs'], voice: 'macOS Majed, generated development audio', nativeReviewed: false, entries: { ...voices, ...roadVoices, ...groveVoices, ...groveReadingVoices, ...springVoices, ...springRouteVoices, ...soukVoices, ...marketVoices, ...scholarsVoices, ...caravanVoices } }, null, 2) + '\n');
 console.log(`Built opening placement contracts: ${Object.keys(manifest.maps).length} maps, ${required.size} native art entries.`);

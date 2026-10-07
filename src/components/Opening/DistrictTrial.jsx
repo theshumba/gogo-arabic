@@ -11,6 +11,7 @@ import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 export default function DistrictTrial({ district, audio, onClose }) {
   const dispatch = useDispatch(), opening = useSelector((s) => s.opening), demo = useSelector((s) => s.demo);
   const spec = NATIVE_TRIALS[district], trial = opening.trial?.district === district ? opening.trial : null;
+  const prerequisites=spec.requires?.every(fact=>opening.facts[fact])??true;
   const progress = openingProgress(opening, Date.now(), spec);
   const demoFinish = () => { dispatch(setDemoOpeningFact(spec.fact)); onClose(); };
   useEffect(() => {
@@ -25,7 +26,8 @@ export default function DistrictTrial({ district, audio, onClose }) {
   const passed = IS_DEMO ? demo.opening.facts[spec.fact] : opening.facts[spec.fact];
   return <><h2>{spec.title}</h2>{trial?.status === 'not-yet' && <p role="status">Practise {trial.missed.map((id) => WORDS[id].en).join(', ')} before trying again.</p>}
     {passed ? <p>{spec.after}</p> : <><p>{progress.taught} of {spec.words.length} words taught. {progress.strong} strong in independent review.</p><p>The trial needs all {spec.words.length} taught and 97% strong. Every answer must be right in the way you practised it.</p>
-      {!IS_DEMO && progress.ready && <><button onClick={() => dispatch(startOpeningTrial({ district, words: shuffled(spec.words), token: crypto.randomUUID(), at: Date.now(), calm: true }))}>Start calm {spec.label} trial</button><button onClick={() => dispatch(startOpeningTrial({ district, words: shuffled(spec.words), token: crypto.randomUUID(), at: Date.now(), calm: false }))}>Start timed {spec.label} trial</button></>}
+      {!IS_DEMO && progress.ready && prerequisites && <><button onClick={() => dispatch(startOpeningTrial({ district, words: shuffled(spec.words), token: crypto.randomUUID(), at: Date.now(), calm: true }))}>Start calm {spec.label} trial</button><button onClick={() => dispatch(startOpeningTrial({ district, words: shuffled(spec.words), token: crypto.randomUUID(), at: Date.now(), calm: false }))}>Start timed {spec.label} trial</button></>}
+      {!IS_DEMO&&!prerequisites&&spec.storyMessage&&<p>{spec.storyMessage}</p>}
       <DemoCheckActions checkId={`${district}:trial`} answer={spec.words.map((id) => WORDS[id].ar).join('، ')} onContinue={demoFinish} onSkip={demoFinish} onCompleteTrial={demoFinish} />
     </>}
     <button onClick={() => { if (trial?.status !== 'active') dispatch(leaveOpeningTrial()); onClose(); }}>Continue</button></>;

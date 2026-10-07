@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Thirty-six native places across Palm Village, Palm Groves, Spring, Souk and Scholars’ Quarter connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk and Scholars’ Quarter, not complete districts.",
+    "runtime": "Forty-four native places across Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road connected in normal/demo. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -2442,6 +2442,10 @@
           {
             "id": "garden-path",
             "to": "oasis_village:scholars_quarter:school-garden"
+          },
+          {
+            "id": "caravan-path",
+            "to": "oasis_village:caravan_road:dune-route-west"
           }
         ],
         "supports": [
@@ -2553,6 +2557,182 @@
           "record-desk:school",
           "notes-table:writingroom",
           "name-desk"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:dune-route-west",
+        "districtId": "oasis_village:caravan_road",
+        "people": [
+          "captainrashid"
+        ],
+        "portals": [
+          {
+            "id": "traveller-tent-front:door:14",
+            "to": "oasis_village:caravan_road:traveller-tent"
+          },
+          {
+            "id": "route-tent-front:door:24",
+            "to": "oasis_village:caravan_road:caravan-tent"
+          },
+          {
+            "id": "quarter-return",
+            "to": "oasis_village:scholars_quarter:mosque-courtyard"
+          },
+          {
+            "id": "border-road",
+            "to": "oasis_village:caravan_road:library-border"
+          },
+          {
+            "id": "eastern-road",
+            "to": "oasis_village:caravan_road:dune-route-east"
+          },
+          {
+            "id": "pens-path",
+            "to": "oasis_village:caravan_road:camel-pens"
+          }
+        ],
+        "supports": [
+          "route-board-table",
+          "route-table:camp",
+          "notes-table:dunewest"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:dune-route-east",
+        "districtId": "oasis_village:caravan_road",
+        "people": [
+          "suhayb"
+        ],
+        "portals": [
+          {
+            "id": "western-return",
+            "to": "oasis_village:caravan_road:dune-route-west"
+          },
+          {
+            "id": "fort-path",
+            "to": "oasis_village:caravan_road:old-fort-ruins"
+          }
+        ],
+        "supports": [
+          "notes-table:duneeast",
+          "route-table:fort",
+          "weather-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:camel-pens",
+        "districtId": "oasis_village:caravan_road",
+        "people": [
+          "amina"
+        ],
+        "portals": [
+          {
+            "id": "camp-return",
+            "to": "oasis_village:caravan_road:dune-route-west"
+          }
+        ],
+        "supports": [
+          "feed-shelf",
+          "water-stand",
+          "notes-table:camelcamp"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:old-fort-ruins",
+        "districtId": "oasis_village:caravan_road",
+        "people": [],
+        "portals": [
+          {
+            "id": "fort-door:door:22",
+            "to": "oasis_village:caravan_road:fort-cellar"
+          },
+          {
+            "id": "dunes-return",
+            "to": "oasis_village:caravan_road:dune-route-east"
+          }
+        ],
+        "supports": [
+          "notes-table:fortruins"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:library-border",
+        "districtId": "oasis_village:caravan_road",
+        "people": [],
+        "portals": [
+          {
+            "id": "camp-road-return",
+            "to": "oasis_village:caravan_road:dune-route-west"
+          }
+        ],
+        "supports": [
+          "notes-table:libraryborder"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:traveller-tent",
+        "districtId": "oasis_village:caravan_road",
+        "people": [
+          "safiya"
+        ],
+        "portals": [
+          {
+            "id": "traveller-exit",
+            "to": "oasis_village:caravan_road:dune-route-west"
+          }
+        ],
+        "supports": [
+          "notes-table:travellertent",
+          "traveller-water-table",
+          "traveller-rope-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:caravan-tent",
+        "districtId": "oasis_village:caravan_road",
+        "people": [],
+        "portals": [
+          {
+            "id": "caravan-tent-exit",
+            "to": "oasis_village:caravan_road:dune-route-west"
+          }
+        ],
+        "supports": [
+          "compass-table",
+          "notes-table:caravantent",
+          "supply-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "oasis_village:caravan_road:fort-cellar",
+        "districtId": "oasis_village:caravan_road",
+        "people": [],
+        "portals": [
+          {
+            "id": "cellar-exit",
+            "to": "oasis_village:caravan_road:old-fort-ruins"
+          }
+        ],
+        "supports": [
+          "notes-table:fortcellar",
+          "route-table:return",
+          "cellar-lamp-table"
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
@@ -2683,6 +2863,40 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "caravan": {
+      "source": "src/data/oasis/caravanPlaces.js",
+      "curriculum": "src/data/oasis/caravanCurriculum.js",
+      "story": "src/data/oasis/caravan.js",
+      "save": "additive validated oasisJourney.caravan leaf; older records default it",
+      "places": 8,
+      "availableRoadWords": 24,
+      "newDefinitions": 16,
+      "trial": {
+        "words": 24,
+        "source": "src/data/oasis/districtTrials.js",
+        "conditions": "Quarter trial, reported route check, all words taught, delayed independent recall, 97% strength and perfect answers; calm or timed"
+      },
+      "activities": [
+        "eight planned native places with safe return routes",
+        "three heard landmark clues, taught directions and canonical writing or supported selections",
+        "visible checked marker props and remembered route board",
+        "existing native Kenmi tents, camel pens, horse and fort/cellar cuts",
+        "eight contextual study sets and twenty-four district words",
+        "arbitrary demo travel, marker/route/trial skip and scoped reset"
+      ],
+      "evidence": "docs/complete-game/caravan-evidence.json",
+      "readerEvidence": "docs/complete-game/caravan-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/caravan-audio-evidence.json",
+      "developmentModelEntries": 19,
+      "remaining": [
+        "multi-turn departure clarification with changed circumstances",
+        "broader Caravan and regional story, routines and true unfamiliar transfer",
+        "Oasis master scholar, manuscript page and connected Ancient Library journey"
+      ],
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
     "scholars": {
       "source": "src/data/oasis/scholarsPlaces.js",
       "curriculum": "src/data/oasis/scholarsCurriculum.js",
@@ -2726,7 +2940,7 @@
       "remaining": [
         "owner review of the new original gazelle against the retained Kenmi standard",
         "wider Quarter and regional story with less-supported conversation and unfamiliar transfer",
-        "Caravan Road connection"
+        "Caravan Road departure and Oasis scholar continuation"
       ],
       "language": "Eleven added definitions reuse the approved path and local vocabulary where present; paper is an authored noun pending qualified review. Book and three reuse earlier definitions/audio. Catalogue choices or written familiar nouns and Quran page visits do not assess speech or unfamiliar transfer or change FSRS strength. Three verses copy the local Quran verbatim with a checked token and source hash; no verse count, translation or generated recitation. Arabic/voices and teaching require qualified/native review.",
       "releaseReady": false

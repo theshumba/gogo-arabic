@@ -1,0 +1,10 @@
+# Caravan Road source use
+
+- `WORLD-STRUCTURE.md` and `route-plan.json` supply all eight stable place IDs and the Quarter-to-Road prerequisite. The 296 campaign and 80 post-story planned places remain unchanged.
+- `docs/stills-sonnet-test/out/district-6-caravan.png` and its `caravan.py` supply the standing-stone gateway, camp/pen relationship, separated fort cuts and clear road. Shared placements generated the new scenes and completed route props, inspected before the activity screen.
+- Stillroom’s taste/fix files and the open downstairs jar crop were inspected. New water/rope/compass/marker props have real table supports. Owner records and circles remain untouched.
+- `docs/reference-library/media/1218210-011.jpg`, Coromon, shows a readable camp opening between desert landmarks. It remains unreviewed, local reference media; no pixels are bundled. The library taste file is absent.
+- Existing Kenmi cuts retain native dimensions and source paths in `CARAVAN_ART`; the dry first desert-rock cell replaces the old water-edged rock cut only for new Road boundaries. The purchased VectoRaith covered cart remains unchanged. Existing licence records apply; Kenmi web-use release confirmation remains pending.
+- Sixteen nouns/adjectives reuse exact local vocabulary entries/examples where available; tentative teaching inflections and the additional nouns are visibly tracked as unreviewed authoring. Three location sentences are original fusha models, not textbook quotations.
+- [Northwestern’s First-Year Arabic, vocabulary on printed page 98](https://openbooks.library.northwestern.edu/firstyeararabic/open/download?type=print_pdf) confirms the four direction headwords, alongside the local vocabulary. This mixed-register book is not used for dialect, dialogue, pronunciation, exercises or bundled media. The full forms remain pending qualified review.
+- The installed offline Majed voice supplies nineteen development clips through `build-road-audio.mjs`. No paid service, download or runtime generation is added; human native recordings/review remain outstanding.
