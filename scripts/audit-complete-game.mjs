@@ -13,6 +13,11 @@ try {
   const { default: alphabet } = await server.ssrLoadModule('/src/data/alphabet.json');
   const { BOSSES } = await server.ssrLoadModule('/src/data/bosses.js');
   const { default: vocabulary } = await server.ssrLoadModule('/src/data/vocabularyAll.js');
+  const { READING_PASSAGES } = await server.ssrLoadModule('/src/data/readingPassages.js');
+  const { conversationScenarios } = await server.ssrLoadModule('/src/data/conversationScenarios.js');
+  const { ARABIC_LETTERS, WRITING_EXERCISES } = await server.ssrLoadModule('/src/data/arabicWritingData.js');
+  const { POEMS } = await server.ssrLoadModule('/src/data/poems.js');
+  const { POETRY_DEMO_PREVIEWS } = await server.ssrLoadModule('/src/services/poetryPreview.js');
   const quests = JSON.parse(await fs.readFile('src/data/quests.json', 'utf8'));
   const campaign = ZONE_ORDER.slice(0, 8);
   const coverage = {
@@ -38,6 +43,11 @@ try {
     },
     learning: { approvedOpening: 'experiments/five/shared/core.js', campaignIntegration: 'pending', qualifiedReview: 'pending', measuredPlaytime: 'pending',
       alphabetLetters: alphabet.meta.totalLetters, alphabetLessons: alphabet.letters.length, grammarLessons: grammarLessons.length,
+      existingPracticeBanks: { readingPassages: READING_PASSAGES.length, conversationScenarios: conversationScenarios.length,
+        writingLetters: ARABIC_LETTERS.length, writingWords: WRITING_EXERCISES.connected.length, writingPhrases: WRITING_EXERCISES.phrases.length,
+        runtimeIntegration: 'Accessible through owner demo; full campaign learning integration pending.', qualifiedReview: 'not recorded', speakingAssessment: 'not established by selected or revealed responses',
+      },
+      poetryDrafts: POEMS.map((poem) => ({ id: poem.id, demoPreview: POETRY_DEMO_PREVIEWS.has(poem.id), textAndAttributionVerified: false, qualifiedReview: 'pending', releaseReady: false })),
       retentionEstimate: 'New and malformed cards return zero; independent modality evidence remains pending.',
       legacyDuels: BOSSES.map((boss) => ({ id: boss.id, category: boss.category, availablePracticeWords: vocabulary.filter((word) => word.category === boss.category).length, releaseReady: false })),
     },

@@ -53,7 +53,7 @@ function WordBank({
         data-testid="sentence-area"
       >
         {selectedWords.length === 0 ? (
-          <span className={styles.placeholder}>اِبْنِ الجُملَة هُنا — Build your sentence here</span>
+          <span className={styles.placeholder}>اِبْنِ الجُملَة هُنا, Build your sentence here</span>
         ) : (
           <div className={styles.sentenceWords}>
             {selectedWords.map((word, idx) => (

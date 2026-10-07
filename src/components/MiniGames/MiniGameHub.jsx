@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { useSelector } from 'react-redux';
 import { selectMiniGameStats } from '../../store/slices/miniGameSlice.js';
 import styles from './MiniGameHub.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
 
 /**
  * MiniGameHub — Phase 85 selection screen for 4 new mini-games.
@@ -59,16 +60,16 @@ export default function MiniGameHub({ onSelectGame, onBack }) {
   return (
     <div className={styles.container}>
       {/* Overall Stats Bar */}
-      <div className={styles.statsBar}>
+      {IS_DEMO ? <p>Demo games do not save scores or learning records.</p> : <div className={styles.statsBar}>
         <div className={styles.statItem}>
           <span className={styles.statValue}>{stats.totalGamesPlayed}</span>
           <span className={styles.statLabel}>Games Played</span>
         </div>
         <div className={styles.statItem}>
-          <span className={styles.statValue}>{stats.favoriteGame ?? '—'}</span>
+          <span className={styles.statValue}>{stats.favoriteGame ?? 'None yet'}</span>
           <span className={styles.statLabel}>Favorite Game</span>
         </div>
-      </div>
+      </div>}
 
       {/* Header */}
       <div className={styles.header}>
@@ -82,17 +83,18 @@ export default function MiniGameHub({ onSelectGame, onBack }) {
         {GAMES.map((game) => (
           <button
             key={game.id}
+            aria-label={`Open ${game.title}`}
             className={styles.gameCard}
             onClick={() => onSelectGame(game.id)}
           >
-            <div className={styles.gameIcon}>{game.icon}</div>
+            {!IS_DEMO && <div className={styles.gameIcon}>{game.icon}</div>}
             <h3 className={styles.gameTitle}>{game.title}</h3>
             <h4 className={styles.gameTitleArabic}>{game.titleArabic}</h4>
             <p className={styles.gameDescription}>{game.description}</p>
             <div className={styles.gameMeta}>
               <span className={styles.gameDifficulty}>{game.difficulty}</span>
               <span className={styles.gameStat}>
-                {stats[game.statKey] ?? 0} {game.statLabel}
+                {IS_DEMO ? 'Demo access' : `${stats[game.statKey] ?? 0} ${game.statLabel}`}
               </span>
             </div>
           </button>

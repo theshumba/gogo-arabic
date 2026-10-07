@@ -7,6 +7,8 @@ import {
   selectNodeAvailability,
 } from '../../store/slices/skillTreeSlice.js';
 import styles from './SkillTreeView.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
 
 /**
  * SkillTreeView — Renders a single skill tree as a vertical list of nodes.
@@ -60,6 +62,7 @@ export default function SkillTreeView({ treeId }) {
 
   // ── Visible vs collapsed nodes ───────────────────────────────────────────
   const visibleNodes = tree.nodes.filter(n => {
+    if (IS_DEMO) return true;
     const status = availability[n.id];
     return status === 'unlocked' || status === 'available' || frontierNodeIds.has(n.id);
   });
@@ -67,12 +70,14 @@ export default function SkillTreeView({ treeId }) {
   const collapsedCount = tree.nodes.length - visibleNodes.length;
 
   const handleNodeClick = (node) => {
+    if (IS_DEMO) { dispatch(completeDemoCheck(`skill-preview:${node.id}`)); return; }
     if (availability[node.id] === 'available') {
       dispatch(unlockNode({ treeId, nodeId: node.id }));
     }
   };
 
   const getNodeClass = (nodeId) => {
+    if (IS_DEMO) return `${styles.node} ${styles.available}`;
     const state = availability[nodeId];
     if (state === 'unlocked') return `${styles.node} ${styles.unlocked}`;
     if (frontierNodeIds.has(nodeId)) return `${styles.node} ${styles.available} ${styles.frontier}`;
@@ -98,7 +103,7 @@ export default function SkillTreeView({ treeId }) {
   return (
     <div className={styles.container}>
       {/* XP progress bar toward next unlockable node */}
-      <div className={styles.xpBar}>
+      {IS_DEMO ? <p>All skill descriptions are available to preview. Skill XP, unlocks and mastery are unchanged.</p> : <div className={styles.xpBar}>
         <span className={styles.xpLabel}>Skill XP</span>
         <div className={styles.xpBarTrack}>
           <div
@@ -109,13 +114,13 @@ export default function SkillTreeView({ treeId }) {
         <span className={styles.xpValue}>
           {currentXP} / {nextUnlockableNode?.xpCost ?? 'MAX'} XP
         </span>
-      </div>
+      </div>}
 
       {/* Node list — visible nodes only (unlocked + available + frontier) */}
       <ul className={styles.nodeList} role="list">
         {visibleNodes.map((node, index) => {
           const state = availability[node.id];
-          const isClickable = state === 'available';
+          const isClickable = IS_DEMO || state === 'available';
           const isUnlocked = state === 'unlocked';
           const rewardLabel = getRewardLabel(node.rewards);
           const originalIndex = tree.nodes.indexOf(node);
@@ -136,7 +141,7 @@ export default function SkillTreeView({ treeId }) {
                 className={getNodeClass(node.id)}
                 onClick={() => handleNodeClick(node)}
                 disabled={!isClickable && !isUnlocked}
-                aria-label={`${node.name} — ${state}${state === 'available' ? `, costs ${node.xpCost} XP` : ''}`}
+                aria-label={IS_DEMO ? `${node.name}, demo preview` : `${node.name}, ${state}${state === 'available' ? `, costs ${node.xpCost} XP` : ''}`}
                 aria-pressed={isUnlocked}
               >
                 {/* Status badge */}
@@ -158,7 +163,7 @@ export default function SkillTreeView({ treeId }) {
                   <div className={styles.nodeMeta}>
                     <span className={styles.cefr}>{node.cefrLevel}</span>
 
-                    {!isUnlocked && (
+                    {!IS_DEMO && !isUnlocked && (
                       <span className={styles.xpCost}>
                         {node.xpCost} XP
                       </span>
@@ -170,7 +175,7 @@ export default function SkillTreeView({ treeId }) {
                   </div>
 
                   {/* Prerequisites indicator */}
-                  {node.prerequisites.length > 0 && state === 'locked' && (
+                  {!IS_DEMO && node.prerequisites.length > 0 && state === 'locked' && (
                     <div className={styles.prereqNote} aria-live="polite">
                       Requires:{' '}
                       {node.prerequisites.map((prereqId) => {

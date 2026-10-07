@@ -6,7 +6,7 @@ const EVIDENCE_SLICES = new Set([
   'foundation', 'achievements', 'dailyGoals', 'dailyQuest', 'grammar', 'cefrProgress',
   'analytics', 'analyticsEventQueue', 'extendedAnalytics', 'placement', 'reading',
   'writing', 'conversation', 'phonetics', 'idiom', 'leaderboard', 'microReview',
-  'stats',
+  'stats', 'miniGames', 'skillTree',
 ]);
 const EVIDENCE_ACTIONS = new Set([
   'player/addXP', 'player/incrementWordsLearned', 'player/updateStreak',
@@ -15,6 +15,7 @@ const EVIDENCE_ACTIONS = new Set([
   'quests/incrementSentenceQuizzes', 'npc/teachWord',
   'battle/recordWordUsed', 'battle/recordArabicUsed',
   'crafting/addProfessionXP',
+  'poetry/submitPlayerAnswer', 'poetry/setNpcAnswers',
 ]);
 
 export function createDemoGuard(enabled = IS_DEMO) {
@@ -26,6 +27,11 @@ export function createDemoGuard(enabled = IS_DEMO) {
       const bossId = api.getState().battle.activeBattle || action.payload?.bossId;
       if (bossId && action.payload?.victory) api.dispatch({ type: 'demo/completeDemoCheck', payload: `battle:${bossId}` });
       return next({ ...action, payload: { ...action.payload, demo: true, accuracy: null, rewards: { xp: 0, dirhams: 0 }, wordsUsed: [], maxStreak: 0 } });
+    }
+    if (enabled && action.type === 'poetry/endPoetryBattle') {
+      const poemId = api.getState().poetry.activeBattle?.poemId;
+      if (poemId) api.dispatch({ type: 'demo/completeDemoCheck', payload: `poetry:${poemId}` });
+      return next({ ...action, payload: { demo: true, won: false, playerScore: null, npcScore: null } });
     }
     return next(action);
   };

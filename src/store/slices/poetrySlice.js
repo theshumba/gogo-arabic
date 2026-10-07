@@ -85,7 +85,7 @@ const poetrySlice = createSlice({
 
     endPoetryBattle(state, action) {
       const { won, playerScore, npcScore } = action.payload;
-      if (state.activeBattle) {
+      if (state.activeBattle && !action.payload.demo) {
         state.completedBattles.push({
           poemId: state.activeBattle.poemId,
           poetId: state.activeBattle.poetId,
@@ -94,9 +94,11 @@ const poetrySlice = createSlice({
           won,
           completedAt: Date.now(),
         });
-        state.activeBattle = null;
       }
+      state.activeBattle = null;
     },
+
+    cancelPoetryBattle(state) { state.activeBattle = null; },
 
     unlockPoem(state, action) {
       const poemId = action.payload;
@@ -114,6 +116,7 @@ export const {
   advanceBlank,
   setNpcAnswers,
   endPoetryBattle,
+  cancelPoetryBattle,
   unlockPoem,
 } = poetrySlice.actions;
 

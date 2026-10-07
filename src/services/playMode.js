@@ -37,5 +37,9 @@ export const gameStorage = scopedStorage({
 });
 
 export function modeURL(mode, path = '') {
-  return `${import.meta.env.BASE_URL}${path}?mode=${mode}`;
+  const [route, fragment] = path.split('#');
+  const [pathname, query] = route.split('?');
+  const params = new URLSearchParams(query);
+  params.set('mode', mode);
+  return `${import.meta.env.BASE_URL}${pathname}?${params}${fragment ? `#${fragment}` : ''}`;
 }

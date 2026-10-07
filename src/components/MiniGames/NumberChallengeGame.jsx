@@ -3,6 +3,9 @@ import { useDispatch } from 'react-redux';
 import { generateNumberQuestion } from '../../data/miniGames/numberChallengeData.js';
 import { recordNumberScore } from '../../store/slices/miniGameSlice.js';
 import styles from './NumberChallengeGame.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /**
  * NumberChallengeGame — Phase 85 Arabic numeral recognition + arithmetic.
@@ -31,7 +34,7 @@ export default function NumberChallengeGame({ onBack }) {
 
   // Timer
   useEffect(() => {
-    if (!startTime || finished) return;
+    if (IS_DEMO || !startTime || finished) return;
     const id = setInterval(() => {
       setElapsed(Math.floor((Date.now() - startTime) / 1000));
     }, 1000);
@@ -58,6 +61,7 @@ export default function NumberChallengeGame({ onBack }) {
     if (choice.value === question.correctAnswer) {
       setCorrect((prev) => prev + 1);
     }
+    if (IS_DEMO) return;
 
     // Move to next question after a short delay
     setTimeout(() => {
@@ -76,6 +80,14 @@ export default function NumberChallengeGame({ onBack }) {
         setQuestion(generateNumberQuestion(difficulty));
       }
     }, 1200);
+  };
+
+  const finishDemo = () => { dispatch(completeDemoCheck(`mini-game:number:${difficulty}`)); setFinished(true); };
+  const advanceDemo = () => {
+    if (questionIndex + 1 >= TOTAL_QUESTIONS) { finishDemo(); return; }
+    setQuestionIndex((index) => index + 1);
+    setSelectedAnswer(null); setShowResult(false);
+    setQuestion(generateNumberQuestion(difficulty));
   };
 
   const resetGame = () => {
@@ -105,7 +117,7 @@ export default function NumberChallengeGame({ onBack }) {
           <h1 className={styles.title}>Number Challenge</h1>
           <h2 className={styles.titleArabic}>تحدي الارقام</h2>
           <p className={styles.subtitle}>
-            20 questions — identify Arabic numerals, solve arithmetic, and match number words
+            20 questions, identify Arabic numerals, solve arithmetic, and match number words
           </p>
         </div>
 
@@ -136,8 +148,8 @@ export default function NumberChallengeGame({ onBack }) {
     return (
       <div className={styles.container}>
         <div className={styles.resultPanel}>
-          <h2 className={styles.resultTitle}>Challenge Complete!</h2>
-          <div className={styles.resultStats}>
+          <h2 className={styles.resultTitle}>{IS_DEMO ? 'Demo number game ended' : 'Challenge Complete!'}</h2>
+          {IS_DEMO ? <p>No accuracy, time bonus or score is saved.</p> : <div className={styles.resultStats}>
             <div className={styles.resultStat}>
               <span className={styles.resultNum}>{correct}/{TOTAL_QUESTIONS}</span>
               <span className={styles.resultLabel}>Correct ({pct}%)</span>
@@ -150,7 +162,7 @@ export default function NumberChallengeGame({ onBack }) {
               <span className={styles.resultNum}>{totalScore}</span>
               <span className={styles.resultLabel}>Score</span>
             </div>
-          </div>
+          </div>}
           <div className={styles.resultActions}>
             <button onClick={() => startGame(difficulty)} className={styles.goldBtn}>Play Again</button>
             <button onClick={resetGame} className={styles.darkBtn}>Change Level</button>
@@ -177,11 +189,12 @@ export default function NumberChallengeGame({ onBack }) {
         <span className={styles.infoPiece}>
           Q {questionIndex + 1}/{TOTAL_QUESTIONS}
         </span>
-        <span className={styles.infoPiece}>Correct: {correct}</span>
-        <span className={styles.infoPiece}>{formatTime(elapsed)}</span>
+        {!IS_DEMO && <><span className={styles.infoPiece}>Correct: {correct}</span>
+        <span className={styles.infoPiece}>{formatTime(elapsed)}</span></>}
       </div>
 
       {/* Question */}
+      <DemoCheckActions key={questionIndex} checkId={`mini-game:number:${difficulty}:question:${questionIndex}`} answer={question.choices.find((choice) => choice.value === question.correctAnswer)?.label} onContinue={advanceDemo} onSkip={advanceDemo} onCompleteTrial={finishDemo} completeLabel="Complete this game for the demo" />
       <div className={styles.questionArea}>
         <p className={styles.promptLabel}>{question.promptLabel}</p>
         <div className={styles.prompt}>{question.prompt}</div>

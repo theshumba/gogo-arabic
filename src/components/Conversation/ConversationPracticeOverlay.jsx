@@ -35,6 +35,9 @@ import {
   selectExchangeScores,
 } from '../../store/slices/conversationSlice.js';
 import styles from './ConversationPracticeOverlay.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 // ── BROWSE VIEW ─────────────────────────────────────────────
 
@@ -65,18 +68,18 @@ function BrowseView({ onSelectScenario, onClose }) {
   return (
     <div className={styles.browseView}>
       <div className={styles.browseHeader}>
-        <button className={styles.closeBtn} onClick={onClose} type="button">
+        <button className={styles.closeBtn} onClick={onClose} type="button" aria-label="Close conversation practice">
           ✕
         </button>
-        <h2 className={styles.browseTitle}>مُحادَثات — Conversations</h2>
-        <div className={styles.statsRow}>
+        <h2 className={styles.browseTitle}>مُحادَثات, Conversations</h2>
+        {IS_DEMO ? <p>Demo visits do not assess conversation or speaking.</p> : <div className={styles.statsRow}>
           <span className={styles.statBadge}>
             {stats.totalCompleted} / {conversationScenarios.length} completed
           </span>
           <span className={styles.statBadge}>
             Avg: {stats.averageScore || 0}%
           </span>
-        </div>
+        </div>}
       </div>
 
       {/* Zone Tabs */}
@@ -146,7 +149,7 @@ function BrowseView({ onSelectScenario, onClose }) {
                   {scenario.context}
                 </span>
                 <span className={styles.scenarioNpc}>
-                  NPC: {scenario.npcName} — {scenario.exchanges.length} exchanges
+                  NPC: {scenario.npcName}, {scenario.exchanges.length} exchanges
                 </span>
               </div>
               {record && (
@@ -172,7 +175,9 @@ function BrowseView({ onSelectScenario, onClose }) {
 
 function ActiveView({ scenarioId, onComplete, onBack }) {
   const dispatch = useDispatch();
-  const currentIndex = useSelector(selectCurrentExchangeIndex);
+  const savedIndex = useSelector(selectCurrentExchangeIndex);
+  const [demoIndex, setDemoIndex] = useState(0);
+  const currentIndex = IS_DEMO ? demoIndex : savedIndex;
   const sessionScore = useSelector(selectSessionScore);
   const exchangeScores = useSelector(selectExchangeScores);
   const scenario = useMemo(() => getScenarioById(scenarioId), [scenarioId]);
@@ -266,6 +271,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
     setSelectedWords([]);
     setFeedback(null);
     setShowHint(false);
+    if (IS_DEMO) { setDemoIndex((index) => index + 1); return; }
 
     if (currentIndex >= scenario.exchanges.length) {
       // All exchanges done
@@ -299,7 +305,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
   }
 
   return (
-    <div className={styles.activeView}>
+    <div className={`${styles.activeView} ${IS_DEMO ? styles.demoActive : ''}`}>
       {/* Header */}
       <div className={styles.activeHeader}>
         <button className={styles.backBtn} onClick={handleBack} type="button">
@@ -312,7 +318,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
           </span>
         </div>
         <div className={styles.sessionScoreDisplay}>
-          {sessionScore}%
+          {IS_DEMO ? 'Demo' : `${sessionScore}%`}
         </div>
       </div>
 
@@ -340,7 +346,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
                 {msg.transliteration}
               </span>
             )}
-            {msg.score !== undefined && (
+            {!IS_DEMO && msg.score !== undefined && (
               <span className={styles.bubbleScore}>{msg.score}%</span>
             )}
           </div>
@@ -351,6 +357,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
       {/* Word Bank + Controls */}
       {currentExchange && !isLastExchange && (
         <div className={styles.interactionArea}>
+          <DemoCheckActions key={currentIndex} checkId={`conversation:${scenarioId}:turn:${currentIndex}`} answer={currentExchange.playerResponse.correctArabic} onContinue={handleNext} onSkip={handleNext} onCompleteTrial={() => onComplete(null)} completeLabel="Complete this conversation for the demo" />
           <WordBank
             words={currentExchange.playerResponse.wordBank}
             selectedWords={selectedWords}
@@ -381,7 +388,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
               </>
             ) : (
               <div className={styles.feedbackArea}>
-                <div className={styles.feedbackScore}>
+                {IS_DEMO ? <p>Demo response preview. No conversation or speaking record is saved.</p> : <div className={styles.feedbackScore}>
                   {feedback.score === 100
                     ? 'Perfect!'
                     : feedback.score >= 75
@@ -392,7 +399,7 @@ function ActiveView({ scenarioId, onComplete, onBack }) {
                   <span className={styles.feedbackPercent}>
                     {feedback.score}%
                   </span>
-                </div>
+                </div>}
                 {feedback.score < 100 && (
                   <div className={styles.correctAnswer}>
                     <span className={styles.correctLabel}>Correct:</span>
@@ -457,12 +464,12 @@ function CompleteView({ scenarioId, finalScore, onRetry, onNext, onBrowse }) {
   return (
     <div className={styles.completeView}>
       <div className={styles.completeCard}>
-        <h2 className={styles.completeTitle}>Conversation Complete!</h2>
+        <h2 className={styles.completeTitle}>{IS_DEMO ? 'Demo conversation visited' : 'Conversation Complete!'}</h2>
         <p className={styles.completeScenarioName}>
-          {scenario.title} — {scenario.titleArabic}
+          {scenario.title}, {scenario.titleArabic}
         </p>
 
-        <div className={styles.scoreCircle}>
+        {IS_DEMO ? <p>Conversation scores, XP and speaking evidence are unchanged.</p> : <><div className={styles.scoreCircle}>
           <span className={styles.scoreGrade}>{grade.emoji}</span>
           <span className={styles.scorePercent}>{finalScore}%</span>
           <span className={styles.scoreLabel}>{grade.label}</span>
@@ -488,6 +495,7 @@ function CompleteView({ scenarioId, finalScore, onRetry, onNext, onBrowse }) {
             <span>{record?.score || finalScore}%</span>
           </div>
         </div>
+        </>}
 
         <div className={styles.vocabUsed}>
           <h3 className={styles.vocabTitle}>Vocabulary Practiced</h3>
@@ -552,10 +560,11 @@ function ConversationPracticeOverlay({ onClose }) {
   const handleComplete = useCallback(
     (score) => {
       if (activeScenarioId) {
+        if (IS_DEMO) dispatch(completeDemoCheck(`conversation:${activeScenarioId}`));
         dispatch(
           completeScenario({ scenarioId: activeScenarioId, score })
         );
-        setFinalScore(score);
+        setFinalScore(IS_DEMO ? null : score);
         setView('complete');
       }
     },
@@ -596,6 +605,7 @@ function ConversationPracticeOverlay({ onClose }) {
         )}
         {view === 'active' && activeScenarioId && (
           <ActiveView
+            key={activeScenarioId}
             scenarioId={activeScenarioId}
             onComplete={handleComplete}
             onBack={handleBrowse}

@@ -14,3 +14,7 @@
 
 .checkActions { border: 2px solid var(--border-gold); background: var(--surface-parchment); color: var(--ink-primary); padding: 12px; font: 15px/1.5 sans-serif; margin: 10px 0; }
 .checkActions button { padding: 8px; margin: 4px; background: var(--surface-parchment-light); color: var(--ink-primary); border: 2px solid var(--border-gold-dark); }
+.practice { background: var(--surface-parchment); color: var(--ink-primary); min-height: 100dvh; box-sizing: border-box; padding: 24px; font: 16px/1.5 sans-serif; }
+.practice h1 { font: bold 24px/1.4 sans-serif; }
+.practice button { display: block; padding: 12px; margin: 12px 0; background: var(--surface-parchment-light); color: var(--ink-primary); border: 2px solid var(--border-gold-dark); font: inherit; text-align: left; max-width: 100%; }
+.practice button:disabled { opacity: .6; }

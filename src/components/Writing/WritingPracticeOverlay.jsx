@@ -28,6 +28,9 @@ import {
   selectAverageScore,
 } from '../../store/slices/writingSlice.js';
 import styles from './WritingPracticeOverlay.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 // ─── Views ────────────────────────────────────────────────────────────────────
 
@@ -77,7 +80,9 @@ function getScoreClass(score) {
 
 function WritingPracticeOverlay({ onClose }) {
   const dispatch = useDispatch();
-  const currentLevel = useSelector(selectCurrentLevel);
+  const savedLevel = useSelector(selectCurrentLevel);
+  const [demoLevel, setDemoLevel] = useState(savedLevel);
+  const currentLevel = IS_DEMO ? demoLevel : savedLevel;
   const letterScores = useSelector(selectLetterScores);
   const wordScores = useSelector(selectWordScores);
   const phraseScores = useSelector(selectPhraseScores);
@@ -109,6 +114,7 @@ function WritingPracticeOverlay({ onClose }) {
   // ─── Level Select ───────────────────────────────────────────────────
 
   const handleSelectLevel = useCallback((levelId) => {
+    if (IS_DEMO) setDemoLevel(levelId);
     dispatch(setLevel(levelId));
     setItemIndex(0);
     setLastScore(null);
@@ -203,7 +209,7 @@ function WritingPracticeOverlay({ onClose }) {
             <h2 className={styles.title}>Arabic Writing Practice</h2>
             <p className={styles.titleArabic}>تمرين الكتابة العربية</p>
             {onClose && (
-              <button className={styles.closeBtn} onClick={onClose} data-testid="close-btn">
+              <button className={styles.closeBtn} onClick={onClose} data-testid="close-btn" aria-label="Close writing practice">
                 &times;
               </button>
             )}
@@ -257,7 +263,7 @@ function WritingPracticeOverlay({ onClose }) {
               {DIFFICULTY_LEVELS.find((l) => l.id === currentLevel)?.label}
             </span>
             {onClose && (
-              <button className={styles.closeBtn} onClick={onClose} data-testid="close-btn">
+              <button className={styles.closeBtn} onClick={onClose} data-testid="close-btn" aria-label="Close writing practice">
                 &times;
               </button>
             )}
@@ -280,6 +286,7 @@ function WritingPracticeOverlay({ onClose }) {
           </div>
 
           {/* Canvas */}
+          <DemoCheckActions key={currentItem.id} checkId={`writing:${currentItem.id}`} answer={display.arabic} onContinue={handleNext} onSkip={handleNext} onCompleteTrial={() => { dispatch(completeDemoCheck(`writing-session:${currentLevel}`)); setView(VIEW_SUMMARY); }} completeLabel="Complete this writing session for the demo" />
           <WritingCanvas
             key={canvasKeyRef.current}
             templateStrokes={templateStrokes}
@@ -289,7 +296,7 @@ function WritingPracticeOverlay({ onClose }) {
           />
 
           {/* Score feedback */}
-          {lastScore !== null && (
+          {!IS_DEMO && lastScore !== null && (
             <div className={`${styles.scoreFeedback} ${styles[getScoreClass(lastScore)]}`}>
               <span className={styles.scoreValue}>{lastScore}%</span>
               <span className={styles.scoreLabel}>{getScoreLabel(lastScore)}</span>
@@ -337,15 +344,15 @@ function WritingPracticeOverlay({ onClose }) {
       <div className={styles.overlay} data-testid="writing-overlay">
         <div className={styles.panel}>
           <div className={styles.header}>
-            <h2 className={styles.title}>Session Complete</h2>
+            <h2 className={styles.title}>{IS_DEMO ? 'Demo writing session ended' : 'Session Complete'}</h2>
             {onClose && (
-              <button className={styles.closeBtn} onClick={onClose} data-testid="close-btn">
+              <button className={styles.closeBtn} onClick={onClose} data-testid="close-btn" aria-label="Close writing practice">
                 &times;
               </button>
             )}
           </div>
 
-          <div className={styles.summaryGrid}>
+          {IS_DEMO ? <p>Writing scores and practice records are unchanged.</p> : <div className={styles.summaryGrid}>
             <div className={styles.summaryCard}>
               <span className={styles.summaryValue}>{sessionScores.length}</span>
               <span className={styles.summaryLabel}>Items Practiced</span>
@@ -364,7 +371,7 @@ function WritingPracticeOverlay({ onClose }) {
               </span>
               <span className={styles.summaryLabel}>Time Spent</span>
             </div>
-          </div>
+          </div>}
 
           <div className={styles.summaryActions}>
             <button

@@ -2,6 +2,9 @@ import { useState, useEffect, useMemo } from 'react';
 import { useSelector } from 'react-redux';
 import { generateWordSearch, checkSelection, getSelectionCells } from '../../utils/wordSearchGenerator.js';
 import styles from './WordSearch.module.css';
+import vocabulary from '../../data/vocabularyAll.js';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /**
  * WordSearch Component
@@ -20,7 +23,7 @@ import styles from './WordSearch.module.css';
  */
 export default function WordSearch({ onBack }) {
   const vocabularyState = useSelector((state) => state.vocabulary);
-  const allWords = vocabularyState.words || [];
+  const allWords = vocabularyState.words?.length ? vocabularyState.words : vocabulary;
 
   const [difficulty, setDifficulty] = useState(null);
   const [category, setCategory] = useState(null);
@@ -44,7 +47,7 @@ export default function WordSearch({ onBack }) {
 
   // Timer
   useEffect(() => {
-    if (!startTime || showCelebration) return;
+    if (IS_DEMO || !startTime || showCelebration) return;
 
     const interval = setInterval(() => {
       setElapsedTime(Math.floor((Date.now() - startTime) / 1000));
@@ -263,9 +266,9 @@ export default function WordSearch({ onBack }) {
       {/* Game header */}
       <div className={styles.gameHeader}>
         <div className={styles.gameInfo}>
-          <div className={styles.stat}>
+          {!IS_DEMO && <div className={styles.stat}>
             <span className={styles.statLabel}>Time:</span> {formatTime(elapsedTime)}
-          </div>
+          </div>}
           <div className={styles.stat}>
             <span className={styles.statLabel}>Found:</span> {foundWords.size} / {puzzle.wordPositions.length}
           </div>
@@ -275,6 +278,7 @@ export default function WordSearch({ onBack }) {
         </div>
       </div>
 
+      <DemoCheckActions key={`${category}:${difficulty}:${startTime}`} checkId={`mini-game:generated-word-search:${category}:${difficulty}`} answer={puzzle.wordPositions.map((word) => word.originalArabic).join(' · ')} onContinue={() => setShowCelebration(true)} onSkip={() => setShowCelebration(true)} onCompleteTrial={() => setShowCelebration(true)} completeLabel="Complete this game for the demo" />
       <div className={styles.gameContainer}>
         {/* Grid */}
         <div
@@ -333,13 +337,13 @@ export default function WordSearch({ onBack }) {
       {showCelebration && (
         <div className={styles.celebrationOverlay}>
           <div className={styles.celebrationPanel}>
-            <h2 className={styles.celebrationTitle}>🎉 Congratulations! 🎉</h2>
+            <h2 className={styles.celebrationTitle}>{IS_DEMO ? 'Demo generated word search ended' : 'Puzzle complete'}</h2>
             <p className={styles.celebrationText}>
-              You found all {puzzle.wordPositions.length} words!
+              {IS_DEMO ? 'This visit does not record learning.' : `You found all ${puzzle.wordPositions.length} words!`}
             </p>
-            <p className={styles.celebrationTime}>
+            {!IS_DEMO && <p className={styles.celebrationTime}>
               Time: {formatTime(elapsedTime)}
-            </p>
+            </p>}
             <div className={styles.celebrationActions}>
               <button onClick={handleStartGame} className={styles.pixelBtnGold}>
                 Play Again

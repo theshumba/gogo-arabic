@@ -2,6 +2,8 @@ import { useState, useEffect, useMemo } from 'react';
 import { useFormatArabic } from '../../hooks/useFormatArabic.js';
 import { PASSAGES, getPassagesByDifficulty } from '../../data/readingPassages.js';
 import styles from './ReadingExercise.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /**
  * ReadingExercise Component
@@ -90,8 +92,14 @@ export default function ReadingExercise({ onBack }) {
 
   const calculateScore = () => {
     if (!passage || answers.length === 0) return 0;
-    const correct = answers.filter((ans, idx) => ans === passage.questions[idx].correct).length;
+    const correct = answers.filter((ans, idx) => ans === passage.questions[idx].correctIndex).length;
     return Math.round((correct / passage.questions.length) * 100);
+  };
+
+  const advanceDemo = () => {
+    setSelectedAnswer(null);
+    if (currentQuestion < totalQuestions - 1) setCurrentQuestion((index) => index + 1);
+    else setShowResults(true);
   };
 
   if (!difficulty) {
@@ -147,13 +155,13 @@ export default function ReadingExercise({ onBack }) {
 
   if (showResults) {
     const score = calculateScore();
-    const correctCount = answers.filter((ans, idx) => ans === passage.questions[idx].correct).length;
+    const correctCount = answers.filter((ans, idx) => ans === passage.questions[idx].correctIndex).length;
 
     return (
       <div className={styles.container}>
         <div className={styles.resultsPanel}>
-          <h2 className={styles.resultsTitle}>Results</h2>
-          <div className={styles.scoreDisplay}>
+          <h2 className={styles.resultsTitle}>{IS_DEMO ? 'Demo reading visited' : 'Results'}</h2>
+          {IS_DEMO ? <p>No reading score is saved.</p> : <><div className={styles.scoreDisplay}>
             <div className={styles.scoreNumber}>{score}%</div>
             <div className={styles.scoreDetails}>
               {correctCount} out of {totalQuestions} correct
@@ -163,7 +171,7 @@ export default function ReadingExercise({ onBack }) {
           <div className={styles.answerReview}>
             {passage.questions.map((q, idx) => {
               const userAnswer = answers[idx];
-              const isCorrect = userAnswer === q.correct;
+              const isCorrect = userAnswer === q.correctIndex;
 
               return (
                 <div key={idx} className={styles.reviewItem}>
@@ -177,13 +185,15 @@ export default function ReadingExercise({ onBack }) {
                   </div>
                   {!isCorrect && (
                     <div className={styles.correctAnswerHint}>
-                      Correct: {q.options[q.correct]}
+                      Correct: {q.options[q.correctIndex]}
                     </div>
                   )}
                 </div>
               );
             })}
           </div>
+
+          </>}
 
           <div className={styles.resultsActions}>
             {currentPassageIndex < passages.length - 1 && (
@@ -225,7 +235,7 @@ export default function ReadingExercise({ onBack }) {
       <div className={styles.passageHeader}>
         <h2 className={styles.passageTitle}>{passage.title}</h2>
         <h3 className={styles.passageTitleArabic}>{formatArabic(passage.titleArabic)}</h3>
-        <div className={styles.difficultyBadge}>Level {passage.difficulty}</div>
+        <div className={styles.difficultyBadge}>Level {passage.cefrLevel}</div>
       </div>
 
       {/* Arabic passage */}
@@ -234,20 +244,20 @@ export default function ReadingExercise({ onBack }) {
           translation/transliteration) is exactly the free-text surface session
           replay must NOT scrape. */}
       <div className={`${styles.passageBox} ph-no-capture`}>
-        <p className={styles.arabicText}>{formatArabic(passage.arabic)}</p>
+        <p className={styles.arabicText}>{formatArabic(passage.textArabic)}</p>
 
         {/* Toggle buttons */}
         <div className={styles.toggleButtons}>
           <button onClick={() => setShowTranslation(!showTranslation)} className={styles.pixelBtnDark}>
             {showTranslation ? 'Hide' : 'Show'} Translation (T)
           </button>
-          <button onClick={() => setShowTransliteration(!showTransliteration)} className={styles.pixelBtnDark}>
+          {passage.transliteration && <button onClick={() => setShowTransliteration(!showTransliteration)} className={styles.pixelBtnDark}>
             {showTransliteration ? 'Hide' : 'Show'} Transliteration
-          </button>
+          </button>}
         </div>
 
         {showTranslation && (
-          <p className={styles.translationText}>{passage.english}</p>
+          <p className={styles.translationText}>{passage.textEnglish}</p>
         )}
 
         {showTransliteration && (
@@ -257,6 +267,7 @@ export default function ReadingExercise({ onBack }) {
 
       {/* Question */}
       <div className={styles.questionBox}>
+        <DemoCheckActions key={`${passage.id}:${currentQuestion}`} checkId={`reading-exercise:${passage.id}:question:${currentQuestion}`} answer={question.options[question.correctIndex]} onContinue={advanceDemo} onSkip={advanceDemo} onCompleteTrial={() => setShowResults(true)} completeLabel="Complete this reading for the demo" />
         <p className={styles.questionText}>
           Question {currentQuestion + 1}: {question.question}
         </p>

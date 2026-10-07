@@ -1404,5 +1404,7 @@ export function getPassageCountByLevel() {
 // Compatibility aliases for pre-existing ReadingExercise component
 export const PASSAGES = READING_PASSAGES;
 export function getPassagesByDifficulty(difficulty) {
-  return getPassagesByCefrLevel(difficulty);
+  if (difficulty === 'all') return READING_PASSAGES;
+  const legacyLevels = { 1: 'A1', 2: 'A2', 3: 'B1', 4: 'B2' };
+  return getPassagesByCefrLevel(legacyLevels[difficulty] || difficulty);
 }

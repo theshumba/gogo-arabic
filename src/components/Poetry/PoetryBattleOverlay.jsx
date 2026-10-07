@@ -37,6 +37,9 @@ import { getPoemById } from '../../data/poems.js';
 import { EventBus } from '../../utils/eventBus.js';
 import { EVENTS } from '../../utils/eventBusTypes.js';
 import styles from './PoetryBattleOverlay.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import { POETRY_DEMO_PREVIEWS } from '../../services/poetryPreview.js';
 
 /**
  * PoetryBattleOverlay — renders when a poetry battle is active.
@@ -62,6 +65,10 @@ export default function PoetryBattleOverlay({ npcAccuracy = 0.7 }) {
     console.error('[PoetryBattleOverlay] Poem not found:', battle.poemId);
     return null;
   }
+  if (IS_DEMO && !POETRY_DEMO_PREVIEWS.has(poem.id)) return <div className={styles.overlay}><div className={styles.poemContainer}>
+    <p>This draft is held for content review. Its text and attribution are unverified.</p>
+    <button onClick={() => { dispatch(endPoetryBattle({ demo: true })); EventBus.emit(EVENTS.POETRY_BATTLE_END); }}>Complete this trial for the demo</button>
+  </div></div>;
 
   return (
     <BattleContent
@@ -130,7 +137,7 @@ function BattleContent({
 
     // Collect reward info before dispatching endPoetryBattle
     const rewards = [];
-    if (won) {
+    if (won && !IS_DEMO) {
       rewards.push('50 XP earned');
       dispatch(addXP(50));
 
@@ -166,6 +173,7 @@ function BattleContent({
     }
 
     dispatch(endPoetryBattle({ won, playerScore, npcScore }));
+    if (IS_DEMO) EventBus.emit(EVENTS.POETRY_BATTLE_END);
     setScoreResult({ playerScore, npcScore, won, rewards });
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [battle.status]);
@@ -189,6 +197,7 @@ function BattleContent({
       // After visual feedback delay, advance to next blank
       // This setTimeout is ONLY for visual feedback delay — not time pressure.
       // The player has already clicked; we're just showing them the result.
+      if (IS_DEMO) return;
       setTimeout(() => {
         dispatch(advanceBlank());
       }, 600);
@@ -200,6 +209,11 @@ function BattleContent({
   const handleClose = useCallback(() => {
     EventBus.emit(EVENTS.POETRY_BATTLE_END);
   }, []);
+
+  const completeForDemo = () => {
+    dispatch(endPoetryBattle({ demo: true }));
+    EventBus.emit(EVENTS.POETRY_BATTLE_END);
+  };
 
   // Build flat blank map for rendering: blankIndex → answer info
   const answeredBlanks = {};
@@ -221,7 +235,7 @@ function BattleContent({
       >
         <div className={styles.poemContainer}>
           {/* Score panel */}
-          <div className={styles.scorePanel}>
+          {IS_DEMO ? <p>Text and attribution are unverified. Demo poetry practice saves no learning score.</p> : <div className={styles.scorePanel}>
             <div className={styles.scoreBlock}>
               <span className={styles.scoreLabel}>Your Score</span>
               <span className={styles.scoreValue}>
@@ -235,11 +249,13 @@ function BattleContent({
                 {scoreResult ? `${scoreResult.npcScore}/${battle.blanks.length}` : '?'}
               </span>
             </div>
-          </div>
+          </div>}
+
+          <DemoCheckActions key={currentBlankIndex} checkId={`poetry:${poem.id}:blank:${currentBlankIndex}`} answer={currentBlank?.correctWord} onContinue={() => dispatch(advanceBlank())} onSkip={() => dispatch(advanceBlank())} onCompleteTrial={completeForDemo} />
 
           {/* Poem header */}
           <div className={styles.poemTitle}>{poem.title}</div>
-          <div className={styles.poetName}>{poem.poet} — {poem.era}</div>
+          <div className={styles.poetName}>{poem.poet}, {poem.era}</div>
 
           {/* Poem lines with blanks */}
           {poem.lines.map((line, lineIdx) => (

@@ -26,6 +26,9 @@ import {
 } from '../../store/slices/readingSlice.js';
 import VocabTooltip from './VocabTooltip.jsx';
 import styles from './ReadingPassageOverlay.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 const CEFR_LEVELS = ['A1', 'A2', 'B1', 'B2'];
 const XP_PER_CORRECT = 10;
@@ -251,6 +254,7 @@ function QuestionsView({ passage, onComplete }) {
       </div>
 
       <div className={styles.questionCard}>
+        <DemoCheckActions key={currentQ} checkId={`reading:${passage.id}:question:${currentQ}`} answer={question.options[question.correctIndex]} onContinue={handleNext} onSkip={handleNext} onCompleteTrial={() => onComplete(null, null)} completeLabel="Complete this reading for the demo" />
         <div className={styles.questionText}>{question.question}</div>
         <div className={styles.questionArabic}>{question.questionArabic}</div>
 
@@ -299,14 +303,15 @@ function CompleteView({ passage, score, correctCount, totalQuestions, onBack }) 
   return (
     <div className={styles.completeContainer}>
       <div className={styles.completeCard}>
-        <h2 className={styles.completeTitle}>Reading Complete</h2>
+        <h2 className={styles.completeTitle}>{IS_DEMO ? 'Demo reading visited' : 'Reading Complete'}</h2>
 
-        <div className={styles.scoreDisplay}>{Math.round(score * 100)}%</div>
+        {IS_DEMO ? <p>Reading scores and learning records are unchanged.</p> : <><div className={styles.scoreDisplay}>{Math.round(score * 100)}%</div>
         <div className={styles.scoreSubtext}>
           {correctCount} of {totalQuestions} correct
         </div>
 
         <div className={styles.xpEarned}>+{xpEarned} XP</div>
+        </>}
 
         {vocabWords.length > 0 && (
           <div className={styles.wordsSection}>
@@ -372,6 +377,7 @@ export default function ReadingPassageOverlay({ onClose }) {
 
   const handleComplete = useCallback(
     (score, correctCount) => {
+      if (IS_DEMO) dispatch(completeDemoCheck(`reading:${passage.id}`));
       const wordsEncountered = (passage?.vocabularyHighlights || []).map((v) => v.wordId);
       dispatch(
         completePassage({
@@ -380,7 +386,7 @@ export default function ReadingPassageOverlay({ onClose }) {
           wordsEncountered,
         }),
       );
-      setScoreData({ score, correctCount, totalQuestions: passage.questions.length });
+      setScoreData({ score: IS_DEMO ? null : score, correctCount: IS_DEMO ? null : correctCount, totalQuestions: passage.questions.length });
       setView('complete');
     },
     [dispatch, passage],

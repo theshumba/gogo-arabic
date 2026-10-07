@@ -3,6 +3,9 @@ import { useDispatch } from 'react-redux';
 import CROSSWORD_PUZZLES from '../../data/miniGames/crosswordPuzzles.js';
 import { recordCrosswordScore } from '../../store/slices/miniGameSlice.js';
 import styles from './CrosswordGame.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /**
  * CrosswordGame — Phase 85 Arabic crossword puzzle.
@@ -77,6 +80,7 @@ export default function CrosswordGame({ onBack }) {
       const totalCells = puzzle.cells.length;
       const score = Math.max(0, (totalCells - revealedCount) * 100);
       dispatch(recordCrosswordScore({ puzzleId: puzzle.id, score }));
+      if (IS_DEMO) dispatch(completeDemoCheck(`mini-game:crossword:${puzzle.id}`));
     }
   };
 
@@ -232,6 +236,7 @@ export default function CrosswordGame({ onBack }) {
       </div>
 
       {/* Actions */}
+      <DemoCheckActions key={puzzle.id} checkId={`mini-game:crossword:${puzzle.id}`} answer={[...puzzle.cluesAcross, ...puzzle.cluesDown].map((clue) => `${clue.clue}: ${clue.answerArabic}`).join(' · ')} onContinue={() => setCompleted(true)} onSkip={() => setCompleted(true)} onCompleteTrial={() => setCompleted(true)} completeLabel="Complete this game for the demo" />
       <div className={styles.actions}>
         <button onClick={handleCheck} className={styles.goldBtn} disabled={completed}>
           Check Answers
@@ -246,7 +251,7 @@ export default function CrosswordGame({ onBack }) {
       {completed && (
         <div className={styles.overlay}>
           <div className={styles.overlayPanel}>
-            <h2 className={styles.overlayTitle}>Puzzle Complete!</h2>
+            <h2 className={styles.overlayTitle}>{IS_DEMO ? 'Demo crossword ended' : 'Puzzle Complete!'}</h2>
             <p className={styles.overlayText}>
               Hints used: {revealedCells.size} / {puzzle.cells.length} cells
             </p>

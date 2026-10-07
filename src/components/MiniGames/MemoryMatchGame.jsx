@@ -3,6 +3,9 @@ import { useDispatch } from 'react-redux';
 import MEMORY_MATCH_SETS from '../../data/miniGames/memoryMatchSets.js';
 import { recordMemoryScore } from '../../store/slices/miniGameSlice.js';
 import styles from './MemoryMatchGame.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /**
  * MemoryMatchGame — Phase 85 card-flipping memory game.
@@ -43,7 +46,7 @@ export default function MemoryMatchGame({ onBack }) {
 
   // Timer
   useEffect(() => {
-    if (!startTime || completed) return;
+    if (IS_DEMO || !startTime || completed) return;
     const id = setInterval(() => {
       setElapsed(Math.floor((Date.now() - startTime) / 1000));
     }, 1000);
@@ -56,6 +59,7 @@ export default function MemoryMatchGame({ onBack }) {
       setCompleted(true);
       const time = Math.floor((Date.now() - startTime) / 1000);
       dispatch(recordMemoryScore({ setId: selectedSet.id, time }));
+      if (IS_DEMO) dispatch(completeDemoCheck(`mini-game:memory:${selectedSet.id}`));
     }
   }, [matchedPairs, cards, startTime, selectedSet, dispatch]);
 
@@ -196,6 +200,8 @@ export default function MemoryMatchGame({ onBack }) {
 
   // ─── Game screen ─────────────────────────────────────────────
   const { cols } = GRID_SIZES[gridSize];
+  const finishDemo = () => { dispatch(completeDemoCheck(`mini-game:memory:${selectedSet.id}`)); setCompleted(true); };
+  const demoAnswer = cards.filter((card) => card.isArabic).map((card) => `${card.text} = ${cards.find((other) => !other.isArabic && other.pairId === card.pairId)?.text}`).join(' · ');
 
   return (
     <div className={styles.container}>
@@ -205,8 +211,10 @@ export default function MemoryMatchGame({ onBack }) {
         <span className={styles.infoPiece}>
           Pairs: {matchedPairs.size}/{cards.length / 2}
         </span>
-        <span className={styles.infoPiece}>{formatTime(elapsed)}</span>
+        {!IS_DEMO && <span className={styles.infoPiece}>{formatTime(elapsed)}</span>}
       </div>
+
+      <DemoCheckActions key={`${selectedSet.id}:${gridSize}`} checkId={`mini-game:memory:${selectedSet.id}`} answer={demoAnswer} onContinue={finishDemo} onSkip={finishDemo} onCompleteTrial={finishDemo} completeLabel="Complete this game for the demo" />
 
       {/* Card grid */}
       <div
@@ -249,8 +257,8 @@ export default function MemoryMatchGame({ onBack }) {
       {completed && (
         <div className={styles.overlay}>
           <div className={styles.overlayPanel}>
-            <h2 className={styles.overlayTitle}>All Pairs Matched!</h2>
-            <div className={styles.resultStats}>
+            <h2 className={styles.overlayTitle}>{IS_DEMO ? 'Demo memory game ended' : 'All Pairs Matched!'}</h2>
+            {IS_DEMO ? <p>No memory score or completion time is saved.</p> : <div className={styles.resultStats}>
               <div className={styles.resultStat}>
                 <span className={styles.resultNum}>{formatTime(elapsed)}</span>
                 <span className={styles.resultLabel}>Time</span>
@@ -259,7 +267,7 @@ export default function MemoryMatchGame({ onBack }) {
                 <span className={styles.resultNum}>{moves}</span>
                 <span className={styles.resultLabel}>Moves</span>
               </div>
-            </div>
+            </div>}
             <div className={styles.overlayActions}>
               <button onClick={() => startGame(selectedSet, gridSize)} className={styles.goldBtn}>
                 Play Again

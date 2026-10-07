@@ -3,6 +3,9 @@ import { useDispatch } from 'react-redux';
 import WORD_SEARCH_PUZZLES from '../../data/miniGames/wordSearchPuzzles.js';
 import { recordWordSearchScore } from '../../store/slices/miniGameSlice.js';
 import styles from './WordSearchGame.module.css';
+import { IS_DEMO } from '../../services/playMode.js';
+import { completeDemoCheck } from '../../store/slices/demoSlice.js';
+import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 
 /**
  * WordSearchGame — Phase 85 pre-built Arabic word search puzzles.
@@ -30,7 +33,7 @@ export default function WordSearchGame({ onBack }) {
 
   // Timer
   useEffect(() => {
-    if (!startTime || completed) return;
+    if (IS_DEMO || !startTime || completed) return;
     const id = setInterval(() => {
       setElapsed(Math.floor((Date.now() - startTime) / 1000));
     }, 1000);
@@ -44,6 +47,7 @@ export default function WordSearchGame({ onBack }) {
       const timeBonus = Math.max(0, 300 - elapsed);
       const score = foundWords.size * 100 + timeBonus;
       dispatch(recordWordSearchScore({ puzzleId: selectedPuzzle.id, score }));
+      if (IS_DEMO) dispatch(completeDemoCheck(`mini-game:word-search:${selectedPuzzle.id}`));
     }
   }, [foundWords, selectedPuzzle, elapsed, dispatch]);
 
@@ -186,13 +190,14 @@ export default function WordSearchGame({ onBack }) {
     <div className={styles.container}>
       {/* Info bar */}
       <div className={styles.infoBar}>
-        <span className={styles.infoPiece}>Time: {formatTime(elapsed)}</span>
+        {!IS_DEMO && <span className={styles.infoPiece}>Time: {formatTime(elapsed)}</span>}
         <span className={styles.infoPiece}>
           Found: {foundWords.size}/{selectedPuzzle.words.length}
         </span>
         <span className={styles.infoPiece}>{selectedPuzzle.title}</span>
       </div>
 
+      <DemoCheckActions key={selectedPuzzle.id} checkId={`mini-game:word-search:${selectedPuzzle.id}`} answer={selectedPuzzle.words.map((word) => `${word.arabic}, row ${word.startRow + 1}, column ${word.startCol + 1}, ${word.direction}`).join(' · ')} onContinue={() => setCompleted(true)} onSkip={() => setCompleted(true)} onCompleteTrial={() => setCompleted(true)} completeLabel="Complete this game for the demo" />
       <div className={styles.gameArea}>
         {/* Grid */}
         <div
@@ -246,9 +251,9 @@ export default function WordSearchGame({ onBack }) {
       {completed && (
         <div className={styles.overlay}>
           <div className={styles.overlayPanel}>
-            <h2 className={styles.overlayTitle}>All Words Found!</h2>
+            <h2 className={styles.overlayTitle}>{IS_DEMO ? 'Demo word search ended' : 'All Words Found!'}</h2>
             <p className={styles.overlayText}>
-              Time: {formatTime(elapsed)} | Score: {foundWords.size * 100 + Math.max(0, 300 - elapsed)}
+              {IS_DEMO ? 'No word-search score or completion time is saved.' : `Time: ${formatTime(elapsed)} | Score: ${foundWords.size * 100 + Math.max(0, 300 - elapsed)}`}
             </p>
             <div className={styles.overlayActions}>
               <button onClick={() => startGame(selectedPuzzle)} className={styles.goldBtn}>Play Again</button>

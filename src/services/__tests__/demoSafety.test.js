@@ -1,10 +1,12 @@
 import { describe, it, expect, vi } from 'vitest';
-import { scopedStorage, resolvePlayMode } from '../playMode.js';
+import { scopedStorage, resolvePlayMode, modeURL } from '../playMode.js';
 import { createDemoGuard } from '../../store/demoGuard.js';
 import { findSafeArrival } from '../../game/systems/safeArrival.js';
 import { configureStore } from '@reduxjs/toolkit';
 import battleReducer, { startBattle, endBattle, recordArabicUsed } from '../../store/slices/battleSlice.js';
 import demoReducer from '../../store/slices/demoSlice.js';
+import poetryReducer, { startPoetryBattle, endPoetryBattle, submitPlayerAnswer } from '../../store/slices/poetrySlice.js';
+import miniGameReducer, { recordNumberScore, selectMiniGameStats } from '../../store/slices/miniGameSlice.js';
 
 describe('owner demo boundaries', () => {
   it('keeps normal keys byte-for-byte intact through demo reads, writes and reset', () => {
@@ -29,10 +31,15 @@ describe('owner demo boundaries', () => {
     expect(resolvePlayMode({ search: '' }, session)).toBe('normal');
   });
 
+  it('keeps the mode separate from an activity or battle query and fragment', () => {
+    expect(modeURL('demo', 'demo-practice?activity=reading')).toBe('/demo-practice?activity=reading&mode=demo');
+    expect(modeURL('demo', 'battle?boss=oasis_spirit&mode=normal#answers')).toBe('/battle?boss=oasis_spirit&mode=demo#answers');
+  });
+
   it('cannot turn answers or skips into learning, achievements, scores or review sync', () => {
     const next = vi.fn();
     const run = createDemoGuard(true)({})(next);
-    for (const type of ['vocabulary/updateFsrsCard', 'alphabetProgress/recordPractice', 'achievements/unlock', 'cefrProgress/setCefrLevel', 'placement/recordPlacementResult', 'player/incrementWordsLearned', 'player/addXP', 'quests/recordQuizPassed', 'analyticsEventQueue/enqueue']) run({ type });
+    for (const type of ['vocabulary/updateFsrsCard', 'alphabetProgress/recordPractice', 'achievements/unlock', 'cefrProgress/setCefrLevel', 'placement/recordPlacementResult', 'player/incrementWordsLearned', 'player/addXP', 'quests/recordQuizPassed', 'analyticsEventQueue/enqueue', 'miniGames/recordNumberScore', 'skillTree/addSkillXP', 'poetry/submitPlayerAnswer']) run({ type });
     expect(next).not.toHaveBeenCalled();
     run({ type: 'quests/completeQuest', payload: 'words_of_oasis' });
     run({ type: 'demo/completeDemoCheck', payload: 'trial:palm-village' });
@@ -67,5 +74,28 @@ describe('owner demo boundaries', () => {
 
   it('refuses a world with no safe arrival', () => {
     expect(() => findSafeArrival({ width: 4, height: 4, preferred: { x: 1, y: 1 }, isBlocked: () => true })).toThrow('no safe arrival');
+  });
+
+  it('finishes demo poetry once without answer accuracy or a scored history', () => {
+    const store = configureStore({ reducer: { poetry: poetryReducer, demo: demoReducer }, middleware: (getDefault) => getDefault().concat(createDemoGuard(true)) });
+    store.dispatch(startPoetryBattle({ poemId: 'poem_mutanabbi_01', poetId: 'demo', blanks: [] }));
+    store.dispatch(submitPlayerAnswer({ blankIndex: 0, wordId: 'revealed', isCorrect: true }));
+    expect(store.getState().poetry.activeBattle.playerAnswers).toEqual([]);
+    store.dispatch(endPoetryBattle({ won: true, playerScore: 100, npcScore: 0 }));
+    const first = store.getState();
+    expect(first.poetry.activeBattle).toBeNull();
+    expect(first.poetry.completedBattles).toEqual([]);
+    expect(first.demo.completedChecks['poetry:poem_mutanabbi_01'].evidence).toBe('demo-only');
+    store.dispatch(endPoetryBattle({ won: true, playerScore: 100 }));
+    expect(store.getState().demo.completedChecks).toEqual(first.demo.completedChecks);
+  });
+
+  it('reads the established campaign miniGame save key and blocks demo scores', () => {
+    const normal = configureStore({ reducer: { miniGame: miniGameReducer } });
+    normal.dispatch(recordNumberScore({ score: 100, correct: 2 }));
+    expect(selectMiniGameStats(normal.getState()).totalGamesPlayed).toBe(1);
+    const demo = configureStore({ reducer: { miniGame: miniGameReducer }, middleware: (getDefault) => getDefault().concat(createDemoGuard(true)) });
+    demo.dispatch(recordNumberScore({ score: 100, correct: 2 }));
+    expect(selectMiniGameStats(demo.getState()).totalGamesPlayed).toBe(0);
   });
 });

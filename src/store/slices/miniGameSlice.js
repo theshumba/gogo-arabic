@@ -105,7 +105,8 @@ function _updateFavorite(state, gameName) {
 }
 
 // ─── Selectors ─────────────────────────────────────────────────
-const selectMiniGameRoot = (state) => state.miniGames;
+// The campaign persists the established singular key; older isolated tests use plural.
+const selectMiniGameRoot = (state) => state.miniGame || state.miniGames || initialState;
 
 export const selectMiniGameStats = createSelector(
   [selectMiniGameRoot],

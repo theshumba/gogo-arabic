@@ -1,0 +1,54 @@
+{
+  "browser": "Firefox",
+  "viewport": [
+    390,
+    844
+  ],
+  "readings": [
+    "a1_001",
+    "b2_001"
+  ],
+  "writingLevels": [
+    "isolated",
+    "connected",
+    "phrases"
+  ],
+  "conversations": [
+    "oasis_greeting_001",
+    "library_books_001",
+    "market_price_001",
+    "bedouin_hospitality_001",
+    "palace_greeting_001",
+    "mountain_directions_001",
+    "port_ships_001",
+    "oasis_wonder_001"
+  ],
+  "poetry": [
+    "poem_mutanabbi_01",
+    "poem_abu_tammam_01",
+    "poem_buhturi_01",
+    "poem_labid_01"
+  ],
+  "poetryHeldForReview": 6,
+  "miniGames": [
+    "Number Challenge",
+    "Memory Match",
+    "Crossword",
+    "Word Search"
+  ],
+  "legacyReadingRoute": true,
+  "generatedWordSearch": true,
+  "skillDescriptions": [
+    30,
+    30,
+    30,
+    30,
+    30,
+    30
+  ],
+  "reloadMidConversation": true,
+  "noLearningEvidence": true,
+  "normalSaveUnchanged": true,
+  "errors": [],
+  "screenshots": "/tmp/gogo-demo-practice"
+}

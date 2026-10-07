@@ -94,7 +94,9 @@ export default function DemoControls({ phaserRef }) {
         <div className={styles.row}><button onClick={() => dispatch(setPaused(!paused))}>{paused ? 'Resume time' : 'Freeze time'}</button><span>{clock}</span><button onClick={() => dispatch(advanceTime(360))}>Advance six hours</button></div>
         <button onClick={() => { replenishDemo(store); setMessage('Demo coins and craft supplies replenished.'); }}>Replenish demo supplies</button>
         <button onClick={() => { dispatch(setDemoToolsOpen(false)); dispatch(openRecipeBook()); }}>Open craft activities</button>
-        <div className={styles.row}>{[['alphabet', 'Open alphabet'], ['grammar', 'Open grammar'], ['battle', 'Open word duel']].map(([path, label]) => <button key={path} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', path)); }}>{label}</button>)}</div>
+        <div className={styles.row}>{[['alphabet', 'Open alphabet'], ['grammar', 'Open grammar'], ['battle', 'Open word duel'], ['skill-tree', 'Preview skill trees']].map(([path, label]) => <button key={path} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', path)); }}>{label}</button>)}</div>
+        <div className={styles.row}>{['reading', 'writing', 'conversation', 'poetry'].map((activity) => <button key={activity} onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', `demo-practice?activity=${activity}`)); }}>Open {activity} practice</button>)}</div>
+        <button onClick={async () => { dispatch(setDemoToolsOpen(false)); await persistor.flush(); window.location.assign(modeURL('demo', 'mini-games/arcade')); }}>Open mini-games</button>
         <button onClick={async () => { await persistor.flush(); window.location.assign(modeURL('demo')); }}>Title and recovery</button>
         {message && <p role="status">{message}</p>}
       </div>
