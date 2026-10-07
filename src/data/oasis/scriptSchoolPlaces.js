@@ -11,12 +11,13 @@ const front=(id,x,y,to,ax,ay,big=false)=>art(id,big?'scholars-house-2story-a':'s
 const inside=(id,w,h,objects,people=[])=>({name:SCRIPT_NAMES[id],districtId,w,h,interior:true,floor:'wood',start:{x:Math.floor(w/2),y:h-4,dir:'up'},ground:Array(h).fill('.'.repeat(w)),objects,people});
 function ground(w,h,paths){const a=Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>x<2||y<2||x>=w-2||y>=h-2?'B':'.'));for(const[x,y,ww,hh]of paths)for(let dy=0;dy<hh;dy++)for(let dx=0;dx<ww;dx++)a[y+dy][x+dx]='p';return a.map(r=>r.join(''));}
 export const SCRIPT_SPACES={
- scriptcourt:{name:SCRIPT_NAMES.scriptcourt,districtId,w:60,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:30,y:29,dir:'up'},boundaryOpenings:[{x:27,y:35,w:7,h:9},{x:0,y:25,w:7,h:7}],ground:ground(60,44,[[27,17,7,27],[0,26,49,5],[8,20,42,4],[9,12,4,18],[44,18,4,12]]),objects:[
+ scriptcourt:{name:SCRIPT_NAMES.scriptcourt,districtId,w:60,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:30,y:29,dir:'up'},boundaryOpenings:[{x:27,y:35,w:7,h:9},{x:0,y:25,w:7,h:7},{x:53,y:25,w:7,h:7}],ground:ground(60,44,[[27,17,7,27],[0,26,49,5],[8,20,42,4],[9,12,4,18],[44,18,4,12],[48,26,12,5]]),objects:[
   front('script-class-front',27,8,'scriptclass',13,16,true),front('vowel-room-front',8,17,'vowelroom',11,14),front('letter-workshop-front',44,17,'letterworkshop',12,14),front('script-home-front',8,7,'scripthome',10,12),
   art('school-lesson-board','script-lesson-board',28,24,4,3,{activity:'script-intro'}),
   ...study('scriptcourt',35,29),art('school-bench','scholars-bench',22,27,2),
   ...[[4,9],[20,8],[51,12],[49,34],[12,35]].map(([x,y],i)=>({id:'script-palm:'+i,kind:'palm',x,y,w:2})),
   {id:'script-catalogue-return',kind:'exit',x:30,y:36,solid:false,warp:{to:'cataloguehall',x:39,y:24,dir:'left'}},
+  {id:'script-observatory-path',kind:'exit',x:55,y:28,solid:false,requires:['scriptPassed'],gateLabel:'The Observatory',gateMessage:'Finish Tasnim’s Script School trial before following this path.',warp:{to:'observatorycourt',x:8,y:32,dir:'right'}},
   {id:'script-garden-path',kind:'exit',x:3,y:28,solid:false,warp:{to:'practicegarden',x:33,y:24,dir:'left'}},
  ],people:[{id:'tasnimteacher',x:33,y:25,dir:'left',activity:'script-master'}]},
  practicegarden:{name:SCRIPT_NAMES.practicegarden,districtId,w:48,h:36,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:33,y:24,dir:'left'},boundaryOpenings:[{x:41,y:22,w:7,h:7}],ground:ground(48,36,[[7,23,41,5],[13,13,5,14],[28,13,5,14]]),objects:[

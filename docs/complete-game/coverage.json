@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Sixty-eight native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue and Script School are connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Seventy-four native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School and Observatory are connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -3202,6 +3202,10 @@
             "to": "ancient_library:catalogue:catalogue-hall"
           },
           {
+            "id": "script-observatory-path",
+            "to": "ancient_library:observatory:observatory-court"
+          },
+          {
             "id": "script-garden-path",
             "to": "ancient_library:script:practice-garden"
           }
@@ -3307,14 +3311,146 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "ancient_library:observatory:observatory-court",
+        "districtId": "ancient_library:observatory",
+        "people": [
+          "haniobserver"
+        ],
+        "portals": [
+          {
+            "id": "observatory-stairs-front:door:31",
+            "to": "ancient_library:observatory:roof-stairs"
+          },
+          {
+            "id": "observatory-record-front:door:11",
+            "to": "ancient_library:observatory:record-room"
+          },
+          {
+            "id": "observatory-workshop-front:door:50",
+            "to": "ancient_library:observatory:instrument-workshop"
+          },
+          {
+            "id": "observatory-lodging-front:door:50",
+            "to": "ancient_library:observatory:reader-lodging"
+          },
+          {
+            "id": "observatory-school-return",
+            "to": "ancient_library:script:school-court"
+          }
+        ],
+        "supports": [
+          "observatory-study-table:observatorycourt"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:observatory:roof-stairs",
+        "districtId": "ancient_library:observatory",
+        "people": [
+          "ferialreader"
+        ],
+        "portals": [
+          {
+            "id": "roof-stairs-up",
+            "to": "ancient_library:observatory:observation-roof"
+          },
+          {
+            "id": "roofstairs-court-return",
+            "to": "ancient_library:observatory:observatory-court"
+          }
+        ],
+        "supports": [
+          "hamza-study-table",
+          "observatory-study-table:roofstairs"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:observatory:observation-roof",
+        "districtId": "ancient_library:observatory",
+        "people": [
+          "munirreader"
+        ],
+        "portals": [
+          {
+            "id": "observation-roof-down",
+            "to": "ancient_library:observatory:roof-stairs"
+          }
+        ],
+        "supports": [
+          "roof-report-table",
+          "observatory-study-table:observationroof"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:observatory:record-room",
+        "districtId": "ancient_library:observatory",
+        "people": [
+          "sawsanscribe"
+        ],
+        "portals": [
+          {
+            "id": "observatory-record-return",
+            "to": "ancient_library:observatory:observatory-court"
+          }
+        ],
+        "supports": [
+          "observation-record-table:star",
+          "observation-record-table:cloud",
+          "observation-record-table:lamp",
+          "observatory-study-table:observationrecords"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:observatory:instrument-workshop",
+        "districtId": "ancient_library:observatory",
+        "people": [
+          "ridamaker"
+        ],
+        "portals": [
+          {
+            "id": "instrument-court-return",
+            "to": "ancient_library:observatory:observatory-court"
+          }
+        ],
+        "supports": [
+          "observatory-study-table:instrumentworkshop"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:observatory:reader-lodging",
+        "districtId": "ancient_library:observatory",
+        "people": [],
+        "portals": [
+          {
+            "id": "observer-lodging-return",
+            "to": "ancient_library:observatory:observatory-court"
+          }
+        ],
+        "supports": [
+          "observer-personal-table",
+          "observatory-study-table:readerlodging"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "320 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "349 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School and twenty-nine Observatory models. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -3563,6 +3699,43 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "observatory": {
+      "source": "src/data/oasis/observatoryPlaces.js",
+      "curriculum": "src/data/oasis/observatoryCurriculum.js",
+      "story": "src/data/oasis/observatory.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 5,
+      "newDefinitions": 15,
+      "nativeDistinctWords": 166,
+      "developmentModels": 29,
+      "save": "bounded additive oasisJourney.observatory; older backups default it",
+      "activities": [
+        "uncover and centre a comparison frame",
+        "three actual rooftop recorded-view visits",
+        "twelve conversational turns with actual repeats and familiar writing",
+        "three claims separated into supported observations and unproven interpretations",
+        "published court display and changed record desks",
+        "remembered roof and scribe returns",
+        "four supported hamza comparisons",
+        "stair margin discovery and changeable lodging drawing",
+        "independent demo stage skips, reveal, trial and scoped reset"
+      ],
+      "trial": "actual Script School pass, published records, four supported examples, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/observatory-evidence.json",
+      "readerEvidence": "docs/complete-game/observatory-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/observatory-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/observatory-build-evidence.json",
+      "assessment": "authored recorded-view practice, no live astronomical measurement, historical reconstruction, speech score or unfamiliar-transfer claim",
+      "remaining": [
+        "Archives, Library scholar/page and regional depth",
+        "35 further Oasis definitions and regional depth",
+        "qualified/native and owner review, human learner assessment"
+      ],
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
     "scriptSchool": {
       "source": "src/data/oasis/scriptSchoolPlaces.js",
       "curriculum": "src/data/oasis/scriptSchoolCurriculum.js",
@@ -3712,7 +3885,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Sixty-eight native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Seventy-four native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

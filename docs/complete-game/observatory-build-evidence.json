@@ -1,0 +1,29 @@
+{
+  "browser": "Firefox",
+  "localProductionBuild": true,
+  "buildVersion": "8293d9aa79ee",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "twelveTurnsThreeActualRepeatsAndWrittenReplies": true,
+  "actualRenderedFirstConfirmationPositions": [
+    1,
+    0,
+    1
+  ],
+  "allNativePlaces": 74,
+  "framePreparedAndThreeActualViews": true,
+  "threeCheckedClaimsAndPublishedDisplay": true,
+  "rememberedReturnsHamzaRevealMarginAndPersonalDrawing": true,
+  "trialReloadIndependentSkipsAndScopedReset": true,
+  "resetPreservesScriptSchoolAndFirstPage": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 694,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "broaderRunContext": "Earlier district activities were exercised before the Observatory addition; this run revisits all 74 places and the Observatory activities.",
+  "qualifiedLanguageAndHumanLearnerReview": "pending",
+  "manualPhoneSceneInspection": "The published display and all three drawings are visible together beside Hani in the final phone capture. Beginner frame/hamza and reader writing screens were also inspected."
+}

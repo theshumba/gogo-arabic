@@ -1,0 +1,187 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 29,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "najm",
+      "duration": 0.730068,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/najm.wav"
+    },
+    {
+      "id": "samaa",
+      "duration": 0.910839,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/samaa.wav"
+    },
+    {
+      "id": "layl",
+      "duration": 0.750204,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/layl.wav"
+    },
+    {
+      "id": "nahar",
+      "duration": 0.846304,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/nahar.wav"
+    },
+    {
+      "id": "sabahTime",
+      "duration": 0.974512,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/sabahTime.wav"
+    },
+    {
+      "id": "masa",
+      "duration": 0.912336,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/masa.wav"
+    },
+    {
+      "id": "daw",
+      "duration": 0.727891,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/daw.wav"
+    },
+    {
+      "id": "zalam",
+      "duration": 0.744354,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/zalam.wav"
+    },
+    {
+      "id": "sath",
+      "duration": 0.828934,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/sath.wav"
+    },
+    {
+      "id": "daraj",
+      "duration": 0.762404,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/daraj.wav"
+    },
+    {
+      "id": "marsad",
+      "duration": 0.726349,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marsad.wav"
+    },
+    {
+      "id": "rasm",
+      "duration": 0.767166,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/rasm.wav"
+    },
+    {
+      "id": "mulahaza",
+      "duration": 0.958549,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mulahaza.wav"
+    },
+    {
+      "id": "sual",
+      "duration": 0.899229,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/sual.wav"
+    },
+    {
+      "id": "jawab",
+      "duration": 0.953152,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/jawab.wav"
+    },
+    {
+      "id": "obWhat",
+      "duration": 0.911746,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obWhat.wav"
+    },
+    {
+      "id": "obStar",
+      "duration": 1.172063,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obStar.wav"
+    },
+    {
+      "id": "obMoon",
+      "duration": 1.251927,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obMoon.wav"
+    },
+    {
+      "id": "obCloud",
+      "duration": 1.206893,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obCloud.wav"
+    },
+    {
+      "id": "obRain",
+      "duration": 1.228707,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obRain.wav"
+    },
+    {
+      "id": "obLamp",
+      "duration": 1.472517,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obLamp.wav"
+    },
+    {
+      "id": "obClearStar",
+      "duration": 1.498231,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obClearStar.wav"
+    },
+    {
+      "id": "obClearMoon",
+      "duration": 1.397551,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obClearMoon.wav"
+    },
+    {
+      "id": "obBigCloud",
+      "duration": 1.560272,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obBigCloud.wav"
+    },
+    {
+      "id": "obSmallCloud",
+      "duration": 1.629932,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obSmallCloud.wav"
+    },
+    {
+      "id": "obSmallLamp",
+      "duration": 1.806576,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obSmallLamp.wav"
+    },
+    {
+      "id": "obBigLamp",
+      "duration": 1.736916,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obBigLamp.wav"
+    },
+    {
+      "id": "obClearDrawing",
+      "duration": 1.509252,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obClearDrawing.wav"
+    },
+    {
+      "id": "obBeautifulSky",
+      "duration": 1.467392,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/obBeautifulSky.wav"
+    }
+  ],
+  "sourceBuild": "8293d9aa79ee"
+}

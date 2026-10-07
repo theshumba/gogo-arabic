@@ -1,0 +1,234 @@
+{
+  "najm": {
+    "file": "najm.wav",
+    "ar": "نَجْمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma نجم; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "samaa": {
+    "file": "samaa.wav",
+    "ar": "سَمَاءٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma سماء; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "layl": {
+    "file": "layl.wav",
+    "ar": "لَيْلٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ليل; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nahar": {
+    "file": "nahar.wav",
+    "ar": "نَهَارٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma نهار; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sabahTime": {
+    "file": "sabahTime.wav",
+    "ar": "صَبَاحٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma صباح; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "masa": {
+    "file": "masa.wav",
+    "ar": "مَسَاءٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مساء; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "daw": {
+    "file": "daw.wav",
+    "ar": "ضَوْءٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ضوء; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "zalam": {
+    "file": "zalam.wav",
+    "ar": "ظَلَامٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ظلام; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sath": {
+    "file": "sath.wav",
+    "ar": "سَطْحٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma سطح; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "daraj": {
+    "file": "daraj.wav",
+    "ar": "دَرَجٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma درج; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "marsad": {
+    "file": "marsad.wav",
+    "ar": "مَرْصَدٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مرصد; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "rasm": {
+    "file": "rasm.wav",
+    "ar": "رَسْمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma رسم; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mulahaza": {
+    "file": "mulahaza.wav",
+    "ar": "مُلَاحَظَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ملاحظة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sual": {
+    "file": "sual.wav",
+    "ar": "سُؤَالٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma سؤال; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jawab": {
+    "file": "jawab.wav",
+    "ar": "جَوَابٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma جواب; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obWhat": {
+    "file": "obWhat.wav",
+    "ar": "مَا هٰذَا؟",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obStar": {
+    "file": "obStar.wav",
+    "ar": "هٰذَا نَجْمٌ.",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obMoon": {
+    "file": "obMoon.wav",
+    "ar": "هٰذَا قَمَرٌ.",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obCloud": {
+    "file": "obCloud.wav",
+    "ar": "هٰذَا سَحَابٌ.",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obRain": {
+    "file": "obRain.wav",
+    "ar": "هٰذَا مَطَرٌ.",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obLamp": {
+    "file": "obLamp.wav",
+    "ar": "هٰذَا مِصْبَاحٌ.",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obClearStar": {
+    "file": "obClearStar.wav",
+    "ar": "نَجْمٌ وَاضِحٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obClearMoon": {
+    "file": "obClearMoon.wav",
+    "ar": "قَمَرٌ وَاضِحٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obBigCloud": {
+    "file": "obBigCloud.wav",
+    "ar": "سَحَابٌ كَبِيرٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obSmallCloud": {
+    "file": "obSmallCloud.wav",
+    "ar": "سَحَابٌ صَغِيرٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obSmallLamp": {
+    "file": "obSmallLamp.wav",
+    "ar": "مِصْبَاحٌ صَغِيرٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obBigLamp": {
+    "file": "obBigLamp.wav",
+    "ar": "مِصْبَاحٌ كَبِيرٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obClearDrawing": {
+    "file": "obClearDrawing.wav",
+    "ar": "رَسْمٌ وَاضِحٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "obBeautifulSky": {
+    "file": "obBeautifulSky.wav",
+    "ar": "سَمَاءٌ جَمِيلَةٌ",
+    "source": "original fusha recorded-view exchange; docs/complete-game/library-observatory.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

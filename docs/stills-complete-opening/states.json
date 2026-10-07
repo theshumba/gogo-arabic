@@ -1477,6 +1477,194 @@
       }
     }
   },
+  "observatory-frame": {
+    "map": "instrumentworkshop",
+    "player": {
+      "x": 12,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "observatory": {
+        "phase": "looking",
+        "uncovered": true,
+        "aligned": true,
+        "seen": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "recordModels": [],
+        "checked": [],
+        "marks": [],
+        "markModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "observatory-records": {
+    "map": "observationrecords",
+    "player": {
+      "x": 13,
+      "y": 16,
+      "dir": "up"
+    },
+    "journey": {
+      "observatory": {
+        "phase": "ready",
+        "uncovered": true,
+        "aligned": true,
+        "seen": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "confirmed": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "recordModels": [],
+        "checked": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "marks": [],
+        "markModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "observatory-published": {
+    "map": "observatorycourt",
+    "player": {
+      "x": 30,
+      "y": 30,
+      "dir": "right"
+    },
+    "journey": {
+      "observatory": {
+        "phase": "reported",
+        "uncovered": true,
+        "aligned": true,
+        "seen": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "confirmed": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "recordModels": [],
+        "checked": [
+          "star",
+          "cloud",
+          "lamp"
+        ],
+        "marks": [],
+        "markModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "observatory-personal-drawing": {
+    "map": "readerlodging",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "observatory": {
+        "phase": "idle",
+        "uncovered": false,
+        "aligned": false,
+        "seen": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "recordModels": [],
+        "checked": [],
+        "marks": [],
+        "markModels": {},
+        "personal": "drawing",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "observatory-personal-sky": {
+    "map": "readerlodging",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "observatory": {
+        "phase": "idle",
+        "uncovered": false,
+        "aligned": false,
+        "seen": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "recordModels": [],
+        "checked": [],
+        "marks": [],
+        "markModels": {},
+        "personal": "sky",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
   "pond-picnic": {
     "map": "pondedge",
     "villageLife": {

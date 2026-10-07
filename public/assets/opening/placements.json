@@ -13,7 +13,8 @@
     "src/data/oasis/libraryArrivalPlaces.js",
     "src/data/oasis/bindersPlaces.js",
     "src/data/oasis/cataloguePlaces.js",
-    "src/data/oasis/scriptSchoolPlaces.js"
+    "src/data/oasis/scriptSchoolPlaces.js",
+    "src/data/oasis/observatoryPlaces.js"
   ],
   "palette": {
     "sand": "#e4a066",
@@ -895,6 +896,192 @@
       "h": 11,
       "path": "assets/opening/mumsign.png"
     },
+    "observatory-answer": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-answer.png"
+    },
+    "observatory-dark": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-dark.png"
+    },
+    "observatory-day": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-day.png"
+    },
+    "observatory-display": {
+      "w": 96,
+      "h": 64,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-display.png"
+    },
+    "observatory-display-ready": {
+      "w": 96,
+      "h": 64,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-display-ready.png"
+    },
+    "observatory-drawing": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-drawing.png"
+    },
+    "observatory-evening": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-evening.png"
+    },
+    "observatory-frame-aligned": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-frame-aligned.png"
+    },
+    "observatory-frame-covered": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-frame-covered.png"
+    },
+    "observatory-frame-open": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-frame-open.png"
+    },
+    "observatory-lamp": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-lamp.png"
+    },
+    "observatory-light": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-light.png"
+    },
+    "observatory-morning": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-morning.png"
+    },
+    "observatory-night": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-night.png"
+    },
+    "observatory-observation": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-observation.png"
+    },
+    "observatory-observatory": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-observatory.png"
+    },
+    "observatory-parapet": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-parapet.png"
+    },
+    "observatory-personal-drawing": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-personal-drawing.png"
+    },
+    "observatory-personal-sky": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-personal-sky.png"
+    },
+    "observatory-question": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-question.png"
+    },
+    "observatory-record-cloud": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-record-cloud.png"
+    },
+    "observatory-record-lamp": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-record-lamp.png"
+    },
+    "observatory-record-star": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-record-star.png"
+    },
+    "observatory-roof": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-roof.png"
+    },
+    "observatory-sky": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-sky.png"
+    },
+    "observatory-stair-flight": {
+      "w": 64,
+      "h": 64,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-stair-flight.png"
+    },
+    "observatory-stairs": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-stairs.png"
+    },
+    "observatory-star": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-star.png"
+    },
+    "observatory-view-cloud": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-view-cloud.png"
+    },
+    "observatory-view-lamp": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-view-lamp.png"
+    },
+    "observatory-view-star": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-observatory-assets.py",
+      "path": "assets/opening/observatory-view-star.png"
+    },
     "oven": {
       "w": 512,
       "h": 48,
@@ -922,7 +1109,7 @@
     },
     "people": {
       "w": 256,
-      "h": 1152,
+      "h": 1272,
       "rows": [
         "amal",
         "umm",
@@ -971,7 +1158,12 @@
         "salimlearner",
         "wafalearner",
         "yusravowels",
-        "najwawriter"
+        "najwawriter",
+        "haniobserver",
+        "munirreader",
+        "sawsanscribe",
+        "ridamaker",
+        "ferialreader"
       ],
       "frame": [
         16,
@@ -63225,11 +63417,11 @@
         "BB......pppppppppppppppppppppppppppppppppppppppppp........BB",
         "BB.......pppp..............ppppppp..........pppp..........BB",
         "BB.......pppp..............ppppppp..........pppp..........BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
         "BB.........................ppppppp........................BB",
         "BB.........................ppppppp........................BB",
         "BB.........................ppppppp........................BB",
@@ -64005,11 +64197,11 @@
           "id": "boundary:64",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 924,
-          "y": 350,
+          "x": -8,
+          "y": 510,
           "width": 32,
           "height": 32,
-          "depth": 382,
+          "depth": 542,
           "frames": 1,
           "boundary": true
         },
@@ -64018,10 +64210,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 927,
-          "y": 382,
+          "y": 510,
           "width": 32,
           "height": 32,
-          "depth": 414,
+          "depth": 542,
           "frames": 1,
           "boundary": true
         },
@@ -64029,11 +64221,11 @@
           "id": "boundary:66",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 923,
-          "y": 414,
+          "x": -9,
+          "y": 542,
           "width": 32,
           "height": 32,
-          "depth": 446,
+          "depth": 574,
           "frames": 1,
           "boundary": true
         },
@@ -64042,75 +64234,15 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 922,
-          "y": 446,
+          "y": 542,
           "width": 32,
           "height": 32,
-          "depth": 478,
+          "depth": 574,
           "frames": 1,
           "boundary": true
         },
         {
           "id": "boundary:68",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 924,
-          "y": 478,
-          "width": 32,
-          "height": 32,
-          "depth": 510,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:69",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -6,
-          "y": 510,
-          "width": 32,
-          "height": 32,
-          "depth": 542,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:70",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 923,
-          "y": 510,
-          "width": 32,
-          "height": 32,
-          "depth": 542,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:71",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -5,
-          "y": 542,
-          "width": 32,
-          "height": 32,
-          "depth": 574,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:72",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 926,
-          "y": 542,
-          "width": 32,
-          "height": 32,
-          "depth": 574,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:73",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
@@ -64122,10 +64254,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:69",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 924,
+          "x": 926,
           "y": 574,
           "width": 32,
           "height": 32,
@@ -64134,14 +64266,74 @@
           "boundary": true
         },
         {
-          "id": "boundary:75",
+          "id": "boundary:70",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -10,
+          "x": -9,
           "y": 606,
           "width": 32,
           "height": 32,
           "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 927,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 924,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 29,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
           "frames": 1,
           "boundary": true
         },
@@ -64149,76 +64341,16 @@
           "id": "boundary:76",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 924,
-          "y": 606,
+          "x": 56,
+          "y": 662,
           "width": 32,
           "height": 32,
-          "depth": 638,
+          "depth": 694,
           "frames": 1,
           "boundary": true
         },
         {
           "id": "boundary:77",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -7,
-          "y": 638,
-          "width": 32,
-          "height": 32,
-          "depth": 670,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:78",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 926,
-          "y": 638,
-          "width": 32,
-          "height": 32,
-          "depth": 670,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:79",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -7,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:80",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 31,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:81",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 61,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 95,
@@ -64230,10 +64362,70 @@
           "boundary": true
         },
         {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 124,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 152,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 188,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 222,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 248,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
           "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 125,
+          "x": 282,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64245,7 +64437,7 @@
           "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 156,
+          "x": 318,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64257,7 +64449,7 @@
           "id": "boundary:85",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 189,
+          "x": 347,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64269,7 +64461,7 @@
           "id": "boundary:86",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 216,
+          "x": 381,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64281,7 +64473,7 @@
           "id": "boundary:87",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 250,
+          "x": 573,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64293,7 +64485,7 @@
           "id": "boundary:88",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 284,
+          "x": 601,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64305,7 +64497,7 @@
           "id": "boundary:89",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 316,
+          "x": 637,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64317,7 +64509,7 @@
           "id": "boundary:90",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 347,
+          "x": 666,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64329,7 +64521,7 @@
           "id": "boundary:91",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 381,
+          "x": 703,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64341,7 +64533,7 @@
           "id": "boundary:92",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 573,
+          "x": 733,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64353,7 +64545,7 @@
           "id": "boundary:93",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 600,
+          "x": 764,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64365,7 +64557,7 @@
           "id": "boundary:94",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 634,
+          "x": 795,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64377,7 +64569,7 @@
           "id": "boundary:95",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 664,
+          "x": 826,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64389,7 +64581,7 @@
           "id": "boundary:96",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 700,
+          "x": 856,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64401,7 +64593,7 @@
           "id": "boundary:97",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 732,
+          "x": 890,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64413,67 +64605,7 @@
           "id": "boundary:98",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 761,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:99",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 797,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:100",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 829,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:101",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 857,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:102",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 892,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:103",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 925,
+          "x": 921,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -64902,6 +65034,30 @@
           "bounds": {
             "x": 30,
             "y": 36,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "script-observatory-path",
+          "kind": "exit",
+          "x": 55,
+          "y": 28,
+          "solid": false,
+          "requires": [
+            "scriptPassed"
+          ],
+          "gateLabel": "The Observatory",
+          "gateMessage": "Finish Tasnim’s Script School trial before following this path.",
+          "warp": {
+            "to": "observatorycourt",
+            "x": 8,
+            "y": 32,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 55,
+            "y": 28,
             "width": 1,
             "height": 1
           }
@@ -67852,6 +68008,6722 @@
         "audio": "existing-generated-Majed-clips; native-recordings-pending"
       },
       "variants": {}
+    },
+    "observatorycourt": {
+      "id": "observatorycourt",
+      "mapId": "ancient_library:observatory:observatory-court",
+      "districtId": "ancient_library:observatory",
+      "name": "Observatory court",
+      "width": 64,
+      "height": 46,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB..........................pppppppp..........................BB",
+        "BB........pppp..............pppppppp..........................BB",
+        "BB........pppp..............pppppppp..........................BB",
+        "BB........pppp..............pppppppp..........................BB",
+        "BB........pppp..............pppppppp.............pppp.........BB",
+        "BB........pppp..............pppppppp.............pppp.........BB",
+        "BB........pppp..............pppppppp.............pppp.........BB",
+        "BB........ppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "BB........ppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "BB........ppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "BB........ppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "BB........pppp.........ppppppppppppppppppp.......pppp.........BB",
+        "BB........pppp.........ppppppppppppppppppp.......pppp.........BB",
+        "BB........pppp.........ppppppppppppppppppp.......pppp.........BB",
+        "BB........pppp.........ppppppppppppppppppp.......pppp.........BB",
+        "BB........pppp.........ppppppppppppppppppp.......pppp.........BB",
+        "BB........pppp.........ppppppppppppppppppp.......pppp.........BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppppppp.........BB",
+        "BB.....................ppppppppppppppppppp....................BB",
+        "BB.....................ppppppppppppppppppp....................BB",
+        "BB..........................pppppppp..........................BB",
+        "BB..........................pppppppp..........................BB",
+        "BB..........................pppppppp..........................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "observatory-stairs-front:0",
+          "objectId": "observatory-stairs-front",
+          "asset": "scholars-house-2story-a",
+          "x": 466,
+          "y": 117,
+          "width": 76,
+          "height": 107,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "observatory-record-front:1",
+          "objectId": "observatory-record-front",
+          "asset": "scholars-house-small",
+          "x": 162,
+          "y": 229,
+          "width": 60,
+          "height": 75,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "observatory-workshop-front:2",
+          "objectId": "observatory-workshop-front",
+          "asset": "scholars-house-small",
+          "x": 786,
+          "y": 229,
+          "width": 60,
+          "height": 75,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "observatory-lodging-front:3",
+          "objectId": "observatory-lodging-front",
+          "asset": "scholars-house-small",
+          "x": 786,
+          "y": 469,
+          "width": 60,
+          "height": 75,
+          "depth": 544,
+          "frames": 1
+        },
+        {
+          "id": "observatory-display:4",
+          "objectId": "observatory-display",
+          "asset": "observatory-display",
+          "x": 448,
+          "y": 400,
+          "width": 96,
+          "height": 64,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study-table:observatorycourt:5",
+          "objectId": "observatory-study-table:observatorycourt",
+          "asset": "table",
+          "x": 625,
+          "y": 523,
+          "width": 30,
+          "height": 21,
+          "depth": 544,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study:observatorycourt:6",
+          "objectId": "observatory-study:observatorycourt",
+          "asset": "journal",
+          "x": 632,
+          "y": 519,
+          "width": 12,
+          "height": 10,
+          "depth": 545,
+          "frames": 1,
+          "supportId": "observatory-study-table:observatorycourt"
+        },
+        {
+          "id": "observatory-bench-west:7",
+          "objectId": "observatory-bench-west",
+          "asset": "scholars-bench",
+          "x": 352,
+          "y": 464,
+          "width": 32,
+          "height": 16,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "observatory-bench-east:8",
+          "objectId": "observatory-bench-east",
+          "asset": "scholars-bench",
+          "x": 640,
+          "y": 416,
+          "width": 32,
+          "height": 16,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "observatory-palm:0:9",
+          "objectId": "observatory-palm:0",
+          "asset": "palm",
+          "x": 88,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "observatory-palm:1:10",
+          "objectId": "observatory-palm:1",
+          "asset": "palm",
+          "x": 312,
+          "y": 64,
+          "width": 48,
+          "height": 64,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "observatory-palm:2:11",
+          "objectId": "observatory-palm:2",
+          "asset": "palm",
+          "x": 696,
+          "y": 64,
+          "width": 48,
+          "height": 64,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "observatory-palm:3:12",
+          "objectId": "observatory-palm:3",
+          "asset": "palm",
+          "x": 904,
+          "y": 304,
+          "width": 48,
+          "height": 64,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "observatory-palm:4:13",
+          "objectId": "observatory-palm:4",
+          "asset": "palm",
+          "x": 248,
+          "y": 560,
+          "width": 48,
+          "height": 64,
+          "depth": 624,
+          "frames": 1
+        },
+        {
+          "id": "observatory-palm:5:14",
+          "objectId": "observatory-palm:5",
+          "asset": "palm",
+          "x": 712,
+          "y": 592,
+          "width": 48,
+          "height": 64,
+          "depth": 656,
+          "frames": 1
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -3,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 31,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 61,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 92,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 125,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 152,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 186,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 220,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 252,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 283,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 317,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 349,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 376,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 410,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 440,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 476,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 508,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 537,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 573,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 605,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 633,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 668,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 701,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 732,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 765,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 794,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 826,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 861,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:113",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 893,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:114",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 926,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:115",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 956,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:116",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "observatory-stairs-front",
+          "x": 29,
+          "y": 7,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "observatory-record-front",
+          "x": 10,
+          "y": 14,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "observatory-workshop-front",
+          "x": 49,
+          "y": 14,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "observatory-lodging-front",
+          "x": 49,
+          "y": 29,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "observatory-display",
+          "x": 28,
+          "y": 25,
+          "width": 6,
+          "height": 4
+        },
+        {
+          "id": "observatory-study-table:observatorycourt",
+          "x": 39,
+          "y": 33,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-bench-west",
+          "x": 22,
+          "y": 29,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-bench-east",
+          "x": 40,
+          "y": 26,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-palm:0",
+          "x": 6,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-palm:1",
+          "x": 20,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-palm:2",
+          "x": 44,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-palm:3",
+          "x": 57,
+          "y": 22,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-palm:4",
+          "x": 16,
+          "y": 38,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-palm:5",
+          "x": 45,
+          "y": 40,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "observatory-stairs-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 29,
+          "y": 7,
+          "w": 5,
+          "h": 7,
+          "doors": [
+            {
+              "x": 31,
+              "y": 13,
+              "to": "roofstairs",
+              "ax": 12,
+              "ay": 17,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 29,
+            "y": 7,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "observatory-stairs-front:door:31",
+          "kind": "door",
+          "word": "bab",
+          "x": 31,
+          "y": 13,
+          "to": "roofstairs",
+          "ax": 12,
+          "ay": 17,
+          "dir": "up",
+          "warp": {
+            "to": "roofstairs",
+            "x": 12,
+            "y": 17,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 31,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-record-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 10,
+          "y": 14,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 11,
+              "y": 18,
+              "to": "observationrecords",
+              "ax": 13,
+              "ay": 16,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 10,
+            "y": 14,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "observatory-record-front:door:11",
+          "kind": "door",
+          "word": "bab",
+          "x": 11,
+          "y": 18,
+          "to": "observationrecords",
+          "ax": 13,
+          "ay": 16,
+          "dir": "up",
+          "warp": {
+            "to": "observationrecords",
+            "x": 13,
+            "y": 16,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 11,
+            "y": 18,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-workshop-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 49,
+          "y": 14,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 50,
+              "y": 18,
+              "to": "instrumentworkshop",
+              "ax": 12,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 49,
+            "y": 14,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "observatory-workshop-front:door:50",
+          "kind": "door",
+          "word": "bab",
+          "x": 50,
+          "y": 18,
+          "to": "instrumentworkshop",
+          "ax": 12,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "instrumentworkshop",
+            "x": 12,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 50,
+            "y": 18,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-lodging-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 49,
+          "y": 29,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 50,
+              "y": 33,
+              "to": "readerlodging",
+              "ax": 10,
+              "ay": 12,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 49,
+            "y": 29,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "observatory-lodging-front:door:50",
+          "kind": "door",
+          "word": "bab",
+          "x": 50,
+          "y": 33,
+          "to": "readerlodging",
+          "ax": 10,
+          "ay": 12,
+          "dir": "up",
+          "warp": {
+            "to": "readerlodging",
+            "x": 10,
+            "y": 12,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 50,
+            "y": 33,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-display",
+          "kind": "native-art",
+          "asset": "observatory-display",
+          "x": 28,
+          "y": 25,
+          "w": 6,
+          "h": 4,
+          "activity": "observatory-publish",
+          "bounds": {
+            "x": 28,
+            "y": 25,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "id": "observatory-study-table:observatorycourt",
+          "kind": "table",
+          "x": 39,
+          "y": 33,
+          "w": 2,
+          "bounds": {
+            "x": 39,
+            "y": 33,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study:observatorycourt",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 39,
+          "y": 33,
+          "on": "observatory-study-table:observatorycourt",
+          "offset": 8,
+          "activity": "observatory-study",
+          "study": "observatorycourt",
+          "bounds": {
+            "x": 39,
+            "y": 33,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-bench-west",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 22,
+          "y": 29,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 22,
+            "y": 29,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-bench-east",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 40,
+          "y": 26,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 40,
+            "y": 26,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-palm:0",
+          "kind": "palm",
+          "x": 6,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 6,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-palm:1",
+          "kind": "palm",
+          "x": 20,
+          "y": 7,
+          "w": 2,
+          "bounds": {
+            "x": 20,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-palm:2",
+          "kind": "palm",
+          "x": 44,
+          "y": 7,
+          "w": 2,
+          "bounds": {
+            "x": 44,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-palm:3",
+          "kind": "palm",
+          "x": 57,
+          "y": 22,
+          "w": 2,
+          "bounds": {
+            "x": 57,
+            "y": 22,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-palm:4",
+          "kind": "palm",
+          "x": 16,
+          "y": 38,
+          "w": 2,
+          "bounds": {
+            "x": 16,
+            "y": 38,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-palm:5",
+          "kind": "palm",
+          "x": 45,
+          "y": 40,
+          "w": 2,
+          "bounds": {
+            "x": 45,
+            "y": 40,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-school-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 32,
+          "solid": false,
+          "warp": {
+            "to": "scriptcourt",
+            "x": 53,
+            "y": 28,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 32,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "observatory-study-table:observatorycourt",
+          "kind": "table",
+          "x": 624,
+          "y": 523,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "haniobserver",
+          "x": 32,
+          "y": 30,
+          "dir": "left",
+          "activity": "observatory-master",
+          "name": "Hani",
+          "look": "haniobserver",
+          "frame": 772,
+          "width": 16,
+          "height": 24,
+          "xPx": 512,
+          "yPx": 472,
+          "depth": 496
+        }
+      ],
+      "start": {
+        "x": 32,
+        "y": 31,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-parapet-roof-and-supported-recorded-view-displays; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "roofstairs": {
+      "id": "roofstairs",
+      "mapId": "ancient_library:observatory:roof-stairs",
+      "districtId": "ancient_library:observatory",
+      "name": "Roof stairs",
+      "width": 24,
+      "height": 22,
+      "squarePx": 16,
+      "floor": "tile",
+      "interior": true,
+      "ground": [
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................"
+      ],
+      "sprites": [
+        {
+          "id": "stairs-diagram:0",
+          "objectId": "stairs-diagram",
+          "asset": "observatory-frame-aligned",
+          "x": 48,
+          "y": 64,
+          "width": 64,
+          "height": 48,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "roof-stairs-up:1",
+          "objectId": "roof-stairs-up",
+          "asset": "observatory-stair-flight",
+          "x": 160,
+          "y": 48,
+          "width": 64,
+          "height": 64,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "hamza-study-table:2",
+          "objectId": "hamza-study-table",
+          "asset": "table",
+          "x": 257,
+          "y": 171,
+          "width": 30,
+          "height": 21,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "hamza-study-page:3",
+          "objectId": "hamza-study-page",
+          "asset": "observatory-question",
+          "x": 256,
+          "y": 153,
+          "width": 32,
+          "height": 24,
+          "depth": 193,
+          "frames": 1,
+          "supportId": "hamza-study-table"
+        },
+        {
+          "id": "observatory-study-table:roofstairs:4",
+          "objectId": "observatory-study-table:roofstairs",
+          "asset": "table",
+          "x": 65,
+          "y": 235,
+          "width": 30,
+          "height": 21,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study:roofstairs:5",
+          "objectId": "observatory-study:roofstairs",
+          "asset": "journal",
+          "x": 72,
+          "y": 231,
+          "width": 12,
+          "height": 10,
+          "depth": 257,
+          "frames": 1,
+          "supportId": "observatory-study-table:roofstairs"
+        },
+        {
+          "id": "roofstairs-court-return:6",
+          "objectId": "roofstairs-court-return",
+          "asset": "doormat",
+          "x": 184,
+          "y": 297,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "stairs-diagram",
+          "x": 3,
+          "y": 4,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "hamza-study-table",
+          "x": 16,
+          "y": 11,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-study-table:roofstairs",
+          "x": 4,
+          "y": 15,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "stairs-diagram",
+          "kind": "native-art",
+          "asset": "observatory-frame-aligned",
+          "x": 3,
+          "y": 4,
+          "w": 4,
+          "h": 3,
+          "activity": "observatory-discover",
+          "bounds": {
+            "x": 3,
+            "y": 4,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "roof-stairs-up",
+          "kind": "native-art",
+          "asset": "observatory-stair-flight",
+          "x": 10,
+          "y": 3,
+          "w": 4,
+          "h": 4,
+          "solid": false,
+          "warp": {
+            "to": "observationroof",
+            "x": 26,
+            "y": 29,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 10,
+            "y": 3,
+            "width": 4,
+            "height": 4
+          }
+        },
+        {
+          "id": "hamza-study-table",
+          "kind": "table",
+          "x": 16,
+          "y": 11,
+          "w": 2,
+          "activity": "observatory-marks",
+          "bounds": {
+            "x": 16,
+            "y": 11,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "hamza-study-page",
+          "kind": "on-surface",
+          "asset": "observatory-question",
+          "x": 16,
+          "y": 11,
+          "on": "hamza-study-table",
+          "offset": 0,
+          "activity": "observatory-marks",
+          "bounds": {
+            "x": 16,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study-table:roofstairs",
+          "kind": "table",
+          "x": 4,
+          "y": 15,
+          "w": 2,
+          "bounds": {
+            "x": 4,
+            "y": 15,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study:roofstairs",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 4,
+          "y": 15,
+          "on": "observatory-study-table:roofstairs",
+          "offset": 8,
+          "activity": "observatory-study",
+          "study": "roofstairs",
+          "bounds": {
+            "x": 4,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "roofstairs-court-return",
+          "kind": "doormat",
+          "x": 12,
+          "y": 18,
+          "solid": false,
+          "warp": {
+            "to": "observatorycourt",
+            "x": 31,
+            "y": 15,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 12,
+            "y": 18,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "hamza-study-table",
+          "kind": "table",
+          "x": 256,
+          "y": 171,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "observatory-study-table:roofstairs",
+          "kind": "table",
+          "x": 64,
+          "y": 235,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "ferialreader",
+          "x": 18,
+          "y": 12,
+          "dir": "left",
+          "activity": "observatory-marks",
+          "name": "Ferial",
+          "look": "ferialreader",
+          "frame": 836,
+          "width": 16,
+          "height": 24,
+          "xPx": 288,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 12,
+        "y": 17,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-parapet-roof-and-supported-recorded-view-displays; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "observationroof": {
+      "id": "observationroof",
+      "mapId": "ancient_library:observatory:observation-roof",
+      "districtId": "ancient_library:observatory",
+      "name": "Observation roof",
+      "width": 52,
+      "height": 38,
+      "squarePx": 16,
+      "floor": "roof",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBppppppppppppppppppppppppppppppppppppppppppppppppBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "roof-north:0:0",
+          "objectId": "roof-north:0",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:0:1",
+          "objectId": "roof-south:0",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:1:2",
+          "objectId": "roof-north:1",
+          "asset": "observatory-parapet",
+          "x": 32,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:1:3",
+          "objectId": "roof-south:1",
+          "asset": "observatory-parapet",
+          "x": 32,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:2:4",
+          "objectId": "roof-north:2",
+          "asset": "observatory-parapet",
+          "x": 64,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:2:5",
+          "objectId": "roof-south:2",
+          "asset": "observatory-parapet",
+          "x": 64,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:3:6",
+          "objectId": "roof-north:3",
+          "asset": "observatory-parapet",
+          "x": 96,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:3:7",
+          "objectId": "roof-south:3",
+          "asset": "observatory-parapet",
+          "x": 96,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:4:8",
+          "objectId": "roof-north:4",
+          "asset": "observatory-parapet",
+          "x": 128,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:4:9",
+          "objectId": "roof-south:4",
+          "asset": "observatory-parapet",
+          "x": 128,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:5:10",
+          "objectId": "roof-north:5",
+          "asset": "observatory-parapet",
+          "x": 160,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:5:11",
+          "objectId": "roof-south:5",
+          "asset": "observatory-parapet",
+          "x": 160,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:6:12",
+          "objectId": "roof-north:6",
+          "asset": "observatory-parapet",
+          "x": 192,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:6:13",
+          "objectId": "roof-south:6",
+          "asset": "observatory-parapet",
+          "x": 192,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:7:14",
+          "objectId": "roof-north:7",
+          "asset": "observatory-parapet",
+          "x": 224,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:7:15",
+          "objectId": "roof-south:7",
+          "asset": "observatory-parapet",
+          "x": 224,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:8:16",
+          "objectId": "roof-north:8",
+          "asset": "observatory-parapet",
+          "x": 256,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:8:17",
+          "objectId": "roof-south:8",
+          "asset": "observatory-parapet",
+          "x": 256,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:9:18",
+          "objectId": "roof-north:9",
+          "asset": "observatory-parapet",
+          "x": 288,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:9:19",
+          "objectId": "roof-south:9",
+          "asset": "observatory-parapet",
+          "x": 288,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:10:20",
+          "objectId": "roof-north:10",
+          "asset": "observatory-parapet",
+          "x": 320,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:10:21",
+          "objectId": "roof-south:10",
+          "asset": "observatory-parapet",
+          "x": 320,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:11:22",
+          "objectId": "roof-north:11",
+          "asset": "observatory-parapet",
+          "x": 352,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:11:23",
+          "objectId": "roof-south:11",
+          "asset": "observatory-parapet",
+          "x": 352,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:12:24",
+          "objectId": "roof-north:12",
+          "asset": "observatory-parapet",
+          "x": 384,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:12:25",
+          "objectId": "roof-south:12",
+          "asset": "observatory-parapet",
+          "x": 384,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:13:26",
+          "objectId": "roof-north:13",
+          "asset": "observatory-parapet",
+          "x": 416,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:13:27",
+          "objectId": "roof-south:13",
+          "asset": "observatory-parapet",
+          "x": 416,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:14:28",
+          "objectId": "roof-north:14",
+          "asset": "observatory-parapet",
+          "x": 448,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:14:29",
+          "objectId": "roof-south:14",
+          "asset": "observatory-parapet",
+          "x": 448,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:15:30",
+          "objectId": "roof-north:15",
+          "asset": "observatory-parapet",
+          "x": 480,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:15:31",
+          "objectId": "roof-south:15",
+          "asset": "observatory-parapet",
+          "x": 480,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:16:32",
+          "objectId": "roof-north:16",
+          "asset": "observatory-parapet",
+          "x": 512,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:16:33",
+          "objectId": "roof-south:16",
+          "asset": "observatory-parapet",
+          "x": 512,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:17:34",
+          "objectId": "roof-north:17",
+          "asset": "observatory-parapet",
+          "x": 544,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:17:35",
+          "objectId": "roof-south:17",
+          "asset": "observatory-parapet",
+          "x": 544,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:18:36",
+          "objectId": "roof-north:18",
+          "asset": "observatory-parapet",
+          "x": 576,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:18:37",
+          "objectId": "roof-south:18",
+          "asset": "observatory-parapet",
+          "x": 576,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:19:38",
+          "objectId": "roof-north:19",
+          "asset": "observatory-parapet",
+          "x": 608,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:19:39",
+          "objectId": "roof-south:19",
+          "asset": "observatory-parapet",
+          "x": 608,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:20:40",
+          "objectId": "roof-north:20",
+          "asset": "observatory-parapet",
+          "x": 640,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:20:41",
+          "objectId": "roof-south:20",
+          "asset": "observatory-parapet",
+          "x": 640,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:21:42",
+          "objectId": "roof-north:21",
+          "asset": "observatory-parapet",
+          "x": 672,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:21:43",
+          "objectId": "roof-south:21",
+          "asset": "observatory-parapet",
+          "x": 672,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:22:44",
+          "objectId": "roof-north:22",
+          "asset": "observatory-parapet",
+          "x": 704,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:22:45",
+          "objectId": "roof-south:22",
+          "asset": "observatory-parapet",
+          "x": 704,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:23:46",
+          "objectId": "roof-north:23",
+          "asset": "observatory-parapet",
+          "x": 736,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:23:47",
+          "objectId": "roof-south:23",
+          "asset": "observatory-parapet",
+          "x": 736,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:24:48",
+          "objectId": "roof-north:24",
+          "asset": "observatory-parapet",
+          "x": 768,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:24:49",
+          "objectId": "roof-south:24",
+          "asset": "observatory-parapet",
+          "x": 768,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-north:25:50",
+          "objectId": "roof-north:25",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": -8,
+          "width": 32,
+          "height": 24,
+          "depth": 16,
+          "frames": 1
+        },
+        {
+          "id": "roof-south:25:51",
+          "objectId": "roof-south:25",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 584,
+          "width": 32,
+          "height": 24,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:0:52",
+          "objectId": "roof-west:0",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 24,
+          "width": 32,
+          "height": 24,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:0:53",
+          "objectId": "roof-east:0",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 24,
+          "width": 32,
+          "height": 24,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:1:54",
+          "objectId": "roof-west:1",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 56,
+          "width": 32,
+          "height": 24,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:1:55",
+          "objectId": "roof-east:1",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 56,
+          "width": 32,
+          "height": 24,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:2:56",
+          "objectId": "roof-west:2",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 88,
+          "width": 32,
+          "height": 24,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:2:57",
+          "objectId": "roof-east:2",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 88,
+          "width": 32,
+          "height": 24,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:3:58",
+          "objectId": "roof-west:3",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 120,
+          "width": 32,
+          "height": 24,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:3:59",
+          "objectId": "roof-east:3",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 120,
+          "width": 32,
+          "height": 24,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:4:60",
+          "objectId": "roof-west:4",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 152,
+          "width": 32,
+          "height": 24,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:4:61",
+          "objectId": "roof-east:4",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 152,
+          "width": 32,
+          "height": 24,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:5:62",
+          "objectId": "roof-west:5",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 184,
+          "width": 32,
+          "height": 24,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:5:63",
+          "objectId": "roof-east:5",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 184,
+          "width": 32,
+          "height": 24,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:6:64",
+          "objectId": "roof-west:6",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 216,
+          "width": 32,
+          "height": 24,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:6:65",
+          "objectId": "roof-east:6",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 216,
+          "width": 32,
+          "height": 24,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:7:66",
+          "objectId": "roof-west:7",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 248,
+          "width": 32,
+          "height": 24,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:7:67",
+          "objectId": "roof-east:7",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 248,
+          "width": 32,
+          "height": 24,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:8:68",
+          "objectId": "roof-west:8",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 280,
+          "width": 32,
+          "height": 24,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:8:69",
+          "objectId": "roof-east:8",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 280,
+          "width": 32,
+          "height": 24,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:9:70",
+          "objectId": "roof-west:9",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 312,
+          "width": 32,
+          "height": 24,
+          "depth": 336,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:9:71",
+          "objectId": "roof-east:9",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 312,
+          "width": 32,
+          "height": 24,
+          "depth": 336,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:10:72",
+          "objectId": "roof-west:10",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 344,
+          "width": 32,
+          "height": 24,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:10:73",
+          "objectId": "roof-east:10",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 344,
+          "width": 32,
+          "height": 24,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:11:74",
+          "objectId": "roof-west:11",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 376,
+          "width": 32,
+          "height": 24,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:11:75",
+          "objectId": "roof-east:11",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 376,
+          "width": 32,
+          "height": 24,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:12:76",
+          "objectId": "roof-west:12",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 408,
+          "width": 32,
+          "height": 24,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:12:77",
+          "objectId": "roof-east:12",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 408,
+          "width": 32,
+          "height": 24,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:13:78",
+          "objectId": "roof-west:13",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 440,
+          "width": 32,
+          "height": 24,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:13:79",
+          "objectId": "roof-east:13",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 440,
+          "width": 32,
+          "height": 24,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:14:80",
+          "objectId": "roof-west:14",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 472,
+          "width": 32,
+          "height": 24,
+          "depth": 496,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:14:81",
+          "objectId": "roof-east:14",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 472,
+          "width": 32,
+          "height": 24,
+          "depth": 496,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:15:82",
+          "objectId": "roof-west:15",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 504,
+          "width": 32,
+          "height": 24,
+          "depth": 528,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:15:83",
+          "objectId": "roof-east:15",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 504,
+          "width": 32,
+          "height": 24,
+          "depth": 528,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:16:84",
+          "objectId": "roof-west:16",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 536,
+          "width": 32,
+          "height": 24,
+          "depth": 560,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:16:85",
+          "objectId": "roof-east:16",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 536,
+          "width": 32,
+          "height": 24,
+          "depth": 560,
+          "frames": 1
+        },
+        {
+          "id": "roof-west:17:86",
+          "objectId": "roof-west:17",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 568,
+          "width": 32,
+          "height": 24,
+          "depth": 592,
+          "frames": 1
+        },
+        {
+          "id": "roof-east:17:87",
+          "objectId": "roof-east:17",
+          "asset": "observatory-parapet",
+          "x": 800,
+          "y": 568,
+          "width": 32,
+          "height": 24,
+          "depth": 592,
+          "frames": 1
+        },
+        {
+          "id": "observatory-view:star:88",
+          "objectId": "observatory-view:star",
+          "asset": "observatory-view-star",
+          "x": 160,
+          "y": 192,
+          "width": 64,
+          "height": 48,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "observatory-view:cloud:89",
+          "objectId": "observatory-view:cloud",
+          "asset": "observatory-view-cloud",
+          "x": 384,
+          "y": 192,
+          "width": 64,
+          "height": 48,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "observatory-view:lamp:90",
+          "objectId": "observatory-view:lamp",
+          "asset": "observatory-view-lamp",
+          "x": 608,
+          "y": 192,
+          "width": 64,
+          "height": 48,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "roof-comparison-display:91",
+          "objectId": "roof-comparison-display",
+          "asset": "observatory-display",
+          "x": 368,
+          "y": 288,
+          "width": 96,
+          "height": 64,
+          "depth": 352,
+          "frames": 1
+        },
+        {
+          "id": "roof-potted-plant:0:92",
+          "objectId": "roof-potted-plant:0",
+          "asset": "plant",
+          "x": 114,
+          "y": 119,
+          "width": 13,
+          "height": 25,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "roof-potted-plant:1:93",
+          "objectId": "roof-potted-plant:1",
+          "asset": "plant",
+          "x": 706,
+          "y": 119,
+          "width": 13,
+          "height": 25,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "roof-potted-plant:2:94",
+          "objectId": "roof-potted-plant:2",
+          "asset": "plant",
+          "x": 114,
+          "y": 455,
+          "width": 13,
+          "height": 25,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "roof-potted-plant:3:95",
+          "objectId": "roof-potted-plant:3",
+          "asset": "plant",
+          "x": 706,
+          "y": 455,
+          "width": 13,
+          "height": 25,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "roof-report-table:96",
+          "objectId": "roof-report-table",
+          "asset": "table",
+          "x": 385,
+          "y": 379,
+          "width": 30,
+          "height": 21,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "roof-report-drawing:97",
+          "objectId": "roof-report-drawing",
+          "asset": "observatory-drawing",
+          "x": 384,
+          "y": 361,
+          "width": 32,
+          "height": 24,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "roof-report-table"
+        },
+        {
+          "id": "observatory-study-table:observationroof:98",
+          "objectId": "observatory-study-table:observationroof",
+          "asset": "table",
+          "x": 561,
+          "y": 411,
+          "width": 30,
+          "height": 21,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study:observationroof:99",
+          "objectId": "observatory-study:observationroof",
+          "asset": "journal",
+          "x": 568,
+          "y": 407,
+          "width": 12,
+          "height": 10,
+          "depth": 433,
+          "frames": 1,
+          "supportId": "observatory-study-table:observationroof"
+        },
+        {
+          "id": "roof-bench:100",
+          "objectId": "roof-bench",
+          "asset": "scholars-bench",
+          "x": 240,
+          "y": 416,
+          "width": 32,
+          "height": 16,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "observation-roof-down:101",
+          "objectId": "observation-roof-down",
+          "asset": "stairs-down",
+          "x": 416,
+          "y": 480,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "roof-north:0",
+          "x": 0,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:0",
+          "x": 0,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:1",
+          "x": 2,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:1",
+          "x": 2,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:2",
+          "x": 4,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:2",
+          "x": 4,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:3",
+          "x": 6,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:3",
+          "x": 6,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:4",
+          "x": 8,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:4",
+          "x": 8,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:5",
+          "x": 10,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:5",
+          "x": 10,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:6",
+          "x": 12,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:6",
+          "x": 12,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:7",
+          "x": 14,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:7",
+          "x": 14,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:8",
+          "x": 16,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:8",
+          "x": 16,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:9",
+          "x": 18,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:9",
+          "x": 18,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:10",
+          "x": 20,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:10",
+          "x": 20,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:11",
+          "x": 22,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:11",
+          "x": 22,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:12",
+          "x": 24,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:12",
+          "x": 24,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:13",
+          "x": 26,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:13",
+          "x": 26,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:14",
+          "x": 28,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:14",
+          "x": 28,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:15",
+          "x": 30,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:15",
+          "x": 30,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:16",
+          "x": 32,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:16",
+          "x": 32,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:17",
+          "x": 34,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:17",
+          "x": 34,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:18",
+          "x": 36,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:18",
+          "x": 36,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:19",
+          "x": 38,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:19",
+          "x": 38,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:20",
+          "x": 40,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:20",
+          "x": 40,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:21",
+          "x": 42,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:21",
+          "x": 42,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:22",
+          "x": 44,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:22",
+          "x": 44,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:23",
+          "x": 46,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:23",
+          "x": 46,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:24",
+          "x": 48,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:24",
+          "x": 48,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-north:25",
+          "x": 50,
+          "y": 0,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-south:25",
+          "x": 50,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-west:0",
+          "x": 0,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:0",
+          "x": 50,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:1",
+          "x": 0,
+          "y": 3,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:1",
+          "x": 50,
+          "y": 3,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:2",
+          "x": 0,
+          "y": 5,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:2",
+          "x": 50,
+          "y": 5,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:3",
+          "x": 0,
+          "y": 7,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:3",
+          "x": 50,
+          "y": 7,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:4",
+          "x": 0,
+          "y": 9,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:4",
+          "x": 50,
+          "y": 9,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:5",
+          "x": 0,
+          "y": 11,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:5",
+          "x": 50,
+          "y": 11,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:6",
+          "x": 0,
+          "y": 13,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:6",
+          "x": 50,
+          "y": 13,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:7",
+          "x": 0,
+          "y": 15,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:7",
+          "x": 50,
+          "y": 15,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:8",
+          "x": 0,
+          "y": 17,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:8",
+          "x": 50,
+          "y": 17,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:9",
+          "x": 0,
+          "y": 19,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:9",
+          "x": 50,
+          "y": 19,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:10",
+          "x": 0,
+          "y": 21,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:10",
+          "x": 50,
+          "y": 21,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:11",
+          "x": 0,
+          "y": 23,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:11",
+          "x": 50,
+          "y": 23,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:12",
+          "x": 0,
+          "y": 25,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:12",
+          "x": 50,
+          "y": 25,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:13",
+          "x": 0,
+          "y": 27,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:13",
+          "x": 50,
+          "y": 27,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:14",
+          "x": 0,
+          "y": 29,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:14",
+          "x": 50,
+          "y": 29,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:15",
+          "x": 0,
+          "y": 31,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:15",
+          "x": 50,
+          "y": 31,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:16",
+          "x": 0,
+          "y": 33,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:16",
+          "x": 50,
+          "y": 33,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-west:17",
+          "x": 0,
+          "y": 35,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "roof-east:17",
+          "x": 50,
+          "y": 35,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "observatory-view:star",
+          "x": 10,
+          "y": 12,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "observatory-view:cloud",
+          "x": 24,
+          "y": 12,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "observatory-view:lamp",
+          "x": 38,
+          "y": 12,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "roof-comparison-display",
+          "x": 23,
+          "y": 18,
+          "width": 6,
+          "height": 4
+        },
+        {
+          "id": "roof-potted-plant:0",
+          "x": 7,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "roof-potted-plant:1",
+          "x": 44,
+          "y": 8,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "roof-potted-plant:2",
+          "x": 7,
+          "y": 29,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "roof-potted-plant:3",
+          "x": 44,
+          "y": 29,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "roof-report-table",
+          "x": 24,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-study-table:observationroof",
+          "x": 35,
+          "y": 26,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "roof-bench",
+          "x": 15,
+          "y": 26,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "roof-north:0",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 0,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:0",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 0,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:1",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 2,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 2,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:1",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 2,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 2,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:2",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 4,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 4,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:2",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 4,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 4,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:3",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 6,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 6,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:3",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 6,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 6,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:4",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 8,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 8,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:4",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 8,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 8,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:5",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 10,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 10,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:5",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 10,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 10,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:6",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 12,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 12,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:6",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 12,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 12,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:7",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 14,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 14,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:7",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 14,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 14,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:8",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 16,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 16,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:8",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 16,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 16,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:9",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 18,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 18,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:9",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 18,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 18,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:10",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 20,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 20,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:10",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 20,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 20,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:11",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 22,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 22,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:11",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 22,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 22,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:12",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 24,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 24,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:12",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 24,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 24,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:13",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 26,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 26,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:13",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 26,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 26,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:14",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 28,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 28,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:14",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 28,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 28,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:15",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 30,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 30,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:15",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 30,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 30,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:16",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 32,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 32,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:16",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 32,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 32,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:17",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 34,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 34,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:17",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 34,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 34,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:18",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 36,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 36,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:18",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 36,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 36,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:19",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 38,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 38,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:19",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 38,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 38,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:20",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 40,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 40,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:20",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 40,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 40,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:21",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 42,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 42,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:21",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 42,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 42,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:22",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 44,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 44,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:22",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 44,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 44,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:23",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 46,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 46,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:23",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 46,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 46,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:24",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 48,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 48,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:24",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 48,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 48,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-north:25",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 0,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 50,
+            "y": 0,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-south:25",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 50,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-west:0",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:0",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:1",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 3,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 3,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:1",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 3,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 3,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:2",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 5,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 5,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:2",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 5,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 5,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:3",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 7,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 7,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:3",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 7,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 7,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:4",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 9,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 9,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:4",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 9,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 9,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:5",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 11,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 11,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:5",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 11,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 11,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:6",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 13,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 13,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:6",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 13,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 13,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:7",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 15,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 15,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:7",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 15,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 15,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:8",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 17,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 17,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:8",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 17,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 17,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:9",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 19,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 19,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:9",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 19,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 19,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:10",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 21,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 21,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:10",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 21,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 21,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:11",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 23,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 23,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:11",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 23,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 23,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:12",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 25,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 25,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:12",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 25,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 25,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:13",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 27,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 27,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:13",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 27,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 27,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:14",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 29,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 29,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:14",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 29,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 29,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:15",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 31,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 31,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:15",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 31,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 31,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:16",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 33,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 33,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:16",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 33,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 33,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-west:17",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 0,
+          "y": 35,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 0,
+            "y": 35,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "roof-east:17",
+          "kind": "native-art",
+          "asset": "observatory-parapet",
+          "x": 50,
+          "y": 35,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 50,
+            "y": 35,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "observatory-view:star",
+          "kind": "native-art",
+          "asset": "observatory-view-star",
+          "x": 10,
+          "y": 12,
+          "w": 4,
+          "h": 3,
+          "activity": "observatory-view",
+          "observation": "star",
+          "bounds": {
+            "x": 10,
+            "y": 12,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "observatory-view:cloud",
+          "kind": "native-art",
+          "asset": "observatory-view-cloud",
+          "x": 24,
+          "y": 12,
+          "w": 4,
+          "h": 3,
+          "activity": "observatory-view",
+          "observation": "cloud",
+          "bounds": {
+            "x": 24,
+            "y": 12,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "observatory-view:lamp",
+          "kind": "native-art",
+          "asset": "observatory-view-lamp",
+          "x": 38,
+          "y": 12,
+          "w": 4,
+          "h": 3,
+          "activity": "observatory-view",
+          "observation": "lamp",
+          "bounds": {
+            "x": 38,
+            "y": 12,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "roof-comparison-display",
+          "kind": "native-art",
+          "asset": "observatory-display",
+          "x": 23,
+          "y": 18,
+          "w": 6,
+          "h": 4,
+          "activity": "observatory-talk",
+          "bounds": {
+            "x": 23,
+            "y": 18,
+            "width": 6,
+            "height": 4
+          }
+        },
+        {
+          "id": "roof-potted-plant:0",
+          "kind": "plant",
+          "x": 7,
+          "y": 8,
+          "bounds": {
+            "x": 7,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-potted-plant:1",
+          "kind": "plant",
+          "x": 44,
+          "y": 8,
+          "bounds": {
+            "x": 44,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-potted-plant:2",
+          "kind": "plant",
+          "x": 7,
+          "y": 29,
+          "bounds": {
+            "x": 7,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-potted-plant:3",
+          "kind": "plant",
+          "x": 44,
+          "y": 29,
+          "bounds": {
+            "x": 44,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-report-table",
+          "kind": "table",
+          "x": 24,
+          "y": 24,
+          "w": 2,
+          "bounds": {
+            "x": 24,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-report-drawing",
+          "kind": "on-surface",
+          "asset": "observatory-drawing",
+          "x": 24,
+          "y": 24,
+          "on": "roof-report-table",
+          "offset": 0,
+          "activity": "observatory-talk",
+          "bounds": {
+            "x": 24,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study-table:observationroof",
+          "kind": "table",
+          "x": 35,
+          "y": 26,
+          "w": 2,
+          "bounds": {
+            "x": 35,
+            "y": 26,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study:observationroof",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 35,
+          "y": 26,
+          "on": "observatory-study-table:observationroof",
+          "offset": 8,
+          "activity": "observatory-study",
+          "study": "observationroof",
+          "bounds": {
+            "x": 35,
+            "y": 26,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "roof-bench",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 15,
+          "y": 26,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 15,
+            "y": 26,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-roof-down",
+          "kind": "stairs-down",
+          "x": 26,
+          "y": 30,
+          "solid": false,
+          "warp": {
+            "to": "roofstairs",
+            "x": 12,
+            "y": 8,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 26,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "roof-report-table",
+          "kind": "table",
+          "x": 384,
+          "y": 379,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "observatory-study-table:observationroof",
+          "kind": "table",
+          "x": 560,
+          "y": 411,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "munirreader",
+          "x": 27,
+          "y": 25,
+          "dir": "left",
+          "activity": "observatory-talk",
+          "name": "Munir",
+          "look": "munirreader",
+          "frame": 788,
+          "width": 16,
+          "height": 24,
+          "xPx": 432,
+          "yPx": 392,
+          "depth": 416
+        }
+      ],
+      "start": {
+        "x": 26,
+        "y": 29,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-parapet-roof-and-supported-recorded-view-displays; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "observationrecords": {
+      "id": "observationrecords",
+      "mapId": "ancient_library:observatory:record-room",
+      "districtId": "ancient_library:observatory",
+      "name": "Observation record room",
+      "width": 26,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "tile",
+      "interior": true,
+      "ground": [
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        ".........................."
+      ],
+      "sprites": [
+        {
+          "id": "observation-shelf:0:0",
+          "objectId": "observation-shelf:0",
+          "asset": "bookshelf",
+          "x": 57,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "observation-shelf:1:1",
+          "objectId": "observation-shelf:1",
+          "asset": "bookshelf",
+          "x": 313,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "observation-record-table:star:2",
+          "objectId": "observation-record-table:star",
+          "asset": "table",
+          "x": 81,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "observation-record:star:3",
+          "objectId": "observation-record:star",
+          "asset": "observatory-drawing",
+          "x": 80,
+          "y": 137,
+          "width": 32,
+          "height": 24,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "observation-record-table:star"
+        },
+        {
+          "id": "observation-record-table:cloud:4",
+          "objectId": "observation-record-table:cloud",
+          "asset": "table",
+          "x": 193,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "observation-record:cloud:5",
+          "objectId": "observation-record:cloud",
+          "asset": "observatory-drawing",
+          "x": 192,
+          "y": 137,
+          "width": 32,
+          "height": 24,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "observation-record-table:cloud"
+        },
+        {
+          "id": "observation-record-table:lamp:6",
+          "objectId": "observation-record-table:lamp",
+          "asset": "table",
+          "x": 305,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "observation-record:lamp:7",
+          "objectId": "observation-record:lamp",
+          "asset": "observatory-drawing",
+          "x": 304,
+          "y": 137,
+          "width": 32,
+          "height": 24,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "observation-record-table:lamp"
+        },
+        {
+          "id": "observatory-study-table:observationrecords:8",
+          "objectId": "observatory-study-table:observationrecords",
+          "asset": "table",
+          "x": 65,
+          "y": 219,
+          "width": 30,
+          "height": 21,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study:observationrecords:9",
+          "objectId": "observatory-study:observationrecords",
+          "asset": "journal",
+          "x": 72,
+          "y": 215,
+          "width": 12,
+          "height": 10,
+          "depth": 241,
+          "frames": 1,
+          "supportId": "observatory-study-table:observationrecords"
+        },
+        {
+          "id": "observatory-record-return:10",
+          "objectId": "observatory-record-return",
+          "asset": "doormat",
+          "x": 200,
+          "y": 281,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "observation-shelf:0",
+          "x": 3,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observation-shelf:1",
+          "x": 19,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observation-record-table:star",
+          "x": 5,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observation-record-table:cloud",
+          "x": 12,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observation-record-table:lamp",
+          "x": 19,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-study-table:observationrecords",
+          "x": 4,
+          "y": 14,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "observation-shelf:0",
+          "kind": "bookshelf",
+          "x": 3,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-shelf:1",
+          "kind": "bookshelf",
+          "x": 19,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 19,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-record-table:star",
+          "kind": "table",
+          "x": 5,
+          "y": 10,
+          "w": 2,
+          "activity": "observatory-records",
+          "bounds": {
+            "x": 5,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-record:star",
+          "kind": "on-surface",
+          "asset": "observatory-drawing",
+          "x": 5,
+          "y": 10,
+          "on": "observation-record-table:star",
+          "offset": 0,
+          "activity": "observatory-records",
+          "bounds": {
+            "x": 5,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-record-table:cloud",
+          "kind": "table",
+          "x": 12,
+          "y": 10,
+          "w": 2,
+          "activity": "observatory-records",
+          "bounds": {
+            "x": 12,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-record:cloud",
+          "kind": "on-surface",
+          "asset": "observatory-drawing",
+          "x": 12,
+          "y": 10,
+          "on": "observation-record-table:cloud",
+          "offset": 0,
+          "activity": "observatory-records",
+          "bounds": {
+            "x": 12,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-record-table:lamp",
+          "kind": "table",
+          "x": 19,
+          "y": 10,
+          "w": 2,
+          "activity": "observatory-records",
+          "bounds": {
+            "x": 19,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-record:lamp",
+          "kind": "on-surface",
+          "asset": "observatory-drawing",
+          "x": 19,
+          "y": 10,
+          "on": "observation-record-table:lamp",
+          "offset": 0,
+          "activity": "observatory-records",
+          "bounds": {
+            "x": 19,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study-table:observationrecords",
+          "kind": "table",
+          "x": 4,
+          "y": 14,
+          "w": 2,
+          "bounds": {
+            "x": 4,
+            "y": 14,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study:observationrecords",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 4,
+          "y": 14,
+          "on": "observatory-study-table:observationrecords",
+          "offset": 8,
+          "activity": "observatory-study",
+          "study": "observationrecords",
+          "bounds": {
+            "x": 4,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-record-return",
+          "kind": "doormat",
+          "x": 13,
+          "y": 17,
+          "solid": false,
+          "warp": {
+            "to": "observatorycourt",
+            "x": 11,
+            "y": 20,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 13,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "observation-record-table:star",
+          "kind": "table",
+          "x": 80,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "observation-record-table:cloud",
+          "kind": "table",
+          "x": 192,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "observation-record-table:lamp",
+          "kind": "table",
+          "x": 304,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "observatory-study-table:observationrecords",
+          "kind": "table",
+          "x": 64,
+          "y": 219,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "sawsanscribe",
+          "x": 14,
+          "y": 12,
+          "dir": "up",
+          "activity": "observatory-records",
+          "name": "Sawsan",
+          "look": "sawsanscribe",
+          "frame": 812,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 13,
+        "y": 16,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-parapet-roof-and-supported-recorded-view-displays; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "instrumentworkshop": {
+      "id": "instrumentworkshop",
+      "mapId": "ancient_library:observatory:instrument-workshop",
+      "districtId": "ancient_library:observatory",
+      "name": "Instrument workshop",
+      "width": 24,
+      "height": 18,
+      "squarePx": 16,
+      "floor": "tile",
+      "interior": true,
+      "ground": [
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................"
+      ],
+      "sprites": [
+        {
+          "id": "instrument-shelf:0",
+          "objectId": "instrument-shelf",
+          "asset": "bookshelf",
+          "x": 57,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "instrument-window:1",
+          "objectId": "instrument-window",
+          "asset": "window",
+          "x": 280,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "observation-comparison-frame:2",
+          "objectId": "observation-comparison-frame",
+          "asset": "observatory-frame-covered",
+          "x": 144,
+          "y": 112,
+          "width": 64,
+          "height": 48,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study-table:instrumentworkshop:3",
+          "objectId": "observatory-study-table:instrumentworkshop",
+          "asset": "table",
+          "x": 49,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study:instrumentworkshop:4",
+          "objectId": "observatory-study:instrumentworkshop",
+          "asset": "journal",
+          "x": 56,
+          "y": 183,
+          "width": 12,
+          "height": 10,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "observatory-study-table:instrumentworkshop"
+        },
+        {
+          "id": "instrument-court-return:5",
+          "objectId": "instrument-court-return",
+          "asset": "doormat",
+          "x": 184,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "instrument-shelf",
+          "x": 3,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "instrument-window",
+          "x": 18,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "observation-comparison-frame",
+          "x": 9,
+          "y": 7,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "observatory-study-table:instrumentworkshop",
+          "x": 3,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "instrument-shelf",
+          "kind": "bookshelf",
+          "x": 3,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "instrument-window",
+          "kind": "window",
+          "x": 18,
+          "y": 1,
+          "bounds": {
+            "x": 18,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observation-comparison-frame",
+          "kind": "native-art",
+          "asset": "observatory-frame-covered",
+          "x": 9,
+          "y": 7,
+          "w": 4,
+          "h": 3,
+          "activity": "observatory-prepare",
+          "bounds": {
+            "x": 9,
+            "y": 7,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "observatory-study-table:instrumentworkshop",
+          "kind": "table",
+          "x": 3,
+          "y": 12,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study:instrumentworkshop",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 12,
+          "on": "observatory-study-table:instrumentworkshop",
+          "offset": 8,
+          "activity": "observatory-study",
+          "study": "instrumentworkshop",
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "instrument-court-return",
+          "kind": "doormat",
+          "x": 12,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "observatorycourt",
+            "x": 50,
+            "y": 20,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 12,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "observatory-study-table:instrumentworkshop",
+          "kind": "table",
+          "x": 48,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "ridamaker",
+          "x": 14,
+          "y": 10,
+          "dir": "left",
+          "activity": "observatory-prepare",
+          "name": "Rida",
+          "look": "ridamaker",
+          "frame": 820,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 152,
+          "depth": 176
+        }
+      ],
+      "start": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-parapet-roof-and-supported-recorded-view-displays; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "readerlodging": {
+      "id": "readerlodging",
+      "mapId": "ancient_library:observatory:reader-lodging",
+      "districtId": "ancient_library:observatory",
+      "name": "Reader’s lodging",
+      "width": 20,
+      "height": 16,
+      "squarePx": 16,
+      "floor": "tile",
+      "interior": true,
+      "ground": [
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "...................."
+      ],
+      "sprites": [
+        {
+          "id": "observer-lodging-window:0",
+          "objectId": "observer-lodging-window",
+          "asset": "window",
+          "x": 56,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "observer-lodging-shelf:1",
+          "objectId": "observer-lodging-shelf",
+          "asset": "bookshelf",
+          "x": 217,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "observer-lodging-bed:2",
+          "objectId": "observer-lodging-bed",
+          "asset": "bed",
+          "x": 233,
+          "y": 97,
+          "width": 14,
+          "height": 31,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "observer-personal-table:3",
+          "objectId": "observer-personal-table",
+          "asset": "table",
+          "x": 65,
+          "y": 107,
+          "width": 30,
+          "height": 21,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "observer-personal-drawing:4",
+          "objectId": "observer-personal-drawing",
+          "asset": "observatory-drawing",
+          "x": 64,
+          "y": 89,
+          "width": 32,
+          "height": 24,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "observer-personal-table"
+        },
+        {
+          "id": "observatory-study-table:readerlodging:5",
+          "objectId": "observatory-study-table:readerlodging",
+          "asset": "table",
+          "x": 209,
+          "y": 171,
+          "width": 30,
+          "height": 21,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "observatory-study:readerlodging:6",
+          "objectId": "observatory-study:readerlodging",
+          "asset": "journal",
+          "x": 216,
+          "y": 167,
+          "width": 12,
+          "height": 10,
+          "depth": 193,
+          "frames": 1,
+          "supportId": "observatory-study-table:readerlodging"
+        },
+        {
+          "id": "observer-lodging-return:7",
+          "objectId": "observer-lodging-return",
+          "asset": "doormat",
+          "x": 152,
+          "y": 217,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "observer-lodging-window",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "observer-lodging-shelf",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observer-lodging-bed",
+          "x": 14,
+          "y": 5,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "observer-personal-table",
+          "x": 4,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "observatory-study-table:readerlodging",
+          "x": 13,
+          "y": 11,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "observer-lodging-window",
+          "kind": "window",
+          "x": 4,
+          "y": 1,
+          "bounds": {
+            "x": 4,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observer-lodging-shelf",
+          "kind": "bookshelf",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observer-lodging-bed",
+          "kind": "bed",
+          "x": 14,
+          "y": 5,
+          "w": 2,
+          "h": 3,
+          "word": "sarir",
+          "bounds": {
+            "x": 14,
+            "y": 5,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "observer-personal-table",
+          "kind": "table",
+          "x": 4,
+          "y": 7,
+          "w": 2,
+          "activity": "observatory-personal",
+          "bounds": {
+            "x": 4,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observer-personal-drawing",
+          "kind": "on-surface",
+          "asset": "observatory-drawing",
+          "x": 4,
+          "y": 7,
+          "on": "observer-personal-table",
+          "offset": 0,
+          "activity": "observatory-personal",
+          "bounds": {
+            "x": 4,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study-table:readerlodging",
+          "kind": "table",
+          "x": 13,
+          "y": 11,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 11,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "observatory-study:readerlodging",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 13,
+          "y": 11,
+          "on": "observatory-study-table:readerlodging",
+          "offset": 8,
+          "activity": "observatory-study",
+          "study": "readerlodging",
+          "bounds": {
+            "x": 13,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "observer-lodging-return",
+          "kind": "doormat",
+          "x": 10,
+          "y": 13,
+          "solid": false,
+          "warp": {
+            "to": "observatorycourt",
+            "x": 50,
+            "y": 35,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 10,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "observer-personal-table",
+          "kind": "table",
+          "x": 64,
+          "y": 107,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "observatory-study-table:readerlodging",
+          "kind": "table",
+          "x": 208,
+          "y": 171,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [],
+      "start": {
+        "x": 10,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-parapet-roof-and-supported-recorded-view-displays; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
     }
   },
   "breadGrips": {
@@ -68424,7 +75296,12 @@
     "salimlearner": "salim_learner",
     "wafalearner": "wafa_learner",
     "yusravowels": "yusra_vowels",
-    "najwawriter": "najwa_writer"
+    "najwawriter": "najwa_writer",
+    "haniobserver": "hani_observer",
+    "munirreader": "munir_reader",
+    "sawsanscribe": "sawsan_scribe",
+    "ridamaker": "rida_maker",
+    "ferialreader": "ferial_reader"
   },
   "peopleRows": [
     "amal",
@@ -68474,7 +75351,12 @@
     "salimlearner",
     "wafalearner",
     "yusravowels",
-    "najwawriter"
+    "najwawriter",
+    "haniobserver",
+    "munirreader",
+    "sawsanscribe",
+    "ridamaker",
+    "ferialreader"
   ],
   "wordIcons": {
     "sarir": {
@@ -69094,6 +75976,66 @@
     },
     "dars": {
       "asset": "script-lesson",
+      "crop": null
+    },
+    "najm": {
+      "asset": "observatory-star",
+      "crop": null
+    },
+    "samaa": {
+      "asset": "observatory-sky",
+      "crop": null
+    },
+    "layl": {
+      "asset": "observatory-night",
+      "crop": null
+    },
+    "nahar": {
+      "asset": "observatory-day",
+      "crop": null
+    },
+    "sabahTime": {
+      "asset": "observatory-morning",
+      "crop": null
+    },
+    "masa": {
+      "asset": "observatory-evening",
+      "crop": null
+    },
+    "daw": {
+      "asset": "observatory-light",
+      "crop": null
+    },
+    "zalam": {
+      "asset": "observatory-dark",
+      "crop": null
+    },
+    "sath": {
+      "asset": "observatory-roof",
+      "crop": null
+    },
+    "daraj": {
+      "asset": "observatory-stairs",
+      "crop": null
+    },
+    "marsad": {
+      "asset": "observatory-observatory",
+      "crop": null
+    },
+    "rasm": {
+      "asset": "observatory-drawing",
+      "crop": null
+    },
+    "mulahaza": {
+      "asset": "observatory-observation",
+      "crop": null
+    },
+    "sual": {
+      "asset": "observatory-question",
+      "crop": null
+    },
+    "jawab": {
+      "asset": "observatory-answer",
       "crop": null
     }
   }

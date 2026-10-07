@@ -854,210 +854,270 @@
       "zoneId": "ancient_library",
       "districtId": "ancient_library:entrance",
       "purpose": "Match a spoken request to the correct reading room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:reader-lane",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:entrance",
       "purpose": "Support match a spoken request to the correct reading room at reader lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:welcome-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:entrance",
       "purpose": "Support match a spoken request to the correct reading room at welcome room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:bookstall",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:entrance",
       "purpose": "Support match a spoken request to the correct reading room at bookstall",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:tea-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:entrance",
       "purpose": "Support match a spoken request to the correct reading room at tea room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:courier-desk",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:entrance",
       "purpose": "Support match a spoken request to the correct reading room at courier desk",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:binders-yard",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:binders",
       "purpose": "Restore the order of a damaged book without guessing its missing text",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:paper-lane",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:binders",
       "purpose": "Support restore the order of a damaged book without guessing its missing text at paper lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:binding-workshop",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:binders",
       "purpose": "Support restore the order of a damaged book without guessing its missing text at binding workshop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:paper-store",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:binders",
       "purpose": "Support restore the order of a damaged book without guessing its missing text at paper store",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:drying-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:binders",
       "purpose": "Support restore the order of a damaged book without guessing its missing text at drying room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:binder-home",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:binders",
       "purpose": "Support restore the order of a damaged book without guessing its missing text at binder home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:catalogue-hall",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:catalogue",
       "purpose": "Describe books precisely enough to reunite them with their readers",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:shelf-crossing",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:catalogue",
       "purpose": "Support describe books precisely enough to reunite them with their readers at shelf crossing",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:index-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:catalogue",
       "purpose": "Support describe books precisely enough to reunite them with their readers at index room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:copy-desk",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:catalogue",
       "purpose": "Support describe books precisely enough to reunite them with their readers at copy desk",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:quiet-study",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:catalogue",
       "purpose": "Support describe books precisely enough to reunite them with their readers at quiet study",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:cataloguer-home",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:catalogue",
       "purpose": "Support describe books precisely enough to reunite them with their readers at cataloguer home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:school-court",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:script",
       "purpose": "Help two learners distinguish similar spellings in a useful note",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:practice-garden",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:script",
       "purpose": "Support help two learners distinguish similar spellings in a useful note at practice garden",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:script-class",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:script",
       "purpose": "Support help two learners distinguish similar spellings in a useful note at script class",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:vowel-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:script",
       "purpose": "Support help two learners distinguish similar spellings in a useful note at vowel room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:letter-workshop",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:script",
       "purpose": "Support help two learners distinguish similar spellings in a useful note at letter workshop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:teacher-home",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:script",
       "purpose": "Support help two learners distinguish similar spellings in a useful note at teacher home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:observatory-court",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:observatory",
       "purpose": "Read and compare observations, with interpretation distinguished from fact",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:roof-stairs",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:observatory",
       "purpose": "Support read and compare observations, with interpretation distinguished from fact at roof stairs",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:observation-roof",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:observatory",
       "purpose": "Support read and compare observations, with interpretation distinguished from fact at observation roof",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:record-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:observatory",
       "purpose": "Support read and compare observations, with interpretation distinguished from fact at record room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:instrument-workshop",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:observatory",
       "purpose": "Support read and compare observations, with interpretation distinguished from fact at instrument workshop",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:reader-lodging",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:observatory",
       "purpose": "Support read and compare observations, with interpretation distinguished from fact at reader lodging",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:archive-gate",
@@ -3095,209 +3155,6 @@
     }
   ],
   "routes": [
-    {
-      "from": "ancient_library:entrance:entrance-court",
-      "to": "ancient_library:entrance:reader-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:entrance:entrance-court",
-      "to": "ancient_library:entrance:welcome-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:entrance:entrance-court",
-      "to": "ancient_library:entrance:bookstall",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:entrance:entrance-court",
-      "to": "ancient_library:entrance:tea-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:entrance:entrance-court",
-      "to": "ancient_library:entrance:courier-desk",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:binders:binders-yard",
-      "to": "ancient_library:binders:paper-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:binders:binders-yard",
-      "to": "ancient_library:binders:binding-workshop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:binders:binders-yard",
-      "to": "ancient_library:binders:paper-store",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:binders:binders-yard",
-      "to": "ancient_library:binders:drying-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:binders:binders-yard",
-      "to": "ancient_library:binders:binder-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:entrance:entrance-court",
-      "to": "ancient_library:binders:binders-yard",
-      "normalRequires": "ancient_library:entrance:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
-    {
-      "from": "ancient_library:catalogue:catalogue-hall",
-      "to": "ancient_library:catalogue:shelf-crossing",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:catalogue:catalogue-hall",
-      "to": "ancient_library:catalogue:index-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:catalogue:catalogue-hall",
-      "to": "ancient_library:catalogue:copy-desk",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:catalogue:catalogue-hall",
-      "to": "ancient_library:catalogue:quiet-study",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:catalogue:catalogue-hall",
-      "to": "ancient_library:catalogue:cataloguer-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:binders:binders-yard",
-      "to": "ancient_library:catalogue:catalogue-hall",
-      "normalRequires": "ancient_library:binders:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
-    {
-      "from": "ancient_library:script:school-court",
-      "to": "ancient_library:script:practice-garden",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:script:school-court",
-      "to": "ancient_library:script:script-class",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:script:school-court",
-      "to": "ancient_library:script:vowel-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:script:school-court",
-      "to": "ancient_library:script:letter-workshop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:script:school-court",
-      "to": "ancient_library:script:teacher-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:catalogue:catalogue-hall",
-      "to": "ancient_library:script:school-court",
-      "normalRequires": "ancient_library:catalogue:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
-    {
-      "from": "ancient_library:observatory:observatory-court",
-      "to": "ancient_library:observatory:roof-stairs",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:observatory:observatory-court",
-      "to": "ancient_library:observatory:observation-roof",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:observatory:observatory-court",
-      "to": "ancient_library:observatory:record-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:observatory:observatory-court",
-      "to": "ancient_library:observatory:instrument-workshop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:observatory:observatory-court",
-      "to": "ancient_library:observatory:reader-lodging",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:script:school-court",
-      "to": "ancient_library:observatory:observatory-court",
-      "normalRequires": "ancient_library:script:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
     {
       "from": "ancient_library:archives:archive-gate",
       "to": "ancient_library:archives:archive-gallery",
@@ -6700,6 +6557,20 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "oasis_village:caravan_road:library-border",
+      "to": "ancient_library:entrance:entrance-court",
+      "kind": "native-door-or-path",
+      "portal": "library-path",
+      "arrival": {
+        "x": 19,
+        "y": 26,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
       "from": "oasis_village:caravan_road:traveller-tent",
       "to": "oasis_village:caravan_road:dune-route-west",
       "kind": "native-door-or-path",
@@ -6735,6 +6606,844 @@
       "arrival": {
         "x": 22,
         "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:entrance-court",
+      "to": "ancient_library:entrance:welcome-room",
+      "kind": "native-door-or-path",
+      "portal": "library-front:door:22",
+      "arrival": {
+        "x": 10,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:entrance-court",
+      "to": "oasis_village:caravan_road:library-border",
+      "kind": "native-door-or-path",
+      "portal": "oasis-return",
+      "arrival": {
+        "x": 24,
+        "y": 7,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:entrance-court",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "binders-path",
+      "arrival": {
+        "x": 26,
+        "y": 29,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "libraryEntrancePassed"
+      ]
+    },
+    {
+      "from": "ancient_library:entrance:entrance-court",
+      "to": "ancient_library:entrance:reader-lane",
+      "kind": "native-door-or-path",
+      "portal": "reader-lane-path",
+      "arrival": {
+        "x": 8,
+        "y": 24,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:reader-lane",
+      "to": "ancient_library:entrance:bookstall",
+      "kind": "native-door-or-path",
+      "portal": "bookstall-front:door:13",
+      "arrival": {
+        "x": 8,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:reader-lane",
+      "to": "ancient_library:entrance:tea-room",
+      "kind": "native-door-or-path",
+      "portal": "tea-front:door:34",
+      "arrival": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:reader-lane",
+      "to": "ancient_library:entrance:courier-desk",
+      "kind": "native-door-or-path",
+      "portal": "courier-front:door:55",
+      "arrival": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:reader-lane",
+      "to": "ancient_library:entrance:entrance-court",
+      "kind": "native-door-or-path",
+      "portal": "court-return",
+      "arrival": {
+        "x": 42,
+        "y": 24,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:welcome-room",
+      "to": "ancient_library:entrance:entrance-court",
+      "kind": "native-door-or-path",
+      "portal": "welcome-exit",
+      "arrival": {
+        "x": 22,
+        "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:bookstall",
+      "to": "ancient_library:entrance:reader-lane",
+      "kind": "native-door-or-path",
+      "portal": "bookstall-exit",
+      "arrival": {
+        "x": 13,
+        "y": 25,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:tea-room",
+      "to": "ancient_library:entrance:reader-lane",
+      "kind": "native-door-or-path",
+      "portal": "tea-exit",
+      "arrival": {
+        "x": 34,
+        "y": 25,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:entrance:courier-desk",
+      "to": "ancient_library:entrance:reader-lane",
+      "kind": "native-door-or-path",
+      "portal": "courier-exit",
+      "arrival": {
+        "x": 55,
+        "y": 25,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:catalogue:catalogue-hall",
+      "kind": "native-door-or-path",
+      "portal": "catalogue-path",
+      "arrival": {
+        "x": 22,
+        "y": 23,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "bindersPassed"
+      ]
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:binders:binding-workshop",
+      "kind": "native-door-or-path",
+      "portal": "binding-workshop-front:door:24",
+      "arrival": {
+        "x": 12,
+        "y": 15,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:binders:paper-store",
+      "kind": "native-door-or-path",
+      "portal": "paper-store-front:door:8",
+      "arrival": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:binders:drying-room",
+      "kind": "native-door-or-path",
+      "portal": "drying-room-front:door:40",
+      "arrival": {
+        "x": 10,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:binders:binder-home",
+      "kind": "native-door-or-path",
+      "portal": "binder-home-front:door:9",
+      "arrival": {
+        "x": 10,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:entrance:entrance-court",
+      "kind": "native-door-or-path",
+      "portal": "library-entrance-return",
+      "arrival": {
+        "x": 5,
+        "y": 24,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binders-yard",
+      "to": "ancient_library:binders:paper-lane",
+      "kind": "native-door-or-path",
+      "portal": "paper-lane-path",
+      "arrival": {
+        "x": 43,
+        "y": 22,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:paper-lane",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "binder-yard-return",
+      "arrival": {
+        "x": 5,
+        "y": 28,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binding-workshop",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "workshop-exit",
+      "arrival": {
+        "x": 24,
+        "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:paper-store",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "paper-store-exit",
+      "arrival": {
+        "x": 8,
+        "y": 24,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:drying-room",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "drying-room-exit",
+      "arrival": {
+        "x": 40,
+        "y": 24,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:binders:binder-home",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "binder-home-exit",
+      "arrival": {
+        "x": 9,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:catalogue-hall",
+      "to": "ancient_library:catalogue:shelf-crossing",
+      "kind": "native-door-or-path",
+      "portal": "hall-shelves-arch:door:22",
+      "arrival": {
+        "x": 20,
+        "y": 20,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:catalogue-hall",
+      "to": "ancient_library:catalogue:index-room",
+      "kind": "native-door-or-path",
+      "portal": "hall-index-arch:door:7",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:catalogue-hall",
+      "to": "ancient_library:catalogue:copy-desk",
+      "kind": "native-door-or-path",
+      "portal": "hall-copy-arch:door:35",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:catalogue-hall",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "catalogue-school-path",
+      "arrival": {
+        "x": 30,
+        "y": 29,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "cataloguePassed"
+      ]
+    },
+    {
+      "from": "ancient_library:catalogue:catalogue-hall",
+      "to": "ancient_library:binders:binders-yard",
+      "kind": "native-door-or-path",
+      "portal": "catalogue-binders-return",
+      "arrival": {
+        "x": 32,
+        "y": 6,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:shelf-crossing",
+      "to": "ancient_library:catalogue:quiet-study",
+      "kind": "native-door-or-path",
+      "portal": "shelves-study-arch:door:10",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:shelf-crossing",
+      "to": "ancient_library:catalogue:cataloguer-home",
+      "kind": "native-door-or-path",
+      "portal": "shelves-home-arch:door:30",
+      "arrival": {
+        "x": 10,
+        "y": 12,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:shelf-crossing",
+      "to": "ancient_library:catalogue:catalogue-hall",
+      "kind": "native-door-or-path",
+      "portal": "shelves-hall-return",
+      "arrival": {
+        "x": 22,
+        "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:index-room",
+      "to": "ancient_library:catalogue:catalogue-hall",
+      "kind": "native-door-or-path",
+      "portal": "index-hall-return",
+      "arrival": {
+        "x": 7,
+        "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:copy-desk",
+      "to": "ancient_library:catalogue:catalogue-hall",
+      "kind": "native-door-or-path",
+      "portal": "copy-hall-return",
+      "arrival": {
+        "x": 35,
+        "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:quiet-study",
+      "to": "ancient_library:catalogue:shelf-crossing",
+      "kind": "native-door-or-path",
+      "portal": "quiet-shelves-return",
+      "arrival": {
+        "x": 10,
+        "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:catalogue:cataloguer-home",
+      "to": "ancient_library:catalogue:shelf-crossing",
+      "kind": "native-door-or-path",
+      "portal": "home-shelves-return",
+      "arrival": {
+        "x": 30,
+        "y": 4,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:script:script-class",
+      "kind": "native-door-or-path",
+      "portal": "script-class-front:door:29",
+      "arrival": {
+        "x": 13,
+        "y": 16,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:script:vowel-room",
+      "kind": "native-door-or-path",
+      "portal": "vowel-room-front:door:9",
+      "arrival": {
+        "x": 11,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:script:letter-workshop",
+      "kind": "native-door-or-path",
+      "portal": "letter-workshop-front:door:45",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:script:teacher-home",
+      "kind": "native-door-or-path",
+      "portal": "script-home-front:door:9",
+      "arrival": {
+        "x": 10,
+        "y": 12,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:catalogue:catalogue-hall",
+      "kind": "native-door-or-path",
+      "portal": "script-catalogue-return",
+      "arrival": {
+        "x": 39,
+        "y": 24,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:observatory:observatory-court",
+      "kind": "native-door-or-path",
+      "portal": "script-observatory-path",
+      "arrival": {
+        "x": 8,
+        "y": 32,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "scriptPassed"
+      ]
+    },
+    {
+      "from": "ancient_library:script:school-court",
+      "to": "ancient_library:script:practice-garden",
+      "kind": "native-door-or-path",
+      "portal": "script-garden-path",
+      "arrival": {
+        "x": 33,
+        "y": 24,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:practice-garden",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "practice-school-return",
+      "arrival": {
+        "x": 5,
+        "y": 28,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:script-class",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "script-class-return",
+      "arrival": {
+        "x": 29,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:vowel-room",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "vowel-court-return",
+      "arrival": {
+        "x": 9,
+        "y": 23,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:letter-workshop",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "letter-court-return",
+      "arrival": {
+        "x": 45,
+        "y": 23,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:script:teacher-home",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "script-home-return",
+      "arrival": {
+        "x": 9,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:observatory-court",
+      "to": "ancient_library:observatory:roof-stairs",
+      "kind": "native-door-or-path",
+      "portal": "observatory-stairs-front:door:31",
+      "arrival": {
+        "x": 12,
+        "y": 17,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:observatory-court",
+      "to": "ancient_library:observatory:record-room",
+      "kind": "native-door-or-path",
+      "portal": "observatory-record-front:door:11",
+      "arrival": {
+        "x": 13,
+        "y": 16,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:observatory-court",
+      "to": "ancient_library:observatory:instrument-workshop",
+      "kind": "native-door-or-path",
+      "portal": "observatory-workshop-front:door:50",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:observatory-court",
+      "to": "ancient_library:observatory:reader-lodging",
+      "kind": "native-door-or-path",
+      "portal": "observatory-lodging-front:door:50",
+      "arrival": {
+        "x": 10,
+        "y": 12,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:observatory-court",
+      "to": "ancient_library:script:school-court",
+      "kind": "native-door-or-path",
+      "portal": "observatory-school-return",
+      "arrival": {
+        "x": 53,
+        "y": 28,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:roof-stairs",
+      "to": "ancient_library:observatory:observation-roof",
+      "kind": "native-door-or-path",
+      "portal": "roof-stairs-up",
+      "arrival": {
+        "x": 26,
+        "y": 29,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:roof-stairs",
+      "to": "ancient_library:observatory:observatory-court",
+      "kind": "native-door-or-path",
+      "portal": "roofstairs-court-return",
+      "arrival": {
+        "x": 31,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:observation-roof",
+      "to": "ancient_library:observatory:roof-stairs",
+      "kind": "native-door-or-path",
+      "portal": "observation-roof-down",
+      "arrival": {
+        "x": 12,
+        "y": 8,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:record-room",
+      "to": "ancient_library:observatory:observatory-court",
+      "kind": "native-door-or-path",
+      "portal": "observatory-record-return",
+      "arrival": {
+        "x": 11,
+        "y": 20,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:instrument-workshop",
+      "to": "ancient_library:observatory:observatory-court",
+      "kind": "native-door-or-path",
+      "portal": "instrument-court-return",
+      "arrival": {
+        "x": 50,
+        "y": 20,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:observatory:reader-lodging",
+      "to": "ancient_library:observatory:observatory-court",
+      "kind": "native-door-or-path",
+      "portal": "observer-lodging-return",
+      "arrival": {
+        "x": 50,
+        "y": 35,
         "dir": "down"
       },
       "safeEntry": "see-actual-native-portals",

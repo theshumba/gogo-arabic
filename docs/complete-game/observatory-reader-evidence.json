@@ -1,0 +1,39 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "earlierCampaignFixtureAndOlderBackupDefault": true,
+  "actualScriptSchoolConnectionAndSixPlaces": true,
+  "twentyWholeWordLessons": true,
+  "failedWordQuestionReplyAndRepeatCannotAdvance": true,
+  "frameAlignmentAndPartialReload": true,
+  "threeActualDrawingVisits": true,
+  "twelveTurnsThreeRepeatsWrongReplyAndDeniedRecording": true,
+  "laterFamiliarWritingBeforeCurrentHelp": true,
+  "actualRenderedIdentificationPositions": [
+    1,
+    0,
+    1
+  ],
+  "publicBackupRestore": true,
+  "threeClaimCorrectionsAndPartialReload": true,
+  "publishedDisplayAndRememberedReturns": true,
+  "fourSupportedHamzaExamples": true,
+  "marginDiscoveryAndPersonalDrawingReload": true,
+  "storyPreservesWordLetterTrialEvidence": true,
+  "freshCardsRefuseThenTwentyActualRecallControls": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "actualScriptSchoolReturn": true,
+  "independentDemoSkipsRevealTrialReloadScopedReset": true,
+  "resetPreservesScriptSchoolFirstPageAndNormalStorage": true,
+  "failedObservatoryArtRecovers": true,
+  "controlledClockAndMediaEnds": true,
+  "qualifiedReviewDurationSpeakingAndTransferComplete": false,
+  "errors": [],
+  "sourceBuild": "80c03e4c1d82",
+  "evidenceLimits": "Disposable Firefox development journey with an explicit earlier-campaign fixture, controlled review clock and media-end callbacks. This does not establish fresh whole-campaign completion, human duration, native pronunciation, speaking competence or unfamiliar transfer.",
+  "sceneContext": "Includes both phone return fixes. Precedes Hani moving in front of the court display; the final public build journey exercises that position."
+}

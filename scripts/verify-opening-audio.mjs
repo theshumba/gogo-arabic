@@ -1,3 +1,4 @@
+import observatoryManifest from '../public/assets/opening/audio/observatory-manifest.json' with {type:'json'};
 import scriptManifest from '../public/assets/opening/audio/script-manifest.json' with {type:'json'};
 import catalogueManifest from '../public/assets/opening/audio/catalogue-manifest.json' with {type:'json'};
 import bindersManifest from '../public/assets/opening/audio/binders-manifest.json' with {type:'json'};
@@ -15,7 +16,7 @@ import groveManifest from '../public/assets/opening/audio/grove-manifest.json' w
 import groveReadingManifest from '../public/assets/opening/audio/grove-reading-manifest.json' with { type: 'json' };
 import springManifest from '../public/assets/opening/audio/spring-manifest.json' with { type: 'json' };
 import springRouteManifest from '../public/assets/opening/audio/spring-route-manifest.json' with { type: 'json' };
-const manifest = { ...scriptManifest, ...catalogueManifest, ...bindersManifest, ...originalManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest, ...springRouteManifest, ...soukManifest, ...soukMarketManifest, ...scholarsManifest, ...caravanManifest, ...libraryManifest };
+const manifest = { ...observatoryManifest, ...scriptManifest, ...catalogueManifest, ...bindersManifest, ...originalManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest, ...springRouteManifest, ...soukManifest, ...soukMarketManifest, ...scholarsManifest, ...caravanManifest, ...libraryManifest };
 const requested = process.env.GOGO_AUDIO_IDS?.split(',');
 
 const base = (process.env.GOGO_BASE_URL || 'http://127.0.0.1:3131').replace(/\/$/, '');

@@ -1,3 +1,5 @@
+import {freshObservatory,applyObservatoryEvent,observationOf,OBSERVATORY_MARKS,OBSERVATORY_PERSONAL,writtenObservatoryReply} from '../../data/oasis/observatory.js';
+import {rememberObservatory} from './openingSlice.js';
 import {freshScriptSchool,applyScriptEvent,scriptRequest,SCRIPT_REQUESTS,SCRIPT_AGREEMENT,SCRIPT_PRACTICE,writtenScriptReply} from '../../data/oasis/scriptSchool.js';
 import {rememberScriptSchool} from './openingSlice.js';
 import {freshCatalogue,applyCatalogueEvent,CATALOGUE_TALK_WORDS,CATALOGUE_POINTING,writtenCatalogueReply} from '../../data/oasis/catalogue.js';
@@ -27,6 +29,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  observatoryEvent(state,{payload}) {applyObservatoryEvent(state.observatory??=freshObservatory(),payload,IS_DEMO);},
+  resetDemoObservatory(state) {if(IS_DEMO)state.observatory=freshObservatory();},
   scriptEvent(state,{payload}) {applyScriptEvent(state.scriptSchool??=freshScriptSchool(),payload,IS_DEMO);},
   resetDemoScriptSchool(state) {if(IS_DEMO)state.scriptSchool=freshScriptSchool();},
   catalogueEvent(state,{payload}) {applyCatalogueEvent(state.catalogue??=freshCatalogue(),payload,IS_DEMO);},
@@ -431,4 +435,27 @@ export const scriptCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.scriptEvent(canonical));
  const next=getState().oasisJourney.scriptSchool;
  if(!IS_DEMO&&next.phase==='reported'&&next.agreement.length===4)dispatch(rememberScriptSchool());
+};
+
+export const {resetDemoObservatory}=slice.actions;
+export const observatoryCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.observatory||freshObservatory();
+ if(!event||!IS_DEMO&&!o.facts.scriptPassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),view=observationOf(s),mark=OBSERVATORY_MARKS.find(m=>m.id===event.id),personal=OBSERVATORY_PERSONAL.find(p=>p.id===event.id);
+ let allowed=false;
+ if(['start','publish'].includes(event.type)&&o.map==='observatorycourt')allowed=true;
+ if(['uncover','align'].includes(event.type)&&o.map==='instrumentworkshop')allowed=true;
+ if(event.type==='see'&&o.map==='observationroof')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&o.map==='observationroof'&&view&&taught([...view.words,'wasf','shukran']))allowed=true;
+ if(['record-model','check'].includes(event.type)&&o.map==='observationrecords')allowed=true;
+ if(event.type==='return'&&o.map===({roof:'observationroof',records:'observationrecords'})[event.id])allowed=true;
+ if(['mark-model','mark'].includes(event.type)&&o.map==='roofstairs'&&mark&&taught(mark.words))allowed=true;
+ if(event.type==='personal'&&o.map==='readerlodging'&&personal&&taught(personal.words))allowed=true;
+ if(event.type==='discover'&&o.map==='roofstairs')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenObservatoryReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.observatoryEvent(canonical));
+ const next=getState().oasisJourney.observatory;
+ if(!IS_DEMO&&next.phase==='reported'&&next.marks.length===4)dispatch(rememberObservatory());
 };
