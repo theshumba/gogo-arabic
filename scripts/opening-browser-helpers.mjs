@@ -60,8 +60,9 @@ async function approach(id, person = false) {
       return { x: item.x, y: item.y, map: scene.map.id };
     }, { id, person });
     const point = await screenPoint(target.x, target.y);
-    if (point.x > 8 && point.x < 382 && point.y > 70 && point.y < 684) { await tap(target.x, target.y); return; }
-    const waypoint = await page.evaluate(({ id, person }) => {
+    const worldBottom = Math.min(684, await page.getByRole('button', { name: 'Look or talk', exact: true }).evaluate(el => el.parentElement.parentElement.getBoundingClientRect().top) - 12);
+    if (point.x > 8 && point.x < 382 && point.y > 70 && point.y < worldBottom) { await tap(target.x, target.y); return; }
+    const waypoint = await page.evaluate(({ id, person, worldBottom }) => {
       const scene = window.__OPENING_GAME__.scene.getScene('OpeningScene'), map = scene.map, camera = scene.cameras.main;
       const item = (person ? map.people : map.interactions).find((entry) => entry.id === id);
       const bounds = item.bounds || { x: item.x, y: item.y, width: 1, height: 1 };
@@ -86,11 +87,11 @@ async function approach(id, person = false) {
       let visible = null;
       for (const next of path) {
         const screen = camera.matrix.transformPoint(next.x * 16 + 8 - camera.scrollX, next.y * 16 + 8 - camera.scrollY);
-        if (screen.x < 24 || screen.x > 366 || screen.y < 80 || screen.y > 670) break;
+        if (screen.x < 24 || screen.x > 366 || screen.y < 80 || screen.y > worldBottom) break;
         visible = next;
       }
       return visible;
-    }, { id, person });
+    }, { id, person, worldBottom });
     assert.ok(waypoint, `A visible route exists towards ${id}`); await tap(waypoint.x, waypoint.y);
   }
   throw new Error(`Approach did not reach ${id}`);

@@ -230,6 +230,36 @@
       "existing": "docs/mockups/assets/obelisk.png",
       "path": "assets/opening/caravan-obelisk.png"
     },
+    "caravan-plan-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-caravan-assets.py",
+      "path": "assets/opening/caravan-plan-blank.png"
+    },
+    "caravan-plan-complete": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-caravan-assets.py",
+      "path": "assets/opening/caravan-plan-complete.png"
+    },
+    "caravan-plan-rope": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-caravan-assets.py",
+      "path": "assets/opening/caravan-plan-rope.png"
+    },
+    "caravan-plan-tent": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-caravan-assets.py",
+      "path": "assets/opening/caravan-plan-tent.png"
+    },
+    "caravan-plan-water": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-caravan-assets.py",
+      "path": "assets/opening/caravan-plan-water.png"
+    },
     "caravan-rain": {
       "w": 24,
       "h": 24,
@@ -40985,7 +41015,30 @@
           "frames": 1
         },
         {
-          "id": "route-board-table:5",
+          "id": "departure-table:5",
+          "objectId": "departure-table",
+          "asset": "table",
+          "x": 673,
+          "y": 363,
+          "width": 30,
+          "height": 21,
+          "depth": 384,
+          "frames": 1
+        },
+        {
+          "id": "departure-plan:6",
+          "objectId": "departure-plan",
+          "asset": "caravan-plan-blank",
+          "x": 672,
+          "y": 345,
+          "width": 32,
+          "height": 24,
+          "depth": 385,
+          "frames": 1,
+          "supportId": "departure-table"
+        },
+        {
+          "id": "route-board-table:7",
           "objectId": "route-board-table",
           "asset": "table",
           "x": 545,
@@ -40996,7 +41049,7 @@
           "frames": 1
         },
         {
-          "id": "route-board:6",
+          "id": "route-board:8",
           "objectId": "route-board",
           "asset": "caravan-route-blank",
           "x": 544,
@@ -41008,7 +41061,7 @@
           "supportId": "route-board-table"
         },
         {
-          "id": "route-table:camp:7",
+          "id": "route-table:camp:9",
           "objectId": "route-table:camp",
           "asset": "table",
           "x": 289,
@@ -41019,7 +41072,7 @@
           "frames": 1
         },
         {
-          "id": "route-marker:camp:8",
+          "id": "route-marker:camp:10",
           "objectId": "route-marker:camp",
           "asset": "caravan-marker-blank",
           "x": 296,
@@ -41031,7 +41084,7 @@
           "supportId": "route-table:camp"
         },
         {
-          "id": "notes-table:dunewest:9",
+          "id": "notes-table:dunewest:11",
           "objectId": "notes-table:dunewest",
           "asset": "table",
           "x": 401,
@@ -41042,7 +41095,7 @@
           "frames": 1
         },
         {
-          "id": "notes:dunewest:10",
+          "id": "notes:dunewest:12",
           "objectId": "notes:dunewest",
           "asset": "journal",
           "x": 408,
@@ -41054,7 +41107,7 @@
           "supportId": "notes-table:dunewest"
         },
         {
-          "id": "dune:0:11",
+          "id": "dune:0:13",
           "objectId": "dune:0",
           "asset": "caravan-dune",
           "x": 112,
@@ -41065,7 +41118,7 @@
           "frames": 1
         },
         {
-          "id": "dune:1:12",
+          "id": "dune:1:14",
           "objectId": "dune:1",
           "asset": "caravan-dune",
           "x": 672,
@@ -41076,7 +41129,7 @@
           "frames": 1
         },
         {
-          "id": "dune:2:13",
+          "id": "dune:2:15",
           "objectId": "dune:2",
           "asset": "caravan-dune",
           "x": 768,
@@ -41087,7 +41140,7 @@
           "frames": 1
         },
         {
-          "id": "dune:3:14",
+          "id": "dune:3:16",
           "objectId": "dune:3",
           "asset": "caravan-dune",
           "x": 272,
@@ -41098,7 +41151,7 @@
           "frames": 1
         },
         {
-          "id": "dead-tree:0:15",
+          "id": "dead-tree:0:17",
           "objectId": "dead-tree:0",
           "asset": "caravan-dead-tree",
           "x": 96,
@@ -41109,7 +41162,7 @@
           "frames": 1
         },
         {
-          "id": "dead-tree:1:16",
+          "id": "dead-tree:1:18",
           "objectId": "dead-tree:1",
           "asset": "caravan-dead-tree",
           "x": 736,
@@ -41120,7 +41173,7 @@
           "frames": 1
         },
         {
-          "id": "dead-tree:2:17",
+          "id": "dead-tree:2:19",
           "objectId": "dead-tree:2",
           "asset": "caravan-dead-tree",
           "x": 880,
@@ -41131,7 +41184,7 @@
           "frames": 1
         },
         {
-          "id": "boundary:18",
+          "id": "boundary:20",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -31,
@@ -41143,7 +41196,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:19",
+          "id": "boundary:21",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 0,
@@ -41155,7 +41208,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:20",
+          "id": "boundary:22",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 36,
@@ -41167,7 +41220,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:21",
+          "id": "boundary:23",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 66,
@@ -41179,7 +41232,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:22",
+          "id": "boundary:24",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 96,
@@ -41191,7 +41244,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:23",
+          "id": "boundary:25",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 132,
@@ -41203,7 +41256,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:24",
+          "id": "boundary:26",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 163,
@@ -41215,7 +41268,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:25",
+          "id": "boundary:27",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 192,
@@ -41227,7 +41280,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:26",
+          "id": "boundary:28",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 225,
@@ -41239,7 +41292,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:27",
+          "id": "boundary:29",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 260,
@@ -41251,7 +41304,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:28",
+          "id": "boundary:30",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 290,
@@ -41263,7 +41316,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:29",
+          "id": "boundary:31",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 324,
@@ -41275,7 +41328,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:30",
+          "id": "boundary:32",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 353,
@@ -41287,7 +41340,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:31",
+          "id": "boundary:33",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 389,
@@ -41299,7 +41352,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:32",
+          "id": "boundary:34",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 546,
@@ -41311,7 +41364,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:33",
+          "id": "boundary:35",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 578,
@@ -41323,7 +41376,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:34",
+          "id": "boundary:36",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 611,
@@ -41335,7 +41388,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:35",
+          "id": "boundary:37",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 643,
@@ -41347,7 +41400,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:36",
+          "id": "boundary:38",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 672,
@@ -41359,7 +41412,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:37",
+          "id": "boundary:39",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 706,
@@ -41371,7 +41424,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:38",
+          "id": "boundary:40",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 739,
@@ -41383,7 +41436,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:39",
+          "id": "boundary:41",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 769,
@@ -41395,7 +41448,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:40",
+          "id": "boundary:42",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 800,
@@ -41407,7 +41460,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:41",
+          "id": "boundary:43",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 835,
@@ -41419,7 +41472,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:42",
+          "id": "boundary:44",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 865,
@@ -41431,7 +41484,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:43",
+          "id": "boundary:45",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 899,
@@ -41443,7 +41496,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:44",
+          "id": "boundary:46",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 930,
@@ -41455,7 +41508,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:45",
+          "id": "boundary:47",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 961,
@@ -41467,7 +41520,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:46",
+          "id": "boundary:48",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 997,
@@ -41479,7 +41532,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:47",
+          "id": "boundary:49",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -5,
@@ -41491,7 +41544,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:48",
+          "id": "boundary:50",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 989,
@@ -41503,7 +41556,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:49",
+          "id": "boundary:51",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -5,
@@ -41515,7 +41568,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:50",
+          "id": "boundary:52",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 990,
@@ -41527,7 +41580,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:51",
+          "id": "boundary:53",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -5,
@@ -41539,7 +41592,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:52",
+          "id": "boundary:54",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 989,
@@ -41551,7 +41604,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:53",
+          "id": "boundary:55",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -10,
@@ -41563,7 +41616,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:54",
+          "id": "boundary:56",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 991,
@@ -41575,7 +41628,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:57",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -6,
@@ -41587,7 +41640,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 986,
@@ -41599,7 +41652,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:59",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
@@ -41611,7 +41664,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:58",
+          "id": "boundary:60",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 986,
@@ -41623,7 +41676,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:59",
+          "id": "boundary:61",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -5,
@@ -41635,7 +41688,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:60",
+          "id": "boundary:62",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 987,
@@ -41647,7 +41700,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:61",
+          "id": "boundary:63",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
@@ -41659,7 +41712,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:62",
+          "id": "boundary:64",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 989,
@@ -41671,7 +41724,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:63",
+          "id": "boundary:65",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -10,
@@ -41683,7 +41736,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:64",
+          "id": "boundary:66",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 989,
@@ -41695,7 +41748,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:65",
+          "id": "boundary:67",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -7,
@@ -41707,7 +41760,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:66",
+          "id": "boundary:68",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 991,
@@ -41719,7 +41772,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:67",
+          "id": "boundary:69",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -9,
@@ -41731,7 +41784,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:68",
+          "id": "boundary:70",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 990,
@@ -41743,7 +41796,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:69",
+          "id": "boundary:71",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
@@ -41755,7 +41808,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:70",
+          "id": "boundary:72",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 991,
@@ -41767,7 +41820,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:71",
+          "id": "boundary:73",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -9,
@@ -41779,7 +41832,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:72",
+          "id": "boundary:74",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 986,
@@ -41791,7 +41844,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:73",
+          "id": "boundary:75",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
@@ -41803,7 +41856,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 990,
@@ -41815,7 +41868,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:75",
+          "id": "boundary:77",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -9,
@@ -41827,7 +41880,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:76",
+          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 991,
@@ -41839,7 +41892,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:77",
+          "id": "boundary:79",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -6,
@@ -41851,7 +41904,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:78",
+          "id": "boundary:80",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 988,
@@ -41863,7 +41916,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:79",
+          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -7,
@@ -41875,7 +41928,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:80",
+          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 29,
@@ -41887,7 +41940,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:81",
+          "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 56,
@@ -41899,7 +41952,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:82",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 95,
@@ -41911,7 +41964,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:83",
+          "id": "boundary:85",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 124,
@@ -41923,7 +41976,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:84",
+          "id": "boundary:86",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 152,
@@ -41935,7 +41988,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:85",
+          "id": "boundary:87",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 188,
@@ -41947,7 +42000,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:86",
+          "id": "boundary:88",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 222,
@@ -41959,7 +42012,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:87",
+          "id": "boundary:89",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 248,
@@ -41971,7 +42024,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:88",
+          "id": "boundary:90",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 282,
@@ -41983,7 +42036,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:91",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 318,
@@ -41995,7 +42048,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:90",
+          "id": "boundary:92",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 347,
@@ -42007,7 +42060,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:91",
+          "id": "boundary:93",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 381,
@@ -42019,7 +42072,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:92",
+          "id": "boundary:94",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 413,
@@ -42031,7 +42084,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:93",
+          "id": "boundary:95",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 569,
@@ -42043,7 +42096,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:94",
+          "id": "boundary:96",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 605,
@@ -42055,7 +42108,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:95",
+          "id": "boundary:97",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 634,
@@ -42067,7 +42120,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:96",
+          "id": "boundary:98",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 671,
@@ -42079,7 +42132,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:97",
+          "id": "boundary:99",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 701,
@@ -42091,7 +42144,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:98",
+          "id": "boundary:100",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 732,
@@ -42103,7 +42156,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:99",
+          "id": "boundary:101",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 763,
@@ -42115,7 +42168,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:100",
+          "id": "boundary:102",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 794,
@@ -42127,7 +42180,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:101",
+          "id": "boundary:103",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 824,
@@ -42139,7 +42192,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:102",
+          "id": "boundary:104",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 858,
@@ -42151,7 +42204,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:103",
+          "id": "boundary:105",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 889,
@@ -42163,7 +42216,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:104",
+          "id": "boundary:106",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 924,
@@ -42175,7 +42228,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:105",
+          "id": "boundary:107",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 953,
@@ -42187,7 +42240,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:106",
+          "id": "boundary:108",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 986,
@@ -42234,6 +42287,13 @@
           "y": 23,
           "width": 3,
           "height": 2
+        },
+        {
+          "id": "departure-table",
+          "x": 42,
+          "y": 23,
+          "width": 2,
+          "height": 1
         },
         {
           "id": "route-board-table",
@@ -42423,6 +42483,37 @@
             "y": 23,
             "width": 3,
             "height": 2
+          }
+        },
+        {
+          "id": "departure-table",
+          "kind": "table",
+          "x": 42,
+          "y": 23,
+          "w": 2,
+          "activity": "caravan-departure",
+          "bounds": {
+            "x": 42,
+            "y": 23,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "departure-plan",
+          "kind": "on-surface",
+          "asset": "caravan-plan-blank",
+          "x": 42,
+          "y": 23,
+          "on": "departure-table",
+          "word": null,
+          "activity": "caravan-departure",
+          "offset": 0,
+          "bounds": {
+            "x": 42,
+            "y": 23,
+            "width": 1,
+            "height": 1
           }
         },
         {
@@ -42717,6 +42808,14 @@
         }
       ],
       "supports": [
+        {
+          "id": "departure-table",
+          "kind": "table",
+          "x": 672,
+          "y": 363,
+          "width": 32,
+          "height": 8
+        },
         {
           "id": "route-board-table",
           "kind": "table",

@@ -1,3 +1,5 @@
+import { resetDemoDeparture } from '../../store/slices/oasisJourneySlice.js';
+import { resetDemoDepartureChecks } from '../../store/slices/demoSlice.js';
 import CaravanMoment from './CaravanMoment.jsx';
 import { CARAVAN_PLACE_NAMES } from '../../data/oasis/caravanPlaces.js';
 import { CARAVAN_DISTRICT } from '../../data/oasis/caravanCurriculum.js';
@@ -216,6 +218,7 @@ export default function OpeningWorld() {
       <label>Learning support <select aria-label="Learning support" value={profile} onChange={(event) => dispatch(setDemoProfile(event.target.value))}><option value="beginner">Beginner</option><option value="letters">I know the letters</option><option value="reader">I can read Arabic</option></select></label>
       <button onClick={() => { dispatch(resetDemoOpening()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'bedroom' }); }}>Reset this opening</button>
       <button onClick={() => { dispatch(resetDemoVillageVisits()); dispatch(resetDemoVillageChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'pondedge' }); }}>Reset these village visits</button>
+      <button onClick={()=>{dispatch(resetDemoDeparture());dispatch(resetDemoDepartureChecks());close();setTools(false);EventBus.emit(EVENTS.OPENING_COMMAND,{command:'travel',map:'dunewest'});}}>Reset these departure notes</button>
       <button onClick={() => {dispatch(resetDemoCaravan());dispatch(resetDemoCaravanChecks());close();setTools(false);EventBus.emit(EVENTS.OPENING_COMMAND,{command:'travel',map:'dunewest'});}}>Reset this Caravan Road</button>
       <button onClick={() => { dispatch(resetDemoScholars()); dispatch(resetDemoScholarsChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'travel', map: 'scholarscourtyard' }); }}>Reset this Scholars’ Quarter</button>
       <button onClick={() => { dispatch(resetDemoSouk()); dispatch(resetDemoSoukChecks()); close(); setTools(false); EventBus.emit(EVENTS.OPENING_COMMAND, { command:'travel',map:'souksquare' }); }}>Reset this Souk</button>
@@ -254,4 +257,8 @@ function ScholarsJournal({scholars}) {
   return <><h3>The library catalogue</h3><p>{scholars.stage==='reported'?'Ibrahim remembers the repaired book, pen and gold labels.':scholars.stage==='ready'?'Three labels are ready. Tell Ibrahim in his library.':`${scholars.labels.length} of 3 labels repaired at the library desks.`}</p><p>{scholars.quranPages.length} of 3 familiar Quran word pages visited.</p>{scholars.townRecords&&scholars.townRecords.phase!=='idle'&&<><h3>The town records</h3><p>{scholars.townRecords.phase==='reported'?'Ibrahim remembers water at the well, bread at the market and pens at the school.':`${scholars.townRecords.confirmed.length} of 3 place records written. ${scholars.townRecords.observed.length} places observed.`}</p></>}</>;
 }
 
-function CaravanJournal({route}){if(!route||route.phase==='idle')return null;return <><h3>Rashid’s route check</h3><p>{route.phase==='reported'?'Rashid remembers the three checked landmarks on the route board.':`${route.checked.length} of 3 markers checked. Visit the camp, eastern dunes and fort cellar, then return to Rashid.`}</p></>;}
+function CaravanJournal({route}){
+  if(!route||route.phase==='idle'&&(!route.departure||route.departure.phase==='idle'))return null;
+  const d=route.departure;
+  return <>{route.phase!=='idle'&&<><h3>Rashid’s route check</h3><p>{route.phase==='reported'?'Rashid remembers the three checked landmarks on the route board.':`${route.checked.length} of 3 markers checked. Visit the camp, eastern dunes and fort cellar, then return to Rashid.`}</p></>}{d&&d.phase!=='idle'&&<><h3>The departure notes</h3><p>{d.reports.length} of 3 travel reports remembered. {d.phase==='talking'?'Finish the exchange with Rashid.':d.phase==='visiting'?'Visit the agreed stop.':d.phase==='arrived'?'Report back to Rashid.':d.reports.length<3?'Rashid has another travel note.':'The water, rope and shelter plans are recorded.'}</p></>}</>;
+}

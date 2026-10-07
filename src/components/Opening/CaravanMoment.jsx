@@ -1,3 +1,5 @@
+import CaravanDepartureMoment from './CaravanDepartureMoment.jsx';
+import { DEPARTURE_TRIPS } from '../../data/oasis/caravanDeparture.js';
 import { useEffect,useRef,useState } from 'react';
 import { useDispatch,useSelector } from 'react-redux';
 import { IS_DEMO } from '../../services/playMode.js';
@@ -13,12 +15,14 @@ import styles from './OpeningWorld.module.css';
 
 export default function CaravanMoment({moment,audio,onClose}){
   const dispatch=useDispatch(),opening=useSelector(s=>s.opening),route=useSelector(s=>s.oasisJourney.caravan||freshCaravan());
-  const [word,setWord]=useState(null),[study,setStudy]=useState(moment.activity==='caravan-study'?moment.study:null),[trial,setTrial]=useState(Boolean(moment.trial)),[busy,setBusy]=useState(false),[text,setText]=useState(''),[note,setNote]=useState(''),[speech,setSpeech]=useState(null);
+  const [departure,setDeparture]=useState(moment.activity==='caravan-departure'?'talk':null),[word,setWord]=useState(null),[study,setStudy]=useState(moment.activity==='caravan-study'?moment.study:null),[trial,setTrial]=useState(Boolean(moment.trial)),[busy,setBusy]=useState(false),[text,setText]=useState(''),[note,setNote]=useState(''),[speech,setSpeech]=useState(null);
   const alive=useRef(true),locked=useRef(false),command=(type,id)=>dispatch(caravanCommand({type,id}));
   useEffect(()=>{alive.current=true;return()=>{alive.current=false;audio.stop();};},[audio]);
   const play=async(id,done)=>{if(locked.current)return;locked.current=true;setBusy(true);setNote('');try{await audio.play(id);if(alive.current)done?.();}catch(e){if(alive.current)setNote(e.message);}finally{locked.current=false;if(alive.current)setBusy(false);}};
   const back=<button disabled={busy} onClick={onClose}>Back to the road</button>;
   if(word||moment.activity==='caravan-word')return <NativeWord id={word||moment.word} map={moment.map} scope="caravan" audio={audio} onDone={()=>{}} onClose={()=>word?setWord(null):onClose()} />;
+  if(departure)return <CaravanDepartureMoment moment={{...moment,departureView:departure}} audio={audio} onClose={onClose} onWord={setWord} />;
+  const departureStop=(IS_DEMO||route.departure?.phase==='visiting'&&DEPARTURE_TRIPS[route.departure.round].map===moment.map)&&<button onClick={()=>setDeparture('site')}>Remember the departure stop</button>;
   if(trial)return <DistrictTrial district="caravan" audio={audio} onClose={onClose} />;
   if(speech)return <><h2>Practise the direction aloud, if you like</h2><OpeningSpeech id={speech} audio={audio} onDone={()=>setSpeech(null)} /></>;
   if(study)return <><h2>{CARAVAN_STUDY[study].title}</h2><div className={styles.choices}>{CARAVAN_STUDY[study].words.map(id=><button key={id} onClick={()=>setWord(id)}>{WORDS[id].en}</button>)}</div>{back}</>;
@@ -38,8 +42,8 @@ export default function CaravanMoment({moment,audio,onClose}){
   }
   if(moment.activity==='caravan-captain')return <><h2>Captain Rashid’s route board</h2><p>{route.phase==='reported'?'Rashid remembers the three checked landmarks. The route board now carries each mark.':'A road can look clear while its signs disagree. Check the traveller’s tent, the fort turn and the return stairs before reporting to Rashid.'}</p>
     {route.phase==='idle'&&<button onClick={()=>command('start')}>Begin the route check</button>}{route.phase==='checking'&&<p>{route.checked.length} of 3 markers checked. The other tables are in the camp, eastern dunes and fort cellar.</p>}{route.phase==='ready'&&<button onClick={()=>command('report')}>Tell Rashid the route is checked</button>}
-    <button onClick={()=>setStudy('dunewest')}>Study the road words</button><button onClick={()=>setTrial(true)}>Try the Caravan Road word trial</button>
+    <button onClick={()=>setDeparture('talk')}>Plan a caravan departure</button><button onClick={()=>setStudy('dunewest')}>Study the road words</button><button onClick={()=>setTrial(true)}>Try the Caravan Road word trial</button>
     <DemoCheckActions checkId="caravan:route" answer="The tent is west, the fort is north, and the cellar return is south. Rashid’s board remembers the checked route." onContinue={()=>{command('skip','route');}} onSkip={()=>{command('skip','route');}} />{back}</>;
-  if(moment.activity==='caravan-border')return <><h2>The standing-stone border</h2><p>The Ancient Library lies beyond these stones. Rashid’s trial is connected; the Oasis master scholar, manuscript page and connected next-world journey are still being built.</p><button onClick={()=>setStudy('libraryborder')}>Study the border directions</button>{back}</>;
-  return <><h2>{moment.id==='amina'?'Amina at the camel pens':moment.id==='suhayb'?'Suhayb beside the dunes':moment.id==='safiya'?'Safiya in the traveller’s tent':'The caravan supplies'}</h2><p>{moment.id==='amina'?'Water and straw are ready on their stands. Leave the animals space, and return through the break in the southern fence.':moment.id==='suhayb'?'The fort path leaves these dunes to the north. My notes compare sun, wind, clouds and rain; they do not change the world’s weather.':moment.id==='safiya'?'The traveller’s tent has a place to rest, water and a spare coil of rope. Its route marker is on the table outside.':'The lamp rests on its table. The return stairs are south of the route-marker desk.'}</p><button onClick={()=>setStudy(CARAVAN_STUDY[moment.map]?moment.map:'dunewest')}>Study these words</button>{back}</>;
+  if(moment.activity==='caravan-border')return <><h2>The standing-stone border</h2><p>The Ancient Library lies beyond these stones. Rashid’s trial is connected; the Oasis master scholar, manuscript page and connected next-world journey are still being built.</p>{departureStop}<button onClick={()=>setStudy('libraryborder')}>Study the border directions</button>{back}</>;
+  return <><h2>{moment.id==='amina'?'Amina at the camel pens':moment.id==='suhayb'?'Suhayb beside the dunes':moment.id==='safiya'?'Safiya in the traveller’s tent':'The caravan supplies'}</h2><p>{moment.id==='amina'?'Water and straw are ready on their stands. Leave the animals space, and return through the break in the southern fence.':moment.id==='suhayb'?'The fort path leaves these dunes to the north. My notes compare sun, wind, clouds and rain; they do not change the world’s weather.':moment.id==='safiya'?'The traveller’s tent has a place to rest, water and a spare coil of rope. Its route marker is on the table outside.':'The lamp rests on its table. The return stairs are south of the route-marker desk.'}</p>{departureStop}<button onClick={()=>setStudy(CARAVAN_STUDY[moment.map]?moment.map:'dunewest')}>Study these words</button>{back}</>;
 }

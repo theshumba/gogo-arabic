@@ -1,3 +1,4 @@
+import { freshDeparture,applyDepartureEvent,DEPARTURE_TRIPS,departureReady,writtenDeparture } from '../../data/oasis/caravanDeparture.js';
 import { rememberCaravanSurvey } from './openingSlice.js';
 import { freshCaravan,applyCaravanEvent,CARAVAN_MARKERS,caravanReady,writtenDirection } from '../../data/oasis/caravan.js';
 import { freshScholars, CATALOGUE_LABELS, CATALOGUE_WORDS, scholarsReady, writtenCatalogue } from '../../data/oasis/scholars.js';
@@ -17,6 +18,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  departureEvent(state,{payload}) {applyDepartureEvent((state.caravan??=freshCaravan()).departure??=freshDeparture(),payload,IS_DEMO);},
+  resetDemoDeparture(state) {if(IS_DEMO)(state.caravan??=freshCaravan()).departure=freshDeparture();},
   caravanEvent(state,{payload}) {applyCaravanEvent(state.caravan??=freshCaravan(),payload,IS_DEMO);},
   resetDemoCaravan(state) {if(IS_DEMO)state.caravan=freshCaravan();},
   townRecordEvent(state,{payload}) { const s=state.scholars??=freshScholars();applyRecordEvent(s.townRecords??=freshTownRecords(),payload,IS_DEMO); },
@@ -308,4 +311,20 @@ export const answerCaravan=(payload)=>(dispatch,getState)=>{
   if(!spec||o.map!==spec.map||!caravanReady(o,spec.words))return;
   const selected=payload.mode==='written'?writtenDirection(payload.text,NATIVE_WORDS):payload.selected;
   if(selected)dispatch(slice.actions.caravanEvent({type:'answer',id:spec.id,selected,mode:payload.mode,token:payload.token,at:payload.at}));
+};
+
+export const {resetDemoDeparture}=slice.actions;
+export const departureCommand=(event)=>(dispatch,getState)=>{
+  const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.caravan,d=c?.departure||freshDeparture(),trip=DEPARTURE_TRIPS[d.round];
+  if(event.type==='preset'){if(IS_DEMO)dispatch(slice.actions.departureEvent({type:'preset',round:event.round}));return;}
+  if(event.type==='skip'){if(IS_DEMO&&['talk','visit'].includes(event.id))dispatch(slice.actions.departureEvent({type:'skip',id:event.id}));return;}
+  if(!IS_DEMO&&!departureReady(o,c))return;
+  if(['start','next','hear','help','model','replay','report'].includes(event.type)&&o.map==='dunewest')dispatch(slice.actions.departureEvent({type:event.type,id:event.id,turn:event.turn}));
+  if(['visit-hear','visit'].includes(event.type)&&o.map===trip.map)dispatch(slice.actions.departureEvent({type:event.type}));
+};
+export const answerDeparture=(payload)=>(dispatch,getState)=>{
+  const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.caravan,d=c?.departure||freshDeparture();
+  if(o.map!=='dunewest'||!IS_DEMO&&!departureReady(o,c))return;
+  const selected=payload.mode==='written'?writtenDeparture(d.round,d.turn,payload.text,NATIVE_WORDS):payload.selected;
+  if(selected)dispatch(slice.actions.departureEvent({type:'answer',turn:payload.turn,selected,mode:payload.mode,token:payload.token,at:payload.at}));
 };

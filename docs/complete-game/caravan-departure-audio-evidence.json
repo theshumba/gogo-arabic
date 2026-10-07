@@ -1,0 +1,126 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 19,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "dpNew",
+      "duration": 2.193061,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpNew.wav"
+    },
+    {
+      "id": "dpOffer",
+      "duration": 1.753741,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpOffer.wav"
+    },
+    {
+      "id": "dpWhere",
+      "duration": 1.591111,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpWhere.wav"
+    },
+    {
+      "id": "dpRepeat",
+      "duration": 1.638503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpRepeat.wav"
+    },
+    {
+      "id": "dpDirection",
+      "duration": 1.643946,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpDirection.wav"
+    },
+    {
+      "id": "dpNeed",
+      "duration": 1.341315,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpNeed.wav"
+    },
+    {
+      "id": "dpReady",
+      "duration": 1.68458,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpReady.wav"
+    },
+    {
+      "id": "dpHot",
+      "duration": 1.452381,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpHot.wav"
+    },
+    {
+      "id": "dpWind",
+      "duration": 1.417415,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpWind.wav"
+    },
+    {
+      "id": "dpRain",
+      "duration": 1.385397,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpRain.wav"
+    },
+    {
+      "id": "dpRouteNorth",
+      "duration": 2.009433,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpRouteNorth.wav"
+    },
+    {
+      "id": "dpRouteEast",
+      "duration": 1.846893,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpRouteEast.wav"
+    },
+    {
+      "id": "dpRouteWest",
+      "duration": 1.858503,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpRouteWest.wav"
+    },
+    {
+      "id": "dpGoNorth",
+      "duration": 2.036372,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpGoNorth.wav"
+    },
+    {
+      "id": "dpGoEast",
+      "duration": 1.873832,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpGoEast.wav"
+    },
+    {
+      "id": "dpGoWest",
+      "duration": 1.885442,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpGoWest.wav"
+    },
+    {
+      "id": "dpWater",
+      "duration": 1.730794,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpWater.wav"
+    },
+    {
+      "id": "dpRope",
+      "duration": 1.754014,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpRope.wav"
+    },
+    {
+      "id": "dpTent",
+      "duration": 1.788844,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dpTent.wav"
+    }
+  ]
+}

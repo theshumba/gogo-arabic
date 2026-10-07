@@ -244,6 +244,7 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
   if(CARAVAN_SPACES[id]) {
     for(const marker of journey.caravan?.checked||[]) {const sprite=map.sprites.find(p=>p.objectId===`route-marker:${marker}`);if(sprite)sprite.asset='caravan-marker-checked';}
     if(id==='dunewest'&&journey.caravan?.phase==='reported')map.sprites.find(p=>p.objectId==='route-board').asset='caravan-route-ready';
+    if(id==='dunewest'&&journey.caravan?.departure?.phase!=='idle'){const d=journey.caravan?.departure,board=map.sprites.find(p=>p.objectId==='departure-plan');if(d&&board)board.asset=d.reports.length===3?'caravan-plan-complete':`caravan-plan-${['water','rope','tent'][d.round]}`;}
   }
   if (id === 'ibrahimlibrary') {
     for(const label of journey.scholars?.labels||[])map.sprites.find((p) => p.objectId===`catalogue-label:${label}`).asset=`scholars-label-${label}`;

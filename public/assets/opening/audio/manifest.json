@@ -1310,6 +1310,158 @@
       "nativeHumanRecording": false,
       "review": "pending-native-review"
     },
+    "dpNew": {
+      "file": "dpNew.wav",
+      "ar": "هُنَاكَ رِحْلَةٌ جَدِيدَةٌ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpOffer": {
+      "file": "dpOffer.wav",
+      "ar": "أُرِيدُ أَنْ أُسَاعِدَ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpWhere": {
+      "file": "dpWhere.wav",
+      "ar": "إِلَى أَيْنَ أَذْهَبُ؟",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpRepeat": {
+      "file": "dpRepeat.wav",
+      "ar": "أَعِدْ، مِنْ فَضْلِكَ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpDirection": {
+      "file": "dpDirection.wav",
+      "ar": "مَا جِهَةُ الرِّحْلَةِ؟",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpNeed": {
+      "file": "dpNeed.wav",
+      "ar": "مَاذَا نَحْتَاجُ؟",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpReady": {
+      "file": "dpReady.wav",
+      "ar": "الْخُطَّةُ وَاضِحَةٌ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpHot": {
+      "file": "dpHot.wav",
+      "ar": "الْجَوُّ حَارٌّ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpWind": {
+      "file": "dpWind.wav",
+      "ar": "الرِّيحُ قَوِيَّةٌ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpRain": {
+      "file": "dpRain.wav",
+      "ar": "هُنَاكَ مَطَرٌ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpRouteNorth": {
+      "file": "dpRouteNorth.wav",
+      "ar": "الطَّرِيقُ إِلَى الشَّمَالِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpRouteEast": {
+      "file": "dpRouteEast.wav",
+      "ar": "الطَّرِيقُ إِلَى الشَّرْقِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpRouteWest": {
+      "file": "dpRouteWest.wav",
+      "ar": "الطَّرِيقُ إِلَى الْغَرْبِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpGoNorth": {
+      "file": "dpGoNorth.wav",
+      "ar": "سَأَذْهَبُ إِلَى الشَّمَالِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpGoEast": {
+      "file": "dpGoEast.wav",
+      "ar": "سَأَذْهَبُ إِلَى الشَّرْقِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpGoWest": {
+      "file": "dpGoWest.wav",
+      "ar": "سَأَذْهَبُ إِلَى الْغَرْبِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpWater": {
+      "file": "dpWater.wav",
+      "ar": "أَحْتَاجُ إِلَى الْمَاءِ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpRope": {
+      "file": "dpRope.wav",
+      "ar": "أَحْتَاجُ إِلَى حَبْلٍ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "dpTent": {
+      "file": "dpTent.wav",
+      "ar": "أَحْتَاجُ إِلَى خَيْمَةٍ.",
+      "source": "original authored fusha travel exchange; docs/complete-game/caravan-departure.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
     "caravanCluecamp": {
       "file": "caravanCluecamp.wav",
       "ar": "الْخَيْمَةُ فِي الْغَرْبِ.",

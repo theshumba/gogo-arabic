@@ -9,7 +9,7 @@ export const freshOasisJourney = () => ({ version: 1, caravan: freshCaravan(), s
 export function validateOasisJourney(value) {
   const road = value?.road;
   if (value?.version !== 1 || !road || ['introduced', 'ledgeCrossed', 'strawFound'].some((key) => typeof road[key] !== 'boolean') || !Number.isInteger(road.runSteps) || road.runSteps < 0 || road.runSteps > 6 || road.runSteps && !road.introduced) throw new Error('This Oasis journey record is invalid. Your current game has not changed.');
-  return { version: 1, caravan: freshCaravan(), scholars: validateScholars(value.scholars), souk: validateSouk(value.souk), spring: validateSpring(value.spring), road: { introduced: road.introduced, runSteps: road.runSteps, ledgeCrossed: road.ledgeCrossed, strawFound: road.strawFound }, groves: value.groves === undefined ? freshGroves() : validateGroves(value.groves) };
+  return { version: 1, caravan: validateCaravan(value.caravan), scholars: validateScholars(value.scholars), souk: validateSouk(value.souk), spring: validateSpring(value.spring), road: { introduced: road.introduced, runSteps: road.runSteps, ledgeCrossed: road.ledgeCrossed, strawFound: road.strawFound }, groves: value.groves === undefined ? freshGroves() : validateGroves(value.groves) };
 }
 export function validateGroves(value) {
   const fail = () => { throw new Error('This Palm Groves record is invalid. Your current game has not changed.'); };

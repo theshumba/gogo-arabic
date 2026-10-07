@@ -1,10 +1,11 @@
+import { freshDeparture,validateDeparture,DEPARTURE_TRIPS } from './caravanDeparture.js';
 export const CARAVAN_DIRECTIONS=['shamal','janub','sharq','gharb'];
 export const CARAVAN_MARKERS=[
   {id:'camp',map:'dunewest',answer:'gharb',words:['khayma','gharb'],title:'The traveller’s tent',cue:'Check the direction of the traveller’s tent from this roadside table.'},
   {id:'fort',map:'duneeast',answer:'shamal',words:['hisn','shamal'],title:'The fort path',cue:'Check where the fort path leaves these dunes.'},
   {id:'return',map:'fortcellar',answer:'janub',words:['bab','janub'],title:'The cellar return',cue:'Check the direction of the cellar’s return stairs.'},
 ];
-export const freshCaravan=()=>({phase:'idle',seen:[],heard:[],helped:[],checked:[],attempts:[]});
+export const freshCaravan=()=>({phase:'idle',seen:[],heard:[],helped:[],checked:[],attempts:[],departure:freshDeparture()});
 export const caravanReady=(opening,words)=>Boolean(opening?.facts?.scholarsPassed)&&words.every(id=>opening.words?.[id]?.taughtAt);
 export function writtenDirection(text,words){const normalize=s=>String(s||'').normalize('NFKC').replace(/[\u064B-\u065F\u0670\u0640]/g,'').replace(/[.،؟!]/g,'').trim();return CARAVAN_DIRECTIONS.find(id=>normalize(words[id].ar)===normalize(text))||null;}
 export function applyCaravanEvent(state,event,demo=false){
@@ -33,9 +34,11 @@ export function validateCaravan(value){
   if(lists.heard.some(id=>!lists.seen.includes(id))||lists.helped.some(id=>!lists.heard.includes(id))||lists.checked.some(id=>!lists.seen.includes(id))||['ready','reported'].includes(value.phase)&&lists.checked.length!==3||value.phase==='checking'&&lists.checked.length===3||value.phase==='idle'&&Object.values(lists).some(l=>l.length))fail();
   if(!Array.isArray(value.attempts)||value.attempts.length>24)fail();
   const tokens=new Set(),attempts=value.attempts.map(a=>{const spec=CARAVAN_MARKERS.find(m=>m.id===a?.marker);if(!spec||!CARAVAN_DIRECTIONS.includes(a.selected)||!['selected','written'].includes(a.mode)||typeof a.supported!=='boolean'||a.mode==='selected'&&!a.supported||a.correct!==(a.selected===spec.answer)||typeof a.token!=='string'||!a.token||a.token.length>160||tokens.has(a.token)||!Number.isFinite(a.at)||a.at<=0||!lists.heard.includes(spec.id)||value.phase==='idle')fail();tokens.add(a.token);return {marker:a.marker,selected:a.selected,mode:a.mode,correct:a.correct,supported:a.supported,token:a.token,at:a.at,task:'world-cued-familiar-direction'};});
-  return {phase:value.phase,...lists,attempts};
+  return {phase:value.phase,...lists,attempts,departure:validateDeparture(value.departure)};
 }
 export function caravanObjective(map,state=freshCaravan()){
+  const d=state.departure,trip=d&&DEPARTURE_TRIPS[d.round];
+  if(d&&d.phase!=='idle'){if(map===trip.map&&d.phase==='visiting')return `Visit ${trip.place}, hear the travel note and remember this agreed stop.`;if(map==='dunewest')return d.phase==='talking'?'Finish the departure exchange with Rashid beside the route board.':d.phase==='visiting'?`The plan is agreed. Visit ${trip.place}, then report back to Rashid.`:d.phase==='arrived'?'Tell Rashid that the agreed travel stop is remembered.':d.reports.length<3?'Rashid remembers this trip. Ask him for the next travel note.':'Rashid keeps all three travel reports. His independent word trial is still available.';}
   if(map==='libraryborder')return 'The standing stones mark the next world’s border. Study the four directions here; the connected Oasis scholar encounter is still being built.';
   if(map==='camelcamp')return 'Amina keeps water and straw above the sand beside the animals. The opening in the southern fence returns to Rashid’s camp.';
   if(map==='travellertent')return 'Safiya’s water and spare rope are on the tables. Return outside to the route-marker table east of this tent.';

@@ -451,7 +451,21 @@
           "fort",
           "return"
         ],
-        "attempts": []
+        "attempts": [],
+        "departure": {
+          "phase": "idle",
+          "round": 0,
+          "turn": 0,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "practised": [],
+          "visitHeard": false,
+          "reports": [],
+          "attempts": []
+        }
       }
     },
     "player": {
@@ -473,12 +487,163 @@
         "checked": [
           "return"
         ],
-        "attempts": []
+        "attempts": [],
+        "departure": {
+          "phase": "idle",
+          "round": 0,
+          "turn": 0,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "practised": [],
+          "visitHeard": false,
+          "reports": [],
+          "attempts": []
+        }
       }
     },
     "player": {
       "x": 5,
       "y": 8,
+      "dir": "up"
+    }
+  },
+  "departure-water": {
+    "map": "dunewest",
+    "journey": {
+      "caravan": {
+        "phase": "idle",
+        "seen": [],
+        "heard": [],
+        "helped": [],
+        "checked": [],
+        "attempts": [],
+        "departure": {
+          "phase": "visiting",
+          "round": 0,
+          "turn": 6,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "practised": [],
+          "visitHeard": false,
+          "reports": [],
+          "attempts": []
+        }
+      }
+    },
+    "player": {
+      "x": 41,
+      "y": 25,
+      "dir": "up"
+    }
+  },
+  "departure-rope": {
+    "map": "dunewest",
+    "journey": {
+      "caravan": {
+        "phase": "idle",
+        "seen": [],
+        "heard": [],
+        "helped": [],
+        "checked": [],
+        "attempts": [],
+        "departure": {
+          "phase": "visiting",
+          "round": 1,
+          "turn": 6,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "practised": [],
+          "visitHeard": false,
+          "reports": [
+            0
+          ],
+          "attempts": []
+        }
+      }
+    },
+    "player": {
+      "x": 41,
+      "y": 25,
+      "dir": "up"
+    }
+  },
+  "departure-tent": {
+    "map": "dunewest",
+    "journey": {
+      "caravan": {
+        "phase": "idle",
+        "seen": [],
+        "heard": [],
+        "helped": [],
+        "checked": [],
+        "attempts": [],
+        "departure": {
+          "phase": "visiting",
+          "round": 2,
+          "turn": 6,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "practised": [],
+          "visitHeard": false,
+          "reports": [
+            0,
+            1
+          ],
+          "attempts": []
+        }
+      }
+    },
+    "player": {
+      "x": 41,
+      "y": 25,
+      "dir": "up"
+    }
+  },
+  "departure-complete": {
+    "map": "dunewest",
+    "journey": {
+      "caravan": {
+        "phase": "idle",
+        "seen": [],
+        "heard": [],
+        "helped": [],
+        "checked": [],
+        "attempts": [],
+        "departure": {
+          "phase": "reported",
+          "round": 2,
+          "turn": 6,
+          "heard": false,
+          "models": [],
+          "supported": false,
+          "replayed": false,
+          "repetitions": 0,
+          "practised": [],
+          "visitHeard": false,
+          "reports": [
+            0,
+            1,
+            2
+          ],
+          "attempts": []
+        }
+      }
+    },
+    "player": {
+      "x": 41,
+      "y": 25,
       "dir": "up"
     }
   },

@@ -2,6 +2,7 @@ import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import { OPENING_PLACEMENTS } from '../src/data/opening/placements.js';
+import { DEPARTURE_LINES } from '../src/data/oasis/caravanDeparture.js';
 import { openingProduction } from './opening-production-helpers.mjs';
 
 const base = process.env.GOGO_BASE_URL || 'http://127.0.0.1:3132/gogo-arabic';
@@ -139,6 +140,40 @@ try {
   await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset this Caravan Road',exact:true}).click();
   assert.equal((await publicWorld.journey()).caravan.phase,'idle');
   assert.equal(await page.evaluate(()=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo).opening.facts.caravanPassed),undefined);
+  await publicWorld.travel('travellertent'); await publicWorld.approach('safiya',true); await click('Remember the departure stop');
+  await page.getByLabel('Departure note',{exact:true}).selectOption('2'); await click('Skip practice'); await click('Close');
+  for (const [round, next] of [[2,['libraryborder','next-world-post']],[0,['duneeast','suhayb']],[1,null]]) {
+    await publicWorld.travel('dunewest'); await publicWorld.approach('captainrashid',true); await click('Plan a caravan departure'); await click('Report this travel stop to Rashid');
+    if (next) {
+      await click('Plan the next travel note');
+      if(round===2){
+        for(const [index,id] of ['dpOffer','dpWhere','dpRepeat'].entries()){
+          await click('Hear Rashid'); await page.getByLabel('Write the practised travel reply.',{exact:true}).fill(DEPARTURE_LINES[id].ar); await click('Use my written travel reply');
+          await moment().getByText(`Turn ${index+2} of 6.`,{exact:true}).waitFor();
+        }
+        const talking=(await publicWorld.journey()).caravan.departure;
+        assert.equal(talking.turn,3); assert.equal(talking.repetitions,1); assert.deepEqual(talking.attempts,[]); assert.deepEqual(talking.practised,[]);
+        await click('Hear Rashid'); for(let i=1;i<=3;i++)await click(`Hear travel reply ${i}`);
+        await moment().locator('[data-departure-choice="dpGoNorth"]').click();
+        await moment().getByText('Turn 5 of 6.',{exact:true}).waitFor();
+        assert.equal((await publicWorld.journey()).caravan.departure.turn,4);
+      }
+      await click('Skip practice'); await click('Close');
+      await publicWorld.travel(next[0]); await publicWorld.approach(next[1],next[1]==='suhayb'); await click('Remember the departure stop');
+      await click('Reveal answer'); await click('Continue after reveal'); await click('Close');
+    }
+  }
+  await page.screenshot({path:'/tmp/gogo-opening-demo/production-departure-reports-phone.png'}); await click('Close');
+  let departure = (await publicWorld.journey()).caravan.departure;
+  assert.deepEqual(departure.reports,[0,1,2]); assert.deepEqual(departure.attempts,[]); assert.deepEqual(departure.practised,[]);
+  assert.equal((await publicWorld.journey()).caravan.phase,'idle');
+  await page.reload(); await page.getByRole('button',{name:'Explore the opening',exact:true}).waitFor(); await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'}); await page.waitForTimeout(100);
+  assert.deepEqual((await publicWorld.journey()).caravan.departure.reports,[0,1,2]);
+  await publicWorld.approach('departure-plan'); await page.screenshot({path:'/tmp/gogo-opening-demo/production-departure-plan-phone.png'}); await click('Close');
+  await publicWorld.travel('fortcellar'); await publicWorld.approach('route-marker:return'); await click('Skip practice');
+  await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset these departure notes',exact:true}).click();
+  departure = (await publicWorld.journey()).caravan.departure;
+  assert.equal(departure.phase,'idle'); assert.deepEqual(departure.reports,[]); assert.deepEqual((await publicWorld.journey()).caravan.checked,['return']);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
     const normal = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -183,7 +218,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal:true,productionScholarsWritingDotAndClear:true,productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal:true,productionGazelleGhaynAndQuarterTrialSkipReloadAndReset:true,productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset:true,productionCaravanDirectionModelAndDeniedRecording:true,productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt:true,productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal:true,productionScholarsWritingDotAndClear:true,productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal:true,productionGazelleGhaynAndQuarterTrialSkipReloadAndReset:true,productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset:true,productionCaravanDirectionModelAndDeniedRecording:true,productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt:true,productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt:true,productionDepartureArbitraryRainThenNorthEastSkipsReportsAndReload:true,productionDepartureHasNoPracticeOrEarlierRoadFacts:true,productionDepartureActualDemoWritingClarificationAndSelectionWithoutPractice:true,productionDepartureScopedResetPreservesRouteMarker:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

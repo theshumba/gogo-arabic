@@ -42,6 +42,17 @@ def generate(data):
             elif name.startswith('marker-'):
                 d.rectangle((0,0,11,11),fill=p['ringLight'],outline=p['woodInk'])
                 if name=='marker-checked':d.line((2,6,5,9,9,3),fill=p['leaf'],width=2)
+            elif name.startswith('plan-'):
+                d.rectangle((0,0,31,23),fill=p['woodInk']);d.rectangle((2,2,29,21),fill=p['ringLight'])
+                for y in [6,11,16]:d.line((20,y,26,y),fill=p['woodGrain'])
+                if name=='plan-water':
+                    d.rectangle((8,5,13,7),fill=p['clothBlue']);d.polygon([(8,8),(13,8),(16,12),(16,18),(5,18),(5,12)],fill=p['clothBlue']);d.line((8,11,8,16),fill=p['moonLight'])
+                elif name=='plan-rope':
+                    d.ellipse((5,7,16,17),outline=p['woodInk'],width=2);d.ellipse((7,9,14,15),outline=p['woodSide']);d.line((7,17,4,19),fill=p['woodSide'])
+                elif name=='plan-tent':
+                    d.polygon([(4,18),(11,5),(18,18)],fill=p['clothRed'],outline=p['woodInk']);d.polygon([(8,18),(11,11),(14,18)],fill=p['woodInk'])
+                elif name=='plan-complete':
+                    for y in [6,11,16]:d.line((5,y,7,y+2,12,y-2),fill=p['leaf'],width=2)
             elif name.startswith('route-'):
                 d.rectangle((0,0,31,23),fill=p['woodInk']);d.rectangle((2,2,29,21),fill=p['ringLight']);d.line((6,18,14,11,25,6),fill=p['clothBlue'],width=2)
                 if name=='route-ready':

@@ -2594,6 +2594,7 @@
           }
         ],
         "supports": [
+          "departure-table",
           "route-board-table",
           "route-table:camp",
           "notes-table:dunewest"
@@ -2887,9 +2888,23 @@
       "evidence": "docs/complete-game/caravan-evidence.json",
       "readerEvidence": "docs/complete-game/caravan-reader-evidence.json",
       "audioEvidence": "docs/complete-game/caravan-audio-evidence.json",
-      "developmentModelEntries": 19,
+      "developmentModelEntries": 38,
+      "departure": {
+        "source": "src/data/oasis/caravanDeparture.js",
+        "notes": 3,
+        "turnsPerNote": 6,
+        "activities": [
+          "modelled first phrase use and later canonical writing before current answer help",
+          "actual direction replay, three changing directions and needs",
+          "actual stops, reports and visible remembered itinerary",
+          "independent demo presets, skips and scoped reset"
+        ],
+        "evidence": "docs/complete-game/caravan-departure-evidence.json",
+        "readerEvidence": "docs/complete-game/caravan-departure-reader-evidence.json",
+        "audioEvidence": "docs/complete-game/caravan-departure-audio-evidence.json",
+        "assessment": "world-cued familiar frame production; no speech, unfamiliar-transfer or FSRS claim"
+      },
       "remaining": [
-        "multi-turn departure clarification with changed circumstances",
         "broader Caravan and regional story, routines and true unfamiliar transfer",
         "Oasis master scholar, manuscript page and connected Ancient Library journey"
       ],
@@ -2940,7 +2955,7 @@
       "remaining": [
         "owner review of the new original gazelle against the retained Kenmi standard",
         "wider Quarter and regional story with less-supported conversation and unfamiliar transfer",
-        "Caravan Road departure and Oasis scholar continuation"
+        "broader Caravan Road and Oasis scholar continuation"
       ],
       "language": "Eleven added definitions reuse the approved path and local vocabulary where present; paper is an authored noun pending qualified review. Book and three reuse earlier definitions/audio. Catalogue choices or written familiar nouns and Quran page visits do not assess speech or unfamiliar transfer or change FSRS strength. Three verses copy the local Quran verbatim with a checked token and source hash; no verse count, translation or generated recitation. Arabic/voices and teaching require qualified/native review.",
       "releaseReady": false

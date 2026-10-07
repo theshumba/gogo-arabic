@@ -1,3 +1,4 @@
+import { DEPARTURE_LINES } from './caravanDeparture.js';
 const review='pending-native-review';
 const word=(ar,tr,en,icon,source)=>({ar,tr,en,icon,source,review});
 const local=(id)=>`src/data/vocabulary.json#${id}; authored fully vowelled nominative teaching form`;
@@ -35,4 +36,4 @@ export const CARAVAN_CLUES={
   fort:{ar:'الْحِصْنُ فِي الشَّمَالِ.',en:'The fort is in the north.',source:'authored fusha location sentence; qualified/native review pending',review},
   return:{ar:'الْبَابُ فِي الْجَنُوبِ.',en:'The door is in the south.',source:'authored fusha location sentence; qualified/native review pending',review},
 };
-export const CARAVAN_AUDIO={...CARAVAN_WORDS,...Object.fromEntries(Object.entries(CARAVAN_CLUES).map(([id,line])=>[`caravanClue${id}`,line]))};
+export const CARAVAN_AUDIO={...CARAVAN_WORDS,...DEPARTURE_LINES,...Object.fromEntries(Object.entries(CARAVAN_CLUES).map(([id,line])=>[`caravanClue${id}`,line]))};

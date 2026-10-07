@@ -26,7 +26,7 @@ import { freshGroves } from '../src/data/oasis/journey.js';
 import { freshVillageLife } from '../src/data/oasis/villageLife.js';
 const root = new URL('../public/assets/opening/', import.meta.url);
 await fs.mkdir(root, { recursive: true });
-const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready']);
+const required = new Set(['people', 'wall', 'wall-trim', 'floor-wood', 'floor-tile', 'pond9', 'tuft', 'tuft2', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete']);
 const iconAssets = { bed: 'bed', bookshelf: 'bookshelf', window: 'window', lamp: 'lamp', wardrobe: 'wardrobe', plant: 'plant', table: 'table', dates: 'dates', waterjar: 'water-bowl', jars: 'jar', door: 'house-blue', house: 'house-blue', well: 'well', palm: 'palm', pond: 'pond9', flowers: 'flower', camel: 'camel-rest', rock: 'rock', oven: 'oven', sacks: 'sack', bread: 'bread', raisins: 'raisins', straw: 'straw', seedling: 'seedling', ring: 'ring', sand: 'sand' };
 for (const id of Object.keys({...SPRING_ART,...SOUK_ART,...SCHOLARS_ART,...CARAVAN_ART})) iconAssets[id] = id;
 const wordIcons = Object.fromEntries(Object.entries(WORDS).map(([id, word]) => [id, { asset: word.quantity ? `quantity-${word.quantity}` : iconAssets[word.icon], crop: word.icon === 'door' ? [14, 50, 20, 28] : word.icon === 'oven' ? [0, 0, 32, 48] : word.icon === 'scholars-gazelle' ? [0,0,32,32] : null }]));
@@ -49,6 +49,7 @@ await fs.appendFile(new URL('CREDITS.txt',root),'Scholars’ Quarter: existing n
 await fs.appendFile(new URL('CREDITS.txt',root),'Town-record room: native supported paper and three original record variants, existing school/library art and cast. Five further nouns and nine original fusha dialogue models, generated locally with Majed and pending qualified/native review. Raw writing is never saved or scored.\n');
 const manifest = { ...OPENING_PLACEMENTS, wordIcons, assets: Object.fromEntries([...required].sort().map((id) => [id, { ...OPENING_PLACEMENTS.assets[id], path: `assets/opening/${id}.png` }])) };
 await fs.appendFile(new URL('CREDITS.txt',root),'Caravan Road: existing native Kenmi tents, camels, horse, obelisks and fort cuts; VectoRaith covered cart; four original faceless cast variants and small original route/weather diagrams. Nineteen local Majed teaching models, pending qualified/native review. External reference media and textbook content are not bundled.\n');
+await fs.appendFile(new URL('CREDITS.txt',root),'Caravan departure: five original native plan-board diagrams and nineteen additional original fusha models, generated locally with Majed. Qualified/native language and voice review pending. External reference pictures and textbook content are not bundled.\n');
 await fs.writeFile(new URL('placements.json', root), JSON.stringify(manifest, null, 2) + '\n');
 const stillStates = {
   'downstairs-delivered': { map: 'downstairs', facts: { delivered: true }, player: { x: 7, y: 5, dir: 'up' } },
@@ -77,6 +78,8 @@ stillStates['workyard-repaired'] = { map: 'backlanes', life: { town }, player: {
 stillStates['caravan-gateway']={map:'dunewest',player:{x:31,y:11,dir:'up'}};
 stillStates['caravan-route-ready']={map:'dunewest',journey:{caravan:{...freshCaravan(),phase:'reported',seen:['camp','fort','return'],checked:['camp','fort','return']}},player:{x:33,y:22,dir:'up'}};
 stillStates['caravan-cellar-checked']={map:'fortcellar',journey:{caravan:{...freshCaravan(),phase:'checking',seen:['return'],checked:['return']}},player:{x:5,y:8,dir:'up'}};
+for(const [round,art] of ['water','rope','tent'].entries())stillStates[`departure-${art}`]={map:'dunewest',journey:{caravan:{...freshCaravan(),departure:{...freshCaravan().departure,phase:'visiting',turn:6,round,reports:Array.from({length:round},(_,i)=>i)}}},player:{x:41,y:25,dir:'up'}};
+stillStates['departure-complete']={map:'dunewest',journey:{caravan:{...freshCaravan(),departure:{...freshCaravan().departure,phase:'reported',turn:6,round:2,reports:[0,1,2]}}},player:{x:41,y:25,dir:'up'}};
 stillStates['caravan-pens']={map:'camelcamp',player:{x:20,y:20,dir:'up'}};
 stillStates['caravan-fort']={map:'fortruins',player:{x:22,y:20,dir:'up'}};
 const stillRoot = new URL('../docs/stills-complete-opening/', import.meta.url);

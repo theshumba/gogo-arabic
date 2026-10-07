@@ -20,13 +20,14 @@ export function openingProduction(page) {
     const cy = map.height * 16 < vh ? map.height * 8 : clamp(position.y * 16 + 8, vh / 2, map.height * 16 - vh / 2);
     return { x: 195 + (cell.x * 16 + 8 - cx) * zoom, y: 422 + (cell.y * 16 + 8 - cy) * zoom };
   };
-  const visible = (p) => p.x > 16 && p.x < 374 && p.y > 80 && p.y < 670;
+  const visible = (p, bottom) => p.x > 16 && p.x < 374 && p.y > 80 && p.y < bottom;
   async function approach(id, person=false) {
     for (let attempt = 0; attempt < 28; attempt++) {
       const saved = await opening(), map = OPENING_PLACEMENTS.maps[saved.map], target = (person?map.people:map.interactions).find((p) => p.id === id);
       assert.ok(target, `Built production target ${id}`);
       const point = projection(map, saved.position, target);
-      if (visible(point)) {
+      const worldBottom = Math.min(670, await page.getByRole('button', { name: 'Look or talk', exact: true }).evaluate(el => el.parentElement.parentElement.getBoundingClientRect().top) - 12);
+      if (visible(point, worldBottom)) {
         await page.mouse.click(point.x, point.y);
         await page.getByRole('dialog', { name: 'Opening moment' }).waitFor(); return;
       }
@@ -45,7 +46,7 @@ export function openingProduction(page) {
       const path = [];
       for (let cursor = key(end); cursor && cursor !== key(start); cursor = previous.get(cursor)) { const [x,y] = cursor.split(',').map(Number); path.unshift({ x,y }); }
       let waypoint;
-      for (const next of path) { if (!visible(projection(map, start, next))) break; waypoint = next; }
+      for (const next of path) { if (!visible(projection(map, start, next), worldBottom)) break; waypoint = next; }
       assert.ok(waypoint, `Visible production waypoint towards ${id}`);
       const screen = projection(map, start, waypoint); await page.mouse.click(screen.x, screen.y);
       await page.waitForFunction((target) => {

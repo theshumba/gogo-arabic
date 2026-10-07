@@ -6,7 +6,7 @@ export const CARAVAN_ART={
   ...Object.fromEntries([['fort-gate',32,48,[48,16,32,48]],['fort-wall',80,32,[0,48,80,32]],['fort-door',32,41,[48,87,32,41]]].map(([name,w,h,crop])=>[`caravan-${name}`,{w,h,crop,existing:'public/assets/kenmi/desert/temple/temple-house-interior.png'}])),
   'caravan-border-rock':{w:32,h:32,crop:[0,0,32,32],existing:'public/assets/kenmi/desert/props/desert-rocks.png'},
   'caravan-horse':{w:32,h:32,crop:[0,0,32,32],existing:'public/assets/kenmi/base/animals/horse/horse-01.png'},
-  ...Object.fromEntries([['dune',64,24],['rope',16,16],['compass',32,32],['sun',24,24],['wind',32,24],['rain',24,24],['cloud',32,24],['hot',24,24],['journey',32,32],['traveller',24,32],['north',32,32],['south',32,32],['east',32,32],['west',32,32],['marker-blank',12,12],['marker-checked',12,12],['route-blank',32,24],['route-ready',32,24]].map(([name,w,h])=>[`caravan-${name}`,{w,h,original:'scripts/build-caravan-assets.py'}])),
+  ...Object.fromEntries([['dune',64,24],['rope',16,16],['compass',32,32],['sun',24,24],['wind',32,24],['rain',24,24],['cloud',32,24],['hot',24,24],['journey',32,32],['traveller',24,32],['north',32,32],['south',32,32],['east',32,32],['west',32,32],['marker-blank',12,12],['marker-checked',12,12],['route-blank',32,24],['route-ready',32,24],['plan-blank',32,24],['plan-water',32,24],['plan-rope',32,24],['plan-tent',32,24],['plan-complete',32,24]].map(([name,w,h])=>[`caravan-${name}`,{w,h,original:'scripts/build-caravan-assets.py'}])),
 };
 const art=(id,asset,x,y,w=1,h=1,extra={})=>({id,kind:'native-art',asset,x,y,w,h,...extra});
 const table=(id,x,y,extra={})=>({id,kind:'table',x,y,w:2,...extra});
@@ -24,6 +24,7 @@ export const CARAVAN_SPACES={
     art('western-standing-stone','caravan-obelisk',27,8,2,5),art('eastern-standing-stone','caravan-obelisk',35,8,2,5),
     tent('traveller-tent-front',12,10,'travellertent'),tent('route-tent-front',22,9,'caravantent'),
     art('caravan-cart','caravan-cart',38,23,3,2,{look:'The caravan cart waits beside the road. Rashid checks the route before it leaves.'}),
+    table('departure-table',42,23,{activity:'caravan-departure'}),item('departure-plan','caravan-plan-blank',42,23,'departure-table',null,'caravan-departure',0),
     table('route-board-table',34,19,{activity:'caravan-captain'}),item('route-board','caravan-route-blank',34,19,'route-board-table',null,'caravan-captain',0),
     ...marker('camp',18,24),...notes(25,30,'dunewest'),...dunes([[7,29],[42,15],[48,33],[17,34]]),
     ...[[6,11],[46,7],[55,28]].map(([x,y],i)=>art(`dead-tree:${i}`,'caravan-dead-tree',x,y,3,4)),

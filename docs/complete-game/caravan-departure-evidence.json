@@ -1,0 +1,31 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "freshTitleEntryBeforeExplicitReportedRoadFixture": true,
+  "olderBackupRetainsRouteAndDefaultsDeparture": true,
+  "thirteenActualPrerequisiteWordLessons": true,
+  "firstPhraseUseRequiresActualModels": true,
+  "threeChangedTravelNotesAndDestinations": true,
+  "eighteenActualTalkTurns": true,
+  "readerWritesTwelveLaterRepliesBeforeModels": false,
+  "threeActualClarificationReplays": true,
+  "failedPromptModelAndRepeatDoNotAdvance": true,
+  "wrongDirectionRecovery": true,
+  "deniedRecordingContinues": true,
+  "partialTalkReload": true,
+  "publicPartialBackupImportPreservesRoadAndDeparture": true,
+  "actualDestinationVisitsAndThreeRememberedReports": true,
+  "normalWordLetterFactsTrialAndEarlierRoadRecordsUnchanged": true,
+  "independentDemoRainPresetThenNorthEastSkipsReportsAndReload": true,
+  "demoCreatesNoPracticeAttemptsOrEarlierRoadFacts": true,
+  "scopedDepartureResetKeepsEarlierMarkerCheck": true,
+  "normalLocalStorageAndIndexedDBPreserved": true,
+  "failedNewPlanArtReturnsToCampaign": true,
+  "controlledMediaEndsAndReviewClock": true,
+  "qualifiedLanguageAudioSceneReviewHumanDurationSpeechAndUnfamiliarTransfer": false,
+  "errors": []
+}
