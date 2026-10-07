@@ -1,3 +1,5 @@
+import { BINDERS_WORDS } from '../src/data/oasis/bindersCurriculum.js';
+import { BINDERS_LINES } from '../src/data/oasis/binders.js';
 import { LIBRARY_WORDS } from '../src/data/oasis/libraryEntranceCurriculum.js';
 import { LIBRARY_LINES } from '../src/data/oasis/libraryEntrance.js';
 import { CARAVAN_AUDIO } from '../src/data/oasis/caravanCurriculum.js';
@@ -17,8 +19,9 @@ import { SPRING_AUDIO } from '../src/data/oasis/springCurriculum.js';
 const root = new URL('../public/assets/opening/audio/', import.meta.url);
 const roadLines = { tibn: ROAD_WORDS.tibn, l_nun: { ar: 'نُون', source: 'authored Arabic letter name, pending native review; letter identity src/data/alphabet.json#nun', review: 'pending-native-review' } };
 const groveLines = { ...Object.fromEntries(Object.entries(GROVE_WORDS).filter(([id]) => id !== 'nabta')), ...Object.fromEntries([['l_ta_marbuta', 'تَاء مَرْبُوطَة'], ['l_lam', 'لَام'], ['l_mim', 'مِيم'], ['l_ra', 'رَاء']].map(([id, ar]) => [id, { ar, source: 'authored Arabic letter name from the approved letter path; native review pending' }])) };
+const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
-const lines = { ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const lines = { ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -54,3 +57,5 @@ writeFileSync(new URL('scholars-manifest.json',root), JSON.stringify(Object.from
 writeFileSync(new URL('caravan-manifest.json',root), JSON.stringify(Object.fromEntries(Object.keys(CARAVAN_AUDIO).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('library-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(libraryLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 console.log(`${Object.keys(manifest).length} local development clips; native review pending.`);
+
+writeFileSync(new URL('binders-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(binderLines).map(id=>[id,manifest[id]])),null,2)+'\n');

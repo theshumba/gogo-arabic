@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 3152,
+  "openingArtAndVoiceRequests": 3741,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 2,
+  "cachedRevalidations": 0,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -56,7 +56,13 @@
     "librarywelcome",
     "librarybookstall",
     "librarytearoom",
-    "librarycourier"
+    "librarycourier",
+    "binderyard",
+    "paperlane",
+    "bindingworkshop",
+    "paperstore",
+    "dryingroom",
+    "binderhome"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
@@ -81,6 +87,9 @@
   "productionLibrarySelectedAndWrittenDemoDirectionsWithoutLearningAttempts": true,
   "productionLibraryArbitraryRoomSkipsReportTrialJoiningRevealReloadAndReset": true,
   "productionLibraryResetPreservesFirstPageAndNoNormalSave": true,
+  "productionBindersSelectedWrittenExchangeAndActualRepeatWithoutLearning": true,
+  "productionBindersIndependentSkipsTrialReportMarkRevealBookmarkReloadReset": true,
+  "productionBindersResetPreservesFirstPageAndNormalSaveAbsent": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -93,5 +102,6 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "a85a8c107a47"
+  "buildVersion": "614e8c703c54",
+  "missingOpeningTextureWarnings": []
 }

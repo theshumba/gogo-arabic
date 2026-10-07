@@ -1,0 +1,218 @@
+{
+  "safha": {
+    "file": "safha.wav",
+    "ar": "صَفْحَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma صفحة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ghilaf": {
+    "file": "ghilaf.wav",
+    "ar": "غِلَافٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma غلاف; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ibra": {
+    "file": "ibra.wav",
+    "ar": "إِبْرَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma إبرة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maqass": {
+    "file": "maqass.wav",
+    "ar": "مِقَصٌّ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مقص; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "samgh": {
+    "file": "samgh.wav",
+    "ar": "صَمْغٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma صمغ; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hibr": {
+    "file": "hibr.wav",
+    "ar": "حِبْرٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma حبر; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fursha": {
+    "file": "fursha.wav",
+    "ar": "فُرْشَاةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma فرشاة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jild": {
+    "file": "jild.wav",
+    "ar": "جِلْدٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma جلد; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mikbas": {
+    "file": "mikbas.wav",
+    "ar": "مِكْبَسٌ",
+    "source": "original fusha teaching term; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mistara": {
+    "file": "mistara.wav",
+    "ar": "مِسْطَرَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مسطرة; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mumazzaq": {
+    "file": "mumazzaq.wav",
+    "ar": "مُمَزَّقٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ممزق; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jaaf": {
+    "file": "jaaf.wav",
+    "ar": "جَافٌّ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma جاف; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mubtall": {
+    "file": "mubtall.wav",
+    "ar": "مُبْتَلٌّ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مبتل; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jumal": {
+    "file": "jumal.wav",
+    "ar": "جُمَلٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma جمل; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "alam": {
+    "file": "alam.wav",
+    "ar": "عَلَمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma علم; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ilm": {
+    "file": "ilm.wav",
+    "ar": "عِلْمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma علم; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "saff": {
+    "file": "saff.wav",
+    "ar": "صَفٌّ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma صف; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tartib": {
+    "file": "tartib.wav",
+    "ar": "تَرْتِيبٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ترتيب; lexical check, original gloss and nominative teaching form",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tajlid": {
+    "file": "tajlid.wav",
+    "ar": "تَجْلِيدٌ",
+    "source": "original fusha teaching term; qualified review pending",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdTorn": {
+    "file": "bdTorn.wav",
+    "ar": "هَذَا الْكِتَابُ مُمَزَّقٌ.",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdPages": {
+    "file": "bdPages.wav",
+    "ar": "الصَّفَحَاتُ جَافَّةٌ.",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdThread": {
+    "file": "bdThread.wav",
+    "ar": "نَحْتَاجُ إِلَى خَيْطٍ.",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdNeed": {
+    "file": "bdNeed.wav",
+    "ar": "مَاذَا نَحْتَاجُ؟",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdUseThread": {
+    "file": "bdUseThread.wav",
+    "ar": "نَحْتَاجُ إِلَى خَيْطٍ.",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdUseCover": {
+    "file": "bdUseCover.wav",
+    "ar": "نَحْتَاجُ إِلَى غِلَافٍ.",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdCover": {
+    "file": "bdCover.wav",
+    "ar": "وَالْغِلَافُ؟",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "bdReady": {
+    "file": "bdReady.wav",
+    "ar": "الْكِتَابُ جَاهِزٌ.",
+    "source": "original fusha practice-book exchange; docs/complete-game/library-binders.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

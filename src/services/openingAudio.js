@@ -1,3 +1,4 @@
+import bindersManifest from '../../public/assets/opening/audio/binders-manifest.json' with {type:'json'};
 import libraryManifest from '../../public/assets/opening/audio/library-manifest.json' with {type:'json'};
 import caravanManifest from '../../public/assets/opening/audio/caravan-manifest.json' with {type:'json'};
 import scholarsManifest from '../../public/assets/opening/audio/scholars-manifest.json' with {type:'json'};
@@ -9,7 +10,7 @@ import groveManifest from '../../public/assets/opening/audio/grove-manifest.json
 import groveReadingManifest from '../../public/assets/opening/audio/grove-reading-manifest.json' with { type: 'json' };
 import springManifest from '../../public/assets/opening/audio/spring-manifest.json' with { type: 'json' };
 import springRouteManifest from '../../public/assets/opening/audio/spring-route-manifest.json' with { type: 'json' };
-const manifest = { ...libraryManifest, ...openingManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest, ...springRouteManifest, ...soukManifest, ...soukMarketManifest, ...scholarsManifest, ...caravanManifest };
+const manifest = { ...bindersManifest, ...libraryManifest, ...openingManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest, ...springRouteManifest, ...soukManifest, ...soukMarketManifest, ...scholarsManifest, ...caravanManifest };
 
 // Existing generated Majed clips. Native recordings and review remain required before release.
 export function createOpeningAudio() {

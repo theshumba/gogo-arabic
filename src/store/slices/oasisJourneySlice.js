@@ -1,3 +1,5 @@
+import { freshBinders,applyBindersEvent,BINDERS_TALK_WORDS,BINDER_VOWELS,writtenBinderReply } from '../../data/oasis/binders.js';
+import { rememberBinders } from './openingSlice.js';
 import { freshLibraryEntrance,applyLibraryEvent,libraryVisitor,libraryRequestsReady,writtenLibraryReply,JOINED_WORDS } from '../../data/oasis/libraryEntrance.js';
 import { rememberLibraryEntrance } from './openingSlice.js';
 import { freshCampaignJourney,applyCampaignEvent } from '../../data/oasis/campaignJourney.js';
@@ -21,6 +23,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  bindersEvent(state,{payload}) {applyBindersEvent(state.binders??=freshBinders(),payload,IS_DEMO);},
+  resetDemoBinders(state) {if(IS_DEMO)state.binders=freshBinders();},
   libraryEvent(state,{payload}) {applyLibraryEvent(state.libraryEntrance??=freshLibraryEntrance(),payload,IS_DEMO);},
   resetDemoLibraryEntrance(state) {if(IS_DEMO)state.libraryEntrance=freshLibraryEntrance();},
   campaignEvent(state,{payload}) {applyCampaignEvent(state.campaign??=freshCampaignJourney(),payload);},
@@ -358,4 +362,25 @@ export const libraryEntranceCommand=(event)=>(dispatch,getState)=>{
  if(event?.type==='skip'&&IS_DEMO&&v)dispatch(slice.actions.libraryEvent(event));
  const next=getState().oasisJourney.libraryEntrance;
  if(!IS_DEMO&&next?.phase==='reported'&&next.joins.length===3)dispatch(rememberLibraryEntrance());
+};
+
+export const {resetDemoBinders}=slice.actions;
+export const bindersCommand=(event)=>(dispatch,getState)=>{
+ const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,b=s.oasisJourney.binders||freshBinders();
+ if(!event||!IS_DEMO&&!o.facts.libraryEntrancePassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt);
+ let allowed=false;
+ if(['start','report','return'].includes(event.type)&&o.map==='binderyard')allowed=true;
+ if(event.type==='sort'&&o.map==='paperstore')allowed=true;
+ if(['dry','dry-model'].includes(event.type)&&o.map==='dryingroom'&&taught(['jaaf','mubtall']))allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&o.map==='bindingworkshop'&&taught(BINDERS_TALK_WORDS))allowed=true;
+ const vowel=BINDER_VOWELS.find(v=>v.id===event.id);
+ if(['vowel-model','vowel'].includes(event.type)&&o.map==='paperlane'&&vowel&&taught(vowel.words))allowed=true;
+ if(event.type==='bookmark'&&o.map==='binderhome'&&taught([event.word]))allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,selected:event.mode==='written'?writtenBinderReply(b.turn,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.bindersEvent(canonical));
+ const next=getState().oasisJourney.binders;
+ if(!IS_DEMO&&next.phase==='reported'&&next.vowels.length===3)dispatch(rememberBinders());
 };

@@ -1,3 +1,5 @@
+import { freshBinders,binderTurn,binderLine } from '../src/data/oasis/binders.js';
+import { NATIVE_WORDS } from '../src/data/oasis/roadCurriculum.js';
 import { firefox } from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -14,6 +16,7 @@ await page.addInitScript(() => {
   Object.defineProperty(navigator, 'mediaDevices', { configurable:true, value:{ getUserMedia:() => Promise.reject(new DOMException('Disposable microphone denial', 'NotAllowedError')) } });
   const NativeAudio = window.Audio; window.Audio = function (src) { const audio = new NativeAudio(src); audio.muted = true; return audio; };
 });
+page.on('console',message=>{if(/Texture.*opening:.*not found/.test(message.text()))errors.push(message.text());});
 page.on('pageerror', (error) => errors.push(error.message));
 page.on('response', (response) => {
   if (response.url().includes('/assets/opening/')) art.push({ url: new URL(response.url()).pathname, status: response.status() });
@@ -234,7 +237,33 @@ try {
   await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset this Library entrance',exact:true}).click();
   assert.deepEqual((await publicWorld.journey()).libraryEntrance,freshLibraryEntrance()); assert.deepEqual((await publicWorld.journey()).campaign.pages,['oasis_village']);
   assert.equal((await publicWorld.opening()).facts.libraryEntrancePassed,undefined); assert.equal(await page.evaluate(()=>localStorage.getItem('persist:gogo-arabic')),null);
-  console.log('Production: Library entrance controls complete; three fresh normal profiles next.');
+  console.log('Production: Library entrance controls complete.');
+  console.log('Production: Binders’ Lane controls next.');
+  await publicWorld.travel('dryingroom');await publicWorld.approach('drying-rack');await click('Skip practice');await click('Back to Binders’ Lane');
+  assert.equal((await publicWorld.journey()).binders.phase,'binding');
+  await publicWorld.travel('bindingworkshop');await publicWorld.approach('binding-book');
+  for(let turn=0;turn<6;turn++){
+    const spec=binderTurn(turn);await click('Hear Farid');
+    await moment().getByRole('button',{name:'Show the meaning and reply models',exact:true}).waitFor();
+    if(turn===4){await moment().getByLabel('Write the reply you have practised.').fill(binderLine(spec.answer,NATIVE_WORDS).ar);await click('Use my written reply');}
+    else {for(let i=0;i<spec.choices.length;i++)await click(`Hear reply model ${i+1}`);await moment().locator(`[data-binder-reply="${spec.answer}"]`).click();}
+    await page.waitForFunction(t=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).binders.turn===t,turn+1);
+  }
+  assert.deepEqual((await publicWorld.journey()).binders.attempts,[]);assert.deepEqual((await publicWorld.journey()).binders.practised,[]);assert.equal((await publicWorld.journey()).binders.repetitions,1);
+  await click('Try the Binders’ Lane word trial');await click('Complete this trial for the demo');await click('Back to Binders’ Lane');
+  await publicWorld.travel('binderyard');await publicWorld.approach('yard-book');await click('Return the bound book to Rafiq');await click('Read the repaired book with Rafiq');await click('Back to Binders’ Lane');
+  await page.screenshot({path:'/tmp/gogo-opening-demo/production-binder-book-world-phone.png'});
+  await publicWorld.travel('paperlane');await publicWorld.approach('vowel-board');await click('Reveal answer');await click('Continue after reveal');await click('Back to Binders’ Lane');
+  await publicWorld.travel('binderhome');await publicWorld.approach('bookmark-paper');await click('Put ink on the bookmark');await click('Back to Binders’ Lane');
+  await page.reload();await page.getByRole('button',{name:'Explore the opening',exact:true}).waitFor();await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'});
+  assert.equal((await publicWorld.journey()).binders.phase,'reported');assert.equal((await publicWorld.journey()).binders.bookmark,'hibr');assert.equal((await publicWorld.opening()).facts.bindersPassed,true);assert.equal((await publicWorld.opening()).facts.libraryEntrancePassed,undefined);
+  await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset this Binders’ Lane',exact:true}).click();
+  assert.deepEqual((await publicWorld.journey()).binders,freshBinders());assert.deepEqual((await publicWorld.journey()).campaign.pages,['oasis_village']);assert.equal((await publicWorld.opening()).facts.bindersPassed,undefined);
+  for(const[map,id,phase]of [['bindingworkshop','binding-book','ready'],['paperstore','paper-folios:0','drying']]){
+    await publicWorld.travel(map);await publicWorld.approach(id);await click('Skip practice');await click('Back to Binders’ Lane');assert.equal((await publicWorld.journey()).binders.phase,phase);
+    await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset this Binders’ Lane',exact:true}).click();
+  }
+  assert.equal(await page.evaluate(()=>localStorage.getItem('persist:gogo-arabic')),null);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
     const normal = await browser.newPage({ viewport: { width: 390, height: 844 } });
@@ -279,7 +308,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal:true,productionScholarsWritingDotAndClear:true,productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal:true,productionGazelleGhaynAndQuarterTrialSkipReloadAndReset:true,productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset:true,productionCaravanDirectionModelAndDeniedRecording:true,productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt:true,productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt:true,productionDepartureArbitraryRainThenNorthEastSkipsReportsAndReload:true,productionDepartureHasNoPracticeOrEarlierRoadFacts:true,productionDepartureActualDemoWritingClarificationAndSelectionWithoutPractice:true,productionDepartureScopedResetPreservesRouteMarker:true,productionIndependentLibraryArrivalAndPageSkipWithoutEarlierFacts:true,productionOasisMasterDemoPassPageOnceArrivalReloadAndScopedReset:true,productionFirstScholarResetPreservesRoadMarkerAndNoNormalOpeningSave:true,productionLibrarySelectedAndWrittenDemoDirectionsWithoutLearningAttempts:true,productionLibraryArbitraryRoomSkipsReportTrialJoiningRevealReloadAndReset:true,productionLibraryResetPreservesFirstPageAndNoNormalSave:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal:true,productionScholarsWritingDotAndClear:true,productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal:true,productionGazelleGhaynAndQuarterTrialSkipReloadAndReset:true,productionCaravanMarkerRevealRouteSkipReportTrialReloadAndScopedReset:true,productionCaravanDirectionModelAndDeniedRecording:true,productionCorrectDemoWritingChecksMarkerWithoutLearningAttempt:true,productionCorrectDemoSelectionChecksMarkerWithoutLearningAttempt:true,productionDepartureArbitraryRainThenNorthEastSkipsReportsAndReload:true,productionDepartureHasNoPracticeOrEarlierRoadFacts:true,productionDepartureActualDemoWritingClarificationAndSelectionWithoutPractice:true,productionDepartureScopedResetPreservesRouteMarker:true,productionIndependentLibraryArrivalAndPageSkipWithoutEarlierFacts:true,productionOasisMasterDemoPassPageOnceArrivalReloadAndScopedReset:true,productionFirstScholarResetPreservesRoadMarkerAndNoNormalOpeningSave:true,productionLibrarySelectedAndWrittenDemoDirectionsWithoutLearningAttempts:true,productionLibraryArbitraryRoomSkipsReportTrialJoiningRevealReloadAndReset:true,productionLibraryResetPreservesFirstPageAndNoNormalSave:true,productionBindersSelectedWrittenExchangeAndActualRepeatWithoutLearning:true,productionBindersIndependentSkipsTrialReportMarkRevealBookmarkReloadReset:true,productionBindersResetPreservesFirstPageAndNormalSaveAbsent:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

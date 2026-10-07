@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Fifty native places across six intermediate Oasis districts and the six-place Ancient Library entrance connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Fifty-six native places across six intermediate Oasis districts and the Library entrance and Binders’ Lane connected in normal/demo. The current 85-word Oasis master, first page and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -2765,6 +2765,10 @@
             "to": "oasis_village:caravan_road:library-border"
           },
           {
+            "id": "binders-path",
+            "to": "ancient_library:binders:binders-yard"
+          },
+          {
             "id": "reader-lane-path",
             "to": "ancient_library:entrance:reader-lane"
           }
@@ -2890,14 +2894,149 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "ancient_library:binders:binders-yard",
+        "districtId": "ancient_library:binders",
+        "people": [
+          "rafiqapprentice"
+        ],
+        "portals": [
+          {
+            "id": "binding-workshop-front:door:24",
+            "to": "ancient_library:binders:binding-workshop"
+          },
+          {
+            "id": "paper-store-front:door:8",
+            "to": "ancient_library:binders:paper-store"
+          },
+          {
+            "id": "drying-room-front:door:40",
+            "to": "ancient_library:binders:drying-room"
+          },
+          {
+            "id": "binder-home-front:door:9",
+            "to": "ancient_library:binders:binder-home"
+          },
+          {
+            "id": "library-entrance-return",
+            "to": "ancient_library:entrance:entrance-court"
+          },
+          {
+            "id": "paper-lane-path",
+            "to": "ancient_library:binders:paper-lane"
+          }
+        ],
+        "supports": [
+          "yard-book-table",
+          "binder-notes-table:binderyard"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:binders:paper-lane",
+        "districtId": "ancient_library:binders",
+        "people": [],
+        "portals": [
+          {
+            "id": "binder-yard-return",
+            "to": "ancient_library:binders:binders-yard"
+          }
+        ],
+        "supports": [
+          "binder-notes-table:paperlane",
+          "lane-order-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:binders:binding-workshop",
+        "districtId": "ancient_library:binders",
+        "people": [
+          "faridbinder"
+        ],
+        "portals": [
+          {
+            "id": "workshop-exit",
+            "to": "ancient_library:binders:binders-yard"
+          }
+        ],
+        "supports": [
+          "binding-book-table",
+          "binding-tool-table",
+          "binder-notes-table:bindingworkshop"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:binders:paper-store",
+        "districtId": "ancient_library:binders",
+        "people": [
+          "nasmapaper"
+        ],
+        "portals": [
+          {
+            "id": "paper-store-exit",
+            "to": "ancient_library:binders:binders-yard"
+          }
+        ],
+        "supports": [
+          "paper-sort-table:0",
+          "paper-sort-table:1",
+          "paper-material-table",
+          "binder-notes-table:paperstore"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:binders:drying-room",
+        "districtId": "ancient_library:binders",
+        "people": [
+          "munadryer"
+        ],
+        "portals": [
+          {
+            "id": "drying-room-exit",
+            "to": "ancient_library:binders:binders-yard"
+          }
+        ],
+        "supports": [
+          "blotting-table",
+          "binder-notes-table:dryingroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "ancient_library:binders:binder-home",
+        "districtId": "ancient_library:binders",
+        "people": [
+          "salwabinder"
+        ],
+        "portals": [
+          {
+            "id": "binder-home-exit",
+            "to": "ancient_library:binders:binders-yard"
+          }
+        ],
+        "supports": [
+          "bookmark-table",
+          "binder-notes-table:binderhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "225 generated Majed development model entries across the native curriculum and dialogue, including nineteen Library entrance models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "252 generated Majed development model entries across the native curriculum and dialogue, including twenty-seven Binders’ Lane models. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -3138,9 +3277,43 @@
       "audioEvidence": "docs/complete-game/library-entrance-audio-evidence.json",
       "assessment": "familiar world-cued requests; no speech, unfamiliar-transfer or FSRS claim for story choices or joining study",
       "remaining": [
-        "five further Library districts, scholar/page and regional story",
+        "four further Library districts, scholar/page and regional story",
         "35 further Oasis definitions and regional depth",
         "true unfamiliar transfer and human assessment"
+      ],
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
+    "binders": {
+      "source": "src/data/oasis/bindersPlaces.js",
+      "curriculum": "src/data/oasis/bindersCurriculum.js",
+      "story": "src/data/oasis/binders.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 1,
+      "newDefinitions": 19,
+      "nativeDistinctWords": 117,
+      "developmentModels": 27,
+      "save": "bounded additive oasisJourney.binders; older backups default it",
+      "activities": [
+        "three surviving leaves ordered without inventing missing text",
+        "taught wet/dry models and rack consequence",
+        "six-turn request, follow-up, actual repeated request and later familiar writing",
+        "bound practice book report, visible state and remembered return",
+        "three whole-word vowel and shadda comparisons without speech assessment",
+        "optional changeable bookmark",
+        "independent demo stage skips, trial and scoped reset"
+      ],
+      "trial": "actual Library entrance pass, book report, three mark studies, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/binders-evidence.json",
+      "readerEvidence": "docs/complete-game/binders-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/binders-audio-evidence.json",
+      "assessment": "authored world-cued practice; no story FSRS, pronunciation or unfamiliar-transfer claim",
+      "remaining": [
+        "four further Library districts, scholar/page, regional depth and real worker routines",
+        "35 further Oasis definitions and regional depth",
+        "qualified/native and owner review, human learner assessment"
       ],
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",

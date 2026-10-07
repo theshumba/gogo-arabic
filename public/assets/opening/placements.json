@@ -73,6 +73,168 @@
       "h": 31,
       "path": "assets/opening/bed.png"
     },
+    "binder-binding": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-binding.png"
+    },
+    "binder-bookmark": {
+      "w": 16,
+      "h": 12,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-bookmark.png"
+    },
+    "binder-bound-book": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-bound-book.png"
+    },
+    "binder-brush": {
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-brush.png"
+    },
+    "binder-cover": {
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-cover.png"
+    },
+    "binder-dry": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-dry.png"
+    },
+    "binder-flag": {
+      "w": 16,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-flag.png"
+    },
+    "binder-glue": {
+      "w": 12,
+      "h": 12,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-glue.png"
+    },
+    "binder-ink": {
+      "w": 12,
+      "h": 12,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-ink.png"
+    },
+    "binder-knowledge": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-knowledge.png"
+    },
+    "binder-leather": {
+      "w": 24,
+      "h": 16,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-leather.png"
+    },
+    "binder-loose-book": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-loose-book.png"
+    },
+    "binder-needle": {
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-needle.png"
+    },
+    "binder-order": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-order.png"
+    },
+    "binder-ordered-book": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-ordered-book.png"
+    },
+    "binder-page": {
+      "w": 16,
+      "h": 14,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-page.png"
+    },
+    "binder-press": {
+      "w": 48,
+      "h": 48,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-press.png"
+    },
+    "binder-rack": {
+      "w": 48,
+      "h": 40,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-rack.png"
+    },
+    "binder-rack-dry": {
+      "w": 48,
+      "h": 40,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-rack-dry.png"
+    },
+    "binder-reported-book": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-reported-book.png"
+    },
+    "binder-row": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-row.png"
+    },
+    "binder-ruler": {
+      "w": 24,
+      "h": 8,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-ruler.png"
+    },
+    "binder-scissors": {
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-scissors.png"
+    },
+    "binder-sentences": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-sentences.png"
+    },
+    "binder-torn": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-torn.png"
+    },
+    "binder-vowel-board": {
+      "w": 48,
+      "h": 40,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-vowel-board.png"
+    },
+    "binder-wet": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-binders-assets.py",
+      "path": "assets/opening/binder-wet.png"
+    },
     "bookshelf": {
       "w": 14,
       "h": 30,
@@ -601,7 +763,7 @@
     },
     "people": {
       "w": 256,
-      "h": 768,
+      "h": 888,
       "rows": [
         "amal",
         "umm",
@@ -634,7 +796,12 @@
         "adilcourier",
         "leenreader",
         "mazinwriter",
-        "rubavisitor"
+        "rubavisitor",
+        "rafiqapprentice",
+        "faridbinder",
+        "nasmapaper",
+        "munadryer",
+        "salwabinder"
       ],
       "frame": [
         16,
@@ -49791,11 +49958,11 @@
         "BB...................ppppp....................BB",
         "BB...................ppppp....................BB",
         "BB...................ppppp....................BB",
-        "BB........pppppppppppppppppppppppppppppppppppppp",
-        "BB........pppppppppppppppppppppppppppppppppppppp",
-        "BB........pppppppppppppppppppppppppppppppppppppp",
-        "BB........pppppppppppppppppppppppppppppppppppppp",
-        "BB........pppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppp",
         "BB...................ppppp....................BB",
         "BB...................ppppp....................BB",
         "BB...................ppppp....................BB",
@@ -50487,10 +50654,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -5,
-          "y": 286,
+          "y": 446,
           "width": 32,
           "height": 32,
-          "depth": 318,
+          "depth": 478,
           "frames": 1,
           "boundary": true
         },
@@ -50498,11 +50665,11 @@
           "id": "boundary:58",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -9,
-          "y": 318,
+          "x": 731,
+          "y": 446,
           "width": 32,
           "height": 32,
-          "depth": 350,
+          "depth": 478,
           "frames": 1,
           "boundary": true
         },
@@ -50511,10 +50678,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
-          "y": 350,
+          "y": 478,
           "width": 32,
           "height": 32,
-          "depth": 382,
+          "depth": 510,
           "frames": 1,
           "boundary": true
         },
@@ -50522,11 +50689,11 @@
           "id": "boundary:60",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -7,
-          "y": 382,
+          "x": 733,
+          "y": 478,
           "width": 32,
           "height": 32,
-          "depth": 414,
+          "depth": 510,
           "frames": 1,
           "boundary": true
         },
@@ -50535,10 +50702,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -10,
-          "y": 414,
+          "y": 510,
           "width": 32,
           "height": 32,
-          "depth": 446,
+          "depth": 542,
           "frames": 1,
           "boundary": true
         },
@@ -50546,11 +50713,11 @@
           "id": "boundary:62",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -7,
-          "y": 446,
+          "x": 733,
+          "y": 510,
           "width": 32,
           "height": 32,
-          "depth": 478,
+          "depth": 542,
           "frames": 1,
           "boundary": true
         },
@@ -50558,11 +50725,11 @@
           "id": "boundary:63",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 733,
-          "y": 446,
+          "x": -7,
+          "y": 542,
           "width": 32,
           "height": 32,
-          "depth": 478,
+          "depth": 574,
           "frames": 1,
           "boundary": true
         },
@@ -50570,11 +50737,11 @@
           "id": "boundary:64",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -5,
-          "y": 478,
+          "x": 735,
+          "y": 542,
           "width": 32,
           "height": 32,
-          "depth": 510,
+          "depth": 574,
           "frames": 1,
           "boundary": true
         },
@@ -50582,11 +50749,11 @@
           "id": "boundary:65",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 731,
-          "y": 478,
+          "x": -2,
+          "y": 566,
           "width": 32,
           "height": 32,
-          "depth": 510,
+          "depth": 598,
           "frames": 1,
           "boundary": true
         },
@@ -50594,11 +50761,11 @@
           "id": "boundary:66",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -6,
-          "y": 510,
+          "x": 30,
+          "y": 566,
           "width": 32,
           "height": 32,
-          "depth": 542,
+          "depth": 598,
           "frames": 1,
           "boundary": true
         },
@@ -50606,11 +50773,11 @@
           "id": "boundary:67",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 732,
-          "y": 510,
+          "x": 56,
+          "y": 566,
           "width": 32,
           "height": 32,
-          "depth": 542,
+          "depth": 598,
           "frames": 1,
           "boundary": true
         },
@@ -50618,11 +50785,11 @@
           "id": "boundary:68",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -5,
-          "y": 542,
+          "x": 94,
+          "y": 566,
           "width": 32,
           "height": 32,
-          "depth": 574,
+          "depth": 598,
           "frames": 1,
           "boundary": true
         },
@@ -50630,11 +50797,11 @@
           "id": "boundary:69",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 731,
-          "y": 542,
+          "x": 126,
+          "y": 566,
           "width": 32,
           "height": 32,
-          "depth": 574,
+          "depth": 598,
           "frames": 1,
           "boundary": true
         },
@@ -50642,7 +50809,7 @@
           "id": "boundary:70",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -5,
+          "x": 155,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50654,7 +50821,7 @@
           "id": "boundary:71",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 25,
+          "x": 185,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50666,7 +50833,7 @@
           "id": "boundary:72",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 61,
+          "x": 221,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50678,7 +50845,7 @@
           "id": "boundary:73",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 91,
+          "x": 248,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50690,7 +50857,7 @@
           "id": "boundary:74",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 123,
+          "x": 287,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50702,7 +50869,7 @@
           "id": "boundary:75",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 158,
+          "x": 444,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50714,7 +50881,7 @@
           "id": "boundary:76",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 185,
+          "x": 472,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50726,7 +50893,7 @@
           "id": "boundary:77",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 223,
+          "x": 508,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50738,7 +50905,7 @@
           "id": "boundary:78",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 253,
+          "x": 542,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50750,7 +50917,7 @@
           "id": "boundary:79",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 287,
+          "x": 568,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50762,7 +50929,7 @@
           "id": "boundary:80",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 445,
+          "x": 602,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50774,7 +50941,7 @@
           "id": "boundary:81",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 476,
+          "x": 638,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50786,7 +50953,7 @@
           "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 509,
+          "x": 667,
           "y": 566,
           "width": 32,
           "height": 32,
@@ -50798,66 +50965,6 @@
           "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 536,
-          "y": 566,
-          "width": 32,
-          "height": 32,
-          "depth": 598,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:84",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 570,
-          "y": 566,
-          "width": 32,
-          "height": 32,
-          "depth": 598,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:85",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 604,
-          "y": 566,
-          "width": 32,
-          "height": 32,
-          "depth": 598,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:86",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 636,
-          "y": 566,
-          "width": 32,
-          "height": 32,
-          "depth": 598,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:87",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 667,
-          "y": 566,
-          "width": 32,
-          "height": 32,
-          "depth": 598,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:88",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
           "x": 701,
           "y": 566,
           "width": 32,
@@ -50867,7 +50974,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 733,
@@ -51237,6 +51344,29 @@
           "bounds": {
             "x": 23,
             "y": 31,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binders-path",
+          "kind": "exit",
+          "x": 3,
+          "y": 24,
+          "solid": false,
+          "requires": [
+            "libraryEntrancePassed"
+          ],
+          "gateMessage": "Finish Huda’s entrance word trial before following the path to the binders’ yard.",
+          "warp": {
+            "to": "binderyard",
+            "x": 26,
+            "y": 29,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 3,
+            "y": 24,
             "width": 1,
             "height": 1
           }
@@ -55262,6 +55392,4567 @@
         "audio": "existing-generated-Majed-clips; native-recordings-pending"
       },
       "variants": {}
+    },
+    "binderyard": {
+      "id": "binderyard",
+      "mapId": "ancient_library:binders:binders-yard",
+      "districtId": "ancient_library:binders",
+      "name": "The binders’ yard",
+      "width": 52,
+      "height": 42,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB................................................BB",
+        "BB......pppp......................................BB",
+        "BB......pppp......................................BB",
+        "BB......pppp......................................BB",
+        "BB......pppp......................................BB",
+        "BB......pppp......................................BB",
+        "BB......pppp...........pppppp.....................BB",
+        "BB......pppp...........pppppp.....................BB",
+        "BB......pppp...........pppppp.....................BB",
+        "BB......pppp...........pppppp.....................BB",
+        "BB......pppp...........pppppp.....................BB",
+        "BB......ppppppppppppppppppppppppppppppppppp.......BB",
+        "BB......ppppppppppppppppppppppppppppppppppp.......BB",
+        "BB......ppppppppppppppppppppppppppppppppppp.......BB",
+        "BB......ppppppppppppppppppppppppppppppppppp.......BB",
+        "BB......pppp...........pppppp..........pppp.......BB",
+        "pppppppppppppppppppppppppppppppppppppppppppp......BB",
+        "pppppppppppppppppppppppppppppppppppppppppppp......BB",
+        "pppppppppppppppppppppppppppppppppppppppppppp......BB",
+        "pppppppppppppppppppppppppppppppppppppppppppp......BB",
+        "pppppppppppppppppppppppppppppppppppppppppppp......BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BB.....................pppppp.....................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBppppppBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBppppppBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "binding-workshop-front:0",
+          "objectId": "binding-workshop-front",
+          "asset": "scholars-house-2story-a",
+          "x": 354,
+          "y": 165,
+          "width": 76,
+          "height": 107,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "paper-store-front:1",
+          "objectId": "paper-store-front",
+          "asset": "scholars-house-small",
+          "x": 114,
+          "y": 293,
+          "width": 60,
+          "height": 75,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "drying-room-front:2",
+          "objectId": "drying-room-front",
+          "asset": "scholars-house-small",
+          "x": 626,
+          "y": 293,
+          "width": 60,
+          "height": 75,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "binder-home-front:3",
+          "objectId": "binder-home-front",
+          "asset": "scholars-house-small",
+          "x": 130,
+          "y": 117,
+          "width": 60,
+          "height": 75,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "yard-press:4",
+          "objectId": "yard-press",
+          "asset": "binder-press",
+          "x": 400,
+          "y": 368,
+          "width": 48,
+          "height": 48,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "yard-book-table:5",
+          "objectId": "yard-book-table",
+          "asset": "table",
+          "x": 337,
+          "y": 395,
+          "width": 30,
+          "height": 21,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "yard-book:6",
+          "objectId": "yard-book",
+          "asset": "binder-loose-book",
+          "x": 336,
+          "y": 377,
+          "width": 32,
+          "height": 24,
+          "depth": 417,
+          "frames": 1,
+          "supportId": "yard-book-table"
+        },
+        {
+          "id": "binder-notes-table:binderyard:7",
+          "objectId": "binder-notes-table:binderyard",
+          "asset": "table",
+          "x": 481,
+          "y": 459,
+          "width": 30,
+          "height": 21,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes:binderyard:8",
+          "objectId": "binder-notes:binderyard",
+          "asset": "journal",
+          "x": 488,
+          "y": 455,
+          "width": 12,
+          "height": 10,
+          "depth": 481,
+          "frames": 1,
+          "supportId": "binder-notes-table:binderyard"
+        },
+        {
+          "id": "yard-work-bench:9",
+          "objectId": "yard-work-bench",
+          "asset": "scholars-bench",
+          "x": 320,
+          "y": 464,
+          "width": 32,
+          "height": 16,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "binder-yard-palm:0:10",
+          "objectId": "binder-yard-palm:0",
+          "asset": "palm",
+          "x": 72,
+          "y": 96,
+          "width": 48,
+          "height": 64,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "binder-yard-palm:1:11",
+          "objectId": "binder-yard-palm:1",
+          "asset": "palm",
+          "x": 552,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "binder-yard-palm:2:12",
+          "objectId": "binder-yard-palm:2",
+          "asset": "palm",
+          "x": 696,
+          "y": 480,
+          "width": 48,
+          "height": 64,
+          "depth": 544,
+          "frames": 1
+        },
+        {
+          "id": "binder-yard-palm:3:13",
+          "objectId": "binder-yard-palm:3",
+          "asset": "palm",
+          "x": 136,
+          "y": 496,
+          "width": 48,
+          "height": 64,
+          "depth": 560,
+          "frames": 1
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 799,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 798,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 799,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 794,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 794,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 795,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 799,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 795,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 798,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 796,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 795,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 796,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 795,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 798,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 27,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 62,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 89,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 127,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 157,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 191,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 221,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 252,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 285,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 312,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 506,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 540,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 572,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 603,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 637,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 669,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 696,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 730,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 760,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 796,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "binding-workshop-front",
+          "x": 22,
+          "y": 10,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "paper-store-front",
+          "x": 7,
+          "y": 18,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "drying-room-front",
+          "x": 39,
+          "y": 18,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "binder-home-front",
+          "x": 8,
+          "y": 7,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "yard-press",
+          "x": 25,
+          "y": 23,
+          "width": 3,
+          "height": 3
+        },
+        {
+          "id": "yard-book-table",
+          "x": 21,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-notes-table:binderyard",
+          "x": 30,
+          "y": 29,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "yard-work-bench",
+          "x": 20,
+          "y": 29,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-yard-palm:0",
+          "x": 5,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-yard-palm:1",
+          "x": 35,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-yard-palm:2",
+          "x": 44,
+          "y": 33,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-yard-palm:3",
+          "x": 9,
+          "y": 34,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "binding-workshop-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 22,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "doors": [
+            {
+              "x": 24,
+              "y": 16,
+              "to": "bindingworkshop",
+              "ax": 12,
+              "ay": 15,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 22,
+            "y": 10,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "binding-workshop-front:door:24",
+          "kind": "door",
+          "word": "bab",
+          "x": 24,
+          "y": 16,
+          "to": "bindingworkshop",
+          "ax": 12,
+          "ay": 15,
+          "dir": "up",
+          "warp": {
+            "to": "bindingworkshop",
+            "x": 12,
+            "y": 15,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 24,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-store-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 7,
+          "y": 18,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 8,
+              "y": 22,
+              "to": "paperstore",
+              "ax": 9,
+              "ay": 11,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 7,
+            "y": 18,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "paper-store-front:door:8",
+          "kind": "door",
+          "word": "bab",
+          "x": 8,
+          "y": 22,
+          "to": "paperstore",
+          "ax": 9,
+          "ay": 11,
+          "dir": "up",
+          "warp": {
+            "to": "paperstore",
+            "x": 9,
+            "y": 11,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 8,
+            "y": 22,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "drying-room-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 39,
+          "y": 18,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 40,
+              "y": 22,
+              "to": "dryingroom",
+              "ax": 10,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 39,
+            "y": 18,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "drying-room-front:door:40",
+          "kind": "door",
+          "word": "bab",
+          "x": 40,
+          "y": 22,
+          "to": "dryingroom",
+          "ax": 10,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "dryingroom",
+            "x": 10,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 40,
+            "y": 22,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-home-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 8,
+          "y": 7,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 9,
+              "y": 11,
+              "to": "binderhome",
+              "ax": 10,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 8,
+            "y": 7,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "binder-home-front:door:9",
+          "kind": "door",
+          "word": "bab",
+          "x": 9,
+          "y": 11,
+          "to": "binderhome",
+          "ax": 10,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "binderhome",
+            "x": 10,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 9,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "yard-press",
+          "kind": "native-art",
+          "asset": "binder-press",
+          "x": 25,
+          "y": 23,
+          "w": 3,
+          "h": 3,
+          "activity": "binders-intro",
+          "bounds": {
+            "x": 25,
+            "y": 23,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "id": "yard-book-table",
+          "kind": "table",
+          "x": 21,
+          "y": 25,
+          "w": 2,
+          "bounds": {
+            "x": 21,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "yard-book",
+          "kind": "on-surface",
+          "asset": "binder-loose-book",
+          "x": 21,
+          "y": 25,
+          "on": "yard-book-table",
+          "offset": 0,
+          "activity": "binders-intro",
+          "bounds": {
+            "x": 21,
+            "y": 25,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes-table:binderyard",
+          "kind": "table",
+          "x": 30,
+          "y": 29,
+          "w": 2,
+          "bounds": {
+            "x": 30,
+            "y": 29,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes:binderyard",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 30,
+          "y": 29,
+          "on": "binder-notes-table:binderyard",
+          "offset": 8,
+          "activity": "binders-study",
+          "study": "binderyard",
+          "bounds": {
+            "x": 30,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "yard-work-bench",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 20,
+          "y": 29,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 20,
+            "y": 29,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-yard-palm:0",
+          "kind": "palm",
+          "x": 5,
+          "y": 9,
+          "w": 2,
+          "bounds": {
+            "x": 5,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-yard-palm:1",
+          "kind": "palm",
+          "x": 35,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 35,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-yard-palm:2",
+          "kind": "palm",
+          "x": 44,
+          "y": 33,
+          "w": 2,
+          "bounds": {
+            "x": 44,
+            "y": 33,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-yard-palm:3",
+          "kind": "palm",
+          "x": 9,
+          "y": 34,
+          "w": 2,
+          "bounds": {
+            "x": 9,
+            "y": 34,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "library-entrance-return",
+          "kind": "exit",
+          "x": 26,
+          "y": 33,
+          "solid": false,
+          "warp": {
+            "to": "librarycourt",
+            "x": 5,
+            "y": 24,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 26,
+            "y": 33,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-lane-path",
+          "kind": "exit",
+          "x": 3,
+          "y": 28,
+          "solid": false,
+          "warp": {
+            "to": "paperlane",
+            "x": 43,
+            "y": 22,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 3,
+            "y": 28,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "yard-book-table",
+          "kind": "table",
+          "x": 336,
+          "y": 395,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "binder-notes-table:binderyard",
+          "kind": "table",
+          "x": 480,
+          "y": 459,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "rafiqapprentice",
+          "x": 29,
+          "y": 25,
+          "dir": "down",
+          "activity": "binders-intro",
+          "name": "Rafiq",
+          "look": "rafiqapprentice",
+          "frame": 512,
+          "width": 16,
+          "height": 24,
+          "xPx": 464,
+          "yPx": 392,
+          "depth": 416
+        }
+      ],
+      "start": {
+        "x": 26,
+        "y": 29,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "paperlane": {
+      "id": "paperlane",
+      "mapId": "ancient_library:binders:paper-lane",
+      "districtId": "ancient_library:binders",
+      "name": "The paper lane",
+      "width": 48,
+      "height": 34,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB.........ppppp............ppppp.............BB",
+        "BB.........ppppp............ppppp.............BB",
+        "BB.........ppppp............ppppp.............BB",
+        "BB.........ppppp............ppppp.............BB",
+        "BB.........ppppp............ppppp.............BB",
+        "BB.........ppppp............ppppp.............BB",
+        "BB....pppppppppppppppppppppppppppppppppppppppppp",
+        "BB....pppppppppppppppppppppppppppppppppppppppppp",
+        "BB....pppppppppppppppppppppppppppppppppppppppppp",
+        "BB....pppppppppppppppppppppppppppppppppppppppppp",
+        "BB....pppppppppppppppppppppppppppppppppppppppppp",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BB............................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "paper-drying-frame:0",
+          "objectId": "paper-drying-frame",
+          "asset": "binder-rack",
+          "x": 176,
+          "y": 232,
+          "width": 48,
+          "height": 40,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "vowel-board:1",
+          "objectId": "vowel-board",
+          "asset": "binder-vowel-board",
+          "x": 432,
+          "y": 280,
+          "width": 48,
+          "height": 40,
+          "depth": 320,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes-table:paperlane:2",
+          "objectId": "binder-notes-table:paperlane",
+          "asset": "table",
+          "x": 529,
+          "y": 379,
+          "width": 30,
+          "height": 21,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes:paperlane:3",
+          "objectId": "binder-notes:paperlane",
+          "asset": "journal",
+          "x": 536,
+          "y": 375,
+          "width": 12,
+          "height": 10,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "binder-notes-table:paperlane"
+        },
+        {
+          "id": "lane-rest-bench:4",
+          "objectId": "lane-rest-bench",
+          "asset": "scholars-bench",
+          "x": 336,
+          "y": 416,
+          "width": 32,
+          "height": 16,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "lane-order-table:5",
+          "objectId": "lane-order-table",
+          "asset": "table",
+          "x": 145,
+          "y": 379,
+          "width": 30,
+          "height": 21,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "lane-order:6",
+          "objectId": "lane-order",
+          "asset": "binder-order",
+          "x": 144,
+          "y": 361,
+          "width": 32,
+          "height": 24,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "lane-order-table"
+        },
+        {
+          "id": "paper-lane-palm:0:7",
+          "objectId": "paper-lane-palm:0",
+          "asset": "palm",
+          "x": 72,
+          "y": 96,
+          "width": 48,
+          "height": 64,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "paper-lane-palm:1:8",
+          "objectId": "paper-lane-palm:1",
+          "asset": "palm",
+          "x": 600,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "paper-lane-palm:2:9",
+          "objectId": "paper-lane-palm:2",
+          "asset": "palm",
+          "x": 88,
+          "y": 384,
+          "width": 48,
+          "height": 64,
+          "depth": 448,
+          "frames": 1
+        },
+        {
+          "id": "paper-lane-palm:3:10",
+          "objectId": "paper-lane-palm:3",
+          "asset": "palm",
+          "x": 632,
+          "y": 400,
+          "width": 48,
+          "height": 64,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "boundary:11",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:12",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 732,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 735,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 733,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 734,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 733,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 735,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 730,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 730,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 733,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 731,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 26,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 59,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 89,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 125,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 155,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 187,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 222,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 249,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 287,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 317,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 351,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 412,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 445,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 472,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 506,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 540,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 572,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 603,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 637,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 669,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 696,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 730,
+          "y": 502,
+          "width": 32,
+          "height": 32,
+          "depth": 534,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "paper-drying-frame",
+          "x": 11,
+          "y": 14,
+          "width": 3,
+          "height": 3
+        },
+        {
+          "id": "vowel-board",
+          "x": 27,
+          "y": 17,
+          "width": 3,
+          "height": 3
+        },
+        {
+          "id": "binder-notes-table:paperlane",
+          "x": 33,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "lane-rest-bench",
+          "x": 21,
+          "y": 26,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "lane-order-table",
+          "x": 9,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-lane-palm:0",
+          "x": 5,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-lane-palm:1",
+          "x": 38,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-lane-palm:2",
+          "x": 6,
+          "y": 27,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-lane-palm:3",
+          "x": 40,
+          "y": 28,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "paper-drying-frame",
+          "kind": "native-art",
+          "asset": "binder-rack",
+          "x": 11,
+          "y": 14,
+          "w": 3,
+          "h": 3,
+          "word": "safha",
+          "activity": "binders-word",
+          "bounds": {
+            "x": 11,
+            "y": 14,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "id": "vowel-board",
+          "kind": "native-art",
+          "asset": "binder-vowel-board",
+          "x": 27,
+          "y": 17,
+          "w": 3,
+          "h": 3,
+          "activity": "binders-vowels",
+          "bounds": {
+            "x": 27,
+            "y": 17,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "id": "binder-notes-table:paperlane",
+          "kind": "table",
+          "x": 33,
+          "y": 24,
+          "w": 2,
+          "bounds": {
+            "x": 33,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes:paperlane",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 33,
+          "y": 24,
+          "on": "binder-notes-table:paperlane",
+          "offset": 8,
+          "activity": "binders-study",
+          "study": "paperlane",
+          "bounds": {
+            "x": 33,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "lane-rest-bench",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 21,
+          "y": 26,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 21,
+            "y": 26,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "lane-order-table",
+          "kind": "table",
+          "x": 9,
+          "y": 24,
+          "w": 2,
+          "bounds": {
+            "x": 9,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "lane-order",
+          "kind": "on-surface",
+          "asset": "binder-order",
+          "x": 9,
+          "y": 24,
+          "on": "lane-order-table",
+          "offset": 0,
+          "activity": "binders-word",
+          "word": "tartib",
+          "bounds": {
+            "x": 9,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-lane-palm:0",
+          "kind": "palm",
+          "x": 5,
+          "y": 9,
+          "w": 2,
+          "bounds": {
+            "x": 5,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-lane-palm:1",
+          "kind": "palm",
+          "x": 38,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 38,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-lane-palm:2",
+          "kind": "palm",
+          "x": 6,
+          "y": 27,
+          "w": 2,
+          "bounds": {
+            "x": 6,
+            "y": 27,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-lane-palm:3",
+          "kind": "palm",
+          "x": 40,
+          "y": 28,
+          "w": 2,
+          "bounds": {
+            "x": 40,
+            "y": 28,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-yard-return",
+          "kind": "exit",
+          "x": 44,
+          "y": 22,
+          "solid": false,
+          "warp": {
+            "to": "binderyard",
+            "x": 5,
+            "y": 28,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 44,
+            "y": 22,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "binder-notes-table:paperlane",
+          "kind": "table",
+          "x": 528,
+          "y": 379,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "lane-order-table",
+          "kind": "table",
+          "x": 144,
+          "y": 379,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [],
+      "start": {
+        "x": 40,
+        "y": 22,
+        "dir": "left"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "bindingworkshop": {
+      "id": "bindingworkshop",
+      "mapId": "ancient_library:binders:binding-workshop",
+      "districtId": "ancient_library:binders",
+      "name": "Farid’s binding workshop",
+      "width": 24,
+      "height": 18,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................",
+        "........................"
+      ],
+      "sprites": [
+        {
+          "id": "binding-shelf:0:0",
+          "objectId": "binding-shelf:0",
+          "asset": "bookshelf",
+          "x": 41,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "binding-shelf:1:1",
+          "objectId": "binding-shelf:1",
+          "asset": "bookshelf",
+          "x": 281,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "binding-press:2",
+          "objectId": "binding-press",
+          "asset": "binder-press",
+          "x": 160,
+          "y": 96,
+          "width": 48,
+          "height": 48,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "binding-book-table:3",
+          "objectId": "binding-book-table",
+          "asset": "table",
+          "x": 65,
+          "y": 123,
+          "width": 30,
+          "height": 21,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "binding-book:4",
+          "objectId": "binding-book",
+          "asset": "binder-loose-book",
+          "x": 64,
+          "y": 105,
+          "width": 32,
+          "height": 24,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "binding-book-table"
+        },
+        {
+          "id": "binding-tool-table:5",
+          "objectId": "binding-tool-table",
+          "asset": "table",
+          "x": 273,
+          "y": 123,
+          "width": 30,
+          "height": 21,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "binding-needle:6",
+          "objectId": "binding-needle",
+          "asset": "binder-needle",
+          "x": 272,
+          "y": 113,
+          "width": 16,
+          "height": 16,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "binding-tool-table"
+        },
+        {
+          "id": "binder-notes-table:bindingworkshop:7",
+          "objectId": "binder-notes-table:bindingworkshop",
+          "asset": "table",
+          "x": 65,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes:bindingworkshop:8",
+          "objectId": "binder-notes:bindingworkshop",
+          "asset": "journal",
+          "x": 72,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "binder-notes-table:bindingworkshop"
+        },
+        {
+          "id": "workshop-exit:9",
+          "objectId": "workshop-exit",
+          "asset": "doormat",
+          "x": 184,
+          "y": 265,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "binding-shelf:0",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binding-shelf:1",
+          "x": 17,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binding-press",
+          "x": 10,
+          "y": 6,
+          "width": 3,
+          "height": 3
+        },
+        {
+          "id": "binding-book-table",
+          "x": 4,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binding-tool-table",
+          "x": 17,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-notes-table:bindingworkshop",
+          "x": 4,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "binding-shelf:0",
+          "kind": "bookshelf",
+          "x": 2,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 2,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binding-shelf:1",
+          "kind": "bookshelf",
+          "x": 17,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 17,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binding-press",
+          "kind": "native-art",
+          "asset": "binder-press",
+          "x": 10,
+          "y": 6,
+          "w": 3,
+          "h": 3,
+          "activity": "binders-bind",
+          "bounds": {
+            "x": 10,
+            "y": 6,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "id": "binding-book-table",
+          "kind": "table",
+          "x": 4,
+          "y": 8,
+          "w": 2,
+          "bounds": {
+            "x": 4,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binding-book",
+          "kind": "on-surface",
+          "asset": "binder-loose-book",
+          "x": 4,
+          "y": 8,
+          "on": "binding-book-table",
+          "offset": 0,
+          "activity": "binders-bind",
+          "bounds": {
+            "x": 4,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binding-tool-table",
+          "kind": "table",
+          "x": 17,
+          "y": 8,
+          "w": 2,
+          "bounds": {
+            "x": 17,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binding-needle",
+          "kind": "on-surface",
+          "asset": "binder-needle",
+          "x": 17,
+          "y": 8,
+          "on": "binding-tool-table",
+          "offset": 0,
+          "activity": "binders-word",
+          "word": "ibra",
+          "bounds": {
+            "x": 17,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes-table:bindingworkshop",
+          "kind": "table",
+          "x": 4,
+          "y": 13,
+          "w": 2,
+          "bounds": {
+            "x": 4,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes:bindingworkshop",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 4,
+          "y": 13,
+          "on": "binder-notes-table:bindingworkshop",
+          "offset": 8,
+          "activity": "binders-study",
+          "study": "bindingworkshop",
+          "bounds": {
+            "x": 4,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "workshop-exit",
+          "kind": "doormat",
+          "x": 12,
+          "y": 16,
+          "solid": false,
+          "warp": {
+            "to": "binderyard",
+            "x": 24,
+            "y": 18,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 12,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "binding-book-table",
+          "kind": "table",
+          "x": 64,
+          "y": 123,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "binding-tool-table",
+          "kind": "table",
+          "x": 272,
+          "y": 123,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "binder-notes-table:bindingworkshop",
+          "kind": "table",
+          "x": 64,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "faridbinder",
+          "x": 14,
+          "y": 8,
+          "dir": "left",
+          "activity": "binders-master",
+          "name": "Farid",
+          "look": "faridbinder",
+          "frame": 532,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 120,
+          "depth": 144
+        }
+      ],
+      "start": {
+        "x": 12,
+        "y": 15,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "paperstore": {
+      "id": "paperstore",
+      "mapId": "ancient_library:binders:paper-store",
+      "districtId": "ancient_library:binders",
+      "name": "Nasma’s paper store",
+      "width": 18,
+      "height": 14,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        ".................."
+      ],
+      "sprites": [
+        {
+          "id": "paper-store-shelf:0:0",
+          "objectId": "paper-store-shelf:0",
+          "asset": "bookshelf",
+          "x": 41,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "paper-store-shelf:1:1",
+          "objectId": "paper-store-shelf:1",
+          "asset": "bookshelf",
+          "x": 121,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "paper-store-shelf:2:2",
+          "objectId": "paper-store-shelf:2",
+          "asset": "bookshelf",
+          "x": 201,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "paper-sort-table:0:3",
+          "objectId": "paper-sort-table:0",
+          "asset": "table",
+          "x": 49,
+          "y": 91,
+          "width": 30,
+          "height": 21,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "paper-folios:0:4",
+          "objectId": "paper-folios:0",
+          "asset": "binder-loose-book",
+          "x": 48,
+          "y": 73,
+          "width": 32,
+          "height": 24,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "paper-sort-table:0"
+        },
+        {
+          "id": "paper-sort-table:1:5",
+          "objectId": "paper-sort-table:1",
+          "asset": "table",
+          "x": 177,
+          "y": 91,
+          "width": 30,
+          "height": 21,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "paper-folios:1:6",
+          "objectId": "paper-folios:1",
+          "asset": "binder-ordered-book",
+          "x": 176,
+          "y": 73,
+          "width": 32,
+          "height": 24,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "paper-sort-table:1"
+        },
+        {
+          "id": "paper-material-table:7",
+          "objectId": "paper-material-table",
+          "asset": "table",
+          "x": 177,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "paper-leather:8",
+          "objectId": "paper-leather",
+          "asset": "binder-leather",
+          "x": 176,
+          "y": 145,
+          "width": 24,
+          "height": 16,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "paper-material-table"
+        },
+        {
+          "id": "binder-notes-table:paperstore:9",
+          "objectId": "binder-notes-table:paperstore",
+          "asset": "table",
+          "x": 49,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes:paperstore:10",
+          "objectId": "binder-notes:paperstore",
+          "asset": "journal",
+          "x": 56,
+          "y": 151,
+          "width": 12,
+          "height": 10,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "binder-notes-table:paperstore"
+        },
+        {
+          "id": "paper-store-exit:11",
+          "objectId": "paper-store-exit",
+          "asset": "doormat",
+          "x": 136,
+          "y": 201,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "paper-store-shelf:0",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-store-shelf:1",
+          "x": 7,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-store-shelf:2",
+          "x": 12,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-sort-table:0",
+          "x": 3,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-sort-table:1",
+          "x": 11,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "paper-material-table",
+          "x": 11,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-notes-table:paperstore",
+          "x": 3,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "paper-store-shelf:0",
+          "kind": "bookshelf",
+          "x": 2,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 2,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-store-shelf:1",
+          "kind": "bookshelf",
+          "x": 7,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 7,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-store-shelf:2",
+          "kind": "bookshelf",
+          "x": 12,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 12,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-sort-table:0",
+          "kind": "table",
+          "x": 3,
+          "y": 6,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-folios:0",
+          "kind": "on-surface",
+          "asset": "binder-loose-book",
+          "x": 3,
+          "y": 6,
+          "on": "paper-sort-table:0",
+          "offset": 0,
+          "activity": "binders-sort",
+          "bounds": {
+            "x": 3,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-sort-table:1",
+          "kind": "table",
+          "x": 11,
+          "y": 6,
+          "w": 2,
+          "bounds": {
+            "x": 11,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-folios:1",
+          "kind": "on-surface",
+          "asset": "binder-ordered-book",
+          "x": 11,
+          "y": 6,
+          "on": "paper-sort-table:1",
+          "offset": 0,
+          "activity": "binders-sort",
+          "bounds": {
+            "x": 11,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-material-table",
+          "kind": "table",
+          "x": 11,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 11,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-leather",
+          "kind": "on-surface",
+          "asset": "binder-leather",
+          "x": 11,
+          "y": 10,
+          "on": "paper-material-table",
+          "offset": 0,
+          "activity": "binders-word",
+          "word": "jild",
+          "bounds": {
+            "x": 11,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes-table:paperstore",
+          "kind": "table",
+          "x": 3,
+          "y": 10,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes:paperstore",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 10,
+          "on": "binder-notes-table:paperstore",
+          "offset": 8,
+          "activity": "binders-study",
+          "study": "paperstore",
+          "bounds": {
+            "x": 3,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "paper-store-exit",
+          "kind": "doormat",
+          "x": 9,
+          "y": 12,
+          "solid": false,
+          "warp": {
+            "to": "binderyard",
+            "x": 8,
+            "y": 24,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 9,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "paper-sort-table:0",
+          "kind": "table",
+          "x": 48,
+          "y": 91,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "paper-sort-table:1",
+          "kind": "table",
+          "x": 176,
+          "y": 91,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "paper-material-table",
+          "kind": "table",
+          "x": 176,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "binder-notes-table:paperstore",
+          "kind": "table",
+          "x": 48,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "nasmapaper",
+          "x": 8,
+          "y": 5,
+          "dir": "down",
+          "activity": "binders-sort",
+          "name": "Nasma",
+          "look": "nasmapaper",
+          "frame": 544,
+          "width": 16,
+          "height": 24,
+          "xPx": 128,
+          "yPx": 72,
+          "depth": 96
+        }
+      ],
+      "start": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "dryingroom": {
+      "id": "dryingroom",
+      "mapId": "ancient_library:binders:drying-room",
+      "districtId": "ancient_library:binders",
+      "name": "Muna’s drying room",
+      "width": 20,
+      "height": 16,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "...................."
+      ],
+      "sprites": [
+        {
+          "id": "drying-window:0",
+          "objectId": "drying-window",
+          "asset": "window",
+          "x": 56,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "drying-shelf:1",
+          "objectId": "drying-shelf",
+          "asset": "bookshelf",
+          "x": 233,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "drying-rack:2",
+          "objectId": "drying-rack",
+          "asset": "binder-rack",
+          "x": 160,
+          "y": 104,
+          "width": 48,
+          "height": 40,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "blotting-table:3",
+          "objectId": "blotting-table",
+          "asset": "table",
+          "x": 49,
+          "y": 107,
+          "width": 30,
+          "height": 21,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "blotting-pages:4",
+          "objectId": "blotting-pages",
+          "asset": "binder-wet",
+          "x": 48,
+          "y": 89,
+          "width": 32,
+          "height": 24,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "blotting-table"
+        },
+        {
+          "id": "binder-notes-table:dryingroom:5",
+          "objectId": "binder-notes-table:dryingroom",
+          "asset": "table",
+          "x": 49,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes:dryingroom:6",
+          "objectId": "binder-notes:dryingroom",
+          "asset": "journal",
+          "x": 56,
+          "y": 183,
+          "width": 12,
+          "height": 10,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "binder-notes-table:dryingroom"
+        },
+        {
+          "id": "drying-room-exit:7",
+          "objectId": "drying-room-exit",
+          "asset": "doormat",
+          "x": 152,
+          "y": 233,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "drying-window",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "drying-shelf",
+          "x": 14,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "drying-rack",
+          "x": 10,
+          "y": 6,
+          "width": 3,
+          "height": 3
+        },
+        {
+          "id": "blotting-table",
+          "x": 3,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-notes-table:dryingroom",
+          "x": 3,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "drying-window",
+          "kind": "window",
+          "x": 4,
+          "y": 1,
+          "bounds": {
+            "x": 4,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "drying-shelf",
+          "kind": "bookshelf",
+          "x": 14,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 14,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "drying-rack",
+          "kind": "native-art",
+          "asset": "binder-rack",
+          "x": 10,
+          "y": 6,
+          "w": 3,
+          "h": 3,
+          "activity": "binders-dry",
+          "bounds": {
+            "x": 10,
+            "y": 6,
+            "width": 3,
+            "height": 3
+          }
+        },
+        {
+          "id": "blotting-table",
+          "kind": "table",
+          "x": 3,
+          "y": 7,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "blotting-pages",
+          "kind": "on-surface",
+          "asset": "binder-wet",
+          "x": 3,
+          "y": 7,
+          "on": "blotting-table",
+          "offset": 0,
+          "activity": "binders-dry",
+          "bounds": {
+            "x": 3,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes-table:dryingroom",
+          "kind": "table",
+          "x": 3,
+          "y": 12,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes:dryingroom",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 12,
+          "on": "binder-notes-table:dryingroom",
+          "offset": 8,
+          "activity": "binders-study",
+          "study": "dryingroom",
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "drying-room-exit",
+          "kind": "doormat",
+          "x": 10,
+          "y": 14,
+          "solid": false,
+          "warp": {
+            "to": "binderyard",
+            "x": 40,
+            "y": 24,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 10,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "blotting-table",
+          "kind": "table",
+          "x": 48,
+          "y": 107,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "binder-notes-table:dryingroom",
+          "kind": "table",
+          "x": 48,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "munadryer",
+          "x": 14,
+          "y": 8,
+          "dir": "left",
+          "activity": "binders-dry",
+          "name": "Muna",
+          "look": "munadryer",
+          "frame": 564,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 120,
+          "depth": 144
+        }
+      ],
+      "start": {
+        "x": 10,
+        "y": 13,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "binderhome": {
+      "id": "binderhome",
+      "mapId": "ancient_library:binders:binder-home",
+      "districtId": "ancient_library:binders",
+      "name": "Salwa’s home",
+      "width": 20,
+      "height": 16,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "....................",
+        "...................."
+      ],
+      "sprites": [
+        {
+          "id": "binder-home-window:0",
+          "objectId": "binder-home-window",
+          "asset": "window",
+          "x": 40,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "binder-home-shelf:1",
+          "objectId": "binder-home-shelf",
+          "asset": "bookshelf",
+          "x": 249,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "binder-home-bed:2",
+          "objectId": "binder-home-bed",
+          "asset": "bed",
+          "x": 57,
+          "y": 81,
+          "width": 14,
+          "height": 31,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "binder-home-rug:3",
+          "objectId": "binder-home-rug",
+          "asset": "rug-green",
+          "x": 120,
+          "y": 128,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "bookmark-table:4",
+          "objectId": "bookmark-table",
+          "asset": "table",
+          "x": 209,
+          "y": 91,
+          "width": 30,
+          "height": 21,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "bookmark-paper:5",
+          "objectId": "bookmark-paper",
+          "asset": "binder-bookmark",
+          "x": 208,
+          "y": 85,
+          "width": 16,
+          "height": 12,
+          "depth": 113,
+          "frames": 1,
+          "supportId": "bookmark-table"
+        },
+        {
+          "id": "binder-notes-table:binderhome:6",
+          "objectId": "binder-notes-table:binderhome",
+          "asset": "table",
+          "x": 49,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "binder-notes:binderhome:7",
+          "objectId": "binder-notes:binderhome",
+          "asset": "journal",
+          "x": 56,
+          "y": 183,
+          "width": 12,
+          "height": 10,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "binder-notes-table:binderhome"
+        },
+        {
+          "id": "binder-home-exit:8",
+          "objectId": "binder-home-exit",
+          "asset": "doormat",
+          "x": 152,
+          "y": 233,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "binder-home-window",
+          "x": 3,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "binder-home-shelf",
+          "x": 15,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-home-bed",
+          "x": 3,
+          "y": 4,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "bookmark-table",
+          "x": 13,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "binder-notes-table:binderhome",
+          "x": 3,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "binder-home-window",
+          "kind": "window",
+          "x": 3,
+          "y": 1,
+          "bounds": {
+            "x": 3,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-home-shelf",
+          "kind": "bookshelf",
+          "x": 15,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 15,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-home-bed",
+          "kind": "bed",
+          "x": 3,
+          "y": 4,
+          "w": 2,
+          "h": 3,
+          "word": "sarir",
+          "bounds": {
+            "x": 3,
+            "y": 4,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "binder-home-rug",
+          "kind": "rug",
+          "colour": "green",
+          "x": 7,
+          "y": 8,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 7,
+            "y": 8,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "bookmark-table",
+          "kind": "table",
+          "x": 13,
+          "y": 6,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "bookmark-paper",
+          "kind": "on-surface",
+          "asset": "binder-bookmark",
+          "x": 13,
+          "y": 6,
+          "on": "bookmark-table",
+          "offset": 0,
+          "activity": "binders-bookmark",
+          "bounds": {
+            "x": 13,
+            "y": 6,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes-table:binderhome",
+          "kind": "table",
+          "x": 3,
+          "y": 12,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-notes:binderhome",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 12,
+          "on": "binder-notes-table:binderhome",
+          "offset": 8,
+          "activity": "binders-study",
+          "study": "binderhome",
+          "bounds": {
+            "x": 3,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "binder-home-exit",
+          "kind": "doormat",
+          "x": 10,
+          "y": 14,
+          "solid": false,
+          "warp": {
+            "to": "binderyard",
+            "x": 9,
+            "y": 13,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 10,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "bookmark-table",
+          "kind": "table",
+          "x": 208,
+          "y": 91,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "binder-notes-table:binderhome",
+          "kind": "table",
+          "x": 48,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "salwabinder",
+          "x": 15,
+          "y": 8,
+          "dir": "left",
+          "activity": "binders-bookmark",
+          "name": "Salwa",
+          "look": "salwabinder",
+          "frame": 580,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 120,
+          "depth": 144
+        }
+      ],
+      "start": {
+        "x": 10,
+        "y": 13,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
     }
   },
   "breadGrips": {
@@ -55818,7 +60509,12 @@
     "adilcourier": "adil_courier",
     "leenreader": "leen_reader",
     "mazinwriter": "mazin_writer",
-    "rubavisitor": "ruba_visitor"
+    "rubavisitor": "ruba_visitor",
+    "rafiqapprentice": "rafiq_apprentice",
+    "faridbinder": "farid_binder",
+    "nasmapaper": "nasma_paper",
+    "munadryer": "muna_dryer",
+    "salwabinder": "salwa_binder"
   },
   "peopleRows": [
     "amal",
@@ -55852,7 +60548,12 @@
     "adilcourier",
     "leenreader",
     "mazinwriter",
-    "rubavisitor"
+    "rubavisitor",
+    "rafiqapprentice",
+    "faridbinder",
+    "nasmapaper",
+    "munadryer",
+    "salwabinder"
   ],
   "wordIcons": {
     "sarir": {
@@ -56260,6 +60961,82 @@
     },
     "qadim": {
       "asset": "library-old",
+      "crop": null
+    },
+    "safha": {
+      "asset": "binder-page",
+      "crop": null
+    },
+    "ghilaf": {
+      "asset": "binder-cover",
+      "crop": null
+    },
+    "ibra": {
+      "asset": "binder-needle",
+      "crop": null
+    },
+    "maqass": {
+      "asset": "binder-scissors",
+      "crop": null
+    },
+    "samgh": {
+      "asset": "binder-glue",
+      "crop": null
+    },
+    "hibr": {
+      "asset": "binder-ink",
+      "crop": null
+    },
+    "fursha": {
+      "asset": "binder-brush",
+      "crop": null
+    },
+    "jild": {
+      "asset": "binder-leather",
+      "crop": null
+    },
+    "mikbas": {
+      "asset": "binder-press",
+      "crop": null
+    },
+    "mistara": {
+      "asset": "binder-ruler",
+      "crop": null
+    },
+    "mumazzaq": {
+      "asset": "binder-torn",
+      "crop": null
+    },
+    "jaaf": {
+      "asset": "binder-dry",
+      "crop": null
+    },
+    "mubtall": {
+      "asset": "binder-wet",
+      "crop": null
+    },
+    "jumal": {
+      "asset": "binder-sentences",
+      "crop": null
+    },
+    "alam": {
+      "asset": "binder-flag",
+      "crop": null
+    },
+    "ilm": {
+      "asset": "binder-knowledge",
+      "crop": null
+    },
+    "saff": {
+      "asset": "binder-row",
+      "crop": null
+    },
+    "tartib": {
+      "asset": "binder-order",
+      "crop": null
+    },
+    "tajlid": {
+      "asset": "binder-binding",
       "crop": null
     }
   }

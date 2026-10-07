@@ -1,3 +1,4 @@
+import { BINDERS_SPACES,BINDERS_IDS,BINDERS_ART } from '../oasis/bindersPlaces.js';
 import { LIBRARY_VISITORS } from '../oasis/libraryEntrance.js';
 import { LIBRARY_ARRIVAL_SPACES, LIBRARY_ARRIVAL_IDS, LIBRARY_ART } from '../oasis/libraryArrivalPlaces.js';
 import { CARAVAN_SPACES,CARAVAN_MAP_IDS,CARAVAN_ART } from '../oasis/caravanPlaces.js';
@@ -29,6 +30,7 @@ const mapIds = {
   ...SCHOLARS_MAP_IDS,
   ...CARAVAN_MAP_IDS,
   ...LIBRARY_ARRIVAL_IDS,
+  ...BINDERS_IDS,
   bedroom: 'oasis_village:palm_village:home-bedroom',
   downstairs: 'oasis_village:palm_village:home-downstairs',
   village: 'oasis_village:palm_village:village-square',
@@ -47,9 +49,9 @@ export const OPENING_PALETTE = {
   animalTan:'#d6a069', animalLight:'#f0c48e', animalBelly:'#f5edd8', animalShade:'#a9714c', animalLine:'#493025', animalHorn:'#6e523c',
 };
 export const OPENING_PLACE_IDS = Object.keys(mapIds);
-const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid', ibrahim:'ibrahim_librarian', samira:'samira_teacher', sami:'sami_student', captainrashid:'rashid_captain', suhayb:'suhayb_caravan', amina:'amina_caravan', safiya:'safiya_traveller', nabilmaster:'nabil_master', hudaregistrar:'huda_registrar', basimbookseller:'basim_bookseller', rimahost:'rima_host', adilcourier:'adil_courier', leenreader:'leen_reader', mazinwriter:'mazin_writer', rubavisitor:'ruba_visitor' };
+const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid', ibrahim:'ibrahim_librarian', samira:'samira_teacher', sami:'sami_student', captainrashid:'rashid_captain', suhayb:'suhayb_caravan', amina:'amina_caravan', safiya:'safiya_traveller', nabilmaster:'nabil_master', hudaregistrar:'huda_registrar', basimbookseller:'basim_bookseller', rimahost:'rima_host', adilcourier:'adil_courier', leenreader:'leen_reader', mazinwriter:'mazin_writer', rubavisitor:'ruba_visitor', rafiqapprentice:'rafiq_apprentice', faridbinder:'farid_binder', nasmapaper:'nasma_paper', munadryer:'muna_dryer', salwabinder:'salwa_binder' };
 const peopleRows = [...atlas.people.rows, ...Object.keys(castKeys)];
-const people = { ...PEOPLE, ...Object.fromEntries([['basimbookseller','Basim'],['rimahost','Rima'],['adilcourier','Adil'],['leenreader','Leen'],['mazinwriter','Mazin'],['rubavisitor','Ruba'],['nabilmaster','Nabil'],['hudaregistrar','Huda'],['captainrashid','Captain Rashid'],['suhayb','Suhayb'],['amina','Amina'],['safiya','Safiya'],['ibrahim','Ibrahim'],['samira','Samira'],['sami','Sami'],['zahra','Zahra'],['maryam','Maryam'],['soukbaker','Bilal'],['souksmith','Abbas'],['soukspicer','Yasir'],['soukkeeper','Rashid']].map(([id,name]) => [id,{name,look:id}])), khadija: { name: 'Khadija', look: 'khadija' }, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
+const people = { ...PEOPLE, ...Object.fromEntries([['rafiqapprentice','Rafiq'],['faridbinder','Farid'],['nasmapaper','Nasma'],['munadryer','Muna'],['salwabinder','Salwa'],['basimbookseller','Basim'],['rimahost','Rima'],['adilcourier','Adil'],['leenreader','Leen'],['mazinwriter','Mazin'],['rubavisitor','Ruba'],['nabilmaster','Nabil'],['hudaregistrar','Huda'],['captainrashid','Captain Rashid'],['suhayb','Suhayb'],['amina','Amina'],['safiya','Safiya'],['ibrahim','Ibrahim'],['samira','Samira'],['sami','Sami'],['zahra','Zahra'],['maryam','Maryam'],['soukbaker','Bilal'],['souksmith','Abbas'],['soukspicer','Yasir'],['soukkeeper','Rashid']].map(([id,name]) => [id,{name,look:id}])), khadija: { name: 'Khadija', look: 'khadija' }, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
 const directions = { down: 0, left: 1, right: 2, up: 3 };
 export const BREAD_GRIPS = Object.fromEntries(Object.keys(directions).map((direction) => [direction,
   [0, 1, 2, 3].map((frame) => ({ x: direction === 'left' ? -1 : direction === 'right' ? 7 : direction === 'up' ? 4 : 3, y: direction === 'up' ? 12 : 14, layer: direction === 'up' ? 'behind' : 'front', frame }))
@@ -64,7 +66,7 @@ export const HARVEST_GRIPS = Object.fromEntries(Object.keys(directions).map((dir
 
 function random(seed) { let value = seed >>> 0; return () => ((value = (value * 1664525 + 1013904223) >>> 0) / 4294967296); }
 export function buildOpeningPlacements() {
-  const assets = { ...atlas, ...SPRING_ART, ...SOUK_ART, ...SCHOLARS_ART, ...CARAVAN_ART, ...LIBRARY_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
+  const assets = { ...atlas, ...SPRING_ART, ...SOUK_ART, ...SCHOLARS_ART, ...CARAVAN_ART, ...LIBRARY_ART, ...BINDERS_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
   const maps = {};
   const spaces = {
     ...SPACES,
@@ -77,6 +79,7 @@ export function buildOpeningPlacements() {
     ...SCHOLARS_SPACES,
     ...CARAVAN_SPACES,
     ...LIBRARY_ARRIVAL_SPACES,
+    ...BINDERS_SPACES,
     scholarscourtyard:{...SCHOLARS_SPACES.scholarscourtyard,boundaryOpenings:[...SCHOLARS_SPACES.scholarscourtyard.boundaryOpenings,{x:57,y:27,w:7,h:5}],ground:SCHOLARS_SPACES.scholarscourtyard.ground.map((row,y)=>y>=28&&y<=30?row.slice(0,50)+"=".repeat(14):row),objects:[...SCHOLARS_SPACES.scholarscourtyard.objects,{id:"caravan-path",kind:"exit",x:61,y:29,solid:false,requires:["scholarsPassed"],gateLabel:"The Caravan Road",gateMessage:"Finish Ibrahim’s Quarter word trial before following Rashid’s road.",warp:{to:"dunewest",x:31,y:35,dir:"up"}}]},
     souksquare:{...SOUK_SPACES.souksquare,objects:[...SOUK_SPACES.souksquare.objects,{id:'town-market-table',kind:'table',x:17,y:18,w:2},{id:'town-record:market',kind:'on-surface',asset:'scholars-paper',x:17,y:18,on:'town-market-table',offset:8,activity:'scholars-record-site',record:'market'},{id:"scholars-path",kind:"exit",x:30,y:33,solid:false,requires:["soukPassed"],gateLabel:"The Scholars’ lane",gateMessage:"Finish Hassan’s Souk word trial, then follow this lane to the Scholars’ courtyard.",warp:{to:"scholarscourtyard",x:5,y:29,dir:"right"}}]},
     datefarm: { ...GROVE_SPACES.datefarm, boundaryOpenings:[...GROVE_SPACES.datefarm.boundaryOpenings,{x:17,y:0,w:5,h:6}], ground:GROVE_SPACES.datefarm.ground.map((row,y) => y<6 ? row.slice(0,18)+'==='+row.slice(21) : row),objects:[...GROVE_SPACES.datefarm.objects,{id:'souk-path',kind:'exit',x:19,y:3,solid:false,requires:['grovesPassed','springPassed'],warp:{to:'souksquare',x:5,y:30,dir:'right'}}] },
@@ -105,7 +108,7 @@ export function buildOpeningPlacements() {
       squarePx: 16, floor: definition.floor || 'sand', interior: definition.interior, ground: definition.ground,
       sprites: [], collision: [], interactions: [], supports: [], people: [], start: definition.start || { x: id === 'village' ? 3 : 6, y: id === 'village' ? 8 : 6, dir: 'down' },
       workplaces: definition.workplaces || null,
-      review: { composition: LIBRARY_ARRIVAL_SPACES[id] ? 'derived-from-native-supported-school-desks-and-Caravan-gateway; new-placements-await-owner-review' : CARAVAN_SPACES[id] ? 'derived-from-approved-Sonnet-Caravan; new-placements-await-owner-review' : SCHOLARS_SPACES[id] ? 'derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review' : SOUK_SPACES[id] ? 'derived-from-approved-Sonnet-Souk; new-placements-await-owner-review' : SPRING_SPACES[id] ? 'derived-from-approved-fresh-Opus-Spring-and-cave; new-placements-await-owner-review' : GROVE_SPACES[id] ? 'derived-from-approved-Sonnet-groves; new-placements-await-owner-review' : ROAD_SPACES[id] ? 'derived-from-approved-Sonnet-first-road; new-placements-await-owner-review' : VILLAGE_SPACES[id] ? 'derived-from-approved-Sonnet-interior-and-village; new-placements-await-owner-review' : OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'existing-generated-Majed-clips; native-recordings-pending' } };
+      review: { composition: BINDERS_SPACES[id] ? 'derived-from-native-bakery-working-centre-and-school-side-desks; new-placements-await-owner-review' : LIBRARY_ARRIVAL_SPACES[id] ? 'derived-from-native-supported-school-desks-and-Caravan-gateway; new-placements-await-owner-review' : CARAVAN_SPACES[id] ? 'derived-from-approved-Sonnet-Caravan; new-placements-await-owner-review' : SCHOLARS_SPACES[id] ? 'derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review' : SOUK_SPACES[id] ? 'derived-from-approved-Sonnet-Souk; new-placements-await-owner-review' : SPRING_SPACES[id] ? 'derived-from-approved-fresh-Opus-Spring-and-cave; new-placements-await-owner-review' : GROVE_SPACES[id] ? 'derived-from-approved-Sonnet-groves; new-placements-await-owner-review' : ROAD_SPACES[id] ? 'derived-from-approved-Sonnet-first-road; new-placements-await-owner-review' : VILLAGE_SPACES[id] ? 'derived-from-approved-Sonnet-interior-and-village; new-placements-await-owner-review' : OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'existing-generated-Majed-clips; native-recordings-pending' } };
     map.variants = id === 'village' ? { roadOpen: [{ id: 'camel', x: 14, y: 2 }, { id: 'tariq', x: 10, y: 2, dir: 'right' }] }
       : id === 'downstairs' ? { delivered: [{ addSprite: { id: 'delivered-bread', objectId: 'table-bread', asset: 'bread', x: 84, y: 61, width: assets.bread.w, height: assets.bread.h, depth: 81, frames: 1, supportId: 'table' } }] } : {};
     const place = (object, asset, x, y, depth, extra = {}) => {
@@ -249,6 +252,15 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
     for(const marker of journey.caravan?.checked||[]) {const sprite=map.sprites.find(p=>p.objectId===`route-marker:${marker}`);if(sprite)sprite.asset='caravan-marker-checked';}
     if(id==='dunewest'&&journey.caravan?.phase==='reported')map.sprites.find(p=>p.objectId==='route-board').asset='caravan-route-ready';
     if(id==='dunewest'&&journey.caravan?.departure?.phase!=='idle'){const d=journey.caravan?.departure,board=map.sprites.find(p=>p.objectId==='departure-plan');if(d&&board)board.asset=d.reports.length===3?'caravan-plan-complete':`caravan-plan-${['water','rope','tent'][d.round]}`;}
+  }
+  if(BINDERS_SPACES[id]&&journey.binders) {
+    const b=journey.binders,asset=b.phase==='reported'?'binder-reported-book':b.phase==='ready'?'binder-bound-book':['drying','binding'].includes(b.phase)?'binder-ordered-book':'binder-loose-book';
+    for(const sprite of map.sprites){
+      if(['yard-book','binding-book','paper-folios:0'].includes(sprite.objectId))sprite.asset=asset;
+      if(sprite.objectId==='drying-rack'&&['binding','ready','reported'].includes(b.phase))sprite.asset='binder-rack-dry';
+      if(sprite.objectId==='blotting-pages'&&['binding','ready','reported'].includes(b.phase))sprite.asset='binder-dry';
+      if(sprite.objectId==='bookmark-paper'&&b.bookmark){const asset={safha:'binder-page',ghilaf:'binder-cover',hibr:'binder-ink'}[b.bookmark],size=BINDERS_ART[asset];sprite.y-=size.h-sprite.height;sprite.width=size.w;sprite.height=size.h;sprite.asset=asset;}
+    }
   }
   if(LIBRARY_ARRIVAL_SPACES[id]) {
     const entrance=journey.libraryEntrance;

@@ -28,6 +28,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('library_assets', ROOT / 'scripts/build-library-assets.py')
     library_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(library_assets)
     library_assets.generate(DATA)
+    spec = importlib.util.spec_from_file_location('binders_assets', ROOT / 'scripts/build-binders-assets.py')
+    binders_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(binders_assets)
+    binders_assets.generate(DATA)
     # Keep all eight original rows byte-for-byte; append the existing faceless courtyard cast.
     sys.path.insert(0, str(ROOT / 'docs/stills'))
     import sprites

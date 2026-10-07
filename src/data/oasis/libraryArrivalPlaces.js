@@ -13,7 +13,7 @@ const inside=(id,w,h,objects,people=[])=>({name:LIBRARY_ARRIVAL_NAMES[id],distri
 function ground(w,h,paths){const a=Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>x<2||y<2||x>=w-2||y>=h-2?'B':'.'));for(const[x,y,ww,hh]of paths)for(let dy=0;dy<hh;dy++)for(let dx=0;dx<ww;dx++)a[y+dy][x+dx]='p';return a.map(r=>r.join(''));}
 const visitor=(id,x,y)=>({id,x,y,dir:'down',activity:'library-visitor'});
 export const LIBRARY_ARRIVAL_SPACES={
- librarycourt:{name:LIBRARY_ARRIVAL_NAMES.librarycourt,districtId,w:48,h:38,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:19,y:26,dir:'up'},boundaryOpenings:[{x:21,y:33,w:5,h:5},{x:43,y:21,w:5,h:7}],ground:ground(48,38,[[21,15,5,23],[10,22,38,5]]),objects:[
+ librarycourt:{name:LIBRARY_ARRIVAL_NAMES.librarycourt,districtId,w:48,h:38,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:19,y:26,dir:'up'},boundaryOpenings:[{x:0,y:21,w:6,h:7},{x:21,y:33,w:5,h:5},{x:43,y:21,w:5,h:7}],ground:ground(48,38,[[21,15,5,23],[0,22,48,5]]),objects:[
   art('library-front','scholars-house-2story-a',21,10,5,7,{doors:[{x:22,y:16,to:'librarywelcome',ax:10,ay:13,dir:'up'}]}),
   {id:'library-east-shelf',kind:'bookshelf',x:31,y:20,w:2},
   table('welcome-desk',15,23),item('welcome-register','scholars-folio-closed',15,23,'welcome-desk','campaign-arrival'),
@@ -23,6 +23,7 @@ export const LIBRARY_ARRIVAL_SPACES={
   art('library-bench','scholars-bench',12,19,2),
   ...[[9,17],[35,16],[9,30],[36,29]].map(([x,y],i)=>({id:`library-palm:${i}`,kind:'palm',x,y,w:2})),
   {id:'oasis-return',kind:'exit',x:23,y:31,solid:false,warp:{to:'libraryborder',x:24,y:7,dir:'down'}},
+  {id:'binders-path',kind:'exit',x:3,y:24,solid:false,requires:['libraryEntrancePassed'],gateMessage:'Finish Huda’s entrance word trial before following the path to the binders’ yard.',warp:{to:'binderyard',x:26,y:29,dir:'up'}},
   {id:'reader-lane-path',kind:'exit',x:44,y:24,solid:false,warp:{to:'readerlane',x:8,y:24,dir:'right'}},
  ],people:[{id:'hudaregistrar',x:17,y:22,dir:'down',activity:'campaign-arrival'},visitor('leenreader',13,26),visitor('mazinwriter',28,26),visitor('rubavisitor',31,28)]},
  readerlane:{name:LIBRARY_ARRIVAL_NAMES.readerlane,districtId,w:72,h:42,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:8,y:24,dir:'right'},boundaryOpenings:[{x:0,y:21,w:6,h:7}],ground:ground(72,42,[[0,22,64,5],[12,23,4,10],[33,23,4,10],[54,23,4,10],[11,30,47,3]]),objects:[

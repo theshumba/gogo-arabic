@@ -818,6 +818,211 @@
       "dir": "up"
     }
   },
+  "binders-ordered": {
+    "map": "paperstore",
+    "player": {
+      "x": 9,
+      "y": 11,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "drying",
+        "leaves": [
+          "first",
+          "second",
+          "third"
+        ],
+        "dryModels": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "binders-dry": {
+    "map": "dryingroom",
+    "player": {
+      "x": 10,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "binding",
+        "leaves": [
+          "first",
+          "second",
+          "third"
+        ],
+        "dryModels": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "binders-bound": {
+    "map": "bindingworkshop",
+    "player": {
+      "x": 12,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "ready",
+        "leaves": [
+          "first",
+          "second",
+          "third"
+        ],
+        "dryModels": [],
+        "turn": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "binders-returned": {
+    "map": "binderyard",
+    "player": {
+      "x": 26,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "reported",
+        "leaves": [
+          "first",
+          "second",
+          "third"
+        ],
+        "dryModels": [],
+        "turn": 6,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": null,
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "binders-bookmark-safha": {
+    "map": "binderhome",
+    "player": {
+      "x": 10,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "idle",
+        "leaves": [],
+        "dryModels": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": "safha",
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "binders-bookmark-ghilaf": {
+    "map": "binderhome",
+    "player": {
+      "x": 10,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "idle",
+        "leaves": [],
+        "dryModels": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": "ghilaf",
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
+  "binders-bookmark-hibr": {
+    "map": "binderhome",
+    "player": {
+      "x": 10,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "binders": {
+        "phase": "idle",
+        "leaves": [],
+        "dryModels": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "vowels": [],
+        "vowelModels": {},
+        "bookmark": "hibr",
+        "returns": 0,
+        "attempts": []
+      }
+    }
+  },
   "pond-picnic": {
     "map": "pondedge",
     "villageLife": {

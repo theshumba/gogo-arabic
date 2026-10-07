@@ -1,0 +1,174 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 27,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3131",
+  "clips": [
+    {
+      "id": "safha",
+      "duration": 0.656825,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/safha.wav"
+    },
+    {
+      "id": "ghilaf",
+      "duration": 0.744762,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/ghilaf.wav"
+    },
+    {
+      "id": "ibra",
+      "duration": 0.440998,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/ibra.wav"
+    },
+    {
+      "id": "maqass",
+      "duration": 0.877188,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/maqass.wav"
+    },
+    {
+      "id": "samgh",
+      "duration": 0.680045,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/samgh.wav"
+    },
+    {
+      "id": "hibr",
+      "duration": 0.722993,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/hibr.wav"
+    },
+    {
+      "id": "fursha",
+      "duration": 0.772517,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/fursha.wav"
+    },
+    {
+      "id": "jild",
+      "duration": 0.756145,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/jild.wav"
+    },
+    {
+      "id": "mikbas",
+      "duration": 0.842404,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/mikbas.wav"
+    },
+    {
+      "id": "mistara",
+      "duration": 0.714694,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/mistara.wav"
+    },
+    {
+      "id": "mumazzaq",
+      "duration": 0.854059,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/mumazzaq.wav"
+    },
+    {
+      "id": "jaaf",
+      "duration": 0.7678,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/jaaf.wav"
+    },
+    {
+      "id": "mubtall",
+      "duration": 0.703084,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/mubtall.wav"
+    },
+    {
+      "id": "jumal",
+      "duration": 0.80254,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/jumal.wav"
+    },
+    {
+      "id": "alam",
+      "duration": 0.767528,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/alam.wav"
+    },
+    {
+      "id": "ilm",
+      "duration": 0.708889,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/ilm.wav"
+    },
+    {
+      "id": "saff",
+      "duration": 0.714875,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/saff.wav"
+    },
+    {
+      "id": "tartib",
+      "duration": 0.915193,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/tartib.wav"
+    },
+    {
+      "id": "tajlid",
+      "duration": 0.892698,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/tajlid.wav"
+    },
+    {
+      "id": "bdTorn",
+      "duration": 1.938322,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdTorn.wav"
+    },
+    {
+      "id": "bdPages",
+      "duration": 1.736327,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdPages.wav"
+    },
+    {
+      "id": "bdThread",
+      "duration": 1.742086,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdThread.wav"
+    },
+    {
+      "id": "bdNeed",
+      "duration": 1.341315,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdNeed.wav"
+    },
+    {
+      "id": "bdUseThread",
+      "duration": 1.742086,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdUseThread.wav"
+    },
+    {
+      "id": "bdUseCover",
+      "duration": 1.962812,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdUseCover.wav"
+    },
+    {
+      "id": "bdCover",
+      "duration": 1.006077,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdCover.wav"
+    },
+    {
+      "id": "bdReady",
+      "duration": 1.620227,
+      "ended": true,
+      "source": "http://127.0.0.1:3131/assets/opening/audio/bdReady.wav"
+    }
+  ]
+}
