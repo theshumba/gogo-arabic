@@ -3071,5 +3071,165 @@
       "y": 8,
       "dir": "up"
     }
+  },
+  "market-sorted": {
+    "map": "marketarrival",
+    "player": {
+      "x": 30,
+      "y": 28,
+      "dir": "up"
+    },
+    "journey": {
+      "marketArrival": {
+        "phase": "dispatched",
+        "inspected": [
+          "usama",
+          "kamal"
+        ],
+        "loaded": true,
+        "balanced": true,
+        "confirmed": [
+          "usama",
+          "kamal"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "sorted": [
+          "usama",
+          "kamal"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "mark": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "market-weighed": {
+    "map": "marketweighhouse",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "marketArrival": {
+        "phase": "dispatched",
+        "inspected": [
+          "usama",
+          "kamal"
+        ],
+        "loaded": true,
+        "balanced": true,
+        "confirmed": [
+          "usama",
+          "kamal"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "sorted": [
+          "usama",
+          "kamal"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "mark": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "market-usama": {
+    "map": "marketcaravanserai",
+    "player": {
+      "x": 15,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "marketArrival": {
+        "phase": "dispatched",
+        "inspected": [
+          "usama",
+          "kamal"
+        ],
+        "loaded": true,
+        "balanced": true,
+        "confirmed": [
+          "usama",
+          "kamal"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "sorted": [
+          "usama",
+          "kamal"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "mark": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "market-kamal": {
+    "map": "markettraderhome",
+    "player": {
+      "x": 13,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "marketArrival": {
+        "phase": "dispatched",
+        "inspected": [
+          "usama",
+          "kamal"
+        ],
+        "loaded": true,
+        "balanced": true,
+        "confirmed": [
+          "usama",
+          "kamal"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "sorted": [
+          "usama",
+          "kamal"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "mark": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
   }
 }

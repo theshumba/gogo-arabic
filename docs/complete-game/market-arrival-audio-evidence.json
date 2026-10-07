@@ -1,0 +1,182 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 28,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "talab",
+      "duration": 0.633968,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/talab.wav"
+    },
+    {
+      "id": "tard",
+      "duration": 0.600454,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tard.wav"
+    },
+    {
+      "id": "mizan",
+      "duration": 0.912336,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mizan.wav"
+    },
+    {
+      "id": "wazn",
+      "duration": 0.715283,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/wazn.wav"
+    },
+    {
+      "id": "tajir",
+      "duration": 0.776599,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tajir.wav"
+    },
+    {
+      "id": "zabun",
+      "duration": 0.74449,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/zabun.wav"
+    },
+    {
+      "id": "mustalim",
+      "duration": 0.842404,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mustalim.wav"
+    },
+    {
+      "id": "mustawda",
+      "duration": 1.248753,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/mustawda.wav"
+    },
+    {
+      "id": "taslim",
+      "duration": 0.915918,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/taslim.wav"
+    },
+    {
+      "id": "kam",
+      "duration": 0.285488,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/kam.wav"
+    },
+    {
+      "id": "maWhose",
+      "duration": 1.760091,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maWhose.wav"
+    },
+    {
+      "id": "maCount",
+      "duration": 2.421723,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maCount.wav"
+    },
+    {
+      "id": "maWhere",
+      "duration": 1.290159,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maWhere.wav"
+    },
+    {
+      "id": "maConfirm",
+      "duration": 1.051156,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maConfirm.wav"
+    },
+    {
+      "id": "maUsama",
+      "duration": 1.973152,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maUsama.wav"
+    },
+    {
+      "id": "maKamal",
+      "duration": 1.926712,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maKamal.wav"
+    },
+    {
+      "id": "maThree",
+      "duration": 3.1522,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maThree.wav"
+    },
+    {
+      "id": "maFive",
+      "duration": 3.036417,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maFive.wav"
+    },
+    {
+      "id": "maHouse",
+      "duration": 1.840816,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maHouse.wav"
+    },
+    {
+      "id": "maWarehouse",
+      "duration": 2.223946,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maWarehouse.wav"
+    },
+    {
+      "id": "maUsamaReport",
+      "duration": 4.364807,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maUsamaReport.wav"
+    },
+    {
+      "id": "maKamalReport",
+      "duration": 4.167437,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maKamalReport.wav"
+    },
+    {
+      "id": "maThreeShort",
+      "duration": 1.682404,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maThreeShort.wav"
+    },
+    {
+      "id": "maFiveShort",
+      "duration": 1.530522,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maFiveShort.wav"
+    },
+    {
+      "id": "maTrader",
+      "duration": 1.356417,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maTrader.wav"
+    },
+    {
+      "id": "maCustomer",
+      "duration": 1.172063,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maCustomer.wav"
+    },
+    {
+      "id": "maBlue",
+      "duration": 1.867256,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maBlue.wav"
+    },
+    {
+      "id": "maRed",
+      "duration": 1.820816,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/maRed.wav"
+    }
+  ],
+  "buildVersion": "25aa23368a61",
+  "scope": "Only the 28 new Caravan Market clips. Generated voice is not a native human recording or reviewed pronunciation."
+}

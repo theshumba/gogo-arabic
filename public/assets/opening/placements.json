@@ -15,7 +15,8 @@
     "src/data/oasis/cataloguePlaces.js",
     "src/data/oasis/scriptSchoolPlaces.js",
     "src/data/oasis/observatoryPlaces.js",
-    "src/data/oasis/archivesPlaces.js"
+    "src/data/oasis/archivesPlaces.js",
+    "src/data/oasis/marketArrivalPlaces.js"
   ],
   "palette": {
     "sand": "#e4a066",
@@ -1102,6 +1103,168 @@
       "original": "scripts/build-library-assets.py",
       "path": "assets/opening/library-writing.png"
     },
+    "market-customer": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-customer.png"
+    },
+    "market-delivery": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-delivery.png"
+    },
+    "market-how-many": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-how-many.png"
+    },
+    "market-mark-blue": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-mark-blue.png"
+    },
+    "market-mark-red": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-mark-red.png"
+    },
+    "market-order-kamal": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-order-kamal.png"
+    },
+    "market-order-usama": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-order-usama.png"
+    },
+    "market-parcel": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-parcel.png"
+    },
+    "market-rack-empty": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-rack-empty.png"
+    },
+    "market-rack-five": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-rack-five.png"
+    },
+    "market-rack-three": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-rack-three.png"
+    },
+    "market-receipt-blank": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-receipt-blank.png"
+    },
+    "market-receipt-ready": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-receipt-ready.png"
+    },
+    "market-recipient": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-recipient.png"
+    },
+    "market-request": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-request.png"
+    },
+    "market-route-note": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-route-note.png"
+    },
+    "market-scales": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-scales.png"
+    },
+    "market-scales-balanced": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-scales-balanced.png"
+    },
+    "market-scales-empty": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-scales-empty.png"
+    },
+    "market-scales-loaded": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-scales-loaded.png"
+    },
+    "market-sort-dispatched": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-sort-dispatched.png"
+    },
+    "market-sort-mixed": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-sort-mixed.png"
+    },
+    "market-sort-ready": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-sort-ready.png"
+    },
+    "market-sort-three": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-sort-three.png"
+    },
+    "market-trader": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-trader.png"
+    },
+    "market-warehouse": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-warehouse.png"
+    },
+    "market-weight": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-arrival-assets.py",
+      "path": "assets/opening/market-weight.png"
+    },
     "mumsign": {
       "w": 14,
       "h": 11,
@@ -1320,7 +1483,7 @@
     },
     "people": {
       "w": 256,
-      "h": 1416,
+      "h": 1560,
       "rows": [
         "amal",
         "umm",
@@ -1380,7 +1543,13 @@
         "faraharchivist",
         "abirconservator",
         "ilyasscholar",
-        "nadacourier"
+        "nadacourier",
+        "qasimdispatcher",
+        "imanweigher",
+        "nawalscribe",
+        "salmatrader",
+        "usamahost",
+        "kamaltrader"
       ],
       "frame": [
         16,
@@ -78375,11 +78544,11 @@
         "BB........................ppppp...............................BB",
         "BB........................ppppp...............................BB",
         "BB........................ppppp...............................BB",
-        "pppppppppppppppppppppppppppppppppppppppppppppppppppp..........BB",
-        "pppppppppppppppppppppppppppppppppppppppppppppppppppp..........BB",
-        "pppppppppppppppppppppppppppppppppppppppppppppppppppp..........BB",
-        "pppppppppppppppppppppppppppppppppppppppppppppppppppp..........BB",
-        "pppppppppppppppppppppppppppppppppppppppppppppppppppp..........BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
         "BB............................................................BB",
         "BB............................................................BB",
         "BB............................................................BB",
@@ -79158,66 +79327,6 @@
           "id": "boundary:64",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 988,
-          "y": 382,
-          "width": 32,
-          "height": 32,
-          "depth": 414,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:65",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 990,
-          "y": 414,
-          "width": 32,
-          "height": 32,
-          "depth": 446,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:66",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 987,
-          "y": 446,
-          "width": 32,
-          "height": 32,
-          "depth": 478,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:67",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 991,
-          "y": 478,
-          "width": 32,
-          "height": 32,
-          "depth": 510,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:68",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 990,
-          "y": 510,
-          "width": 32,
-          "height": 32,
-          "depth": 542,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:69",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
           "x": -8,
           "y": 542,
           "width": 32,
@@ -79227,10 +79336,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:70",
+          "id": "boundary:65",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 988,
+          "x": 990,
           "y": 542,
           "width": 32,
           "height": 32,
@@ -79239,14 +79348,74 @@
           "boundary": true
         },
         {
-          "id": "boundary:71",
+          "id": "boundary:66",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -10,
+          "x": -9,
           "y": 574,
           "width": 32,
           "height": 32,
           "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 29,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
           "frames": 1,
           "boundary": true
         },
@@ -79254,76 +79423,16 @@
           "id": "boundary:72",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 988,
-          "y": 574,
+          "x": 56,
+          "y": 630,
           "width": 32,
           "height": 32,
-          "depth": 606,
+          "depth": 662,
           "frames": 1,
           "boundary": true
         },
         {
           "id": "boundary:73",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -7,
-          "y": 606,
-          "width": 32,
-          "height": 32,
-          "depth": 638,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:74",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 990,
-          "y": 606,
-          "width": 32,
-          "height": 32,
-          "depth": 638,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:75",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -7,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:76",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 31,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:77",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 61,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 95,
@@ -79335,10 +79444,70 @@
           "boundary": true
         },
         {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 124,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 152,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 188,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 222,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 248,
+          "y": 630,
+          "width": 32,
+          "height": 32,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
           "id": "boundary:79",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 125,
+          "x": 282,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79350,7 +79519,7 @@
           "id": "boundary:80",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 156,
+          "x": 318,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79362,7 +79531,7 @@
           "id": "boundary:81",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 189,
+          "x": 347,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79374,7 +79543,7 @@
           "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 216,
+          "x": 381,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79386,7 +79555,7 @@
           "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 250,
+          "x": 413,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79398,7 +79567,7 @@
           "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 284,
+          "x": 441,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79410,7 +79579,7 @@
           "id": "boundary:85",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 316,
+          "x": 477,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79422,7 +79591,7 @@
           "id": "boundary:86",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 347,
+          "x": 506,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79434,7 +79603,7 @@
           "id": "boundary:87",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 381,
+          "x": 543,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79446,7 +79615,7 @@
           "id": "boundary:88",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 413,
+          "x": 573,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79458,7 +79627,7 @@
           "id": "boundary:89",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 440,
+          "x": 604,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79470,7 +79639,7 @@
           "id": "boundary:90",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 474,
+          "x": 635,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79482,7 +79651,7 @@
           "id": "boundary:91",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 504,
+          "x": 666,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79494,7 +79663,7 @@
           "id": "boundary:92",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 540,
+          "x": 696,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79506,7 +79675,7 @@
           "id": "boundary:93",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 572,
+          "x": 730,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79518,7 +79687,7 @@
           "id": "boundary:94",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 601,
+          "x": 761,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79530,7 +79699,7 @@
           "id": "boundary:95",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 637,
+          "x": 796,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79542,7 +79711,7 @@
           "id": "boundary:96",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 669,
+          "x": 825,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79554,7 +79723,7 @@
           "id": "boundary:97",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 697,
+          "x": 858,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79566,7 +79735,7 @@
           "id": "boundary:98",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 732,
+          "x": 891,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79578,7 +79747,7 @@
           "id": "boundary:99",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 765,
+          "x": 925,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79590,7 +79759,7 @@
           "id": "boundary:100",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 796,
+          "x": 956,
           "y": 630,
           "width": 32,
           "height": 32,
@@ -79600,66 +79769,6 @@
         },
         {
           "id": "boundary:101",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 829,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:102",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 858,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:103",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 890,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:104",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 925,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:105",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 957,
-          "y": 630,
-          "width": 32,
-          "height": 32,
-          "depth": 662,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:106",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 990,
@@ -79851,6 +79960,31 @@
           }
         },
         {
+          "id": "library-market-arrival",
+          "kind": "exit",
+          "x": 58,
+          "y": 29,
+          "solid": false,
+          "requires": [
+            "libraryMasterPassed"
+          ],
+          "requiresMasterPage": "ancient_library",
+          "pageGateMessage": "Collect the Library page from Ilyas’s folio before taking the Marketplace road.",
+          "gateMessage": "Pass Ilyas’s Library scholar challenge before following this road.",
+          "warp": {
+            "to": "marketarrival",
+            "x": 30,
+            "y": 28,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 58,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
           "id": "library-road-return",
           "kind": "exit",
           "x": 4,
@@ -79921,6 +80055,4905 @@
       "workplaces": null,
       "review": {
         "composition": "native-return-cabinet-and-supported-dated-sources; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "marketarrival": {
+      "id": "marketarrival",
+      "mapId": "desert_marketplace:arrival:arrival-yard",
+      "districtId": "desert_marketplace:arrival",
+      "name": "Caravan arrival yard",
+      "width": 68,
+      "height": 44,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB...........pppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB...........pppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB...........pppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB...........pppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB...........pppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB..................ppppp.........................................BB",
+        "BB..................ppppp.........................................BB",
+        "BB..................ppppppppppppppppppppppppp.....................BB",
+        "BB..................ppppppppppppppppppppppppp.....................BB",
+        "BB..................ppppppppppppppppppppppppp.....................BB",
+        "BB..................ppppppppppppppppppppppppp.....................BB",
+        "BB..................ppppppppppppppppppppppppp.....................BB",
+        "BB..................ppppppppppppppppppppppppp.....................BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB..................ppppp.........................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BB................................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "market-weigh-front:0",
+          "objectId": "market-weigh-front",
+          "asset": "scholars-house-2story-a",
+          "x": 258,
+          "y": 117,
+          "width": 76,
+          "height": 107,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "market-orders-front:1",
+          "objectId": "market-orders-front",
+          "asset": "scholars-house-2story-a",
+          "x": 706,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "market-sorting-bench:2",
+          "objectId": "market-sorting-bench",
+          "asset": "market-sort-mixed",
+          "x": 432,
+          "y": 368,
+          "width": 80,
+          "height": 48,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "market-arrival-cart:3",
+          "objectId": "market-arrival-cart",
+          "asset": "caravan-cart",
+          "x": 545,
+          "y": 417,
+          "width": 46,
+          "height": 31,
+          "depth": 448,
+          "frames": 1
+        },
+        {
+          "id": "market-study-table:marketarrival:4",
+          "objectId": "market-study-table:marketarrival",
+          "asset": "table",
+          "x": 321,
+          "y": 475,
+          "width": 30,
+          "height": 21,
+          "depth": 496,
+          "frames": 1
+        },
+        {
+          "id": "market-study:marketarrival:5",
+          "objectId": "market-study:marketarrival",
+          "asset": "journal",
+          "x": 320,
+          "y": 471,
+          "width": 12,
+          "height": 10,
+          "depth": 497,
+          "frames": 1,
+          "supportId": "market-study-table:marketarrival"
+        },
+        {
+          "id": "market-shade-bench:6",
+          "objectId": "market-shade-bench",
+          "asset": "scholars-bench",
+          "x": 576,
+          "y": 336,
+          "width": 32,
+          "height": 16,
+          "depth": 352,
+          "frames": 1
+        },
+        {
+          "id": "market-arrival-palm:0:7",
+          "objectId": "market-arrival-palm:0",
+          "asset": "palm",
+          "x": 120,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "market-arrival-palm:1:8",
+          "objectId": "market-arrival-palm:1",
+          "asset": "palm",
+          "x": 472,
+          "y": 64,
+          "width": 48,
+          "height": 64,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "market-arrival-palm:2:9",
+          "objectId": "market-arrival-palm:2",
+          "asset": "palm",
+          "x": 888,
+          "y": 160,
+          "width": 48,
+          "height": 64,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "market-arrival-palm:3:10",
+          "objectId": "market-arrival-palm:3",
+          "asset": "palm",
+          "x": 232,
+          "y": 544,
+          "width": 48,
+          "height": 64,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "market-arrival-palm:4:11",
+          "objectId": "market-arrival-palm:4",
+          "asset": "palm",
+          "x": 792,
+          "y": 544,
+          "width": 48,
+          "height": 64,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "boundary:12",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1029,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1059,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1051,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1053,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1053,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1054,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1054,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1052,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1053,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 31,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 60,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 88,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 124,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 158,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 184,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 218,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 254,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 283,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 317,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 349,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 377,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 413,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 442,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 479,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 509,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 540,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 571,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 602,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 632,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 666,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 697,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 732,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 761,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 794,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 827,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 861,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 892,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 926,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 956,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1022,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1055,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "market-weigh-front",
+          "x": 16,
+          "y": 7,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "market-orders-front",
+          "x": 44,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "market-sorting-bench",
+          "x": 27,
+          "y": 23,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "market-arrival-cart",
+          "x": 34,
+          "y": 26,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "market-study-table:marketarrival",
+          "x": 20,
+          "y": 30,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-shade-bench",
+          "x": 36,
+          "y": 21,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-arrival-palm:0",
+          "x": 8,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-arrival-palm:1",
+          "x": 30,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-arrival-palm:2",
+          "x": 56,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-arrival-palm:3",
+          "x": 15,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-arrival-palm:4",
+          "x": 50,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "market-weigh-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 16,
+          "y": 7,
+          "w": 5,
+          "h": 7,
+          "look": "Weigh house. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 18,
+              "y": 13,
+              "to": "marketweighhouse",
+              "ax": 14,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 16,
+            "y": 7,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "market-weigh-front:door:18",
+          "kind": "door",
+          "word": "bab",
+          "x": 18,
+          "y": 13,
+          "to": "marketweighhouse",
+          "ax": 14,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "marketweighhouse",
+            "x": 14,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 18,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-orders-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 44,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "Order desk. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 46,
+              "y": 14,
+              "to": "marketorderdesk",
+              "ax": 13,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 44,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "market-orders-front:door:46",
+          "kind": "door",
+          "word": "bab",
+          "x": 46,
+          "y": 14,
+          "to": "marketorderdesk",
+          "ax": 13,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "marketorderdesk",
+            "x": 13,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 46,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-sorting-bench",
+          "kind": "native-art",
+          "asset": "market-sort-mixed",
+          "x": 27,
+          "y": 23,
+          "w": 5,
+          "h": 3,
+          "activity": "market-sort",
+          "bounds": {
+            "x": 27,
+            "y": 23,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-arrival-cart",
+          "kind": "native-art",
+          "asset": "caravan-cart",
+          "x": 34,
+          "y": 26,
+          "w": 3,
+          "h": 2,
+          "look": "The covered cart waits beside the two sorting lanes. Checked consignments leave together.",
+          "bounds": {
+            "x": 34,
+            "y": 26,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "market-study-table:marketarrival",
+          "kind": "table",
+          "x": 20,
+          "y": 30,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 20,
+            "y": 30,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study:marketarrival",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 20,
+          "y": 30,
+          "on": "market-study-table:marketarrival",
+          "offset": 0,
+          "activity": "market-study",
+          "study": "marketarrival",
+          "bounds": {
+            "x": 20,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-shade-bench",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 36,
+          "y": 21,
+          "w": 2,
+          "h": 1,
+          "look": "A shaded seat beside the sorting lanes.",
+          "bounds": {
+            "x": 36,
+            "y": 21,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-arrival-palm:0",
+          "kind": "palm",
+          "x": 8,
+          "y": 10,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 8,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-arrival-palm:1",
+          "kind": "palm",
+          "x": 30,
+          "y": 7,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 30,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-arrival-palm:2",
+          "kind": "palm",
+          "x": 56,
+          "y": 13,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 56,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-arrival-palm:3",
+          "kind": "palm",
+          "x": 15,
+          "y": 37,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 15,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-arrival-palm:4",
+          "kind": "palm",
+          "x": 50,
+          "y": 37,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 50,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-library-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "librarymarketroad",
+            "x": 55,
+            "y": 29,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-cart-path",
+          "kind": "exit",
+          "x": 61,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "marketcartroad",
+            "x": 7,
+            "y": 29,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 61,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "market-study-table:marketarrival",
+          "kind": "table",
+          "x": 320,
+          "y": 475,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "qasimdispatcher",
+          "x": 32,
+          "y": 28,
+          "dir": "left",
+          "activity": "market-dispatcher",
+          "name": "Qasim",
+          "look": "qasimdispatcher",
+          "frame": 948,
+          "width": 16,
+          "height": 24,
+          "xPx": 512,
+          "yPx": 440,
+          "depth": 464
+        }
+      ],
+      "start": {
+        "x": 30,
+        "y": 28,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-Caravan-cart; native-supported-sorting-and-scales; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "marketcartroad": {
+      "id": "marketcartroad",
+      "mapId": "desert_marketplace:arrival:cart-road",
+      "districtId": "desert_marketplace:arrival",
+      "name": "Cart road",
+      "width": 64,
+      "height": 44,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..............ppppppppppppppppppppppppppppp.................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "BB..................ppppp............ppppp....................BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "market-inn-front:0",
+          "objectId": "market-inn-front",
+          "asset": "scholars-house-2story-a",
+          "x": 258,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "market-home-front:1",
+          "objectId": "market-home-front",
+          "asset": "scholars-house-small",
+          "x": 610,
+          "y": 149,
+          "width": 60,
+          "height": 75,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "market-rest-cart:2",
+          "objectId": "market-rest-cart",
+          "asset": "caravan-cart",
+          "x": 449,
+          "y": 353,
+          "width": 46,
+          "height": 31,
+          "depth": 384,
+          "frames": 1
+        },
+        {
+          "id": "market-study-table:marketcartroad:3",
+          "objectId": "market-study-table:marketcartroad",
+          "asset": "table",
+          "x": 529,
+          "y": 475,
+          "width": 30,
+          "height": 21,
+          "depth": 496,
+          "frames": 1
+        },
+        {
+          "id": "market-study:marketcartroad:4",
+          "objectId": "market-study:marketcartroad",
+          "asset": "journal",
+          "x": 528,
+          "y": 471,
+          "width": 12,
+          "height": 10,
+          "depth": 497,
+          "frames": 1,
+          "supportId": "market-study-table:marketcartroad"
+        },
+        {
+          "id": "market-route-table:5",
+          "objectId": "market-route-table",
+          "asset": "table",
+          "x": 289,
+          "y": 443,
+          "width": 30,
+          "height": 21,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "market-route-note:6",
+          "objectId": "market-route-note",
+          "asset": "market-route-note",
+          "x": 288,
+          "y": 425,
+          "width": 32,
+          "height": 24,
+          "depth": 465,
+          "frames": 1,
+          "supportId": "market-route-table"
+        },
+        {
+          "id": "market-road-palm:0:7",
+          "objectId": "market-road-palm:0",
+          "asset": "palm",
+          "x": 120,
+          "y": 144,
+          "width": 48,
+          "height": 64,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "market-road-palm:1:8",
+          "objectId": "market-road-palm:1",
+          "asset": "palm",
+          "x": 712,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "market-road-palm:2:9",
+          "objectId": "market-road-palm:2",
+          "asset": "palm",
+          "x": 840,
+          "y": 352,
+          "width": 48,
+          "height": 64,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "market-road-palm:3:10",
+          "objectId": "market-road-palm:3",
+          "asset": "palm",
+          "x": 232,
+          "y": 560,
+          "width": 48,
+          "height": 64,
+          "depth": 624,
+          "frames": 1
+        },
+        {
+          "id": "boundary:11",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:12",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 989,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 987,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 991,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 986,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -1,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 29,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 63,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 93,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 124,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 157,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 184,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 218,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 252,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 284,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 315,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 349,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 408,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 442,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 472,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 508,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 540,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 569,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 605,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 637,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 665,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 700,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 733,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 764,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 826,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 858,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 893,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 925,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 958,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "market-inn-front",
+          "x": 16,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "market-home-front",
+          "x": 38,
+          "y": 9,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "market-rest-cart",
+          "x": 28,
+          "y": 22,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "market-study-table:marketcartroad",
+          "x": 33,
+          "y": 30,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-route-table",
+          "x": 18,
+          "y": 28,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-road-palm:0",
+          "x": 8,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-road-palm:1",
+          "x": 45,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-road-palm:2",
+          "x": 53,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-road-palm:3",
+          "x": 15,
+          "y": 38,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "market-inn-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 16,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "Caravanserai. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 18,
+              "y": 14,
+              "to": "marketcaravanserai",
+              "ax": 15,
+              "ay": 15,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "market-inn-front:door:18",
+          "kind": "door",
+          "word": "bab",
+          "x": 18,
+          "y": 14,
+          "to": "marketcaravanserai",
+          "ax": 15,
+          "ay": 15,
+          "dir": "up",
+          "warp": {
+            "to": "marketcaravanserai",
+            "x": 15,
+            "y": 15,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 18,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-home-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 38,
+          "y": 9,
+          "w": 4,
+          "h": 5,
+          "look": "Trader’s home. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 39,
+              "y": 13,
+              "to": "markettraderhome",
+              "ax": 13,
+              "ay": 14,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 38,
+            "y": 9,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "market-home-front:door:39",
+          "kind": "door",
+          "word": "bab",
+          "x": 39,
+          "y": 13,
+          "to": "markettraderhome",
+          "ax": 13,
+          "ay": 14,
+          "dir": "up",
+          "warp": {
+            "to": "markettraderhome",
+            "x": 13,
+            "y": 14,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 39,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-rest-cart",
+          "kind": "native-art",
+          "asset": "caravan-cart",
+          "x": 28,
+          "y": 22,
+          "w": 3,
+          "h": 2,
+          "look": "Salma keeps a second cart parked clear of the road. The destination marks belong to the order, not the cart.",
+          "bounds": {
+            "x": 28,
+            "y": 22,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "market-study-table:marketcartroad",
+          "kind": "table",
+          "x": 33,
+          "y": 30,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 33,
+            "y": 30,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study:marketcartroad",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 33,
+          "y": 30,
+          "on": "market-study-table:marketcartroad",
+          "offset": 0,
+          "activity": "market-study",
+          "study": "marketcartroad",
+          "bounds": {
+            "x": 33,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-route-table",
+          "kind": "table",
+          "x": 18,
+          "y": 28,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 18,
+            "y": 28,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-route-note",
+          "kind": "on-surface",
+          "asset": "market-route-note",
+          "x": 18,
+          "y": 28,
+          "on": "market-route-table",
+          "offset": 0,
+          "activity": "market-discover",
+          "bounds": {
+            "x": 18,
+            "y": 28,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-road-palm:0",
+          "kind": "palm",
+          "x": 8,
+          "y": 12,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 8,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-road-palm:1",
+          "kind": "palm",
+          "x": 45,
+          "y": 10,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 45,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-road-palm:2",
+          "kind": "palm",
+          "x": 53,
+          "y": 25,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 53,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-road-palm:3",
+          "kind": "palm",
+          "x": 15,
+          "y": 38,
+          "w": 2,
+          "look": "Palms frame the working road without blocking the carts.",
+          "bounds": {
+            "x": 15,
+            "y": 38,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-yard-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "marketarrival",
+            "x": 59,
+            "y": 29,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "market-study-table:marketcartroad",
+          "kind": "table",
+          "x": 528,
+          "y": 475,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "market-route-table",
+          "kind": "table",
+          "x": 288,
+          "y": 443,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "salmatrader",
+          "x": 27,
+          "y": 26,
+          "dir": "right",
+          "activity": "market-road",
+          "name": "Salma",
+          "look": "salmatrader",
+          "frame": 1000,
+          "width": 16,
+          "height": 24,
+          "xPx": 432,
+          "yPx": 408,
+          "depth": 432
+        }
+      ],
+      "start": {
+        "x": 26,
+        "y": 28,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-Caravan-cart; native-supported-sorting-and-scales; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "marketweighhouse": {
+      "id": "marketweighhouse",
+      "mapId": "desert_marketplace:arrival:weigh-house",
+      "districtId": "desert_marketplace:arrival",
+      "name": "Weigh house",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "market-weigh-window:0",
+          "objectId": "market-weigh-window",
+          "asset": "window",
+          "x": 328,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "market-scale-bench:1",
+          "objectId": "market-scale-bench",
+          "asset": "market-scales-empty",
+          "x": 144,
+          "y": 112,
+          "width": 80,
+          "height": 48,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "market-study-table:marketweighhouse:2",
+          "objectId": "market-study-table:marketweighhouse",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "market-study:marketweighhouse:3",
+          "objectId": "market-study:marketweighhouse",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "market-study-table:marketweighhouse"
+        },
+        {
+          "id": "market-mark-table:4",
+          "objectId": "market-mark-table",
+          "asset": "table",
+          "x": 337,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "market-personal-mark:5",
+          "objectId": "market-personal-mark",
+          "asset": "market-mark-blue",
+          "x": 336,
+          "y": 169,
+          "width": 32,
+          "height": 24,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "market-mark-table"
+        },
+        {
+          "id": "market-weigh-return:6",
+          "objectId": "market-weigh-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "market-weigh-window",
+          "x": 21,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "market-scale-bench",
+          "x": 9,
+          "y": 7,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "market-study-table:marketweighhouse",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-mark-table",
+          "x": 21,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "market-weigh-window",
+          "kind": "window",
+          "x": 21,
+          "y": 1,
+          "look": "The high window lights the balance bench.",
+          "bounds": {
+            "x": 21,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-scale-bench",
+          "kind": "native-art",
+          "asset": "market-scales-empty",
+          "x": 9,
+          "y": 7,
+          "w": 5,
+          "h": 3,
+          "activity": "market-weigh",
+          "bounds": {
+            "x": 9,
+            "y": 7,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-study-table:marketweighhouse",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study:marketweighhouse",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "market-study-table:marketweighhouse",
+          "offset": 0,
+          "activity": "market-study",
+          "study": "marketweighhouse",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-mark-table",
+          "kind": "table",
+          "x": 21,
+          "y": 12,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 21,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-personal-mark",
+          "kind": "on-surface",
+          "asset": "market-mark-blue",
+          "x": 21,
+          "y": 12,
+          "on": "market-mark-table",
+          "offset": 0,
+          "activity": "market-mark",
+          "bounds": {
+            "x": 21,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-weigh-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "marketarrival",
+            "x": 18,
+            "y": 15,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "market-study-table:marketweighhouse",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "market-mark-table",
+          "kind": "table",
+          "x": 336,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "imanweigher",
+          "x": 15,
+          "y": 11,
+          "dir": "left",
+          "activity": "market-weigh",
+          "name": "Iman",
+          "look": "imanweigher",
+          "frame": 964,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 168,
+          "depth": 192
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-Caravan-cart; native-supported-sorting-and-scales; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "marketorderdesk": {
+      "id": "marketorderdesk",
+      "mapId": "desert_marketplace:arrival:order-desk",
+      "districtId": "desert_marketplace:arrival",
+      "name": "Order desk",
+      "width": 26,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        ".........................."
+      ],
+      "sprites": [
+        {
+          "id": "market-order-shelf:0",
+          "objectId": "market-order-shelf",
+          "asset": "bookshelf",
+          "x": 57,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "market-order-table:1",
+          "objectId": "market-order-table",
+          "asset": "table",
+          "x": 161,
+          "y": 107,
+          "width": 30,
+          "height": 21,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "market-order-book:2",
+          "objectId": "market-order-book",
+          "asset": "market-receipt-blank",
+          "x": 160,
+          "y": 89,
+          "width": 32,
+          "height": 24,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "market-order-table"
+        },
+        {
+          "id": "market-study-table:marketorderdesk:3",
+          "objectId": "market-study-table:marketorderdesk",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "market-study:marketorderdesk:4",
+          "objectId": "market-study:marketorderdesk",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "market-study-table:marketorderdesk"
+        },
+        {
+          "id": "market-reading-table:5",
+          "objectId": "market-reading-table",
+          "asset": "table",
+          "x": 305,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "market-count-reading:6",
+          "objectId": "market-count-reading",
+          "asset": "market-request",
+          "x": 304,
+          "y": 169,
+          "width": 32,
+          "height": 24,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "market-reading-table"
+        },
+        {
+          "id": "market-orders-return:7",
+          "objectId": "market-orders-return",
+          "asset": "doormat",
+          "x": 200,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "market-order-shelf",
+          "x": 3,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-order-table",
+          "x": 10,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-study-table:marketorderdesk",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-reading-table",
+          "x": 19,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "market-order-shelf",
+          "kind": "bookshelf",
+          "x": 3,
+          "y": 1,
+          "w": 2,
+          "look": "Nawal keeps the previous request books on this shelf.",
+          "bounds": {
+            "x": 3,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-order-table",
+          "kind": "table",
+          "x": 10,
+          "y": 7,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-order-book",
+          "kind": "on-surface",
+          "asset": "market-receipt-blank",
+          "x": 10,
+          "y": 7,
+          "on": "market-order-table",
+          "offset": 0,
+          "activity": "market-talk",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study-table:marketorderdesk",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study:marketorderdesk",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "market-study-table:marketorderdesk",
+          "offset": 0,
+          "activity": "market-study",
+          "study": "marketorderdesk",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-reading-table",
+          "kind": "table",
+          "x": 19,
+          "y": 12,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 19,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-count-reading",
+          "kind": "on-surface",
+          "asset": "market-request",
+          "x": 19,
+          "y": 12,
+          "on": "market-reading-table",
+          "offset": 0,
+          "activity": "market-reading",
+          "bounds": {
+            "x": 19,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-orders-return",
+          "kind": "doormat",
+          "x": 13,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "marketarrival",
+            "x": 46,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 13,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "market-order-table",
+          "kind": "table",
+          "x": 160,
+          "y": 107,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "market-study-table:marketorderdesk",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "market-reading-table",
+          "kind": "table",
+          "x": 304,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "nawalscribe",
+          "x": 13,
+          "y": 9,
+          "dir": "left",
+          "activity": "market-talk",
+          "name": "Nawal",
+          "look": "nawalscribe",
+          "frame": 980,
+          "width": 16,
+          "height": 24,
+          "xPx": 208,
+          "yPx": 136,
+          "depth": 160
+        }
+      ],
+      "start": {
+        "x": 13,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-Caravan-cart; native-supported-sorting-and-scales; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "marketcaravanserai": {
+      "id": "marketcaravanserai",
+      "mapId": "desert_marketplace:arrival:caravanserai",
+      "districtId": "desert_marketplace:arrival",
+      "name": "Caravanserai",
+      "width": 30,
+      "height": 22,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        ".............................."
+      ],
+      "sprites": [
+        {
+          "id": "market-inn-bed-west:0",
+          "objectId": "market-inn-bed-west",
+          "asset": "bed",
+          "x": 57,
+          "y": 49,
+          "width": 14,
+          "height": 31,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "market-inn-bed-east:1",
+          "objectId": "market-inn-bed-east",
+          "asset": "bed",
+          "x": 361,
+          "y": 49,
+          "width": 14,
+          "height": 31,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "market-inn-window:2",
+          "objectId": "market-inn-window",
+          "asset": "window",
+          "x": 360,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "market-usama-rack:3",
+          "objectId": "market-usama-rack",
+          "asset": "market-rack-empty",
+          "x": 160,
+          "y": 112,
+          "width": 64,
+          "height": 48,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "market-inn-rug:4",
+          "objectId": "market-inn-rug",
+          "asset": "rug-green",
+          "x": 296,
+          "y": 144,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "market-inn-tea-table:5",
+          "objectId": "market-inn-tea-table",
+          "asset": "table",
+          "x": 353,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "market-inn-tea:6",
+          "objectId": "market-inn-tea",
+          "asset": "jar",
+          "x": 352,
+          "y": 177,
+          "width": 16,
+          "height": 16,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "market-inn-tea-table"
+        },
+        {
+          "id": "market-study-table:marketcaravanserai:7",
+          "objectId": "market-study-table:marketcaravanserai",
+          "asset": "table",
+          "x": 49,
+          "y": 219,
+          "width": 30,
+          "height": 21,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "market-study:marketcaravanserai:8",
+          "objectId": "market-study:marketcaravanserai",
+          "asset": "journal",
+          "x": 48,
+          "y": 215,
+          "width": 12,
+          "height": 10,
+          "depth": 241,
+          "frames": 1,
+          "supportId": "market-study-table:marketcaravanserai"
+        },
+        {
+          "id": "market-inn-return:9",
+          "objectId": "market-inn-return",
+          "asset": "doormat",
+          "x": 232,
+          "y": 281,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "market-inn-bed-west",
+          "x": 3,
+          "y": 2,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "market-inn-bed-east",
+          "x": 22,
+          "y": 2,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "market-inn-window",
+          "x": 23,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "market-usama-rack",
+          "x": 10,
+          "y": 7,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "market-inn-tea-table",
+          "x": 22,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-study-table:marketcaravanserai",
+          "x": 3,
+          "y": 14,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "market-inn-bed-west",
+          "kind": "bed",
+          "x": 3,
+          "y": 2,
+          "w": 2,
+          "h": 3,
+          "look": "Usama keeps a resting place ready for a traveller.",
+          "bounds": {
+            "x": 3,
+            "y": 2,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-inn-bed-east",
+          "kind": "bed",
+          "x": 22,
+          "y": 2,
+          "w": 2,
+          "h": 3,
+          "look": "The guest bed stays ready while the deliveries are checked.",
+          "bounds": {
+            "x": 22,
+            "y": 2,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-inn-window",
+          "kind": "window",
+          "x": 23,
+          "y": 1,
+          "look": "Light falls over Usama’s resting room.",
+          "bounds": {
+            "x": 23,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-usama-rack",
+          "kind": "native-art",
+          "asset": "market-rack-empty",
+          "x": 10,
+          "y": 7,
+          "w": 4,
+          "h": 3,
+          "activity": "market-order",
+          "order": "usama",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-inn-rug",
+          "kind": "rug",
+          "colour": "green",
+          "x": 18,
+          "y": 9,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 18,
+            "y": 9,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "market-inn-tea-table",
+          "kind": "table",
+          "x": 22,
+          "y": 12,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-inn-tea",
+          "kind": "on-surface",
+          "asset": "jar",
+          "x": 22,
+          "y": 12,
+          "on": "market-inn-tea-table",
+          "offset": 0,
+          "activity": "market-order",
+          "order": "usama",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study-table:marketcaravanserai",
+          "kind": "table",
+          "x": 3,
+          "y": 14,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 14,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study:marketcaravanserai",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 14,
+          "on": "market-study-table:marketcaravanserai",
+          "offset": 0,
+          "activity": "market-study",
+          "study": "marketcaravanserai",
+          "bounds": {
+            "x": 3,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-inn-return",
+          "kind": "doormat",
+          "x": 15,
+          "y": 17,
+          "solid": false,
+          "warp": {
+            "to": "marketcartroad",
+            "x": 18,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 15,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "market-inn-tea-table",
+          "kind": "table",
+          "x": 352,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "market-study-table:marketcaravanserai",
+          "kind": "table",
+          "x": 48,
+          "y": 219,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "usamahost",
+          "x": 15,
+          "y": 11,
+          "dir": "left",
+          "activity": "market-order",
+          "order": "usama",
+          "name": "Usama",
+          "look": "usamahost",
+          "frame": 1012,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 168,
+          "depth": 192
+        }
+      ],
+      "start": {
+        "x": 15,
+        "y": 14,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-Caravan-cart; native-supported-sorting-and-scales; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "markettraderhome": {
+      "id": "markettraderhome",
+      "mapId": "desert_marketplace:arrival:trader-home",
+      "districtId": "desert_marketplace:arrival",
+      "name": "Trader’s home",
+      "width": 26,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        "..........................",
+        ".........................."
+      ],
+      "sprites": [
+        {
+          "id": "market-home-bed:0",
+          "objectId": "market-home-bed",
+          "asset": "bed",
+          "x": 313,
+          "y": 65,
+          "width": 14,
+          "height": 31,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "market-home-wardrobe:1",
+          "objectId": "market-home-wardrobe",
+          "asset": "wardrobe",
+          "x": 264,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "market-home-rug:2",
+          "objectId": "market-home-rug",
+          "asset": "rug-blue",
+          "x": 280,
+          "y": 144,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "market-home-window:3",
+          "objectId": "market-home-window",
+          "asset": "window",
+          "x": 312,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "market-kamal-rack:4",
+          "objectId": "market-kamal-rack",
+          "asset": "market-rack-empty",
+          "x": 144,
+          "y": 112,
+          "width": 64,
+          "height": 48,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "market-study-table:markettraderhome:5",
+          "objectId": "market-study-table:markettraderhome",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "market-study:markettraderhome:6",
+          "objectId": "market-study:markettraderhome",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "market-study-table:markettraderhome"
+        },
+        {
+          "id": "market-home-return:7",
+          "objectId": "market-home-return",
+          "asset": "doormat",
+          "x": 200,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "market-home-bed",
+          "x": 19,
+          "y": 3,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "market-home-wardrobe",
+          "x": 16,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "market-home-window",
+          "x": 20,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "market-kamal-rack",
+          "x": 9,
+          "y": 7,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "market-study-table:markettraderhome",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "market-home-bed",
+          "kind": "bed",
+          "x": 19,
+          "y": 3,
+          "w": 2,
+          "h": 3,
+          "look": "Kamal’s living space sits beside his parcel store.",
+          "bounds": {
+            "x": 19,
+            "y": 3,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-home-wardrobe",
+          "kind": "wardrobe",
+          "x": 16,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "look": "Kamal keeps his clothes in the living corner, clear of the parcel rack.",
+          "bounds": {
+            "x": 16,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "market-home-rug",
+          "kind": "rug",
+          "colour": "blue",
+          "x": 17,
+          "y": 9,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 17,
+            "y": 9,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "market-home-window",
+          "kind": "window",
+          "x": 20,
+          "y": 1,
+          "look": "Kamal’s home looks over the cart road.",
+          "bounds": {
+            "x": 20,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-kamal-rack",
+          "kind": "native-art",
+          "asset": "market-rack-empty",
+          "x": 9,
+          "y": 7,
+          "w": 4,
+          "h": 3,
+          "activity": "market-order",
+          "order": "kamal",
+          "bounds": {
+            "x": 9,
+            "y": 7,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "market-study-table:markettraderhome",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The work cards and small supplies have their own supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-study:markettraderhome",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "market-study-table:markettraderhome",
+          "offset": 0,
+          "activity": "market-study",
+          "study": "markettraderhome",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-home-return",
+          "kind": "doormat",
+          "x": 13,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "marketcartroad",
+            "x": 39,
+            "y": 15,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 13,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "market-study-table:markettraderhome",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "kamaltrader",
+          "x": 14,
+          "y": 11,
+          "dir": "left",
+          "activity": "market-order",
+          "order": "kamal",
+          "name": "Kamal",
+          "look": "kamaltrader",
+          "frame": 1028,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 168,
+          "depth": 192
+        }
+      ],
+      "start": {
+        "x": 13,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-Sonnet-working-Souk-and-Caravan-cart; native-supported-sorting-and-scales; pending-owner-review",
         "language": "pending-native-review",
         "audio": "existing-generated-Majed-clips; native-recordings-pending"
       },
@@ -80508,7 +85541,13 @@
     "faraharchivist": "farah_archivist",
     "abirconservator": "abir_conservator",
     "ilyasscholar": "ilyas_scholar",
-    "nadacourier": "nada_courier"
+    "nadacourier": "nada_courier",
+    "qasimdispatcher": "qasim_dispatcher",
+    "imanweigher": "iman_weigher",
+    "nawalscribe": "nawal_scribe",
+    "salmatrader": "salma_trader",
+    "usamahost": "usama_host",
+    "kamaltrader": "kamal_trader"
   },
   "peopleRows": [
     "amal",
@@ -80569,7 +85608,13 @@
     "faraharchivist",
     "abirconservator",
     "ilyasscholar",
-    "nadacourier"
+    "nadacourier",
+    "qasimdispatcher",
+    "imanweigher",
+    "nawalscribe",
+    "salmatrader",
+    "usamahost",
+    "kamaltrader"
   ],
   "wordIcons": {
     "sarir": {
@@ -81329,6 +86374,46 @@
     },
     "baad": {
       "asset": "archives-after",
+      "crop": null
+    },
+    "talab": {
+      "asset": "market-request",
+      "crop": null
+    },
+    "tard": {
+      "asset": "market-parcel",
+      "crop": null
+    },
+    "mizan": {
+      "asset": "market-scales",
+      "crop": null
+    },
+    "wazn": {
+      "asset": "market-weight",
+      "crop": null
+    },
+    "tajir": {
+      "asset": "market-trader",
+      "crop": null
+    },
+    "zabun": {
+      "asset": "market-customer",
+      "crop": null
+    },
+    "mustalim": {
+      "asset": "market-recipient",
+      "crop": null
+    },
+    "mustawda": {
+      "asset": "market-warehouse",
+      "crop": null
+    },
+    "taslim": {
+      "asset": "market-delivery",
+      "crop": null
+    },
+    "kam": {
+      "asset": "market-how-many",
       "crop": null
     }
   }

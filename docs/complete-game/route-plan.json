@@ -1178,42 +1178,54 @@
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:arrival",
       "purpose": "Sort mixed consignments by asking who each order belongs to",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:cart-road",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:arrival",
       "purpose": "Support sort mixed consignments by asking who each order belongs to at cart road",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:weigh-house",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:arrival",
       "purpose": "Support sort mixed consignments by asking who each order belongs to at weigh house",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:order-desk",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:arrival",
       "purpose": "Support sort mixed consignments by asking who each order belongs to at order desk",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:caravanserai",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:arrival",
       "purpose": "Support sort mixed consignments by asking who each order belongs to at caravanserai",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:trader-home",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:arrival",
       "purpose": "Support sort mixed consignments by asking who each order belongs to at trader home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:provisions:produce-square",
@@ -3174,41 +3186,6 @@
       "demoRequires": "built-and-safe",
       "return": true,
       "kind": "world-connection"
-    },
-    {
-      "from": "desert_marketplace:arrival:arrival-yard",
-      "to": "desert_marketplace:arrival:cart-road",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:arrival:arrival-yard",
-      "to": "desert_marketplace:arrival:weigh-house",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:arrival:arrival-yard",
-      "to": "desert_marketplace:arrival:order-desk",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:arrival:arrival-yard",
-      "to": "desert_marketplace:arrival:caravanserai",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:arrival:arrival-yard",
-      "to": "desert_marketplace:arrival:trader-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
     },
     {
       "from": "desert_marketplace:provisions:produce-square",
@@ -6538,7 +6515,8 @@
       },
       "safeEntry": "see-actual-native-portals",
       "source": "src/data/opening/placements.js",
-      "demoRequires": "built-and-safe"
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "oasis_village"
     },
     {
       "from": "oasis_village:caravan_road:traveller-tent",
@@ -7579,6 +7557,24 @@
     },
     {
       "from": "ancient_library:archives:market-road",
+      "to": "desert_marketplace:arrival:arrival-yard",
+      "kind": "native-door-or-path",
+      "portal": "library-market-arrival",
+      "arrival": {
+        "x": 30,
+        "y": 28,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "ancient_library",
+      "nativeFactsRequired": [
+        "libraryMasterPassed"
+      ]
+    },
+    {
+      "from": "ancient_library:archives:market-road",
       "to": "ancient_library:archives:archive-gate",
       "kind": "native-door-or-path",
       "portal": "library-road-return",
@@ -7586,6 +7582,160 @@
         "x": 54,
         "y": 32,
         "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:arrival-yard",
+      "to": "desert_marketplace:arrival:weigh-house",
+      "kind": "native-door-or-path",
+      "portal": "market-weigh-front:door:18",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:arrival-yard",
+      "to": "desert_marketplace:arrival:order-desk",
+      "kind": "native-door-or-path",
+      "portal": "market-orders-front:door:46",
+      "arrival": {
+        "x": 13,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:arrival-yard",
+      "to": "ancient_library:archives:market-road",
+      "kind": "native-door-or-path",
+      "portal": "market-library-return",
+      "arrival": {
+        "x": 55,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:arrival-yard",
+      "to": "desert_marketplace:arrival:cart-road",
+      "kind": "native-door-or-path",
+      "portal": "market-cart-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:cart-road",
+      "to": "desert_marketplace:arrival:caravanserai",
+      "kind": "native-door-or-path",
+      "portal": "market-inn-front:door:18",
+      "arrival": {
+        "x": 15,
+        "y": 15,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:cart-road",
+      "to": "desert_marketplace:arrival:trader-home",
+      "kind": "native-door-or-path",
+      "portal": "market-home-front:door:39",
+      "arrival": {
+        "x": 13,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:cart-road",
+      "to": "desert_marketplace:arrival:arrival-yard",
+      "kind": "native-door-or-path",
+      "portal": "market-yard-return",
+      "arrival": {
+        "x": 59,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:weigh-house",
+      "to": "desert_marketplace:arrival:arrival-yard",
+      "kind": "native-door-or-path",
+      "portal": "market-weigh-return",
+      "arrival": {
+        "x": 18,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:order-desk",
+      "to": "desert_marketplace:arrival:arrival-yard",
+      "kind": "native-door-or-path",
+      "portal": "market-orders-return",
+      "arrival": {
+        "x": 46,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:caravanserai",
+      "to": "desert_marketplace:arrival:cart-road",
+      "kind": "native-door-or-path",
+      "portal": "market-inn-return",
+      "arrival": {
+        "x": 18,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:arrival:trader-home",
+      "to": "desert_marketplace:arrival:cart-road",
+      "kind": "native-door-or-path",
+      "portal": "market-home-return",
+      "arrival": {
+        "x": 39,
+        "y": 15,
+        "dir": "down"
       },
       "safeEntry": "see-actual-native-portals",
       "source": "src/data/opening/placements.js",
@@ -8037,7 +8187,7 @@
       "nativeSource": "src/data/oasis/districtTrials.js",
       "languageReview": "pending",
       "regionalStoryComplete": false,
-      "nextWorldNativeConnected": false
+      "nextWorldNativeConnected": true
     },
     {
       "id": "desert_marketplace:arrival:trial",
@@ -8058,7 +8208,10 @@
         "record": "desert_marketplace:arrival:demo-trial",
         "open": "desert_marketplace:provisions"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "marketArrivalPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:story",

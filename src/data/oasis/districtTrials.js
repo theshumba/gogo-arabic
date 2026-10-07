@@ -1,3 +1,4 @@
+import {MARKET_ARRIVAL_DISTRICT} from './marketArrivalCurriculum.js';
 import {ARCHIVES_DISTRICT} from './archivesCurriculum.js';
 import {LIBRARY_WORLD_WORDS,LIBRARY_WORLD_FACTS} from './libraryWorldCurriculum.js';
 import {OBSERVATORY_DISTRICT} from './observatoryCurriculum.js';
@@ -13,6 +14,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  marketArrival:{...MARKET_ARRIVAL_DISTRICT,fact:'marketArrivalPassed',requires:['libraryMasterPassed','marketArrivalReady'],gate:'libraryMasterPassed',title:'Qasim’s Caravan Market trial',label:'Caravan Market',storyMessage:'Check the scales, confirm and dispatch both requests, then study Nawal’s four labels first.',after:'Qasim remembers the two checked consignments. Return to the customers and their racks, or take the western road to the Library.'},
   archives:{...ARCHIVES_DISTRICT,fact:'archivesPassed',requires:['observatoryPassed','archivesReady'],gate:'observatoryPassed',title:'Latif’s Archives trial',label:'Archives',storyMessage:'Restore the date edge, read and file both accounts, then study the four short records first.',after:'Latif remembers the filed account. Meet Ilyas at the folio in the scholar study for the Library challenge.'},
   libraryMaster:{words:LIBRARY_WORLD_WORDS,strong:.97,fact:'libraryMasterPassed',requires:LIBRARY_WORLD_FACTS,gate:'archivesPassed',title:'Ilyas’s Library scholar challenge',label:'Library scholar',storyMessage:'Pass all six Library district trials before meeting this world challenge.',after:'The Library scholar challenge is passed. Collect the second manuscript page from Ilyas’s folio. Return to the Library people and their work whenever you like.'},
   observatory:{...OBSERVATORY_DISTRICT,fact:'observatoryPassed',requires:['scriptPassed','observatoryReady'],gate:'scriptPassed',title:'Hani’s Observatory trial',label:'Observatory',storyMessage:'Compare the recorded views, publish the checked observations and study the four hamza examples first.',after:'Hani remembers your careful observations. Revisit the roof drawings, record desks or lodging whenever you like. Follow the eastern court road to the Archives.'},
@@ -31,6 +33,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  marketArrival:{id:'qasimdispatcher',activity:'market-dispatcher',map:'marketarrival',trial:true},
   archives:{id:'latifkeeper',activity:'archives-keeper',map:'archivegate',trial:true},
   libraryMaster:{id:'library-master-folio',activity:'archives-scholar',map:'archivestudy',trial:true},
   observatory:{id:'haniobserver',activity:'observatory-master',map:'observatorycourt',trial:true},

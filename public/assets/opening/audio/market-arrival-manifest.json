@@ -1,0 +1,226 @@
+{
+  "talab": {
+    "file": "talab.wav",
+    "ar": "طَلَبٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma طلب; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tard": {
+    "file": "tard.wav",
+    "ar": "طَرْدٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma طرد; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mizan": {
+    "file": "mizan.wav",
+    "ar": "مِيزَانٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ميزان; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wazn": {
+    "file": "wazn.wav",
+    "ar": "وَزْنٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma وزن; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tajir": {
+    "file": "tajir.wav",
+    "ar": "تَاجِرٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma تاجر; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "zabun": {
+    "file": "zabun.wav",
+    "ar": "زَبُونٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma زبون; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mustalim": {
+    "file": "mustalim.wav",
+    "ar": "مُسْتَلِمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مستلم; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mustawda": {
+    "file": "mustawda.wav",
+    "ar": "مُسْتَوْدَعٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مستودع; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "taslim": {
+    "file": "taslim.wav",
+    "ar": "تَسْلِيمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma تسليم; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kam": {
+    "file": "kam.wav",
+    "ar": "كَمْ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma كم; original teaching form and gloss; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maWhose": {
+    "file": "maWhose.wav",
+    "ar": "لِمَنْ هٰذَا الطَّلَبُ؟",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maCount": {
+    "file": "maCount.wav",
+    "ar": "كَمْ طَرْدًا فِي هٰذَا الطَّلَبِ؟",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maWhere": {
+    "file": "maWhere.wav",
+    "ar": "أَيْنَ الْمُسْتَلِمُ؟",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maConfirm": {
+    "file": "maConfirm.wav",
+    "ar": "مَا الطَّلَبُ؟",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maUsama": {
+    "file": "maUsama.wav",
+    "ar": "هٰذَا الطَّلَبُ لِأُسَامَةَ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maKamal": {
+    "file": "maKamal.wav",
+    "ar": "هٰذَا الطَّلَبُ لِكَمَالٍ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maThree": {
+    "file": "maThree.wav",
+    "ar": "فِي هٰذَا الطَّلَبِ ثَلَاثَةُ طُرُودٍ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maFive": {
+    "file": "maFive.wav",
+    "ar": "فِي هٰذَا الطَّلَبِ خَمْسَةُ طُرُودٍ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maHouse": {
+    "file": "maHouse.wav",
+    "ar": "الْمُسْتَلِمُ فِي الْبَيْتِ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maWarehouse": {
+    "file": "maWarehouse.wav",
+    "ar": "الْمُسْتَلِمُ فِي الْمُسْتَوْدَعِ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maUsamaReport": {
+    "file": "maUsamaReport.wav",
+    "ar": "هٰذَا الطَّلَبُ لِأُسَامَةَ. فِيهِ ثَلَاثَةُ طُرُودٍ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maKamalReport": {
+    "file": "maKamalReport.wav",
+    "ar": "هٰذَا الطَّلَبُ لِكَمَالٍ. فِيهِ خَمْسَةُ طُرُودٍ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maThreeShort": {
+    "file": "maThreeShort.wav",
+    "ar": "ثَلَاثَةُ طُرُودٍ",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maFiveShort": {
+    "file": "maFiveShort.wav",
+    "ar": "خَمْسَةُ طُرُودٍ",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maTrader": {
+    "file": "maTrader.wav",
+    "ar": "هٰذَا تَاجِرٌ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maCustomer": {
+    "file": "maCustomer.wav",
+    "ar": "هٰذَا زَبُونٌ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maBlue": {
+    "file": "maBlue.wav",
+    "ar": "هٰذَا طَرْدٌ أَزْرَقُ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maRed": {
+    "file": "maRed.wav",
+    "ar": "هٰذَا طَرْدٌ أَحْمَرُ.",
+    "source": "original fictional consignment exercise; docs/complete-game/caravan-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

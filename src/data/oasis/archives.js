@@ -103,6 +103,7 @@ export function archivesObjective(map,s=freshArchives(),facts={},campaign={pages
  if(s.phase==='reading')return 'Read the two dated accounts with Hisham in the gallery.';
  if(s.phase==='ordering')return 'Put yesterday’s and today’s records in order at the gallery timeline.';
  if(s.phase==='ready')return 'File the accurate account at the gate return cabinet.';
+ if(map==='librarymarketroad'&&facts.libraryMasterPassed&&campaign.pages?.includes('ancient_library'))return 'The eastern road leads to Qasim’s Caravan Market. The west road returns to the Archives.';
  if(facts.libraryMasterPassed)return campaign.pages?.includes('ancient_library')?'Your Library page is kept. Revisit the people, records and work you helped.':'Collect the second manuscript page from the scholar study folio.';
  if(facts.archivesPassed)return 'Meet Ilyas at the folio in the scholar study for the Library challenge.';
  return s.readings.length<4?'Study the four short records in the scholar’s study.':'Meet the keeper for the Archives word trial.';

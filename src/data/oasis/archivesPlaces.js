@@ -44,10 +44,11 @@ export const ARCHIVES_SPACES={
   table('library-master-folio-table',16,9),item('library-master-folio','archives-folio-closed',16,9,'library-master-folio-table','archives-scholar'),
   ...study('archivestudy',3,13),door('archive-study-return',12,15,'archivegate',45,29),
  ],[{id:'ilyasscholar',x:12,y:9,dir:'left',activity:'archives-reading'}]),
- librarymarketroad:{name:ARCHIVES_NAMES.librarymarketroad,districtId,w:64,h:42,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:8,y:29,dir:'right'},boundaryOpenings:[{x:0,y:26,w:9,h:8}],ground:ground(64,42,[[0,27,52,5],[26,12,5,20],[20,12,20,8]]),objects:[
+ librarymarketroad:{name:ARCHIVES_NAMES.librarymarketroad,districtId,w:64,h:42,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:8,y:29,dir:'right'},boundaryOpenings:[{x:0,y:26,w:9,h:8},{x:57,y:26,w:7,h:8}],ground:ground(64,42,[[0,27,64,5],[26,12,5,20],[20,12,20,8]]),objects:[
   ...[[19,13],[34,13]].map(([x,y],i)=>({id:'library-road-stone:'+i,kind:'rock',x,y,w:1,h:1})),
   art('library-road-rest-bench','scholars-bench',25,22,2),...study('librarymarketroad',27,18),...study('librarymarketroad',38,24,true),
   table('archive-margin-table',17,25),item('archive-margin-note','archives-before',17,25,'archive-margin-table','archives-discover'),
+  {id:'library-market-arrival',kind:'exit',x:58,y:29,solid:false,requires:['libraryMasterPassed'],requiresMasterPage:'ancient_library',pageGateMessage:'Collect the Library page from Ilyas’s folio before taking the Marketplace road.',gateMessage:'Pass Ilyas’s Library scholar challenge before following this road.',warp:{to:'marketarrival',x:30,y:28,dir:'up'}},
   {id:'library-road-return',kind:'exit',x:4,y:29,solid:false,warp:{to:'archivegate',x:54,y:32,dir:'left'}},
  ],people:[{id:'nadacourier',x:29,y:23,dir:'left',activity:'archives-road'}]},
 };

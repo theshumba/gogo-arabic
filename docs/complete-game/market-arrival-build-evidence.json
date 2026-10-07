@@ -1,0 +1,32 @@
+{
+  "browser": "Firefox",
+  "mode": "demo",
+  "trialControlsAreDemoBypasses": true,
+  "localProductionBuild": true,
+  "buildVersion": "25aa23368a61",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "twelveTurnsTwoActualRepeatsAndWrittenReplies": true,
+  "actualRenderedOwnerPositions": [
+    1,
+    0
+  ],
+  "allNativePlaces": 86,
+  "twoActualRequestVisitsAndPracticeBalance": true,
+  "wrongRecipientAndCountRecoveryAndPartialReload": true,
+  "dispatchChangesBothRecipientRacks": true,
+  "fourActualSupportedLabelExamples": true,
+  "rememberedReturnsRouteDiscoveryAndPersonalMark": true,
+  "independentSkipsRevealTrialReloadScopedReset": true,
+  "resetPreservesBothPages": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 1264,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "broaderRunContext": "Earlier district activities retain prior separate evidence; this run visits all 86 places and exercises the Caravan Market.",
+  "qualifiedLanguageAndHumanLearnerReview": "pending",
+  "driverCorrection": "An initial driver’s reload wait could finish before the reloaded screen mounted; its subsequent world tap timed out. The final run waits for the public Explore control, loading completion and the existing 100 ms settlement before approach. Runtime code and build were unchanged."
+}

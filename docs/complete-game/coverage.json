@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Eighty native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory and Archives are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Eighty-six native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -3573,6 +3573,10 @@
         ],
         "portals": [
           {
+            "id": "library-market-arrival",
+            "to": "desert_marketplace:arrival:arrival-yard"
+          },
+          {
             "id": "library-road-return",
             "to": "ancient_library:archives:archive-gate"
           }
@@ -3584,14 +3588,147 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:arrival:arrival-yard",
+        "districtId": "desert_marketplace:arrival",
+        "people": [
+          "qasimdispatcher"
+        ],
+        "portals": [
+          {
+            "id": "market-weigh-front:door:18",
+            "to": "desert_marketplace:arrival:weigh-house"
+          },
+          {
+            "id": "market-orders-front:door:46",
+            "to": "desert_marketplace:arrival:order-desk"
+          },
+          {
+            "id": "market-library-return",
+            "to": "ancient_library:archives:market-road"
+          },
+          {
+            "id": "market-cart-path",
+            "to": "desert_marketplace:arrival:cart-road"
+          }
+        ],
+        "supports": [
+          "market-study-table:marketarrival"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:arrival:cart-road",
+        "districtId": "desert_marketplace:arrival",
+        "people": [
+          "salmatrader"
+        ],
+        "portals": [
+          {
+            "id": "market-inn-front:door:18",
+            "to": "desert_marketplace:arrival:caravanserai"
+          },
+          {
+            "id": "market-home-front:door:39",
+            "to": "desert_marketplace:arrival:trader-home"
+          },
+          {
+            "id": "market-yard-return",
+            "to": "desert_marketplace:arrival:arrival-yard"
+          }
+        ],
+        "supports": [
+          "market-study-table:marketcartroad",
+          "market-route-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:arrival:weigh-house",
+        "districtId": "desert_marketplace:arrival",
+        "people": [
+          "imanweigher"
+        ],
+        "portals": [
+          {
+            "id": "market-weigh-return",
+            "to": "desert_marketplace:arrival:arrival-yard"
+          }
+        ],
+        "supports": [
+          "market-study-table:marketweighhouse",
+          "market-mark-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:arrival:order-desk",
+        "districtId": "desert_marketplace:arrival",
+        "people": [
+          "nawalscribe"
+        ],
+        "portals": [
+          {
+            "id": "market-orders-return",
+            "to": "desert_marketplace:arrival:arrival-yard"
+          }
+        ],
+        "supports": [
+          "market-order-table",
+          "market-study-table:marketorderdesk",
+          "market-reading-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:arrival:caravanserai",
+        "districtId": "desert_marketplace:arrival",
+        "people": [
+          "usamahost"
+        ],
+        "portals": [
+          {
+            "id": "market-inn-return",
+            "to": "desert_marketplace:arrival:cart-road"
+          }
+        ],
+        "supports": [
+          "market-inn-tea-table",
+          "market-study-table:marketcaravanserai"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:arrival:trader-home",
+        "districtId": "desert_marketplace:arrival",
+        "people": [
+          "kamaltrader"
+        ],
+        "portals": [
+          {
+            "id": "market-home-return",
+            "to": "desert_marketplace:arrival:cart-road"
+          }
+        ],
+        "supports": [
+          "market-study-table:markettraderhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "389 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School and twenty-nine Observatory and forty Archives models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "417 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School and twenty-nine Observatory and forty Archives and twenty-eight Caravan Market models. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -3873,6 +4010,40 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "marketArrival": {
+      "source": "src/data/oasis/marketArrivalPlaces.js",
+      "curriculum": "src/data/oasis/marketArrivalCurriculum.js",
+      "story": "src/data/oasis/marketArrival.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 10,
+      "newDefinitions": 10,
+      "nativeDistinctWords": 196,
+      "developmentModels": 28,
+      "save": "bounded additive oasisJourney.marketArrival; older backups default it",
+      "activities": [
+        "guarded Library pass and second-page road",
+        "two actual customer requests",
+        "loaded practice balance, recoverable wrong weight",
+        "twelve conversational turns, two actual repeated questions and later familiar writing",
+        "matching recipient and quantity before one dispatch",
+        "both recipient racks change and remember return",
+        "four supported label comparisons, route discovery and personal mark",
+        "independent demo skips, reveal, trial and scoped reset preserving both pages"
+      ],
+      "trial": "actual Library pass, dispatched consignments, four label studies, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/market-arrival-evidence.json",
+      "readerEvidence": "docs/complete-game/market-arrival-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/market-arrival-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/market-arrival-build-evidence.json",
+      "assessment": "original fictional consignments; no metrology, historical, speech or unfamiliar-transfer claim",
+      "remaining": [
+        "five further Marketplace districts and scholar/page",
+        "regional depth and worker routines",
+        "qualified/native and owner review"
+      ],
+      "releaseReady": false
+    },
     "libraryScholar": {
       "scholar": "Ilyas",
       "source": "src/data/oasis/libraryWorldCurriculum.js",
@@ -3892,7 +4063,8 @@
       "evidence": "docs/complete-game/archives-evidence.json",
       "readerEvidence": "docs/complete-game/archives-reader-evidence.json",
       "buildEvidence": "docs/complete-game/archives-build-evidence.json",
-      "regionalStoriesAndNextWorldComplete": false,
+      "regionalStoriesComplete": false,
+      "nextWorldNativeConnected": true,
       "nativeReview": "pending",
       "releaseReady": false
     },
@@ -4082,7 +4254,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Eighty native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "Eighty-six native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

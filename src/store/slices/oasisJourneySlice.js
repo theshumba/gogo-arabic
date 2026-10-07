@@ -1,3 +1,5 @@
+import {freshMarketArrival,applyMarketArrivalEvent,marketOrder,MARKET_READING,writtenMarketArrivalReply} from '../../data/oasis/marketArrival.js';
+import {rememberMarketArrival} from './openingSlice.js';
 import {freshArchives,applyArchivesEvent,archiveAccount,ARCHIVE_READING,ARCHIVE_STAMPS,writtenArchiveReply} from '../../data/oasis/archives.js';
 import {rememberArchives} from './openingSlice.js';
 import {freshObservatory,applyObservatoryEvent,observationOf,OBSERVATORY_MARKS,OBSERVATORY_PERSONAL,writtenObservatoryReply} from '../../data/oasis/observatory.js';
@@ -31,6 +33,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  marketArrivalEvent(state,{payload}) {applyMarketArrivalEvent(state.marketArrival??=freshMarketArrival(),payload,IS_DEMO);},
+  resetDemoMarketArrival(state) {if(IS_DEMO){state.marketArrival=freshMarketArrival();state.campaign.arrivals=state.campaign.arrivals.filter(w=>w!=='desert_marketplace');}},
   archivesEvent(state,{payload}) {applyArchivesEvent(state.archives??=freshArchives(),payload,IS_DEMO);},
   resetDemoArchives(state) {if(IS_DEMO)state.archives=freshArchives();},
   resetDemoLibraryScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='ancient_library');c.pages=c.pages.filter(w=>w!=='ancient_library');}},
@@ -364,6 +368,7 @@ export const campaignCommand=(event)=>(dispatch,getState)=>{
   if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='meet'&&event.world==='ancient_library'&&o.map==='archivestudy')dispatch(slice.actions.campaignEvent({type:'meet',world:event.world}));
   if(event?.type==='page'&&event.world==='ancient_library'&&o.map==='archivestudy'&&(IS_DEMO||o.facts.libraryMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
+  if(event?.type==='arrive'&&event.world==='desert_marketplace'&&o.map==='marketarrival'&&(IS_DEMO||o.facts.libraryMasterPassed&&c.pages.includes('ancient_library')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
   if(event?.type==='arrive'&&event.world==='ancient_library'&&o.map==='librarycourt'&&(IS_DEMO||c.pages.includes('oasis_village')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
 };
 
@@ -488,4 +493,26 @@ export const archivesCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.archivesEvent(canonical));
  const next=getState().oasisJourney.archives;
  if(!IS_DEMO&&next.phase==='filed'&&next.readings.length===4)dispatch(rememberArchives());
+};
+
+export const {resetDemoMarketArrival}=slice.actions;
+export const marketArrivalCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.marketArrival||freshMarketArrival();
+ if(!event||!IS_DEMO&&(!o.facts.libraryMasterPassed||!state.oasisJourney.campaign.pages.includes('ancient_library')))return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),a=marketOrder(s),r=MARKET_READING.find(r=>r.id===event.id);
+ let allowed=false;
+ if(['start','dispatch','sort'].includes(event.type)&&o.map==='marketarrival')allowed=true;
+ if(event.type==='inspect'&&o.map===({usama:'marketcaravanserai',kamal:'markettraderhome'})[event.id])allowed=true;
+ if(['load','balance'].includes(event.type)&&o.map==='marketweighhouse'&&taught(['mizan','wazn']))allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&o.map==='marketorderdesk'&&a&&taught(a.words))allowed=true;
+ if(event.type==='return'&&o.map===({usama:'marketcaravanserai',kamal:'markettraderhome'})[event.id])allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='marketorderdesk'&&r&&taught(r.words))allowed=true;
+ if(event.type==='mark'&&o.map==='marketweighhouse'&&['red','blue'].includes(event.id)&&taught(['tard','color_'+event.id]))allowed=true;
+ if(event.type==='discover'&&o.map==='marketcartroad')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenMarketArrivalReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.marketArrivalEvent(canonical));
+ const next=getState().oasisJourney.marketArrival;
+ if(!IS_DEMO&&next.phase==='dispatched'&&next.readings.length===4)dispatch(rememberMarketArrival());
 };

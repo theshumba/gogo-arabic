@@ -720,6 +720,13 @@ G_CAST['abir_conservator'] = dict(G_CAST['najwa_writer'], head='hijab', h=(114,1
 G_CAST['ilyas_scholar'] = dict(G_CAST['ibrahim_librarian'], head='kufi', g=(169,156,126), G=(113,99,72), extras=['front','belt'])
 G_CAST['nada_courier'] = dict(G_CAST['wafa_learner'], head='khimar', h=(145,128,164), H=(92,77,113), g=(155,125,92), G=(102,76,49), extras=['khimar','front'])
 
+G_CAST['qasim_dispatcher'] = dict(G_CAST['rashid_captain'], head='turban', h=(201,178,136), H=(146,119,77), g=(112,89,136), G=(73,55,94), extras=['imamah_tail','belt'])
+G_CAST['iman_weigher'] = dict(G_CAST['abir_conservator'], head='wrap', h=(186,152,87), H=(126,96,49), g=(80,125,116), G=(45,82,72), extras=['pin','belt'])
+G_CAST['nawal_scribe'] = dict(G_CAST['farah_archivist'], head='hijab', h=(143,161,182), H=(91,109,132), g=(154,103,89), G=(103,60,48), extras=['pin','front'])
+G_CAST['salma_trader'] = dict(G_CAST['salwa_binder'], head='khimar', h=(171,137,151), H=(115,83,97), g=(104,137,96), G=(60,89,54), extras=['khimar','belt'])
+G_CAST['usama_host'] = dict(G_CAST['basil_indexer'], head='ghutra', h=(221,208,171), H=(164,148,108), g=(130,98,76), G=(83,58,40), extras=['front','belt'])
+G_CAST['kamal_trader'] = dict(G_CAST['mazin_writer'], head='kufi', h=(164,174,145), H=(105,119,86), g=(115,128,158), G=(67,79,109), extras=['belt'])
+
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 
