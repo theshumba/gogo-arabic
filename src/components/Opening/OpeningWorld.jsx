@@ -1,6 +1,8 @@
 import ScholarsMoment from './ScholarsMoment.jsx';
 import { SCHOLARS_PLACE_NAMES } from '../../data/oasis/scholarsPlaces.js';
+import { SCHOLARS_DISTRICT } from '../../data/oasis/scholarsCurriculum.js';
 import { scholarsObjective } from '../../data/oasis/scholars.js';
+import { NATIVE_TRIAL_MOMENTS } from '../../data/oasis/districtTrials.js';
 import { resetDemoScholars } from '../../store/slices/oasisJourneySlice.js';
 import { resetDemoScholarsChecks } from '../../store/slices/demoSlice.js';
 import SoukMoment from './SoukMoment.jsx';
@@ -80,7 +82,7 @@ export default function OpeningWorld() {
   useEffect(() => {
     if (!IS_DEMO) dispatch(startOpening());
     const interacted = (target) => { setMoment(target); setLetter(target.demoLetter ?? null); };
-    const loaded = () => { setReady(true); if (!IS_DEMO && store.getState().opening.trial?.status === 'active') setMoment(store.getState().opening.trial.district === 'souk' ? {id:'hassan',activity:'souk-trader',map:'souksquare',trial:true} : store.getState().opening.trial.district === 'spring' ? { id: 'khadija', activity: 'spring-healer', map: 'springpool', trial: true } : store.getState().opening.trial.district === 'groves' ? { id: 'omar', activity: 'grove-farmer', map: 'datefarm', trial: true } : { id: 'tariq', map: 'village' }); };
+    const loaded = () => { setReady(true); const trial=store.getState().opening.trial; if (!IS_DEMO && trial?.status === 'active') setMoment(NATIVE_TRIAL_MOMENTS[trial.district || 'village'] || NATIVE_TRIAL_MOMENTS.village); };
     const failed = ({ message }) => setError(message);
     EventBus.on(EVENTS.OPENING_INTERACT, interacted);
     EventBus.on(EVENTS.OPENING_READY, loaded);
@@ -184,6 +186,7 @@ export default function OpeningWorld() {
       <h2>Your words</h2>{journal}<SpringJournal spring={journey.spring} /><SoukJournal souk={journey.souk} /><ScholarsJournal scholars={journey.scholars} /><p>Village trial: {progress.taught} of 16 taught. {progress.strong} strong in independent review.</p>
       {facts.roadOpen && <p>Spring trial: {springProgress(opening).taught} of 20 taught. {springProgress(opening).strong} strong in independent review.</p>}
       {facts.roadOpen && <p>Groves trial: {groveProgress(opening).taught} of 20 taught. {groveProgress(opening).strong} strong in independent review.</p>}
+      {facts.soukPassed && <p>Quarter trial: {openingProgress(opening,Date.now(),SCHOLARS_DISTRICT).taught} of 20 taught. {openingProgress(opening,Date.now(),SCHOLARS_DISTRICT).strong} strong in independent review.</p>}
       <label><input type="checkbox" checked={opening.showSupport} onChange={(event) => dispatch(setOpeningSupport(event.target.checked))} /> Show pronunciation support</label>
       <div className={styles.wordList}>{Object.entries(opening.words).filter(([, word]) => word.heardAt).map(([id, word]) => <div key={id}>
         <span lang="ar" dir="rtl">{NORMAL_WORDS[id]?.ar}</span><span>{NORMAL_WORDS[id]?.en}</span><span>{word.taughtAt ? 'Taught' : 'Heard'}</span>

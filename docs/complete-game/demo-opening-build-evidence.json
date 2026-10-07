@@ -2,7 +2,7 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 1406,
+  "openingArtAndVoiceRequests": 1570,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
   "cachedRevalidations": 0,
@@ -52,6 +52,7 @@
   "productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal": true,
   "productionScholarsWritingDotAndClear": true,
   "productionTownRecordsArbitraryWritingSitePaperSkipReportReloadResetAndReveal": true,
+  "productionGazelleGhaynAndQuarterTrialSkipReloadAndReset": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -64,5 +65,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "862f6f6643af"
+  "builtGameHash": "5be14f9770ef"
 }

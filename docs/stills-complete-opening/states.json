@@ -1552,6 +1552,14 @@
       "dir": "up"
     }
   },
+  "school-gazelle": {
+    "map": "schoolgarden",
+    "player": {
+      "x": 24,
+      "y": 24,
+      "dir": "up"
+    }
+  },
   "town-record-well": {
     "map": "village",
     "facts": {

@@ -14,7 +14,7 @@ export default function NativeWord({ id, map, audio, onDone, onClose, scope = 'g
   const opening = useSelector((state) => state.opening), demo = useSelector((state) => state.demo);
   const [stage, setStage] = useState('main'), [step, setStep] = useState(null), [error, setError] = useState('');
   const known = Object.fromEntries(LETTERS.filter((item) => ['opening', 'road', 'groves', 'spring', 'souk', 'scholars'].some((prefix) => demo.completedChecks[`${prefix}:letter:${item.letter}`])).map((item) => [item.letter, true]));
-  const eligible = IS_DEMO ? demo.profile === 'beginner' && nativeLetterFor(id, known) : nextOpeningLetter(opening, id);
+  const eligible = IS_DEMO ? demo.profile === 'beginner' && (nativeLetterFor(id, known) || LETTERS.find((item) => item.word === id && !known[item.letter])) : nextOpeningLetter(opening, id);
   const finish = () => { onDone?.(); if (eligible) { setStep(eligible); setStage('letter'); } else onClose(); };
   if (stage === 'letter') return IS_DEMO ? <><h2>One new letter</h2><p className={styles.arabic} lang="ar" dir="rtl" dangerouslySetInnerHTML={{ __html: litWord(WORDS[id].ar, step.letter) }} /><p>{step.tip}</p>
     <button onClick={() => audio.play(step.sound).catch((failure) => setError(failure.message))}>Hear this letter</button><p role="status">{error}</p>

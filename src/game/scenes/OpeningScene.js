@@ -249,7 +249,7 @@ export class OpeningScene extends Phaser.Scene {
   }
   update(_time, delta) {
     if (!this.walker || this.loadFailed) return;
-    for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : Math.floor(_time / 240) % item.frames);
+    for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : Math.floor(_time / (item.frameMs || 240)) % item.frames);
     if (this.frozen) { this.refreshLife(); this.drawPlayer(); return; }
     if (!document.hidden) this.timeSystem.update(_time, Math.min(delta, 50));
     this.refreshLife();

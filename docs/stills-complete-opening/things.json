@@ -75192,6 +75192,24 @@
           "note": "support=ground; layer=240"
         },
         {
+          "name": "gazelle-plants",
+          "kind": "flower",
+          "x": 23.0,
+          "y": 23.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "garden-gazelle",
+          "kind": "scholars-gazelle",
+          "x": 24.0,
+          "y": 22.0,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=384"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -76074,6 +76092,24 @@
           "w": 2.0,
           "h": 1.0,
           "note": "support=ground; layer=240"
+        },
+        {
+          "name": "gazelle-plants",
+          "kind": "flower",
+          "x": 23.0,
+          "y": 23.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "garden-gazelle",
+          "kind": "scholars-gazelle",
+          "x": 24.0,
+          "y": 22.0,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=384"
         },
         {
           "name": "boundary",
@@ -76960,6 +76996,24 @@
           "note": "support=ground; layer=240"
         },
         {
+          "name": "gazelle-plants",
+          "kind": "flower",
+          "x": 23.0,
+          "y": 23.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "garden-gazelle",
+          "kind": "scholars-gazelle",
+          "x": 24.0,
+          "y": 22.0,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=384"
+        },
+        {
           "name": "boundary",
           "kind": "palm",
           "x": -2.0,
@@ -77842,6 +77896,24 @@
           "w": 2.0,
           "h": 1.0,
           "note": "support=ground; layer=240"
+        },
+        {
+          "name": "gazelle-plants",
+          "kind": "flower",
+          "x": 23.0,
+          "y": 23.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "garden-gazelle",
+          "kind": "scholars-gazelle",
+          "x": 24.0,
+          "y": 22.0,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=384"
         },
         {
           "name": "boundary",
@@ -114483,6 +114555,908 @@
           "kind": "player",
           "x": 9,
           "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "school-gazelle-laptop.png": {
+      "label": "The school garden, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        232,
+        288
+      ],
+      "things": [
+        {
+          "name": "scholar-home-front",
+          "kind": "souk-house-b",
+          "x": 24.625,
+          "y": 6.1875,
+          "w": 4.75,
+          "h": 4.8125,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "garden-palm:0",
+          "kind": "palm",
+          "x": 4.5,
+          "y": 4.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "garden-palm:1",
+          "kind": "palm",
+          "x": 17.5,
+          "y": 3.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=112"
+        },
+        {
+          "name": "garden-palm:2",
+          "kind": "palm",
+          "x": 33.5,
+          "y": 17.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=336"
+        },
+        {
+          "name": "garden-palm:3",
+          "kind": "palm",
+          "x": 17.5,
+          "y": 20.0,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=384"
+        },
+        {
+          "name": "notes-table:schoolgarden",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 17.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=304"
+        },
+        {
+          "name": "notes:schoolgarden",
+          "kind": "journal",
+          "x": 20.5,
+          "y": 17.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:schoolgarden; layer=305"
+        },
+        {
+          "name": "garden-earth-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 10.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=192"
+        },
+        {
+          "name": "garden-earth-globe",
+          "kind": "scholars-globe",
+          "x": 15.5,
+          "y": 9.3125,
+          "w": 1.5,
+          "h": 1.75,
+          "note": "support=garden-earth-table; layer=193"
+        },
+        {
+          "name": "garden-bench",
+          "kind": "scholars-bench",
+          "x": 30.0,
+          "y": 14.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "gazelle-plants",
+          "kind": "flower",
+          "x": 23.0,
+          "y": 23.0,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "garden-gazelle",
+          "kind": "scholars-gazelle",
+          "x": 24.0,
+          "y": 22.0,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=384"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -2.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 0.125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 2.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 3.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 4.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 6.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 7.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 8.25,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 9.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 10.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 12.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 14.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 15.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 16.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 17.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 18.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 19.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 20.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 21.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 22.1875,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 23.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 24.0625,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 26.3125,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 27.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 28.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 29.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 30.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 31.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 32.0,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "acacia",
+          "x": 34.25,
+          "y": -2.125,
+          "w": 5.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 36.125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 38.3125,
+          "y": -2.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=30"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 39.5,
+          "y": -1.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=18"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.625,
+          "y": -0.125,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=62"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 1.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.6875,
+          "y": 2.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=94"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": 4.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.6875,
+          "y": 4.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=126"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.5,
+          "y": 5.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.6875,
+          "y": 6.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=158"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.375,
+          "y": 8.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.75,
+          "y": 7.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=190"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.75,
+          "y": 9.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=222"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.875,
+          "y": 11.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=254"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.625,
+          "y": 13.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=286"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.9375,
+          "y": 16.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=318"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.9375,
+          "y": 17.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=350"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.375,
+          "y": 19.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 37.8125,
+          "y": 20.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=382"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": -0.4375,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.625,
+          "y": 21.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=414"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.5,
+          "y": 24.875,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=446"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 37.8125,
+          "y": 23.875,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=446"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": -0.25,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 1.6875,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 3.8125,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 5.8125,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 7.5,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 9.625,
+          "y": 28.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 11.5,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 13.75,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 15.75,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 17.5625,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 19.8125,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 21.8125,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 23.5625,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 25.75,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 27.8125,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 29.75,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm",
+          "x": 31.8125,
+          "y": 25.375,
+          "w": 3.0,
+          "h": 4.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 33.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "palm-small",
+          "x": 35.625,
+          "y": 26.375,
+          "w": 2.0,
+          "h": 3.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "boundary",
+          "kind": "rock-big",
+          "x": 37.8125,
+          "y": 28.375,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=470"
+        },
+        {
+          "name": "school-bed:0",
+          "kind": "garden",
+          "x": 8,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "school-bed:1",
+          "kind": "garden",
+          "x": 8,
+          "y": 20,
+          "w": 5,
+          "h": 3,
+          "note": "shared ground bounds; jump=none"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 24,
+          "y": 23.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"

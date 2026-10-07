@@ -2,6 +2,7 @@ const districtId='oasis_village:scholars_quarter';
 export const SCHOLARS_MAP_IDS=Object.fromEntries([['scholarscourtyard','mosque-courtyard'],['schoolgarden','school-garden'],['kuttab','kuttab'],['ibrahimlibrary','ibrahim-library'],['scholarhome','scholar-house'],['writingroom','writing-room']].map(([id,slug]) => [id,`${districtId}:${slug}`]));
 export const SCHOLARS_PLACE_NAMES={scholarscourtyard:'The Scholars’ courtyard',schoolgarden:'The school garden',kuttab:'The letter school',ibrahimlibrary:'Ibrahim’s library',scholarhome:'Ibrahim’s home',writingroom:'The town-record writing room'};
 export const SCHOLARS_ART={
+  'scholars-gazelle':{w:128,h:32,original:'scripts/build-scholars-assets.py',review:'pending-owner-review; original native pixel grids, not Kenmi art'},
   ...Object.fromEntries([['bench',32,16],['mosque',80,112],['minaret',32,111],['house-small',60,75],['house-2story-a',76,107]].map(([name,w,h]) => [`scholars-${name}`,{w,h,existing:`public/assets/vectoraith/${name}.png`}])),
   ...Object.fromEntries([['board',80,40],['gold',12,10],['book',12,10],['pen',12,10],['globe',24,28],['road',48,32],['shade',48,32],['label-blank',12,10],['label-book',12,10],['label-pen',12,10],['label-gold',12,10],['paper',12,10],['name',12,10],['record-well',12,10],['record-market',12,10],['record-school',12,10]].map(([name,w,h]) => [`scholars-${name}`,{w,h,original:'scripts/build-scholars-assets.py'}])),
 };
@@ -37,6 +38,8 @@ export const SCHOLARS_SPACES={
     ...[[5,7],[18,6],[34,20],[18,23]].map(([x,y],i) => ({id:`garden-palm:${i}`,kind:'palm',x,y,w:2,word:'nakhla',activity:'scholars-word'})),
     ...notes(20,18,'schoolgarden'),table('garden-earth-table',15,11),item('garden-earth-globe','scholars-globe',15,11,'garden-earth-table','ard'),
     art('garden-bench','scholars-bench',30,14,2),exit('courtyard-return',2,16,'scholarscourtyard',52,23,'left'),
+    {id:'gazelle-plants',kind:'flowers',x:23,y:23,solid:false},
+    art('garden-gazelle','scholars-gazelle',24,23,2,1,{frames:4,animated:true,frameMs:1600,word:'ghazal',activity:'scholars-word',look:'A gazelle pauses beside the garden’s low plants. Leave it space as you look.'}),
   ],people:[]},
   kuttab:inside('kuttab',16,12,{x:8,y:9,dir:'up'},[
     art('letter-board','scholars-board',5,1,5,3,{solid:false,ground:true,activity:'scholars-board'}),

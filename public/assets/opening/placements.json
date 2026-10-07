@@ -51,7 +51,13 @@
     "clothWhite": "#f5edd8",
     "clothBlack": "#2e2932",
     "moonLight": "#f5edd8",
-    "nightSky": "#26334c"
+    "nightSky": "#26334c",
+    "animalTan": "#d6a069",
+    "animalLight": "#f0c48e",
+    "animalBelly": "#f5edd8",
+    "animalShade": "#a9714c",
+    "animalLine": "#493025",
+    "animalHorn": "#6e523c"
   },
   "assets": {
     "acacia": {
@@ -447,6 +453,13 @@
       "h": 10,
       "original": "scripts/build-scholars-assets.py",
       "path": "assets/opening/scholars-book.png"
+    },
+    "scholars-gazelle": {
+      "w": 128,
+      "h": 32,
+      "original": "scripts/build-scholars-assets.py",
+      "review": "pending-owner-review; original native pixel grids, not Kenmi art",
+      "path": "assets/opening/scholars-gazelle.png"
     },
     "scholars-globe": {
       "w": 24,
@@ -18106,7 +18119,8 @@
           "height": 80,
           "depth": 112,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "stepping-stone:0:27",
@@ -25050,7 +25064,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "outer-curtain:1:6",
@@ -25062,7 +25077,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "outer-curtain:2:7",
@@ -25074,7 +25090,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "outer-curtain:3:8",
@@ -25086,7 +25103,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "outer-curtain:4:9",
@@ -25098,7 +25116,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "outer-curtain:5:10",
@@ -25110,7 +25129,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "outer-curtain:6:11",
@@ -25122,7 +25142,8 @@
           "height": 16,
           "depth": 208,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         }
       ],
       "collision": [
@@ -25535,7 +25556,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:1:6",
@@ -25547,7 +25569,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:2:7",
@@ -25559,7 +25582,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:3:8",
@@ -25571,7 +25595,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:4:9",
@@ -25583,7 +25608,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:5:10",
@@ -25595,7 +25621,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:6:11",
@@ -25607,7 +25634,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:7:12",
@@ -25619,7 +25647,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         },
         {
           "id": "inner-curtain:8:13",
@@ -25631,7 +25660,8 @@
           "height": 16,
           "depth": 240,
           "frames": 3,
-          "animated": true
+          "animated": true,
+          "frameMs": 240
         }
       ],
       "collision": [
@@ -36922,7 +36952,31 @@
           "frames": 1
         },
         {
-          "id": "boundary:10",
+          "id": "gazelle-plants:10",
+          "objectId": "gazelle-plants",
+          "asset": "flower",
+          "x": 368,
+          "y": 368,
+          "width": 16,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "garden-gazelle:11",
+          "objectId": "garden-gazelle",
+          "asset": "scholars-gazelle",
+          "x": 384,
+          "y": 352,
+          "width": 32,
+          "height": 32,
+          "depth": 384,
+          "frames": 4,
+          "animated": true,
+          "frameMs": 1600
+        },
+        {
+          "id": "boundary:12",
           "objectId": "boundary",
           "asset": "palm",
           "x": -32,
@@ -36934,7 +36988,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:11",
+          "id": "boundary:13",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -36946,7 +37000,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:12",
+          "id": "boundary:14",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 2,
@@ -36958,7 +37012,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:13",
+          "id": "boundary:15",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 24,
@@ -36970,7 +37024,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:14",
+          "id": "boundary:16",
           "objectId": "boundary",
           "asset": "palm",
           "x": 36,
@@ -36982,7 +37036,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:15",
+          "id": "boundary:17",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 56,
@@ -36994,7 +37048,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:16",
+          "id": "boundary:18",
           "objectId": "boundary",
           "asset": "palm",
           "x": 64,
@@ -37006,7 +37060,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:17",
+          "id": "boundary:19",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 88,
@@ -37018,7 +37072,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:18",
+          "id": "boundary:20",
           "objectId": "boundary",
           "asset": "palm",
           "x": 100,
@@ -37030,34 +37084,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:19",
-          "objectId": "boundary",
-          "asset": "palm-small",
-          "x": 120,
-          "y": -30,
-          "width": 32,
-          "height": 48,
-          "depth": 18,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:20",
-          "objectId": "boundary",
-          "asset": "palm",
-          "x": 132,
-          "y": -34,
-          "width": 48,
-          "height": 64,
-          "depth": 30,
-          "frames": 1,
-          "boundary": true
-        },
-        {
           "id": "boundary:21",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 152,
+          "x": 120,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37069,7 +37099,7 @@
           "id": "boundary:22",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 165,
+          "x": 132,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37081,7 +37111,7 @@
           "id": "boundary:23",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 184,
+          "x": 152,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37093,7 +37123,7 @@
           "id": "boundary:24",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 194,
+          "x": 165,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37105,7 +37135,7 @@
           "id": "boundary:25",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 216,
+          "x": 184,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37117,7 +37147,7 @@
           "id": "boundary:26",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 227,
+          "x": 194,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37129,7 +37159,7 @@
           "id": "boundary:27",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 248,
+          "x": 216,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37141,7 +37171,7 @@
           "id": "boundary:28",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 258,
+          "x": 227,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37153,7 +37183,7 @@
           "id": "boundary:29",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 280,
+          "x": 248,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37165,7 +37195,7 @@
           "id": "boundary:30",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 289,
+          "x": 258,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37177,7 +37207,7 @@
           "id": "boundary:31",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 312,
+          "x": 280,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37189,7 +37219,7 @@
           "id": "boundary:32",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 323,
+          "x": 289,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37201,7 +37231,7 @@
           "id": "boundary:33",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 344,
+          "x": 312,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37213,7 +37243,7 @@
           "id": "boundary:34",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 355,
+          "x": 323,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37225,7 +37255,7 @@
           "id": "boundary:35",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 376,
+          "x": 344,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37237,7 +37267,7 @@
           "id": "boundary:36",
           "objectId": "boundary",
           "asset": "palm",
-          "x": 385,
+          "x": 355,
           "y": -34,
           "width": 48,
           "height": 64,
@@ -37249,7 +37279,7 @@
           "id": "boundary:37",
           "objectId": "boundary",
           "asset": "palm-small",
-          "x": 408,
+          "x": 376,
           "y": -30,
           "width": 32,
           "height": 48,
@@ -37259,6 +37289,30 @@
         },
         {
           "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 385,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 408,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 421,
@@ -37270,7 +37324,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:39",
+          "id": "boundary:41",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 440,
@@ -37282,7 +37336,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:40",
+          "id": "boundary:42",
           "objectId": "boundary",
           "asset": "palm",
           "x": 453,
@@ -37294,7 +37348,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:41",
+          "id": "boundary:43",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 472,
@@ -37306,7 +37360,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:42",
+          "id": "boundary:44",
           "objectId": "boundary",
           "asset": "palm",
           "x": 485,
@@ -37318,7 +37372,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:43",
+          "id": "boundary:45",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 504,
@@ -37330,7 +37384,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:44",
+          "id": "boundary:46",
           "objectId": "boundary",
           "asset": "palm",
           "x": 512,
@@ -37342,7 +37396,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:45",
+          "id": "boundary:47",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 536,
@@ -37354,7 +37408,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:46",
+          "id": "boundary:48",
           "objectId": "boundary",
           "asset": "acacia",
           "x": 548,
@@ -37366,7 +37420,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:47",
+          "id": "boundary:49",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 568,
@@ -37378,7 +37432,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:48",
+          "id": "boundary:50",
           "objectId": "boundary",
           "asset": "palm",
           "x": 578,
@@ -37390,7 +37444,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:49",
+          "id": "boundary:51",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 600,
@@ -37402,7 +37456,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:50",
+          "id": "boundary:52",
           "objectId": "boundary",
           "asset": "palm",
           "x": 613,
@@ -37414,7 +37468,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:51",
+          "id": "boundary:53",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 632,
@@ -37426,7 +37480,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:52",
+          "id": "boundary:54",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -37438,7 +37492,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:53",
+          "id": "boundary:55",
           "objectId": "boundary",
           "asset": "palm",
           "x": 602,
@@ -37450,7 +37504,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:54",
+          "id": "boundary:56",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -37462,7 +37516,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:55",
+          "id": "boundary:57",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 603,
@@ -37474,7 +37528,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:56",
+          "id": "boundary:58",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -37486,7 +37540,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:57",
+          "id": "boundary:59",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 603,
@@ -37498,7 +37552,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:58",
+          "id": "boundary:60",
           "objectId": "boundary",
           "asset": "palm",
           "x": -8,
@@ -37510,7 +37564,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:59",
+          "id": "boundary:61",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 603,
@@ -37522,7 +37576,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:60",
+          "id": "boundary:62",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -6,
@@ -37534,7 +37588,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:61",
+          "id": "boundary:63",
           "objectId": "boundary",
           "asset": "palm",
           "x": 604,
@@ -37546,7 +37600,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:62",
+          "id": "boundary:64",
           "objectId": "boundary",
           "asset": "palm",
           "x": 604,
@@ -37558,7 +37612,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:63",
+          "id": "boundary:65",
           "objectId": "boundary",
           "asset": "palm",
           "x": 606,
@@ -37570,7 +37624,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:64",
+          "id": "boundary:66",
           "objectId": "boundary",
           "asset": "palm",
           "x": 602,
@@ -37582,7 +37636,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:65",
+          "id": "boundary:67",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 607,
@@ -37594,7 +37648,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:66",
+          "id": "boundary:68",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -37606,7 +37660,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:67",
+          "id": "boundary:69",
           "objectId": "boundary",
           "asset": "palm",
           "x": 607,
@@ -37618,7 +37672,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:68",
+          "id": "boundary:70",
           "objectId": "boundary",
           "asset": "palm",
           "x": -6,
@@ -37630,7 +37684,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:69",
+          "id": "boundary:71",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 605,
@@ -37642,7 +37696,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:70",
+          "id": "boundary:72",
           "objectId": "boundary",
           "asset": "palm",
           "x": -7,
@@ -37654,7 +37708,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:71",
+          "id": "boundary:73",
           "objectId": "boundary",
           "asset": "palm",
           "x": 602,
@@ -37666,7 +37720,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:72",
+          "id": "boundary:74",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -8,
@@ -37678,7 +37732,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:73",
+          "id": "boundary:75",
           "objectId": "boundary",
           "asset": "palm",
           "x": 605,
@@ -37690,7 +37744,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:74",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": -4,
@@ -37702,7 +37756,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:75",
+          "id": "boundary:77",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 27,
@@ -37714,7 +37768,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:76",
+          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "palm",
           "x": 61,
@@ -37726,7 +37780,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:77",
+          "id": "boundary:79",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 93,
@@ -37738,7 +37792,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:78",
+          "id": "boundary:80",
           "objectId": "boundary",
           "asset": "palm",
           "x": 120,
@@ -37750,7 +37804,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:79",
+          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 154,
@@ -37762,7 +37816,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:80",
+          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 184,
@@ -37774,7 +37828,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:81",
+          "id": "boundary:83",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 220,
@@ -37786,7 +37840,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:82",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "palm",
           "x": 252,
@@ -37798,7 +37852,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:83",
+          "id": "boundary:85",
           "objectId": "boundary",
           "asset": "palm",
           "x": 281,
@@ -37810,7 +37864,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:84",
+          "id": "boundary:86",
           "objectId": "boundary",
           "asset": "palm",
           "x": 317,
@@ -37822,7 +37876,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:85",
+          "id": "boundary:87",
           "objectId": "boundary",
           "asset": "palm",
           "x": 349,
@@ -37834,7 +37888,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:86",
+          "id": "boundary:88",
           "objectId": "boundary",
           "asset": "palm",
           "x": 377,
@@ -37846,7 +37900,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:87",
+          "id": "boundary:89",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 412,
@@ -37858,7 +37912,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:88",
+          "id": "boundary:90",
           "objectId": "boundary",
           "asset": "palm",
           "x": 445,
@@ -37870,7 +37924,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:91",
           "objectId": "boundary",
           "asset": "palm",
           "x": 476,
@@ -37882,7 +37936,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:90",
+          "id": "boundary:92",
           "objectId": "boundary",
           "asset": "palm",
           "x": 509,
@@ -37894,7 +37948,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:91",
+          "id": "boundary:93",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 538,
@@ -37906,7 +37960,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:92",
+          "id": "boundary:94",
           "objectId": "boundary",
           "asset": "palm-small",
           "x": 570,
@@ -37918,7 +37972,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:93",
+          "id": "boundary:95",
           "objectId": "boundary",
           "asset": "rock-big",
           "x": 605,
@@ -37998,6 +38052,13 @@
           "id": "garden-bench",
           "x": 30,
           "y": 14,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "garden-gazelle",
+          "x": 24,
+          "y": 23,
           "width": 2,
           "height": 1
         }
@@ -38231,6 +38292,40 @@
             "x": 2,
             "y": 16,
             "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "gazelle-plants",
+          "kind": "flowers",
+          "x": 23,
+          "y": 23,
+          "solid": false,
+          "bounds": {
+            "x": 23,
+            "y": 23,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-gazelle",
+          "kind": "native-art",
+          "asset": "scholars-gazelle",
+          "x": 24,
+          "y": 23,
+          "w": 2,
+          "h": 1,
+          "frames": 4,
+          "animated": true,
+          "frameMs": 1600,
+          "word": "ghazal",
+          "activity": "scholars-word",
+          "look": "A gazelle pauses beside the garden’s low plants. Leave it space as you look.",
+          "bounds": {
+            "x": 24,
+            "y": 23,
+            "width": 2,
             "height": 1
           }
         }
@@ -41446,6 +41541,15 @@
     "waraqa": {
       "asset": "scholars-paper",
       "crop": null
+    },
+    "ghazal": {
+      "asset": "scholars-gazelle",
+      "crop": [
+        0,
+        0,
+        32,
+        32
+      ]
     }
   }
 }

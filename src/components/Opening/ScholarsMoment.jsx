@@ -12,17 +12,19 @@ import OpeningSpeech from './OpeningSpeech.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
 import styles from './OpeningWorld.module.css';
 import TownRecordsMoment from './TownRecordsMoment.jsx';
+import DistrictTrial from './DistrictTrial.jsx';
 import { townRecordsCommand } from '../../store/slices/oasisJourneySlice.js';
 
 export default function ScholarsMoment({moment,audio,onClose}) {
   const dispatch=useDispatch(),opening=useSelector((s) => s.opening),demo=useSelector((s) => s.demo),scholars=useSelector((s) => s.oasisJourney.scholars||freshScholars());
-  const [word,setWord]=useState(null),[study,setStudy]=useState(moment.activity==='scholars-study'?moment.study:null),[panel,setPanel]=useState(moment.activity),[text,setText]=useState(''),[label,setLabel]=useState(moment.label||'book'),[note,setNote]=useState(''),[busy,setBusy]=useState(false),[speech,setSpeech]=useState(null),[verse,setVerse]=useState(null);
+  const [word,setWord]=useState(null),[study,setStudy]=useState(moment.activity==='scholars-study'?moment.study:null),[panel,setPanel]=useState(moment.activity),[text,setText]=useState(''),[label,setLabel]=useState(moment.label||'book'),[note,setNote]=useState(''),[busy,setBusy]=useState(false),[speech,setSpeech]=useState(null),[verse,setVerse]=useState(null),[trial,setTrial]=useState(Boolean(moment.trial));
   const alive=useRef(true),locked=useRef(false);
   useEffect(() => {alive.current=true;return () => {alive.current=false;audio.stop();};},[audio]);
   const play=async(id,done) => {if(locked.current)return;locked.current=true;setBusy(true);setNote('');try{await audio.play(id);if(alive.current)done?.();}catch(e){if(alive.current)setNote(e.message);}finally{locked.current=false;if(alive.current)setBusy(false);}};
   const back=<button disabled={busy} onClick={onClose}>Back to the Quarter</button>;
   const teach=(ids) => <div className={styles.choices}>{ids.filter((id) => IS_DEMO||!opening.words[id]?.taughtAt).map((id) => <button key={id} onClick={() => setWord(id)}>Learn {WORDS[id].en}</button>)}</div>;
   if(!IS_DEMO&&!opening.facts.soukPassed)return <><h2>The Scholars’ Quarter</h2><p>Finish Hassan’s Souk word trial before beginning the school and library visits.</p>{back}</>;
+  if(trial)return <DistrictTrial district="scholars" audio={audio} onClose={onClose} />;
   if(word)return <NativeWord key={word} id={word} scope="scholars" map={moment.map} audio={audio} onClose={() => setWord(null)} />;
   if(speech)return <><h2>Read the word aloud, if you like</h2><p className={styles.arabic} lang="ar" dir="rtl">{WORDS[speech].ar}</p><OpeningSpeech id={speech} audio={audio} onDone={() => setSpeech(null)} /></>;
   if(study){const group=SCHOLARS_STUDY[study];return <><h2>{group.title}</h2><p>Hear and learn the whole words. One unfamiliar letter is introduced at a time.</p><div className={styles.choices}>{group.words.map((id) => <button key={id} onClick={() => setWord(id)}>{WORDS[id].en}</button>)}</div>{study==='scholarhome'&&<p>{scholars.stage==='reported'?'Ibrahim’s home notebook remembers the three repaired library labels.':'Ibrahim’s home notebook lists the library’s missing book, pen and gold labels.'}</p>}{back}</>;}
@@ -34,8 +36,8 @@ export default function ScholarsMoment({moment,audio,onClose}) {
     const recognized=ALPHABET.filter(found);
     return <><h2>Samira’s letter board</h2><p>{IS_DEMO?`${recognized.length} of 28 letters marked in this demo.`:`${recognized.length} of 28 letters found through letter practice. Hamza and ta marbuta are separate discoveries.`}</p><div className={styles.letterBoard} dir="rtl">{ALPHABET.map((letter) => <span key={letter} lang="ar" data-found={found(letter)} aria-label={`${letter}, ${found(letter)?'found':'not found yet'}`}>{letter}</span>)}</div>
       {!IS_DEMO&&opening.profile!=='beginner'&&<p>You chose reading support. That choice does not mark letters as practised.</p>}
-      <p>The final garden letter is still being prepared. Earlier discoveries remain in their familiar places.</p>
-      <div className={styles.choices}>{LETTERS.filter((step) => ['num_3','dhahab','tariq','zill','ard'].includes(step.word)).map((step) => <button key={step.letter} onClick={() => setWord(step.word)}>Revisit {WORDS[step.word].en}</button>)}</div>{back}</>;
+      <p>The garden gazelle introduces the final letter after its earlier neighbours. Revisit any familiar word whenever you need its model.</p>
+      <div className={styles.choices}>{LETTERS.filter((step) => ['num_3','dhahab','tariq','zill','ard','ghazal'].includes(step.word)).map((step) => <button key={step.letter} onClick={() => setWord(step.word)}>Revisit {WORDS[step.word].en}</button>)}</div>{back}</>;
   }
   if(panel==='scholars-quran') {
     const current=SCHOLARS_QURAN.find((p) => p.word===verse);
@@ -61,7 +63,7 @@ export default function ScholarsMoment({moment,audio,onClose}) {
       <p role="status">{note}</p>{back}</>;
   }
   if(panel==='scholars-librarian')return <><h2>Ibrahim’s library</h2><p>{scholars.stage==='reported'?'The catalogue is readable again. Ibrahim has kept the three labels beside their objects for returning readers.':'Three catalogue labels came loose while the books were moved. Read the objects at the southern desks, then restore their book, pen and gold words.'}</p>
-    <button onClick={() => {dispatch(beginScholarsCatalogue());setPanel('scholars-catalogue');}}>Work on the catalogue labels</button><button onClick={() => setStudy('ibrahimlibrary')}>Study the library words</button><button onClick={() => setPanel('scholars-quran')}>Read the familiar Quran word pages</button>
+    <button onClick={() => {dispatch(beginScholarsCatalogue());setPanel('scholars-catalogue');}}>Work on the catalogue labels</button><button onClick={() => setStudy('ibrahimlibrary')}>Study the library words</button><button onClick={() => setPanel('scholars-quran')}>Read the familiar Quran word pages</button><button onClick={() => setTrial(true)}>Try the Scholars’ Quarter word trial</button>
     <p>{scholars.townRecords?.phase==='reported'?'Ibrahim remembers the three town records: water at the well, bread at the market and pens at the school.':'Samira has paper for the town records. The stairs in the southeast corner lead to the writing room.'}</p>{scholars.townRecords?.phase==='ready'&&<button onClick={() => dispatch(townRecordsCommand({type:'report'}))}>Tell Ibrahim the town records are written</button>}{back}</>;
   return <><h2>{panel==='scholars-teacher'?'Samira in the letter school':'Sami in the courtyard'}</h2><p>{panel==='scholars-teacher'?'The desks hold books and pens. Familiar things can teach the next letter. The board keeps track of the letters you have actually practised.':'Hassan sent you from the Souk. The school is west of the white dome, Ibrahim’s library is east, and his home is through the school garden.'}</p><button onClick={() => setStudy(panel==='scholars-teacher'?'kuttab':'scholarscourtyard')}>Study these words</button>{panel==='scholars-teacher'&&<><button onClick={() => setPanel('scholars-board')}>Look at the letter board</button><button onClick={() => setPanel('scholars-writing')}>Use the writing desk</button><button onClick={() => setPanel('scholars-paper-talk')}>Prepare paper for the town records</button></>}{back}</>;
 }

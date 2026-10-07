@@ -1,8 +1,47 @@
 """Native existing buildings and small original study props, from shared metadata."""
 from pathlib import Path
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageColor
 ROOT=Path(__file__).resolve().parents[1]
 ART=ROOT/'public/assets/opening'
+
+def gazelle_frame(p, pose):
+    """One original native 32px grid, with slender legs, horns and a pale belly.
+
+    This is new authoring against the retained Kenmi scale reference. It is not
+    a cut, recolour, substitute animal, or a reuse of the rejected animal batch.
+    The owner's visual review is still pending.
+    """
+    im=Image.new('RGBA',(32,32)); d=ImageDraw.Draw(im)
+    colours={'t':p['animalTan'],'l':p['animalLight'],'b':p['animalBelly'],
+             's':p['animalShade'],'i':p['animalLine'],'h':p['animalHorn']}
+    colours={key:ImageColor.getrgb(value)+(255,) for key,value in colours.items()}
+    def grid(rows, x, y):
+        for dy,row in enumerate(rows):
+            for dx,c in enumerate(row):
+                if c!='.': im.putpixel((x+dx,y+dy),colours[c])
+    # Hindquarters, pale underside and dark flank. Feet retain their ground line.
+    grid(['...iiiiiiii....','iitttttttllli..','ittttttttttttli',
+          'istttttttttttsi','.issssstttssss.','..ibbbbbbbbii..'],11,14)
+    grid(['si','si','si','ti','ti','ti','ti','ii'],12,20)
+    grid(['i.','s.','s.','s.','t.','t.','t.','ii'],15,20)
+    grid(['is','is','is','it','it','it','it','ii'],23,20)
+    grid(['.i','.s','.s','.t','.t','.t','.t','ii'],21,20)
+    grid(['i.','si','.i','.i'],26,14)
+    # The narrow neck and head are drawn anew for each pose, with no eye pixels.
+    if pose<2:
+        grid(['.h...h','h....h','h...h.','h...h.','.h..h.','..h.h.'],8,2)
+        grid(['..sii....','...itti..','..itltli.','iittttti.',
+              'ibtttti..','...isti..','....isti.','.....iti.',
+              '.....iti.','......ii.'],3,8)
+        if pose==1:
+            im.putpixel((5,7),colours['l']); im.putpixel((5,8),(0,0,0,0))
+    else:
+        # Lowered head stays above the ground, beside the open garden plants.
+        grid(['..h.h','..h.h','..h.h','...hh','...hh'],4,11)
+        grid(['......it','.....itt','....itt.','...itt..','..itt...',
+              '.itt....','iit.....','itl.....','itli....','iib.....'],3,16)
+        if pose==3: im.putpixel((3,24),colours['b'])
+    return im
 
 def generate(data):
     p=data['palette']
@@ -13,7 +52,9 @@ def generate(data):
             assert im.size==(meta['w'],meta['h']), (key,im.size)
         else:
             im=Image.new('RGBA',(meta['w'],meta['h']));d=ImageDraw.Draw(im);name=key[9:]
-            if name=='board':
+            if name=='gazelle':
+                for pose in range(4): im.alpha_composite(gazelle_frame(p,pose),(pose*32,0))
+            elif name=='board':
                 d.rectangle((0,0,79,39),fill=p['woodInk']);d.rectangle((2,2,77,37),fill=p['woodLight']);d.rectangle((4,4,75,33),fill=p['leaf'])
                 d.rectangle((58,34,70,36),fill=p['woodSide']);d.line((8,35,15,35),fill=p['clothWhite'])
             elif name in ['book','gold']:

@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,7 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
-    resetDemoScholarsChecks(state) { for(const key of Object.keys(state.completedChecks))if(key.startsWith('scholars:'))delete state.completedChecks[key]; },
+    resetDemoScholarsChecks(state) { for(const key of Object.keys(state.completedChecks))if(key.startsWith('scholars:'))delete state.completedChecks[key]; if(state.opening?.facts)delete state.opening.facts.scholarsPassed; },
     resetDemoSoukChecks(state) { for(const key of Object.keys(state.completedChecks)) if(key.startsWith('souk:')) delete state.completedChecks[key]; if(state.opening?.facts) delete state.opening.facts.soukPassed; },
     resetDemoSpringChecks(state) { for (const key of Object.keys(state.completedChecks)) if (key.startsWith('spring:')) delete state.completedChecks[key]; if (state.opening?.facts) delete state.opening.facts.springPassed; },
     resetDemoGrovesChecks(state) {

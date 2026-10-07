@@ -1,0 +1,33 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "explicitEarlierFoundationBackupFixture": true,
+  "freshTitleEntryBeforeFixture": true,
+  "actualSoukFactGate": true,
+  "twentyActualQuarterWordLessons": true,
+  "actualGardenAnimalEncounter": true,
+  "originalFourPoseAnimalAndReducedMotion": true,
+  "failedGazelleVoiceDoesNotGrantHearing": true,
+  "beginnerActualTwentyEightAlphabetLetters": false,
+  "readingProfileDoesNotGrantLetterPractice": true,
+  "nineteenWordsCannotStartTrial": true,
+  "newFsrsCardsCannotStartTrial": true,
+  "twentyWordBookRecallsInPractisedModality": true,
+  "perfectCalmTwentyWordQuarterTrial": true,
+  "reloadAfterSevenTrialAnswers": true,
+  "trialRestoreOpensOwnLibrarian": true,
+  "rememberedTrialAndNoDuplicateHistory": true,
+  "arbitraryDemoWordAndGhaynSkipWithoutEarlierFoundations": true,
+  "arbitraryDemoTrialSkipWithoutEarlierSoukFacts": true,
+  "demoReloadAndScopedReset": true,
+  "normalLocalStorageAndIndexedDBUnchangedThroughDemoControls": true,
+  "failedNewArtReturnsToCampaign": true,
+  "controlledReviewClockAndMediaEnds": true,
+  "humanDurationUnfamiliarTransferAndSpeechAssessment": false,
+  "animalOwnerAndNativeLanguageAudioReview": "pending",
+  "errors": []
+}

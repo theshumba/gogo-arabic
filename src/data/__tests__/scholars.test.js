@@ -51,10 +51,11 @@ describe('Scholars’ library boundaries',() => {
     const lines=bytes.toString().split('\n');for(const p of SCHOLARS_QURAN){expect(lines).toContain(`${p.surah}|${p.ayah}|${p.text}`);expect(p.text.split(' ')).toContain(p.token);expect(p).not.toHaveProperty('occurrenceCount');}
     const s=store();s.dispatch(openScholarsQuran('maa'));s.dispatch(openScholarsQuran('maa'));s.dispatch(openScholarsQuran('qalam'));expect(s.getState().oasisJourney.scholars.quranPages).toEqual(['maa']);
   });
-  it('keeps the last garden letter pending and offers each of the five connected steps with one new letter',() => {
+  it('offers the six approved steps in order with one unknown, including the final garden letter',() => {
     const known=Object.fromEntries(NATIVE_LETTERS.slice(0,24).map((l) => [l.letter,true]));
     for(const l of SCHOLARS_LETTERS){expect(nativeLetterFor(l.word,known)?.letter).toBe(l.letter);known[l.letter]=true;}
-    expect(SCHOLARS_LETTERS.map((l) => l.letter)).toEqual(['ث','ذ','ط','ظ','ض']);expect(known['غ']).toBeUndefined();
+    expect(SCHOLARS_LETTERS.map((l) => l.letter)).toEqual(['ث','ذ','ط','ظ','ض','غ']);expect(known['غ']).toBe(true);
+    delete known['غ'];delete known['ز'];expect(nativeLetterFor('ghazal',known)).toBeNull();
   });
   it('allows arbitrary demo catalogue consequences and a scoped reset without normal attempts or earlier facts',async() => {
     vi.resetModules();vi.doMock('../../services/playMode.js',()=>({IS_DEMO:true}));const m=await import('../../store/slices/oasisJourneySlice.js');let j=m.default(undefined,m.skipDemoCatalogue());expect(j.scholars).toMatchObject({stage:'ready',labels:['book','pen','gold'],attempts:[]});const souk=j.souk;j=m.default(j,m.resetDemoScholars());expect(j.scholars).toEqual(freshScholars());expect(j.souk).toEqual(souk);vi.doUnmock('../../services/playMode.js');vi.resetModules();

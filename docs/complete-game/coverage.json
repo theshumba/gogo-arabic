@@ -2560,10 +2560,10 @@
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal village: all sixteen taught; Groves, Spring and Souk: twenty taught in each; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter and twelve Spring route/dialogue and twenty-five Souk word/letter/dialogue plus fifteen changed-price and twenty-four Scholars word/letter/dialogue Majed placeholder clips; native human recordings/review pending.",
+    "modelVoice": "42 existing, two road, sixteen Groves and eleven Groves reading/dialogue and nineteen Spring word/letter and twelve Spring route/dialogue and twenty-five Souk word/letter/dialogue plus fifteen changed-price and twenty-six Scholars word/letter/dialogue Majed placeholder clips; native human recordings/review pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -2688,11 +2688,23 @@
       "curriculum": "src/data/oasis/scholarsCurriculum.js",
       "story": "src/data/oasis/scholars.js",
       "save": "additive bounded oasisJourney.scholars leaf; older journey imports default it",
-      "nativeDistinctWords": 68,
-      "definedLetterSteps": 29,
-      "connectedNewLetterSteps": 5,
-      "availableQuarterWords": 19,
-      "plannedFinalGazelleWord": 1,
+      "nativeDistinctWords": 69,
+      "definedLetterSteps": 30,
+      "connectedNewLetterSteps": 6,
+      "availableQuarterWords": 20,
+      "connectedFinalGazelleWord": "ghazal",
+      "animal": {
+        "source": "scripts/build-scholars-assets.py",
+        "art": "original four-pose native gazelle, not Kenmi pixels or rejected animal designs",
+        "review": "pending-owner-review"
+      },
+      "trial": {
+        "source": "src/data/oasis/districtTrials.js",
+        "words": 20,
+        "conditions": "actual Souk fact, all taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+        "evidence": "docs/complete-game/scholars-trial-evidence.json",
+        "readerEvidence": "docs/complete-game/scholars-trial-reader-evidence.json"
+      },
       "townRecords": {
         "source": "src/data/oasis/townRecords.js",
         "save": "additive validated scholars.townRecords leaf",
@@ -2702,7 +2714,7 @@
       },
       "activities": [
         "six native places after the actual Souk trial",
-        "five last letter steps in approved order",
+        "six last letter steps in approved order, including ghayn at the garden gazelle",
         "three catalogue labels with supported selection or constrained familiar writing",
         "visible supported labels, partial reload and remembered report",
         "unscored transient name-writing paper",
@@ -2712,12 +2724,11 @@
       "evidence": "docs/complete-game/scholars-evidence.json",
       "readerEvidence": "docs/complete-game/scholars-reader-evidence.json",
       "remaining": [
-        "Kenmi gazelle encounter and ghayn step",
-        "twentieth gazelle word and completed wider Quarter story",
-        "district trial with its full final content",
+        "owner review of the new original gazelle against the retained Kenmi standard",
+        "wider Quarter and regional story with less-supported conversation and unfamiliar transfer",
         "Caravan Road connection"
       ],
-      "language": "Ten added definitions reuse the approved path and local vocabulary where present; paper is an authored noun pending qualified review. Book and three reuse earlier definitions/audio. Catalogue choices or written familiar nouns and Quran page visits do not assess speech or unfamiliar transfer or change FSRS strength. Three verses copy the local Quran verbatim with a checked token and source hash; no verse count, translation or generated recitation. Arabic/voices and teaching require qualified/native review.",
+      "language": "Eleven added definitions reuse the approved path and local vocabulary where present; paper is an authored noun pending qualified review. Book and three reuse earlier definitions/audio. Catalogue choices or written familiar nouns and Quran page visits do not assess speech or unfamiliar transfer or change FSRS strength. Three verses copy the local Quran verbatim with a checked token and source hash; no verse count, translation or generated recitation. Arabic/voices and teaching require qualified/native review.",
       "releaseReady": false
     },
     "villageVisits": {

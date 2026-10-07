@@ -1054,6 +1054,14 @@
       "nativeHumanRecording": false,
       "review": "pending-native-review"
     },
+    "ghazal": {
+      "file": "ghazal.wav",
+      "ar": "غَزَالٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[29]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
     "recordsNeed": {
       "file": "recordsNeed.wav",
       "ar": "مَاذَا تُرِيدُ؟",
@@ -1161,6 +1169,14 @@
     "l_dad": {
       "file": "l_dad.wav",
       "ar": "ضَاد",
+      "source": "authored letter name from the approved Scholars path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_ghayn": {
+      "file": "l_ghayn.wav",
+      "ar": "غَيْن",
       "source": "authored letter name from the approved Scholars path",
       "voice": "macOS Majed, generated development placeholder",
       "nativeHumanRecording": false,

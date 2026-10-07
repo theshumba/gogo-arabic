@@ -39,6 +39,7 @@ export const OPENING_PALETTE = {
   ringGold: '#d4a843', ringLight: '#f7d69b', dateInk: '#493025', dateSkin: '#8a5236',
   soil: '#975c3b', furrow: '#75472f', leaf: '#477947', leafLight: '#86a95d', dough: '#f7d69b',
   clothRed: '#b9403b', clothBlue: '#426ca8', clothGreen: '#4d8752', clothYellow: '#e7c253', clothWhite: '#f5edd8', clothBlack: '#2e2932', moonLight: '#f5edd8', nightSky: '#26334c',
+  animalTan:'#d6a069', animalLight:'#f0c48e', animalBelly:'#f5edd8', animalShade:'#a9714c', animalLine:'#493025', animalHorn:'#6e523c',
 };
 export const OPENING_PLACE_IDS = Object.keys(mapIds);
 const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid', ibrahim:'ibrahim_librarian', samira:'samira_teacher', sami:'sami_student' };
@@ -114,7 +115,7 @@ export function buildOpeningPlacements() {
       if (object.kind === 'ledge' || object.kind.startsWith('fence-') || object.solid !== false && !object.on && !object.ground && !object.wall && object.kind !== 'channel') map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
       if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', word: 'bab', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
       switch (object.kind) {
-        case 'native-art': bottom(object, object.asset); if (object.frames) { const p = map.sprites.at(-1); p.x = X; p.frames = object.frames; p.width = assets[object.asset].w / object.frames; p.animated = Boolean(object.animated); } break;
+        case 'native-art': bottom(object, object.asset); if (object.frames) { const p = map.sprites.at(-1); p.x = X; p.frames = object.frames; p.width = assets[object.asset].w / object.frames; p.animated = Boolean(object.animated); p.frameMs = object.frameMs || 240; } break;
         case 'window': place(object, 'window', X - 8, 2, 0); break;
         case 'mumsign': place(object, 'mumsign', X - 7, 9, 0); break;
         case 'rug': place(object, `rug-${object.colour}`, X + Math.round((width - assets[`rug-${object.colour}`].w) / 2), Y, 0); break;
