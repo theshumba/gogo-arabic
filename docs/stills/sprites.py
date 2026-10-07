@@ -674,6 +674,9 @@ G_CAST = {
                      h=(96, 60, 110), H=(70, 42, 80), g=(40, 30, 30), G=(26, 20, 20), p=(212, 168, 67)),
 }
 G_CAST['maryam_weaver'] = dict(G_CAST['maryam'], h=(58,64,128), H=(38,42,92), g=(71,121,71), G=(51,90,51), p=(212,168,67))
+G_CAST['ibrahim_librarian'] = dict(G_CAST['ibrahim'], h=(215,192,153), H=(158,133,98), g=(53,93,69), G=(35,65,46), p=(239,222,177))
+G_CAST['samira_teacher'] = dict(G_CAST['maryam'], head='khimar', h=(117,62,97), H=(83,41,68), g=(216,197,161), G=(164,144,112), p=(117,62,97))
+G_CAST['sami_student'] = dict(G_CAST['khalid'], child=False, head='kufi', skin='tan', h=(231,220,187), H=(185,169,132), g=(64,101,126), G=(42,69,87))
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 

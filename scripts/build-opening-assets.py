@@ -19,6 +19,9 @@ def generate():
     spec = importlib.util.spec_from_file_location("souk_assets", ROOT / "scripts/build-souk-assets.py")
     souk_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(souk_assets)
     souk_assets.generate(DATA)
+    spec = importlib.util.spec_from_file_location('scholars_assets', ROOT / 'scripts/build-scholars-assets.py')
+    scholars_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(scholars_assets)
+    scholars_assets.generate(DATA)
     # Keep all eight original rows byte-for-byte; append the existing faceless courtyard cast.
     sys.path.insert(0, str(ROOT / 'docs/stills'))
     import sprites

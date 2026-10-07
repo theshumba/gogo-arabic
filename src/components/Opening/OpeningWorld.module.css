@@ -17,6 +17,11 @@
 .replyLabel { display: block; margin: 12px 0 6px; }
 .arabicReply { box-sizing: border-box; display: block; width: 100%; min-height: 56px; padding: 6px 12px; color: var(--ink-primary); background: var(--surface-parchment-light); border: 2px solid var(--border-gold-dark); font: 32px/1.7 var(--font-arabic-body); text-align: right; }
 .arabicReply:focus-visible { outline: 3px solid var(--border-gold-light); outline-offset: 3px; }
+.letterBoard { display: grid; grid-template-columns: repeat(7, 1fr); gap: 8px; font: 32px/1.5 var(--font-arabic-body); text-align: center; }
+.letterBoard span { border: 2px solid var(--border-gold); background: var(--surface-parchment-light); opacity: .45; }
+.letterBoard span[data-found="true"] { opacity: 1; border-color: var(--border-gold-dark); }
+.scratchPaper { display: block; width: 100%; max-width: 480px; height: auto; color: var(--ink-primary); background: var(--surface-parchment-light); border: 2px solid var(--border-gold-dark); touch-action: none; }
+.arabic mark { color: var(--ink-primary); background: var(--surface-parchment-light); outline: 2px solid var(--border-gold); }
 .note { font-size: 13px; }
 .close { float: right; }
 .tools, .loading { inset: 10% 12px auto; max-width: 540px; margin: auto; max-height: 80dvh; }

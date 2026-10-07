@@ -1,3 +1,4 @@
+import scholarsManifest from '../../public/assets/opening/audio/scholars-manifest.json' with {type:'json'};
 import soukManifest from '../../public/assets/opening/audio/souk-manifest.json' with { type:'json' };
 import soukMarketManifest from '../../public/assets/opening/audio/souk-market-manifest.json' with {type:'json'};
 import openingManifest from '../../experiments/five/shared/audio/manifest.json' with { type: 'json' };
@@ -6,7 +7,7 @@ import groveManifest from '../../public/assets/opening/audio/grove-manifest.json
 import groveReadingManifest from '../../public/assets/opening/audio/grove-reading-manifest.json' with { type: 'json' };
 import springManifest from '../../public/assets/opening/audio/spring-manifest.json' with { type: 'json' };
 import springRouteManifest from '../../public/assets/opening/audio/spring-route-manifest.json' with { type: 'json' };
-const manifest = { ...openingManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest, ...springRouteManifest, ...soukManifest, ...soukMarketManifest };
+const manifest = { ...openingManifest, ...roadManifest, ...groveManifest, ...groveReadingManifest, ...springManifest, ...springRouteManifest, ...soukManifest, ...soukMarketManifest, ...scholarsManifest };
 
 // Existing generated Majed clips. Native recordings and review remain required before release.
 export function createOpeningAudio() {

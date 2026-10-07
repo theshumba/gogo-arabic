@@ -1516,5 +1516,27 @@
       "y": 7,
       "dir": "up"
     }
+  },
+  "scholars-catalogue-repaired": {
+    "map": "ibrahimlibrary",
+    "journey": {
+      "scholars": {
+        "introduced": true,
+        "stage": "reported",
+        "labels": [
+          "book",
+          "pen",
+          "gold"
+        ],
+        "supported": [],
+        "attempts": [],
+        "quranPages": []
+      }
+    },
+    "player": {
+      "x": 9,
+      "y": 10,
+      "dir": "up"
+    }
   }
 }

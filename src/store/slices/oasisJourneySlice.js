@@ -1,3 +1,4 @@
+import { freshScholars, CATALOGUE_LABELS, CATALOGUE_WORDS, scholarsReady, writtenCatalogue } from '../../data/oasis/scholars.js';
 import { freshSouk, SOUK_TALK, SOUK_SHOP_WORDS, soukSpec, soukReady, soukOpen, writtenSoukReply } from '../../data/oasis/souk.js';
 import { freshMarket,MARKET_GOODS,MARKET_PRICES,marketPrice,marketReady,writtenMarketReply } from '../../data/oasis/soukMarket.js';
 import { freshSpringRoute, SPRING_ROUTE_TALK, SPRING_OUTLETS, springRouteReady, routeAnswer } from '../../data/oasis/springRoute.js';
@@ -12,6 +13,19 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  introduceScholars(state) { const s=state.scholars??=freshScholars();s.introduced=true;if(s.stage==='idle')s.stage='checking'; },
+  supportCatalogue(state,{payload}) { const s=state.scholars??=freshScholars();if(s.stage==='checking'&&CATALOGUE_LABELS.some((l) => l.id===payload)&&!s.supported.includes(payload))s.supported.push(payload); },
+  answerCatalogue(state,{payload}) {
+    if(IS_DEMO)return;const s=state.scholars??=freshScholars(),{label,selected,mode,token,at}=payload||{},spec=CATALOGUE_LABELS.find((l) => l.id===label);
+    if(s.stage!=='checking'||!spec||s.labels.includes(label)||!CATALOGUE_WORDS.includes(selected)||!['selected','written'].includes(mode)||typeof token!=='string'||!token||!Number.isFinite(at)||at<=0||s.attempts.some((a) => a.token===token))return;
+    const correct=selected===spec.word,supported=mode==='selected'||s.supported.includes(label);
+    s.attempts=[...s.attempts,{label,selected,mode,supported,correct,token,at,task:'familiar-word-on-an-object-cued-catalogue'}].slice(-24);
+    if(correct){s.labels.push(label);if(s.labels.length===3)s.stage='ready';}else if(!s.supported.includes(label))s.supported.push(label);
+  },
+  reportCatalogue(state) { const s=state.scholars??=freshScholars();if(s.stage==='ready')s.stage='reported'; },
+  visitScholarsQuran(state,{payload}) { const s=state.scholars??=freshScholars();if(['maa','nakhla','bayt'].includes(payload)&&!s.quranPages.includes(payload))s.quranPages.push(payload); },
+  skipDemoCatalogue(state) { if(IS_DEMO){const s=state.scholars??=freshScholars();s.introduced=true;if(s.stage!=='reported'){s.stage='ready';s.labels=CATALOGUE_LABELS.map((l) => l.id);}} },
+  resetDemoScholars(state) { if(IS_DEMO)state.scholars=freshScholars(); },
   introduceSouk(state) { soukOf(state).introduced=true; },
   beginSoukShop(state) { const s=soukOf(state); if(s.phase==='idle')s.phase='shopping'; },
   hearSoukTurn(state,{payload}) { if(IS_DEMO)return;const s=soukOf(state);if(s.talkIndex===payload && ['shopping','paid'].includes(s.phase))s.heard=true; },
@@ -233,4 +247,20 @@ export const checkSoukMarket=(payload) => (dispatch,getState) => {
 export const reportSoukMarket=() => (dispatch,getState) => {
   const s=getState(),map=IS_DEMO?s.demo.opening?.map:s.opening.map;
   if(map==='souksquare'&&(IS_DEMO||soukOpen(s.opening.facts)&&s.oasisJourney.souk?.complete))dispatch(slice.actions.reportMarket());
+};
+
+export const {supportCatalogue,skipDemoCatalogue,resetDemoScholars}=slice.actions;
+export const beginScholarsCatalogue=() => (dispatch,getState) => {
+  const s=getState();if((IS_DEMO?s.demo.opening:s.opening).map==='ibrahimlibrary'&&(IS_DEMO||s.opening.facts.soukPassed))dispatch(slice.actions.introduceScholars());
+};
+export const checkScholarsCatalogue=(payload) => (dispatch,getState) => {
+  const s=getState();if(IS_DEMO||s.opening.map!=='ibrahimlibrary'||!scholarsReady(s.opening))return;
+  const selected=payload.mode==='written'?writtenCatalogue(payload.text):payload.selected;
+  if(selected)dispatch(slice.actions.answerCatalogue({label:payload.label,selected,mode:payload.mode,token:payload.token,at:payload.at}));
+};
+export const reportScholarsCatalogue=() => (dispatch,getState) => {
+  const s=getState();if((IS_DEMO?s.demo.opening:s.opening).map==='ibrahimlibrary'&&(IS_DEMO||s.opening.facts.soukPassed))dispatch(slice.actions.reportCatalogue());
+};
+export const openScholarsQuran=(id) => (dispatch,getState) => {
+  const s=getState();if((IS_DEMO?s.demo.opening:s.opening).map==='ibrahimlibrary'&&(IS_DEMO||s.opening.facts.soukPassed&&s.opening.words[id]?.taughtAt))dispatch(slice.actions.visitScholarsQuran(id));
 };

@@ -1,3 +1,4 @@
+import { SCHOLARS_SPACES, SCHOLARS_MAP_IDS, SCHOLARS_ART } from '../oasis/scholarsPlaces.js';
 import { freshSouk } from '../oasis/souk.js';
 import { freshMarket,marketPrice } from '../oasis/soukMarket.js';
 import { SPACES, PEOPLE } from '../../../experiments/five/shared/data.js';
@@ -21,6 +22,7 @@ const mapIds = {
   ...GROVE_MAP_IDS,
   ...SPRING_MAP_IDS,
   ...SOUK_MAP_IDS,
+  ...SCHOLARS_MAP_IDS,
   bedroom: 'oasis_village:palm_village:home-bedroom',
   downstairs: 'oasis_village:palm_village:home-downstairs',
   village: 'oasis_village:palm_village:village-square',
@@ -38,9 +40,9 @@ export const OPENING_PALETTE = {
   clothRed: '#b9403b', clothBlue: '#426ca8', clothGreen: '#4d8752', clothYellow: '#e7c253', clothWhite: '#f5edd8', clothBlack: '#2e2932', moonLight: '#f5edd8', nightSky: '#26334c',
 };
 export const OPENING_PLACE_IDS = Object.keys(mapIds);
-const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid' };
+const castKeys = { yasmin:'maryam', omar:'yusuf', khadija:'khadija', zahra:'zahra', maryam:'maryam_weaver', soukbaker:'bilal', souksmith:'abbas', soukspicer:'ibrahim', soukkeeper:'rashid', ibrahim:'ibrahim_librarian', samira:'samira_teacher', sami:'sami_student' };
 const peopleRows = [...atlas.people.rows, ...Object.keys(castKeys)];
-const people = { ...PEOPLE, ...Object.fromEntries([['zahra','Zahra'],['maryam','Maryam'],['soukbaker','Bilal'],['souksmith','Abbas'],['soukspicer','Yasir'],['soukkeeper','Rashid']].map(([id,name]) => [id,{name,look:id}])), khadija: { name: 'Khadija', look: 'khadija' }, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
+const people = { ...PEOPLE, ...Object.fromEntries([['ibrahim','Ibrahim'],['samira','Samira'],['sami','Sami'],['zahra','Zahra'],['maryam','Maryam'],['soukbaker','Bilal'],['souksmith','Abbas'],['soukspicer','Yasir'],['soukkeeper','Rashid']].map(([id,name]) => [id,{name,look:id}])), khadija: { name: 'Khadija', look: 'khadija' }, yasmin: { name: 'Yasmin', look: 'yasmin' }, omar: { name: 'Omar', look: 'omar' } };
 const directions = { down: 0, left: 1, right: 2, up: 3 };
 export const BREAD_GRIPS = Object.fromEntries(Object.keys(directions).map((direction) => [direction,
   [0, 1, 2, 3].map((frame) => ({ x: direction === 'left' ? -1 : direction === 'right' ? 7 : direction === 'up' ? 4 : 3, y: direction === 'up' ? 12 : 14, layer: direction === 'up' ? 'behind' : 'front', frame }))
@@ -55,7 +57,7 @@ export const HARVEST_GRIPS = Object.fromEntries(Object.keys(directions).map((dir
 
 function random(seed) { let value = seed >>> 0; return () => ((value = (value * 1664525 + 1013904223) >>> 0) / 4294967296); }
 export function buildOpeningPlacements() {
-  const assets = { ...atlas, ...SPRING_ART, ...SOUK_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
+  const assets = { ...atlas, ...SPRING_ART, ...SOUK_ART, ...SCHOLARS_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
   const maps = {};
   const spaces = {
     ...SPACES,
@@ -65,6 +67,8 @@ export function buildOpeningPlacements() {
     ...GROVE_SPACES,
     ...SPRING_SPACES,
     ...SOUK_SPACES,
+    ...SCHOLARS_SPACES,
+    souksquare:{...SOUK_SPACES.souksquare,objects:[...SOUK_SPACES.souksquare.objects,{id:"scholars-path",kind:"exit",x:30,y:33,solid:false,requires:["soukPassed"],gateLabel:"The Scholars’ lane",gateMessage:"Finish Hassan’s Souk word trial, then follow this lane to the Scholars’ courtyard.",warp:{to:"scholarscourtyard",x:5,y:29,dir:"right"}}]},
     datefarm: { ...GROVE_SPACES.datefarm, boundaryOpenings:[...GROVE_SPACES.datefarm.boundaryOpenings,{x:17,y:0,w:5,h:6}], ground:GROVE_SPACES.datefarm.ground.map((row,y) => y<6 ? row.slice(0,18)+'==='+row.slice(21) : row),objects:[...GROVE_SPACES.datefarm.objects,{id:'souk-path',kind:'exit',x:19,y:3,solid:false,requires:['grovesPassed','springPassed'],warp:{to:'souksquare',x:5,y:30,dir:'right'}}] },
     reedbanks: { ...SPRING_SPACES.reedbanks, boundaryOpenings:[...SPRING_SPACES.reedbanks.boundaryOpenings,{x:12,y:25,w:5,h:5}],ground:SPRING_SPACES.reedbanks.ground.map((row,y) => y>=23 ? row.slice(0,13)+'==='+row.slice(16) : row),objects:[...SPRING_SPACES.reedbanks.objects,{id:'souk-path',kind:'exit',x:14,y:24,solid:false,requires:['grovesPassed','springPassed'],warp:{to:'souksquare',x:54,y:30,dir:'left'}}] },
     grovechannel: { ...OASIS_SPACES.grovechannel, boundaryOpenings: [...OASIS_SPACES.grovechannel.boundaryOpenings, { x: 51, y: 14, w: 5, h: 5 }], ground: OASIS_SPACES.grovechannel.ground.map((row, y) => y >= 16 && y <= 18 ? row.slice(0, 36) + "=".repeat(20) : row), objects: [...OASIS_SPACES.grovechannel.objects, { id: "spring-path", kind: "exit", x: 54, y: 17, solid: false, gate: "roadOpen", warp: { to: "springpool", x: 4, y: 24, dir: "right" } }] },
@@ -90,7 +94,7 @@ export function buildOpeningPlacements() {
       squarePx: 16, floor: definition.floor || 'sand', interior: definition.interior, ground: definition.ground,
       sprites: [], collision: [], interactions: [], supports: [], people: [], start: definition.start || { x: id === 'village' ? 3 : 6, y: id === 'village' ? 8 : 6, dir: 'down' },
       workplaces: definition.workplaces || null,
-      review: { composition: SOUK_SPACES[id] ? 'derived-from-approved-Sonnet-Souk; new-placements-await-owner-review' : SPRING_SPACES[id] ? 'derived-from-approved-fresh-Opus-Spring-and-cave; new-placements-await-owner-review' : GROVE_SPACES[id] ? 'derived-from-approved-Sonnet-groves; new-placements-await-owner-review' : ROAD_SPACES[id] ? 'derived-from-approved-Sonnet-first-road; new-placements-await-owner-review' : VILLAGE_SPACES[id] ? 'derived-from-approved-Sonnet-interior-and-village; new-placements-await-owner-review' : OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'existing-generated-Majed-clips; native-recordings-pending' } };
+      review: { composition: SCHOLARS_SPACES[id] ? 'derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review' : SOUK_SPACES[id] ? 'derived-from-approved-Sonnet-Souk; new-placements-await-owner-review' : SPRING_SPACES[id] ? 'derived-from-approved-fresh-Opus-Spring-and-cave; new-placements-await-owner-review' : GROVE_SPACES[id] ? 'derived-from-approved-Sonnet-groves; new-placements-await-owner-review' : ROAD_SPACES[id] ? 'derived-from-approved-Sonnet-first-road; new-placements-await-owner-review' : VILLAGE_SPACES[id] ? 'derived-from-approved-Sonnet-interior-and-village; new-placements-await-owner-review' : OASIS_SPACES[id] ? 'derived-from-approved-Sonnet-grove; new-placements-await-owner-review' : 'derived-from-approved-opening; routine-corrections-inspected', language: 'pending-native-review', audio: 'existing-generated-Majed-clips; native-recordings-pending' } };
     map.variants = id === 'village' ? { roadOpen: [{ id: 'camel', x: 14, y: 2 }, { id: 'tariq', x: 10, y: 2, dir: 'right' }] }
       : id === 'downstairs' ? { delivered: [{ addSprite: { id: 'delivered-bread', objectId: 'table-bread', asset: 'bread', x: 84, y: 61, width: assets.bread.w, height: assets.bread.h, depth: 81, frames: 1, supportId: 'table' } }] } : {};
     const place = (object, asset, x, y, depth, extra = {}) => {
@@ -229,6 +233,9 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
   if (id === 'hassanhome' && !householdBreadServed(town, life?.deliveryMinute ?? null)) remove('bread-one', 'bread-two', 'bread-three');
   if (souk.introduced && ['backlanes','hassanhome','village'].includes(id)) map.people = map.people.filter((person) => person.id !== 'hassan');
   if (id === 'producelane' && ['carrying','placed'].includes(souk.phase)) remove('honey-left','honey-right');
+  if (id === 'ibrahimlibrary') {
+    for(const label of journey.scholars?.labels||[])map.sprites.find((p) => p.objectId===`catalogue-label:${label}`).asset=`scholars-label-${label}`;
+  }
   if (id === 'spiceshop') {
     const market=souk.market||freshMarket();
     for(const good of market.confirmed) {

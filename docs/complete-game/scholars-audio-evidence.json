@@ -1,0 +1,72 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 10,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "dhahab",
+      "duration": 0.802902,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/dhahab.wav"
+    },
+    {
+      "id": "tariq",
+      "duration": 0.796508,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/tariq.wav"
+    },
+    {
+      "id": "zill",
+      "duration": 0.628617,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/zill.wav"
+    },
+    {
+      "id": "ard",
+      "duration": 0.591066,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/ard.wav"
+    },
+    {
+      "id": "qalam",
+      "duration": 0.642902,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/qalam.wav"
+    },
+    {
+      "id": "l_tha",
+      "duration": 0.586122,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_tha.wav"
+    },
+    {
+      "id": "l_dhal",
+      "duration": 0.58195,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_dhal.wav"
+    },
+    {
+      "id": "l_ttaa",
+      "duration": 0.436327,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_ttaa.wav"
+    },
+    {
+      "id": "l_zaa",
+      "duration": 0.582132,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_zaa.wav"
+    },
+    {
+      "id": "l_dad",
+      "duration": 0.542222,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/l_dad.wav"
+    }
+  ]
+}

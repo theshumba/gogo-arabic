@@ -973,6 +973,86 @@
       "voice": "macOS Majed, generated development placeholder",
       "nativeHumanRecording": false,
       "review": "pending-native-review"
+    },
+    "dhahab": {
+      "file": "dhahab.wav",
+      "ar": "ذَهَبٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[25]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "tariq": {
+      "file": "tariq.wav",
+      "ar": "طَرِيقٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[26]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "zill": {
+      "file": "zill.wav",
+      "ar": "ظِلٌّ",
+      "source": "docs/learning-journey/letter-path.json:steps[27]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "ard": {
+      "file": "ard.wav",
+      "ar": "أَرْضٌ",
+      "source": "docs/learning-journey/letter-path.json:steps[28]",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "qalam": {
+      "file": "qalam.wav",
+      "ar": "قَلَمٌ",
+      "source": "src/data/vocabulary.json#new_1.exampleSentence",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_tha": {
+      "file": "l_tha.wav",
+      "ar": "ثَاء",
+      "source": "authored letter name from the approved Scholars path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_dhal": {
+      "file": "l_dhal.wav",
+      "ar": "ذَال",
+      "source": "authored letter name from the approved Scholars path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_ttaa": {
+      "file": "l_ttaa.wav",
+      "ar": "طَاء",
+      "source": "authored letter name from the approved Scholars path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_zaa": {
+      "file": "l_zaa.wav",
+      "ar": "ظَاء",
+      "source": "authored letter name from the approved Scholars path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "l_dad": {
+      "file": "l_dad.wav",
+      "ar": "ضَاد",
+      "source": "authored letter name from the approved Scholars path",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
     }
   }
 }

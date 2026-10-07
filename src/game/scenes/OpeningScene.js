@@ -1,3 +1,4 @@
+import { SCHOLARS_MAP_IDS } from '../../data/oasis/scholarsPlaces.js';
 import { SOUK_MAP_IDS } from '../../data/oasis/soukPlaces.js';
 import Phaser from 'phaser';
 import { OPENING_PLACEMENTS, getOpeningMap, openingBlocked } from '../../data/opening/placements.js';
@@ -29,7 +30,7 @@ export class OpeningScene extends Phaser.Scene {
     const framed = Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])));
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8'].includes(id)) continue;
+      if (!used && !['people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -64,7 +65,7 @@ export class OpeningScene extends Phaser.Scene {
     if (this.factStamp !== JSON.stringify(facts)) this.enter(this.map.id, this.walker.position);
   }
   enter(id, position) {
-    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS)).includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
+    if (['backlanes', 'groveentry', 'grovechannel', 'pondedge', 'salmahome', 'noorhome', 'hassanhome', 'northroad', 'datefarm', 'groveshelter', 'farmerhut', 'datestore', 'springpool', 'waterfallledge', 'reedbanks', 'caveentry', 'cavepool'].concat(Object.keys(SOUK_MAP_IDS),Object.keys(SCHOLARS_MAP_IDS)).includes(id)) store.dispatch(startOasisLife(store.getState().time.totalGameMinutes));
     const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife, store.getState().oasisJourney);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
@@ -201,7 +202,7 @@ export class OpeningScene extends Phaser.Scene {
       const opening = this.openingSave;
       const emit = (extra) => { this.frozen = true; EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id, ...extra }); };
       if (this.map.id === 'bedroom' && !opening.profile) { emit({ profileQuestion: true, deferredWarp: true }); return; }
-      if (target.requires?.some((fact) => !opening.facts[fact])) { emit({gateMessage:'The Souk opens after the Groves and Spring trials. You can finish them in either order. Meet Omar at the date farm and Khadija beside the Spring.'}); return; }
+      if (target.requires?.some((fact) => !opening.facts[fact])) { emit({gateMessage:target.gateMessage||'The Souk opens after the Groves and Spring trials. You can finish them in either order. Meet Omar at the date farm and Khadija beside the Spring.'}); return; }
       if (target.gate && !opening.facts[target.gate === 'gotErrand' ? 'errand' : target.gate]) { emit({ gateMessage: target.gate === 'roadOpen' ? 'Meet Tariq at the northern road and finish the village word trial.' : target.gate === 'delivered' ? target.gateLabel ? 'Bring the first loaf home to Mum before visiting the neighbours.' : 'Bring the first loaf home to Mum before visiting the workyard.' : 'Go and see Mum before leaving for the bakery.' }); return; }
       const word = nextOpeningLetter(opening, 'bab') ? 'bab' : target.warp.to === 'downstairs' && nextOpeningLetter(opening, 'bayt') ? 'bayt' : null;
       const step = word && nextOpeningLetter(opening, word);

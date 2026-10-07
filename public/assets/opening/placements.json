@@ -268,7 +268,7 @@
     },
     "people": {
       "w": 256,
-      "h": 408,
+      "h": 480,
       "rows": [
         "amal",
         "umm",
@@ -286,7 +286,10 @@
         "soukbaker",
         "souksmith",
         "soukspicer",
-        "soukkeeper"
+        "soukkeeper",
+        "ibrahim",
+        "samira",
+        "sami"
       ],
       "frame": [
         16,
@@ -426,6 +429,102 @@
       "w": 16,
       "h": 16,
       "path": "assets/opening/sand.png"
+    },
+    "scholars-bench": {
+      "w": 32,
+      "h": 16,
+      "existing": "public/assets/vectoraith/bench.png",
+      "path": "assets/opening/scholars-bench.png"
+    },
+    "scholars-board": {
+      "w": 80,
+      "h": 40,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-board.png"
+    },
+    "scholars-book": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-book.png"
+    },
+    "scholars-globe": {
+      "w": 24,
+      "h": 28,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-globe.png"
+    },
+    "scholars-gold": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-gold.png"
+    },
+    "scholars-house-2story-a": {
+      "w": 76,
+      "h": 107,
+      "existing": "public/assets/vectoraith/house-2story-a.png",
+      "path": "assets/opening/scholars-house-2story-a.png"
+    },
+    "scholars-house-small": {
+      "w": 60,
+      "h": 75,
+      "existing": "public/assets/vectoraith/house-small.png",
+      "path": "assets/opening/scholars-house-small.png"
+    },
+    "scholars-label-blank": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-label-blank.png"
+    },
+    "scholars-label-book": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-label-book.png"
+    },
+    "scholars-label-gold": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-label-gold.png"
+    },
+    "scholars-label-pen": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-label-pen.png"
+    },
+    "scholars-minaret": {
+      "w": 32,
+      "h": 111,
+      "existing": "public/assets/vectoraith/minaret.png",
+      "path": "assets/opening/scholars-minaret.png"
+    },
+    "scholars-mosque": {
+      "w": 80,
+      "h": 112,
+      "existing": "public/assets/vectoraith/mosque.png",
+      "path": "assets/opening/scholars-mosque.png"
+    },
+    "scholars-pen": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-pen.png"
+    },
+    "scholars-road": {
+      "w": 48,
+      "h": 32,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-road.png"
+    },
+    "scholars-shade": {
+      "w": 48,
+      "h": 32,
+      "original": "scripts/build-scholars-assets.py",
+      "path": "assets/opening/scholars-shade.png"
     },
     "seedling": {
       "w": 12,
@@ -28075,6 +28174,30 @@
             "width": 1,
             "height": 1
           }
+        },
+        {
+          "id": "scholars-path",
+          "kind": "exit",
+          "x": 30,
+          "y": 33,
+          "solid": false,
+          "requires": [
+            "soukPassed"
+          ],
+          "gateLabel": "The Scholars’ lane",
+          "gateMessage": "Finish Hassan’s Souk word trial, then follow this lane to the Scholars’ courtyard.",
+          "warp": {
+            "to": "scholarscourtyard",
+            "x": 5,
+            "y": 29,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 30,
+            "y": 33,
+            "width": 1,
+            "height": 1
+          }
         }
       ],
       "supports": [
@@ -34230,6 +34353,5384 @@
         "audio": "existing-generated-Majed-clips; native-recordings-pending"
       },
       "variants": {}
+    },
+    "scholarscourtyard": {
+      "id": "scholarscourtyard",
+      "mapId": "oasis_village:scholars_quarter:mosque-courtyard",
+      "districtId": "oasis_village:scholars_quarter",
+      "name": "The Scholars’ courtyard",
+      "width": 64,
+      "height": 42,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB................ppppp....ppppppp.....ppppp..................BB",
+        "BB................ppppp....ppppppp.....ppppp..................BB",
+        "BB................ppppp....ppppppp.....ppppp..................BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppppppppppp......BB",
+        "BB...............ppppppppppppppppppppppppppppppppppppppp......BB",
+        "BB...............ppppppppppppppppppppppppppppppppppppppp......BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB...............ppppppppppppppppppppppppppppppp..............BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BB............................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "school-front:0",
+          "objectId": "school-front",
+          "asset": "scholars-house-small",
+          "x": 290,
+          "y": 181,
+          "width": 60,
+          "height": 75,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "mosque:1",
+          "objectId": "mosque",
+          "asset": "scholars-mosque",
+          "x": 448,
+          "y": 160,
+          "width": 80,
+          "height": 112,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "minaret:2",
+          "objectId": "minaret",
+          "asset": "scholars-minaret",
+          "x": 400,
+          "y": 161,
+          "width": 32,
+          "height": 111,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "library-front:3",
+          "objectId": "library-front",
+          "asset": "scholars-house-2story-a",
+          "x": 626,
+          "y": 149,
+          "width": 76,
+          "height": 107,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-fountain:4",
+          "objectId": "courtyard-fountain",
+          "asset": "souk-fountain",
+          "x": 463,
+          "y": 291,
+          "width": 66,
+          "height": 61,
+          "depth": 352,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-road:5",
+          "objectId": "courtyard-road",
+          "asset": "signpost",
+          "x": 352,
+          "y": 448,
+          "width": 16,
+          "height": 16,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "minaret-shade:6",
+          "objectId": "minaret-shade",
+          "asset": "scholars-shade",
+          "x": 400,
+          "y": 288,
+          "width": 48,
+          "height": 32,
+          "depth": 320,
+          "frames": 1
+        },
+        {
+          "id": "notes-table:scholarscourtyard:7",
+          "objectId": "notes-table:scholarscourtyard",
+          "asset": "table",
+          "x": 577,
+          "y": 379,
+          "width": 30,
+          "height": 21,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "notes:scholarscourtyard:8",
+          "objectId": "notes:scholarscourtyard",
+          "asset": "journal",
+          "x": 584,
+          "y": 375,
+          "width": 12,
+          "height": 10,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "notes-table:scholarscourtyard"
+        },
+        {
+          "id": "courtyard-bench:9",
+          "objectId": "courtyard-bench",
+          "asset": "scholars-bench",
+          "x": 304,
+          "y": 384,
+          "width": 32,
+          "height": 16,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-palm:0:10",
+          "objectId": "courtyard-palm:0",
+          "asset": "palm",
+          "x": 232,
+          "y": 160,
+          "width": 48,
+          "height": 64,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-palm:1:11",
+          "objectId": "courtyard-palm:1",
+          "asset": "palm",
+          "x": 744,
+          "y": 160,
+          "width": 48,
+          "height": 64,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-palm:2:12",
+          "objectId": "courtyard-palm:2",
+          "asset": "palm",
+          "x": 248,
+          "y": 496,
+          "width": 48,
+          "height": 64,
+          "depth": 560,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-palm:3:13",
+          "objectId": "courtyard-palm:3",
+          "asset": "palm",
+          "x": 728,
+          "y": 496,
+          "width": 48,
+          "height": 64,
+          "depth": 560,
+          "frames": 1
+        },
+        {
+          "id": "courtyard-palm:4:14",
+          "objectId": "courtyard-palm:4",
+          "asset": "palm",
+          "x": 872,
+          "y": 240,
+          "width": 48,
+          "height": 64,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -32,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 2,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 24,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 36,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 56,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 64,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 88,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 100,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 120,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 132,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 152,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 165,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 184,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 194,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 216,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 227,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 248,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 258,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 280,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 289,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 312,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 323,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 344,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 355,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 376,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 385,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 408,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 421,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 440,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 453,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 472,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 485,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 504,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 512,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 536,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 548,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 568,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 578,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 600,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 613,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 632,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 642,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 664,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 672,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 696,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 707,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 728,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 737,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 760,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 770,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 792,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 801,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 824,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 834,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 856,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 865,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 888,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 900,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 920,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 930,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 952,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 962,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 984,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 996,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 1016,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -10,
+          "y": -2,
+          "width": 48,
+          "height": 64,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 991,
+          "y": 14,
+          "width": 32,
+          "height": 48,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 30,
+          "width": 48,
+          "height": 64,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 991,
+          "y": 30,
+          "width": 48,
+          "height": 64,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -6,
+          "y": 62,
+          "width": 48,
+          "height": 64,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 989,
+          "y": 78,
+          "width": 32,
+          "height": 48,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 94,
+          "width": 48,
+          "height": 64,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 986,
+          "y": 94,
+          "width": 48,
+          "height": 64,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": 142,
+          "width": 32,
+          "height": 48,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 989,
+          "y": 126,
+          "width": 48,
+          "height": 64,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 158,
+          "width": 48,
+          "height": 64,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 988,
+          "y": 158,
+          "width": 48,
+          "height": 64,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -6,
+          "y": 190,
+          "width": 48,
+          "height": 64,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 990,
+          "y": 206,
+          "width": 32,
+          "height": 48,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -10,
+          "y": 222,
+          "width": 48,
+          "height": 64,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 987,
+          "y": 238,
+          "width": 32,
+          "height": 48,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -10,
+          "y": 254,
+          "width": 48,
+          "height": 64,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 989,
+          "y": 254,
+          "width": 48,
+          "height": 64,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 286,
+          "width": 48,
+          "height": 64,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 986,
+          "y": 286,
+          "width": 48,
+          "height": 64,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 318,
+          "width": 48,
+          "height": 64,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 990,
+          "y": 318,
+          "width": 48,
+          "height": 64,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 987,
+          "y": 350,
+          "width": 48,
+          "height": 64,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 989,
+          "y": 382,
+          "width": 48,
+          "height": 64,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 989,
+          "y": 414,
+          "width": 48,
+          "height": 64,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 989,
+          "y": 446,
+          "width": 48,
+          "height": 64,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -6,
+          "y": 478,
+          "width": 48,
+          "height": 64,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 987,
+          "y": 478,
+          "width": 48,
+          "height": 64,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -9,
+          "y": 510,
+          "width": 48,
+          "height": 64,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 990,
+          "y": 526,
+          "width": 32,
+          "height": 48,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -6,
+          "y": 542,
+          "width": 48,
+          "height": 64,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 990,
+          "y": 558,
+          "width": 32,
+          "height": 48,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:113",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -7,
+          "y": 590,
+          "width": 32,
+          "height": 48,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:114",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 987,
+          "y": 590,
+          "width": 32,
+          "height": 48,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:115",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:116",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 27,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:117",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 56,
+          "y": 614,
+          "width": 32,
+          "height": 48,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:118",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 92,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:119",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 126,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:120",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 155,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:121",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 184,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:122",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 216,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:123",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 254,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:124",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 287,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:125",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 314,
+          "y": 614,
+          "width": 32,
+          "height": 48,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:126",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 349,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:127",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 376,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:128",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 408,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:129",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 441,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:130",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 474,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:131",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 510,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:132",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 540,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:133",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 571,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:134",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 602,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:135",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 639,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:136",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 667,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:137",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 702,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:138",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 731,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:139",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 763,
+          "y": 646,
+          "width": 32,
+          "height": 16,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:140",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 795,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:141",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 828,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:142",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 859,
+          "y": 614,
+          "width": 32,
+          "height": 48,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:143",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 895,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:144",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 927,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:145",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 952,
+          "y": 614,
+          "width": 32,
+          "height": 48,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:146",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 990,
+          "y": 598,
+          "width": 48,
+          "height": 64,
+          "depth": 662,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "school-front",
+          "x": 18,
+          "y": 11,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "mosque",
+          "x": 28,
+          "y": 10,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "minaret",
+          "x": 25,
+          "y": 10,
+          "width": 2,
+          "height": 7
+        },
+        {
+          "id": "library-front",
+          "x": 39,
+          "y": 9,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "courtyard-fountain",
+          "x": 29,
+          "y": 19,
+          "width": 4,
+          "height": 3
+        },
+        {
+          "id": "courtyard-road",
+          "x": 22,
+          "y": 28,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "notes-table:scholarscourtyard",
+          "x": 36,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "courtyard-bench",
+          "x": 19,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "courtyard-palm:0",
+          "x": 15,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "courtyard-palm:1",
+          "x": 47,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "courtyard-palm:2",
+          "x": 16,
+          "y": 34,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "courtyard-palm:3",
+          "x": 46,
+          "y": 34,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "courtyard-palm:4",
+          "x": 55,
+          "y": 18,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "school-front",
+          "kind": "native-art",
+          "asset": "scholars-house-small",
+          "x": 18,
+          "y": 11,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 19,
+              "y": 15,
+              "to": "kuttab",
+              "ax": 8,
+              "ay": 9,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 18,
+            "y": 11,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "school-front:door:19",
+          "kind": "door",
+          "word": "bab",
+          "x": 19,
+          "y": 15,
+          "to": "kuttab",
+          "ax": 8,
+          "ay": 9,
+          "dir": "up",
+          "warp": {
+            "to": "kuttab",
+            "x": 8,
+            "y": 9,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 19,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "mosque",
+          "kind": "native-art",
+          "asset": "scholars-mosque",
+          "x": 28,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "look": "The white dome faces the shared courtyard. The school and library doors are on either side.",
+          "bounds": {
+            "x": 28,
+            "y": 10,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "minaret",
+          "kind": "native-art",
+          "asset": "scholars-minaret",
+          "x": 25,
+          "y": 10,
+          "w": 2,
+          "h": 7,
+          "word": "zill",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 25,
+            "y": 10,
+            "width": 2,
+            "height": 7
+          }
+        },
+        {
+          "id": "library-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 39,
+          "y": 9,
+          "w": 5,
+          "h": 7,
+          "doors": [
+            {
+              "x": 40,
+              "y": 15,
+              "to": "ibrahimlibrary",
+              "ax": 9,
+              "ay": 11,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 39,
+            "y": 9,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "library-front:door:40",
+          "kind": "door",
+          "word": "bab",
+          "x": 40,
+          "y": 15,
+          "to": "ibrahimlibrary",
+          "ax": 9,
+          "ay": 11,
+          "dir": "up",
+          "warp": {
+            "to": "ibrahimlibrary",
+            "x": 9,
+            "y": 11,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 40,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-fountain",
+          "kind": "native-art",
+          "asset": "souk-fountain",
+          "x": 29,
+          "y": 19,
+          "w": 4,
+          "h": 3,
+          "word": "maa",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 29,
+            "y": 19,
+            "width": 4,
+            "height": 3
+          }
+        },
+        {
+          "id": "courtyard-road",
+          "kind": "signpost",
+          "x": 22,
+          "y": 28,
+          "word": "tariq",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 22,
+            "y": 28,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "minaret-shade",
+          "kind": "native-art",
+          "asset": "scholars-shade",
+          "x": 25,
+          "y": 18,
+          "w": 3,
+          "h": 2,
+          "solid": false,
+          "ground": true,
+          "word": "zill",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 25,
+            "y": 18,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "notes-table:scholarscourtyard",
+          "kind": "table",
+          "x": 36,
+          "y": 24,
+          "w": 2,
+          "bounds": {
+            "x": 36,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes:scholarscourtyard",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 36,
+          "y": 24,
+          "on": "notes-table:scholarscourtyard",
+          "word": null,
+          "activity": "scholars-study",
+          "offset": 8,
+          "study": "scholarscourtyard",
+          "bounds": {
+            "x": 36,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-bench",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 19,
+          "y": 24,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 19,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-palm:0",
+          "kind": "palm",
+          "x": 15,
+          "y": 13,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 15,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-palm:1",
+          "kind": "palm",
+          "x": 47,
+          "y": 13,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 47,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-palm:2",
+          "kind": "palm",
+          "x": 16,
+          "y": 34,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 16,
+            "y": 34,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-palm:3",
+          "kind": "palm",
+          "x": 46,
+          "y": 34,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 46,
+            "y": 34,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-palm:4",
+          "kind": "palm",
+          "x": 55,
+          "y": 18,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 55,
+            "y": 18,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "souk-return",
+          "kind": "exit",
+          "x": 3,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "souksquare",
+            "x": 30,
+            "y": 31,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 3,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-path",
+          "kind": "exit",
+          "x": 54,
+          "y": 23,
+          "solid": false,
+          "warp": {
+            "to": "schoolgarden",
+            "x": 3,
+            "y": 16,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 54,
+            "y": 23,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "notes-table:scholarscourtyard",
+          "kind": "table",
+          "x": 576,
+          "y": 379,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "sami",
+          "x": 23,
+          "y": 24,
+          "dir": "right",
+          "activity": "scholars-guide",
+          "name": "Sami",
+          "look": "sami",
+          "frame": 312,
+          "width": 16,
+          "height": 24,
+          "xPx": 368,
+          "yPx": 376,
+          "depth": 400
+        }
+      ],
+      "start": {
+        "x": 33,
+        "y": 17,
+        "dir": "down"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "schoolgarden": {
+      "id": "schoolgarden",
+      "mapId": "oasis_village:scholars_quarter:school-garden",
+      "districtId": "oasis_village:scholars_quarter",
+      "name": "The school garden",
+      "width": 40,
+      "height": 30,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB............pppp....................BB",
+        "BB............pppp....................BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "pppppppppppppppppppppppppppppppppp....BB",
+        "pppppppppppppppppppppppppppppppppp....BB",
+        "pppppppppppppppppppppppppppppppppp....BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp.......ppppp........BB",
+        "BB............pppp....................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BB....................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "scholar-home-front:0",
+          "objectId": "scholar-home-front",
+          "asset": "souk-house-b",
+          "x": 394,
+          "y": 99,
+          "width": 76,
+          "height": 77,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "garden-palm:0:1",
+          "objectId": "garden-palm:0",
+          "asset": "palm",
+          "x": 72,
+          "y": 64,
+          "width": 48,
+          "height": 64,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "garden-palm:1:2",
+          "objectId": "garden-palm:1",
+          "asset": "palm",
+          "x": 280,
+          "y": 48,
+          "width": 48,
+          "height": 64,
+          "depth": 112,
+          "frames": 1
+        },
+        {
+          "id": "garden-palm:2:3",
+          "objectId": "garden-palm:2",
+          "asset": "palm",
+          "x": 536,
+          "y": 272,
+          "width": 48,
+          "height": 64,
+          "depth": 336,
+          "frames": 1
+        },
+        {
+          "id": "garden-palm:3:4",
+          "objectId": "garden-palm:3",
+          "asset": "palm",
+          "x": 280,
+          "y": 320,
+          "width": 48,
+          "height": 64,
+          "depth": 384,
+          "frames": 1
+        },
+        {
+          "id": "notes-table:schoolgarden:5",
+          "objectId": "notes-table:schoolgarden",
+          "asset": "table",
+          "x": 321,
+          "y": 283,
+          "width": 30,
+          "height": 21,
+          "depth": 304,
+          "frames": 1
+        },
+        {
+          "id": "notes:schoolgarden:6",
+          "objectId": "notes:schoolgarden",
+          "asset": "journal",
+          "x": 328,
+          "y": 279,
+          "width": 12,
+          "height": 10,
+          "depth": 305,
+          "frames": 1,
+          "supportId": "notes-table:schoolgarden"
+        },
+        {
+          "id": "garden-earth-table:7",
+          "objectId": "garden-earth-table",
+          "asset": "table",
+          "x": 241,
+          "y": 171,
+          "width": 30,
+          "height": 21,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "garden-earth-globe:8",
+          "objectId": "garden-earth-globe",
+          "asset": "scholars-globe",
+          "x": 248,
+          "y": 149,
+          "width": 24,
+          "height": 28,
+          "depth": 193,
+          "frames": 1,
+          "supportId": "garden-earth-table"
+        },
+        {
+          "id": "garden-bench:9",
+          "objectId": "garden-bench",
+          "asset": "scholars-bench",
+          "x": 480,
+          "y": 224,
+          "width": 32,
+          "height": 16,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "boundary:10",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -32,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:11",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:12",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 2,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 24,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 36,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 56,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 64,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 88,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 100,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 120,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 132,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 152,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 165,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 184,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 194,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 216,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 227,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 248,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 258,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 280,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 289,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 312,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 323,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 344,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 355,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 376,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 385,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 408,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 421,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 440,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 453,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 472,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 485,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 504,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 512,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 536,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "acacia",
+          "x": 548,
+          "y": -34,
+          "width": 80,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 568,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 578,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 600,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 613,
+          "y": -34,
+          "width": 48,
+          "height": 64,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 632,
+          "y": -30,
+          "width": 32,
+          "height": 48,
+          "depth": 18,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": -2,
+          "width": 48,
+          "height": 64,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 602,
+          "y": -2,
+          "width": 48,
+          "height": 64,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 30,
+          "width": 48,
+          "height": 64,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 603,
+          "y": 46,
+          "width": 32,
+          "height": 48,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": 78,
+          "width": 32,
+          "height": 48,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 603,
+          "y": 78,
+          "width": 32,
+          "height": 48,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -8,
+          "y": 94,
+          "width": 48,
+          "height": 64,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 603,
+          "y": 110,
+          "width": 32,
+          "height": 48,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -6,
+          "y": 142,
+          "width": 32,
+          "height": 48,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 604,
+          "y": 126,
+          "width": 48,
+          "height": 64,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 604,
+          "y": 158,
+          "width": 48,
+          "height": 64,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 606,
+          "y": 190,
+          "width": 48,
+          "height": 64,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 602,
+          "y": 222,
+          "width": 48,
+          "height": 64,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 607,
+          "y": 270,
+          "width": 32,
+          "height": 48,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 286,
+          "width": 48,
+          "height": 64,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 607,
+          "y": 286,
+          "width": 48,
+          "height": 64,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -6,
+          "y": 318,
+          "width": 48,
+          "height": 64,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 605,
+          "y": 334,
+          "width": 32,
+          "height": 48,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": -7,
+          "y": 350,
+          "width": 48,
+          "height": 64,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 602,
+          "y": 350,
+          "width": 48,
+          "height": 64,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -8,
+          "y": 398,
+          "width": 32,
+          "height": 48,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 605,
+          "y": 382,
+          "width": 48,
+          "height": 64,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": -4,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 27,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 61,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 93,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 120,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 154,
+          "y": 454,
+          "width": 32,
+          "height": 16,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 184,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 220,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 252,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 281,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 317,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 349,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 377,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 412,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 445,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 476,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "palm",
+          "x": 509,
+          "y": 406,
+          "width": 48,
+          "height": 64,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 538,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "palm-small",
+          "x": 570,
+          "y": 422,
+          "width": 32,
+          "height": 48,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "rock-big",
+          "x": 605,
+          "y": 454,
+          "width": 32,
+          "height": 16,
+          "depth": 470,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "scholar-home-front",
+          "x": 25,
+          "y": 6,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "id": "school-bed:0",
+          "x": 8,
+          "y": 8,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "school-bed:1",
+          "x": 8,
+          "y": 20,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "garden-palm:0",
+          "x": 5,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "garden-palm:1",
+          "x": 18,
+          "y": 6,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "garden-palm:2",
+          "x": 34,
+          "y": 20,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "garden-palm:3",
+          "x": 18,
+          "y": 23,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "notes-table:schoolgarden",
+          "x": 20,
+          "y": 18,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "garden-earth-table",
+          "x": 15,
+          "y": 11,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "garden-bench",
+          "x": 30,
+          "y": 14,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "scholar-home-front",
+          "kind": "native-art",
+          "asset": "souk-house-b",
+          "x": 25,
+          "y": 6,
+          "w": 4,
+          "h": 5,
+          "doors": [
+            {
+              "x": 26,
+              "y": 10,
+              "to": "scholarhome",
+              "ax": 7,
+              "ay": 9,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 25,
+            "y": 6,
+            "width": 4,
+            "height": 5
+          }
+        },
+        {
+          "id": "scholar-home-front:door:26",
+          "kind": "door",
+          "word": "bab",
+          "x": 26,
+          "y": 10,
+          "to": "scholarhome",
+          "ax": 7,
+          "ay": 9,
+          "dir": "up",
+          "warp": {
+            "to": "scholarhome",
+            "x": 7,
+            "y": 9,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 26,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-bed:0",
+          "kind": "garden",
+          "x": 8,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "bounds": {
+            "x": 8,
+            "y": 8,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "school-bed:1",
+          "kind": "garden",
+          "x": 8,
+          "y": 20,
+          "w": 5,
+          "h": 3,
+          "bounds": {
+            "x": 8,
+            "y": 20,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "garden-palm:0",
+          "kind": "palm",
+          "x": 5,
+          "y": 7,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 5,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-palm:1",
+          "kind": "palm",
+          "x": 18,
+          "y": 6,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 18,
+            "y": 6,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-palm:2",
+          "kind": "palm",
+          "x": 34,
+          "y": 20,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 34,
+            "y": 20,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-palm:3",
+          "kind": "palm",
+          "x": 18,
+          "y": 23,
+          "w": 2,
+          "word": "nakhla",
+          "activity": "scholars-word",
+          "bounds": {
+            "x": 18,
+            "y": 23,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes-table:schoolgarden",
+          "kind": "table",
+          "x": 20,
+          "y": 18,
+          "w": 2,
+          "bounds": {
+            "x": 20,
+            "y": 18,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes:schoolgarden",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 20,
+          "y": 18,
+          "on": "notes-table:schoolgarden",
+          "word": null,
+          "activity": "scholars-study",
+          "offset": 8,
+          "study": "schoolgarden",
+          "bounds": {
+            "x": 20,
+            "y": 18,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-earth-table",
+          "kind": "table",
+          "x": 15,
+          "y": 11,
+          "w": 2,
+          "bounds": {
+            "x": 15,
+            "y": 11,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-earth-globe",
+          "kind": "on-surface",
+          "asset": "scholars-globe",
+          "x": 15,
+          "y": 11,
+          "on": "garden-earth-table",
+          "word": "ard",
+          "activity": "scholars-word",
+          "offset": 8,
+          "bounds": {
+            "x": 15,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "garden-bench",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 30,
+          "y": 14,
+          "w": 2,
+          "h": 1,
+          "bounds": {
+            "x": 30,
+            "y": 14,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "courtyard-return",
+          "kind": "exit",
+          "x": 2,
+          "y": 16,
+          "solid": false,
+          "warp": {
+            "to": "scholarscourtyard",
+            "x": 52,
+            "y": 23,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 2,
+            "y": 16,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "notes-table:schoolgarden",
+          "kind": "table",
+          "x": 320,
+          "y": 283,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "garden-earth-table",
+          "kind": "table",
+          "x": 240,
+          "y": 171,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [],
+      "start": {
+        "x": 3,
+        "y": 16,
+        "dir": "right"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "kuttab": {
+      "id": "kuttab",
+      "mapId": "oasis_village:scholars_quarter:kuttab",
+      "districtId": "oasis_village:scholars_quarter",
+      "name": "The letter school",
+      "width": 16,
+      "height": 12,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................",
+        "................"
+      ],
+      "sprites": [
+        {
+          "id": "letter-board:0",
+          "objectId": "letter-board",
+          "asset": "scholars-board",
+          "x": 80,
+          "y": 24,
+          "width": 80,
+          "height": 40,
+          "depth": 64,
+          "frames": 1
+        },
+        {
+          "id": "school-window:1",
+          "objectId": "school-window",
+          "asset": "window",
+          "x": 24,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "school-books:2",
+          "objectId": "school-books",
+          "asset": "bookshelf",
+          "x": 217,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "school-rug:0:3",
+          "objectId": "school-rug:0",
+          "asset": "rug-blue",
+          "x": 48,
+          "y": 96,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "school-desk:0:4",
+          "objectId": "school-desk:0",
+          "asset": "table",
+          "x": 49,
+          "y": 75,
+          "width": 30,
+          "height": 21,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "school-book:0:5",
+          "objectId": "school-book:0",
+          "asset": "scholars-book",
+          "x": 56,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "school-desk:0"
+        },
+        {
+          "id": "school-pen:0:6",
+          "objectId": "school-pen:0",
+          "asset": "scholars-pen",
+          "x": 66,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "school-desk:0"
+        },
+        {
+          "id": "school-rug:1:7",
+          "objectId": "school-rug:1",
+          "asset": "rug-blue",
+          "x": 160,
+          "y": 96,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "school-desk:1:8",
+          "objectId": "school-desk:1",
+          "asset": "table",
+          "x": 161,
+          "y": 75,
+          "width": 30,
+          "height": 21,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "school-book:1:9",
+          "objectId": "school-book:1",
+          "asset": "scholars-book",
+          "x": 168,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "school-desk:1"
+        },
+        {
+          "id": "school-pen:1:10",
+          "objectId": "school-pen:1",
+          "asset": "scholars-pen",
+          "x": 178,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "school-desk:1"
+        },
+        {
+          "id": "notes-table:kuttab:11",
+          "objectId": "notes-table:kuttab",
+          "asset": "table",
+          "x": 49,
+          "y": 139,
+          "width": 30,
+          "height": 21,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "notes:kuttab:12",
+          "objectId": "notes:kuttab",
+          "asset": "journal",
+          "x": 56,
+          "y": 135,
+          "width": 12,
+          "height": 10,
+          "depth": 161,
+          "frames": 1,
+          "supportId": "notes-table:kuttab"
+        },
+        {
+          "id": "writing-desk:13",
+          "objectId": "writing-desk",
+          "asset": "table",
+          "x": 177,
+          "y": 139,
+          "width": 30,
+          "height": 21,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "writing-paper:14",
+          "objectId": "writing-paper",
+          "asset": "journal",
+          "x": 184,
+          "y": 135,
+          "width": 12,
+          "height": 10,
+          "depth": 161,
+          "frames": 1,
+          "supportId": "writing-desk"
+        },
+        {
+          "id": "school-exit:15",
+          "objectId": "school-exit",
+          "asset": "doormat",
+          "x": 120,
+          "y": 169,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "school-window",
+          "x": 2,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "school-books",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "school-desk:0",
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "school-desk:1",
+          "x": 10,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "notes-table:kuttab",
+          "x": 3,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "writing-desk",
+          "x": 11,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "letter-board",
+          "kind": "native-art",
+          "asset": "scholars-board",
+          "x": 5,
+          "y": 1,
+          "w": 5,
+          "h": 3,
+          "solid": false,
+          "ground": true,
+          "activity": "scholars-board",
+          "bounds": {
+            "x": 5,
+            "y": 1,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "school-window",
+          "kind": "window",
+          "x": 2,
+          "y": 1,
+          "bounds": {
+            "x": 2,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-books",
+          "kind": "bookshelf",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-rug:0",
+          "kind": "rug",
+          "colour": "blue",
+          "x": 3,
+          "y": 6,
+          "w": 3,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 3,
+            "y": 6,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "school-desk:0",
+          "kind": "table",
+          "x": 3,
+          "y": 5,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-book:0",
+          "kind": "on-surface",
+          "asset": "scholars-book",
+          "x": 3,
+          "y": 5,
+          "on": "school-desk:0",
+          "word": "kitab",
+          "activity": "scholars-word",
+          "offset": 8,
+          "bounds": {
+            "x": 3,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-pen:0",
+          "kind": "on-surface",
+          "asset": "scholars-pen",
+          "x": 4,
+          "y": 5,
+          "on": "school-desk:0",
+          "word": "qalam",
+          "activity": "scholars-word",
+          "offset": 18,
+          "bounds": {
+            "x": 4,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-rug:1",
+          "kind": "rug",
+          "colour": "blue",
+          "x": 10,
+          "y": 6,
+          "w": 3,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 10,
+            "y": 6,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "school-desk:1",
+          "kind": "table",
+          "x": 10,
+          "y": 5,
+          "w": 2,
+          "bounds": {
+            "x": 10,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-book:1",
+          "kind": "on-surface",
+          "asset": "scholars-book",
+          "x": 10,
+          "y": 5,
+          "on": "school-desk:1",
+          "word": "kitab",
+          "activity": "scholars-word",
+          "offset": 8,
+          "bounds": {
+            "x": 10,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-pen:1",
+          "kind": "on-surface",
+          "asset": "scholars-pen",
+          "x": 11,
+          "y": 5,
+          "on": "school-desk:1",
+          "word": "qalam",
+          "activity": "scholars-word",
+          "offset": 18,
+          "bounds": {
+            "x": 11,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes-table:kuttab",
+          "kind": "table",
+          "x": 3,
+          "y": 9,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes:kuttab",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 9,
+          "on": "notes-table:kuttab",
+          "word": null,
+          "activity": "scholars-study",
+          "offset": 8,
+          "study": "kuttab",
+          "bounds": {
+            "x": 3,
+            "y": 9,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "writing-desk",
+          "kind": "table",
+          "x": 11,
+          "y": 9,
+          "w": 2,
+          "activity": "scholars-writing",
+          "bounds": {
+            "x": 11,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "writing-paper",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 11,
+          "y": 9,
+          "on": "writing-desk",
+          "word": null,
+          "activity": "scholars-writing",
+          "offset": 8,
+          "bounds": {
+            "x": 11,
+            "y": 9,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "school-exit",
+          "kind": "doormat",
+          "x": 8,
+          "y": 10,
+          "solid": false,
+          "warp": {
+            "to": "scholarscourtyard",
+            "x": 19,
+            "y": 17,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 8,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "school-desk:0",
+          "kind": "table",
+          "x": 48,
+          "y": 75,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "school-desk:1",
+          "kind": "table",
+          "x": 160,
+          "y": 75,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "notes-table:kuttab",
+          "kind": "table",
+          "x": 48,
+          "y": 139,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "writing-desk",
+          "kind": "table",
+          "x": 176,
+          "y": 139,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "samira",
+          "x": 11,
+          "y": 4,
+          "dir": "left",
+          "activity": "scholars-teacher",
+          "name": "Samira",
+          "look": "samira",
+          "frame": 292,
+          "width": 16,
+          "height": 24,
+          "xPx": 176,
+          "yPx": 56,
+          "depth": 80
+        }
+      ],
+      "start": {
+        "x": 8,
+        "y": 9,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "ibrahimlibrary": {
+      "id": "ibrahimlibrary",
+      "mapId": "oasis_village:scholars_quarter:ibrahim-library",
+      "districtId": "oasis_village:scholars_quarter",
+      "name": "Ibrahim’s library",
+      "width": 18,
+      "height": 14,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        "..................",
+        ".................."
+      ],
+      "sprites": [
+        {
+          "id": "library-shelf:0:0",
+          "objectId": "library-shelf:0",
+          "asset": "bookshelf",
+          "x": 41,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "library-shelf:1:1",
+          "objectId": "library-shelf:1",
+          "asset": "bookshelf",
+          "x": 121,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "library-shelf:2:2",
+          "objectId": "library-shelf:2",
+          "asset": "bookshelf",
+          "x": 217,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "library-globe-table:3",
+          "objectId": "library-globe-table",
+          "asset": "table",
+          "x": 49,
+          "y": 75,
+          "width": 30,
+          "height": 21,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "library-globe:4",
+          "objectId": "library-globe",
+          "asset": "scholars-globe",
+          "x": 56,
+          "y": 53,
+          "width": 24,
+          "height": 28,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "library-globe-table"
+        },
+        {
+          "id": "catalogue-table:book:5",
+          "objectId": "catalogue-table:book",
+          "asset": "table",
+          "x": 49,
+          "y": 123,
+          "width": 30,
+          "height": 21,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "catalogue-object:book:6",
+          "objectId": "catalogue-object:book",
+          "asset": "scholars-book",
+          "x": 56,
+          "y": 119,
+          "width": 12,
+          "height": 10,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "catalogue-table:book"
+        },
+        {
+          "id": "catalogue-label:book:7",
+          "objectId": "catalogue-label:book",
+          "asset": "scholars-label-blank",
+          "x": 66,
+          "y": 119,
+          "width": 12,
+          "height": 10,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "catalogue-table:book"
+        },
+        {
+          "id": "catalogue-table:pen:8",
+          "objectId": "catalogue-table:pen",
+          "asset": "table",
+          "x": 129,
+          "y": 123,
+          "width": 30,
+          "height": 21,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "catalogue-object:pen:9",
+          "objectId": "catalogue-object:pen",
+          "asset": "scholars-pen",
+          "x": 136,
+          "y": 119,
+          "width": 12,
+          "height": 10,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "catalogue-table:pen"
+        },
+        {
+          "id": "catalogue-label:pen:10",
+          "objectId": "catalogue-label:pen",
+          "asset": "scholars-label-blank",
+          "x": 146,
+          "y": 119,
+          "width": 12,
+          "height": 10,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "catalogue-table:pen"
+        },
+        {
+          "id": "catalogue-table:gold:11",
+          "objectId": "catalogue-table:gold",
+          "asset": "table",
+          "x": 209,
+          "y": 123,
+          "width": 30,
+          "height": 21,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "catalogue-object:gold:12",
+          "objectId": "catalogue-object:gold",
+          "asset": "scholars-gold",
+          "x": 216,
+          "y": 119,
+          "width": 12,
+          "height": 10,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "catalogue-table:gold"
+        },
+        {
+          "id": "catalogue-label:gold:13",
+          "objectId": "catalogue-label:gold",
+          "asset": "scholars-label-blank",
+          "x": 226,
+          "y": 119,
+          "width": 12,
+          "height": 10,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "catalogue-table:gold"
+        },
+        {
+          "id": "notes-table:ibrahimlibrary:14",
+          "objectId": "notes-table:ibrahimlibrary",
+          "asset": "table",
+          "x": 193,
+          "y": 75,
+          "width": 30,
+          "height": 21,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "notes:ibrahimlibrary:15",
+          "objectId": "notes:ibrahimlibrary",
+          "asset": "journal",
+          "x": 200,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "notes-table:ibrahimlibrary"
+        },
+        {
+          "id": "verse-table:16",
+          "objectId": "verse-table",
+          "asset": "table",
+          "x": 97,
+          "y": 75,
+          "width": 30,
+          "height": 21,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "verse-notes:17",
+          "objectId": "verse-notes",
+          "asset": "journal",
+          "x": 104,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "verse-table"
+        },
+        {
+          "id": "library-exit:18",
+          "objectId": "library-exit",
+          "asset": "doormat",
+          "x": 136,
+          "y": 201,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "library-shelf:0",
+          "x": 2,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "library-shelf:1",
+          "x": 7,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "library-shelf:2",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "library-globe-table",
+          "x": 3,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "catalogue-table:book",
+          "x": 3,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "catalogue-table:pen",
+          "x": 8,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "catalogue-table:gold",
+          "x": 13,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "notes-table:ibrahimlibrary",
+          "x": 12,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "verse-table",
+          "x": 6,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "library-shelf:0",
+          "kind": "bookshelf",
+          "x": 2,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 2,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "library-shelf:1",
+          "kind": "bookshelf",
+          "x": 7,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 7,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "library-shelf:2",
+          "kind": "bookshelf",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "library-globe-table",
+          "kind": "table",
+          "x": 3,
+          "y": 5,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "library-globe",
+          "kind": "on-surface",
+          "asset": "scholars-globe",
+          "x": 3,
+          "y": 5,
+          "on": "library-globe-table",
+          "word": "ard",
+          "activity": "scholars-word",
+          "offset": 8,
+          "bounds": {
+            "x": 3,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-table:book",
+          "kind": "table",
+          "x": 3,
+          "y": 8,
+          "w": 2,
+          "activity": "scholars-catalogue",
+          "label": "book",
+          "bounds": {
+            "x": 3,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-object:book",
+          "kind": "on-surface",
+          "asset": "scholars-book",
+          "x": 3,
+          "y": 8,
+          "on": "catalogue-table:book",
+          "word": "kitab",
+          "activity": "scholars-catalogue",
+          "offset": 8,
+          "label": "book",
+          "bounds": {
+            "x": 3,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-label:book",
+          "kind": "on-surface",
+          "asset": "scholars-label-blank",
+          "x": 4,
+          "y": 8,
+          "on": "catalogue-table:book",
+          "word": null,
+          "activity": "scholars-catalogue",
+          "offset": 18,
+          "label": "book",
+          "bounds": {
+            "x": 4,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-table:pen",
+          "kind": "table",
+          "x": 8,
+          "y": 8,
+          "w": 2,
+          "activity": "scholars-catalogue",
+          "label": "pen",
+          "bounds": {
+            "x": 8,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-object:pen",
+          "kind": "on-surface",
+          "asset": "scholars-pen",
+          "x": 8,
+          "y": 8,
+          "on": "catalogue-table:pen",
+          "word": "qalam",
+          "activity": "scholars-catalogue",
+          "offset": 8,
+          "label": "pen",
+          "bounds": {
+            "x": 8,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-label:pen",
+          "kind": "on-surface",
+          "asset": "scholars-label-blank",
+          "x": 9,
+          "y": 8,
+          "on": "catalogue-table:pen",
+          "word": null,
+          "activity": "scholars-catalogue",
+          "offset": 18,
+          "label": "pen",
+          "bounds": {
+            "x": 9,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-table:gold",
+          "kind": "table",
+          "x": 13,
+          "y": 8,
+          "w": 2,
+          "activity": "scholars-catalogue",
+          "label": "gold",
+          "bounds": {
+            "x": 13,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-object:gold",
+          "kind": "on-surface",
+          "asset": "scholars-gold",
+          "x": 13,
+          "y": 8,
+          "on": "catalogue-table:gold",
+          "word": "dhahab",
+          "activity": "scholars-catalogue",
+          "offset": 8,
+          "label": "gold",
+          "bounds": {
+            "x": 13,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "catalogue-label:gold",
+          "kind": "on-surface",
+          "asset": "scholars-label-blank",
+          "x": 14,
+          "y": 8,
+          "on": "catalogue-table:gold",
+          "word": null,
+          "activity": "scholars-catalogue",
+          "offset": 18,
+          "label": "gold",
+          "bounds": {
+            "x": 14,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes-table:ibrahimlibrary",
+          "kind": "table",
+          "x": 12,
+          "y": 5,
+          "w": 2,
+          "bounds": {
+            "x": 12,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes:ibrahimlibrary",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 12,
+          "y": 5,
+          "on": "notes-table:ibrahimlibrary",
+          "word": null,
+          "activity": "scholars-study",
+          "offset": 8,
+          "study": "ibrahimlibrary",
+          "bounds": {
+            "x": 12,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "verse-table",
+          "kind": "table",
+          "x": 6,
+          "y": 5,
+          "w": 2,
+          "activity": "scholars-quran",
+          "bounds": {
+            "x": 6,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "verse-notes",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 6,
+          "y": 5,
+          "on": "verse-table",
+          "word": null,
+          "activity": "scholars-quran",
+          "offset": 8,
+          "bounds": {
+            "x": 6,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "library-exit",
+          "kind": "doormat",
+          "x": 9,
+          "y": 12,
+          "solid": false,
+          "warp": {
+            "to": "scholarscourtyard",
+            "x": 40,
+            "y": 17,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 9,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "library-globe-table",
+          "kind": "table",
+          "x": 48,
+          "y": 75,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "catalogue-table:book",
+          "kind": "table",
+          "x": 48,
+          "y": 123,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "catalogue-table:pen",
+          "kind": "table",
+          "x": 128,
+          "y": 123,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "catalogue-table:gold",
+          "kind": "table",
+          "x": 208,
+          "y": 123,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "notes-table:ibrahimlibrary",
+          "kind": "table",
+          "x": 192,
+          "y": 75,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "verse-table",
+          "kind": "table",
+          "x": 96,
+          "y": 75,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "ibrahim",
+          "x": 10,
+          "y": 5,
+          "dir": "left",
+          "activity": "scholars-librarian",
+          "name": "Ibrahim",
+          "look": "ibrahim",
+          "frame": 276,
+          "width": 16,
+          "height": 24,
+          "xPx": 160,
+          "yPx": 72,
+          "depth": 96
+        }
+      ],
+      "start": {
+        "x": 9,
+        "y": 11,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "scholarhome": {
+      "id": "scholarhome",
+      "mapId": "oasis_village:scholars_quarter:scholar-house",
+      "districtId": "oasis_village:scholars_quarter",
+      "name": "Ibrahim’s home",
+      "width": 14,
+      "height": 12,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        "..............",
+        ".............."
+      ],
+      "sprites": [
+        {
+          "id": "scholar-bed:0",
+          "objectId": "scholar-bed",
+          "asset": "bed",
+          "x": 49,
+          "y": 49,
+          "width": 14,
+          "height": 31,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "scholar-shelf:1",
+          "objectId": "scholar-shelf",
+          "asset": "bookshelf",
+          "x": 169,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "scholar-window:2",
+          "objectId": "scholar-window",
+          "asset": "window",
+          "x": 56,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "scholar-rug:3",
+          "objectId": "scholar-rug",
+          "asset": "rug-green",
+          "x": 88,
+          "y": 96,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "notes-table:scholarhome:4",
+          "objectId": "notes-table:scholarhome",
+          "asset": "table",
+          "x": 145,
+          "y": 75,
+          "width": 30,
+          "height": 21,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "notes:scholarhome:5",
+          "objectId": "notes:scholarhome",
+          "asset": "journal",
+          "x": 152,
+          "y": 71,
+          "width": 12,
+          "height": 10,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "notes-table:scholarhome"
+        },
+        {
+          "id": "home-water-table:6",
+          "objectId": "home-water-table",
+          "asset": "table",
+          "x": 49,
+          "y": 123,
+          "width": 30,
+          "height": 21,
+          "depth": 144,
+          "frames": 1
+        },
+        {
+          "id": "home-water:7",
+          "objectId": "home-water",
+          "asset": "jar",
+          "x": 56,
+          "y": 113,
+          "width": 16,
+          "height": 16,
+          "depth": 145,
+          "frames": 1,
+          "supportId": "home-water-table"
+        },
+        {
+          "id": "home-exit:8",
+          "objectId": "home-exit",
+          "asset": "doormat",
+          "x": 104,
+          "y": 169,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "scholar-bed",
+          "x": 3,
+          "y": 3,
+          "width": 1,
+          "height": 2
+        },
+        {
+          "id": "scholar-shelf",
+          "x": 10,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "scholar-window",
+          "x": 4,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "notes-table:scholarhome",
+          "x": 9,
+          "y": 5,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "home-water-table",
+          "x": 3,
+          "y": 8,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "scholar-bed",
+          "kind": "bed",
+          "x": 3,
+          "y": 3,
+          "h": 2,
+          "bounds": {
+            "x": 3,
+            "y": 3,
+            "width": 1,
+            "height": 2
+          }
+        },
+        {
+          "id": "scholar-shelf",
+          "kind": "bookshelf",
+          "x": 10,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 10,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "scholar-window",
+          "kind": "window",
+          "x": 4,
+          "y": 1,
+          "bounds": {
+            "x": 4,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "scholar-rug",
+          "kind": "rug",
+          "colour": "green",
+          "x": 5,
+          "y": 6,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 5,
+            "y": 6,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "notes-table:scholarhome",
+          "kind": "table",
+          "x": 9,
+          "y": 5,
+          "w": 2,
+          "bounds": {
+            "x": 9,
+            "y": 5,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "notes:scholarhome",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 9,
+          "y": 5,
+          "on": "notes-table:scholarhome",
+          "word": null,
+          "activity": "scholars-study",
+          "offset": 8,
+          "study": "scholarhome",
+          "bounds": {
+            "x": 9,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "home-water-table",
+          "kind": "table",
+          "x": 3,
+          "y": 8,
+          "w": 2,
+          "bounds": {
+            "x": 3,
+            "y": 8,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "home-water",
+          "kind": "on-surface",
+          "asset": "jar",
+          "x": 3,
+          "y": 8,
+          "on": "home-water-table",
+          "word": "maa",
+          "activity": "scholars-word",
+          "offset": 8,
+          "bounds": {
+            "x": 3,
+            "y": 8,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "home-exit",
+          "kind": "doormat",
+          "x": 7,
+          "y": 10,
+          "solid": false,
+          "word": "bayt",
+          "activity": "scholars-word",
+          "warp": {
+            "to": "schoolgarden",
+            "x": 26,
+            "y": 12,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 7,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "notes-table:scholarhome",
+          "kind": "table",
+          "x": 144,
+          "y": 75,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "home-water-table",
+          "kind": "table",
+          "x": 48,
+          "y": 123,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [],
+      "start": {
+        "x": 7,
+        "y": 9,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "derived-from-approved-fresh-Opus-courtyard-and-Sonnet-kuttab; new-placements-await-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
     }
   },
   "breadGrips": {
@@ -34771,7 +40272,10 @@
     "soukbaker": "bilal",
     "souksmith": "abbas",
     "soukspicer": "ibrahim",
-    "soukkeeper": "rashid"
+    "soukkeeper": "rashid",
+    "ibrahim": "ibrahim_librarian",
+    "samira": "samira_teacher",
+    "sami": "sami_student"
   },
   "peopleRows": [
     "amal",
@@ -34790,7 +40294,10 @@
     "soukbaker",
     "souksmith",
     "soukspicer",
-    "soukkeeper"
+    "soukkeeper",
+    "ibrahim",
+    "samira",
+    "sami"
   ],
   "wordIcons": {
     "sarir": {
@@ -35033,6 +40540,26 @@
     },
     "dayf": {
       "asset": "bed",
+      "crop": null
+    },
+    "dhahab": {
+      "asset": "scholars-gold",
+      "crop": null
+    },
+    "tariq": {
+      "asset": "scholars-road",
+      "crop": null
+    },
+    "zill": {
+      "asset": "scholars-shade",
+      "crop": null
+    },
+    "ard": {
+      "asset": "scholars-globe",
+      "crop": null
+    },
+    "qalam": {
+      "asset": "scholars-pen",
       "crop": null
     }
   }

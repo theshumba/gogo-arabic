@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 917,
+  "openingArtAndVoiceRequests": 1205,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 0,
+  "cachedRevalidations": 1,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -36,13 +36,20 @@
     "weaverworkshop",
     "smithworkshop",
     "soukbakery",
-    "travellersinn"
+    "travellersinn",
+    "scholarscourtyard",
+    "schoolgarden",
+    "kuttab",
+    "ibrahimlibrary",
+    "scholarhome"
   ],
   "productionGrovesStudiesReachedThroughPublicWorldControls": true,
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
   "productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset": true,
   "productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls": true,
   "productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset": true,
+  "productionScholarsCatalogueSkipReportQuranPageReloadResetAndReveal": true,
+  "productionScholarsWritingDotAndClear": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -55,5 +62,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "d2f9b8ea2274"
+  "builtGameHash": "1e2dfb7cf381"
 }
