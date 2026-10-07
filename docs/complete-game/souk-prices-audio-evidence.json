@@ -1,0 +1,103 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 15,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3132/gogo-arabic",
+  "clips": [
+    {
+      "id": "marketAskCloth",
+      "duration": 1.480363,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketAskCloth.wav"
+    },
+    {
+      "id": "marketAskSoap",
+      "duration": 1.375873,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketAskSoap.wav"
+    },
+    {
+      "id": "marketRepeat",
+      "duration": 1.452698,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketRepeat.wav"
+    },
+    {
+      "id": "marketQuote_asal_4",
+      "duration": 2.901361,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_asal_4.wav"
+    },
+    {
+      "id": "marketQuote_asal_5",
+      "duration": 2.773651,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_asal_5.wav"
+    },
+    {
+      "id": "marketQuote_asal_8",
+      "duration": 3.05229,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_asal_8.wav"
+    },
+    {
+      "id": "marketQuote_qumash_4",
+      "duration": 3.01746,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_qumash_4.wav"
+    },
+    {
+      "id": "marketQuote_qumash_5",
+      "duration": 2.901451,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_qumash_5.wav"
+    },
+    {
+      "id": "marketQuote_qumash_8",
+      "duration": 3.16839,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_qumash_8.wav"
+    },
+    {
+      "id": "marketQuote_sabun_4",
+      "duration": 3.05229,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_sabun_4.wav"
+    },
+    {
+      "id": "marketQuote_sabun_5",
+      "duration": 2.93619,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_sabun_5.wav"
+    },
+    {
+      "id": "marketQuote_sabun_8",
+      "duration": 3.21483,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketQuote_sabun_8.wav"
+    },
+    {
+      "id": "marketReply_4",
+      "duration": 1.650159,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketReply_4.wav"
+    },
+    {
+      "id": "marketReply_5",
+      "duration": 1.623401,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketReply_5.wav"
+    },
+    {
+      "id": "marketReply_8",
+      "duration": 1.891383,
+      "ended": true,
+      "source": "http://127.0.0.1:3132/gogo-arabic/assets/opening/audio/marketReply_8.wav"
+    }
+  ],
+  "builtGameHash": "d2f9b8ea2274"
+}

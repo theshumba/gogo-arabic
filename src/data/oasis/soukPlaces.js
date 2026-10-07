@@ -5,6 +5,7 @@ export const SOUK_ART = {
   ...Object.fromEntries([['fountain',66,61],['fruit-shop',78,80],['tavern',108,112],['house-b',76,77],['banner',16,61],['crate-fruit-1',16,16]].map(([name,w,h]) => [`souk-${name}`,{ w,h,existing:`public/assets/vectoraith/${name}.png` }])),
   ...Object.fromEntries(['red','green'].map((name) => [`souk-stall-${name}`,{w:48,h:48,existing:`docs/mockups/assets/stall-${name}.png`}])),
   ...Object.fromEntries([['loom',32,32],['forge',32,32],['honey',10,12],['honey-order',18,14],['soap',12,7],['coin',9,9],['price',12,12],['cloth',28,12],['thread',12,12],['key',13,8],['hammer',12,12],['market',48,32],['thanks',32,24]].map(([name,w,h]) => [`souk-${name}`,{w,h,original:'scripts/build-souk-assets.py'}])),
+  ...Object.fromEntries(['blank',4,5,8].map((price) => [`souk-price-${price}`,{w:12,h:12,original:'scripts/build-souk-assets.py'}])),
 };
 function ground(w,h,paths) {
   const rows=Array.from({length:h},(_,y) => Array.from({length:w},(_,x) => x<2||y<2||x>=w-2||y>=h-2?'B':'.'));
@@ -59,10 +60,12 @@ export const SOUK_SPACES = {
     exit('fountain-return',2,15,'souksquare',48,22,'left'),
   ],people:[{id:'soukkeeper',x:19,y:14,dir:'left',activity:'souk-meal'}]},
   spiceshop:interior('spiceshop',16,12,{x:8,y:9,dir:'up'},[
-    {id:'spice-counter',kind:'counter',x:3,y:5,w:9},item('spice-jar','pot',3,5,'spice-counter','jarra','souk-word',8),item('spice-honey','souk-honey',6,5,'spice-counter','asal','souk-word',50),
+    {id:'spice-counter',kind:'counter',x:3,y:5,w:9,activity:'souk-prices'},item('spice-jar','pot',3,5,'spice-counter','jarra','souk-word',8),item('spice-honey','souk-honey',5,5,'spice-counter','asal','souk-word',34),
+    item('spice-cloth','souk-cloth',7,5,'spice-counter','qumash','souk-word',66),item('spice-soap','souk-soap',10,5,'spice-counter','sabun','souk-word',114),
+    ...[['asal',6,46],['qumash',9,96],['sabun',11,128]].map(([good,x,offset]) => ({...item(`market-card:${good}`,'souk-price-blank',x,5,'spice-counter',null,'souk-prices',offset),good})),
     {id:'spice-stock',kind:'storage-shelf',x:11,y:3,w:2},{id:'spice-stock-jars',kind:'waterjar',x:11,y:3,on:'spice-stock',word:'jarra',activity:'souk-word'},
     ...notes(3,8,'souksquare'),{id:'spice-exit',kind:'doormat',x:8,y:10,solid:false,warp:{to:'souksquare',x:27,y:16,dir:'down'}},
-  ],[{id:'soukspicer',x:7,y:4,dir:'down',activity:'souk-study',study:'souksquare'}]),
+  ],[{id:'soukspicer',x:7,y:4,dir:'down',activity:'souk-prices'}]),
   weaverworkshop:interior('weaverworkshop',16,12,{x:8,y:9,dir:'up'},[
     art('working-loom','souk-loom',6,4,2,2,{activity:'souk-weave'}),table('thread-table',2,4),item('thread-spool','souk-thread',2,4,'thread-table','khayt'),
     ...notes(11,7,'weaverworkshop'),table('woven-shelf',2,8,{activity:'souk-weave'}),item('finished-cloth','souk-cloth',2,8,'woven-shelf','qumash','souk-weave',2),

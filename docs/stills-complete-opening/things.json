@@ -67442,9 +67442,54 @@
         {
           "name": "spice-honey",
           "kind": "souk-honey",
-          "x": 6.125,
+          "x": 5.125,
           "y": 4.5,
           "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-blank",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-blank",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-blank",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
           "h": 0.75,
           "note": "support=spice-counter; layer=97"
         },
@@ -67543,9 +67588,54 @@
         {
           "name": "spice-honey",
           "kind": "souk-honey",
-          "x": 6.125,
+          "x": 5.125,
           "y": 4.5,
           "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-blank",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-blank",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-blank",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
           "h": 0.75,
           "note": "support=spice-counter; layer=97"
         },
@@ -67644,9 +67734,54 @@
         {
           "name": "spice-honey",
           "kind": "souk-honey",
-          "x": 6.125,
+          "x": 5.125,
           "y": 4.5,
           "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-blank",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-blank",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-blank",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
           "h": 0.75,
           "note": "support=spice-counter; layer=97"
         },
@@ -67745,9 +67880,54 @@
         {
           "name": "spice-honey",
           "kind": "souk-honey",
-          "x": 6.125,
+          "x": 5.125,
           "y": 4.5,
           "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-blank",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-blank",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-blank",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
           "h": 0.75,
           "note": "support=spice-counter; layer=97"
         },
@@ -101908,6 +102088,444 @@
           "kind": "player",
           "x": 17,
           "y": 15.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "souk-prices-0-laptop.png": {
+      "label": "The spice shop, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -32,
+        0
+      ],
+      "things": [
+        {
+          "name": "spice-counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 4.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "spice-jar",
+          "kind": "pot",
+          "x": 3.5,
+          "y": 4.25,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-honey",
+          "kind": "souk-honey",
+          "x": 5.125,
+          "y": 4.5,
+          "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-4",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-8",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-5",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-stock",
+          "kind": "dresser",
+          "x": 11.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "spice-stock-jars",
+          "kind": "jar",
+          "x": 11.125,
+          "y": 2.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=spice-stock; layer=65"
+        },
+        {
+          "name": "notes-table:souksquare",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "notes:souksquare",
+          "kind": "journal",
+          "x": 3.625,
+          "y": 7.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:souksquare; layer=145"
+        },
+        {
+          "name": "spice-exit",
+          "kind": "doormat",
+          "x": 7.5,
+          "y": 10.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Yasir",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 8,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "souk-prices-1-laptop.png": {
+      "label": "The spice shop, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -32,
+        0
+      ],
+      "things": [
+        {
+          "name": "spice-counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 4.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "spice-jar",
+          "kind": "pot",
+          "x": 3.5,
+          "y": 4.25,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-honey",
+          "kind": "souk-honey",
+          "x": 5.125,
+          "y": 4.5,
+          "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-5",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-4",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-8",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-stock",
+          "kind": "dresser",
+          "x": 11.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "spice-stock-jars",
+          "kind": "jar",
+          "x": 11.125,
+          "y": 2.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=spice-stock; layer=65"
+        },
+        {
+          "name": "notes-table:souksquare",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "notes:souksquare",
+          "kind": "journal",
+          "x": 3.625,
+          "y": 7.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:souksquare; layer=145"
+        },
+        {
+          "name": "spice-exit",
+          "kind": "doormat",
+          "x": 7.5,
+          "y": 10.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Yasir",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 8,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "souk-prices-2-laptop.png": {
+      "label": "The spice shop, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        -32,
+        0
+      ],
+      "things": [
+        {
+          "name": "spice-counter",
+          "kind": "counter",
+          "x": 3.0,
+          "y": 4.875,
+          "w": 9.0,
+          "h": 1.125,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "spice-jar",
+          "kind": "pot",
+          "x": 3.5,
+          "y": 4.25,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-honey",
+          "kind": "souk-honey",
+          "x": 5.125,
+          "y": 4.5,
+          "w": 0.625,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-cloth",
+          "kind": "souk-cloth",
+          "x": 7.125,
+          "y": 4.5,
+          "w": 1.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-soap",
+          "kind": "souk-soap",
+          "x": 10.125,
+          "y": 4.8125,
+          "w": 0.75,
+          "h": 0.4375,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:asal",
+          "kind": "souk-price-8",
+          "x": 5.875,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:qumash",
+          "kind": "souk-price-5",
+          "x": 9.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "market-card:sabun",
+          "kind": "souk-price-4",
+          "x": 11.0,
+          "y": 4.5,
+          "w": 0.75,
+          "h": 0.75,
+          "note": "support=spice-counter; layer=97"
+        },
+        {
+          "name": "spice-stock",
+          "kind": "dresser",
+          "x": 11.0,
+          "y": 3.0,
+          "w": 2.0,
+          "h": 1.0,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "spice-stock-jars",
+          "kind": "jar",
+          "x": 11.125,
+          "y": 2.4375,
+          "w": 1.0,
+          "h": 1.0,
+          "note": "support=spice-stock; layer=65"
+        },
+        {
+          "name": "notes-table:souksquare",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "notes:souksquare",
+          "kind": "journal",
+          "x": 3.625,
+          "y": 7.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=notes-table:souksquare; layer=145"
+        },
+        {
+          "name": "spice-exit",
+          "kind": "doormat",
+          "x": 7.5,
+          "y": 10.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Yasir",
+          "kind": "person",
+          "x": 7,
+          "y": 3.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 8,
+          "y": 6.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"

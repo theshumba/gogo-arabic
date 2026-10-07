@@ -537,6 +537,30 @@
       "original": "scripts/build-souk-assets.py",
       "path": "assets/opening/souk-price.png"
     },
+    "souk-price-4": {
+      "w": 12,
+      "h": 12,
+      "original": "scripts/build-souk-assets.py",
+      "path": "assets/opening/souk-price-4.png"
+    },
+    "souk-price-5": {
+      "w": 12,
+      "h": 12,
+      "original": "scripts/build-souk-assets.py",
+      "path": "assets/opening/souk-price-5.png"
+    },
+    "souk-price-8": {
+      "w": 12,
+      "h": 12,
+      "original": "scripts/build-souk-assets.py",
+      "path": "assets/opening/souk-price-8.png"
+    },
+    "souk-price-blank": {
+      "w": 12,
+      "h": 12,
+      "original": "scripts/build-souk-assets.py",
+      "path": "assets/opening/souk-price-blank.png"
+    },
     "souk-soap": {
       "w": 12,
       "h": 7,
@@ -32354,7 +32378,7 @@
           "id": "spice-honey:2",
           "objectId": "spice-honey",
           "asset": "souk-honey",
-          "x": 98,
+          "x": 82,
           "y": 72,
           "width": 10,
           "height": 12,
@@ -32363,7 +32387,67 @@
           "supportId": "spice-counter"
         },
         {
-          "id": "spice-stock:3",
+          "id": "spice-cloth:3",
+          "objectId": "spice-cloth",
+          "asset": "souk-cloth",
+          "x": 114,
+          "y": 72,
+          "width": 28,
+          "height": 12,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "spice-counter"
+        },
+        {
+          "id": "spice-soap:4",
+          "objectId": "spice-soap",
+          "asset": "souk-soap",
+          "x": 162,
+          "y": 77,
+          "width": 12,
+          "height": 7,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "spice-counter"
+        },
+        {
+          "id": "market-card:asal:5",
+          "objectId": "market-card:asal",
+          "asset": "souk-price-blank",
+          "x": 94,
+          "y": 72,
+          "width": 12,
+          "height": 12,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "spice-counter"
+        },
+        {
+          "id": "market-card:qumash:6",
+          "objectId": "market-card:qumash",
+          "asset": "souk-price-blank",
+          "x": 144,
+          "y": 72,
+          "width": 12,
+          "height": 12,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "spice-counter"
+        },
+        {
+          "id": "market-card:sabun:7",
+          "objectId": "market-card:sabun",
+          "asset": "souk-price-blank",
+          "x": 176,
+          "y": 72,
+          "width": 12,
+          "height": 12,
+          "depth": 97,
+          "frames": 1,
+          "supportId": "spice-counter"
+        },
+        {
+          "id": "spice-stock:8",
           "objectId": "spice-stock",
           "asset": "dresser",
           "x": 176,
@@ -32374,7 +32458,7 @@
           "frames": 1
         },
         {
-          "id": "spice-stock-jars:4",
+          "id": "spice-stock-jars:9",
           "objectId": "spice-stock-jars",
           "asset": "jar",
           "x": 178,
@@ -32386,7 +32470,7 @@
           "supportId": "spice-stock"
         },
         {
-          "id": "notes-table:souksquare:5",
+          "id": "notes-table:souksquare:10",
           "objectId": "notes-table:souksquare",
           "asset": "table",
           "x": 49,
@@ -32397,7 +32481,7 @@
           "frames": 1
         },
         {
-          "id": "notes:souksquare:6",
+          "id": "notes:souksquare:11",
           "objectId": "notes:souksquare",
           "asset": "journal",
           "x": 58,
@@ -32409,7 +32493,7 @@
           "supportId": "notes-table:souksquare"
         },
         {
-          "id": "spice-exit:7",
+          "id": "spice-exit:12",
           "objectId": "spice-exit",
           "asset": "doormat",
           "x": 120,
@@ -32450,6 +32534,7 @@
           "x": 3,
           "y": 5,
           "w": 9,
+          "activity": "souk-prices",
           "bounds": {
             "x": 3,
             "y": 5,
@@ -32478,14 +32563,102 @@
           "id": "spice-honey",
           "kind": "on-surface",
           "asset": "souk-honey",
-          "x": 6,
+          "x": 5,
           "y": 5,
           "on": "spice-counter",
-          "offset": 50,
+          "offset": 34,
           "word": "asal",
           "activity": "souk-word",
           "bounds": {
+            "x": 5,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "spice-cloth",
+          "kind": "on-surface",
+          "asset": "souk-cloth",
+          "x": 7,
+          "y": 5,
+          "on": "spice-counter",
+          "offset": 66,
+          "word": "qumash",
+          "activity": "souk-word",
+          "bounds": {
+            "x": 7,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "spice-soap",
+          "kind": "on-surface",
+          "asset": "souk-soap",
+          "x": 10,
+          "y": 5,
+          "on": "spice-counter",
+          "offset": 114,
+          "word": "sabun",
+          "activity": "souk-word",
+          "bounds": {
+            "x": 10,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-card:asal",
+          "kind": "on-surface",
+          "asset": "souk-price-blank",
+          "x": 6,
+          "y": 5,
+          "on": "spice-counter",
+          "offset": 46,
+          "word": null,
+          "activity": "souk-prices",
+          "good": "asal",
+          "bounds": {
             "x": 6,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-card:qumash",
+          "kind": "on-surface",
+          "asset": "souk-price-blank",
+          "x": 9,
+          "y": 5,
+          "on": "spice-counter",
+          "offset": 96,
+          "word": null,
+          "activity": "souk-prices",
+          "good": "qumash",
+          "bounds": {
+            "x": 9,
+            "y": 5,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-card:sabun",
+          "kind": "on-surface",
+          "asset": "souk-price-blank",
+          "x": 11,
+          "y": 5,
+          "on": "spice-counter",
+          "offset": 128,
+          "word": null,
+          "activity": "souk-prices",
+          "good": "sabun",
+          "bounds": {
+            "x": 11,
             "y": 5,
             "width": 1,
             "height": 1
@@ -32604,8 +32777,7 @@
           "x": 7,
           "y": 4,
           "dir": "down",
-          "activity": "souk-study",
-          "study": "souksquare",
+          "activity": "souk-prices",
           "name": "Yasir",
           "look": "soukspicer",
           "frame": 240,

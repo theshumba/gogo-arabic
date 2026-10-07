@@ -853,6 +853,126 @@
       "voice": "macOS Majed, generated development placeholder",
       "nativeHumanRecording": false,
       "review": "pending-native-review"
+    },
+    "marketAskCloth": {
+      "file": "marketAskCloth.wav",
+      "ar": "بِكَمِ الْقُمَاشُ؟",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketAskSoap": {
+      "file": "marketAskSoap.wav",
+      "ar": "بِكَمِ الصَّابُونُ؟",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketRepeat": {
+      "file": "marketRepeat.wav",
+      "ar": "أَعِدْ مِنْ فَضْلِكَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_asal_4": {
+      "file": "marketQuote_asal_4.wav",
+      "ar": "ثَمَنُ الْعَسَلِ أَرْبَعَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_asal_5": {
+      "file": "marketQuote_asal_5.wav",
+      "ar": "ثَمَنُ الْعَسَلِ خَمْسَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_asal_8": {
+      "file": "marketQuote_asal_8.wav",
+      "ar": "ثَمَنُ الْعَسَلِ ثَمَانِيَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_qumash_4": {
+      "file": "marketQuote_qumash_4.wav",
+      "ar": "ثَمَنُ الْقُمَاشِ أَرْبَعَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_qumash_5": {
+      "file": "marketQuote_qumash_5.wav",
+      "ar": "ثَمَنُ الْقُمَاشِ خَمْسَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_qumash_8": {
+      "file": "marketQuote_qumash_8.wav",
+      "ar": "ثَمَنُ الْقُمَاشِ ثَمَانِيَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_sabun_4": {
+      "file": "marketQuote_sabun_4.wav",
+      "ar": "ثَمَنُ الصَّابُونِ أَرْبَعَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_sabun_5": {
+      "file": "marketQuote_sabun_5.wav",
+      "ar": "ثَمَنُ الصَّابُونِ خَمْسَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketQuote_sabun_8": {
+      "file": "marketQuote_sabun_8.wav",
+      "ar": "ثَمَنُ الصَّابُونِ ثَمَانِيَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketReply_4": {
+      "file": "marketReply_4.wav",
+      "ar": "أَرْبَعَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketReply_5": {
+      "file": "marketReply_5.wav",
+      "ar": "خَمْسَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
+    },
+    "marketReply_8": {
+      "file": "marketReply_8.wav",
+      "ar": "ثَمَانِيَةُ دَرَاهِمَ.",
+      "source": "authored original price-card models; docs/complete-game/souk-price-addition.md",
+      "voice": "macOS Majed, generated development placeholder",
+      "nativeHumanRecording": false,
+      "review": "pending-native-review"
     }
   }
 }

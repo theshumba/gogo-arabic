@@ -1,4 +1,5 @@
 import { freshSouk } from '../oasis/souk.js';
+import { freshMarket,marketPrice } from '../oasis/soukMarket.js';
 import { SPACES, PEOPLE } from '../../../experiments/five/shared/data.js';
 import atlas from '../../../experiments/five/v1-pixel/assets/atlas.json' with { type: 'json' };
 import { OASIS_SPACES, OASIS_MAP_IDS } from '../oasis/places.js';
@@ -228,6 +229,13 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
   if (id === 'hassanhome' && !householdBreadServed(town, life?.deliveryMinute ?? null)) remove('bread-one', 'bread-two', 'bread-three');
   if (souk.introduced && ['backlanes','hassanhome','village'].includes(id)) map.people = map.people.filter((person) => person.id !== 'hassan');
   if (id === 'producelane' && ['carrying','placed'].includes(souk.phase)) remove('honey-left','honey-right');
+  if (id === 'spiceshop') {
+    const market=souk.market||freshMarket();
+    for(const good of market.confirmed) {
+      const sprite=map.sprites.find((item) => item.objectId===`market-card:${good}`);
+      if(sprite)sprite.asset=`souk-price-${marketPrice(market,good)}`;
+    }
+  }
   if (id === 'weaverworkshop') { if (!souk.key) remove('thread-spool'); if (souk.weave<3 || souk.clothPlaced) remove('finished-cloth'); }
   if (id === 'smithworkshop' && souk.key) remove('smith-key');
   if (id === 'soukbakery' && (souk.bake!=='ready' || souk.breadPlaced)) remove('meal-loaf');

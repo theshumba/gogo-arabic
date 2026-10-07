@@ -79,6 +79,16 @@ try {
   await publicWorld.travel('souksquare'); await publicWorld.approach('hassan',true); await click('Try the Souk word trial'); await click('Complete this trial for the demo');
   await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset this Souk',exact:true}).click();
   assert.equal((await publicWorld.journey()).souk.phase,'idle'); assert.equal((await publicWorld.journey()).souk.coins,10); assert.deepEqual((await publicWorld.journey()).souk.attempts,[]);
+  await publicWorld.travel('spiceshop'); await publicWorld.approach('soukspicer',true); await click('Skip practice');
+  assert.equal((await publicWorld.journey()).souk.market.stage,'ready'); assert.equal((await publicWorld.journey()).souk.complete,false); assert.deepEqual((await publicWorld.journey()).souk.market.attempts,[]);
+  await publicWorld.travel('souksquare'); await publicWorld.approach('hassan',true); await click('Tell Hassan about the price cards'); await click('Go to the traders');
+  assert.equal((await publicWorld.journey()).souk.market.reports,1);
+  await publicWorld.travel('spiceshop'); await publicWorld.approach('soukspicer',true); await click('Check the next quotes'); await click('Reveal answer'); await click('Continue after reveal');
+  assert.equal((await publicWorld.journey()).souk.market.round,1); assert.deepEqual((await publicWorld.journey()).souk.market.confirmed,['asal','qumash','sabun']);
+  await page.reload(); await page.getByRole('button',{name:'Explore the opening',exact:true}).waitFor(); await page.getByLabel('Opening world',{exact:true}).locator('canvas').waitFor(); await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'}); await page.waitForTimeout(100);
+  await publicWorld.approach('soukspicer',true); await moment().getByText('All three cards are in place. Tell Hassan beside the fountain.',{exact:true}).waitFor(); await click('Pause the price cards');
+  await page.getByRole('button',{name:'Explore the opening',exact:true}).click(); await page.getByRole('button',{name:'Reset this Souk',exact:true}).click();
+  assert.equal((await publicWorld.journey()).souk.market.stage,'idle'); assert.equal((await publicWorld.journey()).souk.market.reports,0);
   assert.deepEqual(errors, []);
   const normalProfiles = [];
   for (const profile of ['beginner', 'letters', 'reader']) {
@@ -124,7 +134,7 @@ try {
     || entry.status === 304 && art.slice(0, index).some((previous) => previous.url === entry.url && previous.status === 200)
     || entry.url.endsWith('.m4a') && entry.status === 206 && /^bytes \d+-\d+\/\d+$/.test(entry.contentRange || '')));
   assert.deepEqual(unexpected, []); assert.deepEqual(errors, []);
-  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
+  const result = { browser: 'Firefox', localProductionBuild: true, basePath: '/gogo-arabic/', openingArtAndVoiceRequests: art.length, allOpeningRequestsSuccessful: true, audioPartialResponses: art.filter((entry) => entry.status === 206).length, cachedRevalidations: art.filter((entry) => entry.status === 304).length, connectedDemoPlacesVisited: Object.keys(OPENING_PLACEMENTS.maps), productionGrovesStudiesReachedThroughPublicWorldControls:true, productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls:true, productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset:true, productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls:true,productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset:true,noDevelopmentSceneOrStoreHooks:true, articleRevealAndThreeLabelSkips:true, orderConversationSkipWithoutEarlierFactsOrAttempts:true, scopedGrovesReset:true, normalFreshEntryProfiles: normalProfiles, actualMutedModelPlayback: true, practiseModalityMatchesProfile: true, errors };
   await fs.writeFile('/tmp/gogo-opening-demo/build-result.json', JSON.stringify(result, null, 2) + '\n');
   console.log(JSON.stringify(result));
 } catch (error) {

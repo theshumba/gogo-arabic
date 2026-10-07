@@ -94,3 +94,15 @@ A six-turn finite price/quantity conversation, repaired cupboard key, three hear
 
 
 Final evidence is separate: fifty-five affected checks pass; both explicit-fixture normal Firefox routes finish the Souk story and twenty-word trial; the reader uses three constrained written replies before answer models. The built public-control route visits all thirty places with 766 successful opening responses and no page errors. All twenty-five new actual clips decode/end separately. Story-driver media ends and review time are controlled, while the decoder check uses real muted media. Neither route establishes unfamiliar transfer, speech quality, learner duration or owner/qualified approval. The local Pages build is `365684e8db42`, with 2,247 precached files.
+
+
+## Souk price-card return
+
+The existing spice counter and original native honey/cloth/soap support three price cards. Four new 12px cards use the shared semantic palette and ordinary 5-by-7 numeral grids. Shared blank and three completed quote-set stills were generated and inspected before the activity screen; the native registry remains thirty places, with 164 actual-data stills. No owner verdict or circle changed.
+
+The original price/question frame and nine already defined goods/money/number/thanks words supply three authored quote sets. Al Jazeera’s primary number/count-noun lesson, linked in `souk-price-addition.md`, was opened for number agreement and the plural genitive; MSU’s shopping transcript returned 403. No external teaching media or exercises are bundled. Fifteen authored vowelled models were generated locally with the installed Majed voice; the first restricted speech process returned empty samples and preserved old files, while the authorised local rerun succeeded. Exact Arabic, answer variants and recordings still need qualified/native review.
+
+The additive market leaf preserves the earlier purchase and meal, uses bounded canonical responses and supports current card projections and one report per set. Question/quote playback, actual replay, help, selection and constrained writing remain distinct. Raw written text is discarded before Redux. This familiar frame in a changed goods context does not establish true unfamiliar transfer or assessed speech. Demo can create its own cards/report without an earlier meal, purchase, normal learning or attempts.
+
+
+The final production-prefix Firefox route visits all thirty places and reaches price-card skip, report, changed quotes, reveal, reload and scoped reset through ordinary public controls, with no development scene/store hooks. The earlier Groves/Spring/Souk controls and three fresh normal support entries also work. All 917 opening art/voice responses succeed, with no page errors. Normal entry uses actual muted playback; the fifteen new real-clip results are separate. No owner browser/save or review record was changed. The local build is `d2f9b8ea2274`; all fifteen new clips separately decode/end, and qualified/native review remains pending.

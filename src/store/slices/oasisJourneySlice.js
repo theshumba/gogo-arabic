@@ -1,4 +1,5 @@
 import { freshSouk, SOUK_TALK, SOUK_SHOP_WORDS, soukSpec, soukReady, soukOpen, writtenSoukReply } from '../../data/oasis/souk.js';
+import { freshMarket,MARKET_GOODS,MARKET_PRICES,marketPrice,marketReady,writtenMarketReply } from '../../data/oasis/soukMarket.js';
 import { freshSpringRoute, SPRING_ROUTE_TALK, SPRING_OUTLETS, springRouteReady, routeAnswer } from '../../data/oasis/springRoute.js';
 import { freshSpring, SPRING_ECHO_WORDS } from '../../data/oasis/spring.js';
 import { createSlice } from '@reduxjs/toolkit';
@@ -9,6 +10,7 @@ const readingOf = (state) => { state.groves ??= freshGroves(); return state.grov
 const springOf = (state) => state.spring ??= freshSpring();
 const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
+const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
   introduceSouk(state) { soukOf(state).introduced=true; },
   beginSoukShop(state) { const s=soukOf(state); if(s.phase==='idle')s.phase='shopping'; },
@@ -33,6 +35,24 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
   placeSoukMeal(state,{payload}) { const s=soukOf(state);if(payload==='honey'&&s.phase==='carrying'){s.honeyPlaced=true;s.phase='placed';}if(payload==='cloth'&&s.weave===3)s.clothPlaced=true;if(payload==='bread'&&s.bake==='ready'){s.breadPlaced=true;s.bake='placed';}s.complete=s.honeyPlaced&&s.clothPlaced&&s.breadPlaced; },
   skipDemoSouk(state,{payload}) { if(!IS_DEMO)return;const s=soukOf(state);if(payload==='purchase'&&s.phase!=='placed'){s.phase='carrying';s.talkIndex=6;s.models=[];s.heard=false;s.coins=2;}if(payload==='key')s.key=true;if(payload==='weave'){s.key=true;s.weave=3;}if(payload==='bake'&&s.bake!=='placed'){s.bake='ready';s.bakeReadyAt=0;} },
   resetDemoSouk(state) { if(IS_DEMO)state.souk=freshSouk(); },
+  beginMarket(state) {
+    const m=marketOf(state);
+    if(m.stage==='idle')m.stage='checking';
+    else if(m.stage==='reported')soukOf(state).market={...freshMarket(),round:(m.round+1)%3,stage:'checking',reports:m.reports,attempts:m.attempts};
+  },
+  hearMarket(state,{payload}) { if(IS_DEMO)return;const m=marketOf(state);if(m.stage==='checking'&&MARKET_GOODS.includes(payload)&&!m.confirmed.includes(payload)&&!m.heard.includes(payload))m.heard.push(payload); },
+  supportMarket(state,{payload}) { const m=marketOf(state);if(m.stage==='checking'&&MARKET_GOODS.includes(payload)&&!m.supported.includes(payload))m.supported.push(payload); },
+  repeatMarket(state,{payload}) { if(IS_DEMO)return;const m=marketOf(state);if(m.stage!=='checking'||!MARKET_GOODS.includes(payload)||!m.heard.includes(payload)||m.confirmed.includes(payload))return;m.repetitions[payload]=Math.min(20,m.repetitions[payload]+1);if(!m.supported.includes(payload))m.supported.push(payload); },
+  answerMarket(state,{payload}) {
+    if(IS_DEMO)return;const m=marketOf(state),{good,selected,mode,token,at}=payload||{};
+    if(m.stage!=='checking'||!MARKET_GOODS.includes(good)||m.confirmed.includes(good)||!m.heard.includes(good)||!MARKET_PRICES.includes(selected)||!['selected','written'].includes(mode)||typeof token!=='string'||!token||!Number.isFinite(at)||at<=0||m.attempts.some((a) => a.token===token))return;
+    const correct=selected===marketPrice(m,good),supported=mode==='selected'||m.supported.includes(good);
+    m.attempts=[...m.attempts,{good,round:m.round,selected,correct,mode,supported,token,at,task:'familiar-price-frame-in-a-new-goods-context'}].slice(-36);
+    if(correct){m.confirmed.push(good);if(m.confirmed.length===3)m.stage='ready';}
+    else if(!m.supported.includes(good))m.supported.push(good);
+  },
+  reportMarket(state) { const m=marketOf(state);if(m.stage==='ready'){m.stage='reported';m.reports=Math.min(100,m.reports+1);} },
+  skipDemoMarket(state) { if(!IS_DEMO)return;const m=marketOf(state);if(m.stage!=='reported'){m.stage='ready';m.heard=[...MARKET_GOODS];m.confirmed=[...MARKET_GOODS];} },
   beginSpringRoute(state) { const r = routeOf(state); if (r.phase === 'idle') r.phase = 'talking'; },
   hearSpringRoute(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'talking' && r.talkIndex === payload) r.heard = true; if (r.phase === 'opened' && payload === 'report') r.reportHeard = true; },
   hearSpringReply(state, { payload }) { if (IS_DEMO) return; const r = routeOf(state); if (r.phase === 'talking' && SPRING_ROUTE_TALK[r.talkIndex]?.choices.includes(payload) && !r.repliesHeard.includes(payload)) r.repliesHeard.push(payload); },
@@ -196,4 +216,21 @@ export const checkSouk=(payload) => (dispatch,getState) => {
 export const collectSoukMeal=(id) => (dispatch,getState) => {
   const state=getState(),map=IS_DEMO?state.demo.opening?.map:state.opening.map;
   if(map==='soukyard'){dispatch(finishSoukBake(state.time.totalGameMinutes));dispatch(placeSoukMeal(id));}
+};
+export const {hearMarket,supportMarket,repeatMarket,skipDemoMarket}=slice.actions;
+export const startSoukMarket=() => (dispatch,getState) => {
+  const s=getState(),map=IS_DEMO?s.demo.opening?.map:s.opening.map;
+  if(map==='spiceshop'&&(IS_DEMO||soukOpen(s.opening.facts)&&s.oasisJourney.souk?.complete))dispatch(slice.actions.beginMarket());
+};
+export const checkSoukMarket=(payload) => (dispatch,getState) => {
+  if(IS_DEMO)return;const s=getState();
+  if(s.opening.map!=='spiceshop'||!soukOpen(s.opening.facts)||!s.oasisJourney.souk?.complete||!marketReady(s.opening))return;
+  // Whitelist the action itself as well as the record. Never dispatch a raw written reply.
+  const selected=payload.mode==='written'?writtenMarketReply(payload.text):payload.selected;
+  if(selected===null)return;
+  dispatch(slice.actions.answerMarket({good:payload.good,selected,mode:payload.mode,token:payload.token,at:payload.at}));
+};
+export const reportSoukMarket=() => (dispatch,getState) => {
+  const s=getState(),map=IS_DEMO?s.demo.opening?.map:s.opening.map;
+  if(map==='souksquare'&&(IS_DEMO||soukOpen(s.opening.facts)&&s.oasisJourney.souk?.complete))dispatch(slice.actions.reportMarket());
 };

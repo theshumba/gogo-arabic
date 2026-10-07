@@ -1,5 +1,6 @@
 import { SOUK_AUDIO } from '../src/data/oasis/soukCurriculum.js';
 import { SOUK_AUDIO as SOUK_STORY_AUDIO } from '../src/data/oasis/souk.js';
+import { MARKET_LINES } from '../src/data/oasis/soukMarket.js';
 import { execFileSync } from 'node:child_process';
 import { writeFileSync, existsSync, readFileSync, renameSync, mkdtempSync } from 'node:fs';
 import { GROVE_WORDS } from '../src/data/oasis/groveCurriculum.js';
@@ -12,7 +13,7 @@ import { SPRING_AUDIO } from '../src/data/oasis/springCurriculum.js';
 const root = new URL('../public/assets/opening/audio/', import.meta.url);
 const roadLines = { tibn: ROAD_WORDS.tibn, l_nun: { ar: 'نُون', source: 'authored Arabic letter name, pending native review; letter identity src/data/alphabet.json#nun', review: 'pending-native-review' } };
 const groveLines = { ...Object.fromEntries(Object.entries(GROVE_WORDS).filter(([id]) => id !== 'nabta')), ...Object.fromEntries([['l_ta_marbuta', 'تَاء مَرْبُوطَة'], ['l_lam', 'لَام'], ['l_mim', 'مِيم'], ['l_ra', 'رَاء']].map(([id, ar]) => [id, { ar, source: 'authored Arabic letter name from the approved letter path; native review pending' }])) };
-const lines = { ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO };
+const lines = { ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -43,4 +44,5 @@ writeFileSync(new URL('grove-reading-manifest.json', root), JSON.stringify(Objec
 writeFileSync(new URL('spring-manifest.json', root), JSON.stringify(Object.fromEntries(Object.keys(SPRING_AUDIO).map((id) => [id, manifest[id]])), null, 2) + '\n');
 writeFileSync(new URL('spring-route-manifest.json', root), JSON.stringify(Object.fromEntries(Object.keys(SPRING_ROUTE_AUDIO).map((id) => [id, manifest[id]])), null, 2) + '\n');
 writeFileSync(new URL('souk-manifest.json',root), JSON.stringify(Object.fromEntries(Object.keys({...SOUK_AUDIO,...SOUK_STORY_AUDIO}).map((id) => [id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('souk-market-manifest.json',root), JSON.stringify(Object.fromEntries(Object.keys(MARKET_LINES).map((id) => [id,manifest[id]])),null,2)+'\n');
 console.log(`${Object.keys(manifest).length} local development clips; native review pending.`);

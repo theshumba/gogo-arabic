@@ -36,6 +36,14 @@ def generate(data):
                 d.ellipse((0,0,8,8),fill=p['woodInk']);d.ellipse((1,1,7,7),fill=p['ringGold']);d.line((3,2,5,2),fill=p['ringLight']);d.line((4,3,4,6),fill=p['woodSide'])
             elif name=='price':
                 d.polygon([(0,0),(7,0),(11,4),(11,11),(0,11)],fill=p['ringLight'],outline=p['woodInk']);d.line((2,5,7,5),fill=p['woodSide']);d.line((2,8,8,8),fill=p['woodSide'])
+            elif name.startswith('price-'):
+                d.rectangle((0,0,11,11),fill=p['ringLight'],outline=p['woodInk'])
+                digits={'4':['10010','10010','10010','11111','00010','00010','00010'],
+                        '5':['11111','10000','10000','11110','00001','00001','11110'],
+                        '8':['01110','10001','10001','01110','10001','10001','01110']}
+                for y,row in enumerate(digits.get(name[6:],[])):
+                    for x,cell in enumerate(row):
+                        if cell=='1':d.point((x+3,y+2),fill=p['woodInk'])
             elif name=='cloth':
                 d.rectangle((0,1,27,11),fill=p['woodInk']);d.rectangle((1,2,26,10),fill=p['clothRed'])
                 for y in [4,7]:d.line((1,y,26,y),fill=p['clothBlue'])

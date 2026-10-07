@@ -2,10 +2,10 @@
   "browser": "Firefox",
   "localProductionBuild": true,
   "basePath": "/gogo-arabic/",
-  "openingArtAndVoiceRequests": 766,
+  "openingArtAndVoiceRequests": 917,
   "allOpeningRequestsSuccessful": true,
   "audioPartialResponses": 0,
-  "cachedRevalidations": 176,
+  "cachedRevalidations": 0,
   "connectedDemoPlacesVisited": [
     "bedroom",
     "downstairs",
@@ -42,6 +42,7 @@
   "productionSpringDeliveryEchoStudyTrialAndResetReachedThroughPublicControls": true,
   "productionSpringRouteTalkSkipArbitrarySourceGardenReportReloadAndReset": true,
   "productionSoukPurchaseCraftMealTrialReloadAndResetThroughPublicControls": true,
+  "productionSoukPriceCardsSkipReportChangedQuotesRevealReloadAndReset": true,
   "noDevelopmentSceneOrStoreHooks": true,
   "articleRevealAndThreeLabelSkips": true,
   "orderConversationSkipWithoutEarlierFactsOrAttempts": true,
@@ -54,5 +55,5 @@
   "actualMutedModelPlayback": true,
   "practiseModalityMatchesProfile": true,
   "errors": [],
-  "builtGameHash": "365684e8db42"
+  "builtGameHash": "d2f9b8ea2274"
 }

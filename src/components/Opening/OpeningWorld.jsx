@@ -226,6 +226,8 @@ function SpringJournal({ spring }) {
 }
 
 function SoukJournal({souk}) {
-  if(!souk || !souk.introduced && souk.phase==='idle') return null;
-  return <><h3>The traders’ shared meal</h3><p>{souk.complete?'Bread, honey and cloth are on the caravanserai table. Hassan remembers it.':`Honey: ${souk.honeyPlaced?'on the table':souk.phase==='carrying'?'bought':`${souk.talkIndex} of 6 shopping turns`}. Cloth: ${souk.clothPlaced?'on the table':`${souk.weave} of 3 woven strips`}. Bread: ${souk.bake}.`}</p><p>{souk.coins} of 10 order coins remain.</p></>;
+  if(!souk)return null;
+  const meal=souk.introduced||souk.phase!=='idle',market=souk.market&&souk.market.stage!=='idle';
+  if(!meal&&!market)return null;
+  return <>{meal&&<><h3>The traders’ shared meal</h3><p>{souk.complete?'Bread, honey and cloth are on the caravanserai table. Hassan remembers it.':`Honey: ${souk.honeyPlaced?'on the table':souk.phase==='carrying'?'bought':`${souk.talkIndex} of 6 shopping turns`}. Cloth: ${souk.clothPlaced?'on the table':`${souk.weave} of 3 woven strips`}. Bread: ${souk.bake}.`}</p><p>{souk.coins} of 10 order coins remain.</p></>}{market&&<><h3>Yasir’s price cards</h3><p>{souk.market.stage==='reported'?'Hassan remembers the clear cards. Yasir offers another set of quotes on a return visit.':souk.market.stage==='ready'?'All three cards are in place. Tell Hassan beside the fountain.':`${souk.market.confirmed.length} of 3 cards checked. Return to Yasir’s spice-shop counter.`}</p></>}</>;
 }

@@ -1,0 +1,30 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "explicitEarlierMealBackupFixture": true,
+  "oldMealBackupDefaultsPriceLeaf": true,
+  "mealAndTaughtWordsGateNormalCards": true,
+  "actualNineWordTeaching": true,
+  "allNineGoodsPriceVariationsThroughWorldInteractions": true,
+  "quoteTextInitiallyHiddenForAllProfiles": true,
+  "failedQuoteDoesNotGiveFirstHearing": true,
+  "failedActualRepeatDoesNotCount": true,
+  "wrongThenCorrectSupportedChoice": true,
+  "nineWrittenPricesBeforeAnswerModels": false,
+  "partialCardReloadAndRememberedReport": true,
+  "visibleSupportedCardVariants": true,
+  "threeReportsNoDuplicatePurchaseOrLearning": true,
+  "microphoneDenialContinues": true,
+  "arbitraryDemoSkipRevealReportReturnAndScopedReset": true,
+  "noFabricatedDemoAttemptsOrEarlierMeal": true,
+  "normalLocalStorageAndIndexedDBUnchanged": true,
+  "failedNewCardArtReturnsToDemoCampaign": true,
+  "controlledModelEndsAndClock": true,
+  "unfamiliarTransferOrAssessedSpeech": false,
+  "nativeLanguageAudioAndOwnerSceneReview": "pending",
+  "errors": []
+}

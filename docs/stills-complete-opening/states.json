@@ -1158,7 +1158,21 @@
         "honeyPlaced": false,
         "clothPlaced": false,
         "breadPlaced": false,
-        "complete": false
+        "complete": false,
+        "market": {
+          "round": 0,
+          "stage": "idle",
+          "heard": [],
+          "supported": [],
+          "confirmed": [],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
       }
     },
     "player": {
@@ -1189,7 +1203,21 @@
         "honeyPlaced": false,
         "clothPlaced": false,
         "breadPlaced": false,
-        "complete": false
+        "complete": false,
+        "market": {
+          "round": 0,
+          "stage": "idle",
+          "heard": [],
+          "supported": [],
+          "confirmed": [],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
       }
     },
     "player": {
@@ -1220,7 +1248,21 @@
         "honeyPlaced": false,
         "clothPlaced": false,
         "breadPlaced": false,
-        "complete": false
+        "complete": false,
+        "market": {
+          "round": 0,
+          "stage": "idle",
+          "heard": [],
+          "supported": [],
+          "confirmed": [],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
       }
     },
     "player": {
@@ -1251,7 +1293,21 @@
         "honeyPlaced": false,
         "clothPlaced": false,
         "breadPlaced": false,
-        "complete": false
+        "complete": false,
+        "market": {
+          "round": 0,
+          "stage": "idle",
+          "heard": [],
+          "supported": [],
+          "confirmed": [],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
       }
     },
     "player": {
@@ -1282,12 +1338,182 @@
         "honeyPlaced": true,
         "clothPlaced": true,
         "breadPlaced": true,
-        "complete": true
+        "complete": true,
+        "market": {
+          "round": 0,
+          "stage": "idle",
+          "heard": [],
+          "supported": [],
+          "confirmed": [],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
       }
     },
     "player": {
       "x": 17,
       "y": 16,
+      "dir": "up"
+    }
+  },
+  "souk-prices-0": {
+    "map": "spiceshop",
+    "journey": {
+      "souk": {
+        "introduced": false,
+        "phase": "idle",
+        "talkIndex": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 10,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false,
+        "market": {
+          "round": 0,
+          "stage": "ready",
+          "heard": [
+            "asal",
+            "qumash",
+            "sabun"
+          ],
+          "supported": [],
+          "confirmed": [
+            "asal",
+            "qumash",
+            "sabun"
+          ],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
+      }
+    },
+    "player": {
+      "x": 8,
+      "y": 7,
+      "dir": "up"
+    }
+  },
+  "souk-prices-1": {
+    "map": "spiceshop",
+    "journey": {
+      "souk": {
+        "introduced": false,
+        "phase": "idle",
+        "talkIndex": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 10,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false,
+        "market": {
+          "round": 1,
+          "stage": "ready",
+          "heard": [
+            "asal",
+            "qumash",
+            "sabun"
+          ],
+          "supported": [],
+          "confirmed": [
+            "asal",
+            "qumash",
+            "sabun"
+          ],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
+      }
+    },
+    "player": {
+      "x": 8,
+      "y": 7,
+      "dir": "up"
+    }
+  },
+  "souk-prices-2": {
+    "map": "spiceshop",
+    "journey": {
+      "souk": {
+        "introduced": false,
+        "phase": "idle",
+        "talkIndex": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "coins": 10,
+        "repetitions": 0,
+        "attempts": [],
+        "key": false,
+        "weave": 0,
+        "craftHeard": false,
+        "bake": "idle",
+        "bakeReadyAt": null,
+        "honeyPlaced": false,
+        "clothPlaced": false,
+        "breadPlaced": false,
+        "complete": false,
+        "market": {
+          "round": 2,
+          "stage": "ready",
+          "heard": [
+            "asal",
+            "qumash",
+            "sabun"
+          ],
+          "supported": [],
+          "confirmed": [
+            "asal",
+            "qumash",
+            "sabun"
+          ],
+          "repetitions": {
+            "asal": 0,
+            "qumash": 0,
+            "sabun": 0
+          },
+          "attempts": [],
+          "reports": 0
+        }
+      }
+    },
+    "player": {
+      "x": 8,
+      "y": 7,
       "dir": "up"
     }
   }
