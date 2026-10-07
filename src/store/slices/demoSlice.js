@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,12 +37,14 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoArchivesChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('archives:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.archivesPassed;},
+    resetDemoLibraryScholarChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('libraryMaster:')||key.startsWith('campaign:library-page'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.libraryMasterPassed;},
     resetDemoObservatoryChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('observatory:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.observatoryPassed;},
     resetDemoScriptChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('script:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.scriptPassed;},
     resetDemoCatalogueChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('catalogue:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.cataloguePassed;},
     resetDemoBindersChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('binders:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.bindersPassed;},
     resetDemoLibraryEntranceChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('library:')||key.startsWith('libraryEntrance:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.libraryEntrancePassed;},
-    resetDemoFirstScholarChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('oasisMaster:')||key.startsWith('campaign:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.oasisMasterPassed;},
+    resetDemoFirstScholarChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('oasisMaster:')||key==='campaign:oasis-page'||key==='campaign:library-arrival')delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.oasisMasterPassed;},
     resetDemoDepartureChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('caravan:departure:'))delete state.completedChecks[key];},
     resetDemoCaravanChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('caravan:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.caravanPassed;},
     resetDemoScholarsChecks(state) { for(const key of Object.keys(state.completedChecks))if(key.startsWith('scholars:'))delete state.completedChecks[key]; if(state.opening?.facts)delete state.opening.facts.scholarsPassed; },
@@ -72,3 +74,5 @@ export const {resetDemoCatalogueChecks}=demoSlice.actions;
 export const {resetDemoScriptChecks}=demoSlice.actions;
 
 export const {resetDemoObservatoryChecks}=demoSlice.actions;
+
+export const {resetDemoArchivesChecks,resetDemoLibraryScholarChecks}=demoSlice.actions;

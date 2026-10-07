@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+import {freshArchives,archiveTurn,archiveLine,ARCHIVE_ACCOUNTS,ARCHIVE_READING} from '../src/data/oasis/archives.js';
+import {NATIVE_WORDS} from '../src/data/oasis/roadCurriculum.js';
+export async function runArchivesProduction(page,world){
+ const moment=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>moment().getByRole('button',{name,exact:true}).click(),back=()=>click('Back to the Archives');
+ const confirmationPositions=[];
+ await world.travel('archivegate');await world.approach('latifkeeper',true);await click('Help check the dated records');await back();
+ for(const a of ARCHIVE_ACCOUNTS){await world.travel(a.map);await world.approach(`archive-source:${a.id}`);await click('Inspect and remember this source');await back();}
+ await world.travel('archiveconservation');await world.approach('archive-restoration-bench');await click('Uncover the date-edge bench');await click('Try the square blue Library edge');assert.equal((await world.journey()).archives.restored,false);await click('Fit the round red house edge');await back();
+ await world.travel('archivegallery');await world.approach('hishamreader',true);
+ for(const[index,a]of ARCHIVE_ACCOUNTS.entries())for(let turn=0;turn<6;turn++){
+  console.log('Production Archives',a.id,turn);const spec=archiveTurn((await world.journey()).archives);await click('Hear Hisham');await moment().getByRole('button',{name:'Show the meaning and reply models',exact:true}).waitFor();
+  if(turn===5){await moment().getByLabel('Write the reply you have practised.').fill(archiveLine(spec.answer,NATIVE_WORDS).ar);await page.screenshot({path:`/tmp/gogo-archives-production-written-${a.id}.png`});await click('Use my written reply');}
+  else{for(let i=0;i<2;i++)await click(`Hear reply model ${i+1}`);if(turn===1){await moment().locator('[data-archives-reply]').first().waitFor();const shown=await moment().locator('[data-archives-reply]').evaluateAll(items=>items.map(item=>item.dataset.archivesReply));assert.deepEqual(shown,spec.choices);confirmationPositions.push(shown.indexOf(spec.answer));}await moment().locator(`[data-archives-reply="${spec.answer}"]`).click();}
+  await page.waitForFunction(({turn,index})=>{const s=JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).archives;return turn===5?s.confirmed.length===index+1:s.turn===turn+1;},{turn,index});
+ }
+ await back();assert.equal((await world.journey()).archives.repetitions,2);assert.deepEqual((await world.journey()).archives.attempts,[]);assert.deepEqual((await world.journey()).archives.practised,[]);
+ await world.approach('archive-timeline');await moment().locator('[data-archives-order="library"]').click();assert.deepEqual((await world.journey()).archives.ordered,[]);for(const id of ['house','library'])await moment().locator(`[data-archives-order="${id}"]`).click();await back();
+ await world.travel('archivegate');await world.approach('archive-return-cabinet');await click('File the accurate dated account');await back();await page.screenshot({path:'/tmp/gogo-archives-production-filed.png'});
+ for(const[map,id,text]of [['archivegallery','hishamreader','Read the filed accounts with Hisham again'],['archiveconservation','abirconservator','Visit the restored record with Abir again']]){await world.travel(map);await world.approach(id,true);await click(text);await back();}
+ await world.travel('archivestudy');await world.approach('archive-reading-page');for(const r of ARCHIVE_READING){await click(`Study ${r.id}`);for(let i=1;i<=2;i++)await click(`Hear record model ${i}`);await moment().locator(`[data-archives-reading="${r.answer}"]`).click();}await back();
+ await world.travel('librarymarketroad');await world.approach('archive-margin-note');await click('Remember the margin note');await back();await world.approach('nadacourier',true);await moment().getByText(/Nada has a copy of the filed account/).waitFor();await back();
+ await world.travel('archiveconservation');await world.approach('archive-personal-stamp');await click('Hear and choose red');await back();
+ await world.travel('archivegate');await world.approach('latifkeeper',true);await click('Try the Archives word trial');await click('Complete this trial for the demo');await back();
+ await world.travel('archivestudy');await world.approach('library-master-folio');await click('Try the Library scholar challenge');await click('Complete this trial for the demo');await click('Collect the Library page');await back();
+ await page.reload();await page.getByRole('button',{name:'Explore the opening',exact:true}).waitFor();await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'});
+ assert.deepEqual((await world.journey()).campaign.pages,['oasis_village','ancient_library']);assert.equal((await world.journey()).archives.phase,'filed');assert.equal((await world.journey()).archives.stamp,'red');assert.deepEqual((await world.journey()).archives.returns,['gallery','conservation']);assert.equal((await world.journey()).archives.discovery,true);assert.equal((await world.journey()).archives.readings.length,4);assert.equal((await world.opening()).facts.archivesPassed,true);assert.equal((await world.opening()).facts.libraryMasterPassed,true);
+ await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'View the eight-page journey',exact:true}).click();await click('Read the Library page');await moment().getByText('Page 2 of 8: the Library records.',{exact:true}).waitFor();await click('Back to the world');
+ await world.travel('observatorycourt');await world.approach('haniobserver',true);await click('Try the Observatory word trial');await click('Complete this trial for the demo');await click('Back to the Observatory');
+ const reset=async()=>{await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset these Archives',exact:true}).click();};
+ await reset();assert.deepEqual((await world.journey()).archives,freshArchives());assert.deepEqual((await world.journey()).campaign.pages,['oasis_village','ancient_library']);assert.equal((await world.opening()).facts.archivesPassed,undefined);assert.equal((await world.opening()).facts.observatoryPassed,true);
+ for(const[map,id,phase]of [['archiveconservation','abirconservator','reading'],['archivegallery','hishamreader','ordering'],['archivegallery','archive-timeline','ready']]){await world.travel(map);await world.approach(id,id!=='archive-timeline');await click('Skip practice');await back();assert.equal((await world.journey()).archives.phase,phase);await reset();}
+ await world.travel('archivestudy');await world.approach('archive-reading-page');await click('Reveal answer');await click('Continue after reveal');await back();assert.equal((await world.journey()).archives.readings.length,4);
+ await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset the first scholar and page',exact:true}).click();assert.deepEqual((await world.journey()).campaign.pages,['ancient_library']);
+ await world.travel('libraryborder');await world.approach('master-folio');await click('Skip practice');await click('Close');
+ await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset the Library scholar and page',exact:true}).click();assert.deepEqual((await world.journey()).campaign.pages,['oasis_village']);assert.equal((await world.opening()).facts.libraryMasterPassed,undefined);assert.equal(await page.evaluate(()=>localStorage.getItem('persist:gogo-arabic')),null);assert.deepEqual(confirmationPositions,[1,0]);
+ return {confirmationPositions};
+}

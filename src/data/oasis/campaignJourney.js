@@ -9,8 +9,8 @@ export const OASIS_MASTER_FACTS=['roadOpen','grovesPassed','springPassed','soukP
 export const freshCampaignJourney=()=>({met:[],pages:[],arrivals:[]});
 export function applyCampaignEvent(state,event){
   if(!event)return;
-  if(event.type==='meet'&&event.world==='oasis_village'&&!state.met.includes(event.world))state.met.push(event.world);
-  if(event.type==='page'&&event.world==='oasis_village'){
+  if(event.type==='meet'&&['oasis_village','ancient_library'].includes(event.world)&&!state.met.includes(event.world))state.met.push(event.world);
+  if(event.type==='page'&&['oasis_village','ancient_library'].includes(event.world)){
     if(!state.met.includes(event.world))state.met.push(event.world);
     if(!state.pages.includes(event.world))state.pages.push(event.world);
   }
@@ -22,7 +22,7 @@ export function validateCampaignJourney(value){
   if(!value||typeof value!=='object')fail();
   const out={};
   for(const key of ['met','pages','arrivals']){
-    const allowed=key==='arrivals'?['ancient_library']:['oasis_village'];
+    const allowed=key==='arrivals'?['ancient_library']:['oasis_village','ancient_library'];
     if(!Array.isArray(value[key])||value[key].length>allowed.length||new Set(value[key]).size!==value[key].length||value[key].some(id=>!allowed.includes(id)))fail();
     out[key]=[...value[key]];
   }

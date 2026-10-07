@@ -1,3 +1,5 @@
+import {freshArchives,applyArchivesEvent,archiveAccount,ARCHIVE_READING,ARCHIVE_STAMPS,writtenArchiveReply} from '../../data/oasis/archives.js';
+import {rememberArchives} from './openingSlice.js';
 import {freshObservatory,applyObservatoryEvent,observationOf,OBSERVATORY_MARKS,OBSERVATORY_PERSONAL,writtenObservatoryReply} from '../../data/oasis/observatory.js';
 import {rememberObservatory} from './openingSlice.js';
 import {freshScriptSchool,applyScriptEvent,scriptRequest,SCRIPT_REQUESTS,SCRIPT_AGREEMENT,SCRIPT_PRACTICE,writtenScriptReply} from '../../data/oasis/scriptSchool.js';
@@ -29,6 +31,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  archivesEvent(state,{payload}) {applyArchivesEvent(state.archives??=freshArchives(),payload,IS_DEMO);},
+  resetDemoArchives(state) {if(IS_DEMO)state.archives=freshArchives();},
+  resetDemoLibraryScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='ancient_library');c.pages=c.pages.filter(w=>w!=='ancient_library');}},
   observatoryEvent(state,{payload}) {applyObservatoryEvent(state.observatory??=freshObservatory(),payload,IS_DEMO);},
   resetDemoObservatory(state) {if(IS_DEMO)state.observatory=freshObservatory();},
   scriptEvent(state,{payload}) {applyScriptEvent(state.scriptSchool??=freshScriptSchool(),payload,IS_DEMO);},
@@ -40,7 +45,7 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
   libraryEvent(state,{payload}) {applyLibraryEvent(state.libraryEntrance??=freshLibraryEntrance(),payload,IS_DEMO);},
   resetDemoLibraryEntrance(state) {if(IS_DEMO)state.libraryEntrance=freshLibraryEntrance();},
   campaignEvent(state,{payload}) {applyCampaignEvent(state.campaign??=freshCampaignJourney(),payload);},
-  resetDemoFirstScholar(state) {if(IS_DEMO)state.campaign=freshCampaignJourney();},
+  resetDemoFirstScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='oasis_village');c.pages=c.pages.filter(w=>w!=='oasis_village');c.arrivals=[];}},
   departureEvent(state,{payload}) {applyDepartureEvent((state.caravan??=freshCaravan()).departure??=freshDeparture(),payload,IS_DEMO);},
   resetDemoDeparture(state) {if(IS_DEMO)(state.caravan??=freshCaravan()).departure=freshDeparture();},
   caravanEvent(state,{payload}) {applyCaravanEvent(state.caravan??=freshCaravan(),payload,IS_DEMO);},
@@ -357,6 +362,8 @@ export const campaignCommand=(event)=>(dispatch,getState)=>{
   const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.campaign||freshCampaignJourney();
   if(event?.type==='meet'&&event.world==='oasis_village'&&o.map==='libraryborder')dispatch(slice.actions.campaignEvent(event));
   if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
+  if(event?.type==='meet'&&event.world==='ancient_library'&&o.map==='archivestudy')dispatch(slice.actions.campaignEvent({type:'meet',world:event.world}));
+  if(event?.type==='page'&&event.world==='ancient_library'&&o.map==='archivestudy'&&(IS_DEMO||o.facts.libraryMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='arrive'&&event.world==='ancient_library'&&o.map==='librarycourt'&&(IS_DEMO||c.pages.includes('oasis_village')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
 };
 
@@ -458,4 +465,27 @@ export const observatoryCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.observatoryEvent(canonical));
  const next=getState().oasisJourney.observatory;
  if(!IS_DEMO&&next.phase==='reported'&&next.marks.length===4)dispatch(rememberObservatory());
+};
+
+export const {resetDemoArchives,resetDemoLibraryScholar}=slice.actions;
+export const archivesCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.archives||freshArchives();
+ if(!event||!IS_DEMO&&!o.facts.observatoryPassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),a=archiveAccount(s),r=ARCHIVE_READING.find(r=>r.id===event.id),stamp=ARCHIVE_STAMPS.find(p=>p.id===event.id);
+ let allowed=false;
+ if(['start','file'].includes(event.type)&&o.map==='archivegate')allowed=true;
+ if(event.type==='inspect'&&o.map===({house:'archivesource',library:'archivegallery'})[event.id])allowed=true;
+ if(['uncover','restore'].includes(event.type)&&o.map==='archiveconservation')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&o.map==='archivegallery'&&a&&taught([...a.words,'khabar','shukran']))allowed=true;
+ if(event.type==='order'&&o.map==='archivegallery')allowed=true;
+ if(event.type==='return'&&o.map===({gallery:'archivegallery',conservation:'archiveconservation'})[event.id])allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='archivestudy'&&r&&taught(r.words))allowed=true;
+ if(event.type==='stamp'&&o.map==='archiveconservation'&&stamp&&taught(['khatm',stamp.id==='red'?'color_red':'color_blue']))allowed=true;
+ if(event.type==='discover'&&o.map==='librarymarketroad')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenArchiveReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.archivesEvent(canonical));
+ const next=getState().oasisJourney.archives;
+ if(!IS_DEMO&&next.phase==='filed'&&next.readings.length===4)dispatch(rememberArchives());
 };

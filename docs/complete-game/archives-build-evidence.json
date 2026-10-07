@@ -1,0 +1,33 @@
+{
+  "browser": "Firefox",
+  "mode": "demo",
+  "trialControlsAreDemoBypasses": true,
+  "localProductionBuild": true,
+  "buildVersion": "af8e287c3930",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "twelveTurnsTwoActualRepeatsAndWrittenReplies": true,
+  "actualRenderedSourcePositions": [
+    1,
+    0
+  ],
+  "allNativePlaces": 80,
+  "twoActualSourcesAndRestoredEdge": true,
+  "chronologicalOrderingAndFiledCabinet": true,
+  "fourActualSupportedReadingExamples": true,
+  "rememberedReturnsMarginCourierAndPersonalStamp": true,
+  "archivesAndLibraryMasterTrialsSecondPageOnceCollectionViewer": true,
+  "trialReloadIndependentSkipsAndScopedReset": true,
+  "resetPreservesObservatoryBothPages": true,
+  "firstAndSecondPageResetsPreserveOtherPage": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 795,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "broaderRunContext": "Earlier district activities were exercised before this Archives addition; this run revisits all 80 places and the Archives and Library scholar activities.",
+  "qualifiedLanguageAndHumanLearnerReview": "pending",
+  "longDatedRepliesUseTwoVisibleLines": true
+}

@@ -1124,42 +1124,54 @@
       "zoneId": "ancient_library",
       "districtId": "ancient_library:archives",
       "purpose": "Resolve conflicting accounts and return an accurately described record",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:archive-gallery",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:archives",
       "purpose": "Support resolve conflicting accounts and return an accurately described record at archive gallery",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:source-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:archives",
       "purpose": "Support resolve conflicting accounts and return an accurately described record at source room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:conservation-room",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:archives",
       "purpose": "Support resolve conflicting accounts and return an accurately described record at conservation room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:scholar-study",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:archives",
       "purpose": "Support resolve conflicting accounts and return an accurately described record at scholar study",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:market-road",
       "zoneId": "ancient_library",
       "districtId": "ancient_library:archives",
       "purpose": "Support resolve conflicting accounts and return an accurately described record at market road",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:arrival:arrival-yard",
@@ -3155,48 +3167,6 @@
     }
   ],
   "routes": [
-    {
-      "from": "ancient_library:archives:archive-gate",
-      "to": "ancient_library:archives:archive-gallery",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:archives:archive-gate",
-      "to": "ancient_library:archives:source-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:archives:archive-gate",
-      "to": "ancient_library:archives:conservation-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:archives:archive-gate",
-      "to": "ancient_library:archives:scholar-study",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:archives:archive-gate",
-      "to": "ancient_library:archives:market-road",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "ancient_library:observatory:observatory-court",
-      "to": "ancient_library:archives:archive-gate",
-      "normalRequires": "ancient_library:observatory:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
     {
       "from": "oasis_village",
       "to": "ancient_library",
@@ -7354,6 +7324,23 @@
     },
     {
       "from": "ancient_library:observatory:observatory-court",
+      "to": "ancient_library:archives:archive-gate",
+      "kind": "native-door-or-path",
+      "portal": "observatory-archive-path",
+      "arrival": {
+        "x": 8,
+        "y": 32,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "observatoryPassed"
+      ]
+    },
+    {
+      "from": "ancient_library:observatory:observatory-court",
       "to": "ancient_library:script:school-court",
       "kind": "native-door-or-path",
       "portal": "observatory-school-return",
@@ -7449,6 +7436,160 @@
       "safeEntry": "see-actual-native-portals",
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gate",
+      "to": "ancient_library:archives:archive-gallery",
+      "kind": "native-door-or-path",
+      "portal": "archive-gallery-front:door:16",
+      "arrival": {
+        "x": 17,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gate",
+      "to": "ancient_library:archives:source-room",
+      "kind": "native-door-or-path",
+      "portal": "archive-source-front:door:45",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gate",
+      "to": "ancient_library:archives:conservation-room",
+      "kind": "native-door-or-path",
+      "portal": "archive-conservation-front:door:11",
+      "arrival": {
+        "x": 13,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gate",
+      "to": "ancient_library:archives:scholar-study",
+      "kind": "native-door-or-path",
+      "portal": "archive-study-front:door:45",
+      "arrival": {
+        "x": 12,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gate",
+      "to": "ancient_library:observatory:observatory-court",
+      "kind": "native-door-or-path",
+      "portal": "archive-observatory-return",
+      "arrival": {
+        "x": 54,
+        "y": 32,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gate",
+      "to": "ancient_library:archives:market-road",
+      "kind": "native-door-or-path",
+      "portal": "archive-market-road",
+      "arrival": {
+        "x": 8,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:archive-gallery",
+      "to": "ancient_library:archives:archive-gate",
+      "kind": "native-door-or-path",
+      "portal": "archive-gallery-return",
+      "arrival": {
+        "x": 16,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:source-room",
+      "to": "ancient_library:archives:archive-gate",
+      "kind": "native-door-or-path",
+      "portal": "archive-source-return",
+      "arrival": {
+        "x": 45,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:conservation-room",
+      "to": "ancient_library:archives:archive-gate",
+      "kind": "native-door-or-path",
+      "portal": "archive-conservation-return",
+      "arrival": {
+        "x": 11,
+        "y": 28,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:scholar-study",
+      "to": "ancient_library:archives:archive-gate",
+      "kind": "native-door-or-path",
+      "portal": "archive-study-return",
+      "arrival": {
+        "x": 45,
+        "y": 29,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "ancient_library:archives:market-road",
+      "to": "ancient_library:archives:archive-gate",
+      "kind": "native-door-or-path",
+      "portal": "library-road-return",
+      "arrival": {
+        "x": 54,
+        "y": 32,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
     }
   ],
   "storyDependencies": [
@@ -7471,7 +7612,10 @@
         "record": "oasis_village:palm_village:demo-trial",
         "open": "oasis_village:palm_groves"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "roadOpen",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_village:story",
@@ -7501,7 +7645,10 @@
         "record": "oasis_village:palm_groves:demo-trial",
         "open": "oasis_village:spring"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "grovesPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:palm_groves:story",
@@ -7531,7 +7678,10 @@
         "record": "oasis_village:spring:demo-trial",
         "open": "oasis_village:souk"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "springPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:spring:story",
@@ -7561,7 +7711,10 @@
         "record": "oasis_village:souk:demo-trial",
         "open": "oasis_village:scholars_quarter"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "soukPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:souk:story",
@@ -7591,7 +7744,10 @@
         "record": "oasis_village:scholars_quarter:demo-trial",
         "open": "oasis_village:caravan_road"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "scholarsPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:scholars_quarter:story",
@@ -7621,7 +7777,10 @@
         "record": "oasis_village:caravan_road:demo-trial",
         "open": "oasis_village:master-scholar"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "caravanPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "oasis_village:caravan_road:story",
@@ -7648,7 +7807,14 @@
         "ending": false
       },
       "demoCompletionDistinct": true,
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeScholar": "Nabil",
+      "nativeTrial": "oasisMaster",
+      "currentConnectedWords": 85,
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false,
+      "nextWorldNativeConnected": true
     },
     {
       "id": "ancient_library:entrance:trial",
@@ -7669,7 +7835,10 @@
         "record": "ancient_library:entrance:demo-trial",
         "open": "ancient_library:binders"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "libraryEntrancePassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:entrance:story",
@@ -7699,7 +7868,10 @@
         "record": "ancient_library:binders:demo-trial",
         "open": "ancient_library:catalogue"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "bindersPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:binders:story",
@@ -7729,7 +7901,10 @@
         "record": "ancient_library:catalogue:demo-trial",
         "open": "ancient_library:script"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "cataloguePassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:catalogue:story",
@@ -7759,7 +7934,10 @@
         "record": "ancient_library:script:demo-trial",
         "open": "ancient_library:observatory"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "scriptPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:script:story",
@@ -7789,7 +7967,10 @@
         "record": "ancient_library:observatory:demo-trial",
         "open": "ancient_library:archives"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "observatoryPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:observatory:story",
@@ -7819,7 +8000,10 @@
         "record": "ancient_library:archives:demo-trial",
         "open": "ancient_library:master-scholar"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "archivesPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "ancient_library:archives:story",
@@ -7846,7 +8030,14 @@
         "ending": false
       },
       "demoCompletionDistinct": true,
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeScholar": "Ilyas",
+      "nativeTrial": "libraryMaster",
+      "currentConnectedWords": 120,
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false,
+      "nextWorldNativeConnected": false
     },
     {
       "id": "desert_marketplace:arrival:trial",

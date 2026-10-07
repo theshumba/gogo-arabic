@@ -1,3 +1,5 @@
+import {ARCHIVES_DISTRICT} from './archivesCurriculum.js';
+import {LIBRARY_WORLD_WORDS,LIBRARY_WORLD_FACTS} from './libraryWorldCurriculum.js';
 import {OBSERVATORY_DISTRICT} from './observatoryCurriculum.js';
 import {SCRIPT_DISTRICT} from './scriptSchoolCurriculum.js';
 import {CATALOGUE_DISTRICT} from './catalogueCurriculum.js';
@@ -11,7 +13,9 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
-  observatory:{...OBSERVATORY_DISTRICT,fact:'observatoryPassed',requires:['scriptPassed','observatoryReady'],gate:'scriptPassed',title:'Hani’s Observatory trial',label:'Observatory',storyMessage:'Compare the recorded views, publish the checked observations and study the four hamza examples first.',after:'Hani remembers your careful observations. Revisit the roof drawings, record desks or lodging whenever you like. The Archives are still being built.'},
+  archives:{...ARCHIVES_DISTRICT,fact:'archivesPassed',requires:['observatoryPassed','archivesReady'],gate:'observatoryPassed',title:'Latif’s Archives trial',label:'Archives',storyMessage:'Restore the date edge, read and file both accounts, then study the four short records first.',after:'Latif remembers the filed account. Meet Ilyas at the folio in the scholar study for the Library challenge.'},
+  libraryMaster:{words:LIBRARY_WORLD_WORDS,strong:.97,fact:'libraryMasterPassed',requires:LIBRARY_WORLD_FACTS,gate:'archivesPassed',title:'Ilyas’s Library scholar challenge',label:'Library scholar',storyMessage:'Pass all six Library district trials before meeting this world challenge.',after:'The Library scholar challenge is passed. Collect the second manuscript page from Ilyas’s folio. Return to the Library people and their work whenever you like.'},
+  observatory:{...OBSERVATORY_DISTRICT,fact:'observatoryPassed',requires:['scriptPassed','observatoryReady'],gate:'scriptPassed',title:'Hani’s Observatory trial',label:'Observatory',storyMessage:'Compare the recorded views, publish the checked observations and study the four hamza examples first.',after:'Hani remembers your careful observations. Revisit the roof drawings, record desks or lodging whenever you like. Follow the eastern court road to the Archives.'},
   script:{...SCRIPT_DISTRICT,fact:'scriptPassed',requires:['cataloguePassed','scriptReady'],gate:'cataloguePassed',title:'Tasnim’s Script School trial',label:'Script School',storyMessage:'Prepare the four notes, put them in the class and garden, and study the four agreement examples first.',after:'Tasnim remembers your Script School work. Return to the learners and your practice card whenever you like. The eastern school path leads to the Observatory.'},
   catalogue:{...CATALOGUE_DISTRICT,fact:'cataloguePassed',requires:['bindersPassed','catalogueReady'],gate:'bindersPassed',title:'Dima’s Catalogue trial',label:'Catalogue',storyMessage:'Find the three requested copies, correct their cards, bring them to the readers and study the four this/that examples first.',after:'Dima remembers your Catalogue work. Return to the readers, the index cards or your reading list whenever you like. The eastern door leads to Script School.'},
   binders:{...BINDERS_DISTRICT,fact:'bindersPassed',requires:['libraryEntrancePassed','bindersReady'],gate:'libraryEntrancePassed',title:'Farid’s Binders’ Lane trial',label:'Binders',storyMessage:'Finish the practice book, report to Rafiq and study the three mark comparisons first.',after:'Farid remembers your book and word work. You can revisit the press, compare the page marks or change your bookmark at Salwa’s home. The northeastern yard path now leads to the Catalogue hall.'},
@@ -27,6 +31,8 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  archives:{id:'latifkeeper',activity:'archives-keeper',map:'archivegate',trial:true},
+  libraryMaster:{id:'library-master-folio',activity:'archives-scholar',map:'archivestudy',trial:true},
   observatory:{id:'haniobserver',activity:'observatory-master',map:'observatorycourt',trial:true},
   script:{id:'tasnimteacher',activity:'script-master',map:'scriptcourt',trial:true},
   catalogue:{id:'dimacataloguer',activity:'catalogue-master',map:'cataloguehall',trial:true},

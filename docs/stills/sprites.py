@@ -713,6 +713,12 @@ G_CAST['munir_reader'] = dict(G_CAST['rafiq_apprentice'], head='turban', h=(180,
 G_CAST['sawsan_scribe'] = dict(G_CAST['tasnim_teacher'], head='shayla', h=(133,112,156), H=(85,67,111), g=(191,154,109), G=(138,104,66), extras=['tail','pin'])
 G_CAST['rida_maker'] = dict(G_CAST['nasma_paper'], head='wrap', h=(121,146,135), H=(73,99,84), g=(151,107,94), G=(105,65,54), extras=['pin','belt'])
 G_CAST['ferial_reader'] = dict(G_CAST['wafa_learner'], head='khimar', h=(184,166,129), H=(129,108,74), g=(105,121,162), G=(65,77,113), extras=['khimar','front'])
+G_CAST['latif_keeper'] = dict(G_CAST['nabil_master'], head='kufi', g=(152,120,76), G=(98,73,46), extras=['front','belt'])
+G_CAST['hisham_reader'] = dict(G_CAST['salim_learner'], head='turban', g=(123,142,154), G=(75,92,111), extras=['front','belt'])
+G_CAST['farah_archivist'] = dict(G_CAST['sahar_reader'], head='khimar', h=(157,112,80), H=(109,70,47), g=(116,143,99), G=(68,95,58), extras=['khimar','front'])
+G_CAST['abir_conservator'] = dict(G_CAST['najwa_writer'], head='hijab', h=(114,142,155), H=(65,92,112), g=(180,147,105), G=(124,93,57), extras=['front'])
+G_CAST['ilyas_scholar'] = dict(G_CAST['ibrahim_librarian'], head='kufi', g=(169,156,126), G=(113,99,72), extras=['front','belt'])
+G_CAST['nada_courier'] = dict(G_CAST['wafa_learner'], head='khimar', h=(145,128,164), H=(92,77,113), g=(155,125,92), G=(102,76,49), extras=['khimar','front'])
 
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)

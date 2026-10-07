@@ -1,3 +1,5 @@
+import {ARCHIVES_WORDS} from '../src/data/oasis/archivesCurriculum.js';
+import {ARCHIVES_LINES} from '../src/data/oasis/archives.js';
 import {OBSERVATORY_WORDS} from '../src/data/oasis/observatoryCurriculum.js';
 import {OBSERVATORY_LINES} from '../src/data/oasis/observatory.js';
 import {SCRIPT_WORDS} from '../src/data/oasis/scriptSchoolCurriculum.js';
@@ -30,7 +32,8 @@ const catalogueLines={...CATALOGUE_WORDS,...CATALOGUE_LINES};
 const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
 const observatoryLines={...OBSERVATORY_WORDS,...OBSERVATORY_LINES};
-const lines = { ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const archiveLines={...ARCHIVES_WORDS,...ARCHIVES_LINES};
+const lines = { ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -74,3 +77,5 @@ writeFileSync(new URL('catalogue-manifest.json',root),JSON.stringify(Object.from
 writeFileSync(new URL('script-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(scriptLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 
 writeFileSync(new URL('observatory-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(observatoryLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+
+writeFileSync(new URL('archives-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(archiveLines).map(id=>[id,manifest[id]])),null,2)+'\n');

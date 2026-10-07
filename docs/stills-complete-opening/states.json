@@ -1477,6 +1477,182 @@
       }
     }
   },
+  "archives-bench": {
+    "map": "archiveconservation",
+    "player": {
+      "x": 13,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "archives": {
+        "phase": "reading",
+        "inspected": [
+          "house",
+          "library"
+        ],
+        "uncovered": true,
+        "restored": true,
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "ordered": [],
+        "readings": [],
+        "readingModels": {},
+        "stamp": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "archives-timeline": {
+    "map": "archivegallery",
+    "player": {
+      "x": 17,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "archives": {
+        "phase": "ready",
+        "inspected": [
+          "house",
+          "library"
+        ],
+        "uncovered": true,
+        "restored": true,
+        "confirmed": [
+          "house",
+          "library"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "ordered": [
+          "house",
+          "library"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "stamp": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "archives-filed": {
+    "map": "archivegate",
+    "player": {
+      "x": 30,
+      "y": 30,
+      "dir": "up"
+    },
+    "journey": {
+      "archives": {
+        "phase": "filed",
+        "inspected": [
+          "house",
+          "library"
+        ],
+        "uncovered": true,
+        "restored": true,
+        "confirmed": [
+          "house",
+          "library"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "ordered": [
+          "house",
+          "library"
+        ],
+        "readings": [],
+        "readingModels": {},
+        "stamp": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "archives-stamp-red": {
+    "map": "archiveconservation",
+    "player": {
+      "x": 13,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "archives": {
+        "phase": "idle",
+        "inspected": [],
+        "uncovered": false,
+        "restored": false,
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "ordered": [],
+        "readings": [],
+        "readingModels": {},
+        "stamp": "red",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "archives-stamp-blue": {
+    "map": "archiveconservation",
+    "player": {
+      "x": 13,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "archives": {
+        "phase": "idle",
+        "inspected": [],
+        "uncovered": false,
+        "restored": false,
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "ordered": [],
+        "readings": [],
+        "readingModels": {},
+        "stamp": "blue",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
   "observatory-frame": {
     "map": "instrumentworkshop",
     "player": {

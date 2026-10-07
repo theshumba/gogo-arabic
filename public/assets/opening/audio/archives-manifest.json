@@ -1,0 +1,322 @@
+{
+  "masdar": {
+    "file": "masdar.wav",
+    "ar": "مَصْدَرٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma مصدر; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dalil": {
+    "file": "dalil.wav",
+    "ar": "دَلِيلٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma دليل; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wathiqa": {
+    "file": "wathiqa.wav",
+    "ar": "وَثِيقَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma وثيقة; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sijill": {
+    "file": "sijill.wav",
+    "ar": "سِجِلٌّ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma سجل; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tarikh": {
+    "file": "tarikh.wav",
+    "ar": "تَارِيخٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma تاريخ; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khabar": {
+    "file": "khabar.wav",
+    "ar": "خَبَرٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma خبر; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "asl": {
+    "file": "asl.wav",
+    "ar": "أَصْلٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma أصل; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khatm": {
+    "file": "khatm.wav",
+    "ar": "خَتْمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ختم; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tawqi": {
+    "file": "tawqi.wav",
+    "ar": "تَوْقِيعٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma توقيع; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hifz": {
+    "file": "hifz.wav",
+    "ar": "حِفْظٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma حفظ; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sunduq": {
+    "file": "sunduq.wav",
+    "ar": "صُنْدُوقٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma صندوق; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "haqiqa": {
+    "file": "haqiqa.wav",
+    "ar": "حَقِيقَةٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma حقيقة; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sahih": {
+    "file": "sahih.wav",
+    "ar": "صَحِيحٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma صحيح; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khata": {
+    "file": "khata.wav",
+    "ar": "خَطَأٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma خطأ; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kamil": {
+    "file": "kamil.wav",
+    "ar": "كَامِلٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma كامل; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "naqis": {
+    "file": "naqis.wav",
+    "ar": "نَاقِصٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma ناقص; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ams": {
+    "file": "ams.wav",
+    "ar": "أَمْسِ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma أمس; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "yawm": {
+    "file": "yawm.wav",
+    "ar": "يَوْمٌ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma يوم; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qabl": {
+    "file": "qabl.wav",
+    "ar": "قَبْلَ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma قبل; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "baad": {
+    "file": "baad.wav",
+    "ar": "بَعْدَ",
+    "source": "local Kaikki/Wiktionary Arabic extract, lemma بعد; original teaching form and gloss; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arSource": {
+    "file": "arSource.wav",
+    "ar": "مَا الْمَصْدَرُ؟",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arDate": {
+    "file": "arDate.wav",
+    "ar": "مَا التَّارِيخُ؟",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arWhere": {
+    "file": "arWhere.wav",
+    "ar": "أَيْنَ الْكِتَابُ فِي هٰذَا السِّجِلِّ؟",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arRead": {
+    "file": "arRead.wav",
+    "ar": "مَا الْخَبَرُ فِي هٰذَا السِّجِلِّ؟",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arHouseSource": {
+    "file": "arHouseSource.wav",
+    "ar": "هٰذِهِ وَثِيقَةُ الْبَيْتِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arLibrarySource": {
+    "file": "arLibrarySource.wav",
+    "ar": "هٰذِهِ وَثِيقَةُ الْمَكْتَبَةِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arMarketSource": {
+    "file": "arMarketSource.wav",
+    "ar": "هٰذِهِ وَثِيقَةُ السُّوقِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arToday": {
+    "file": "arToday.wav",
+    "ar": "الْيَوْمَ",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arHouse": {
+    "file": "arHouse.wav",
+    "ar": "الْكِتَابُ فِي الْبَيْتِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arLibrary": {
+    "file": "arLibrary.wav",
+    "ar": "الْكِتَابُ فِي الْمَكْتَبَةِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arYesterdayRecord": {
+    "file": "arYesterdayRecord.wav",
+    "ar": "التَّارِيخُ: أَمْسِ. الْكِتَابُ فِي الْبَيْتِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arTodayRecord": {
+    "file": "arTodayRecord.wav",
+    "ar": "التَّارِيخُ: الْيَوْمَ. الْكِتَابُ فِي الْمَكْتَبَةِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arWrongYesterday": {
+    "file": "arWrongYesterday.wav",
+    "ar": "التَّارِيخُ: الْيَوْمَ. الْكِتَابُ فِي الْبَيْتِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arWrongToday": {
+    "file": "arWrongToday.wav",
+    "ar": "التَّارِيخُ: أَمْسِ. الْكِتَابُ فِي الْمَكْتَبَةِ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arComplete": {
+    "file": "arComplete.wav",
+    "ar": "هٰذِهِ وَثِيقَةٌ كَامِلَةٌ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arIncomplete": {
+    "file": "arIncomplete.wav",
+    "ar": "هٰذِهِ وَثِيقَةٌ نَاقِصَةٌ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arCorrect": {
+    "file": "arCorrect.wav",
+    "ar": "هٰذَا خَبَرٌ صَحِيحٌ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arOld": {
+    "file": "arOld.wav",
+    "ar": "هٰذَا سِجِلٌّ قَدِيمٌ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arBlueSeal": {
+    "file": "arBlueSeal.wav",
+    "ar": "هٰذَا خَتْمٌ أَزْرَقُ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "arRedSeal": {
+    "file": "arRedSeal.wav",
+    "ar": "هٰذَا خَتْمٌ أَحْمَرُ.",
+    "source": "original fictional Library dated-record exercise; docs/complete-game/library-archives.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

@@ -148,6 +148,14 @@ for entry in maps:
  if entry['id'] in built:entry['status']='native-connected-intermediate';entry['sceneReview']='new-placement-review-pending';entry['languageReview']='pending'
 for edge in edges:
  if edge['from'] in built and edge['to'] in built:edge['safeEntry']='see-actual-native-portals';edge['source']='src/data/opening/placements.js'
+# The native trials and first two scholars are intermediate implementations, not reviewed full worlds.
+trial_facts={'oasis_village:palm_village':'roadOpen','oasis_village:palm_groves':'grovesPassed','oasis_village:spring':'springPassed','oasis_village:souk':'soukPassed','oasis_village:scholars_quarter':'scholarsPassed','oasis_village:caravan_road':'caravanPassed','ancient_library:entrance':'libraryEntrancePassed','ancient_library:binders':'bindersPassed','ancient_library:catalogue':'cataloguePassed','ancient_library:script':'scriptPassed','ancient_library:observatory':'observatoryPassed','ancient_library:archives':'archivesPassed'}
+for node in story:
+ if node['id'].endswith(':trial') and node.get('districtId') in trial_facts:
+  node.update(status='native-connected-intermediate', nativeFact=trial_facts[node['districtId']], nativeSource='src/data/oasis/districtTrials.js', languageReview='pending')
+ if node['id'] in ['oasis_village:master-scholar','ancient_library:master-scholar']:
+  oasis=node['id'].startswith('oasis_village:')
+  node.update(status='native-connected-intermediate',nativeScholar='Nabil' if oasis else 'Ilyas',nativeTrial='oasisMaster' if oasis else 'libraryMaster',currentConnectedWords=85 if oasis else 120,nativeSource='src/data/oasis/districtTrials.js',languageReview='pending',regionalStoryComplete=False,nextWorldNativeConnected=oasis)
 story.append({'id':'campaign:ending','requires':[f'{w[0]}:master-scholar' for w in campaign],'consequence':['assembled-manuscript','teachers-return','continuing-home-and-work','post-story-journeys'],'status':'planned'})
 assert len(worlds)==24 and len({w['id'] for w in worlds})==24
 assert len([n for n in story if n['id'].endswith(':trial')])==48

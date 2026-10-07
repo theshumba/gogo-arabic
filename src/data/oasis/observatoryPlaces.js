@@ -14,11 +14,12 @@ const front=(id,x,y,to,ax,ay,big=false)=>art(id,big?'scholars-house-2story-a':'s
 const inside=(id,w,h,objects,people=[])=>({name:OBSERVATORY_NAMES[id],districtId,w,h,interior:true,floor:'tile',start:{x:Math.floor(w/2),y:id==='roofstairs'?h-5:h-4,dir:'up'},ground:Array(h).fill('.'.repeat(w)),objects,people});
 function ground(w,h,paths){const a=Array.from({length:h},(_,y)=>Array.from({length:w},(_,x)=>x<2||y<2||x>=w-2||y>=h-2?'B':'.'));for(const[x,y,ww,hh]of paths)for(let dy=0;dy<hh;dy++)for(let dx=0;dx<ww;dx++)a[y+dy][x+dx]='p';return a.map(r=>r.join(''));}
 export const OBSERVATORY_SPACES={
- observatorycourt:{name:OBSERVATORY_NAMES.observatorycourt,districtId,w:64,h:46,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:32,y:31,dir:'up'},boundaryOpenings:[{x:0,y:28,w:7,h:8}],ground:ground(64,46,[[0,30,53,5],[28,13,8,27],[10,20,42,4],[10,14,4,20],[49,17,4,17],[23,24,19,13]]),objects:[
+ observatorycourt:{name:OBSERVATORY_NAMES.observatorycourt,districtId,w:64,h:46,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:32,y:31,dir:'up'},boundaryOpenings:[{x:0,y:28,w:7,h:8},{x:57,y:28,w:7,h:8}],ground:ground(64,46,[[0,30,64,5],[28,13,8,27],[10,20,42,4],[10,14,4,20],[49,17,4,17],[23,24,19,13]]),objects:[
   front('observatory-stairs-front',29,7,'roofstairs',12,17,true),front('observatory-record-front',10,14,'observationrecords',13,16),front('observatory-workshop-front',49,14,'instrumentworkshop',12,14),front('observatory-lodging-front',49,29,'readerlodging',10,12),
   art('observatory-display','observatory-display',28,25,6,4,{activity:'observatory-publish'}),...study('observatorycourt',39,33),
   art('observatory-bench-west','scholars-bench',22,29,2),art('observatory-bench-east','scholars-bench',40,26,2),
   ...[[6,10],[20,7],[44,7],[57,22],[16,38],[45,40]].map(([x,y],i)=>({id:'observatory-palm:'+i,kind:'palm',x,y,w:2})),
+  {id:'observatory-archive-path',kind:'exit',x:57,y:32,solid:false,requires:['observatoryPassed'],gateLabel:'The Archives',gateMessage:'Finish Hani’s Observatory word trial before following the eastern road to the Archives.',warp:{to:'archivegate',x:8,y:32,dir:'right'}},
   {id:'observatory-school-return',kind:'exit',x:4,y:32,solid:false,warp:{to:'scriptcourt',x:53,y:28,dir:'left'}},
  ],people:[{id:'haniobserver',x:32,y:30,dir:'left',activity:'observatory-master'}]},
  roofstairs:inside('roofstairs',24,22,[

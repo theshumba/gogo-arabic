@@ -1,3 +1,4 @@
+import {ARCHIVES_WORDS} from './archivesCurriculum.js';
 import {OBSERVATORY_WORDS} from './observatoryCurriculum.js';
 import {SCRIPT_WORDS} from './scriptSchoolCurriculum.js';
 import { CATALOGUE_WORDS } from './catalogueCurriculum.js';
@@ -15,7 +16,7 @@ import { unknownIn } from '../../../experiments/five/shared/learning.js';
 export const ROAD_WORDS = { tibn: { ar: 'تِبْنٌ', tr: 'tibn', en: 'straw', icon: 'straw', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' } };
 export const ROAD_LETTERS = [{ letter: 'ن', name: 'nūn', sound: 'l_nun', word: 'tibn', twin: 'ب', tip: 'One dot above. ب has its dot below.', source: 'docs/learning-journey/letter-path.json:steps[6]', review: 'pending-native-review' }];
 export const OASIS_WORDS = { ...OPENING_WORDS, ...ROAD_WORDS, ...GROVE_WORDS, ...SPRING_WORDS, ...SOUK_WORDS, ...SCHOLARS_WORDS, ...CARAVAN_WORDS };
-export const NATIVE_WORDS = { ...OASIS_WORDS, ...LIBRARY_WORDS, ...BINDERS_WORDS, ...CATALOGUE_WORDS, ...SCRIPT_WORDS, ...OBSERVATORY_WORDS };
+export const NATIVE_WORDS = { ...OASIS_WORDS, ...LIBRARY_WORDS, ...BINDERS_WORDS, ...CATALOGUE_WORDS, ...SCRIPT_WORDS, ...OBSERVATORY_WORDS, ...ARCHIVES_WORDS };
 export const NATIVE_LETTERS = [...OPENING_LETTERS, ...ROAD_LETTERS, ...GROVE_LETTERS, ...SPRING_LETTERS, ...SOUK_LETTERS, ...SCHOLARS_LETTERS];
 export function nativeLetterFor(id, known) {
   const step = NATIVE_LETTERS.find((item) => item.word === id && !known[item.letter]);

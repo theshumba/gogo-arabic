@@ -19,6 +19,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   },
   setOpeningProfile(state, { payload }) { if (['beginner', 'letters', 'reader'].includes(payload)) { state.profile = payload; state.showSupport = payload !== 'reader'; } },
   setOpeningSupport(state, { payload }) { state.showSupport = Boolean(payload); },
+  rememberArchives(state) {if(state.facts.observatoryPassed)state.facts.archivesReady=true;},
   rememberObservatory(state) {if(state.facts.scriptPassed)state.facts.observatoryReady=true;},
   rememberScriptSchool(state) {if(state.facts.cataloguePassed)state.facts.scriptReady=true;},
   rememberCatalogue(state) {if(state.facts.bindersPassed)state.facts.catalogueReady=true;},
@@ -117,3 +118,5 @@ export const {rememberCatalogue}=slice.actions;
 export const {rememberScriptSchool}=slice.actions;
 
 export const {rememberObservatory}=slice.actions;
+
+export const {rememberArchives}=slice.actions;
