@@ -8,7 +8,7 @@ export default function ModelledExchange({state,spec,order,actor,busy,play,comma
  const submit=async(selected,mode='selected')=>{
   if(mode==='written')selected=writtenReply(text);
   if(!selected){onNote('Use a familiar complete reply, or restore the models.');return;}
-  const answer=()=>{command('answer',{id:order.id,turn:state.turn,selected,mode,text:mode==='written'?text:undefined,token:crypto.randomUUID(),at:Date.now()});setText('');if(selected!==spec.answer)onNote('Hear the question again and compare this shop’s stock and the kitchen plan.');};
+  const answer=()=>{command('answer',{id:order.id,turn:state.turn,selected,mode,text:mode==='written'?text:undefined,token:crypto.randomUUID(),at:Date.now()});setText('');if(selected!==spec.answer)onNote('Hear the question again and compare the reply models with this request.');};
   if(spec.repeat&&selected===spec.answer)await play(spec.repeat,()=>{command('replay');answer();});else answer();
  };
  const written=IS_DEMO||spec.choices.every(id=>state.practised.includes(id));

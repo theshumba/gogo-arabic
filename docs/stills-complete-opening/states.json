@@ -3480,5 +3480,397 @@
         "attempts": []
       }
     }
+  },
+  "makers-pottery-working": {
+    "map": "makerspottery",
+    "player": {
+      "x": 14,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "working",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "working",
+            "startedMinute": 360
+          },
+          "metal": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "textiles": {
+            "phase": "idle",
+            "startedMinute": null
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-pottery-done": {
+    "map": "makerspottery",
+    "player": {
+      "x": 14,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "working",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "done",
+            "startedMinute": 360
+          },
+          "metal": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "textiles": {
+            "phase": "idle",
+            "startedMinute": null
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-metal-working": {
+    "map": "makersmetal",
+    "player": {
+      "x": 14,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "working",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "metal": {
+            "phase": "working",
+            "startedMinute": 360
+          },
+          "textiles": {
+            "phase": "idle",
+            "startedMinute": null
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-metal-done": {
+    "map": "makersmetal",
+    "player": {
+      "x": 14,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "working",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "metal": {
+            "phase": "done",
+            "startedMinute": 360
+          },
+          "textiles": {
+            "phase": "idle",
+            "startedMinute": null
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-textiles-working": {
+    "map": "makerstextiles",
+    "player": {
+      "x": 14,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "working",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "metal": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "textiles": {
+            "phase": "working",
+            "startedMinute": 360
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-textiles-done": {
+    "map": "makerstextiles",
+    "player": {
+      "x": 14,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "working",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "metal": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "textiles": {
+            "phase": "done",
+            "startedMinute": 360
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-queue-done": {
+    "map": "makerscourt",
+    "player": {
+      "x": 31,
+      "y": 30,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "reported",
+        "inspected": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "confirmed": [
+          "pottery",
+          "metal",
+          "textiles"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "done",
+            "startedMinute": 360
+          },
+          "metal": {
+            "phase": "done",
+            "startedMinute": 360
+          },
+          "textiles": {
+            "phase": "done",
+            "startedMinute": 360
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "makers-personal-cloth": {
+    "map": "makershome",
+    "player": {
+      "x": 13,
+      "y": 14,
+      "dir": "up"
+    },
+    "journey": {
+      "makers": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "jobs": {
+          "pottery": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "metal": {
+            "phase": "idle",
+            "startedMinute": null
+          },
+          "textiles": {
+            "phase": "idle",
+            "startedMinute": null
+          }
+        },
+        "readings": [],
+        "readingModels": {},
+        "personal": "qumash",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
   }
 }

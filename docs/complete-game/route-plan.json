@@ -1286,42 +1286,54 @@
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:crafts",
       "purpose": "Specify a repair clearly enough for a maker to carry it out",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:workshop-lane",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:crafts",
       "purpose": "Support specify a repair clearly enough for a maker to carry it out at workshop lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:pottery",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:crafts",
       "purpose": "Support specify a repair clearly enough for a maker to carry it out at pottery",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:metalwork",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:crafts",
       "purpose": "Support specify a repair clearly enough for a maker to carry it out at metalwork",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:textiles",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:crafts",
       "purpose": "Support specify a repair clearly enough for a maker to carry it out at textiles",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:maker-home",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:crafts",
       "purpose": "Support specify a repair clearly enough for a maker to carry it out at maker home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:exchange:exchange-plaza",
@@ -3198,48 +3210,6 @@
       "demoRequires": "built-and-safe",
       "return": true,
       "kind": "world-connection"
-    },
-    {
-      "from": "desert_marketplace:crafts:makers-court",
-      "to": "desert_marketplace:crafts:workshop-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:crafts:makers-court",
-      "to": "desert_marketplace:crafts:pottery",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:crafts:makers-court",
-      "to": "desert_marketplace:crafts:metalwork",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:crafts:makers-court",
-      "to": "desert_marketplace:crafts:textiles",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:crafts:makers-court",
-      "to": "desert_marketplace:crafts:maker-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:provisions:produce-square",
-      "to": "desert_marketplace:crafts:makers-court",
-      "normalRequires": "desert_marketplace:provisions:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
     },
     {
       "from": "desert_marketplace:exchange:exchange-plaza",
@@ -7827,6 +7797,23 @@
       "demoRequires": "built-and-safe"
     },
     {
+      "from": "desert_marketplace:provisions:bread-lane",
+      "to": "desert_marketplace:crafts:makers-court",
+      "kind": "native-door-or-path",
+      "portal": "provision-makers-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "provisionsPassed"
+      ]
+    },
+    {
       "from": "desert_marketplace:provisions:grocer-shop",
       "to": "desert_marketplace:provisions:produce-square",
       "kind": "native-door-or-path",
@@ -7873,6 +7860,160 @@
       "to": "desert_marketplace:provisions:bread-lane",
       "kind": "native-door-or-path",
       "portal": "provision-home-return",
+      "arrival": {
+        "x": 40,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:makers-court",
+      "to": "desert_marketplace:crafts:pottery",
+      "kind": "native-door-or-path",
+      "portal": "makers-pottery-front:door:16",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:makers-court",
+      "to": "desert_marketplace:crafts:metalwork",
+      "kind": "native-door-or-path",
+      "portal": "makers-metal-front:door:44",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:makers-court",
+      "to": "desert_marketplace:provisions:bread-lane",
+      "kind": "native-door-or-path",
+      "portal": "makers-provision-return",
+      "arrival": {
+        "x": 56,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:makers-court",
+      "to": "desert_marketplace:crafts:workshop-lane",
+      "kind": "native-door-or-path",
+      "portal": "makers-workshop-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:workshop-lane",
+      "to": "desert_marketplace:crafts:textiles",
+      "kind": "native-door-or-path",
+      "portal": "makers-textile-front:door:18",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:workshop-lane",
+      "to": "desert_marketplace:crafts:maker-home",
+      "kind": "native-door-or-path",
+      "portal": "makers-home-front:door:40",
+      "arrival": {
+        "x": 13,
+        "y": 14,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:workshop-lane",
+      "to": "desert_marketplace:crafts:makers-court",
+      "kind": "native-door-or-path",
+      "portal": "makers-court-return",
+      "arrival": {
+        "x": 59,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:pottery",
+      "to": "desert_marketplace:crafts:makers-court",
+      "kind": "native-door-or-path",
+      "portal": "makers-pottery-return",
+      "arrival": {
+        "x": 16,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:metalwork",
+      "to": "desert_marketplace:crafts:makers-court",
+      "kind": "native-door-or-path",
+      "portal": "makers-metal-return",
+      "arrival": {
+        "x": 44,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:textiles",
+      "to": "desert_marketplace:crafts:workshop-lane",
+      "kind": "native-door-or-path",
+      "portal": "makers-textiles-return",
+      "arrival": {
+        "x": 18,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:crafts:maker-home",
+      "to": "desert_marketplace:crafts:workshop-lane",
+      "kind": "native-door-or-path",
+      "portal": "makers-home-return",
       "arrival": {
         "x": 40,
         "y": 16,
@@ -8415,7 +8556,10 @@
         "record": "desert_marketplace:crafts:demo-trial",
         "open": "desert_marketplace:exchange"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "makersPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:crafts:story",

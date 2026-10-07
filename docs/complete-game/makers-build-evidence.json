@@ -1,0 +1,32 @@
+{
+  "browser": "Firefox",
+  "mode": "demo",
+  "trialControlsAreDemoBypasses": true,
+  "localProductionBuild": true,
+  "buildVersion": "aef8d0f2ed0e",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "actualMutedModelPlayback": true,
+  "eighteenTurnsThreeActualRepeatsAndWrittenReplies": true,
+  "actualRenderedRequestPositions": [
+    0,
+    1,
+    0
+  ],
+  "allNativePlaces": 98,
+  "threeActualDefectInspections": true,
+  "wrongPartMaterialSupplyRecoveryAndWorkingReload": true,
+  "threeCanonicalClockRepairsAndSingleCourtReport": true,
+  "fourActualSupportedQuestionExamples": true,
+  "rememberedReturnsDiscoveryAndChangeableMaterialSample": true,
+  "independentSkipsRevealTrialReloadScopedReset": true,
+  "resetPreservesPreviousTrialAndBothPages": true,
+  "normalSaveAbsent": true,
+  "errors": [],
+  "openingArtAndVoiceRequests": 1499,
+  "allOpeningRequestsSuccessful": true,
+  "broaderFullRun": "docs/complete-game/demo-opening-build-evidence.json",
+  "broaderRunContext": "Earlier district activities retain prior separate evidence; this run visits all 98 places and exercises the Craft Streets.",
+  "qualifiedLanguageAndHumanLearnerReview": "pending"
+}

@@ -1,0 +1,110 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "evidenceScope": "Combined actual disposable lesson, story and restored-story trial journeys; not one uninterrupted run.",
+  "earlierCampaignAndLetters": "explicit fixture; no owner save",
+  "normalModelPlayback": "controlled media end events; not actual acoustic assessment",
+  "clock": "controlled Date.now for delayed recall; repair work used the actual canonical world clock",
+  "initialTwentyActualLessonsCompleted": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "actualPriorTrialGateAndSixConnectedPlaces": true,
+  "threeActualDefectInspections": true,
+  "eighteenCorrectTurnsPlusOneRecoverableWrongReply": true,
+  "threeActualClarificationReplays": true,
+  "threeFamiliarWrittenRequestsBeforeCurrentHelp": true,
+  "actualRenderedRequestPositions": [
+    0,
+    1,
+    0
+  ],
+  "wrongPartMaterialSuppliesRecoverable": true,
+  "workPausesWhileReading": true,
+  "partialWorkingReloadAndTwoFrameTexture": true,
+  "threeFinishedRepairsAndSingleCourtReport": true,
+  "fourRememberedReturns": [
+    "court",
+    "pottery",
+    "metal",
+    "textiles"
+  ],
+  "fourSupportedExamples": [
+    "piece",
+    "material",
+    "hole",
+    "request"
+  ],
+  "discoveryAndChangeablePersonalSample": true,
+  "storyPreservesLearningRecordsAndFreshCardsRefuseTrial": true,
+  "trialJourney": {
+    "browser": "Firefox",
+    "profile": "reader",
+    "actualCompletedStoryCheckpointRestored": true,
+    "controlledClockAndModelEnds": true,
+    "freshCardsRefusedThenTwentyActualDelayedRecalls": true,
+    "taughtOnlyChoicesInPractisedModality": true,
+    "perfectTwentyWordTrialAndPartialReload": true,
+    "normalReturnThroughActualDoorways": true,
+    "earlierFullStoryRun": "actual 20 lessons, 18 turns, three repeats, three written confirmations, three clock repairs and four supported studies; see durable combined evidence",
+    "qualifiedLanguageSpeakingTransferDurationReviewComplete": false,
+    "errors": []
+  },
+  "failureHistory": [
+    {
+      "stage": "first unit and placement run",
+      "error": "new map key makerslane collided with the existing Oasis Souk; three new test setup assertions were also incorrect",
+      "resolution": "new lane renamed craftlane internally; planned stable ID unchanged; corrected tests pass"
+    },
+    {
+      "stage": "voice generation",
+      "error": "sandbox generated zero audio samples",
+      "resolution": "empty file rejected; installed local-voice rerun generated 30 development models"
+    },
+    {
+      "stage": "initial reader after 20 actual lessons",
+      "error": "driver queried reply buttons before the second model ended; no page errors",
+      "resolution": "wait for actual rendered reply controls; preserve actual lesson checkpoint"
+    },
+    {
+      "stage": "completed reader story",
+      "error": "driver used the word-book dialog name as its button selector; no page errors",
+      "resolution": "use actual Word book button"
+    },
+    {
+      "stage": "completed final-art reader story",
+      "error": "driver guessed an Arabic Review now button that does not exist; no page errors",
+      "resolution": "use existing row and Practise from memory controls; restore actual completed story checkpoint for the passing recall and trial run"
+    }
+  ],
+  "finalRuntimeArt": "final story and trial use build-era distinct iron/nail, tool/hammer and crack/broken pictures; original lesson checkpoint predates those icon revisions",
+  "normalDemoIsolation": {
+    "browser": "Firefox",
+    "actualNormalStoryBackupRestored": true,
+    "normalLocalAndIndexedDbStorageUnchanged": true,
+    "independentDemoStageSkipsTrialRevealReloadAndScopedReset": true,
+    "resetPreservesPreviousTrialAndBothPages": true,
+    "errors": []
+  },
+  "productionBuild": "docs/complete-game/makers-build-evidence.json",
+  "beginnerAndThirdProfileCurrentDistrictJourney": "Fresh beginner listening journey passed: makers-beginner-evidence.json. Third profile not run separately for this district.",
+  "qualifiedLanguageVoiceCraftSceneLearnerDeviceControllerDurationSpeakingTransferReviewComplete": false,
+  "normalTrialPageErrors": [],
+  "failedMakerArtRecovery": {
+    "browser": "Firefox",
+    "failedMakerArtHasRecovery": true,
+    "normalLocalAndIndexedDbStorageUnchanged": true,
+    "forcedCanvasCampaignHasVisibleGround": true,
+    "campaignGround": {
+      "renderer": 1,
+      "zone": "oasis_village",
+      "usingTiledMap": true,
+      "proceduralGroundTiles": 0,
+      "visibleAuthoredLayers": 2
+    },
+    "errors": []
+  },
+  "laterSourceChanges": "After passing normal journeys: illustrated queue cards clarified and both reply alternatives required taught words. Actual normal journeys had all 20 district words taught; the new missing-alternative-word guard has its own current state test."
+}

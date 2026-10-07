@@ -1,3 +1,5 @@
+import {makerCommand} from '../../store/slices/oasisJourneySlice.js';
+import {makerWorkDue} from '../../data/oasis/makers.js';
 import { SCHOLARS_MAP_IDS } from '../../data/oasis/scholarsPlaces.js';
 import { SOUK_MAP_IDS } from '../../data/oasis/soukPlaces.js';
 import Phaser from 'phaser';
@@ -27,10 +29,10 @@ export class OpeningScene extends Phaser.Scene {
   preload() {
     this.loadFailed = false;
     this.load.on('loaderror', (file) => { this.loadFailed = true; EventBus.emit(EVENTS.OPENING_LOAD_FAILED, { message: `Opening art could not load: ${file.key}. Your saved progress is unchanged.` }); });
-    const framed = Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])));
+    const framed = {...Object.fromEntries(Object.entries(OPENING_PLACEMENTS.assets).filter(([,a])=>a.frames>1).map(([id,a])=>[id,{width:a.w/a.frames,height:a.h}])),...Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])))};
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
+      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -253,6 +255,8 @@ export class OpeningScene extends Phaser.Scene {
     for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : Math.floor(_time / (item.frameMs || 240)) % item.frames);
     if (this.frozen) { this.refreshLife(); this.drawPlayer(); return; }
     if (!document.hidden) this.timeSystem.update(_time, Math.min(delta, 50));
+    const state=store.getState();
+    if(state.oasisJourney.makers&&makerWorkDue(state.oasisJourney.makers,state.time.totalGameMinutes))store.dispatch(makerCommand({type:'tick'}));
     this.refreshLife();
     let direction = null;
     if (this.keys.UP.isDown || this.keys.W.isDown) direction = 'up';

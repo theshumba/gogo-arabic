@@ -1,0 +1,34 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "explicitEarlierCampaignFixture": true,
+  "controlledClockAndModelEnds": true,
+  "olderBackupDefaults": true,
+  "actualPriorTrialGateAndSixConnectedPlaces": true,
+  "twentyActualWholeWordLessonsAndTaughtOnlyChoices": true,
+  "restoredActualLessonCheckpoint": false,
+  "failedWordPromptAndClarificationCannotAdvance": true,
+  "threeActualDefectInspections": true,
+  "eighteenActualTurnsThreeRepeatsThreeFamiliarWrittenRequests": true,
+  "requestPositions": [
+    0,
+    1,
+    0
+  ],
+  "wrongSuppliesRecoverable": true,
+  "canonicalWorldClockPausedWhileReading": true,
+  "partialWorkingReloadAndTwoFrameRuntimeTexture": true,
+  "threeVisibleFinishedRepairsAndOneReport": true,
+  "fourRememberedReturnsSupportedExamplesDiscoveryAndChangeableSample": true,
+  "storyPreservesLearningEvidence": true,
+  "freshCardsRefusedThenTwentyActualDelayedRecalls": true,
+  "perfectTwentyWordTrialAndPartialReload": true,
+  "normalReturnThroughActualDoorways": true,
+  "qualifiedLanguageSpeakingTransferDurationReviewComplete": false,
+  "errors": [],
+  "laterSourceChanges": "After this passing journey: pictured court pieces clarified as illustrated request cards; prerequisite lists now also include the incorrect reply alternatives. All 20 district words were already actually taught in this journey."
+}

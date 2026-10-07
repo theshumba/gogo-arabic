@@ -1,3 +1,4 @@
+import {MAKERS_DISTRICT} from './makersCurriculum.js';
 import {PROVISIONS_DISTRICT} from './provisionsCurriculum.js';
 import {MARKET_ARRIVAL_DISTRICT} from './marketArrivalCurriculum.js';
 import {ARCHIVES_DISTRICT} from './archivesCurriculum.js';
@@ -15,6 +16,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  makers:{...MAKERS_DISTRICT,fact:'makersPassed',requires:['provisionsPassed','makersReady'],gate:'provisionsPassed',title:'Nabil’s Craft Streets trial',label:'Craft Streets',storyMessage:'Inspect the defects, specify the repairs, choose supplies and return the finished pieces, then compare the four examples first.',after:'Nabil remembers the three repairs. Revisit the makers or return to the Provision Lanes.'},
   provisions:{...PROVISIONS_DISTRICT,fact:'provisionsPassed',requires:['marketArrivalPassed','provisionsReady'],gate:'marketArrivalPassed',title:'Rami’s Provision Lanes trial',label:'Provision Lanes',storyMessage:'Inspect the stock, agree on alternatives, reserve the quantities and restock the kitchen, then compare the four labels first.',after:'Rami remembers the kitchen plan. Revisit the shops and pantry, or return to the Caravan Market.'},
   marketArrival:{...MARKET_ARRIVAL_DISTRICT,fact:'marketArrivalPassed',requires:['libraryMasterPassed','marketArrivalReady'],gate:'libraryMasterPassed',title:'Qasim’s Caravan Market trial',label:'Caravan Market',storyMessage:'Check the scales, confirm and dispatch both requests, then study Nawal’s four labels first.',after:'Qasim remembers the two checked consignments. Return to the customers and their racks, or take the western road to the Library.'},
   archives:{...ARCHIVES_DISTRICT,fact:'archivesPassed',requires:['observatoryPassed','archivesReady'],gate:'observatoryPassed',title:'Latif’s Archives trial',label:'Archives',storyMessage:'Restore the date edge, read and file both accounts, then study the four short records first.',after:'Latif remembers the filed account. Meet Ilyas at the folio in the scholar study for the Library challenge.'},
@@ -35,6 +37,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  makers:{id:'nabilrepairkeeper',activity:'makers-plan',map:'makerscourt',trial:true},
   provisions:{id:'ramiprovisioner',activity:'provision-plan',map:'provisionsquare',trial:true},
   marketArrival:{id:'qasimdispatcher',activity:'market-dispatcher',map:'marketarrival',trial:true},
   archives:{id:'latifkeeper',activity:'archives-keeper',map:'archivegate',trial:true},

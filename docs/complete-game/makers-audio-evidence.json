@@ -1,0 +1,224 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 30,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3166/gogo-arabic",
+  "clips": [
+    {
+      "id": "sani",
+      "duration": 0.974512,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/sani.wav"
+    },
+    {
+      "id": "warsha",
+      "duration": 0.59932,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/warsha.wav"
+    },
+    {
+      "id": "adah",
+      "duration": 0.546667,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/adah.wav"
+    },
+    {
+      "id": "mitraqa",
+      "duration": 0.761088,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mitraqa.wav"
+    },
+    {
+      "id": "tin",
+      "duration": 0.661769,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/tin.wav"
+    },
+    {
+      "id": "hadid",
+      "duration": 0.88254,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/hadid.wav"
+    },
+    {
+      "id": "khashab",
+      "duration": 0.823673,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/khashab.wav"
+    },
+    {
+      "id": "miqbad",
+      "duration": 0.911882,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/miqbad.wav"
+    },
+    {
+      "id": "mismar",
+      "duration": 0.784444,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mismar.wav"
+    },
+    {
+      "id": "shaqq",
+      "duration": 0.703492,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/shaqq.wav"
+    },
+    {
+      "id": "thuqb",
+      "duration": 0.707075,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/thuqb.wav"
+    },
+    {
+      "id": "ruqaa",
+      "duration": 0.569796,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/ruqaa.wav"
+    },
+    {
+      "id": "islah",
+      "duration": 0.999864,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/islah.wav"
+    },
+    {
+      "id": "qita",
+      "duration": 0.524671,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/qita.wav"
+    },
+    {
+      "id": "maksur",
+      "duration": 0.993605,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/maksur.wav"
+    },
+    {
+      "id": "madda",
+      "duration": 0.668345,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/madda.wav"
+    },
+    {
+      "id": "mPiece",
+      "duration": 0.958503,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mPiece.wav"
+    },
+    {
+      "id": "mMaterial",
+      "duration": 0.946893,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mMaterial.wav"
+    },
+    {
+      "id": "mHandleBroken",
+      "duration": 1.829433,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mHandleBroken.wav"
+    },
+    {
+      "id": "mNailBroken",
+      "duration": 1.922313,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mNailBroken.wav"
+    },
+    {
+      "id": "mClothHole",
+      "duration": 1.735782,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mClothHole.wav"
+    },
+    {
+      "id": "mHandle",
+      "duration": 1.312517,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mHandle.wav"
+    },
+    {
+      "id": "mNail",
+      "duration": 1.393787,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mNail.wav"
+    },
+    {
+      "id": "mPatch",
+      "duration": 1.045533,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mPatch.wav"
+    },
+    {
+      "id": "mClay",
+      "duration": 1.707755,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mClay.wav"
+    },
+    {
+      "id": "mIron",
+      "duration": 1.858685,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mIron.wav"
+    },
+    {
+      "id": "mCloth",
+      "duration": 1.870295,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mCloth.wav"
+    },
+    {
+      "id": "mClayHandle",
+      "duration": 2.246667,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mClayHandle.wav"
+    },
+    {
+      "id": "mIronNail",
+      "duration": 2.455646,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mIronNail.wav"
+    },
+    {
+      "id": "mClothPatch",
+      "duration": 2.548526,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/mClothPatch.wav"
+    }
+  ],
+  "unchangedClipBytesSha256": {
+    "sani": "8163d403acb6ee787003bd1f479eebe72be4324b955ba7ea40f527b259fd6f24",
+    "warsha": "beb9cbcb22160ec48d0dbc76e55d6efb14bac6c9d8e9c9438c506ee2f40342e1",
+    "adah": "a47ff1f4f6b72f6bfbca6ce63b1babb96195737c055752c210f3acba6da61828",
+    "mitraqa": "c679ab44a0383f7baf9dc94b8f74e3228efd78bc125b3318e356de23d38f9b45",
+    "tin": "fe8992af52570cd22c9551fbd4a3835d1fb4d91d7a554783091d78abdde3ed4d",
+    "hadid": "65cd029e0722f7d0f64c52b96a23a9a7f54bc4f950d6823a1525aca9a6bd4241",
+    "khashab": "f524d59157c3a4f79b9672b93213c171efcd4dccebd45e8008c166d67a8916e0",
+    "miqbad": "7bbdd91e97a236cb85e407c3d5a7c02b54b9e51cdee7b5184e9ee2fe5a5f2692",
+    "mismar": "39705134bbb8663811fd229f48b4b2f4fbe4c68ab74a65b631bdfe8ce7b3b9d0",
+    "shaqq": "26a994bbbe8f5eb684fbda7395fdec42bfabca185d27feef7a5f6bfaeda3d28f",
+    "thuqb": "894455d2e36c4c048eaf3faed4214d521e70ce73745de8bf0a9fe7fa78022c6b",
+    "ruqaa": "cadaf26ba7d4646856b205415cda0c773631316c92785fbfc1f618861ba6359e",
+    "islah": "15f49c8d1a053fa2b36c069c95e79ddb933dd91bd0f3d21b96a9524dd7a17341",
+    "qita": "041afc6cbdbb8f50625909cebf1975f122ed3cc8bfc5262df320648d48b3d4bb",
+    "maksur": "e3bef15479b1689c5e03eaa7d300a64b9255fdcbab719b568cce0214291c6b92",
+    "madda": "d88b4080f59c3e3d788f9aaba013f334c271d9de186babd786cfa4f83ac1e8b7",
+    "mPiece": "5eb041a2be2fae51e5f2faf86f8c0183cbc94b2006fe1736479072de2c2c15a4",
+    "mMaterial": "61760eee1b5465a4a0db75d0d466816dfb69eb2ddaef4a9ea75900636e31088e",
+    "mHandleBroken": "bcb8a820cecfd0cb31dacd1c215cb56e5e2ceb187ea06fe1541fd8d4a0ce9675",
+    "mNailBroken": "f28dba56baa42b1d1285a54c37cac77e7c775147c0bc0fd99183ee6356983d6e",
+    "mClothHole": "ffb54e78758a2d087368675139ddfc9c98ac5b07e1e742d899cb16535b854d0c",
+    "mHandle": "5972114155d63d6d3d8dcdd6f08f768321c9e4b314351cd6cfa99d2ca3756aaf",
+    "mNail": "085956240d48e62817287d83c48950055ca729cc4819279dd9ed3ab90efecb5b",
+    "mPatch": "3ea3e52ba23ff1106755331393df524c30f3d95c53cb6528cadf3f1b93801c09",
+    "mClay": "55b739da971f5e54341a35c76405734aa7de48f5e90b19039dba5cbf29c5aa9a",
+    "mIron": "7528c1fd68b2f723311380ca60c3a4ce28dd78e47f7269bafd973275bee317b8",
+    "mCloth": "bf451d7f9b44690e56d33cd79fb740330528606c7504396b3e373b890b3acb27",
+    "mClayHandle": "f09da1104cade6a9f03eeb68b170fef7410a38d9133f20d55f089c87c5340cbf",
+    "mIronNail": "a462cbf59b79c68d3629b9d54e89e7e651fcb9f4459ee2f2c889a412997692eb",
+    "mClothPatch": "1db96366b0cc385f24066faf3cffa278638e49a17c8ea41da3bbfeeb5692ae49"
+  }
+}

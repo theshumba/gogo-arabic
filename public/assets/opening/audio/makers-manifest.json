@@ -1,0 +1,242 @@
+{
+  "sani": {
+    "file": "sani.wav",
+    "ar": "صَانِعٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "warsha": {
+    "file": "warsha.wav",
+    "ar": "وَرْشَةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "adah": {
+    "file": "adah.wav",
+    "ar": "أَدَاةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mitraqa": {
+    "file": "mitraqa.wav",
+    "ar": "مِطْرَقَةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tin": {
+    "file": "tin.wav",
+    "ar": "طِينٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hadid": {
+    "file": "hadid.wav",
+    "ar": "حَدِيدٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khashab": {
+    "file": "khashab.wav",
+    "ar": "خَشَبٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "miqbad": {
+    "file": "miqbad.wav",
+    "ar": "مِقْبَضٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mismar": {
+    "file": "mismar.wav",
+    "ar": "مِسْمَارٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "shaqq": {
+    "file": "shaqq.wav",
+    "ar": "شَقٌّ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "thuqb": {
+    "file": "thuqb.wav",
+    "ar": "ثُقْبٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ruqaa": {
+    "file": "ruqaa.wav",
+    "ar": "رُقْعَةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "islah": {
+    "file": "islah.wav",
+    "ar": "إِصْلَاحٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qita": {
+    "file": "qita.wav",
+    "ar": "قِطْعَةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maksur": {
+    "file": "maksur.wav",
+    "ar": "مَكْسُورٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "madda": {
+    "file": "madda.wav",
+    "ar": "مَادَّةٌ",
+    "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mPiece": {
+    "file": "mPiece.wav",
+    "ar": "مَا الْقِطْعَةُ؟",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mMaterial": {
+    "file": "mMaterial.wav",
+    "ar": "مَا الْمَادَّةُ؟",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mHandleBroken": {
+    "file": "mHandleBroken.wav",
+    "ar": "الْمِقْبَضُ مَكْسُورٌ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mNailBroken": {
+    "file": "mNailBroken.wav",
+    "ar": "الْمِسْمَارُ مَكْسُورٌ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mClothHole": {
+    "file": "mClothHole.wav",
+    "ar": "فِي الْقُمَاشِ ثُقْبٌ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mHandle": {
+    "file": "mHandle.wav",
+    "ar": "أُرِيدُ مِقْبَضًا.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mNail": {
+    "file": "mNail.wav",
+    "ar": "أُرِيدُ مِسْمَارًا.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mPatch": {
+    "file": "mPatch.wav",
+    "ar": "أُرِيدُ رُقْعَةً.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mClay": {
+    "file": "mClay.wav",
+    "ar": "الْمَادَّةُ طِينٌ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mIron": {
+    "file": "mIron.wav",
+    "ar": "الْمَادَّةُ حَدِيدٌ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mCloth": {
+    "file": "mCloth.wav",
+    "ar": "الْمَادَّةُ قُمَاشٌ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mClayHandle": {
+    "file": "mClayHandle.wav",
+    "ar": "أُرِيدُ مِقْبَضًا مِنَ الطِّينِ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mIronNail": {
+    "file": "mIronNail.wav",
+    "ar": "أُرِيدُ مِسْمَارًا مِنَ الْحَدِيدِ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mClothPatch": {
+    "file": "mClothPatch.wav",
+    "ar": "أُرِيدُ رُقْعَةً مِنَ الْقُمَاشِ.",
+    "source": "original fictional repair specification; docs/complete-game/craft-streets.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

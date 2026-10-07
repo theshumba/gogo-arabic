@@ -1,3 +1,5 @@
+import {freshMakers,applyMakerEvent,makerOrder,MAKER_JOBS,MAKER_READING,writtenMakerReply,makerWorkDue} from '../../data/oasis/makers.js';
+import {rememberMakers} from './openingSlice.js';
 import {freshProvisions,applyProvisionEvent,provisionOrder,PROVISION_READING,writtenProvisionReply} from '../../data/oasis/provisions.js';
 import {rememberProvisions} from './openingSlice.js';
 import {freshMarketArrival,applyMarketArrivalEvent,marketOrder,MARKET_READING,writtenMarketArrivalReply} from '../../data/oasis/marketArrival.js';
@@ -35,6 +37,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  makerEvent(state,{payload}) {applyMakerEvent(state.makers??=freshMakers(),payload,IS_DEMO);},
+  resetDemoMakers(state) {if(IS_DEMO)state.makers=freshMakers();},
   provisionEvent(state,{payload}) {applyProvisionEvent(state.provisions??=freshProvisions(),payload,IS_DEMO);},
   resetDemoProvisions(state) {if(IS_DEMO)state.provisions=freshProvisions();},
   marketArrivalEvent(state,{payload}) {applyMarketArrivalEvent(state.marketArrival??=freshMarketArrival(),payload,IS_DEMO);},
@@ -541,4 +545,27 @@ export const provisionCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.provisionEvent(canonical));
  const next=getState().oasisJourney.provisions;
  if(!IS_DEMO&&next.phase==='stocked'&&next.readings.length===4)dispatch(rememberProvisions());
+};
+
+export const {resetDemoMakers}=slice.actions;
+export const makerCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.makers||freshMakers();
+ if(!event||!IS_DEMO&&!o.facts.provisionsPassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),a=makerOrder(s),r=MAKER_READING.find(r=>r.id===event.id),job=MAKER_JOBS.find(a=>a.id===event.id),minute=state.time.totalGameMinutes;
+ let allowed=false;
+ if(event.type==='start'&&o.map==='makerscourt')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&o.map==='makerscourt'&&a&&taught(a.words))allowed=true;
+ if(['inspect','work'].includes(event.type)&&job&&o.map===job.map&&(event.type==='inspect'||taught(job.words)))allowed=true;
+ if(event.type==='tick'&&makerWorkDue(s,minute))allowed=true;
+ if(event.type==='report'&&o.map==='makerscourt')allowed=true;
+ if(event.type==='return'&&(job&&o.map===job.map||event.id==='court'&&o.map==='makerscourt'))allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='craftlane'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='makershome'&&['tin','qumash'].includes(event.id)&&taught([event.id,'madda','qita']))allowed=true;
+ if(event.type==='discover'&&o.map==='craftlane')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenMakerReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:['work','tick'].includes(event.type)?{...event,minute}:event;
+ dispatch(slice.actions.makerEvent(canonical));
+ const next=getState().oasisJourney.makers;
+ if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberMakers());
 };

@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Ninety-two native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "Ninety-eight native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -3776,6 +3776,10 @@
           {
             "id": "provision-square-return",
             "to": "desert_marketplace:provisions:produce-square"
+          },
+          {
+            "id": "provision-makers-path",
+            "to": "desert_marketplace:crafts:makers-court"
           }
         ],
         "supports": [
@@ -3858,6 +3862,142 @@
         "supports": [
           "provision-personal-table",
           "provision-study-table:provisionhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:crafts:makers-court",
+        "districtId": "desert_marketplace:crafts",
+        "people": [
+          "nabilrepairkeeper"
+        ],
+        "portals": [
+          {
+            "id": "makers-pottery-front:door:16",
+            "to": "desert_marketplace:crafts:pottery"
+          },
+          {
+            "id": "makers-metal-front:door:44",
+            "to": "desert_marketplace:crafts:metalwork"
+          },
+          {
+            "id": "makers-provision-return",
+            "to": "desert_marketplace:provisions:bread-lane"
+          },
+          {
+            "id": "makers-workshop-path",
+            "to": "desert_marketplace:crafts:workshop-lane"
+          }
+        ],
+        "supports": [
+          "makers-west-shade",
+          "makers-east-shade",
+          "makers-study-table:makerscourt"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:crafts:workshop-lane",
+        "districtId": "desert_marketplace:crafts",
+        "people": [
+          "lutficardkeeper"
+        ],
+        "portals": [
+          {
+            "id": "makers-textile-front:door:18",
+            "to": "desert_marketplace:crafts:textiles"
+          },
+          {
+            "id": "makers-home-front:door:40",
+            "to": "desert_marketplace:crafts:maker-home"
+          },
+          {
+            "id": "makers-court-return",
+            "to": "desert_marketplace:crafts:makers-court"
+          }
+        ],
+        "supports": [
+          "makers-study-table:craftlane",
+          "makers-note-table",
+          "makers-reading-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:crafts:pottery",
+        "districtId": "desert_marketplace:crafts",
+        "people": [
+          "salmapotter"
+        ],
+        "portals": [
+          {
+            "id": "makers-pottery-return",
+            "to": "desert_marketplace:crafts:makers-court"
+          }
+        ],
+        "supports": [
+          "makers-study-table:makerspottery",
+          "makers-pottery-jar-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:crafts:metalwork",
+        "districtId": "desert_marketplace:crafts",
+        "people": [
+          "idrismetalworker"
+        ],
+        "portals": [
+          {
+            "id": "makers-metal-return",
+            "to": "desert_marketplace:crafts:makers-court"
+          }
+        ],
+        "supports": [
+          "makers-study-table:makersmetal",
+          "makers-metal-wood-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:crafts:textiles",
+        "districtId": "desert_marketplace:crafts",
+        "people": [
+          "hudamender"
+        ],
+        "portals": [
+          {
+            "id": "makers-textiles-return",
+            "to": "desert_marketplace:crafts:workshop-lane"
+          }
+        ],
+        "supports": [
+          "makers-study-table:makerstextiles",
+          "makers-textile-sample-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:crafts:maker-home",
+        "districtId": "desert_marketplace:crafts",
+        "people": [
+          "rimasamplekeeper"
+        ],
+        "portals": [
+          {
+            "id": "makers-home-return",
+            "to": "desert_marketplace:crafts:workshop-lane"
+          }
+        ],
+        "supports": [
+          "makers-personal-table",
+          "makers-study-table:makershome"
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
@@ -4145,6 +4285,41 @@
       "remaining": [
         "regional life and character depth",
         "qualified/native and owner review, human learner assessment"
+      ],
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "releaseReady": false
+    },
+    "makers": {
+      "source": "src/data/oasis/makersPlaces.js",
+      "curriculum": "src/data/oasis/makersCurriculum.js",
+      "story": "src/data/oasis/makers.js",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 4,
+      "newDefinitions": 16,
+      "nativeDistinctWords": 228,
+      "developmentModels": 30,
+      "save": "bounded additive oasisJourney.makers; older backups default it",
+      "activities": [
+        "three actual defect inspections",
+        "eighteen supported turns, three actual clarification replays and three familiar written requests",
+        "recoverable part/material/supply selections",
+        "three bounded canonical-clock repairs with input/work/output bench art",
+        "one court report and four remembered returns",
+        "four supported question/request examples",
+        "discovery note and changeable home sample",
+        "independent demo stage skips, trial, reveal and scoped reset"
+      ],
+      "trial": "actual previous Provision Lanes pass, three repairs reported, four examples, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/makers-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/makers-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/makers-build-evidence.json",
+      "runtimeEvidenceStatus": "actual-beginner-listening-reader-combined-public-build-clip-isolation-and-recovery-evidence; qualified-review-pending",
+      "assessment": "authored practice with original questions; no story FSRS, speech assessment or unfamiliar-transfer claim",
+      "remaining": [
+        "three further Marketplace districts, scholar/page and regional depth",
+        "qualified/native craft and owner review, real learner/device/controller/duration and transfer assessment"
       ],
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",

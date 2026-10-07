@@ -735,6 +735,14 @@ G_CAST['harun_grainkeeper'] = dict(G_CAST['salim_learner'], head='kufi', h=(152,
 G_CAST['sanaa_cook'] = dict(G_CAST['farah_archivist'], head='khimar', h=(126,151,166), H=(75,101,117), g=(183,155,114), G=(124,99,64), extras=['khimar','front'])
 G_CAST['duha_planner'] = dict(G_CAST['wafa_learner'], head='shayla', h=(159,140,177), H=(102,80,126), g=(104,136,130), G=(61,88,81), extras=['tail','pin'])
 
+# Six native faceless Craft Streets variants, appended after the preserved cast.
+G_CAST['nabil_repairkeeper'] = dict(G_CAST['basil_indexer'], head='turban', h=(166,151,118), H=(108,90,56), g=(131,106,145), G=(83,61,96), extras=['imamah_tail','belt'])
+G_CAST['lutfi_cardkeeper'] = dict(G_CAST['mazin_writer'], head='kufi', h=(144,174,165), H=(87,118,108), g=(167,142,101), G=(109,86,50), extras=['belt'])
+G_CAST['salma_potter'] = dict(G_CAST['salwa_binder'], head='khimar', h=(176,137,116), H=(117,81,62), g=(123,153,157), G=(71,102,105), extras=['khimar','front'])
+G_CAST['idris_metalworker'] = dict(G_CAST['rashid_captain'], head='ghutra', h=(189,193,168), H=(129,138,106), g=(137,115,94), G=(86,67,47), extras=['front','belt'])
+G_CAST['huda_mender'] = dict(G_CAST['farah_archivist'], head='hijab', h=(158,135,173), H=(101,79,121), g=(142,162,117), G=(87,110,64), extras=['pin','front'])
+G_CAST['rima_samplekeeper'] = dict(G_CAST['wafa_learner'], head='shayla', h=(140,163,185), H=(85,110,136), g=(164,120,130), G=(107,72,82), extras=['tail','pin'])
+
 for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 

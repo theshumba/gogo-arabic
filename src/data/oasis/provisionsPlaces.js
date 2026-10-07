@@ -25,12 +25,13 @@ export const PROVISIONS_SPACES={
   ...[[8,10],[31,7],[55,12],[12,37],[52,37]].map(([x,y],i)=>({id:'provision-square-palm:'+i,kind:'palm',x,y,w:2,look:'The palms frame the working square and leave the lanes clear.'})),
   exit('provision-market-return',4,29,'marketcartroad',55,29,'left'),exit('provision-bread-path',61,29,'provisionbread',7,29,'right'),
  ],people:[{id:'ramiprovisioner',x:33,y:29,dir:'left',activity:'provision-plan'}]},
- provisionbread:{name:PROVISIONS_NAMES.provisionbread,districtId,w:64,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:29,y:28,dir:'up'},boundaryOpenings:[{x:0,y:25,w:9,h:9}],ground:ground(64,44,[[0,27,49,6],[17,15,5,18],[38,15,5,18],[16,15,29,5]]),objects:[
+ provisionbread:{name:PROVISIONS_NAMES.provisionbread,districtId,w:64,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:29,y:28,dir:'up'},boundaryOpenings:[{x:0,y:25,w:9,h:9},{x:54,y:25,w:10,h:9}],ground:ground(64,44,[[0,27,64,6],[17,15,5,18],[38,15,5,18],[16,15,29,5]]),objects:[
   front('provision-kitchen-front',16,8,'provisionkitchen',15,16),front('provision-home-front',38,8,'provisionhome',13,14),
   table('provision-bread-table',27,25),item('provision-bread-loaf','bread',27,25,'provision-bread-table','provision-study',{study:'provisionbread'}),
   ...study('provisionbread',33,30),table('provision-note-table',23,28),item('provision-stock-note','provision-note',23,28,'provision-note-table','provision-discover'),
   ...[[8,12],[47,9],[53,25],[14,38]].map(([x,y],i)=>({id:'provision-lane-palm:'+i,kind:'palm',x,y,w:2,look:'The bread lane has clear doorways and shade.'})),
   exit('provision-square-return',4,29,'provisionsquare',59,29,'left'),
+  {...exit('provision-makers-path',58,29,'makerscourt',7,29,'right'),requires:['provisionsPassed'],gateMessage:'Finish Rami’s Provision Lanes trial before continuing to the makers.'},
  ],people:[{id:'suhabaker',x:30,y:27,dir:'left',activity:'provision-bread'}]},
  provisiongrocer:inside('provisiongrocer',28,20,[
   art('provision-grocer-stock','provision-stock-grocer',9,8,5,3,{activity:'provision-stock',stock:'potatoes'}),
