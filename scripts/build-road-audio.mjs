@@ -1,3 +1,5 @@
+import {EXCHANGE_WORDS} from '../src/data/oasis/exchangeCurriculum.js';
+import {EXCHANGE_LINES} from '../src/data/oasis/exchange.js';
 import {MAKERS_WORDS} from '../src/data/oasis/makersCurriculum.js';
 import {MAKERS_LINES} from '../src/data/oasis/makers.js';
 import {PROVISIONS_WORDS} from '../src/data/oasis/provisionsCurriculum.js';
@@ -39,10 +41,11 @@ const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
 const observatoryLines={...OBSERVATORY_WORDS,...OBSERVATORY_LINES};
 const archiveLines={...ARCHIVES_WORDS,...ARCHIVES_LINES};
+const exchangeLines={...EXCHANGE_WORDS,...EXCHANGE_LINES};
 const makerLines={...MAKERS_WORDS,...MAKERS_LINES};
 const provisionLines={...PROVISIONS_WORDS,...PROVISIONS_LINES};
 const marketArrivalLines={...MARKET_ARRIVAL_WORDS,...MARKET_ARRIVAL_LINES};
-const lines = { ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const lines = { ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -94,3 +97,5 @@ writeFileSync(new URL('market-arrival-manifest.json',root),JSON.stringify(Object
 writeFileSync(new URL('provisions-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(provisionLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 
 writeFileSync(new URL('makers-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(makerLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+
+writeFileSync(new URL('exchange-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(exchangeLines).map(id=>[id,manifest[id]])),null,2)+'\n');

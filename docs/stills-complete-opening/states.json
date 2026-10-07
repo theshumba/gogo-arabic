@@ -3872,5 +3872,125 @@
         "attempts": []
       }
     }
+  },
+  "exchange-bill-correct": {
+    "map": "accountroom",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "exchange": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "corrected": true,
+        "paid": false,
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "exchange-payment-paid": {
+    "map": "sharedcounter",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "exchange": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "corrected": true,
+        "paid": true,
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "exchange-ledger-filed": {
+    "map": "exchangeplaza",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "exchange": {
+        "phase": "reported",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "corrected": true,
+        "paid": true,
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "exchange-marker-blue": {
+    "map": "accountanthome",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "exchange": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "corrected": false,
+        "paid": false,
+        "readings": [],
+        "readingModels": {},
+        "personal": "blue",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
   }
 }

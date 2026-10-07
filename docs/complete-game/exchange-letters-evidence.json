@@ -1,0 +1,51 @@
+{
+  "browser": "Firefox",
+  "profile": "letters",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "twenty-actual-new-lessons-in-this-run",
+  "optionalMicrophoneDenialExercised": true,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "twelveTurnsTwoActualRepeatsTwoFamiliarWrittenReplies": true,
+  "positions": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyQuantityAndChangeRecovery": true,
+  "correctedBillReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "scope": {
+    "earlierCampaign": "explicit older-campaign, prior-trial and earlier-word/letter fixture, not a fresh complete campaign",
+    "modelAndRecall": "controlled media end events and recall clock",
+    "firstRunInterruption": "driver assertion 'read' !== 'listen' at the first lesson; no page errors; corrected run starts afresh and finishes all twenty lessons in the existing letter-aware reading modality",
+    "optionalMicrophone": "actual recording control invoked; controlled getUserMedia denial observed, then story continued with no speech evidence",
+    "notAssessed": [
+      "qualified Arabic and pronunciation",
+      "owner scene approval",
+      "real learner or device/controller",
+      "human duration",
+      "unscripted speech or unfamiliar transfer"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "17f70675b95bbfa6a2bfc294c4f5aad8cdc08466",
+  "previousRows": 77,
+  "currentRows": 83,
+  "previousRgbaPixelsUnchanged": true,
+  "previousRgbaSha256": "22912098c67f44b220ca681f56b1d4e068f15341c419603e23c6b4a1e3f0fb3c",
+  "appendedFacelessVariants": [
+    "firasaccountkeeper",
+    "mahirauditor",
+    "halacashier",
+    "adnanseller",
+    "zainabcardkeeper",
+    "masudaccountant"
+  ],
+  "ownerReview": "pending",
+  "recheckedAfterFinalBuild": "f7e4afb0f0d9",
+  "sharedStillMetadata": {
+    "previousScreens": 510,
+    "currentScreens": 538,
+    "unchangedPreviousScreens": 506,
+    "changedPreviousScreens": [
+      "craftlane-full.png",
+      "craftlane-phone.png",
+      "craftlane-laptop.png",
+      "craftlane-monitor.png"
+    ],
+    "reason": "existing Craft Streets east boundary opens the actual guarded route to the Exchange"
+  }
+}

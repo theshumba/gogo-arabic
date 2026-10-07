@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoExchangeChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('exchange:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.exchangePassed;},
     resetDemoMakersChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('makers:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.makersPassed;},
     resetDemoProvisionsChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('provision:')||key.startsWith('provisions:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.provisionsPassed;},
     resetDemoMarketArrivalChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('market:')||key.startsWith('marketArrival:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.marketArrivalPassed;},
@@ -85,3 +86,5 @@ export const {resetDemoMarketArrivalChecks}=demoSlice.actions;
 export const {resetDemoProvisionsChecks}=demoSlice.actions;
 
 export const {resetDemoMakersChecks}=demoSlice.actions;
+
+export const {resetDemoExchangeChecks}=demoSlice.actions;

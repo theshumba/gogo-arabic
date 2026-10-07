@@ -1,0 +1,57 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "actual-earlier-twenty-lesson-checkpoint",
+  "optionalMicrophoneDenialExercised": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "twelveTurnsTwoActualRepeatsTwoFamiliarWrittenReplies": true,
+  "positions": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyQuantityAndChangeRecovery": true,
+  "correctedBillReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "scope": {
+    "earlierCampaign": "explicit older-campaign, prior-trial and earlier-word/letter fixture, not a fresh complete campaign",
+    "lessonEvidence": "original twenty actual new lessons completed before the storage-driver assertion; this passing run restored that actual taught-state checkpoint",
+    "modelAndRecall": "controlled media end events and recall clock",
+    "originalRunInterruption": "Values have same structure but are not reference-equal at the storage assertion, after the story, trial and physical return; no page error",
+    "refinementsBetweenRuns": [
+      "clearer account-correctness question and its model",
+      "interior arrival framing",
+      "shelf width matching art",
+      "trial objective naming Firas"
+    ],
+    "notAssessed": [
+      "qualified Arabic and pronunciation",
+      "owner scene approval",
+      "real learner or device/controller",
+      "human duration",
+      "unscripted speech or unfamiliar transfer"
+    ]
+  }
+}

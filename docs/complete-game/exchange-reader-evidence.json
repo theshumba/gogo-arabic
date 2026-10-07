@@ -1,0 +1,53 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "earlierCampaignExplicitFixture": true,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "twelveTurnsTwoActualRepeatsTwoFamiliarWrittenReplies": true,
+  "positions": [
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyQuantityAndChangeRecovery": true,
+  "correctedBillReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "lessonEvidence": "twenty-actual-new-lessons-in-this-run",
+  "optionalMicrophoneDenialExercised": false,
+  "scope": {
+    "earlierCampaign": "explicit older-campaign, prior-trial and earlier-word fixture, not a fresh complete campaign",
+    "modelAndRecall": "controlled media end events and recall clock",
+    "sourceRefinementsAfterRun": [
+      "shelf collision corrected from three tiles to two",
+      "trial objective corrected from Mahir to Firas"
+    ],
+    "notAssessed": [
+      "qualified Arabic and pronunciation",
+      "owner scene approval",
+      "real learner or device/controller",
+      "human duration",
+      "unscripted speech or unfamiliar transfer"
+    ]
+  }
+}

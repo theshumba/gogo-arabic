@@ -747,6 +747,19 @@ for _k, _v in G_CAST.items():
     CAST.setdefault(_k, _v)
 
 
+# Six Exchange workers retain the native faceless grids with distinct existing costume details.
+for _new, _old, _overrides in [
+    ('firas_accountkeeper','nabil_repairkeeper',{'skin':'dark','extras':['front','belt']}),
+    ('mahir_auditor','lutfi_cardkeeper',{'skin':'medium','extras':['imamah_tail','front']}),
+    ('hala_cashier','huda_mender',{'skin':'light','extras':['pattern','pin']}),
+    ('adnan_seller','idris_metalworker',{'skin':'tan','extras':['belt']}),
+    ('zainab_cardkeeper','rima_samplekeeper',{'skin':'deep','extras':['khimar','pin']}),
+    ('masud_accountant','nabil_master',{'skin':'dark','extras':['front']}),
+]:
+    G_CAST[_new] = dict(G_CAST.get(_old) or CAST[_old], **_overrides)
+    CAST.setdefault(_new, G_CAST[_new])
+
+
 def _pal(key):
     pal = dict(G_CAST.get(key) or CAST[key])
     c, b = SKIN[pal.get('skin', 'light')]

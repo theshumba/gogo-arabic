@@ -25,12 +25,13 @@ export const MAKERS_SPACES={
   ...[[8,10],[31,7],[55,12],[12,37],[52,37]].map(([x,y],i)=>({id:'makers-court-palm:'+i,kind:'palm',x,y,w:2,look:'The palms frame the work and leave the lane clear.'})),
   exit('makers-provision-return',4,29,'provisionbread',56,29,'left'),exit('makers-workshop-path',61,29,'craftlane',7,29,'right'),
  ],people:[{id:'nabilrepairkeeper',x:33,y:29,dir:'left',activity:'makers-plan'}]},
- craftlane:{name:MAKERS_NAMES.craftlane,districtId,w:64,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:29,y:28,dir:'up'},boundaryOpenings:[{x:0,y:25,w:9,h:9}],ground:ground(64,44,[[0,27,49,6],[17,15,5,18],[38,15,5,18],[16,15,29,5]]),objects:[
+ craftlane:{name:MAKERS_NAMES.craftlane,districtId,w:64,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',start:{x:29,y:28,dir:'up'},boundaryOpenings:[{x:0,y:25,w:9,h:9},{x:54,y:25,w:10,h:9}],ground:ground(64,44,[[0,27,64,6],[17,15,5,18],[38,15,5,18],[16,15,29,5]]),objects:[
   front('makers-textile-front',16,8,'makerstextiles',14,14),front('makers-home-front',38,8,'makershome',13,14),
   ...study('craftlane',33,30),table('makers-note-table',23,28),item('makers-repair-note','makers-note',23,28,'makers-note-table','makers-discover'),
   table('makers-reading-table',27,24),item('makers-reading-cards','makers-qita',27,24,'makers-reading-table','makers-reading'),
   ...[[8,12],[47,9],[53,25],[14,38]].map(([x,y],i)=>({id:'makers-lane-palm:'+i,kind:'palm',x,y,w:2,look:'The workshop lane leaves every doorway clear.'})),
   exit('makers-court-return',4,29,'makerscourt',59,29,'left'),
+  {...exit('makers-exchange-path',59,29,'exchangeplaza',7,30,'right'),requires:['makersPassed'],gateMessage:'Finish Nabil’s Craft Streets trial before continuing to the Exchange.'},
  ],people:[{id:'lutficardkeeper',x:30,y:27,dir:'left',activity:'makers-reading'}]},
  makerspottery:inside('makerspottery',28,20,[
   art('makers-pottery-bench','makers-pottery-broken',9,8,5,3,{activity:'makers-work',job:'pottery'}),

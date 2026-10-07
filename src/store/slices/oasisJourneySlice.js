@@ -1,3 +1,5 @@
+import {freshExchange,applyExchangeEvent,exchangeOrder,EXCHANGE_READING,writtenExchangeReply} from '../../data/oasis/exchange.js';
+import {rememberExchange} from './openingSlice.js';
 import {freshMakers,applyMakerEvent,makerOrder,MAKER_JOBS,MAKER_READING,writtenMakerReply,makerWorkDue} from '../../data/oasis/makers.js';
 import {rememberMakers} from './openingSlice.js';
 import {freshProvisions,applyProvisionEvent,provisionOrder,PROVISION_READING,writtenProvisionReply} from '../../data/oasis/provisions.js';
@@ -37,6 +39,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  exchangeEvent(state,{payload}) {applyExchangeEvent(state.exchange??=freshExchange(),payload,IS_DEMO);},
+  resetDemoExchange(state) {if(IS_DEMO)state.exchange=freshExchange();},
   makerEvent(state,{payload}) {applyMakerEvent(state.makers??=freshMakers(),payload,IS_DEMO);},
   resetDemoMakers(state) {if(IS_DEMO)state.makers=freshMakers();},
   provisionEvent(state,{payload}) {applyProvisionEvent(state.provisions??=freshProvisions(),payload,IS_DEMO);},
@@ -568,4 +572,27 @@ export const makerCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.makerEvent(canonical));
  const next=getState().oasisJourney.makers;
  if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberMakers());
+};
+
+export const {resetDemoExchange}=slice.actions;
+export const exchangeCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.exchange||freshExchange();
+ if(!event||!IS_DEMO&&!o.facts.makersPassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),a=exchangeOrder(s),r=EXCHANGE_READING.find(r=>r.id===event.id);
+ let allowed=false;
+ if(['start','report'].includes(event.type)&&o.map==='exchangeplaza')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&a&&o.map===a.map&&taught(a.words))allowed=true;
+ if(event.type==='inspect'&&(event.id==='order'&&o.map==='exchangehouse'||event.id==='bill'&&o.map==='accountroom'))allowed=true;
+ if(event.type==='correct'&&o.map==='accountroom'&&taught(['num_3','num_12','fatura','usahhih']))allowed=true;
+ if(event.type==='pay'&&o.map==='sharedcounter'&&taught(['num_20','num_8','adfa','baqin']))allowed=true;
+ if(event.type==='return'&&({court:'exchangeplaza',bill:'accountroom',payment:'sharedcounter',order:'exchangehouse'})[event.id]===o.map)allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='ledgerlane'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='accountanthome'&&taught(['fatura','hisab','sahih','uraji']))allowed=true;
+ if(event.type==='discover'&&o.map==='ledgerlane')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',turn:event.turn,id:event.id,selected:event.mode==='written'?writtenExchangeReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.exchangeEvent(canonical));
+ const next=getState().oasisJourney.exchange;
+ if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberExchange());
 };

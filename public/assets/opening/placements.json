@@ -18,7 +18,8 @@
     "src/data/oasis/archivesPlaces.js",
     "src/data/oasis/marketArrivalPlaces.js",
     "src/data/oasis/provisionsPlaces.js",
-    "src/data/oasis/makersPlaces.js"
+    "src/data/oasis/makersPlaces.js",
+    "src/data/oasis/exchangePlaces.js"
   ],
   "palette": {
     "sand": "#e4a066",
@@ -959,6 +960,162 @@
       "h": 16,
       "path": "assets/opening/dresser.png"
     },
+    "exchange-adfa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-adfa.png"
+    },
+    "exchange-ahsub": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-ahsub.png"
+    },
+    "exchange-baqin": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-baqin.png"
+    },
+    "exchange-bill-correct": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-bill-correct.png"
+    },
+    "exchange-bill-wrong": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-bill-wrong.png"
+    },
+    "exchange-fatura": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-fatura.png"
+    },
+    "exchange-hisab": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-hisab.png"
+    },
+    "exchange-ledger-filed": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-ledger-filed.png"
+    },
+    "exchange-ledger-open": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-ledger-open.png"
+    },
+    "exchange-majmu": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-majmu.png"
+    },
+    "exchange-marker-blue": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-marker-blue.png"
+    },
+    "exchange-marker-green": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-marker-green.png"
+    },
+    "exchange-money-paid": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-money-paid.png"
+    },
+    "exchange-money-waiting": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-money-waiting.png"
+    },
+    "exchange-naqd": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-naqd.png"
+    },
+    "exchange-note": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-note.png"
+    },
+    "exchange-num_12": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-num_12.png"
+    },
+    "exchange-num_16": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-num_16.png"
+    },
+    "exchange-num_20": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-num_20.png"
+    },
+    "exchange-nuqud": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-nuqud.png"
+    },
+    "exchange-order": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-order.png"
+    },
+    "exchange-sir": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-sir.png"
+    },
+    "exchange-umla": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-umla.png"
+    },
+    "exchange-uraji": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-uraji.png"
+    },
+    "exchange-usahhih": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-usahhih.png"
+    },
+    "exchange-zaid": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-exchange-assets.py",
+      "path": "assets/opening/exchange-zaid.png"
+    },
     "floor-tile": {
       "w": 32,
       "h": 32,
@@ -1674,7 +1831,7 @@
     },
     "people": {
       "w": 256,
-      "h": 1848,
+      "h": 1992,
       "rows": [
         "amal",
         "umm",
@@ -1752,7 +1909,13 @@
         "salmapotter",
         "idrismetalworker",
         "hudamender",
-        "rimasamplekeeper"
+        "rimasamplekeeper",
+        "firasaccountkeeper",
+        "mahirauditor",
+        "halacashier",
+        "adnanseller",
+        "zainabcardkeeper",
+        "masudaccountant"
       ],
       "frame": [
         16,
@@ -90133,6 +90296,4970 @@
       },
       "variants": {}
     },
+    "exchangeplaza": {
+      "id": "exchangeplaza",
+      "mapId": "desert_marketplace:exchange:exchange-plaza",
+      "districtId": "desert_marketplace:exchange",
+      "name": "Exchange Plaza",
+      "width": 70,
+      "height": 46,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB............ppppp..............................ppppp..............BB",
+        "BB............ppppp..............................ppppp..............BB",
+        "BB............ppppp..............................ppppp..............BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB............ppppppppppppppppppppppppppppppppppppppppppp...........BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BB..................................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "exchange-order-front:0",
+          "objectId": "exchange-order-front",
+          "asset": "scholars-house-2story-a",
+          "x": 210,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "exchange-counter-front:1",
+          "objectId": "exchange-counter-front",
+          "asset": "scholars-house-2story-a",
+          "x": 770,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "exchange-main-ledger:2",
+          "objectId": "exchange-main-ledger",
+          "asset": "exchange-ledger-open",
+          "x": 448,
+          "y": 384,
+          "width": 80,
+          "height": 48,
+          "depth": 432,
+          "frames": 1
+        },
+        {
+          "id": "exchange-coin-shade:3",
+          "objectId": "exchange-coin-shade",
+          "asset": "souk-stall-red",
+          "x": 320,
+          "y": 336,
+          "width": 48,
+          "height": 48,
+          "depth": 384,
+          "frames": 1
+        },
+        {
+          "id": "exchange-coins:4",
+          "objectId": "exchange-coins",
+          "asset": "exchange-nuqud",
+          "x": 320,
+          "y": 345,
+          "width": 32,
+          "height": 24,
+          "depth": 385,
+          "frames": 1,
+          "supportId": "exchange-coin-shade"
+        },
+        {
+          "id": "exchange-price-shade:5",
+          "objectId": "exchange-price-shade",
+          "asset": "souk-stall-green",
+          "x": 672,
+          "y": 336,
+          "width": 48,
+          "height": 48,
+          "depth": 384,
+          "frames": 1
+        },
+        {
+          "id": "exchange-price:6",
+          "objectId": "exchange-price",
+          "asset": "exchange-sir",
+          "x": 672,
+          "y": 345,
+          "width": 32,
+          "height": 24,
+          "depth": 385,
+          "frames": 1,
+          "supportId": "exchange-price-shade"
+        },
+        {
+          "id": "exchange-study-table:exchangeplaza:7",
+          "objectId": "exchange-study-table:exchangeplaza",
+          "asset": "table",
+          "x": 385,
+          "y": 507,
+          "width": 30,
+          "height": 21,
+          "depth": 528,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study:exchangeplaza:8",
+          "objectId": "exchange-study:exchangeplaza",
+          "asset": "journal",
+          "x": 384,
+          "y": 503,
+          "width": 12,
+          "height": 10,
+          "depth": 529,
+          "frames": 1,
+          "supportId": "exchange-study-table:exchangeplaza"
+        },
+        {
+          "id": "exchange-seat:9",
+          "objectId": "exchange-seat",
+          "asset": "scholars-bench",
+          "x": 592,
+          "y": 304,
+          "width": 32,
+          "height": 16,
+          "depth": 320,
+          "frames": 1
+        },
+        {
+          "id": "exchange-court-palm:0:10",
+          "objectId": "exchange-court-palm:0",
+          "asset": "palm",
+          "x": 120,
+          "y": 112,
+          "width": 48,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "exchange-court-palm:1:11",
+          "objectId": "exchange-court-palm:1",
+          "asset": "palm",
+          "x": 504,
+          "y": 64,
+          "width": 48,
+          "height": 64,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "exchange-court-palm:2:12",
+          "objectId": "exchange-court-palm:2",
+          "asset": "palm",
+          "x": 920,
+          "y": 144,
+          "width": 48,
+          "height": 64,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "exchange-court-palm:3:13",
+          "objectId": "exchange-court-palm:3",
+          "asset": "palm",
+          "x": 184,
+          "y": 560,
+          "width": 48,
+          "height": 64,
+          "depth": 624,
+          "frames": 1
+        },
+        {
+          "id": "exchange-court-palm:4:14",
+          "objectId": "exchange-court-palm:4",
+          "asset": "palm",
+          "x": 888,
+          "y": 560,
+          "width": 48,
+          "height": 64,
+          "depth": 624,
+          "frames": 1
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1029,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1059,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1088,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1086,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1084,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1087,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1084,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1082,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1085,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1083,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1084,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1083,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1084,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1083,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1086,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1084,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1084,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1086,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 31,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 61,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 95,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 125,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 156,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 189,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 216,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 250,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 284,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 316,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 347,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 413,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 440,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 474,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 504,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 540,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 572,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 601,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 637,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 669,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 697,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 732,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 765,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 796,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 829,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 858,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 890,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 925,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 957,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:113",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:114",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1050,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:115",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1080,
+          "y": 694,
+          "width": 32,
+          "height": 32,
+          "depth": 726,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "exchange-order-front",
+          "x": 13,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "exchange-counter-front",
+          "x": 48,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "exchange-main-ledger",
+          "x": 28,
+          "y": 24,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "exchange-coin-shade",
+          "x": 20,
+          "y": 22,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "exchange-price-shade",
+          "x": 42,
+          "y": 22,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "exchange-study-table:exchangeplaza",
+          "x": 24,
+          "y": 32,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-seat",
+          "x": 37,
+          "y": 19,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-court-palm:0",
+          "x": 8,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-court-palm:1",
+          "x": 32,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-court-palm:2",
+          "x": 58,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-court-palm:3",
+          "x": 12,
+          "y": 38,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-court-palm:4",
+          "x": 56,
+          "y": 38,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "exchange-order-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 13,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "Exchange house. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 15,
+              "y": 14,
+              "to": "exchangehouse",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 13,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "exchange-order-front:door:15",
+          "kind": "door",
+          "word": "bab",
+          "x": 15,
+          "y": 14,
+          "to": "exchangehouse",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "exchangehouse",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 15,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-counter-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 48,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "The shared counter. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 50,
+              "y": 14,
+              "to": "sharedcounter",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 48,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "exchange-counter-front:door:50",
+          "kind": "door",
+          "word": "bab",
+          "x": 50,
+          "y": 14,
+          "to": "sharedcounter",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "sharedcounter",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 50,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-main-ledger",
+          "kind": "native-art",
+          "asset": "exchange-ledger-open",
+          "x": 28,
+          "y": 24,
+          "w": 5,
+          "h": 3,
+          "activity": "exchange-plan",
+          "look": "An order card, copied bill and receipt slot share one supported ledger desk.",
+          "bounds": {
+            "x": 28,
+            "y": 24,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "exchange-coin-shade",
+          "kind": "stall",
+          "asset": "souk-stall-red",
+          "x": 20,
+          "y": 22,
+          "w": 3,
+          "h": 2,
+          "look": "Cash examples stay on the covered work surface.",
+          "bounds": {
+            "x": 20,
+            "y": 22,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "exchange-coins",
+          "kind": "on-surface",
+          "asset": "exchange-nuqud",
+          "x": 20,
+          "y": 23,
+          "on": "exchange-coin-shade",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "sharedcounter",
+          "bounds": {
+            "x": 20,
+            "y": 23,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-price-shade",
+          "kind": "stall",
+          "asset": "souk-stall-green",
+          "x": 42,
+          "y": 22,
+          "w": 3,
+          "h": 2,
+          "look": "The unit-price card stays beside its cloth sample.",
+          "bounds": {
+            "x": 42,
+            "y": 22,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "exchange-price",
+          "kind": "on-surface",
+          "asset": "exchange-sir",
+          "x": 42,
+          "y": 23,
+          "on": "exchange-price-shade",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "exchangehouse",
+          "bounds": {
+            "x": 42,
+            "y": 23,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study-table:exchangeplaza",
+          "kind": "table",
+          "x": 24,
+          "y": 32,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 24,
+            "y": 32,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study:exchangeplaza",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 24,
+          "y": 32,
+          "on": "exchange-study-table:exchangeplaza",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "exchangeplaza",
+          "bounds": {
+            "x": 24,
+            "y": 32,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-seat",
+          "kind": "native-art",
+          "asset": "scholars-bench",
+          "x": 37,
+          "y": 19,
+          "w": 2,
+          "h": 1,
+          "look": "A seat faces the account desk.",
+          "bounds": {
+            "x": 37,
+            "y": 19,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-court-palm:0",
+          "kind": "palm",
+          "x": 8,
+          "y": 10,
+          "w": 2,
+          "look": "The palms frame the counters and leave service access clear.",
+          "bounds": {
+            "x": 8,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-court-palm:1",
+          "kind": "palm",
+          "x": 32,
+          "y": 7,
+          "w": 2,
+          "look": "The palms frame the counters and leave service access clear.",
+          "bounds": {
+            "x": 32,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-court-palm:2",
+          "kind": "palm",
+          "x": 58,
+          "y": 12,
+          "w": 2,
+          "look": "The palms frame the counters and leave service access clear.",
+          "bounds": {
+            "x": 58,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-court-palm:3",
+          "kind": "palm",
+          "x": 12,
+          "y": 38,
+          "w": 2,
+          "look": "The palms frame the counters and leave service access clear.",
+          "bounds": {
+            "x": 12,
+            "y": 38,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-court-palm:4",
+          "kind": "palm",
+          "x": 56,
+          "y": 38,
+          "w": 2,
+          "look": "The palms frame the counters and leave service access clear.",
+          "bounds": {
+            "x": 56,
+            "y": 38,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-makers-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 30,
+          "solid": false,
+          "warp": {
+            "to": "craftlane",
+            "x": 57,
+            "y": 29,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-ledger-path",
+          "kind": "exit",
+          "x": 65,
+          "y": 30,
+          "solid": false,
+          "warp": {
+            "to": "ledgerlane",
+            "x": 7,
+            "y": 29,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 65,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "exchange-coin-shade",
+          "kind": "stall",
+          "x": 320,
+          "y": 363,
+          "width": 48,
+          "height": 8
+        },
+        {
+          "id": "exchange-price-shade",
+          "kind": "stall",
+          "x": 672,
+          "y": 363,
+          "width": 48,
+          "height": 8
+        },
+        {
+          "id": "exchange-study-table:exchangeplaza",
+          "kind": "table",
+          "x": 384,
+          "y": 507,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "firasaccountkeeper",
+          "x": 34,
+          "y": 28,
+          "dir": "left",
+          "activity": "exchange-plan",
+          "name": "Firas",
+          "look": "firasaccountkeeper",
+          "frame": 1236,
+          "width": 16,
+          "height": 24,
+          "xPx": 544,
+          "yPx": 440,
+          "depth": 464
+        }
+      ],
+      "start": {
+        "x": 32,
+        "y": 29,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-supported-order-bill-payment-centre; inspected-Sonnet-Souk-working-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "ledgerlane": {
+      "id": "ledgerlane",
+      "mapId": "desert_marketplace:exchange:ledger-lane",
+      "districtId": "desert_marketplace:exchange",
+      "name": "Ledger Lane",
+      "width": 66,
+      "height": 44,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............pppppppppppppppppppppppppppppppp................BB",
+        "BB..............pppppppppppppppppppppppppppppppp................BB",
+        "BB..............pppppppppppppppppppppppppppppppp................BB",
+        "BB..............pppppppppppppppppppppppppppppppp................BB",
+        "BB..............pppppppppppppppppppppppppppppppp................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "BB...............ppppp....................ppppp.................BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BB..............................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "exchange-account-front:0",
+          "objectId": "exchange-account-front",
+          "asset": "scholars-house-2story-a",
+          "x": 258,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "exchange-home-front:1",
+          "objectId": "exchange-home-front",
+          "asset": "scholars-house-2story-a",
+          "x": 658,
+          "y": 133,
+          "width": 76,
+          "height": 107,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study-table:ledgerlane:2",
+          "objectId": "exchange-study-table:ledgerlane",
+          "asset": "table",
+          "x": 545,
+          "y": 475,
+          "width": 30,
+          "height": 21,
+          "depth": 496,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study:ledgerlane:3",
+          "objectId": "exchange-study:ledgerlane",
+          "asset": "journal",
+          "x": 544,
+          "y": 471,
+          "width": 12,
+          "height": 10,
+          "depth": 497,
+          "frames": 1,
+          "supportId": "exchange-study-table:ledgerlane"
+        },
+        {
+          "id": "exchange-note-table:4",
+          "objectId": "exchange-note-table",
+          "asset": "table",
+          "x": 369,
+          "y": 443,
+          "width": 30,
+          "height": 21,
+          "depth": 464,
+          "frames": 1
+        },
+        {
+          "id": "exchange-copy-note:5",
+          "objectId": "exchange-copy-note",
+          "asset": "exchange-note",
+          "x": 368,
+          "y": 425,
+          "width": 32,
+          "height": 24,
+          "depth": 465,
+          "frames": 1,
+          "supportId": "exchange-note-table"
+        },
+        {
+          "id": "exchange-verb-table:6",
+          "objectId": "exchange-verb-table",
+          "asset": "table",
+          "x": 433,
+          "y": 379,
+          "width": 30,
+          "height": 21,
+          "depth": 400,
+          "frames": 1
+        },
+        {
+          "id": "exchange-verb-cards:7",
+          "objectId": "exchange-verb-cards",
+          "asset": "exchange-uraji",
+          "x": 432,
+          "y": 361,
+          "width": 32,
+          "height": 24,
+          "depth": 401,
+          "frames": 1,
+          "supportId": "exchange-verb-table"
+        },
+        {
+          "id": "exchange-lane-palm:0:8",
+          "objectId": "exchange-lane-palm:0",
+          "asset": "palm",
+          "x": 120,
+          "y": 144,
+          "width": 48,
+          "height": 64,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "exchange-lane-palm:1:9",
+          "objectId": "exchange-lane-palm:1",
+          "asset": "palm",
+          "x": 824,
+          "y": 96,
+          "width": 48,
+          "height": 64,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "exchange-lane-palm:2:10",
+          "objectId": "exchange-lane-palm:2",
+          "asset": "palm",
+          "x": 888,
+          "y": 352,
+          "width": 48,
+          "height": 64,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "exchange-lane-palm:3:11",
+          "objectId": "exchange-lane-palm:3",
+          "asset": "palm",
+          "x": 216,
+          "y": 560,
+          "width": 48,
+          "height": 64,
+          "depth": 624,
+          "frames": 1
+        },
+        {
+          "id": "boundary:12",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1029,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1018,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1022,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1023,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1018,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1021,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1019,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1019,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1018,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1022,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1019,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1023,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1022,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1022,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1018,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -1,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 29,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 63,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 93,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 124,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 157,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 184,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 218,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 252,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 284,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 315,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 349,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 408,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 442,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 472,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 508,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 540,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 569,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 605,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 637,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 665,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 700,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 733,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 764,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 826,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 858,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 893,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 925,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 958,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 988,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1018,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "exchange-account-front",
+          "x": 16,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "exchange-home-front",
+          "x": 41,
+          "y": 8,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "exchange-study-table:ledgerlane",
+          "x": 34,
+          "y": 30,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-note-table",
+          "x": 23,
+          "y": 28,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-verb-table",
+          "x": 27,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-lane-palm:0",
+          "x": 8,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-lane-palm:1",
+          "x": 52,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-lane-palm:2",
+          "x": 56,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-lane-palm:3",
+          "x": 14,
+          "y": 38,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "exchange-account-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 16,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "Account room. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 18,
+              "y": 14,
+              "to": "accountroom",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 16,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "exchange-account-front:door:18",
+          "kind": "door",
+          "word": "bab",
+          "x": 18,
+          "y": 14,
+          "to": "accountroom",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "accountroom",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 18,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-home-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 41,
+          "y": 8,
+          "w": 5,
+          "h": 7,
+          "look": "Accountant’s home. Use the doorway to enter.",
+          "doors": [
+            {
+              "x": 43,
+              "y": 14,
+              "to": "accountanthome",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 41,
+            "y": 8,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "exchange-home-front:door:43",
+          "kind": "door",
+          "word": "bab",
+          "x": 43,
+          "y": 14,
+          "to": "accountanthome",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "accountanthome",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 43,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study-table:ledgerlane",
+          "kind": "table",
+          "x": 34,
+          "y": 30,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 34,
+            "y": 30,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study:ledgerlane",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 34,
+          "y": 30,
+          "on": "exchange-study-table:ledgerlane",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "ledgerlane",
+          "bounds": {
+            "x": 34,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-note-table",
+          "kind": "table",
+          "x": 23,
+          "y": 28,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 23,
+            "y": 28,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-copy-note",
+          "kind": "on-surface",
+          "asset": "exchange-note",
+          "x": 23,
+          "y": 28,
+          "on": "exchange-note-table",
+          "offset": 0,
+          "activity": "exchange-discover",
+          "bounds": {
+            "x": 23,
+            "y": 28,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-verb-table",
+          "kind": "table",
+          "x": 27,
+          "y": 24,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 27,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-verb-cards",
+          "kind": "on-surface",
+          "asset": "exchange-uraji",
+          "x": 27,
+          "y": 24,
+          "on": "exchange-verb-table",
+          "offset": 0,
+          "activity": "exchange-reading",
+          "bounds": {
+            "x": 27,
+            "y": 24,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-lane-palm:0",
+          "kind": "palm",
+          "x": 8,
+          "y": 12,
+          "w": 2,
+          "look": "The lane keeps the original order and account rooms connected.",
+          "bounds": {
+            "x": 8,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-lane-palm:1",
+          "kind": "palm",
+          "x": 52,
+          "y": 9,
+          "w": 2,
+          "look": "The lane keeps the original order and account rooms connected.",
+          "bounds": {
+            "x": 52,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-lane-palm:2",
+          "kind": "palm",
+          "x": 56,
+          "y": 25,
+          "w": 2,
+          "look": "The lane keeps the original order and account rooms connected.",
+          "bounds": {
+            "x": 56,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-lane-palm:3",
+          "kind": "palm",
+          "x": 14,
+          "y": 38,
+          "w": 2,
+          "look": "The lane keeps the original order and account rooms connected.",
+          "bounds": {
+            "x": 14,
+            "y": 38,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-court-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "exchangeplaza",
+            "x": 63,
+            "y": 30,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "exchange-study-table:ledgerlane",
+          "kind": "table",
+          "x": 544,
+          "y": 475,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-note-table",
+          "kind": "table",
+          "x": 368,
+          "y": 443,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-verb-table",
+          "kind": "table",
+          "x": 432,
+          "y": 379,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "zainabcardkeeper",
+          "x": 30,
+          "y": 27,
+          "dir": "left",
+          "activity": "exchange-reading",
+          "name": "Zainab",
+          "look": "zainabcardkeeper",
+          "frame": 1300,
+          "width": 16,
+          "height": 24,
+          "xPx": 480,
+          "yPx": 424,
+          "depth": 448
+        }
+      ],
+      "start": {
+        "x": 29,
+        "y": 28,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-supported-order-bill-payment-centre; inspected-Sonnet-Souk-working-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "exchangehouse": {
+      "id": "exchangehouse",
+      "mapId": "desert_marketplace:exchange:exchange-house",
+      "districtId": "desert_marketplace:exchange",
+      "name": "Exchange house",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "exchange-original-order:0",
+          "objectId": "exchange-original-order",
+          "asset": "exchange-order",
+          "x": 144,
+          "y": 128,
+          "width": 80,
+          "height": 48,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "exchange-house-shelf:1",
+          "objectId": "exchange-house-shelf",
+          "asset": "dresser",
+          "x": 336,
+          "y": 32,
+          "width": 32,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study-table:exchangehouse:2",
+          "objectId": "exchange-study-table:exchangehouse",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study:exchangehouse:3",
+          "objectId": "exchange-study:exchangehouse",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "exchange-study-table:exchangehouse"
+        },
+        {
+          "id": "exchange-cloth-table:4",
+          "objectId": "exchange-cloth-table",
+          "asset": "table",
+          "x": 353,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "exchange-cloth-sample:5",
+          "objectId": "exchange-cloth-sample",
+          "asset": "souk-cloth",
+          "x": 352,
+          "y": 181,
+          "width": 28,
+          "height": 12,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "exchange-cloth-table"
+        },
+        {
+          "id": "exchange-house-return:6",
+          "objectId": "exchange-house-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "exchange-original-order",
+          "x": 9,
+          "y": 8,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "exchange-house-shelf",
+          "x": 21,
+          "y": 2,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-study-table:exchangehouse",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-cloth-table",
+          "x": 22,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "exchange-original-order",
+          "kind": "native-art",
+          "asset": "exchange-order",
+          "x": 9,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "activity": "exchange-record",
+          "record": "order",
+          "bounds": {
+            "x": 9,
+            "y": 8,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "exchange-house-shelf",
+          "kind": "storage-shelf",
+          "x": 21,
+          "y": 2,
+          "w": 2,
+          "look": "Earlier receipts are filed above the floor.",
+          "bounds": {
+            "x": 21,
+            "y": 2,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study-table:exchangehouse",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study:exchangehouse",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "exchange-study-table:exchangehouse",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "exchangehouse",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-cloth-table",
+          "kind": "table",
+          "x": 22,
+          "y": 12,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-cloth-sample",
+          "kind": "on-surface",
+          "asset": "souk-cloth",
+          "x": 22,
+          "y": 12,
+          "on": "exchange-cloth-table",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "exchangehouse",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-house-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "exchangeplaza",
+            "x": 15,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "exchange-house-shelf",
+          "kind": "shelf",
+          "x": 336,
+          "y": 32,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-study-table:exchangehouse",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-cloth-table",
+          "kind": "table",
+          "x": 352,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "adnanseller",
+          "x": 15,
+          "y": 12,
+          "dir": "left",
+          "activity": "exchange-record",
+          "record": "order",
+          "name": "Adnan",
+          "look": "adnanseller",
+          "frame": 1284,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-supported-order-bill-payment-centre; inspected-Sonnet-Souk-working-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "accountroom": {
+      "id": "accountroom",
+      "mapId": "desert_marketplace:exchange:account-room",
+      "districtId": "desert_marketplace:exchange",
+      "name": "Account room",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "exchange-copied-bill:0",
+          "objectId": "exchange-copied-bill",
+          "asset": "exchange-bill-wrong",
+          "x": 144,
+          "y": 128,
+          "width": 80,
+          "height": 48,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "exchange-account-window:1",
+          "objectId": "exchange-account-window",
+          "asset": "window",
+          "x": 328,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study-table:accountroom:2",
+          "objectId": "exchange-study-table:accountroom",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study:accountroom:3",
+          "objectId": "exchange-study:accountroom",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "exchange-study-table:accountroom"
+        },
+        {
+          "id": "exchange-calculation-table:4",
+          "objectId": "exchange-calculation-table",
+          "asset": "table",
+          "x": 353,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "exchange-calculation:5",
+          "objectId": "exchange-calculation",
+          "asset": "exchange-majmu",
+          "x": 352,
+          "y": 169,
+          "width": 32,
+          "height": 24,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "exchange-calculation-table"
+        },
+        {
+          "id": "exchange-account-return:6",
+          "objectId": "exchange-account-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "exchange-copied-bill",
+          "x": 9,
+          "y": 8,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "exchange-account-window",
+          "x": 21,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "exchange-study-table:accountroom",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-calculation-table",
+          "x": 22,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "exchange-copied-bill",
+          "kind": "native-art",
+          "asset": "exchange-bill-wrong",
+          "x": 9,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "activity": "exchange-account",
+          "record": "bill",
+          "bounds": {
+            "x": 9,
+            "y": 8,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "exchange-account-window",
+          "kind": "window",
+          "x": 21,
+          "y": 1,
+          "look": "Light falls across the copied bill and correction line.",
+          "bounds": {
+            "x": 21,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study-table:accountroom",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study:accountroom",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "exchange-study-table:accountroom",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "accountroom",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-calculation-table",
+          "kind": "table",
+          "x": 22,
+          "y": 12,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-calculation",
+          "kind": "on-surface",
+          "asset": "exchange-majmu",
+          "x": 22,
+          "y": 12,
+          "on": "exchange-calculation-table",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "exchangehouse",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-account-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "ledgerlane",
+            "x": 18,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "exchange-study-table:accountroom",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-calculation-table",
+          "kind": "table",
+          "x": 352,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "mahirauditor",
+          "x": 15,
+          "y": 12,
+          "dir": "left",
+          "activity": "exchange-account",
+          "record": "bill",
+          "name": "Mahir",
+          "look": "mahirauditor",
+          "frame": 1252,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-supported-order-bill-payment-centre; inspected-Sonnet-Souk-working-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "sharedcounter": {
+      "id": "sharedcounter",
+      "mapId": "desert_marketplace:exchange:shared-counter",
+      "districtId": "desert_marketplace:exchange",
+      "name": "The shared counter",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "exchange-payment-tray:0",
+          "objectId": "exchange-payment-tray",
+          "asset": "exchange-money-waiting",
+          "x": 144,
+          "y": 128,
+          "width": 80,
+          "height": 48,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "exchange-payment-window:1",
+          "objectId": "exchange-payment-window",
+          "asset": "window",
+          "x": 328,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study-table:sharedcounter:2",
+          "objectId": "exchange-study-table:sharedcounter",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study:sharedcounter:3",
+          "objectId": "exchange-study:sharedcounter",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "exchange-study-table:sharedcounter"
+        },
+        {
+          "id": "exchange-change-table:4",
+          "objectId": "exchange-change-table",
+          "asset": "table",
+          "x": 353,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "exchange-change-example:5",
+          "objectId": "exchange-change-example",
+          "asset": "exchange-baqin",
+          "x": 352,
+          "y": 169,
+          "width": 32,
+          "height": 24,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "exchange-change-table"
+        },
+        {
+          "id": "exchange-counter-return:6",
+          "objectId": "exchange-counter-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "exchange-payment-tray",
+          "x": 9,
+          "y": 8,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "exchange-payment-window",
+          "x": 21,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "exchange-study-table:sharedcounter",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-change-table",
+          "x": 22,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "exchange-payment-tray",
+          "kind": "native-art",
+          "asset": "exchange-money-waiting",
+          "x": 9,
+          "y": 8,
+          "w": 5,
+          "h": 3,
+          "activity": "exchange-payment",
+          "bounds": {
+            "x": 9,
+            "y": 8,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "exchange-payment-window",
+          "kind": "window",
+          "x": 21,
+          "y": 1,
+          "look": "The customer’s tray and trader’s till are separate supported places.",
+          "bounds": {
+            "x": 21,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study-table:sharedcounter",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study:sharedcounter",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "exchange-study-table:sharedcounter",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "sharedcounter",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-change-table",
+          "kind": "table",
+          "x": 22,
+          "y": 12,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-change-example",
+          "kind": "on-surface",
+          "asset": "exchange-baqin",
+          "x": 22,
+          "y": 12,
+          "on": "exchange-change-table",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "accountroom",
+          "bounds": {
+            "x": 22,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-counter-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "exchangeplaza",
+            "x": 50,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "exchange-study-table:sharedcounter",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-change-table",
+          "kind": "table",
+          "x": 352,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "halacashier",
+          "x": 15,
+          "y": 12,
+          "dir": "left",
+          "activity": "exchange-payment",
+          "name": "Hala",
+          "look": "halacashier",
+          "frame": 1268,
+          "width": 16,
+          "height": 24,
+          "xPx": 240,
+          "yPx": 184,
+          "depth": 208
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-supported-order-bill-payment-centre; inspected-Sonnet-Souk-working-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "accountanthome": {
+      "id": "accountanthome",
+      "mapId": "desert_marketplace:exchange:accountant-home",
+      "districtId": "desert_marketplace:exchange",
+      "name": "Accountant’s home",
+      "width": 28,
+      "height": 20,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................",
+        "............................"
+      ],
+      "sprites": [
+        {
+          "id": "exchange-home-bed:0",
+          "objectId": "exchange-home-bed",
+          "asset": "bed",
+          "x": 313,
+          "y": 65,
+          "width": 14,
+          "height": 31,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "exchange-home-wardrobe:1",
+          "objectId": "exchange-home-wardrobe",
+          "asset": "wardrobe",
+          "x": 264,
+          "y": 32,
+          "width": 16,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "exchange-home-rug:2",
+          "objectId": "exchange-home-rug",
+          "asset": "rug-green",
+          "x": 280,
+          "y": 144,
+          "width": 48,
+          "height": 32,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "exchange-personal-table:3",
+          "objectId": "exchange-personal-table",
+          "asset": "table",
+          "x": 161,
+          "y": 107,
+          "width": 30,
+          "height": 21,
+          "depth": 128,
+          "frames": 1
+        },
+        {
+          "id": "exchange-personal-marker:4",
+          "objectId": "exchange-personal-marker",
+          "asset": "exchange-marker-green",
+          "x": 160,
+          "y": 89,
+          "width": 32,
+          "height": 24,
+          "depth": 129,
+          "frames": 1,
+          "supportId": "exchange-personal-table"
+        },
+        {
+          "id": "exchange-study-table:accountanthome:5",
+          "objectId": "exchange-study-table:accountanthome",
+          "asset": "table",
+          "x": 49,
+          "y": 203,
+          "width": 30,
+          "height": 21,
+          "depth": 224,
+          "frames": 1
+        },
+        {
+          "id": "exchange-study:accountanthome:6",
+          "objectId": "exchange-study:accountanthome",
+          "asset": "journal",
+          "x": 48,
+          "y": 199,
+          "width": 12,
+          "height": 10,
+          "depth": 225,
+          "frames": 1,
+          "supportId": "exchange-study-table:accountanthome"
+        },
+        {
+          "id": "exchange-home-return:7",
+          "objectId": "exchange-home-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 249,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "exchange-home-bed",
+          "x": 19,
+          "y": 3,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "exchange-home-wardrobe",
+          "x": 16,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "exchange-personal-table",
+          "x": 10,
+          "y": 7,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "exchange-study-table:accountanthome",
+          "x": 3,
+          "y": 13,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "exchange-home-bed",
+          "kind": "bed",
+          "x": 19,
+          "y": 3,
+          "w": 2,
+          "h": 3,
+          "look": "The resting place is separate from the receipt desk.",
+          "bounds": {
+            "x": 19,
+            "y": 3,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "exchange-home-wardrobe",
+          "kind": "wardrobe",
+          "x": 16,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "look": "Work clothes have their own cupboard.",
+          "bounds": {
+            "x": 16,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "exchange-home-rug",
+          "kind": "rug",
+          "colour": "green",
+          "x": 17,
+          "y": 9,
+          "w": 4,
+          "h": 2,
+          "solid": false,
+          "bounds": {
+            "x": 17,
+            "y": 9,
+            "width": 4,
+            "height": 2
+          }
+        },
+        {
+          "id": "exchange-personal-table",
+          "kind": "table",
+          "x": 10,
+          "y": 7,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-personal-marker",
+          "kind": "on-surface",
+          "asset": "exchange-marker-green",
+          "x": 10,
+          "y": 7,
+          "on": "exchange-personal-table",
+          "offset": 0,
+          "activity": "exchange-personal",
+          "bounds": {
+            "x": 10,
+            "y": 7,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study-table:accountanthome",
+          "kind": "table",
+          "x": 3,
+          "y": 13,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-study:accountanthome",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 3,
+          "y": 13,
+          "on": "exchange-study-table:accountanthome",
+          "offset": 0,
+          "activity": "exchange-study",
+          "study": "accountanthome",
+          "bounds": {
+            "x": 3,
+            "y": 13,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "exchange-home-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 15,
+          "solid": false,
+          "warp": {
+            "to": "ledgerlane",
+            "x": 43,
+            "y": 16,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "exchange-personal-table",
+          "kind": "table",
+          "x": 160,
+          "y": 107,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "exchange-study-table:accountanthome",
+          "kind": "table",
+          "x": 48,
+          "y": 203,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "masudaccountant",
+          "x": 13,
+          "y": 10,
+          "dir": "left",
+          "activity": "exchange-personal",
+          "name": "Masud",
+          "look": "masudaccountant",
+          "frame": 1316,
+          "width": 16,
+          "height": 24,
+          "xPx": 208,
+          "yPx": 152,
+          "depth": 176
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-supported-order-bill-payment-centre; inspected-Sonnet-Souk-working-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
     "makerscourt": {
       "id": "makerscourt",
       "mapId": "desert_marketplace:crafts:makers-court",
@@ -92041,12 +97168,12 @@
         "BB...............ppppp................ppppp...................BB",
         "BB...............ppppp................ppppp...................BB",
         "BB...............ppppp................ppppp...................BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
-        "ppppppppppppppppppppppppppppppppppppppppppppppppp.............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
         "BB............................................................BB",
         "BB............................................................BB",
         "BB............................................................BB",
@@ -92835,11 +97962,11 @@
           "id": "boundary:65",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 987,
-          "y": 350,
+          "x": -9,
+          "y": 542,
           "width": 32,
           "height": 32,
-          "depth": 382,
+          "depth": 574,
           "frames": 1,
           "boundary": true
         },
@@ -92848,10 +97975,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 986,
-          "y": 382,
+          "y": 542,
           "width": 32,
           "height": 32,
-          "depth": 414,
+          "depth": 574,
           "frames": 1,
           "boundary": true
         },
@@ -92859,11 +97986,11 @@
           "id": "boundary:67",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 988,
-          "y": 414,
+          "x": -8,
+          "y": 574,
           "width": 32,
           "height": 32,
-          "depth": 446,
+          "depth": 606,
           "frames": 1,
           "boundary": true
         },
@@ -92872,10 +97999,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 990,
-          "y": 446,
+          "y": 574,
           "width": 32,
           "height": 32,
-          "depth": 478,
+          "depth": 606,
           "frames": 1,
           "boundary": true
         },
@@ -92883,11 +98010,11 @@
           "id": "boundary:69",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 987,
-          "y": 478,
+          "x": -9,
+          "y": 606,
           "width": 32,
           "height": 32,
-          "depth": 510,
+          "depth": 638,
           "frames": 1,
           "boundary": true
         },
@@ -92896,10 +98023,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 991,
-          "y": 510,
+          "y": 606,
           "width": 32,
           "height": 32,
-          "depth": 542,
+          "depth": 638,
           "frames": 1,
           "boundary": true
         },
@@ -92908,10 +98035,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -6,
-          "y": 542,
+          "y": 638,
           "width": 32,
           "height": 32,
-          "depth": 574,
+          "depth": 670,
           "frames": 1,
           "boundary": true
         },
@@ -92920,10 +98047,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 988,
-          "y": 542,
+          "y": 638,
           "width": 32,
           "height": 32,
-          "depth": 574,
+          "depth": 670,
           "frames": 1,
           "boundary": true
         },
@@ -92931,11 +98058,11 @@
           "id": "boundary:73",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -8,
-          "y": 574,
+          "x": -7,
+          "y": 662,
           "width": 32,
           "height": 32,
-          "depth": 606,
+          "depth": 694,
           "frames": 1,
           "boundary": true
         },
@@ -92943,88 +98070,16 @@
           "id": "boundary:74",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 986,
-          "y": 574,
+          "x": 29,
+          "y": 662,
           "width": 32,
           "height": 32,
-          "depth": 606,
+          "depth": 694,
           "frames": 1,
           "boundary": true
         },
         {
           "id": "boundary:75",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -8,
-          "y": 606,
-          "width": 32,
-          "height": 32,
-          "depth": 638,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:76",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 989,
-          "y": 606,
-          "width": 32,
-          "height": 32,
-          "depth": 638,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:77",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -6,
-          "y": 638,
-          "width": 32,
-          "height": 32,
-          "depth": 670,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:78",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 986,
-          "y": 638,
-          "width": 32,
-          "height": 32,
-          "depth": 670,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:79",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": -1,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:80",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 28,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 56,
@@ -93036,10 +98091,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:82",
+          "id": "boundary:76",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 92,
+          "x": 95,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93048,10 +98103,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:83",
+          "id": "boundary:77",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 126,
+          "x": 124,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93060,7 +98115,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:84",
+          "id": "boundary:78",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 152,
@@ -93072,10 +98127,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:85",
+          "id": "boundary:79",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 186,
+          "x": 188,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93084,7 +98139,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:86",
+          "id": "boundary:80",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 222,
@@ -93096,10 +98151,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:87",
+          "id": "boundary:81",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 251,
+          "x": 248,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93108,10 +98163,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:88",
+          "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 285,
+          "x": 282,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93120,10 +98175,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:89",
+          "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 317,
+          "x": 318,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93132,10 +98187,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:90",
+          "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 345,
+          "x": 347,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93144,7 +98199,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:91",
+          "id": "boundary:85",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 381,
@@ -93156,10 +98211,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:92",
+          "id": "boundary:86",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 410,
+          "x": 413,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93168,10 +98223,10 @@
           "boundary": true
         },
         {
-          "id": "boundary:93",
+          "id": "boundary:87",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 447,
+          "x": 441,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93180,7 +98235,7 @@
           "boundary": true
         },
         {
-          "id": "boundary:94",
+          "id": "boundary:88",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 477,
@@ -93192,10 +98247,82 @@
           "boundary": true
         },
         {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 506,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 543,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 573,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 604,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 635,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 666,
+          "y": 662,
+          "width": 32,
+          "height": 32,
+          "depth": 694,
+          "frames": 1,
+          "boundary": true
+        },
+        {
           "id": "boundary:95",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 508,
+          "x": 696,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93207,7 +98334,7 @@
           "id": "boundary:96",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 539,
+          "x": 730,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93219,7 +98346,7 @@
           "id": "boundary:97",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 570,
+          "x": 761,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93231,7 +98358,7 @@
           "id": "boundary:98",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 600,
+          "x": 796,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93243,7 +98370,7 @@
           "id": "boundary:99",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 634,
+          "x": 825,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93255,7 +98382,7 @@
           "id": "boundary:100",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 665,
+          "x": 858,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93267,7 +98394,7 @@
           "id": "boundary:101",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 700,
+          "x": 891,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93279,7 +98406,7 @@
           "id": "boundary:102",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 729,
+          "x": 925,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93291,7 +98418,7 @@
           "id": "boundary:103",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 762,
+          "x": 956,
           "y": 662,
           "width": 32,
           "height": 32,
@@ -93301,78 +98428,6 @@
         },
         {
           "id": "boundary:104",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 795,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:105",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 829,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:106",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 860,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:107",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 894,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:108",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 924,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:109",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 958,
-          "y": 662,
-          "width": 32,
-          "height": 32,
-          "depth": 694,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:110",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": 990,
@@ -93709,6 +98764,29 @@
           },
           "bounds": {
             "x": 4,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "makers-exchange-path",
+          "kind": "exit",
+          "x": 59,
+          "y": 29,
+          "solid": false,
+          "warp": {
+            "to": "exchangeplaza",
+            "x": 7,
+            "y": 30,
+            "dir": "right"
+          },
+          "requires": [
+            "makersPassed"
+          ],
+          "gateMessage": "Finish Nabil’s Craft Streets trial before continuing to the Exchange.",
+          "bounds": {
+            "x": 59,
             "y": 29,
             "width": 1,
             "height": 1
@@ -95616,7 +100694,13 @@
     "salmapotter": "salma_potter",
     "idrismetalworker": "idris_metalworker",
     "hudamender": "huda_mender",
-    "rimasamplekeeper": "rima_samplekeeper"
+    "rimasamplekeeper": "rima_samplekeeper",
+    "firasaccountkeeper": "firas_accountkeeper",
+    "mahirauditor": "mahir_auditor",
+    "halacashier": "hala_cashier",
+    "adnanseller": "adnan_seller",
+    "zainabcardkeeper": "zainab_cardkeeper",
+    "masudaccountant": "masud_accountant"
   },
   "peopleRows": [
     "amal",
@@ -95695,7 +100779,13 @@
     "salmapotter",
     "idrismetalworker",
     "hudamender",
-    "rimasamplekeeper"
+    "rimasamplekeeper",
+    "firasaccountkeeper",
+    "mahirauditor",
+    "halacashier",
+    "adnanseller",
+    "zainabcardkeeper",
+    "masudaccountant"
   ],
   "wordIcons": {
     "sarir": {
@@ -96623,6 +101713,70 @@
     },
     "madda": {
       "asset": "makers-madda",
+      "crop": null
+    },
+    "hisab": {
+      "asset": "exchange-hisab",
+      "crop": null
+    },
+    "fatura": {
+      "asset": "exchange-fatura",
+      "crop": null
+    },
+    "majmu": {
+      "asset": "exchange-majmu",
+      "crop": null
+    },
+    "baqin": {
+      "asset": "exchange-baqin",
+      "crop": null
+    },
+    "zaid": {
+      "asset": "exchange-zaid",
+      "crop": null
+    },
+    "sir": {
+      "asset": "exchange-sir",
+      "crop": null
+    },
+    "naqd": {
+      "asset": "exchange-naqd",
+      "crop": null
+    },
+    "umla": {
+      "asset": "exchange-umla",
+      "crop": null
+    },
+    "nuqud": {
+      "asset": "exchange-nuqud",
+      "crop": null
+    },
+    "num_12": {
+      "asset": "exchange-num_12",
+      "crop": null
+    },
+    "num_16": {
+      "asset": "exchange-num_16",
+      "crop": null
+    },
+    "num_20": {
+      "asset": "exchange-num_20",
+      "crop": null
+    },
+    "adfa": {
+      "asset": "exchange-adfa",
+      "crop": null
+    },
+    "ahsub": {
+      "asset": "exchange-ahsub",
+      "crop": null
+    },
+    "uraji": {
+      "asset": "exchange-uraji",
+      "crop": null
+    },
+    "usahhih": {
+      "asset": "exchange-usahhih",
       "crop": null
     }
   }

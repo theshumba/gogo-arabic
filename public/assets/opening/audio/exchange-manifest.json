@@ -1,0 +1,290 @@
+{
+  "hisab": {
+    "file": "hisab.wav",
+    "ar": "حِسَابٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fatura": {
+    "file": "fatura.wav",
+    "ar": "فَاتُورَةٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "majmu": {
+    "file": "majmu.wav",
+    "ar": "مَجْمُوعٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "baqin": {
+    "file": "baqin.wav",
+    "ar": "بَاقٍ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "zaid": {
+    "file": "zaid.wav",
+    "ar": "زَائِدٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sir": {
+    "file": "sir.wav",
+    "ar": "سِعْرٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "naqd": {
+    "file": "naqd.wav",
+    "ar": "نَقْدٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "umla": {
+    "file": "umla.wav",
+    "ar": "عُمْلَةٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nuqud": {
+    "file": "nuqud.wav",
+    "ar": "نُقُودٌ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_12": {
+    "file": "num_12.wav",
+    "ar": "اِثْنَا عَشَرَ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_16": {
+    "file": "num_16.wav",
+    "ar": "سِتَّةَ عَشَرَ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "num_20": {
+    "file": "num_20.wav",
+    "ar": "عِشْرُونَ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "adfa": {
+    "file": "adfa.wav",
+    "ar": "أَدْفَعُ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ahsub": {
+    "file": "ahsub.wav",
+    "ar": "أَحْسُبُ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "uraji": {
+    "file": "uraji.wav",
+    "ar": "أُرَاجِعُ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "usahhih": {
+    "file": "usahhih.wav",
+    "ar": "أُصَحِّحُ",
+    "source": "inspected local Kaikki canonical noun/adjective/number or active first-person indicative form; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eState": {
+    "file": "eState.wav",
+    "ar": "هَلِ الْحِسَابُ صَحِيحٌ؟",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eCheck": {
+    "file": "eCheck.wav",
+    "ar": "مَاذَا تُرَاجِعُ؟",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eReview": {
+    "file": "eReview.wav",
+    "ar": "أُرَاجِعُ الْفَاتُورَةَ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ePay": {
+    "file": "ePay.wav",
+    "ar": "أَدْفَعُ الْحِسَابَ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eError": {
+    "file": "eError.wav",
+    "ar": "فِي الْفَاتُورَةِ خَطَأٌ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eCorrect": {
+    "file": "eCorrect.wav",
+    "ar": "الْحِسَابُ صَحِيحٌ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eQuantity": {
+    "file": "eQuantity.wav",
+    "ar": "كَمْ قِطْعَةً؟",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eThree": {
+    "file": "eThree.wav",
+    "ar": "ثَلَاثُ قِطَعٍ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eFour": {
+    "file": "eFour.wav",
+    "ar": "أَرْبَعُ قِطَعٍ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eTotal": {
+    "file": "eTotal.wav",
+    "ar": "كَمِ الْمَجْمُوعُ؟",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eTwelve": {
+    "file": "eTwelve.wav",
+    "ar": "الْمَجْمُوعُ اِثْنَا عَشَرَ دِرْهَمًا.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eSixteen": {
+    "file": "eSixteen.wav",
+    "ar": "الْمَجْمُوعُ سِتَّةَ عَشَرَ دِرْهَمًا.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eCalculate": {
+    "file": "eCalculate.wav",
+    "ar": "أَحْسُبُ الْمَجْمُوعَ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eAmend": {
+    "file": "eAmend.wav",
+    "ar": "أُصَحِّحُ الْفَاتُورَةَ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eTender": {
+    "file": "eTender.wav",
+    "ar": "كَمْ تَدْفَعُ؟",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eTwenty": {
+    "file": "eTwenty.wav",
+    "ar": "أَدْفَعُ عِشْرِينَ دِرْهَمًا.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ePaySixteen": {
+    "file": "ePaySixteen.wav",
+    "ar": "أَدْفَعُ سِتَّةَ عَشَرَ دِرْهَمًا.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eChange": {
+    "file": "eChange.wav",
+    "ar": "كَمِ الْبَاقِي؟",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eEight": {
+    "file": "eEight.wav",
+    "ar": "الْبَاقِي ثَمَانِيَةُ دَرَاهِمَ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "eChangeFour": {
+    "file": "eChangeFour.wav",
+    "ar": "الْبَاقِي أَرْبَعَةُ دَرَاهِمَ.",
+    "source": "original fictional bill correction; docs/complete-game/exchange.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

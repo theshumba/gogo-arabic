@@ -13,6 +13,9 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    spec = importlib.util.spec_from_file_location('exchange_assets', ROOT / 'scripts/build-exchange-assets.py')
+    exchange_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(exchange_assets)
+    exchange_assets.generate(DATA)
     spec = importlib.util.spec_from_file_location("spring_assets", ROOT / "scripts/build-spring-assets.py")
     spring_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(spring_assets)
     spring_assets.generate_spring(DATA)

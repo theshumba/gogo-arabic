@@ -1,0 +1,194 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "f7e4afb0f0d9",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 36,
+  "totalWavBytes": 2337858,
+  "allHaveNonzeroPcm": true,
+  "clips": [
+    {
+      "id": "hisab",
+      "duration": 0.931973,
+      "ended": true
+    },
+    {
+      "id": "fatura",
+      "duration": 0.760907,
+      "ended": true
+    },
+    {
+      "id": "majmu",
+      "duration": 1.063265,
+      "ended": true
+    },
+    {
+      "id": "baqin",
+      "duration": 0.506893,
+      "ended": true
+    },
+    {
+      "id": "zaid",
+      "duration": 0.907347,
+      "ended": true
+    },
+    {
+      "id": "sir",
+      "duration": 0.736054,
+      "ended": true
+    },
+    {
+      "id": "naqd",
+      "duration": 0.741678,
+      "ended": true
+    },
+    {
+      "id": "umla",
+      "duration": 0.570159,
+      "ended": true
+    },
+    {
+      "id": "nuqud",
+      "duration": 0.695283,
+      "ended": true
+    },
+    {
+      "id": "num_12",
+      "duration": 1.12644,
+      "ended": true
+    },
+    {
+      "id": "num_16",
+      "duration": 1.444263,
+      "ended": true
+    },
+    {
+      "id": "num_20",
+      "duration": 0.883129,
+      "ended": true
+    },
+    {
+      "id": "adfa",
+      "duration": 0.628209,
+      "ended": true
+    },
+    {
+      "id": "ahsub",
+      "duration": 0.639683,
+      "ended": true
+    },
+    {
+      "id": "uraji",
+      "duration": 0.75551,
+      "ended": true
+    },
+    {
+      "id": "usahhih",
+      "duration": 0.941043,
+      "ended": true
+    },
+    {
+      "id": "eState",
+      "duration": 2.007982,
+      "ended": true
+    },
+    {
+      "id": "eCheck",
+      "duration": 1.376871,
+      "ended": true
+    },
+    {
+      "id": "eReview",
+      "duration": 1.597143,
+      "ended": true
+    },
+    {
+      "id": "ePay",
+      "duration": 1.452426,
+      "ended": true
+    },
+    {
+      "id": "eError",
+      "duration": 2.072471,
+      "ended": true
+    },
+    {
+      "id": "eCorrect",
+      "duration": 1.887528,
+      "ended": true
+    },
+    {
+      "id": "eQuantity",
+      "duration": 0.912426,
+      "ended": true
+    },
+    {
+      "id": "eThree",
+      "duration": 1.310884,
+      "ended": true
+    },
+    {
+      "id": "eFour",
+      "duration": 1.20898,
+      "ended": true
+    },
+    {
+      "id": "eTotal",
+      "duration": 1.144626,
+      "ended": true
+    },
+    {
+      "id": "eTwelve",
+      "duration": 2.804444,
+      "ended": true
+    },
+    {
+      "id": "eSixteen",
+      "duration": 3.210794,
+      "ended": true
+    },
+    {
+      "id": "eCalculate",
+      "duration": 1.452971,
+      "ended": true
+    },
+    {
+      "id": "eAmend",
+      "duration": 1.678095,
+      "ended": true
+    },
+    {
+      "id": "eTender",
+      "duration": 1.005306,
+      "ended": true
+    },
+    {
+      "id": "eTwenty",
+      "duration": 2.201315,
+      "ended": true
+    },
+    {
+      "id": "ePaySixteen",
+      "duration": 2.839864,
+      "ended": true
+    },
+    {
+      "id": "eChange",
+      "duration": 1.016915,
+      "ended": true
+    },
+    {
+      "id": "eEight",
+      "duration": 2.653515,
+      "ended": true
+    },
+    {
+      "id": "eChangeFour",
+      "duration": 2.502585,
+      "ended": true
+    }
+  ],
+  "source": "Installed macOS Majed development voice; provenance in exchange-manifest.json",
+  "nativeHumanReview": "pending"
+}

@@ -98,6 +98,6 @@ export function makersObjective(map,s=freshMakers(),facts={}){
  if(s.phase==='talking')return 'Specify each repair’s part and material with Nabil at the court bench.';
  if(s.phase==='working')return 'Choose the agreed supplies at each maker’s bench, then see their work finish while you explore.';
  if(s.phase==='ready')return 'Confirm the three repaired practice pieces with Nabil in the court.';
- if(facts.makersPassed)return 'The repairs and trial are remembered. Visit the makers or return to the Provision Lanes.';
+ if(facts.makersPassed)return 'The repairs and trial are remembered. Visit the makers, continue east through Workshop lane to the Exchange, or return to the Provision Lanes.';
  return s.readings.length<4?'Compare the four question and request examples in the workshop lane.':'Meet Nabil for the Craft Streets word trial.';
 }

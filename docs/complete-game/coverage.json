@@ -3867,6 +3867,143 @@
         "releaseReady": false
       },
       {
+        "id": "desert_marketplace:exchange:exchange-plaza",
+        "districtId": "desert_marketplace:exchange",
+        "people": [
+          "firasaccountkeeper"
+        ],
+        "portals": [
+          {
+            "id": "exchange-order-front:door:15",
+            "to": "desert_marketplace:exchange:exchange-house"
+          },
+          {
+            "id": "exchange-counter-front:door:50",
+            "to": "desert_marketplace:exchange:shared-counter"
+          },
+          {
+            "id": "exchange-makers-return",
+            "to": "desert_marketplace:crafts:workshop-lane"
+          },
+          {
+            "id": "exchange-ledger-path",
+            "to": "desert_marketplace:exchange:ledger-lane"
+          }
+        ],
+        "supports": [
+          "exchange-coin-shade",
+          "exchange-price-shade",
+          "exchange-study-table:exchangeplaza"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:exchange:ledger-lane",
+        "districtId": "desert_marketplace:exchange",
+        "people": [
+          "zainabcardkeeper"
+        ],
+        "portals": [
+          {
+            "id": "exchange-account-front:door:18",
+            "to": "desert_marketplace:exchange:account-room"
+          },
+          {
+            "id": "exchange-home-front:door:43",
+            "to": "desert_marketplace:exchange:accountant-home"
+          },
+          {
+            "id": "exchange-court-return",
+            "to": "desert_marketplace:exchange:exchange-plaza"
+          }
+        ],
+        "supports": [
+          "exchange-study-table:ledgerlane",
+          "exchange-note-table",
+          "exchange-verb-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:exchange:exchange-house",
+        "districtId": "desert_marketplace:exchange",
+        "people": [
+          "adnanseller"
+        ],
+        "portals": [
+          {
+            "id": "exchange-house-return",
+            "to": "desert_marketplace:exchange:exchange-plaza"
+          }
+        ],
+        "supports": [
+          "exchange-house-shelf",
+          "exchange-study-table:exchangehouse",
+          "exchange-cloth-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:exchange:account-room",
+        "districtId": "desert_marketplace:exchange",
+        "people": [
+          "mahirauditor"
+        ],
+        "portals": [
+          {
+            "id": "exchange-account-return",
+            "to": "desert_marketplace:exchange:ledger-lane"
+          }
+        ],
+        "supports": [
+          "exchange-study-table:accountroom",
+          "exchange-calculation-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:exchange:shared-counter",
+        "districtId": "desert_marketplace:exchange",
+        "people": [
+          "halacashier"
+        ],
+        "portals": [
+          {
+            "id": "exchange-counter-return",
+            "to": "desert_marketplace:exchange:exchange-plaza"
+          }
+        ],
+        "supports": [
+          "exchange-study-table:sharedcounter",
+          "exchange-change-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:exchange:accountant-home",
+        "districtId": "desert_marketplace:exchange",
+        "people": [
+          "masudaccountant"
+        ],
+        "portals": [
+          {
+            "id": "exchange-home-return",
+            "to": "desert_marketplace:exchange:ledger-lane"
+          }
+        ],
+        "supports": [
+          "exchange-personal-table",
+          "exchange-study-table:accountanthome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
         "id": "desert_marketplace:crafts:makers-court",
         "districtId": "desert_marketplace:crafts",
         "people": [
@@ -3916,6 +4053,10 @@
           {
             "id": "makers-court-return",
             "to": "desert_marketplace:crafts:makers-court"
+          },
+          {
+            "id": "makers-exchange-path",
+            "to": "desert_marketplace:exchange:exchange-plaza"
           }
         ],
         "supports": [
@@ -4288,6 +4429,42 @@
       ],
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",
+      "releaseReady": false
+    },
+    "exchange": {
+      "source": "src/data/oasis/exchangePlaces.js",
+      "story": "src/data/oasis/exchange.js",
+      "curriculum": "src/data/oasis/exchangeCurriculum.js",
+      "save": "additive validated oasisJourney.exchange leaf; canonical replies only",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 4,
+      "newDefinitions": 16,
+      "nativeDistinctWords": 244,
+      "developmentModels": 36,
+      "activities": [
+        "original order and copied bill compared",
+        "twelve-turn correction/payment exchange with two actual repeats and familiar writing",
+        "correct quantity and total before paying",
+        "single bounded story tender and conserved change",
+        "filed receipt, four remembered returns, supported verb comparisons, discovery and home marker",
+        "independent demo skips/reset and strict normal trial"
+      ],
+      "trial": "actual Craft Streets pass, reported corrected receipt, four supported studies, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/exchange-beginner-evidence.json",
+      "readerEvidence": "docs/complete-game/exchange-reader-evidence.json",
+      "letterAwareEvidence": "docs/complete-game/exchange-letters-evidence.json",
+      "audioEvidence": "docs/complete-game/exchange-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/exchange-build-evidence.json",
+      "castEvidence": "docs/complete-game/exchange-cast-evidence.json",
+      "runtimeEvidenceStatus": "actual combined beginner, fresh reader and corrected fresh letter-aware; public Pages, all new clip playback, normal-byte isolation and Canvas recovery; qualified review pending",
+      "assessment": "authored fictional account practice; no earned currency, story FSRS, speech assessment or unfamiliar-transfer claim",
+      "remaining": [
+        "Evening Market, Trade Council, scholar/page and fuller Marketplace life",
+        "qualified/native and owner review, real learners/devices/controllers/duration/transfer"
+      ],
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
       "releaseReady": false
     },
     "makers": {
