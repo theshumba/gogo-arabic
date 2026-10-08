@@ -10,7 +10,7 @@ export const ANIMAL_CARE_ART={
   ...['raai','maraa','riaya','araa','uslih','ulahiz','uballigh','muslah','family-person-place','family-action-care','family-repair-action','family-repair-result','card-care','card-repair','discovery-note'].map(id=>[id,32,24]),
   ...['plan-open','plan-water','plan-done','water-store-0','water-store-1','water-store-2','tool-bench-0','tool-bench-1'].map(id=>[id,80,48]),
   ['trough-low',240,48],['trough-full',240,48],['gate-broken',64,48],['gate-repaired',64,48],['grass-patch',192,128],['pasture-sign',32,48],['held-water',8,11],['held-kit',12,10],
- ].map(([id,w,h])=>['animal-care-'+id,{w,h,original:builder}])),
+ ].map(([id,w,h])=>['animal-care-'+id,{w,h,original:builder,...(id.startsWith('trough-')?{frames:3}:{})}])),
  ...Object.fromEntries(['sheep','cow'].map(animal=>['animal-care-'+animal+'-idle',{w:64,h:32,builder,existing:`public/assets/kenmi/base/animals/${animal}/${animal}-01.png`,nativeCells:[[0,0,32,32],[32,0,32,32]],licence:'existing Kenmi commercial record; web-use confirmation pending'}])),
  ...Object.fromEntries([['ghanam','sheep'],['baqara','cow']].map(([id,animal])=>['animal-care-'+id,{w:32,h:32,builder,existing:`public/assets/kenmi/base/animals/${animal}/${animal}-01.png`,nativeCells:[[0,0,32,32]],licence:'existing Kenmi commercial record; web-use confirmation pending'}])),
 };

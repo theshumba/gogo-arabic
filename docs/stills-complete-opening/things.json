@@ -390411,9 +390411,27 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "animal-care-cargo:water",
+          "kind": "animal-care-held-water",
+          "x": 11.75,
+          "y": 10.25,
+          "w": 0.5,
+          "h": 0.6875,
+          "note": "support=ground; layer=177"
+        },
+        {
           "name": "Ayman",
           "kind": "person",
           "x": 14,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Sumayya",
+          "kind": "person",
+          "x": 12,
           "y": 9.5,
           "w": 1,
           "h": 1.5,
@@ -394343,6 +394361,24 @@
           "w": 2.0,
           "h": 0.375,
           "note": "support=ground; layer=0"
+        },
+        {
+          "name": "animal-care-cargo:gate",
+          "kind": "animal-care-held-kit",
+          "x": 11.5,
+          "y": 10.1875,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=ground; layer=177"
+        },
+        {
+          "name": "Ruqayya",
+          "kind": "person",
+          "x": 12,
+          "y": 9.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
         },
         {
           "name": "Amal",

@@ -1,3 +1,5 @@
+import {nativeObjectSolid} from '../oasis/nativePlaceTools.js';
+import {animalCareKeeperPositions} from '../oasis/animalCareWork.js';
 import {ANIMAL_CARE_SPACES,ANIMAL_CARE_IDS,ANIMAL_CARE_ART,ANIMAL_CARE_CAST,ANIMAL_CARE_GRIPS,ANIMAL_CARE_KIT_GRIPS,ANIMAL_CARE_WORKER_STATIONS} from '../oasis/animalCarePlaces.js';
 import {freshAnimalCare,animalCareSupply,animalCareCargo} from '../oasis/animalCare.js';
 import {ORCHARD_SPACES,ORCHARD_IDS,ORCHARD_ART,ORCHARD_CAST} from '../oasis/orchardPlaces.js';
@@ -174,7 +176,7 @@ export function buildOpeningPlacements() {
     for (const object of definition.objects) {
       const X = object.x * 16, Y = object.y * 16, base = Y + (object.h || 1) * 16, width = (object.w || 1) * 16;
       map.interactions.push({ ...object, bounds: { x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 } });
-      if (object.kind === 'ledge' || object.kind.startsWith('fence-') || object.solid !== false && !object.on && !object.ground && !object.wall && object.kind !== 'channel') map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
+      if (nativeObjectSolid(object)) map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
       if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', word: 'bab', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
       switch (object.kind) {
         case 'native-art': bottom(object, object.asset); if((CARAVAN_SPACES[id]||ANIMAL_CARE_SPACES[id])&&object.ground)map.sprites.at(-1).depth=0; if (object.frames) { const p = map.sprites.at(-1); p.x = X; p.frames = object.frames; p.width = assets[object.asset].w / object.frames; p.animated = Boolean(object.animated); p.frameMs = object.frameMs || 240; } break;
@@ -314,10 +316,9 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
       if(sprite.objectId==='animal-care-plan-board')sprite.asset='animal-care-plan-'+(care.reported?'done':care.reports.includes('water')?'water':'open');
       if(sprite.objectId==='animal-care-personal-card')sprite.asset='animal-care-card-'+(care.personal==='repair'?'repair':'care');
     }
-    // These are saved stage projections, not a claim that the keeper walked between worlds.
+    // Saved actual squares drive people, cargo, stills and collision. Legacy construction positions remain projections.
     for(const [caseId,stations]of Object.entries(ANIMAL_CARE_WORKER_STATIONS)){
-      const active=care.confirmed.includes(caseId)&&!care.reports.includes(caseId);
-      const position=active?(care.collected.includes(caseId)?stations.site:stations.source):stations.home;
+      const position=animalCareKeeperPositions(care)[caseId];
       const person=Object.values(OPENING_PLACEMENTS.maps).flatMap(m=>m.people).find(p=>p.id===stations.person);
       map.people=map.people.filter(p=>p.id!==stations.person);
       if(position.map!==id)continue;

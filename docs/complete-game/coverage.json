@@ -4908,6 +4908,25 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "animalCareKeeperWork": {
+      "source": "src/game/systems/AnimalCareWorkers.js",
+      "commands": "src/data/oasis/animalCareCommands.js",
+      "save": "bounded animalCare.keepers; earlier construction saves default only keeper positions",
+      "nativeWalkingConnected": true,
+      "actualPortalTraversal": true,
+      "reservedWalkingCells": true,
+      "sourceAndSiteArrivalGuards": true,
+      "automatedWalks": 4,
+      "affectedChecks": 138,
+      "affectedTestFiles": 10,
+      "playerPanelsConnected": false,
+      "normalForwardGateConnected": false,
+      "nativeWordsRegistered": false,
+      "newVoicesGenerated": false,
+      "normalAndDemoBrowserJourney": false,
+      "evidence": "docs/complete-game/animal-care-work-evidence.json",
+      "releaseReady": false
+    },
     "animalCareConstruction": {
       "source": "src/data/oasis/animalCarePlaces.js",
       "artBuilder": "scripts/build-animal-care-assets.py",

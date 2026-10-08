@@ -1,0 +1,175 @@
+{
+  "scope": "Automated saved native keeper walking and physical command boundary, not a Firefox/player journey or complete district",
+  "parentCheckpoint": "9f89aa7002b83e7902d7afc8f64738b8150ce983",
+  "sourceHashes": {
+    "src/data/oasis/animalCare.js": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a",
+    "src/data/oasis/animalCarePlaces.js": "729cca1c4e21a47ebc711e5408b4536b2fcb9f399e01329bc776fa0f9589f9f2",
+    "src/data/oasis/animalCareWork.js": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28",
+    "src/data/oasis/animalCareCommands.js": "fa81b840d6fd954fcf05d4b875395ca39a21175b0699f76faea35c3b06dcd38e",
+    "src/data/oasis/nativePlaceTools.js": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e",
+    "src/data/opening/placements.js": "97083dc1afe216061cdeb914b559fb894235df51b1f1d982f4aa9ea53e145cbe",
+    "src/game/scenes/OpeningScene.js": "00865780845a2b9fa0b760d5db8d0229a8222ab9c902c96cfd2520d853bb3ceb",
+    "src/game/systems/AnimalCareWorkers.js": "1d47fe8e03e4df4cf39383b89da620161aa1104de36936c01983ff8e43f9037c",
+    "src/store/slices/oasisJourneySlice.js": "2f8b6d0a6a99b28ad278238a0c74ae647521f13a1688f4475ee17e0d30ef94e2",
+    "src/data/__tests__/animalCareCommands.test.js": "7bce3264b76fa9d95b0dce84f87335fcc74f8c8244453b1362d65ff3de068204",
+    "scripts/build-opening.mjs": "3c4bf3a130120ed80cbf6782fe7c3faec889893980356dfcdd525535e891e8de"
+  },
+  "fixtures": "Earlier Orchard pass and third page, draft taught words, controlled model/hear/replay dispatch and physical player-position fixtures; no actual lessons, audio ends or player browser input",
+  "walks": [
+    {
+      "keeper": "water",
+      "station": "source",
+      "ticks": 840,
+      "simulatedFrameMs": 50,
+      "visitedInOrder": [
+        "pastureroute",
+        "keepersyard",
+        "animalfeedstore"
+      ],
+      "midRouteJsonRestore": false,
+      "first": {
+        "map": "pastureroute",
+        "x": 37,
+        "y": 23,
+        "dir": "left"
+      },
+      "last": {
+        "map": "animalfeedstore",
+        "x": 12,
+        "y": 10,
+        "dir": "left"
+      },
+      "traceSha256": "bfdd8b4ee0bbc3fbd9edfe0ca12f4b4cc259db8906a0aeb660709b033158b97d",
+      "reservedAndFloorChecks": true
+    },
+    {
+      "keeper": "water",
+      "station": "site",
+      "ticks": 857,
+      "simulatedFrameMs": 50,
+      "visitedInOrder": [
+        "animalfeedstore",
+        "keepersyard",
+        "pastureroute"
+      ],
+      "midRouteJsonRestore": true,
+      "first": {
+        "map": "animalfeedstore",
+        "x": 12,
+        "y": 10,
+        "dir": "left"
+      },
+      "last": {
+        "map": "pastureroute",
+        "x": 37,
+        "y": 23,
+        "dir": "left"
+      },
+      "traceSha256": "06bd0d62397472409ac61ddd8a5ce85c747215bc797102e0fc1198fdb01767cf",
+      "reservedAndFloorChecks": true
+    },
+    {
+      "keeper": "gate",
+      "station": "site",
+      "ticks": 248,
+      "simulatedFrameMs": 50,
+      "visitedInOrder": [
+        "animalcareroom",
+        "keepersyard",
+        "animalstable"
+      ],
+      "midRouteJsonRestore": true,
+      "first": {
+        "map": "animalcareroom",
+        "x": 12,
+        "y": 10,
+        "dir": "left"
+      },
+      "last": {
+        "map": "animalstable",
+        "x": 14,
+        "y": 18,
+        "dir": "up"
+      },
+      "traceSha256": "9d68d281ab6650889388145a6ec55db8e999f97b0257bc72c144c3dae77cbdc0",
+      "reservedAndFloorChecks": true
+    },
+    {
+      "keeper": "gate",
+      "station": "home",
+      "ticks": 238,
+      "simulatedFrameMs": 50,
+      "visitedInOrder": [
+        "animalstable",
+        "keepersyard",
+        "animalcareroom"
+      ],
+      "midRouteJsonRestore": false,
+      "first": {
+        "map": "animalstable",
+        "x": 14,
+        "y": 18,
+        "dir": "up"
+      },
+      "last": {
+        "map": "animalcareroom",
+        "x": 12,
+        "y": 10,
+        "dir": "left"
+      },
+      "traceSha256": "7b8a8708ddae7e040727fa974a625d3d75356bf474918fe6f1aa1902384a18ba",
+      "reservedAndFloorChecks": true
+    }
+  ],
+  "finalKeeperPositions": {
+    "water": {
+      "map": "pastureroute",
+      "x": 37,
+      "y": 23,
+      "dir": "left"
+    },
+    "gate": {
+      "map": "animalcareroom",
+      "x": 12,
+      "y": 10,
+      "dir": "left"
+    }
+  },
+  "canonicalCollected": [
+    "water",
+    "gate"
+  ],
+  "canonicalWorked": [
+    "water",
+    "gate"
+  ],
+  "canonicalVerified": [
+    "water",
+    "gate"
+  ],
+  "canonicalReports": [
+    "water",
+    "gate"
+  ],
+  "earlierJourneysAndLearningUnchanged": true,
+  "checks": {
+    "tests": 138,
+    "files": 10,
+    "exitCode": 0,
+    "logSha256": "43a32de4cf0d5e153c3e22fd5b7660ba0d1f08ccaa6ab52cc3ccb97a3fe33c12"
+  },
+  "rootBuild": {
+    "id": "6e7d6a046c2d",
+    "precacheFiles": 3754,
+    "exitCode": 0,
+    "logSha256": "f5262cf8a7bd5315e5770ea0e80ddeda89a7528693bcc5972439ce40b44eca51"
+  },
+  "controls": "Redux command boundary and OpeningScene workers connected; player panels, forward road, teaching/trial and demo tools remain pending",
+  "nativeWordsRegistered": false,
+  "newVoicesGenerated": false,
+  "publicBrowserProof": false,
+  "normalBrowserProfiles": "not run",
+  "humanReview": "pending",
+  "fullRegression": "not run",
+  "releaseReady": false
+}

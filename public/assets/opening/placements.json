@@ -307,12 +307,14 @@
       "w": 240,
       "h": 48,
       "original": "scripts/build-animal-care-assets.py",
+      "frames": 3,
       "path": "assets/opening/animal-care-trough-full.png"
     },
     "animal-care-trough-low": {
       "w": 240,
       "h": 48,
       "original": "scripts/build-animal-care-assets.py",
+      "frames": 3,
       "path": "assets/opening/animal-care-trough-low.png"
     },
     "animal-care-uballigh": {

@@ -6460,6 +6460,20 @@
     "journey": {
       "animalCare": {
         "phase": "dispatch",
+        "keepers": {
+          "water": {
+            "map": "animalfeedstore",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6502,6 +6516,20 @@
     "journey": {
       "animalCare": {
         "phase": "working",
+        "keepers": {
+          "water": {
+            "map": "animalfeedstore",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6546,6 +6574,20 @@
     "journey": {
       "animalCare": {
         "phase": "working",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6590,6 +6632,20 @@
     "journey": {
       "animalCare": {
         "phase": "checking",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6636,6 +6692,20 @@
     "journey": {
       "animalCare": {
         "phase": "returning",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6684,6 +6754,20 @@
     "journey": {
       "animalCare": {
         "phase": "dispatch",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6735,6 +6819,20 @@
     "journey": {
       "animalCare": {
         "phase": "working",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalcareroom",
+            "x": 12,
+            "y": 10,
+            "dir": "left"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6787,6 +6885,20 @@
     "journey": {
       "animalCare": {
         "phase": "working",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalstable",
+            "x": 14,
+            "y": 18,
+            "dir": "up"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6839,6 +6951,20 @@
     "journey": {
       "animalCare": {
         "phase": "checking",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalstable",
+            "x": 14,
+            "y": 18,
+            "dir": "up"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6892,6 +7018,20 @@
     "journey": {
       "animalCare": {
         "phase": "reported",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalstable",
+            "x": 14,
+            "y": 18,
+            "dir": "up"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",
@@ -6947,6 +7087,20 @@
     "journey": {
       "animalCare": {
         "phase": "reported",
+        "keepers": {
+          "water": {
+            "map": "pastureroute",
+            "x": 37,
+            "y": 23,
+            "dir": "left"
+          },
+          "gate": {
+            "map": "animalstable",
+            "x": 14,
+            "y": 18,
+            "dir": "up"
+          }
+        },
         "inspected": [
           "sheep-trough",
           "pasture-sign",

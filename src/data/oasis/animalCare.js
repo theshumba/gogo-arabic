@@ -1,3 +1,4 @@
+import {freshAnimalCareKeepers,validateAnimalCareKeepers} from './animalCareWork.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {DEPARTURE_LINES} from './caravanDeparture.js';
 
@@ -48,7 +49,7 @@ export const ANIMAL_CARE_READING=[
  {id:'repair-action',models:['acKeeperRepair','acRepairNoun'],answer:'acKeeperRepair',words:['uslih','islah','bab'],hint:'Compare “I repair the gate” with the repair noun. Choose the action.'},
  {id:'repair-result',models:['acDoorBroken','acDoorRepaired'],answer:'acDoorRepaired',words:['bab','maksur','muslah'],hint:'The keeper has finished. Choose the complete example for the repaired gate.'},
 ];
-export const freshAnimalCare=()=>({phase:'idle',inspected:[],confirmed:[],turn:0,heard:false,models:[],supported:false,replayed:false,repetitions:0,practised:[],collected:[],worked:[],verified:[],reports:[],reported:false,readings:[],readingModels:{},returns:[],personal:null,discovery:false,attempts:[]});
+export const freshAnimalCare=()=>({phase:'idle',keepers:freshAnimalCareKeepers(),inspected:[],confirmed:[],turn:0,heard:false,models:[],supported:false,replayed:false,repetitions:0,practised:[],collected:[],worked:[],verified:[],reports:[],reported:false,readings:[],readingModels:{},returns:[],personal:null,discovery:false,attempts:[]});
 export const animalCareCase=s=>ANIMAL_CARE_CASES[s.reports.length]||null;
 export function animalCareTurn(s){
  const c=animalCareCase(s);if(!c)return null;
@@ -72,6 +73,7 @@ const clearTurn=s=>{s.heard=false;s.models=[];s.supported=false;s.replayed=false
 const clear=s=>{s.turn=0;clearTurn(s);};
 export function applyAnimalCareEvent(s,e,demo=false){
  if(!e)return;
+ if(e.type==='keeper-position'&&['water','gate'].includes(e.id)){s.keepers??=validateAnimalCareKeepers(undefined,s);s.keepers[e.id]={map:e.map,x:e.x,y:e.y,dir:e.dir};}
  if(e.type==='start'&&s.phase==='idle')s.phase='observing';
  if(e.type==='inspect'&&s.phase==='observing'&&ANIMAL_CARE_INSPECTIONS.some(i=>i.id===e.id&&i.map===e.map)){
   add(s.inspected,e.id);if(s.inspected.length===6){s.phase='talking';clear(s);}
@@ -137,7 +139,7 @@ export function validateAnimalCare(v){
   if(!step||!Number.isInteger(a.turn)||i>n||i===n&&v.phase==='talking'&&a.turn>v.turn||!step.choices.includes(a.selected)||!['selected','written'].includes(a.mode)||a.correct!==(a.selected===step.answer)||typeof a.supported!=='boolean'||a.mode==='selected'&&!a.supported||typeof a.token!=='string'||!a.token||a.token.length>160||tokens.has(a.token)||!Number.isFinite(a.at)||a.at<=0)fail();
   tokens.add(a.token);return {id:a.id,turn:a.turn,selected:a.selected,mode:a.mode,correct:a.correct,supported:a.supported,token:a.token,at:a.at,task:'familiar-observation-and-keeper-response'};
  });
- return {phase:v.phase,inspected,confirmed,turn:v.turn,heard:v.heard,models,supported:v.supported,replayed:v.replayed,repetitions:v.repetitions,practised,...Object.fromEntries(Object.entries(ordered).filter(([k])=>k!=='confirmed')),reported:v.reported,readings,readingModels,returns,personal:v.personal,discovery:v.discovery,attempts};
+ return {phase:v.phase,keepers:validateAnimalCareKeepers(v.keepers,v),inspected,confirmed,turn:v.turn,heard:v.heard,models,supported:v.supported,replayed:v.replayed,repetitions:v.repetitions,practised,...Object.fromEntries(Object.entries(ordered).filter(([k])=>k!=='confirmed')),reported:v.reported,readings,readingModels,returns,personal:v.personal,discovery:v.discovery,attempts};
 }
 export function animalCareObjective(map,s=freshAnimalCare(),facts={}){
  if(!['keepersyard','pastureroute','animalfeedstore','animalstable','animalcareroom','keeperhome'].includes(map))return null;

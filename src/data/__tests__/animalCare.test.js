@@ -165,6 +165,7 @@ describe('Animal care shared native scene construction',()=>{
  });
  it('projects contained trough changes and gate repair without removing the pen collision',()=>{
   const s=agree(observed()),low=getOpeningMap('pastureroute',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-trough');
+  expect(ANIMAL_CARE_ART['animal-care-trough-low'].frames).toBe(3);expect(ANIMAL_CARE_ART['animal-care-trough-full'].frames).toBe(3);
   expect(low).toMatchObject({asset:'animal-care-trough-low',width:80,height:48,frames:3,animated:true});collect(s);work(s);
   expect(getOpeningMap('pastureroute',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-trough').asset).toBe('animal-care-trough-full');
   const before=getOpeningMap('animalstable');verify(s);report(s);agree(s);collect(s);work(s);

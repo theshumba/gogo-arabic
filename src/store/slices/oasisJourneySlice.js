@@ -1,3 +1,5 @@
+import {freshAnimalCare,applyAnimalCareEvent} from '../../data/oasis/animalCare.js';
+import {canonicalAnimalCareCommand} from '../../data/oasis/animalCareCommands.js';
 import {rememberOrchard} from './openingSlice.js';
 import {freshOrchard,applyOrchardEvent,orchardOrder,ORCHARD_LOTS,ORCHARD_TALK_WORDS,ORCHARD_READING,writtenOrchardReply} from '../../data/oasis/orchard.js';
 import {rememberCanal} from './openingSlice.js';
@@ -49,6 +51,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  animalCareEvent(state,{payload}) {applyAnimalCareEvent(state.animalCare??=freshAnimalCare(),payload,IS_DEMO);},
+  resetDemoAnimalCare(state) {if(IS_DEMO)state.animalCare=freshAnimalCare();},
   orchardEvent(state,{payload}) {applyOrchardEvent(state.orchard??=freshOrchard(),payload,IS_DEMO);},
   resetDemoOrchard(state) {if(IS_DEMO)state.orchard=freshOrchard();},
   canalEvent(state,{payload}) {applyCanalEvent(state.water??=freshCanal(),payload,IS_DEMO);},
@@ -733,3 +737,6 @@ export const canalCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.canalEvent(canonical));const next=getState().oasisJourney.water;
  if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberCanal());
 };
+
+export const {resetDemoAnimalCare}=slice.actions;
+export const animalCareCommand=event=>(dispatch,getState)=>{const canonical=canonicalAnimalCareCommand(getState(),event,IS_DEMO);if(canonical)dispatch(slice.actions.animalCareEvent(canonical));};

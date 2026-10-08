@@ -9548,14 +9548,17 @@
       "arabicTask": "roots and word families",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-construction-and-saved-story; controls-route-audio-review-pending",
+      "status": "native-construction-saved-story-and-keeper-walking; player-panels-route-audio-review-pending",
       "nativeSource": "src/data/oasis/animalCare.js",
       "curriculumSource": "src/data/oasis/animalCareCurriculum.js",
       "save": "oasisJourney.animalCare",
       "evidence": "docs/complete-game/animal-care-groundwork-evidence.json",
       "storyPlayable": false,
       "constructionSource": "src/data/oasis/animalCarePlaces.js",
-      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "keeperSource": "src/game/systems/AnimalCareWorkers.js",
+      "commandSource": "src/data/oasis/animalCareCommands.js",
+      "keeperEvidence": "docs/complete-game/animal-care-work-evidence.json"
     },
     {
       "id": "farmland:workshops:trial",

@@ -1,3 +1,4 @@
+import {ANIMAL_CARE_WORKER_STATIONS} from '../src/data/oasis/animalCarePlaces.js';
 import {ANIMAL_CARE_ART} from '../src/data/oasis/animalCarePlaces.js';
 import {freshAnimalCare,applyAnimalCareEvent,validateAnimalCare} from '../src/data/oasis/animalCare.js';
 import {ORCHARD_ART} from '../src/data/oasis/orchardPlaces.js';
@@ -245,17 +246,18 @@ for(const dir of ['up','down','left','right'])for(const [fruit,orchard]of [['app
 await fs.writeFile(new URL('../docs/stills-complete-opening/states.json',import.meta.url),JSON.stringify(stillStates,null,2)+'\n');
 await fs.appendFile(new URL('CREDITS.txt',root),'Orchard: original native fruit trees, supported sorting and receiving benches, finite basket displays and distinct held grids from scripts/build-orchard-assets.py; six appended faceless costumes. Existing furniture and VectoRaith fronts retain provenance. Two authored conserved sorting requests, ten inspected word forms and twenty-five original models with 35 locally generated Majed development clips. External references inform work-row/path relationships without pixel copies or inferred owner approval. Qualified/native language/voice and owner review pending.\n');
 
-const careWater=freshAnimalCare();applyAnimalCareEvent(careWater,{type:'skip',id:'water-plan'},true);
+const careWater=freshAnimalCare();applyAnimalCareEvent(careWater,{type:'skip',id:'water-plan'},true);careWater.keepers.water={...ANIMAL_CARE_WORKER_STATIONS.water.source};
 const careCollected=structuredClone(careWater);applyAnimalCareEvent(careCollected,{type:'collect',id:'water',map:'animalfeedstore',supply:'water-jar'},true);
-const careChanged=structuredClone(careCollected);applyAnimalCareEvent(careChanged,{type:'work',id:'water',map:'pastureroute',supply:'water-jar'},true);
+const careChanged=structuredClone(careCollected);careChanged.keepers.water={...ANIMAL_CARE_WORKER_STATIONS.water.site};applyAnimalCareEvent(careChanged,{type:'work',id:'water',map:'pastureroute',supply:'water-jar'},true);
 const careChecked=structuredClone(careChanged);applyAnimalCareEvent(careChecked,{type:'verify',id:'water',map:'pastureroute',condition:'acWaterPresent'},true);
 const careGate=structuredClone(careChecked);applyAnimalCareEvent(careGate,{type:'report',id:'water',map:'keepersyard'},true);applyAnimalCareEvent(careGate,{type:'skip',id:'gate-plan'},true);
 const careKit=structuredClone(careGate);applyAnimalCareEvent(careKit,{type:'collect',id:'gate',map:'animalcareroom',supply:'repair-kit'},true);
-const careRepaired=structuredClone(careKit);applyAnimalCareEvent(careRepaired,{type:'work',id:'gate',map:'animalstable',supply:'repair-kit'},true);
+const careRepaired=structuredClone(careKit);careRepaired.keepers.gate={...ANIMAL_CARE_WORKER_STATIONS.gate.site};applyAnimalCareEvent(careRepaired,{type:'work',id:'gate',map:'animalstable',supply:'repair-kit'},true);
 const careDone=structuredClone(careRepaired);applyAnimalCareEvent(careDone,{type:'verify',id:'gate',map:'animalstable',condition:'acDoorRepaired'},true);applyAnimalCareEvent(careDone,{type:'report',id:'gate',map:'keepersyard'},true);
 const carePersonal=structuredClone(careDone);applyAnimalCareEvent(carePersonal,{type:'personal',id:'repair'},true);
 for(const [name,map,animalCare]of [['animal-care-water-assigned','animalfeedstore',careWater],['animal-care-water-stock-left','animalfeedstore',careCollected],['animal-care-keeper-water-at-site','pastureroute',careCollected],['animal-care-trough-filled','pastureroute',careChanged],['animal-care-trough-checked','pastureroute',careChecked],['animal-care-kit-assigned','animalcareroom',careGate],['animal-care-kit-stock-left','animalcareroom',careKit],['animal-care-keeper-kit-at-site','animalstable',careKit],['animal-care-gate-repaired','animalstable',careRepaired],['animal-care-reported','keepersyard',careDone],['animal-care-personal-repair','keeperhome',carePersonal]]){
- validateAnimalCare(animalCare);stillStates[name]={map,player:OPENING_PLACEMENTS.maps[map].start,journey:{animalCare}};
+ const snapshot=structuredClone(animalCare);if(name==='animal-care-keeper-water-at-site')snapshot.keepers.water={...ANIMAL_CARE_WORKER_STATIONS.water.site};if(name==='animal-care-keeper-kit-at-site')snapshot.keepers.gate={...ANIMAL_CARE_WORKER_STATIONS.gate.site};
+ validateAnimalCare(snapshot);stillStates[name]={map,player:OPENING_PLACEMENTS.maps[map].start,journey:{animalCare:snapshot}};
 }
 await fs.writeFile(new URL('../docs/stills-complete-opening/states.json',import.meta.url),JSON.stringify(stillStates,null,2)+'\n');
 await fs.appendFile(new URL('CREDITS.txt',root),'Animal care construction: original native keeper work stations, contained troughs, gates, complete-word diagrams and dedicated held supply grids from scripts/build-animal-care-assets.py; six appended faceless costumes. Sheep/cow idle cells and two word-card animals are unchanged native Kenmi frame cuts, retaining the existing web-use licence confirmation caveat. Existing native furniture, camel/horse cuts and VectoRaith fronts retain provenance. Ten inspected candidate word forms and twenty-eight original fictional models remain unregistered/unvoiced; no veterinary or feeding advice. Qualified/native and owner review pending. No external reference pixels bundled.\n');
