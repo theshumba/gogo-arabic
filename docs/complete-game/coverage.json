@@ -4570,6 +4570,30 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "councilConstruction": {
+      "story": "src/data/oasis/council.js",
+      "curriculum": "src/data/oasis/councilCurriculum.js",
+      "regionalCurriculum": "src/data/oasis/marketWorldCurriculum.js",
+      "sourcePresent": true,
+      "playable": false,
+      "placesBuilt": 0,
+      "plannedPlaces": 6,
+      "districtWordsAuthored": 20,
+      "newDefinitionsAuthored": 14,
+      "regionalWordsAuthored": 120,
+      "reviewedWords": 0,
+      "save": "bounded additive oasisJourney.council; older backups default it",
+      "evidence": "docs/complete-game/council-source-evidence.json",
+      "remaining": [
+        "six connected places, supported art and faceless cast",
+        "audio, public normal/demo controls and scene consequences",
+        "strict district trial and regional study lessons",
+        "Marketplace scholar, third page and native Farmland route",
+        "Firefox normal/demo/save/asset-recovery journeys",
+        "qualified/native, owner and real learner review"
+      ],
+      "releaseReady": false
+    },
     "evening": {
       "source": "src/data/oasis/eveningPlaces.js",
       "story": "src/data/oasis/evening.js",

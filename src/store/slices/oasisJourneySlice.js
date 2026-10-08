@@ -1,3 +1,4 @@
+import {freshCouncil,applyCouncilEvent,councilOrder,councilSpeaker,COUNCIL_TALK_WORDS,COUNCIL_READING,writtenCouncilReply} from '../../data/oasis/council.js';
 import {freshEvening,applyEveningEvent,eveningOrder,EVENING_READING,writtenEveningReply} from '../../data/oasis/evening.js';
 import {rememberEvening} from './openingSlice.js';
 import {freshExchange,applyExchangeEvent,exchangeOrder,EXCHANGE_READING,writtenExchangeReply} from '../../data/oasis/exchange.js';
@@ -41,6 +42,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  councilEvent(state,{payload}) {applyCouncilEvent(state.council??=freshCouncil(),payload,IS_DEMO);},
+  resetDemoCouncil(state) {if(IS_DEMO)state.council=freshCouncil();},
   eveningEvent(state,{payload}) {applyEveningEvent(state.evening??=freshEvening(),payload,IS_DEMO);},
   resetDemoEvening(state) {if(IS_DEMO)state.evening=freshEvening();},
   exchangeEvent(state,{payload}) {applyExchangeEvent(state.exchange??=freshExchange(),payload,IS_DEMO);},
@@ -621,3 +624,24 @@ export const eveningCommand=event=>(dispatch,getState)=>{
  dispatch(slice.actions.eveningEvent(canonical));const next=getState().oasisJourney.evening;
  if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberEvening());
 };
+
+export const councilCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.council||freshCouncil();
+ if(!event||!IS_DEMO&&!o.facts.eveningPassed)return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),request=councilOrder(s),speaker=councilSpeaker(s),r=COUNCIL_READING.find(r=>r.id===event.id);let allowed=false;
+ if(['start','report'].includes(event.type)&&o.map==='councilcourt')allowed=true;
+ if(event.type==='inspect'&&['stock','cart'].includes(event.id)&&o.map==='warehouse')allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&speaker&&o.map===speaker.map&&taught(COUNCIL_TALK_WORDS))allowed=true;
+ if(event.type==='propose'&&o.map==='councilroom'&&request&&taught(COUNCIL_TALK_WORDS))allowed=true;
+ if(event.type==='load'&&o.map==='warehouse'&&taught(COUNCIL_TALK_WORDS))allowed=true;
+ if(event.type==='send'&&o.map==='traderoad'&&taught(COUNCIL_TALK_WORDS))allowed=true;
+ if(event.type==='return'&&({council:'councilcourt',warehouse:'warehouse',kitchen:'provisionkitchen',court:'inncourt'})[event.id]===o.map)allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='contractroom'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='contractroom'&&taught(['wathiqa','tarikh','tawqi']))allowed=true;
+ if(event.type==='discover'&&o.map==='farmlandroad')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',id:event.id,turn:event.turn,selected:event.mode==='written'?writtenCouncilReply(s,event.text,{...NATIVE_WORDS}):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.councilEvent(canonical));
+};
+export const {resetDemoCouncil}=slice.actions;

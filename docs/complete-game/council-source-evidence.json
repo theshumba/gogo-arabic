@@ -1,0 +1,148 @@
+{
+  "scope": "construction source only; no Council scene, model audio, word lesson, district trial, scholar or third page registered yet",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "inspectedDefinitions": [
+    {
+      "id": "ittifaq",
+      "lemma": "اتفاق",
+      "inspectedCanonical": "اِتِّفَاق",
+      "selectedSense": "agreement",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "shart",
+      "lemma": "شرط",
+      "inspectedCanonical": "شَرْط",
+      "selectedSense": "condition",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "ardOffer",
+      "lemma": "عرض",
+      "inspectedCanonical": "عَرْض",
+      "selectedSense": "offer",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "qubul",
+      "lemma": "قبول",
+      "inspectedCanonical": "قَبُول",
+      "selectedSense": "acceptance",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "rafd",
+      "lemma": "رفض",
+      "inspectedCanonical": "رَفْض",
+      "selectedSense": "refusal",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "naql",
+      "lemma": "نقل",
+      "inspectedCanonical": "نَقْل",
+      "selectedSense": "transport",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "humula",
+      "lemma": "حمولة",
+      "inspectedCanonical": "حُمُولَة",
+      "selectedSense": "cargo",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "araba",
+      "lemma": "عربة",
+      "inspectedCanonical": "عَرَبَة",
+      "selectedSense": "cart",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "waqt",
+      "lemma": "وقت",
+      "inspectedCanonical": "وَقْت",
+      "selectedSense": "time",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "ghadan",
+      "lemma": "غدا",
+      "inspectedCanonical": "غَدًا",
+      "selectedSense": "tomorrow",
+      "pos": "adv",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "masafa",
+      "lemma": "مسافة",
+      "inspectedCanonical": "مَسَافَة",
+      "selectedSense": "distance",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "miqdar",
+      "lemma": "مقدار",
+      "inspectedCanonical": "مِقْدَار",
+      "selectedSense": "amount",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "muwafaqa",
+      "lemma": "موافقة",
+      "inspectedCanonical": "مُوَافَقَة",
+      "selectedSense": "approval",
+      "pos": "noun",
+      "review": "pending-native-review"
+    },
+    {
+      "id": "sharik",
+      "lemma": "شريك",
+      "inspectedCanonical": "شَرِيك",
+      "selectedSense": "business partner",
+      "pos": "noun",
+      "review": "pending-native-review"
+    }
+  ],
+  "nativeDefinitionsUnchanged": 260,
+  "regionalUnion": {
+    "firstFiveDistricts": 96,
+    "allSixAuthoredDistricts": 114,
+    "additionalReusedStudyWords": [
+      "ism",
+      "qalam",
+      "daftar",
+      "sabahTime",
+      "masa",
+      "tariq"
+    ],
+    "authoredTotal": 120,
+    "reviewed": 0
+  },
+  "checks": {
+    "unique": 62,
+    "files": 6,
+    "newCouncil": 19,
+    "result": "passed",
+    "command": "npx vitest run src/data/__tests__/council.test.js src/data/__tests__/evening.test.js src/services/__tests__/saveBackup.test.js src/services/__tests__/applySaveOpening.test.js src/store/__tests__/loadSave.test.js src/services/__tests__/saveManager.test.js"
+  },
+  "skipped": [
+    "Council Firefox journey, scenes and audio, not implemented yet",
+    "full regression suite",
+    "native and qualified language/audio review",
+    "owner scene review",
+    "real learner/device/controller/duration/transfer assessment"
+  ],
+  "publication": "local only; no push, deployment, purchase or subagent"
+}
