@@ -9,14 +9,14 @@ const nativeMaps=Object.fromEntries(Object.keys(ids).map(id=>[id,construction.ma
 const lexical=JSON.parse(readFileSync('docs/complete-game/bedouin-welcome-content-draft.json','utf8'));
 describe('registered Bedouin welcome places',()=>{
  it('registers the six places once and keeps the construction compiler idempotent',()=>{
-  expect(OPENING_PLACE_IDS).toHaveLength(164);expect(OPENING_PLACEMENTS.peopleRows).toHaveLength(150);expect(Object.keys(NATIVE_WORDS)).toHaveLength(361);
+  expect(OPENING_PLACE_IDS).toHaveLength(170);expect(OPENING_PLACEMENTS.peopleRows).toHaveLength(156);expect(Object.keys(NATIVE_WORDS)).toHaveLength(373);
   for(const id of Object.keys(ids))expect(OPENING_PLACE_IDS).toContain(id);
   for(const [id,map]of Object.entries(OPENING_PLACEMENTS.maps))expect(construction.maps[id]).toEqual(map);
   expect(construction.peopleRows).toEqual(OPENING_PLACEMENTS.peopleRows);
-  expect(new Set(construction.peopleRows).size).toBe(150);
+  expect(new Set(construction.peopleRows).size).toBe(156);
   expect(construction.peopleRows.slice(137,144)).toEqual(cast.map(([id])=>id));
   for(const [id,meta]of Object.entries(OPENING_PLACEMENTS.assets))if(id!=='people')expect(construction.assets[id]).toEqual(meta);
-  expect(Object.keys(construction.maps)).toHaveLength(164);expect(construction.peopleRows).toHaveLength(150);
+  expect(Object.keys(construction.maps)).toHaveLength(170);expect(construction.peopleRows).toHaveLength(156);
  });
  it('uses the actual six planned identities and seven distinct people',()=>{
   expect(Object.values(ids)).toEqual(['welcome-circle','tent-lane','host-tent','guest-tent','supply-tent','meeting-shelter'].map(id=>'bedouin_camp:welcome:'+id));

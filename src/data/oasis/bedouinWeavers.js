@@ -23,14 +23,14 @@ export const BEDOUIN_WEAVERS_LINES={
  cwSmooth:line('الْقُمَاشُ نَاعِمٌ.','The cloth is smooth.'),cwRough:line('الْقُمَاشُ خَشِنٌ.','The cloth is rough.'),
  cwHowMuchThread:line('كَمْ تَحْتَاجِينَ مِنَ الْخَيْطِ؟','How much thread do you need?'),
  cwMoreThread:line('أَحْتَاجُ إِلَى خَيْطٍ أَكْثَرَ.','I need more thread.'),cwLessThread:line('أَحْتَاجُ إِلَى خَيْطٍ أَقَلَّ.','I need less thread.'),
- cwWhatNeed:line('مَاذَا تَحْتَاجِينَ؟','What do you need?'),
+ wvWhatNeed:line('مَاذَا تَحْتَاجِينَ؟','What do you need?'),
  cwNeedDye:line('أَحْتَاجُ إِلَى صِبْغٍ.','I need dye.'),cwNeedThread:line('أَحْتَاجُ إِلَى خَيْطٍ.','I need thread.'),
  cwWhereWork:line('أَيْنَ نَعْمَلُ؟','Where do we work?'),
  cwAtLoom:line('نَعْمَلُ عِنْدَ النَّوْلِ.','We work at the loom.'),cwAtTent:line('نَعْمَلُ عِنْدَ الْخَيْمَةِ.','We work at the tent.'),
- cwReadyQuestion:line('هَلِ الطَّلَبُ جَاهِزٌ؟','Is the order ready?'),
- cwReady:line('الطَّلَبُ جَاهِزٌ.','The order is ready.'),cwNotReady:line('الطَّلَبُ لَيْسَ جَاهِزًا.','The order is not ready.'),
+ wvReadyQuestion:line('هَلِ الطَّلَبُ جَاهِزٌ؟','Is the order ready?'),
+ wvReady:line('الطَّلَبُ جَاهِزٌ.','The order is ready.'),cwNotReady:line('الطَّلَبُ لَيْسَ جَاهِزًا.','The order is not ready.'),
  cwCanMake:line('أَسْتَطِيعُ أَنْ أَصْنَعَ هَذَا الْقُمَاشَ.','I can make this cloth.'),
- cwRepeatFemale:line('أَعِيدِي، مِنْ فَضْلِكِ.','Please repeat.'),
+ wvRepeatFemale:line('أَعِيدِي، مِنْ فَضْلِكِ.','Please repeat.'),
  cwWhatFinished:line('مَاذَا صَنَعْنَا؟','What did we make?'),
  cwBlueCloth:line('صَنَعْنَا قُمَاشًا أَزْرَقَ.','We made blue cloth.'),cwRedCloth:line('صَنَعْنَا قُمَاشًا أَحْمَرَ.','We made red cloth.'),
  cwClothDry:line('الْقُمَاشُ جَافٌّ.','The cloth is dry.'),cwClothWet:line('الْقُمَاشُ مُبْتَلٌّ.','The cloth is wet.'),
@@ -46,10 +46,10 @@ export function bedouinWeaversConversation(s){
  const [design,otherDesign]=choice(s,'cwWantLines','cwWantSquares'),[material,otherMaterial]=choice(s,'cwWantWool','cwWantCotton'),[colour,otherColour]=choice(s,'cwWantBlue','cwWantRed'),[dye]=choice(s,'cwBlueDye','cwRedDye'),[thickness,otherThickness]=choice(s,'cwThick','cwThin'),[width,otherWidth]=choice(s,'cwWide','cwNarrow'),[quantity,otherQuantity]=choice(s,'cwMoreThread','cwLessThread'),[finished,otherFinished]=choice(s,'cwBlueCloth','cwRedCloth');
  return {
   'order-talk':{id:'order',map:'weaverscourt',person:'munimcoordinator',brief:bedouinWeaversRequest(s).brief,stage:'requested',after:'find-pattern',turns:[turn(bedouinWeaversRequest(s).model,design,otherDesign),turn('cwWhichMaterial',material,otherMaterial),turn(dye,'dpRepeat','shukran',{repeat:dye}),turn('cwWhichColour',colour,otherColour),turn('cwWhichDesign',design,otherDesign,{familiarWrite:true})]},
-  'pattern-talk':{id:'pattern',map:'weavingtent',person:'rabiapatternkeeper',stage:'compared',after:'find-thread',turns:[turn('cwDescribeCloth',thickness,otherThickness),turn('cwWidth',width,otherWidth),turn(thickness,'cwRepeatFemale','shukran',{repeat:thickness}),turn('cwDescribeCloth',thickness,otherThickness,{familiarWrite:true})]},
-  'thread-talk':{id:'thread',map:'clothshelter',person:'jalalthreadkeeper',stage:'supplied',after:'find-dyer',turns:[turn('cwWhichMaterial',material,otherMaterial),turn('cwHowMuchThread',quantity,otherQuantity),turn('cwWhatNeed','cwNeedThread','cwNeedDye'),turn('cwWhichMaterial',material,otherMaterial,{familiarWrite:true})]},
-  'dyer-talk':{id:'dyer',map:'dyerslane',person:'sundusdyer',stage:'clarified',after:'find-weaver',turns:[turn('cwWhichColour',colour,otherColour),turn(dye,'cwRepeatFemale','shukran',{repeat:dye}),turn('cwWhatNeed','cwNeedDye','cwNeedThread'),turn('cwWhichColour',colour,otherColour,{familiarWrite:true})]},
-  'weaver-talk':{id:'weaver',map:'weaverscourt',person:'haniyaweaver',stage:'agreed',after:'work-ready',turns:[turn('cwWhereWork','cwAtLoom','cwAtTent'),turn('cwReadyQuestion','cwReady','cwNotReady'),turn('cwCanMake','cwRepeatFemale','shukran',{repeat:'cwCanMake'}),turn('cwWhichDesign',design,otherDesign,{familiarWrite:true})]},
+  'pattern-talk':{id:'pattern',map:'weavingtent',person:'rabiapatternkeeper',stage:'compared',after:'find-thread',turns:[turn('cwDescribeCloth',thickness,otherThickness),turn('cwWidth',width,otherWidth),turn(thickness,'wvRepeatFemale','shukran',{repeat:thickness}),turn('cwDescribeCloth',thickness,otherThickness,{familiarWrite:true})]},
+  'thread-talk':{id:'thread',map:'clothshelter',person:'jalalthreadkeeper',stage:'supplied',after:'find-dyer',turns:[turn('cwWhichMaterial',material,otherMaterial),turn('cwHowMuchThread',quantity,otherQuantity),turn('wvWhatNeed','cwNeedThread','cwNeedDye'),turn('cwWhichMaterial',material,otherMaterial,{familiarWrite:true})]},
+  'dyer-talk':{id:'dyer',map:'dyerslane',person:'sundusdyer',stage:'clarified',after:'find-weaver',turns:[turn('cwWhichColour',colour,otherColour),turn(dye,'wvRepeatFemale','shukran',{repeat:dye}),turn('wvWhatNeed','cwNeedDye','cwNeedThread'),turn('cwWhichColour',colour,otherColour,{familiarWrite:true})]},
+  'weaver-talk':{id:'weaver',map:'weaverscourt',person:'haniyaweaver',stage:'agreed',after:'work-ready',turns:[turn('cwWhereWork','cwAtLoom','cwAtTent'),turn('wvReadyQuestion','wvReady','cwNotReady'),turn('cwCanMake','wvRepeatFemale','shukran',{repeat:'cwCanMake'}),turn('cwWhichDesign',design,otherDesign,{familiarWrite:true})]},
   'report-talk':{id:'report',map:'weaverscourt',person:'munimcoordinator',stage:'reported',after:'reported',turns:[turn('cwWhatFinished',finished,otherFinished),turn(finished,'dpRepeat','shukran',{repeat:finished}),turn('cwWhatState','cwClothDry','cwClothWet'),turn('cwWhichDesign',design,otherDesign,{familiarWrite:true})]},
  }[s.phase]||null;
 }

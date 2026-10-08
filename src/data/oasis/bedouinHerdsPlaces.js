@@ -44,6 +44,7 @@ export const BEDOUIN_HERDS_SPACES={
   art('herds-gate-route-board','camp-herds-route-board',45,28,3,1,{activity:'camp-herds-route',look:'Two horizontal lanes lead east. Their green marks differ in shape and their groups stand by different landmarks.'}),
   ...study('herdgate',34,31),...edge('herds-gate',[[18,16],[37,18],[8,24],[47,35]],[[6,9],[17,7],[38,7],[52,13],[17,36],[35,37]]),
   exit('herds-gate-welcome-return',4,28,'tentlane',65,31,'left'),
+  exit('herds-gate-weavers-road',55,32,'weaverscourt',7,27,'right',{requires:['campWelcomePassed','campHerdsPassed'],requiresMasterPage:'farmland',gateLabel:'the Weavers court'}),
   exit('herds-gate-route',55,28,'grazingroute',7,25,'right'),
  ],people:[person('rafiherdkeeper',27,25,'camp-herds-plan')]},
  grazingroute:{name:BEDOUIN_HERDS_NAMES.grazingroute,districtId:district,w:80,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:19,w:9,h:13},{x:71,y:16,w:9,h:20}],start:{x:28,y:25,dir:'up'},ground:paths(80,44,[[0,23,80,5],[12,18,68,5],[12,28,68,5],[32,11,8,26],[9,13,53,3]]),objects:[

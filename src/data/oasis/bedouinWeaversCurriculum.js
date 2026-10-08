@@ -1,4 +1,4 @@
-// Unregistered inspected lexical definitions. Qualified teaching and voice review remain pending.
+// Inspected lexical definitions for the connected cloth district. Qualified teaching and voice review remain pending.
 export const BEDOUIN_WEAVERS_WORDS={
   "suf": {
     "ar": "صُوفٌ",

@@ -1,0 +1,363 @@
+{
+  "status": "Connected local Weavers runtime checkpoint; complete public and normal journeys pending",
+  "counts": {
+    "sourcePlaces": 170,
+    "sourceArtDefinitions": 892,
+    "cast": 156,
+    "words": 373,
+    "trials": 27,
+    "masters": 4
+  },
+  "bundledArtEntries": 885,
+  "developmentModels": 972,
+  "parentSaveIntegrated": true,
+  "olderMissingLeafStartsFresh": true,
+  "story": {
+    "conversations": 6,
+    "correctReplies": 25,
+    "requiredReplays": 5,
+    "familiarWritesReadingProfiles": 6,
+    "comparisons": 5,
+    "returns": 6,
+    "changedRequestsKeepOriginalRevisions": true,
+    "normalRawTextStored": false
+  },
+  "trial": {
+    "words": 20,
+    "newDefinitions": 12,
+    "knownReuses": 8,
+    "requires": [
+      "campHerdsPassed",
+      "campWeaversReady"
+    ],
+    "strongPercent": 97,
+    "delayedIndependentRecallRequired": true,
+    "perfectAnswers": true,
+    "calmMode": true,
+    "roadRequires": [
+      "campWelcomePassed",
+      "campHerdsPassed",
+      "farmland manuscript page"
+    ],
+    "fifthScholarOrPage": false
+  },
+  "sourceSaveChecks": {
+    "checks": 8,
+    "scope": "Legacy missing leaf, real normal/demo slots and backup validators, request/work conservation, demo isolation and all preset validation. Partial states remain explicit source fixtures, not normal earned journeys."
+  },
+  "pagesBuild": {
+    "version": "12b9acbf25ec",
+    "precacheFiles": 4342,
+    "ownedHandle": "42401",
+    "terminalExitCode": 0
+  },
+  "tests": {
+    "passed": 6662,
+    "failed": 0,
+    "skipped": 11,
+    "files": 399,
+    "ownedHandle": "49646",
+    "terminalExitCode": 0,
+    "finalGuidanceChecks": {
+      "passed": 21,
+      "files": 3,
+      "ownedHandle": "29447",
+      "terminalExitCode": 0
+    },
+    "initialFailures": "Two obsolete unregistered-source assertions; missing real timers in the new UI test; a missing image-origin mock; 26 obsolete global count assertions across two regression runs. All corrected without skipping."
+  },
+  "mainStills": {
+    "views": 1111,
+    "addedViews": 144,
+    "inspectedNewViews": 12,
+    "remainingNewViewsToInspect": 132,
+    "ownedHandle": "21016",
+    "terminalExitCode": 0,
+    "fixture": "Twenty source/demo states per variant, with prior gates, teaching, model acknowledgements, approaches and clock minutes explicit. Not browser learning or walked player journeys. Report phones crop the distant display."
+  },
+  "preservation": {
+    "previousFiles": 3665,
+    "unchanged": 3662,
+    "changed": [
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "public/assets/opening/placements.json"
+    ],
+    "missing": [],
+    "all967EarlierMainViewsUnchanged": true,
+    "allEarlierVoiceBytesUnchanged": true,
+    "all150EarlierCastRowsPixelIdentical": true,
+    "allOwnerRecordsUnchanged": true,
+    "allThreeHistoricalWeaversStudiesUnchanged": true
+  },
+  "audioIdCorrection": {
+    "newDistinctIds": [
+      "wvWhatNeed",
+      "wvReady",
+      "wvRepeatFemale"
+    ],
+    "earlierCampClipsUnchanged": true,
+    "reason": "cwReady had different earlier Camp text; every new word/model is now checked against the registered clip text, and the generator rejects future overlap."
+  },
+  "buildCorrections": [
+    "Generate base supports before derived cargo crops, independent of sorted asset JSON.",
+    "Local voice and Firefox required their existing host permissions; no sudo or Chrome.",
+    "Root-base browser attempts stayed blank; the final build uses GH_PAGES=true and its actual public chapters pass."
+  ],
+  "publicPresetEvidence": "docs/complete-game/bedouin-weavers-presets-evidence.json",
+  "audioEvidence": "docs/complete-game/bedouin-weavers-audio-evidence.json",
+  "directedPortalDefinitions": [
+    {
+      "from": "bedouin_camp:weavers:weavers-court",
+      "to": "bedouin_camp:weavers:weaving-tent",
+      "kind": "native-door-or-path",
+      "portal": "weavers-weaving-front:door:10",
+      "arrival": {
+        "to": "weavingtent",
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weavers-court",
+      "to": "bedouin_camp:weavers:dye-store",
+      "kind": "native-door-or-path",
+      "portal": "weavers-dye-front:door:21",
+      "arrival": {
+        "to": "dyestore",
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weavers-court",
+      "to": "bedouin_camp:weavers:cloth-shelter",
+      "kind": "native-door-or-path",
+      "portal": "weavers-cloth-front:door:49",
+      "arrival": {
+        "to": "clothshelter",
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weavers-court",
+      "to": "bedouin_camp:weavers:weaver-tent",
+      "kind": "native-door-or-path",
+      "portal": "weavers-home-front:door:55",
+      "arrival": {
+        "to": "weavertent",
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weavers-court",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "weavers-court-herds-return",
+      "arrival": {
+        "to": "herdgate",
+        "x": 51,
+        "y": 28,
+        "dir": "left"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weavers-court",
+      "to": "bedouin_camp:weavers:dyers-lane",
+      "kind": "native-door-or-path",
+      "portal": "weavers-court-dye-lane",
+      "arrival": {
+        "to": "dyerslane",
+        "x": 7,
+        "y": 25,
+        "dir": "right"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:dyers-lane",
+      "to": "bedouin_camp:weavers:weavers-court",
+      "kind": "native-door-or-path",
+      "portal": "weavers-dye-court-return",
+      "arrival": {
+        "to": "weaverscourt",
+        "x": 62,
+        "y": 25,
+        "dir": "left"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weaving-tent",
+      "to": "bedouin_camp:weavers:weavers-court",
+      "kind": "native-door-or-path",
+      "portal": "weavers-weaving-return",
+      "arrival": {
+        "to": "weaverscourt",
+        "x": 10,
+        "y": 14,
+        "dir": "down"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:dye-store",
+      "to": "bedouin_camp:weavers:weavers-court",
+      "kind": "native-door-or-path",
+      "portal": "weavers-store-return",
+      "arrival": {
+        "to": "weaverscourt",
+        "x": 21,
+        "y": 14,
+        "dir": "down"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:cloth-shelter",
+      "to": "bedouin_camp:weavers:weavers-court",
+      "kind": "native-door-or-path",
+      "portal": "weavers-cloth-return",
+      "arrival": {
+        "to": "weaverscourt",
+        "x": 49,
+        "y": 14,
+        "dir": "down"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:weavers:weaver-tent",
+      "to": "bedouin_camp:weavers:weavers-court",
+      "kind": "native-door-or-path",
+      "portal": "weavers-home-return",
+      "arrival": {
+        "to": "weaverscourt",
+        "x": 55,
+        "y": 37,
+        "dir": "down"
+      },
+      "nativeFactsRequired": [],
+      "nativePageRequired": null,
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:weavers:weavers-court",
+      "kind": "native-door-or-path",
+      "portal": "herds-gate-weavers-road",
+      "arrival": {
+        "to": "weaverscourt",
+        "x": 7,
+        "y": 27,
+        "dir": "right"
+      },
+      "nativeFactsRequired": [
+        "campWelcomePassed",
+        "campHerdsPassed"
+      ],
+      "nativePageRequired": "farmland",
+      "demoRequires": "built-and-safe",
+      "source": "src/data/opening/placements.js"
+    }
+  ],
+  "fullPublicJourneys": 0,
+  "normalLearnerJourneys": 0,
+  "normalProfiles": {
+    "reader": "pending",
+    "letters": "pending",
+    "beginner": "pending"
+  },
+  "humanLanguageVoiceSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "sourceHashes": {
+    "scripts/verify-bedouin-weavers-presets.mjs": "714d37a4e3f8870dc7cee1fec876f107c51d8d7520f559249c97c6b8b8a41ee6",
+    "scripts/bedouin-weavers-public-helpers.mjs": "dac9abaccfe6ce78ee57d37074f2891bdb74a1be1194b59af90649d98d35f664",
+    "src/components/Opening/BedouinWeaversMoment.jsx": "44dbaf48a1959ac7c82630e3f0bbea278c939d3bb625c45884f270f366a7f9e6",
+    "src/components/Opening/OpeningWorld.jsx": "4c4ba5319e6918615de0cba1266649c20a413da6c7fbf97a99cf236331bc0a36",
+    "src/data/oasis/bedouinWeavers.js": "e2d98a15e391d8530f2115ff10051abc61a3570ac8e8cd94b63ebbf20a843eed",
+    "src/data/oasis/bedouinWeaversDemo.js": "053c7b45f8a8d13188e7b1e60a4579a947ad267b9b213643528b402fd6215136",
+    "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+    "docs/complete-game/bedouin-weavers-registered-language-review.json": "fc424c050f01989f01961538dc48d15181b502df1cdd9d73e590328252733c0b",
+    "scripts/record-bedouin-weavers-integration.py": "6af4d1af0912d176362d1c49ebd8b0a12fc3202aa106b514ab422cb1169f38c1",
+    "scripts/build-road-audio.mjs": "25980d512fb645038c7846e9d45618f6bf605a7496b73bc4d5d01e8e1b7ec79b",
+    "scripts/build-opening.mjs": "1bbf4501c6bf619e0259617627f0c82ab7e133a2b2189545b8ebe9b8972ed5df",
+    "scripts/build-opening-assets.py": "31471f85dc7242df16f5074f96ff2533ecb37648a25a254fa4dcffc8cfa80ae2",
+    "scripts/build-bedouin-weavers-assets.py": "12dfa85e3a4734bb66d8443a6f7ff23cb99a3c6a925f340f51f277fcd93f92cd",
+    "scripts/bedouin-weavers-still-recipes.mjs": "11368995d9074b6bebb5f7c78d9be83f7a9eb60ddec869e4152bea91a3dd960e",
+    "scripts/opening-audio-manifest.mjs": "2807d6ef199caf42825cf12d359adf0eeaf92decdcd250738d05255a80223d95",
+    "src/data/oasis/journey.js": "e2fb691d7a1059520da8e2487568629a5b8ddd36f468f276e3be6066957ec30f",
+    "src/data/oasis/roadCurriculum.js": "0ce88895dfc11bb7005e030acd6e3558d8de596826d619208c1807ce09b90bb8",
+    "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+    "src/data/oasis/bedouinHerds.js": "d68c639b650e6e12f0bcbf0fbc1b60671494d13f5409c4f69b8e6eead7b54ef8",
+    "src/data/oasis/bedouinHerdsPlaces.js": "8fea88f395ac4266a682d794fde11053685283677aed1fd27842dcabdfcb64f5",
+    "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+    "src/data/opening/audioModels.json": "f27b20bd31e5a318a275be5dc85c7898d6d6ea3ce90cbd4c70bac3625f9a1bc4",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+    "src/store/slices/openingSlice.js": "59c3af12cefaa5d85772d5f375cca2307dd1f6a79b75b4c8d328cb6e3feb78a4",
+    "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+    "src/components/Opening/NativeWord.jsx": "1fadf143d6535e288e7a23230f1072e43ab8fdde227386e621ea5818e9132558",
+    "src/store/slices/__tests__/bedouinWeaversSave.test.js": "01b2a49dd3f0a54c11348a4f56d38f221c62d2855119e813b6d5c8adcdc1dcd7",
+    "src/components/Opening/BedouinWeaversMoment.test.jsx": "c58c9c0b52e46f05a50ed9d427b6c1c5f51cdcee953b4a0c5231fb86aff7a5ba",
+    "src/game/scenes/__tests__/OpeningScene.bedouinWeavers.test.js": "76f04a2aa4ea8d50ed22748c685950359ebea6b1f1572ab4b2a592328d06cb47",
+    "src/data/__tests__/bedouinWeaversTrial.test.js": "3ebcc3154fe0c896e38d4d2e0d114a4a33324914fc84f36807c6a497f3cc60ff"
+  },
+  "inspectedMainImageHashes": {
+    "weaverscourt-phone.png": "fe3b9c7d99ff515ce7b28bb8db41d3e8a8d6af19b6723c486e0fd876139f4679",
+    "dyerslane-phone.png": "ecde211ebfc068c3042600befb430ad7a97cb412dcb9b04ec4c1599e3dfce31b",
+    "weavingtent-phone.png": "0e31a6ca8370db67c8aba6547f9c7ea965678ce2b95d014a01acc4596d7e4075",
+    "dyestore-phone.png": "f4b07146cd8d0acb11c5cd9cb83bae65fbaeab1145fadd4a2697143990eb637e",
+    "clothshelter-phone.png": "9596ffa01035b470db53f31163a87a7913dc7c163c023e06ff8c938a919a3f93",
+    "weavertent-phone.png": "95c86d793595d383cd183805c0f7ed8e2f1143e674bc3f1cde5d19a8d90fda7a",
+    "camp-weavers-stripes-partialWeave-phone.png": "4b96a6059e1e47cf8aac379b86e9735ce7b8b84e31a732c438337beaa8425ef7",
+    "camp-weavers-stripes-dry-phone.png": "cc271ca3b623ac2b6a7729785ecdf4f452501640fb18149053bdc73d2392e7e5",
+    "camp-weavers-stripes-atReport-phone.png": "c24b99962d621c61f33730f11586523090d2325414c1de4c82d7058cb8749ddc",
+    "camp-weavers-checks-partialWeave-phone.png": "b75042dbfd11f1471e00d5c248405e7edea237bafee98455f9f11b8fd9e0358d",
+    "camp-weavers-checks-dry-phone.png": "e90ee103f60784cd533adc035e3288d6d7e82e589505f880355fa21f4325dc9c",
+    "camp-weavers-checks-atReport-phone.png": "c24b99962d621c61f33730f11586523090d2325414c1de4c82d7058cb8749ddc"
+  },
+  "generatedPreviewOutputs": "Native art/audio, compiled placements/model metadata and still output remain local build products; source builders, review declarations and evidence are the local commit scope."
+}

@@ -1,3 +1,4 @@
+import {BEDOUIN_WEAVERS_DISTRICT} from './bedouinWeaversCurriculum.js';
 import {BEDOUIN_HERDS_DISTRICT} from './bedouinHerdsCurriculum.js';
 import {BEDOUIN_WELCOME_DISTRICT} from './bedouinWelcomeCurriculum.js';
 import {FARM_HARVEST_DISTRICT} from './harvestCurriculum.js';
@@ -29,7 +30,8 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
-  campHerds:{...BEDOUIN_HERDS_DISTRICT,fact:'campHerdsPassed',requires:['campWelcomePassed','campHerdsReady'],gate:'campWelcomePassed',title:'Rafi’s Herds trial',label:'Herds',storyMessage:'Clarify the chosen group’s shape and position, agree the supplies and guide, follow its actual arrival, inspect and report it, then compare the four familiar examples first.',after:'The chosen group and your word work are remembered. Revisit the guide, marked bays and group still waiting at home.'},
+  campWeavers:{...BEDOUIN_WEAVERS_DISTRICT,fact:'campWeaversPassed',requires:['campHerdsPassed','campWeaversReady'],gate:'campHerdsPassed',title:'Munim’s Weavers trial',label:'Weavers',storyMessage:'Clarify the material, design and supplies, agree with the dyer and weaver, inspect and report the finished cloth, then remember the five familiar sample comparisons first.',after:'The finished cloth and your word work are remembered. Return to the makers and supported samples, or follow the western path to Herds.'},
+  campHerds:{...BEDOUIN_HERDS_DISTRICT,fact:'campHerdsPassed',requires:['campWelcomePassed','campHerdsReady'],gate:'campWelcomePassed',title:'Rafi’s Herds trial',label:'Herds',storyMessage:'Clarify the chosen group’s shape and position, agree the supplies and guide, follow its actual arrival, inspect and report it, then compare the four familiar examples first.',after:'The chosen group and your word work are remembered. From the herd gate, follow the lower eastern path to the Weavers court, or revisit the guide, marked bays and group still waiting at home.'},
   campWelcome:{...BEDOUIN_WELCOME_DISTRICT,fact:'campWelcomePassed',requires:['farmlandMasterPassed','campWelcomeReady'],gate:'farmlandMasterPassed',title:'Sahm’s welcome trial',label:'Camp welcome',storyMessage:'Describe and invite the guest, find the maker, let him secure the shade, report the guest’s arrival and compare the four familiar examples first.',after:'The Camp welcome and your word work are remembered. Follow Tent Lane east to the herd gate, revisit the readers and shade, or return to Farmland.'},
   farmlandMaster:{words:FARMLAND_WORLD_WORDS,strong:.97,fact:'farmlandMasterPassed',requires:FARMLAND_WORLD_FACTS,gate:'harvestPassed',title:'Akram’s Farmland scholar challenge',label:'Farmland scholar',storyMessage:'Pass all six Farmland district trials before meeting this world challenge.',after:'The Farmland scholar challenge is passed. Collect the fourth manuscript page from Akram’s folio in the Seed library. Return to the Farmland people and their work whenever you like.'},
   harvest:{...FARM_HARVEST_DISTRICT,fact:'harvestPassed',requires:['farmWorkshopsPassed','harvestReady'],gate:'farmWorkshopsPassed',title:'Fathi’s Harvest trial',label:'Harvest',storyMessage:'Inspect the six supported places, agree the shared plan and assign all three roles, gather and carry the three portions, keep one in the barn, prepare and serve two, check and report the meal, then study the four cooperation and sequence examples.',after:'The shared meal, barn reserve and your word work are remembered. Return to the team, library or camp road.'},
@@ -63,6 +65,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  campWeavers:{id:'munimcoordinator',activity:'camp-weavers-plan',map:'weaverscourt',trial:true},
   campHerds:{id:'rafiherdkeeper',activity:'camp-herds-plan',map:'herdgate',trial:true},
   campWelcome:{id:'sahmhost',activity:'camp-welcome-host',map:'hosttent',trial:true},
   farmlandMaster:{id:'harvest-scholar-folio',activity:'farmland-scholar',map:'seedlibrary',trial:true},

@@ -6,7 +6,7 @@ BUILDER='scripts/build-bedouin-weavers-assets.py'
 
 def generate(data, art_root):
     dest=Path(art_root);dest.mkdir(parents=True,exist_ok=True);p=data['palette']
-    for key,meta in data['assets'].items():
+    for key,meta in sorted(data['assets'].items(),key=lambda pair:bool(pair[1].get('derive'))):
         if not key.startswith('camp-weavers-'):continue
         assert meta.get('original')==BUILDER,key
         name=key.removeprefix('camp-weavers-')

@@ -1,0 +1,183 @@
+{
+  "publicBuild": true,
+  "buildVersion": "12b9acbf25ec",
+  "developmentHooksAbsent": true,
+  "browser": "Firefox",
+  "canvas": true,
+  "presets": [
+    {
+      "id": "order",
+      "variant": "stripes",
+      "phase": "order-talk",
+      "work": "idle"
+    },
+    {
+      "id": "pattern",
+      "variant": "stripes",
+      "phase": "pattern-talk",
+      "work": "idle"
+    },
+    {
+      "id": "thread",
+      "variant": "stripes",
+      "phase": "thread-talk",
+      "work": "idle"
+    },
+    {
+      "id": "dyer",
+      "variant": "stripes",
+      "phase": "dyer-talk",
+      "work": "idle"
+    },
+    {
+      "id": "weaver",
+      "variant": "stripes",
+      "phase": "weaver-talk",
+      "work": "idle"
+    },
+    {
+      "id": "supplies",
+      "variant": "stripes",
+      "phase": "working",
+      "work": "fetch-thread"
+    },
+    {
+      "id": "loom",
+      "variant": "stripes",
+      "phase": "working",
+      "work": "weave"
+    },
+    {
+      "id": "drying",
+      "variant": "stripes",
+      "phase": "working",
+      "work": "drying"
+    },
+    {
+      "id": "inspection",
+      "variant": "stripes",
+      "phase": "working",
+      "work": "await-inspection"
+    },
+    {
+      "id": "report",
+      "variant": "stripes",
+      "phase": "report-talk",
+      "work": "return-report"
+    },
+    {
+      "id": "remembered",
+      "variant": "stripes",
+      "phase": "reported",
+      "work": "reported"
+    },
+    {
+      "id": "order",
+      "variant": "checks",
+      "phase": "order-talk",
+      "work": "idle"
+    },
+    {
+      "id": "pattern",
+      "variant": "checks",
+      "phase": "pattern-talk",
+      "work": "idle"
+    },
+    {
+      "id": "thread",
+      "variant": "checks",
+      "phase": "thread-talk",
+      "work": "idle"
+    },
+    {
+      "id": "dyer",
+      "variant": "checks",
+      "phase": "dyer-talk",
+      "work": "idle"
+    },
+    {
+      "id": "weaver",
+      "variant": "checks",
+      "phase": "weaver-talk",
+      "work": "idle"
+    },
+    {
+      "id": "supplies",
+      "variant": "checks",
+      "phase": "working",
+      "work": "fetch-thread"
+    },
+    {
+      "id": "loom",
+      "variant": "checks",
+      "phase": "working",
+      "work": "weave"
+    },
+    {
+      "id": "drying",
+      "variant": "checks",
+      "phase": "working",
+      "work": "drying"
+    },
+    {
+      "id": "inspection",
+      "variant": "checks",
+      "phase": "working",
+      "work": "await-inspection"
+    },
+    {
+      "id": "report",
+      "variant": "checks",
+      "phase": "report-talk",
+      "work": "return-report"
+    },
+    {
+      "id": "remembered",
+      "variant": "checks",
+      "phase": "reported",
+      "work": "reported"
+    }
+  ],
+  "firstReplies": [
+    {
+      "variant": "stripes",
+      "turn": 1,
+      "normalEvidenceEmpty": true,
+      "actualMutedMediaEnds": true,
+      "reload": true
+    },
+    {
+      "variant": "checks",
+      "turn": 1,
+      "normalEvidenceEmpty": true,
+      "actualMutedMediaEnds": true,
+      "reload": true
+    }
+  ],
+  "scopedResetPreservesEarlierJourney": true,
+  "normalLocalStorageUnchanged": true,
+  "normalIndexedDBPreservation": "not exercised",
+  "fullStoryJourneys": 0,
+  "normalJourneys": 0,
+  "sourceHashes": {
+    "scripts/verify-bedouin-weavers-presets.mjs": "714d37a4e3f8870dc7cee1fec876f107c51d8d7520f559249c97c6b8b8a41ee6",
+    "scripts/bedouin-weavers-public-helpers.mjs": "dac9abaccfe6ce78ee57d37074f2891bdb74a1be1194b59af90649d98d35f664",
+    "src/components/Opening/BedouinWeaversMoment.jsx": "44dbaf48a1959ac7c82630e3f0bbea278c939d3bb625c45884f270f366a7f9e6",
+    "src/components/Opening/OpeningWorld.jsx": "4c4ba5319e6918615de0cba1266649c20a413da6c7fbf97a99cf236331bc0a36",
+    "src/data/oasis/bedouinWeavers.js": "e2d98a15e391d8530f2115ff10051abc61a3570ac8e8cd94b63ebbf20a843eed",
+    "src/data/oasis/bedouinWeaversDemo.js": "053c7b45f8a8d13188e7b1e60a4579a947ad267b9b213643528b402fd6215136",
+    "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f"
+  },
+  "errors": [],
+  "failed": [],
+  "releaseReady": false,
+  "recording": {
+    "ownedHandle": "81541",
+    "terminalExitCode": 0,
+    "scope": "All 22 public demo presets, two actual first replies/reloads and scoped reset; no full story, normal profile, trial, physical route or IndexedDB proof."
+  },
+  "inspectedImages": {
+    "checks-first-reply.png": "3784cb0e7bec6b97559cae4baa651fe663c9af304759200992a300f642b45cd8",
+    "stripes-first-reply.png": "331501abde2ca6bb8ee72730dc931468b534746803a1ed6be2b06585d6ba8f8f"
+  }
+}

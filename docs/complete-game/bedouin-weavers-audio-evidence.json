@@ -1,0 +1,432 @@
+{
+  "browser": "Firefox",
+  "actualMediaPlayback": true,
+  "muted": true,
+  "playbackRate": 4,
+  "clipsDecodedAndEnded": 59,
+  "source": "Generated macOS Majed development voice; per-clip provenance in source manifests",
+  "nativeHumanReview": "pending",
+  "base": "http://127.0.0.1:3166/gogo-arabic",
+  "clips": [
+    {
+      "id": "suf",
+      "duration": 0.796145,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/suf.wav"
+    },
+    {
+      "id": "qutn",
+      "duration": 0.538413,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/qutn.wav"
+    },
+    {
+      "id": "nawl",
+      "duration": 0.544308,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/nawl.wav"
+    },
+    {
+      "id": "tasmeem",
+      "duration": 0.903583,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/tasmeem.wav"
+    },
+    {
+      "id": "sameek",
+      "duration": 0.945669,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/sameek.wav"
+    },
+    {
+      "id": "raqeeq",
+      "duration": 0.917823,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/raqeeq.wav"
+    },
+    {
+      "id": "naaim",
+      "duration": 0.880998,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/naaim.wav"
+    },
+    {
+      "id": "khashin",
+      "duration": 0.684354,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/khashin.wav"
+    },
+    {
+      "id": "arid",
+      "duration": 0.859909,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/arid.wav"
+    },
+    {
+      "id": "aqall",
+      "duration": 0.616327,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/aqall.wav"
+    },
+    {
+      "id": "akthar",
+      "duration": 0.604898,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/akthar.wav"
+    },
+    {
+      "id": "sibgh",
+      "duration": 0.819365,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/sibgh.wav"
+    },
+    {
+      "id": "cwWhichDesign",
+      "duration": 2.196009,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWhichDesign.wav"
+    },
+    {
+      "id": "cwWantLines",
+      "duration": 1.498277,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWantLines.wav"
+    },
+    {
+      "id": "cwWantSquares",
+      "duration": 1.684082,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWantSquares.wav"
+    },
+    {
+      "id": "cwRequestLines",
+      "duration": 4.516871,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwRequestLines.wav"
+    },
+    {
+      "id": "cwRequestSquares",
+      "duration": 5.0161,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwRequestSquares.wav"
+    },
+    {
+      "id": "cwWhichMaterial",
+      "duration": 2.184399,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWhichMaterial.wav"
+    },
+    {
+      "id": "cwWantWool",
+      "duration": 1.208073,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWantWool.wav"
+    },
+    {
+      "id": "cwWantCotton",
+      "duration": 1.242857,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWantCotton.wav"
+    },
+    {
+      "id": "cwWhichColour",
+      "duration": 1.720136,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWhichColour.wav"
+    },
+    {
+      "id": "cwWantBlue",
+      "duration": 1.869841,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWantBlue.wav"
+    },
+    {
+      "id": "cwWantRed",
+      "duration": 1.823401,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWantRed.wav"
+    },
+    {
+      "id": "cwBlueDye",
+      "duration": 1.809206,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwBlueDye.wav"
+    },
+    {
+      "id": "cwRedDye",
+      "duration": 1.774376,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwRedDye.wav"
+    },
+    {
+      "id": "cwDescribeCloth",
+      "duration": 1.318912,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwDescribeCloth.wav"
+    },
+    {
+      "id": "cwThick",
+      "duration": 1.812245,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwThick.wav"
+    },
+    {
+      "id": "cwThin",
+      "duration": 1.789025,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwThin.wav"
+    },
+    {
+      "id": "cwWidth",
+      "duration": 1.86458,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWidth.wav"
+    },
+    {
+      "id": "cwWide",
+      "duration": 1.754195,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWide.wav"
+    },
+    {
+      "id": "cwNarrow",
+      "duration": 1.812245,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwNarrow.wav"
+    },
+    {
+      "id": "cwTexture",
+      "duration": 2.03873,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwTexture.wav"
+    },
+    {
+      "id": "cwSmooth",
+      "duration": 1.777415,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwSmooth.wav"
+    },
+    {
+      "id": "cwRough",
+      "duration": 1.603265,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwRough.wav"
+    },
+    {
+      "id": "cwHowMuchThread",
+      "duration": 2.305624,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwHowMuchThread.wav"
+    },
+    {
+      "id": "cwMoreThread",
+      "duration": 2.346122,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwMoreThread.wav"
+    },
+    {
+      "id": "cwLessThread",
+      "duration": 2.363447,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwLessThread.wav"
+    },
+    {
+      "id": "wvWhatNeed",
+      "duration": 1.57424,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/wvWhatNeed.wav"
+    },
+    {
+      "id": "cwNeedDye",
+      "duration": 1.788844,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwNeedDye.wav"
+    },
+    {
+      "id": "cwNeedThread",
+      "duration": 1.661134,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwNeedThread.wav"
+    },
+    {
+      "id": "cwWhereWork",
+      "duration": 1.092562,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWhereWork.wav"
+    },
+    {
+      "id": "cwAtLoom",
+      "duration": 1.800091,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwAtLoom.wav"
+    },
+    {
+      "id": "cwAtTent",
+      "duration": 1.869932,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwAtTent.wav"
+    },
+    {
+      "id": "wvReadyQuestion",
+      "duration": 1.636463,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/wvReadyQuestion.wav"
+    },
+    {
+      "id": "wvReady",
+      "duration": 1.452426,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/wvReady.wav"
+    },
+    {
+      "id": "cwNotReady",
+      "duration": 2.183855,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwNotReady.wav"
+    },
+    {
+      "id": "cwCanMake",
+      "duration": 3.210975,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwCanMake.wav"
+    },
+    {
+      "id": "wvRepeatFemale",
+      "duration": 1.92839,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/wvRepeatFemale.wav"
+    },
+    {
+      "id": "cwWhatFinished",
+      "duration": 1.388481,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWhatFinished.wav"
+    },
+    {
+      "id": "cwBlueCloth",
+      "duration": 2.305442,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwBlueCloth.wav"
+    },
+    {
+      "id": "cwRedCloth",
+      "duration": 2.259002,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwRedCloth.wav"
+    },
+    {
+      "id": "cwClothDry",
+      "duration": 1.638095,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwClothDry.wav"
+    },
+    {
+      "id": "cwClothWet",
+      "duration": 1.591655,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwClothWet.wav"
+    },
+    {
+      "id": "cwWhatState",
+      "duration": 1.806531,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwWhatState.wav"
+    },
+    {
+      "id": "cwThisWool",
+      "duration": 1.218503,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwThisWool.wav"
+    },
+    {
+      "id": "cwThisCotton",
+      "duration": 1.067574,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwThisCotton.wav"
+    },
+    {
+      "id": "cwThreadMore",
+      "duration": 1.556327,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwThreadMore.wav"
+    },
+    {
+      "id": "cwThreadLess",
+      "duration": 1.544717,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwThreadLess.wav"
+    },
+    {
+      "id": "cwLong",
+      "duration": 1.800635,
+      "ended": true,
+      "source": "http://127.0.0.1:3166/gogo-arabic/assets/opening/audio/cwLong.wav"
+    }
+  ],
+  "recording": {
+    "ownedHandle": "71781",
+    "terminalExitCode": 0,
+    "scope": "Actual muted 4x Firefox decoding/ends at the local prefixed media URLs; not a dialogue, learner or pronunciation assessment. The clip proof preceded the final Pages-prefix app rebuild; all clip bytes are identical."
+  },
+  "clipHashes": {
+    "suf": "8ae1a22a87208b3d76a4822e1391305bf44aa68bd886680b1f8889e9b8052686",
+    "qutn": "85bbfbb23385b48b284f9ae6ba2cc1fbf0b70ccf13f4322a48f9ba46e4dce2e8",
+    "nawl": "2e660d380b7cd4d48854aa8011d0aa24572c1a47e8883578649e5680ca9f6d1d",
+    "tasmeem": "2bd2a59525471b390aa02e9651bfe47ef9db84d89255b0d5f472a538edc7ac84",
+    "sameek": "83b135216987a68ca53b76cad62933f5f226627902c4ee3ff916031c85d8502f",
+    "raqeeq": "84768e93cc7941f7bfc38104aee5540491ca26d60dffed92bc744d3d257a4d03",
+    "naaim": "28c9697e58d8400c0186f049f733cdcef29497bc5381acd626673594ec7c3e7d",
+    "khashin": "92d368297134054fbccb5c9980e3be234f4edf286be6f8919c8850d2577f96f9",
+    "arid": "01b7e1f2fe221040f8bc27b2c3a94837933c76bbb30f3e7dac3e2e3726027339",
+    "aqall": "3589c38a23da81171f37b8126a474987c65323c3da10c96e39280126fd7bfc60",
+    "akthar": "6539f06a76c3859cd16d96085d6d9e551af86702cc453243ce41acf1dc5e316f",
+    "sibgh": "2e0a4bd16d9051954ff279f262b30b7ab5230d1a15bb831c2b858ef0d26076c1",
+    "cwWhichDesign": "89db7b4e39948601b70ceeb72d5581a73642bcfd27797ae04e03ff1604b91ea3",
+    "cwWantLines": "a5d35b12e30ae9deb6f343b0e56b49f8d9a7c9e8074fd2ca550b5be92900277a",
+    "cwWantSquares": "4eba899ba7aa0feed8296220969dfe9b840bbd5281baf08d06e98cdb754574de",
+    "cwRequestLines": "c7c865258a0a36f6f07b4395b30672ad93f9d5aa824cd54faa492e76c67ae0c8",
+    "cwRequestSquares": "08153fd93dff3b1b17e5b4bdd47e14eaae8c7d1966e2af77d52c26590bd20bcd",
+    "cwWhichMaterial": "28ede6bf310fd20c801e2045e72734bcb84408224e1fc6cd40747ef2ceb40ab8",
+    "cwWantWool": "96c574e6ae69adf9662b6c04ed9cef563d5de2c9c8847131684a455c9c6f578b",
+    "cwWantCotton": "77da6d79c80aba65efb824c80512c35c7b31f94393bac945886c89b625b6978f",
+    "cwWhichColour": "fa5397ef097314b8ab02e313b25c9018b230398d302f97158f5e312b57dc0c0f",
+    "cwWantBlue": "0ce81e49665c72244dc90ed54efbd2fd1d01d28d481ad866c4b2800ba653f8a0",
+    "cwWantRed": "09d2e39853941591fd45837098c7eb50ccac6fd93845545cd1168a282ea1a67d",
+    "cwBlueDye": "6c6a5ff2d28f9f50aae2a573028cf5833c39d47c64255274bb52d4df72bfd9d5",
+    "cwRedDye": "b526cb296a01d6a9e7558e6ee1aef60e50fc937994f76a24d39d18ed7e97107c",
+    "cwDescribeCloth": "4b6612539194719d398982ba69273b5693e423d6cd5439dafb4f7ba7fa00477a",
+    "cwThick": "b1361d53c8ed2c7d8df6f22aa1934520cb1458ecd047cc14a73d4b5042b3b6f9",
+    "cwThin": "a8501edec1fee07817955005ba162b719162fe10f3e7e1821f374ad2bce834cd",
+    "cwWidth": "365abcc41778a2b3127dbc3f14fbbf135b2c641acc3b97bc06a19000a2b395a3",
+    "cwWide": "1c221ee4225e94400bb3c3d15cc11f5e1cf033cb3e6e3bde834e6b44d56fc111",
+    "cwNarrow": "4257169ce5a257e785f9cba4d5eaa2eb22e63c1a335b2f3814acecb1af70acd0",
+    "cwTexture": "7ad4bd3ceef3d4c99566b88e9e05672c6912784a99f8db98e06d128cb5bbbb2a",
+    "cwSmooth": "a0c20e6970bd55b07f1ae9ec849e35aa865b8ad740d1695d461a237777bc7f63",
+    "cwRough": "d935ea0fe0d8d9df520058f3651a3a3c4e9d184783a1ffd82cb81726445ea96c",
+    "cwHowMuchThread": "2bc2bfa2b358a9909c63626267081bdbb6d4b0d4e399955ae8d697f5173094f5",
+    "cwMoreThread": "29a8e361a359e5eab12fddcbab5c08e1d1833974ed06f61821f43be6c9508171",
+    "cwLessThread": "012ce49b9fd3e0dab32c82e535cca3cfb320caa656dd043c80e2a1f4c4d5269e",
+    "wvWhatNeed": "4a3af23e4cc5ab34fe7a47b9df0c7404cdc4b49919aaa4efdd030c2180b9032e",
+    "cwNeedDye": "1246069913572cd0a6a49c2e268a4802229e8dc88c0c2b680a3832c0542eac4f",
+    "cwNeedThread": "481244e454f6c79f17e0ef762e2a11fbc1fd18e74a8f98ae34c0243b6e9cea12",
+    "cwWhereWork": "19ab9739e8102cd988fb020cc821bd9618b13865b9805749c0d75237e5bfdeb1",
+    "cwAtLoom": "ae3ea9eae69aeb15f9dcb8598f4ea591bb5f55498d006c08db5729c1f57eb8f1",
+    "cwAtTent": "68aade439d5808927e04f0a83ecf8a7e24cb26cb55c179df0946014493b54809",
+    "wvReadyQuestion": "a306bcd21900c3a4a04e396987a9fbbd1243af68307892f7379969d259e064a3",
+    "wvReady": "b27112446a9876286e0a241af3a3b4979ad13f3c5aec835e878d5106190c815d",
+    "cwNotReady": "022e87bf339cc95c2cde2d51f56903e318d26d18608e093d98f4b5e5dff0890b",
+    "cwCanMake": "cff121cb0304dca385269f8a97797e93d001002752bc02207961f0853c28b4a1",
+    "wvRepeatFemale": "00455f31a363c388ec82dd8eec514a0bc9e86b27c9b61ad124913ddc9e2b94c8",
+    "cwWhatFinished": "54ed569171ebd989e8b0dcb29f1605c7589a2a9934b028fc4f594109e887cc8e",
+    "cwBlueCloth": "364315faa755626c0e484e5705fe1c504a453f6b8353f717da5b8a19eaa68f24",
+    "cwRedCloth": "62f8127e3f662aaebf57d3fb620f56646f11a616e59690d60f61a9b70f5e21cc",
+    "cwClothDry": "546cad62866e0cb6da6a214923bc25602b88d3282b7a137e0ea78ff2ce2838c0",
+    "cwClothWet": "f4ba6e598b1eb0adb45b6fbb90adaab1f5acf0bece4bba6b8352364482ff3c2e",
+    "cwWhatState": "7b0442c39eb9463b508344be9ae9503d8e9c99009669f1574b351a1ec2ab5b37",
+    "cwThisWool": "4b8ef6192faa732a5c25c8954f4384855633976813cd4f31f72d0ffb00ea5c81",
+    "cwThisCotton": "2979f0f62973f5dbb87a6c60c283053bdab8fec7f7b7cd621844630fc49209d9",
+    "cwThreadMore": "03baecc024e1ac4a218a8c8ee3f12a83e096800a866de7357f51baaf3be94e9c",
+    "cwThreadLess": "716d5768eb539daf579ffcbba1ecf5e758d6d2868238e7d7ba52e4f2f7a22cea",
+    "cwLong": "79b69d22c42d8f4b235e626d51a1e3b961a95cff2f4378ae52240666a0825f3e"
+  }
+}

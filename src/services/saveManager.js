@@ -237,7 +237,7 @@ export function migrateState(saveData) {
   let state = saveData.data;
   let version = saveData.version;
   if (!state || typeof state !== 'object' || Array.isArray(state)) throw new Error('This save does not contain a game record.');
-  if (state.oasisJourney !== undefined) state = { ...state, oasisJourney: validateOasisJourney(state.oasisJourney) };
+  if (state.oasisJourney !== undefined) state = { ...state, oasisJourney: validateOasisJourney(state.oasisJourney,{demo:PLAY_MODE==='demo'}) };
   if (state.oasisLife !== undefined) validateOasisLife(state.oasisLife);
   if (state.villageLife !== undefined) state = { ...state, villageLife: validateVillageLife(state.villageLife) };
 

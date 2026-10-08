@@ -1,3 +1,4 @@
+import audioModels from '../opening/audioModels.json';
 import {describe,it,expect} from 'vitest';
 import {exerciseWeaversStory,weaversStoryFixture} from '../../../scripts/exercise-bedouin-weavers-story.mjs';
 import {freshBedouinWeavers,validateBedouinWeavers,applyBedouinWeaversEvent,bedouinWeaversConversation,bedouinWeaversTurn,BEDOUIN_WEAVERS_LINES} from '../oasis/bedouinWeavers.js';
@@ -10,7 +11,11 @@ const s=state=>state.oasisJourney.campWeavers;
 const send=(state,e,demo=false)=>{const c=canonical(state,e,demo);return Boolean(c&&applyBedouinWeaversEvent(s(state),c,demo));};
 const ctx=state=>({id:bedouinWeaversConversation(s(state)).id,turn:s(state).turn,revision:s(state).revision});
 const begun=()=>{const state=weaversStoryFixture();send(state,{type:'start',variant:'stripes'});return state;};
-describe('unregistered Weavers bounded story and learning declarations',()=>{
+describe('Weavers bounded story and learning declarations',()=>{
+ it('binds every word and model to its own registered clip text without reusing an earlier Camp ID',()=>{
+  for(const [id,line]of Object.entries({...BEDOUIN_WEAVERS_WORDS,...BEDOUIN_WEAVERS_LINES}))expect(audioModels[id]?.ar,id).toBe(line.ar);
+  expect(BEDOUIN_WEAVERS_LINES.cwReady).toBeUndefined();expect(audioModels.cwReady.ar).toBe('أَنَا مُسْتَعِدَّةٌ لِلِّقَاءِ.');expect(audioModels.wvReady.ar).toBe('الطَّلَبُ جَاهِزٌ.');
+ });
  for(const [id,result]of Object.entries(stories))it(id+' completes six actual conversations and the physical work with explicit source fixtures',()=>{
   const record=s(result.state);expect(record.phase).toBe('reported');expect(result.correctReplies).toBe(25);expect(result.writtenReplies).toBe(id.startsWith('beginner')?0:6);
   expect(record.repetitions).toBe(5);expect(record.readings).toHaveLength(5);expect(record.returns).toHaveLength(6);expect(record.rested&&record.discovery).toBe(true);
@@ -20,10 +25,10 @@ describe('unregistered Weavers bounded story and learning declarations',()=>{
   expect(record.attempts.every(a=>!Object.hasOwn(a,'text')&&!Object.hasOwn(a,'spoken')&&a.task==='cloth-agreement-and-description')).toBe(true);
   expect(result.restores.length).toBeGreaterThan(12);expect(validateBedouinWeavers(JSON.parse(JSON.stringify(record)))).toEqual(record);
  });
- it('keeps twelve definitions untaught/unregistered and eight familiar keys unchanged',()=>{
+ it('registers twelve definitions without changing eight familiar keys',()=>{
   expect(Object.keys(BEDOUIN_WEAVERS_WORDS)).toHaveLength(12);expect(BEDOUIN_WEAVERS_DISTRICT.words).toHaveLength(20);expect(BEDOUIN_WEAVERS_DISTRICT.strong).toBe(.97);
-  for(const[key,w]of Object.entries(BEDOUIN_WEAVERS_WORDS)){expect(NATIVE_WORDS[key]).toBeUndefined();expect(BEDOUIN_WEAVERS_ART[w.icon]).toBeTruthy();expect(w.review).toBe('pending-native-review');}
-  expect(BEDOUIN_WEAVERS_DISTRICT.words.filter(id=>NATIVE_WORDS[id])).toHaveLength(8);
+  for(const[key,w]of Object.entries(BEDOUIN_WEAVERS_WORDS)){expect(NATIVE_WORDS[key]).toEqual(w);expect(BEDOUIN_WEAVERS_ART[w.icon]).toBeTruthy();expect(w.review).toBe('pending-native-review');}
+  expect(BEDOUIN_WEAVERS_DISTRICT.words.filter(id=>!BEDOUIN_WEAVERS_WORDS[id]&&NATIVE_WORDS[id])).toHaveLength(8);
   expect(Object.values(BEDOUIN_WEAVERS_STUDY).flatMap(r=>r.words).sort()).toEqual([...BEDOUIN_WEAVERS_DISTRICT.words].sort());
   expect(Object.values(BEDOUIN_WEAVERS_LINES).every(l=>l.review==='pending-native-review'&&l.source.startsWith('original fictional'))).toBe(true);
  });

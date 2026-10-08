@@ -256,6 +256,23 @@
         "demoBrowserJourneys": 0,
         "qualifiedReview": "pending",
         "releaseReady": false
+      },
+      "nativeWeavers": {
+        "source": "src/data/oasis/bedouinWeavers.js",
+        "evidence": "docs/complete-game/bedouin-weavers-integration-evidence.json",
+        "runtimeRegisteredPlaces": 6,
+        "parentSaveIntegrated": true,
+        "newDefinitions": 12,
+        "knownReuses": 8,
+        "developmentVoiceClips": 59,
+        "nativePeople": 6,
+        "nativeTrial": "campWeavers",
+        "publicChapterPresets": 22,
+        "publicFirstReplies": 2,
+        "publicFullJourneys": 0,
+        "normalLearnerJourneys": 0,
+        "humanReview": "pending",
+        "releaseReady": false
       }
     },
     {
@@ -1873,11 +1890,11 @@
     ],
     "sharedPlacements": "src/data/opening/placements.js",
     "sourceSceneCount": 170,
-    "constructionOnlyDistricts": [
+    "constructionOnlyDistricts": [],
+    "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:weavers"
     ],
-    "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "164 registered native places. Both Herds groups have current public demo proof; 3 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
+    "runtime": "170 registered native places. Weavers has connected lessons, work, saves, trial and Herds road; all 22 public demo presets and both first replies/reloads pass. Complete public work/route and all three normal Weavers continuations remain pending. Earlier Welcome/Herds/Farmland proofs remain historical snapshots. The full game and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -5525,41 +5542,6 @@
         "releaseReady": false
       },
       {
-        "id": "bedouin_camp:herds:herd-gate",
-        "districtId": "bedouin_camp:herds",
-        "people": [
-          "rafiherdkeeper"
-        ],
-        "portals": [
-          {
-            "id": "herds-keeper-front:door:25",
-            "to": "bedouin_camp:herds:keepers-tent"
-          },
-          {
-            "id": "herds-feed-front:door:11",
-            "to": "bedouin_camp:herds:feed-shelter"
-          },
-          {
-            "id": "herds-rest-front:door:42",
-            "to": "bedouin_camp:herds:rest-tent"
-          },
-          {
-            "id": "herds-gate-welcome-return",
-            "to": "bedouin_camp:welcome:tent-lane"
-          },
-          {
-            "id": "herds-gate-route",
-            "to": "bedouin_camp:herds:grazing-route"
-          }
-        ],
-        "supports": [
-          "herds-request-table",
-          "herds-study-table:herdgate"
-        ],
-        "languageReview": "pending-native-review",
-        "releaseReady": false
-      },
-      {
         "id": "bedouin_camp:herds:grazing-route",
         "districtId": "bedouin_camp:herds",
         "people": [
@@ -5694,6 +5676,150 @@
           "camp-study-table:tentlane"
         ],
         "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:weavers:weavers-court",
+        "districtId": "bedouin_camp:weavers",
+        "people": [
+          "haniyaweaver",
+          "munimcoordinator"
+        ],
+        "portals": [
+          {
+            "id": "weavers-weaving-front:door:10",
+            "to": "bedouin_camp:weavers:weaving-tent"
+          },
+          {
+            "id": "weavers-dye-front:door:21",
+            "to": "bedouin_camp:weavers:dye-store"
+          },
+          {
+            "id": "weavers-cloth-front:door:49",
+            "to": "bedouin_camp:weavers:cloth-shelter"
+          },
+          {
+            "id": "weavers-home-front:door:55",
+            "to": "bedouin_camp:weavers:weaver-tent"
+          },
+          {
+            "id": "weavers-court-herds-return",
+            "to": "bedouin_camp:herds:herd-gate"
+          },
+          {
+            "id": "weavers-court-dye-lane",
+            "to": "bedouin_camp:weavers:dyers-lane"
+          }
+        ],
+        "languageReview": "pending",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:weavers:dyers-lane",
+        "districtId": "bedouin_camp:weavers",
+        "people": [
+          "sundusdyer"
+        ],
+        "portals": [
+          {
+            "id": "weavers-dye-court-return",
+            "to": "bedouin_camp:weavers:weavers-court"
+          }
+        ],
+        "languageReview": "pending",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:weavers:weaving-tent",
+        "districtId": "bedouin_camp:weavers",
+        "people": [
+          "rabiapatternkeeper"
+        ],
+        "portals": [
+          {
+            "id": "weavers-weaving-return",
+            "to": "bedouin_camp:weavers:weavers-court"
+          }
+        ],
+        "languageReview": "pending",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:weavers:dye-store",
+        "districtId": "bedouin_camp:weavers",
+        "people": [],
+        "portals": [
+          {
+            "id": "weavers-store-return",
+            "to": "bedouin_camp:weavers:weavers-court"
+          }
+        ],
+        "languageReview": "pending",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:weavers:cloth-shelter",
+        "districtId": "bedouin_camp:weavers",
+        "people": [
+          "jalalthreadkeeper"
+        ],
+        "portals": [
+          {
+            "id": "weavers-cloth-return",
+            "to": "bedouin_camp:weavers:weavers-court"
+          }
+        ],
+        "languageReview": "pending",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:weavers:weaver-tent",
+        "districtId": "bedouin_camp:weavers",
+        "people": [
+          "humaydhost"
+        ],
+        "portals": [
+          {
+            "id": "weavers-home-return",
+            "to": "bedouin_camp:weavers:weavers-court"
+          }
+        ],
+        "languageReview": "pending",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:herds:herd-gate",
+        "districtId": "bedouin_camp:herds",
+        "people": [
+          "rafiherdkeeper"
+        ],
+        "portals": [
+          {
+            "id": "herds-keeper-front:door:25",
+            "to": "bedouin_camp:herds:keepers-tent"
+          },
+          {
+            "id": "herds-feed-front:door:11",
+            "to": "bedouin_camp:herds:feed-shelter"
+          },
+          {
+            "id": "herds-rest-front:door:42",
+            "to": "bedouin_camp:herds:rest-tent"
+          },
+          {
+            "id": "herds-gate-welcome-return",
+            "to": "bedouin_camp:welcome:tent-lane"
+          },
+          {
+            "id": "herds-gate-weavers-road",
+            "to": "bedouin_camp:weavers:weavers-court"
+          },
+          {
+            "id": "herds-gate-route",
+            "to": "bedouin_camp:herds:grazing-route"
+          }
+        ],
+        "languageReview": "pending",
         "releaseReady": false
       }
     ],
@@ -6588,7 +6714,7 @@
     "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "913 registered local Majed development entries, including 52 Herds clips. All 52 new clips decode and end in public Firefox. Qualified/native recordings and language/audio review remain pending.",
+    "modelVoice": "972 registered local development models, including 59 new Weavers clips with actual muted Firefox decode/end evidence. All qualified/native voice and language review remains pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -7519,11 +7645,28 @@
       "demoBrowserJourneys": 0,
       "qualifiedReview": "pending",
       "releaseReady": false
+    },
+    "bedouinWeavers": {
+      "source": "src/data/oasis/bedouinWeavers.js",
+      "evidence": "docs/complete-game/bedouin-weavers-integration-evidence.json",
+      "runtimeRegisteredPlaces": 6,
+      "parentSaveIntegrated": true,
+      "newDefinitions": 12,
+      "knownReuses": 8,
+      "developmentVoiceClips": 59,
+      "nativePeople": 6,
+      "nativeTrial": "campWeavers",
+      "publicChapterPresets": 22,
+      "publicFirstReplies": 2,
+      "publicFullJourneys": 0,
+      "normalLearnerJourneys": 0,
+      "humanReview": "pending",
+      "releaseReady": false
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "164 registered native places. Both Herds groups have current public demo proof; 3 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
+    "campaignIntegration": "170 registered native places. Weavers has connected lessons, work, saves, trial and Herds road; all 22 public demo presets and both first replies/reloads pass. Complete public work/route and all three normal Weavers continuations remain pending. Earlier Welcome/Herds/Farmland proofs remain historical snapshots. The full game and human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

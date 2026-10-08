@@ -14,11 +14,11 @@ const reach=map=>{
  }
  return seen;
 };
-describe('unregistered shared Weavers construction',()=>{
- it('adds only six isolated maps and six cast rows, preserving every registered scene',()=>{
-  expect(Object.values(ids)).toHaveLength(6);expect(Object.keys(ids).some(id=>OPENING_PLACE_IDS.includes(id))).toBe(false);
-  expect(Object.keys(base.maps)).toHaveLength(164);expect(base.peopleRows).toHaveLength(150);
-  expect(data.peopleRows).toHaveLength(156);expect(data.peopleRows.slice(0,150)).toEqual(base.peopleRows);
+describe('registered shared Weavers construction',()=>{
+ it('registers the six inspected maps and appends six cast rows without duplicating optional compilation',()=>{
+  expect(Object.values(ids)).toHaveLength(6);expect(Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id))).toBe(true);
+  expect(Object.keys(base.maps)).toHaveLength(170);expect(base.peopleRows).toHaveLength(156);
+  expect(data.peopleRows).toHaveLength(156);expect(data.peopleRows).toEqual(base.peopleRows);
   for(const[id,map]of Object.entries(base.maps))expect(data.maps[id],id).toEqual(map);
  });
  for(const id of Object.keys(ids))it(id+' reaches its conversations, comparisons and real returns',()=>{
@@ -65,10 +65,10 @@ describe('unregistered shared Weavers construction',()=>{
    expect(frames.map(g=>g.frame)).toEqual([0,1,2,3]);expect(frames.every(g=>g.layer===(dir==='up'?'behind':'front'))).toBe(true);
   }
  });
- it('keeps the twelve lexical candidates outside learning and retains eight existing words',()=>{
+ it('registers the twelve inspected forms and retains eight earlier word definitions',()=>{
   expect(Object.keys(draft.words)).toHaveLength(12);expect(draft.reuse).toHaveLength(8);
   for(const[key,w]of Object.entries(draft.words)){
-   expect(NATIVE_WORDS[key],key+' remains untaught').toBeUndefined();expect(w.review).toBe('pending-native-review');
+   expect(NATIVE_WORDS[key]?.ar,key+' retains its inspected form').toBe(w.ar);expect(w.review).toBe('pending-native-review');
    expect(w.evidence.inspectedForm).toBe(w.ar);expect(w.evidence.glosses.length).toBeGreaterThan(0);
   }
   for(const key of draft.reuse)expect(NATIVE_WORDS[key],key).toBeTruthy();

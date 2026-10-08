@@ -27,7 +27,7 @@ const full = () => emit(emit(served(), {type: 'check', map: 'harvestkitchen', co
 
 describe('Harvest shared-team saved groundwork', () => {
   it('registers fourteen inspected development forms and plans a distinct 120-word region', () => {
-    expect(Object.keys(NATIVE_WORDS)).toHaveLength(361); expect(Object.keys(FARM_HARVEST_WORDS)).toHaveLength(14);
+    expect(Object.keys(NATIVE_WORDS)).toHaveLength(373); expect(Object.keys(FARM_HARVEST_WORDS)).toHaveLength(14);
     expect(FARM_HARVEST_DISTRICT.strong).toBe(.97); expect(new Set(FARM_HARVEST_DISTRICT.words).size).toBe(20);
     for (const [id, word] of Object.entries(FARM_HARVEST_WORDS)) {expect(NATIVE_WORDS[id]).toEqual(word); expect(word.review).toBe('pending-native-review');}
     expect(new Set(Object.values(FARM_HARVEST_STUDY).flatMap(s => s.words))).toEqual(new Set(FARM_HARVEST_DISTRICT.words));
