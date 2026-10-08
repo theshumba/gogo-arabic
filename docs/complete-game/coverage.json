@@ -180,10 +180,20 @@
         "nativePeople": 6,
         "nativeTrial": "campHerds",
         "publicJourneys": 2,
-        "normalLearnerJourneys": 0,
-        "normalEvidence": "pending",
+        "normalLearnerJourneys": 1,
+        "normalEvidence": [
+          "docs/complete-game/bedouin-herds-reader-evidence.json"
+        ],
         "humanReview": "pending",
-        "releaseReady": false
+        "releaseReady": false,
+        "normalProfiles": {
+          "reader": "recorded",
+          "letters": "pending",
+          "beginner": "pending"
+        },
+        "allRecordedRuntimeDriverHashSetsIdentical": true,
+        "sixReturnButtonsNormalEvidence": true,
+        "normalMediaAndRecallClock": "controlled; no human outcome assessment"
       }
     },
     {
@@ -1803,7 +1813,7 @@
     "sourceSceneCount": 164,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "164 registered native places, including six Welcome and six Herds places. Current public Herds demo records both groups; its three normal learner continuations are pending. Earlier Welcome/Farmland normal and public proofs remain historical source snapshots. Full regional life, later content and human review remain unfinished.",
+    "runtime": "164 registered native places. Both Herds groups have current public demo proof; 1 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7369,15 +7379,25 @@
       "nativePeople": 6,
       "nativeTrial": "campHerds",
       "publicJourneys": 2,
-      "normalLearnerJourneys": 0,
-      "normalEvidence": "pending",
+      "normalLearnerJourneys": 1,
+      "normalEvidence": [
+        "docs/complete-game/bedouin-herds-reader-evidence.json"
+      ],
       "humanReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "normalProfiles": {
+        "reader": "recorded",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "allRecordedRuntimeDriverHashSetsIdentical": true,
+      "sixReturnButtonsNormalEvidence": true,
+      "normalMediaAndRecallClock": "controlled; no human outcome assessment"
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "164 registered native places, including six Welcome and six Herds places. Current public Herds demo records both groups; its three normal learner continuations are pending. Earlier Welcome/Farmland normal and public proofs remain historical source snapshots. Full regional life, later content and human review remain unfinished.",
+    "campaignIntegration": "164 registered native places. Both Herds groups have current public demo proof; 1 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

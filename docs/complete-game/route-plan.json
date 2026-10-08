@@ -126,7 +126,7 @@
       "nativeManuscriptPagePresent": false,
       "publicDemo": "Welcome both guests historical; Herds both groups current",
       "normalProfiles": {
-        "reader": "Welcome recorded; Herds pending",
+        "reader": "Welcome and Herds recorded",
         "letters": "Welcome recorded; Herds pending",
         "beginner": "Welcome recorded; Herds pending"
       },
@@ -144,7 +144,14 @@
         "beginner": "recorded"
       },
       "herdsPublicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
-      "herdsNormalEvidence": "pending"
+      "herdsNormalEvidence": [
+        "docs/complete-game/bedouin-herds-reader-evidence.json"
+      ],
+      "herdsNormalProfiles": {
+        "reader": "recorded",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "mountain_village",
@@ -11576,9 +11583,16 @@
       "nativeWords": 20,
       "nextDistrictNativeConnected": false,
       "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
-      "normalBrowserEvidence": "pending",
+      "normalBrowserEvidence": [
+        "docs/complete-game/bedouin-herds-reader-evidence.json"
+      ],
       "humanReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "normalProfiles": {
+        "reader": "recorded",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "bedouin_camp:herds:story",
@@ -11605,8 +11619,15 @@
       "familiarWrites": 4,
       "supportedComparisons": 4,
       "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
-      "normalBrowserEvidence": "pending",
-      "humanReview": "pending"
+      "normalBrowserEvidence": [
+        "docs/complete-game/bedouin-herds-reader-evidence.json"
+      ],
+      "humanReview": "pending",
+      "normalProfiles": {
+        "reader": "recorded",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "bedouin_camp:weavers:trial",
