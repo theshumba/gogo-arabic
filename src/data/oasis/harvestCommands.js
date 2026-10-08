@@ -18,7 +18,7 @@ export function canonicalHarvestCommand(state,event,demo=false){
   return Math.max(b.x-p.x,0,p.x-b.x-b.width+1)+Math.max(b.y-p.y,0,p.y-b.y-b.height+1)<=1;
  };
  const by=predicate=>[...map.interactions,...map.people].some(t=>predicate(t)&&near(t));
- const plan=()=>o.map==='harvestgreen'&&by(t=>t.activity==='harvest-plan');
+ const plan=()=>o.map==='harvestgreen'&&by(t=>t.activity==='harvest-plan'||t.activity==='harvest-role'&&t.role==='coordinator');
  const occupied=(id,to,x,y)=>{
   const region=getOpeningMap(to,{},null,undefined,state.oasisJourney),person=HARVEST_WORKER_STATIONS[id].person;
   return !region||openingBlocked(region,x,y,false)||region.people.some(n=>n.id!==person&&n.x===x&&n.y===y)||o.map===to&&p.x===x&&p.y===y;

@@ -76,10 +76,10 @@ export const FARM_HARVEST_ASSIGNMENTS = [
   {id: 'grower', task: 'gather'}, {id: 'carrier', task: 'carry'}, {id: 'cook', task: 'prepare'},
 ];
 export const FARM_HARVEST_READING = [
-  {id: 'cooperation-noun', models: ['hlCooperationNoun', 'hlCooperationAction'], answer: 'hlCooperationNoun', words: ['taawun', 'ataawan', 'fariq']},
-  {id: 'cooperation-action', models: ['hlCooperationNoun', 'hlCooperationAction'], answer: 'hlCooperationAction', words: ['taawun', 'ataawan', 'fariq']},
-  {id: 'before-gathering', models: ['hlBefore', 'hlAfter'], answer: 'hlBefore', words: ['ajma', 'hasad', 'antahi', 'qabl', 'baad', 'liqa']},
-  {id: 'after-gathering', models: ['hlBefore', 'hlAfter'], answer: 'hlAfter', words: ['ajma', 'hasad', 'antahi', 'qabl', 'baad', 'liqa']},
+  {id: 'cooperation-noun', hint: 'Which complete model names cooperation?', models: ['hlCooperationNoun', 'hlCooperationAction'], answer: 'hlCooperationNoun', words: ['taawun', 'ataawan', 'fariq']},
+  {id: 'cooperation-action', hint: 'Which complete model says that I cooperate with the team?', models: ['hlCooperationNoun', 'hlCooperationAction'], answer: 'hlCooperationAction', words: ['taawun', 'ataawan', 'fariq']},
+  {id: 'before-gathering', hint: 'Which complete model puts gathering before the meeting?', models: ['hlBefore', 'hlAfter'], answer: 'hlBefore', words: ['ajma', 'hasad', 'antahi', 'qabl', 'baad', 'liqa']},
+  {id: 'after-gathering', hint: 'Which complete model puts finishing after the meeting?', models: ['hlBefore', 'hlAfter'], answer: 'hlAfter', words: ['ajma', 'hasad', 'antahi', 'qabl', 'baad', 'liqa']},
 ];
 export const FARM_HARVEST_TALK_WORDS = ['hasad', 'khutta', 'fariq', 'taawun', 'taqsim', 'usaaid', 'usharik', 'antahi', 'ataawan', 'awwalan', 'thumma', 'akhiran', 'ahmil', 'ajma', 'tartib', 'mustawda', 'liqa', 'ujahhiz', 'artah', 'abda', 'azra', 'badhra', 'lawh'];
 const STAGES = ['planAgreed', 'assigned', 'gathered', 'carrierAgreed', 'collectedBarn', 'placedBarn', 'allocated', 'kitchenAgreed', 'collectedMeal', 'placedMeal', 'prepared', 'served', 'checked', 'reported'];

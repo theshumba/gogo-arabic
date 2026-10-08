@@ -60,6 +60,12 @@ describe('Harvest guarded physical work',()=>{
   const s=freshHarvest();applyHarvestEvent(s,{type:'start'});const w=world(fixture(s));refused(w,{type:'inspect',id:'ready-stock',map:'harvestfieldroute'});w.near('harvestfieldroute',t=>t.inspection==='ready-stock');w.call({type:'inspect',id:'ready-stock',map:'harvestbarn'});expect(w.work().inspected).toEqual(['ready-stock']);
   const t=skip('inspect');for(const id of FARM_HARVEST_TALK_WORDS){const missing=fixture(t);delete missing.opening.words[id];refused(world(missing),{type:'hear',id:'plan',turn:0});}
  });
+ it('accepts the coordinator controls beside Fathi even outside the plan table footprint',()=>{
+  const w=world();w.at('harvestgreen',{x:40,y:25,dir:'left'});w.call({type:'start'});expect(w.work().phase).toBe('inspecting');
+  const assigned=world(fixture(skip('plan')));assigned.at('harvestgreen',{x:40,y:25,dir:'left'});assign(assigned);expect(assigned.work().assigned).toBe(true);
+  const report=world(fixture(skip('work')));report.work();const s=structuredClone(report.state());s.oasisJourney.harvest.reported=false;s.oasisJourney.harvest.phase='returning';const r=world(s);r.at('harvestgreen',{x:40,y:25,dir:'left'});r.call({type:'report'});expect(r.work().reported).toBe(true);
+  const remote=world();remote.at('harvestgreen',{x:41,y:25,dir:'left'});refused(remote,{type:'start'});
+ });
  it('keeps raw and compiled footprint/door collision identical in every Harvest square',()=>{
   for(const[id,space]of Object.entries(HARVEST_SPACES)){const m=getOpeningMap(id);for(let y=0;y<space.h;y++)for(let x=0;x<space.w;x++)expect(nativeSpaceBlocked(space,x,y),id+':'+x+','+y).toBe(openingBlocked(m,x,y,false));}
  });

@@ -23,6 +23,11 @@ const mount=(s,voice=audio(),moment={map:'harvestgreen',activity:'harvest-role',
 };
 const saved=store=>store.getState().oasisJourney.harvest;
 describe('Harvest guided player screens',()=>{
+ it('keeps the season cards separate from story-gated cooperation and hears their actual complete models',async()=>{
+  const voice=audio(),{store}=mount(freshHarvest(),voice,{map:'seedlibrary',activity:'harvest-seasons'},{x:15,y:2,dir:'down'});
+  expect(screen.getByText('Five season words')).toBeTruthy();expect(screen.queryByText(/Check and report the shared plan/)).toBeNull();
+  fireEvent.click(screen.getByRole('button',{name:'Hear the complete spring model',exact:true}));await screen.findByText('This is spring.');expect(voice.play).toHaveBeenCalledWith('hlSpring');expect(saved(store).readings).toEqual([]);expect(saved(store).attempts).toEqual([]);
+ });
  it('keeps a failed prompt from hearing, then requires both successful reply models',async()=>{
   let fail=true;const {store}=mount(stage('inspect'),{stop:()=>{},play:()=>fail?Promise.reject(new Error('Harvest voice missing')):Promise.resolve()});
   fireEvent.click(screen.getByRole('button',{name:'Hear Fathi',exact:true}));await screen.findByText('Harvest voice missing');expect(saved(store).heard).toBe(false);
