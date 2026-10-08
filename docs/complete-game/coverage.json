@@ -180,16 +180,18 @@
         "nativePeople": 6,
         "nativeTrial": "campHerds",
         "publicJourneys": 2,
-        "normalLearnerJourneys": 1,
+        "normalLearnerJourneys": 3,
         "normalEvidence": [
-          "docs/complete-game/bedouin-herds-reader-evidence.json"
+          "docs/complete-game/bedouin-herds-reader-evidence.json",
+          "docs/complete-game/bedouin-herds-letters-evidence.json",
+          "docs/complete-game/bedouin-herds-beginner-evidence.json"
         ],
         "humanReview": "pending",
         "releaseReady": false,
         "normalProfiles": {
           "reader": "recorded",
-          "letters": "pending",
-          "beginner": "pending"
+          "letters": "recorded",
+          "beginner": "recorded"
         },
         "allRecordedRuntimeDriverHashSetsIdentical": true,
         "sixReturnButtonsNormalEvidence": true,
@@ -1813,7 +1815,7 @@
     "sourceSceneCount": 164,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "164 registered native places. Both Herds groups have current public demo proof; 1 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
+    "runtime": "164 registered native places. Both Herds groups have current public demo proof; 3 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7379,16 +7381,18 @@
       "nativePeople": 6,
       "nativeTrial": "campHerds",
       "publicJourneys": 2,
-      "normalLearnerJourneys": 1,
+      "normalLearnerJourneys": 3,
       "normalEvidence": [
-        "docs/complete-game/bedouin-herds-reader-evidence.json"
+        "docs/complete-game/bedouin-herds-reader-evidence.json",
+        "docs/complete-game/bedouin-herds-letters-evidence.json",
+        "docs/complete-game/bedouin-herds-beginner-evidence.json"
       ],
       "humanReview": "pending",
       "releaseReady": false,
       "normalProfiles": {
         "reader": "recorded",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "recorded",
+        "beginner": "recorded"
       },
       "allRecordedRuntimeDriverHashSetsIdentical": true,
       "sixReturnButtonsNormalEvidence": true,
@@ -7397,7 +7401,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "164 registered native places. Both Herds groups have current public demo proof; 1 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
+    "campaignIntegration": "164 registered native places. Both Herds groups have current public demo proof; 3 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
