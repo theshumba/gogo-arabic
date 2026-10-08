@@ -1,0 +1,988 @@
+{
+  "screens": {
+    "farmland-scholar-before-phone.png": {
+      "label": "The seed library, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        278,
+        -3
+      ],
+      "things": [
+        {
+          "name": "harvest-library-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "harvest-library-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-library-shelf-2",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-family-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "harvest-family-cards",
+          "kind": "farm-harvest-family-noun",
+          "x": 15.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-family-table; layer=129"
+        },
+        {
+          "name": "harvest-season-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-season-cards",
+          "kind": "farm-harvest-rabiSeason",
+          "x": 15.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-season-table; layer=65"
+        },
+        {
+          "name": "harvest-personal-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-personal-card",
+          "kind": "farm-harvest-card-gather",
+          "x": 15.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-personal-table; layer=225"
+        },
+        {
+          "name": "harvest-scholar-desk",
+          "kind": "table",
+          "x": 23.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-scholar-folio",
+          "kind": "farm-harvest-folio-empty",
+          "x": 23.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-scholar-desk; layer=225"
+        },
+        {
+          "name": "harvest-study-table:seedlibrary",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "harvest-study:seedlibrary",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 3.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=harvest-study-table:seedlibrary; layer=81"
+        },
+        {
+          "name": "harvest-library-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Rafa",
+          "kind": "person",
+          "x": 17,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Akram",
+          "kind": "person",
+          "x": 25,
+          "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 23,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farmland-scholar-before-laptop.png": {
+      "label": "The seed library, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        216,
+        152
+      ],
+      "things": [
+        {
+          "name": "harvest-library-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "harvest-library-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-library-shelf-2",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-family-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "harvest-family-cards",
+          "kind": "farm-harvest-family-noun",
+          "x": 15.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-family-table; layer=129"
+        },
+        {
+          "name": "harvest-season-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-season-cards",
+          "kind": "farm-harvest-rabiSeason",
+          "x": 15.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-season-table; layer=65"
+        },
+        {
+          "name": "harvest-personal-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-personal-card",
+          "kind": "farm-harvest-card-gather",
+          "x": 15.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-personal-table; layer=225"
+        },
+        {
+          "name": "harvest-scholar-desk",
+          "kind": "table",
+          "x": 23.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-scholar-folio",
+          "kind": "farm-harvest-folio-empty",
+          "x": 23.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-scholar-desk; layer=225"
+        },
+        {
+          "name": "harvest-study-table:seedlibrary",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "harvest-study:seedlibrary",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 3.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=harvest-study-table:seedlibrary; layer=81"
+        },
+        {
+          "name": "harvest-library-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Rafa",
+          "kind": "person",
+          "x": 17,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Akram",
+          "kind": "person",
+          "x": 25,
+          "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 23,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farmland-scholar-before-monitor.png": {
+      "label": "The seed library, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        64,
+        113
+      ],
+      "things": [
+        {
+          "name": "harvest-library-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "harvest-library-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-library-shelf-2",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-family-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "harvest-family-cards",
+          "kind": "farm-harvest-family-noun",
+          "x": 15.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-family-table; layer=129"
+        },
+        {
+          "name": "harvest-season-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-season-cards",
+          "kind": "farm-harvest-rabiSeason",
+          "x": 15.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-season-table; layer=65"
+        },
+        {
+          "name": "harvest-personal-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-personal-card",
+          "kind": "farm-harvest-card-gather",
+          "x": 15.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-personal-table; layer=225"
+        },
+        {
+          "name": "harvest-scholar-desk",
+          "kind": "table",
+          "x": 23.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-scholar-folio",
+          "kind": "farm-harvest-folio-empty",
+          "x": 23.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-scholar-desk; layer=225"
+        },
+        {
+          "name": "harvest-study-table:seedlibrary",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "harvest-study:seedlibrary",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 3.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=harvest-study-table:seedlibrary; layer=81"
+        },
+        {
+          "name": "harvest-library-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Rafa",
+          "kind": "person",
+          "x": 17,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Akram",
+          "kind": "person",
+          "x": 25,
+          "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 23,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farmland-scholar-after-phone.png": {
+      "label": "The seed library, phone",
+      "squarePx": 16,
+      "zoom": 2,
+      "camera": [
+        278,
+        -3
+      ],
+      "things": [
+        {
+          "name": "harvest-library-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "harvest-library-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-library-shelf-2",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-family-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "harvest-family-cards",
+          "kind": "farm-harvest-family-noun",
+          "x": 15.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-family-table; layer=129"
+        },
+        {
+          "name": "harvest-season-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-season-cards",
+          "kind": "farm-harvest-rabiSeason",
+          "x": 15.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-season-table; layer=65"
+        },
+        {
+          "name": "harvest-personal-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-personal-card",
+          "kind": "farm-harvest-card-gather",
+          "x": 15.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-personal-table; layer=225"
+        },
+        {
+          "name": "harvest-scholar-desk",
+          "kind": "table",
+          "x": 23.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-scholar-folio",
+          "kind": "farm-harvest-folio-page",
+          "x": 23.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-scholar-desk; layer=225"
+        },
+        {
+          "name": "harvest-study-table:seedlibrary",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "harvest-study:seedlibrary",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 3.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=harvest-study-table:seedlibrary; layer=81"
+        },
+        {
+          "name": "harvest-library-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Rafa",
+          "kind": "person",
+          "x": 17,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Akram",
+          "kind": "person",
+          "x": 25,
+          "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 23,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farmland-scholar-after-laptop.png": {
+      "label": "The seed library, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        216,
+        152
+      ],
+      "things": [
+        {
+          "name": "harvest-library-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "harvest-library-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-library-shelf-2",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-family-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "harvest-family-cards",
+          "kind": "farm-harvest-family-noun",
+          "x": 15.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-family-table; layer=129"
+        },
+        {
+          "name": "harvest-season-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-season-cards",
+          "kind": "farm-harvest-rabiSeason",
+          "x": 15.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-season-table; layer=65"
+        },
+        {
+          "name": "harvest-personal-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-personal-card",
+          "kind": "farm-harvest-card-gather",
+          "x": 15.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-personal-table; layer=225"
+        },
+        {
+          "name": "harvest-scholar-desk",
+          "kind": "table",
+          "x": 23.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-scholar-folio",
+          "kind": "farm-harvest-folio-page",
+          "x": 23.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-scholar-desk; layer=225"
+        },
+        {
+          "name": "harvest-study-table:seedlibrary",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "harvest-study:seedlibrary",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 3.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=harvest-study-table:seedlibrary; layer=81"
+        },
+        {
+          "name": "harvest-library-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Rafa",
+          "kind": "person",
+          "x": 17,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Akram",
+          "kind": "person",
+          "x": 25,
+          "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 23,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farmland-scholar-after-monitor.png": {
+      "label": "The seed library, monitor",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        64,
+        113
+      ],
+      "things": [
+        {
+          "name": "harvest-library-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "harvest-library-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-library-shelf-2",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-family-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 6.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=128"
+        },
+        {
+          "name": "harvest-family-cards",
+          "kind": "farm-harvest-family-noun",
+          "x": 15.0,
+          "y": 5.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-family-table; layer=129"
+        },
+        {
+          "name": "harvest-season-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "harvest-season-cards",
+          "kind": "farm-harvest-rabiSeason",
+          "x": 15.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-season-table; layer=65"
+        },
+        {
+          "name": "harvest-personal-table",
+          "kind": "table",
+          "x": 15.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-personal-card",
+          "kind": "farm-harvest-card-gather",
+          "x": 15.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-personal-table; layer=225"
+        },
+        {
+          "name": "harvest-scholar-desk",
+          "kind": "table",
+          "x": 23.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "harvest-scholar-folio",
+          "kind": "farm-harvest-folio-page",
+          "x": 23.0,
+          "y": 11.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=harvest-scholar-desk; layer=225"
+        },
+        {
+          "name": "harvest-study-table:seedlibrary",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 3.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=80"
+        },
+        {
+          "name": "harvest-study:seedlibrary",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 3.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=harvest-study-table:seedlibrary; layer=81"
+        },
+        {
+          "name": "harvest-library-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Rafa",
+          "kind": "person",
+          "x": 17,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Akram",
+          "kind": "person",
+          "x": 25,
+          "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 23,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    }
+  }
+}

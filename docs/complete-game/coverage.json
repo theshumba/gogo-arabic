@@ -1719,7 +1719,7 @@
     "sourceSceneCount": 152,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "146 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; all three fresh normal profiles are recorded. Six further Harvest places now have guided player/learning/trial and normal-road source connections, saved worker routes, physical commands and shared-clock preparation. Harvest public controls now pass with real muted models, reloads, conserved stock and scoped reset; all three fresh normal Harvest profiles are recorded. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "152 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; all three fresh normal profiles are recorded. Six further Harvest places now have guided player/learning/trial and normal-road source connections, saved worker routes, physical commands and shared-clock preparation. Harvest public controls now pass with real muted models, reloads, conserved stock and scoped reset; all three fresh normal Harvest profiles are recorded. Farmland’s six-bank 120-word scholar and fourth page are connected with public and current reader proof; letter-aware and beginner proofs remain next. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -5317,6 +5317,48 @@
       ],
       "connectedChecks": 24,
       "reviewedWords": 0,
+      "releaseReady": false
+    },
+    "farmlandScholar": {
+      "source": "src/components/Opening/FarmlandScholarMoment.jsx",
+      "curriculum": "src/data/oasis/farmlandWorldCurriculum.js",
+      "commands": "src/data/oasis/farmlandScholar.js",
+      "scholar": "Akram",
+      "districts": 6,
+      "words": 120,
+      "newDefinitionsModelsCastOrGeometry": 0,
+      "fourthPage": "farmland",
+      "sourcePresent": true,
+      "ownerDemoPlayable": true,
+      "publicEvidence": "docs/complete-game/farmland-scholar-build-evidence.json",
+      "normalProfiles": {
+        "reader": "recorded",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "normalEvidence": [
+        "docs/complete-game/farmland-scholar-reader-evidence.json"
+      ],
+      "sourceChecks": 1798,
+      "sourceTestFiles": 111,
+      "mainStills": 856,
+      "separateConstructionStudies": 6,
+      "conditions": "six actual district passes, all 120 words taught, delayed independent recall in the practised modality, 97% strength, perfect answers and calm/timed choice; physical page requires nearby supported folio or Akram and owned third page",
+      "save": "additive fourth met/page ID, earlier three-page backups preserved; unbuilt fifth page still refused",
+      "activities": [
+        "study remaining registered regional words",
+        "120-word regional trial with partial reload and public backup",
+        "collect supported folio page once",
+        "four-page collection reader",
+        "independent demo page reveal/skip and master completion",
+        "scoped scholar reset preserves earlier pages and Harvest work"
+      ],
+      "normalFixtureLimits": "actual same-profile Harvest checkpoint with inherited earlier campaign/letter fixtures; current recall/trial controls; model ends and recall clock controlled; optional microphone not invoked",
+      "broaderWorldAndRegionalStoryComplete": false,
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
+      "humanLearnerDeviceControllerDurationTransfer": "pending",
+      "fullRegression": "pending",
       "releaseReady": false
     },
     "harvestNormal": {

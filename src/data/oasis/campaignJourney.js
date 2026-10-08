@@ -7,10 +7,11 @@ export const CAMPAIGN_WORLDS = [
 export const OASIS_MASTER_WORDS=Object.keys(OASIS_WORDS);
 export const OASIS_MASTER_FACTS=['roadOpen','grovesPassed','springPassed','soukPassed','scholarsPassed','caravanPassed'];
 export const freshCampaignJourney=()=>({met:[],pages:[],arrivals:[]});
+const PAGE_WORLDS=['oasis_village','ancient_library','desert_marketplace','farmland'];
 export function applyCampaignEvent(state,event){
   if(!event)return;
-  if(event.type==='meet'&&['oasis_village','ancient_library','desert_marketplace'].includes(event.world)&&!state.met.includes(event.world))state.met.push(event.world);
-  if(event.type==='page'&&['oasis_village','ancient_library','desert_marketplace'].includes(event.world)){
+  if(event.type==='meet'&&PAGE_WORLDS.includes(event.world)&&!state.met.includes(event.world))state.met.push(event.world);
+  if(event.type==='page'&&PAGE_WORLDS.includes(event.world)){
     if(!state.met.includes(event.world))state.met.push(event.world);
     if(!state.pages.includes(event.world))state.pages.push(event.world);
   }
@@ -22,7 +23,7 @@ export function validateCampaignJourney(value){
   if(!value||typeof value!=='object')fail();
   const out={};
   for(const key of ['met','pages','arrivals']){
-    const allowed=key==='arrivals'?['ancient_library','desert_marketplace','farmland']:['oasis_village','ancient_library','desert_marketplace'];
+    const allowed=key==='arrivals'?['ancient_library','desert_marketplace','farmland']:PAGE_WORLDS;
     if(!Array.isArray(value[key])||value[key].length>allowed.length||new Set(value[key]).size!==value[key].length||value[key].some(id=>!allowed.includes(id)))fail();
     out[key]=[...value[key]];
   }

@@ -54,9 +54,9 @@ export const HARVEST_SPACES={
   table('harvest-family-table',15,7),item('harvest-family-cards','farm-harvest-family-noun',15,7,'harvest-family-table','harvest-reading'),
   table('harvest-season-table',15,3),item('harvest-season-cards','farm-harvest-rabiSeason',15,3,'harvest-season-table','harvest-seasons'),
   table('harvest-personal-table',15,13),item('harvest-personal-card','farm-harvest-card-gather',15,13,'harvest-personal-table','harvest-personal'),
-  table('harvest-scholar-desk',23,13),item('harvest-scholar-folio','farm-harvest-folio-empty',23,13,'harvest-scholar-desk','harvest-scholar'),
+  table('harvest-scholar-desk',23,13),item('harvest-scholar-folio','farm-harvest-folio-empty',23,13,'harvest-scholar-desk','farmland-scholar'),
   ...study('seedlibrary',24,4),door('harvest-library-return',16,19,'harvestgreen',60,41),
- ],[{id:'rafaseedlibrarian',x:17,y:7,dir:'left',activity:'harvest-reading'},{id:'akramfarmscholar',x:25,y:13,dir:'left',activity:'harvest-scholar'}]),
+ ],[{id:'rafaseedlibrarian',x:17,y:7,dir:'left',activity:'harvest-reading'},{id:'akramfarmscholar',x:25,y:13,dir:'left',activity:'farmland-scholar'}]),
  camproad:{name:HARVEST_NAMES.camproad,districtId:district,w:84,h:52,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11}],start:{x:39,y:29,dir:'right'},ground:paths(84,52,[[0,28,72,8],[25,17,24,25],[26,40,37,5]]),objects:[
   art('harvest-road-sign','farm-harvest-route-sign',36,25,2,3,{activity:'harvest-study',study:'camproad'}),
   table('harvest-discovery-table',43,27),item('harvest-discovery','farm-harvest-discovery-note',43,27,'harvest-discovery-table','harvest-discover'),

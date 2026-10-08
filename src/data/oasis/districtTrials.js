@@ -1,4 +1,5 @@
 import {FARM_HARVEST_DISTRICT} from './harvestCurriculum.js';
+import {FARMLAND_WORLD_WORDS,FARMLAND_WORLD_FACTS} from './farmlandWorldCurriculum.js';
 import {FARM_WORKSHOPS_DISTRICT} from './farmWorkshopsCurriculum.js';
 import {ANIMAL_CARE_DISTRICT} from './animalCareCurriculum.js';
 import {ORCHARD_DISTRICT} from './orchardCurriculum.js';
@@ -26,6 +27,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  farmlandMaster:{words:FARMLAND_WORLD_WORDS,strong:.97,fact:'farmlandMasterPassed',requires:FARMLAND_WORLD_FACTS,gate:'harvestPassed',title:'Akram’s Farmland scholar challenge',label:'Farmland scholar',storyMessage:'Pass all six Farmland district trials before meeting this world challenge.',after:'The Farmland scholar challenge is passed. Collect the fourth manuscript page from Akram’s folio in the Seed library. Return to the Farmland people and their work whenever you like.'},
   harvest:{...FARM_HARVEST_DISTRICT,fact:'harvestPassed',requires:['farmWorkshopsPassed','harvestReady'],gate:'farmWorkshopsPassed',title:'Fathi’s Harvest trial',label:'Harvest',storyMessage:'Inspect the six supported places, agree the shared plan and assign all three roles, gather and carry the three portions, keep one in the barn, prepare and serve two, check and report the meal, then study the four cooperation and sequence examples.',after:'The shared meal, barn reserve and your word work are remembered. Return to the team, library or camp road.'},
   farmWorkshops:{...FARM_WORKSHOPS_DISTRICT,fact:'farmWorkshopsPassed',requires:['animalCarePassed','farmWorkshopsReady'],gate:'animalCarePassed',title:'Sadiq’s Farm Workshops trial',label:'Farm Workshops',storyMessage:'Inspect all six stock, work and receiving places, agree both orders, reserve and carry their inputs, collect and deliver the two produced items, report and study the four supported before-and-after examples.',after:'Both delivered orders and your word work are remembered. Revisit the miller, joiner, seed store or apprentice’s home.'},
   animalCare:{...ANIMAL_CARE_DISTRICT,fact:'animalCarePassed',requires:['orchardPassed','animalCareReady'],gate:'orchardPassed',title:'Yahya’s Animal care trial',label:'Animal care',storyMessage:'Observe all six places, agree both keeper responses, collect matching supplies, check and report the changed trough and gate, then study the four supported word-family comparisons.',after:'Both checked keeper responses and your word work are remembered. Return to the pasture, stable or keeper’s home.'},
@@ -57,6 +59,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  farmlandMaster:{id:'harvest-scholar-folio',activity:'farmland-scholar',map:'seedlibrary',trial:true},
   harvest:{id:'fathicoordinator',activity:'harvest-role',role:'coordinator',map:'harvestgreen',trial:true},
   farmWorkshops:{id:'sadiqcoordinator',activity:'farm-workshops-plan',map:'workshopcourt',trial:true},
   animalCare:{id:'yahyaheadkeeper',activity:'animal-care-plan',map:'keepersyard',trial:true},

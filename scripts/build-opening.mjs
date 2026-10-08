@@ -338,6 +338,13 @@ await fs.appendFile(new URL('CREDITS.txt',root),'Harvest construction: original 
 const harvestWorkerStills=JSON.parse(await fs.readFile(new URL('../docs/complete-game/harvest-worker-still-recipes.json',import.meta.url),'utf8'));
 for(const state of Object.values(harvestWorkerStills))validateHarvest(state.journey.harvest);
 Object.assign(stillStates,harvestWorkerStills);
+// Regional folio views use the actual runtime projection. These are explicit
+// source state recipes, not earned-page or command evidence.
+for(const [name,extra] of [
+ ['farm-scholar-closed',{}],
+ ['farm-scholar-passed',{facts:{farmlandMasterPassed:true}}],
+ ['farm-scholar-page-owned',{journey:{campaign:{pages:['oasis_village','ancient_library','desert_marketplace','farmland']}}}],
+])stillStates[name]={map:'seedlibrary',player:{x:23,y:15,dir:'up'},...extra,evidence:'actual native runtime projection from explicit master/pass/page state; capture pose, not a command, lesson or earned-page browser claim'};
 await fs.writeFile(new URL('../docs/stills-complete-opening/states.json',import.meta.url),JSON.stringify(stillStates,null,2)+'\n');
 await fs.appendFile(new URL('CREDITS.txt',root),'Harvest worker connection: existing dedicated native produce grids/grips follow bounded saved carrier squares through the authored field/green/barn/kitchen doors. Separate grower collection, carrier placement/allocation and two new shared clock minutes at the cook service counter lead to a distinct serving arrival. Static construction poses remain historical grip studies. Controller and method exercises use explicit chapter, candidate taught-word, completed-model, player-square and minute fixtures; no actual lesson, voice end, Firefox journey, native language approval or fourth page is inferred. No new art, external pixels or media are added.\n');
 

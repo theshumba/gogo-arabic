@@ -12182,5 +12182,45 @@
       }
     },
     "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
+  },
+  "farm-scholar-closed": {
+    "map": "seedlibrary",
+    "player": {
+      "x": 23,
+      "y": 15,
+      "dir": "up"
+    },
+    "evidence": "actual native runtime projection from explicit master/pass/page state; capture pose, not a command, lesson or earned-page browser claim"
+  },
+  "farm-scholar-passed": {
+    "map": "seedlibrary",
+    "player": {
+      "x": 23,
+      "y": 15,
+      "dir": "up"
+    },
+    "facts": {
+      "farmlandMasterPassed": true
+    },
+    "evidence": "actual native runtime projection from explicit master/pass/page state; capture pose, not a command, lesson or earned-page browser claim"
+  },
+  "farm-scholar-page-owned": {
+    "map": "seedlibrary",
+    "player": {
+      "x": 23,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "campaign": {
+        "pages": [
+          "oasis_village",
+          "ancient_library",
+          "desert_marketplace",
+          "farmland"
+        ]
+      }
+    },
+    "evidence": "actual native runtime projection from explicit master/pass/page state; capture pose, not a command, lesson or earned-page browser claim"
   }
 }

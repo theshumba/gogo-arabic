@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -38,6 +38,7 @@ const demoSlice = createSlice({
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
     resetDemoHarvestChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('harvest:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.harvestPassed;},
+    resetDemoFarmlandScholarChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('farmlandMaster:')||key==='campaign:farmland-page')delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.farmlandMasterPassed;},
     resetDemoFarmWorkshopsChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('farmWorkshops:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.farmWorkshopsPassed;},
     resetDemoAnimalCareChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('animalCare:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.animalCarePassed;},
     resetDemoOrchardChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('orchard:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.orchardPassed;},
@@ -115,3 +116,4 @@ export const {resetDemoAnimalCareChecks}=demoSlice.actions;
 export const {resetDemoFarmWorkshopsChecks}=demoSlice.actions;
 
 export const {resetDemoHarvestChecks}=demoSlice.actions;
+export const {resetDemoFarmlandScholarChecks}=demoSlice.actions;

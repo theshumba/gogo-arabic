@@ -9988,7 +9988,7 @@
           "y": 13,
           "on": "harvest-scholar-desk",
           "offset": 0,
-          "activity": "harvest-scholar",
+          "activity": "farmland-scholar",
           "bounds": {
             "x": 23,
             "y": 13,
@@ -10110,7 +10110,7 @@
           "x": 25,
           "y": 13,
           "dir": "left",
-          "activity": "harvest-scholar",
+          "activity": "farmland-scholar",
           "name": "Akram",
           "look": "akramfarmscholar",
           "frame": 2180,

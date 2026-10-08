@@ -332,6 +332,7 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
       'harvest-plan-table':'plan-'+(harvest.reported?'done':harvest.assigned?'assigned':'open'),
       'harvest-family-cards':harvest.readings.includes('cooperation-action')?'family-action':'family-noun',
       'harvest-personal-card':'card-'+(harvest.personal||'gather'),
+      'harvest-scholar-folio':facts.farmlandMasterPassed||journey.campaign?.pages.includes('farmland')?'folio-page':'folio-empty',
     };
     for(const sprite of map.sprites)if(projected[sprite.objectId])sprite.asset='farm-harvest-'+projected[sprite.objectId];
     map.harvestCargo=harvestCargo(harvest);

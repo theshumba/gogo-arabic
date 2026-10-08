@@ -38,6 +38,7 @@ import { rememberBinders } from './openingSlice.js';
 import { freshLibraryEntrance,applyLibraryEvent,libraryVisitor,libraryRequestsReady,writtenLibraryReply,JOINED_WORDS } from '../../data/oasis/libraryEntrance.js';
 import { rememberLibraryEntrance } from './openingSlice.js';
 import { freshCampaignJourney,applyCampaignEvent } from '../../data/oasis/campaignJourney.js';
+import {canonicalFarmlandScholarCommand} from '../../data/oasis/farmlandScholar.js';
 import { freshDeparture,applyDepartureEvent,DEPARTURE_TRIPS,departureReady,writtenDeparture } from '../../data/oasis/caravanDeparture.js';
 import { rememberCaravanSurvey } from './openingSlice.js';
 import { freshCaravan,applyCaravanEvent,CARAVAN_MARKERS,caravanReady,writtenDirection } from '../../data/oasis/caravan.js';
@@ -97,6 +98,7 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
   libraryEvent(state,{payload}) {applyLibraryEvent(state.libraryEntrance??=freshLibraryEntrance(),payload,IS_DEMO);},
   resetDemoLibraryEntrance(state) {if(IS_DEMO)state.libraryEntrance=freshLibraryEntrance();},
   campaignEvent(state,{payload}) {applyCampaignEvent(state.campaign??=freshCampaignJourney(),payload);},
+  resetDemoFarmlandScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='farmland');c.pages=c.pages.filter(w=>w!=='farmland');}},
   resetDemoFirstScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='oasis_village');c.pages=c.pages.filter(w=>w!=='oasis_village');c.arrivals=[];}},
   departureEvent(state,{payload}) {applyDepartureEvent((state.caravan??=freshCaravan()).departure??=freshDeparture(),payload,IS_DEMO);},
   resetDemoDeparture(state) {if(IS_DEMO)(state.caravan??=freshCaravan()).departure=freshDeparture();},
@@ -412,6 +414,7 @@ export const answerDeparture=(payload)=>(dispatch,getState)=>{
 export const {resetDemoFirstScholar}=slice.actions;
 export const campaignCommand=(event)=>(dispatch,getState)=>{
   const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.campaign||freshCampaignJourney();
+  if(event?.world==='farmland'&&['meet','page'].includes(event.type)){const canonical=canonicalFarmlandScholarCommand(s,event,IS_DEMO);if(canonical)dispatch(slice.actions.campaignEvent(canonical));return;}
   if(event?.type==='meet'&&event.world==='oasis_village'&&o.map==='libraryborder')dispatch(slice.actions.campaignEvent(event));
   if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='meet'&&event.world==='ancient_library'&&o.map==='archivestudy')dispatch(slice.actions.campaignEvent({type:'meet',world:event.world}));
@@ -756,4 +759,5 @@ export const {resetDemoFarmWorkshops}=slice.actions;
 export const farmWorkshopsCommand=event=>(dispatch,getState)=>{const canonical=canonicalFarmWorkshopsCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.farmWorkshopsEvent(canonical));const next=getState().oasisJourney.farmWorkshops;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberFarmWorkshops());}};
 
 export const {resetDemoHarvest}=slice.actions;
+export const {resetDemoFarmlandScholar}=slice.actions;
 export const harvestCommand=event=>(dispatch,getState)=>{const canonical=canonicalHarvestCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.harvestEvent(canonical));const next=getState().oasisJourney.harvest;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberHarvest());}};
