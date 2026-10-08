@@ -5074,11 +5074,12 @@
       "newVoicesGenerated": true,
       "publicDemoBrowserJourney": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
       },
       "publicEvidence": "docs/complete-game/animal-care-build-evidence.json",
+      "normalEvidence": "docs/complete-game/animal-care-reader-evidence.json",
       "connectedChecks": 148,
       "affectedTestFiles": 12,
       "sceneReview": "pending-owner-review",
