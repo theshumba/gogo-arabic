@@ -1,4 +1,5 @@
-import {HARVEST_SPACES,HARVEST_IDS,HARVEST_ART,HARVEST_CAST,HARVEST_WORKER_GRIPS} from '../oasis/harvestPlaces.js';
+import {harvestWorkerPositions} from '../oasis/harvestWork.js';
+import {HARVEST_SPACES,HARVEST_IDS,HARVEST_ART,HARVEST_CAST,HARVEST_WORKER_GRIPS,HARVEST_WORKER_STATIONS} from '../oasis/harvestPlaces.js';
 import {freshHarvest,harvestStock,harvestCargo} from '../oasis/harvest.js';
 import {farmWorkshopsMakerPositions} from '../oasis/farmWorkshopsWork.js';
 import {FARM_WORKSHOPS_SPACES,FARM_WORKSHOPS_IDS,FARM_WORKSHOPS_ART,FARM_WORKSHOPS_CAST,FARM_WORKSHOPS_GRIPS,FARM_WORKSHOPS_MAKER_STATIONS} from '../oasis/farmWorkshopsPlaces.js';
@@ -334,6 +335,17 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
     };
     for(const sprite of map.sprites)if(projected[sprite.objectId])sprite.asset='farm-harvest-'+projected[sprite.objectId];
     map.harvestCargo=harvestCargo(harvest);
+    for(const [role,t]of Object.entries(HARVEST_WORKER_STATIONS)){
+      const position=harvestWorkerPositions(harvest)[role],person=Object.values(OPENING_PLACEMENTS.maps).flatMap(m=>m.people).find(p=>p.id===t.person);
+      map.people=map.people.filter(p=>p.id!==t.person);
+      if(position.map!==id)continue;
+      const projected={...person,...position,xPx:position.x*16,yPx:position.y*16-8,depth:(position.y+1)*16,frame:peopleRows.indexOf(person.look)*16+directions[position.dir]*4};
+      map.people.push(projected);
+      if(role==='carrier'&&map.harvestCargo){
+        const asset='farm-harvest-held-produce-'+map.harvestCargo.quantity,grip=HARVEST_WORKER_GRIPS[position.dir][0];
+        map.sprites.push({id:'harvest-worker-cargo',objectId:'harvest-worker-cargo',asset,x:projected.xPx+grip.x,y:projected.yPx+grip.y,width:16,height:12,depth:projected.depth+(grip.layer==='front'?1:-1),frames:1,carrierId:t.person});
+      }
+    }
   }
   if(FARM_WORKSHOPS_SPACES[id]){
     const work=journey.farmWorkshops||freshFarmWorkshops();

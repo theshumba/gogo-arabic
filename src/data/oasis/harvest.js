@@ -1,3 +1,4 @@
+import {freshHarvestWorkers,validateHarvestWorkers} from './harvestWork.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {DEPARTURE_LINES} from './caravanDeparture.js';
 
@@ -88,7 +89,7 @@ const RETURNS = ['grower', 'carrier', 'cook', 'coordinator'];
 const add = (items, id) => {if (!items.includes(id)) items.push(id);};
 const clearTurn = s => {s.heard = false; s.models = []; s.supported = false; s.replayed = false;};
 const phase = (s, next) => {s.phase = next; s.turn = 0; clearTurn(s);};
-export const freshHarvest = () => ({phase: 'idle', inspected: [], assignments: [], ...Object.fromEntries(STAGES.map(k => [k, false])), prepareProgress: 0, turn: 0, heard: false, models: [], supported: false, replayed: false, repetitions: 0, practised: [], attempts: [], readings: [], readingModels: {}, returns: [], personal: null, discovery: false});
+export const freshHarvest = () => ({phase: 'idle', workers:freshHarvestWorkers(), preparationMinute:null, inspected: [], assignments: [], ...Object.fromEntries(STAGES.map(k => [k, false])), prepareProgress: 0, turn: 0, heard: false, models: [], supported: false, replayed: false, repetitions: 0, practised: [], attempts: [], readings: [], readingModels: {}, returns: [], personal: null, discovery: false});
 export const harvestConversation = s => FARM_HARVEST_CONVERSATIONS.find(c => c.phase === s.phase) || null;
 export const harvestTurn = s => harvestConversation(s)?.turns[s.turn] || null;
 export const harvestLine = (id, words) => FARM_HARVEST_LINES[id] || DEPARTURE_LINES[id] || words?.[id];
@@ -104,6 +105,11 @@ export function harvestStock(s = freshHarvest()) {
 export const harvestCargo = s => s.collectedBarn && !s.placedBarn ? {role: 'carrier', item: 'harvest-produce', quantity: 3} : s.collectedMeal && !s.placedMeal ? {role: 'carrier', item: 'harvest-produce', quantity: 2} : null;
 export function applyHarvestEvent(s, e, demo = false) {
   if (!e) return;
+  if(e.type==='worker-position'&&Object.hasOwn(freshHarvestWorkers(),e.role)){
+    const positions={...(s.workers||freshHarvestWorkers()),[e.role]:{map:e.map,x:e.x,y:e.y,dir:e.dir}};
+    try{s.workers=validateHarvestWorkers(positions);}catch{return;}
+    return;
+  }
   if (e.type === 'start' && s.phase === 'idle') phase(s, 'inspecting');
   if (e.type === 'inspect' && s.phase === 'inspecting' && FARM_HARVEST_INSPECTIONS.some(i => i.id === e.id && i.map === e.map)) {
     add(s.inspected, e.id); if (s.inspected.length === 6) phase(s, 'plan-talk');
@@ -126,7 +132,7 @@ export function applyHarvestEvent(s, e, demo = false) {
     add(s.assignments, e.id); if (s.assignments.length === 3) {s.assigned = true; phase(s, 'field-work');}
   }
   const work = (type, current, role, map, quantity, stage, next) => {
-    if (e.type === type && s.phase === current && e.role === role && e.map === map && e.item === 'harvest-produce' && e.quantity === quantity) {s[stage] = true; phase(s, next);}
+    if (e.type === type && s.phase === current && e.role === role && e.map === map && e.item === 'harvest-produce' && e.quantity === quantity) {s[stage] = true; phase(s, next);return true;}
   };
   work('gather', 'field-work', 'grower', 'harvestfieldroute', 3, 'gathered', 'field-ready');
   if (e.type === 'begin-carrier' && s.phase === 'field-ready' && e.map === 'harvestfieldroute') phase(s, 'carrier-talk');
@@ -134,8 +140,12 @@ export function applyHarvestEvent(s, e, demo = false) {
   work('place-barn', 'barn-carrying', 'carrier', 'harvestbarn', 3, 'placedBarn', 'allocating');
   if (e.type === 'allocate' && s.phase === 'allocating' && e.map === 'harvestbarn' && e.meal === 2 && e.reserve === 1) {s.allocated = true; phase(s, 'kitchen-talk');}
   work('collect-meal', 'kitchen-collect', 'carrier', 'harvestbarn', 2, 'collectedMeal', 'kitchen-carrying');
-  work('place-meal', 'kitchen-carrying', 'carrier', 'harvestkitchen', 2, 'placedMeal', 'preparing');
+  if(work('place-meal', 'kitchen-carrying', 'carrier', 'harvestkitchen', 2, 'placedMeal', 'preparing'))s.preparationMinute=Number.isSafeInteger(e.minute)&&e.minute>=0?e.minute:null;
+  if(e.type==='preparation-clock'&&s.phase==='preparing'&&Number.isSafeInteger(e.minute)&&e.minute>=0&&(s.preparationMinute==null||e.minute<s.preparationMinute))s.preparationMinute=e.minute;
   if (e.type === 'prepare' && s.phase === 'preparing' && e.role === 'cook' && e.map === 'harvestkitchen' && e.step === s.prepareProgress + 1 && e.step <= 2) {
+    const last=s.preparationMinute??null;
+    if(e.minute===undefined?last!==null:!Number.isSafeInteger(e.minute)||e.minute<0||last===null||e.minute<=last)return;
+    if(e.minute!==undefined)s.preparationMinute=e.minute;
     s.prepareProgress = e.step; if (e.step === 2) {s.prepared = true; phase(s, 'ready-to-serve');}
   }
   work('serve', 'ready-to-serve', 'cook', 'harvestkitchen', 2, 'served', 'served');
@@ -187,7 +197,9 @@ export function validateHarvest(v) {
     if (!step || !Number.isInteger(a.turn) || PHASES.indexOf(v.phase) < PHASES.indexOf(spec.phase) || v.phase === spec.phase && a.turn > v.turn || !step.choices.includes(a.selected) || !['selected', 'written'].includes(a.mode) || a.mode === 'written' && !step.familiarWrite || a.correct !== (a.selected === step.answer) || typeof a.supported !== 'boolean' || a.mode === 'selected' && !a.supported || typeof a.token !== 'string' || !a.token || a.token.length > 160 || tokens.has(a.token) || !Number.isFinite(a.at) || a.at <= 0) fail();
     tokens.add(a.token); return {id: a.id, turn: a.turn, selected: a.selected, mode: a.mode, correct: a.correct, supported: a.supported, token: a.token, at: a.at, task: 'familiar-harvest-team-plan'};
   });
-  return {phase: v.phase, inspected, assignments, ...Object.fromEntries(STAGES.map(k => [k, v[k]])), prepareProgress: v.prepareProgress, turn: v.turn, heard: v.heard, models, supported: v.supported, replayed: v.replayed, repetitions: v.repetitions, practised, attempts, readings, readingModels, returns, personal: v.personal, discovery: v.discovery};
+  const preparationMinute=v.preparationMinute??null;
+  if(preparationMinute!==null&&(!Number.isSafeInteger(preparationMinute)||preparationMinute<0||!v.placedMeal))fail();
+  return {phase: v.phase, workers:validateHarvestWorkers(v.workers),preparationMinute, inspected, assignments, ...Object.fromEntries(STAGES.map(k => [k, v[k]])), prepareProgress: v.prepareProgress, turn: v.turn, heard: v.heard, models, supported: v.supported, replayed: v.replayed, repetitions: v.repetitions, practised, attempts, readings, readingModels, returns, personal: v.personal, discovery: v.discovery};
 }
 export function harvestObjective(map, s = freshHarvest(), facts = {}) {
   if (!['harvestgreen', 'harvestfieldroute', 'harvestbarn', 'harvestkitchen', 'seedlibrary', 'camproad'].includes(map)) return null;

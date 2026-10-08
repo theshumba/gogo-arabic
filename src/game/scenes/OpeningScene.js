@@ -1,3 +1,6 @@
+import {harvestCommand} from '../../store/slices/oasisJourneySlice.js';
+import {HarvestWorkers} from '../systems/HarvestWorkers.js';
+import {HARVEST_IDS} from '../../data/oasis/harvestPlaces.js';
 import {farmWorkshopsCommand} from '../../store/slices/oasisJourneySlice.js';
 import {FarmWorkshopsWorkers} from '../systems/FarmWorkshopsWorkers.js';
 import {FARM_WORKSHOPS_IDS} from '../../data/oasis/farmWorkshopsPlaces.js';
@@ -39,7 +42,7 @@ export class OpeningScene extends Phaser.Scene {
     const framed = {...Object.fromEntries(Object.entries(OPENING_PLACEMENTS.assets).filter(([,a])=>a.frames>1).map(([id,a])=>[id,{width:a.w/a.frames,height:a.h}])),...Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])))};
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !id.startsWith('orchard-') && !id.startsWith('animal-care-') && !id.startsWith('farm-workshops-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
+      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !id.startsWith('orchard-') && !id.startsWith('animal-care-') && !id.startsWith('farm-workshops-') && !id.startsWith('farm-harvest-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -67,6 +70,7 @@ export class OpeningScene extends Phaser.Scene {
     this.scale.on('resize', this.resizeHandler);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, this.shutdown, this);
     this.animalWorkers=new AnimalCareWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,event=>store.dispatch(animalCareCommand(event)));
+    this.harvestWorkers=new HarvestWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,event=>store.dispatch(harvestCommand(event)));
     this.workshopWorkers=new FarmWorkshopsWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,event=>store.dispatch(farmWorkshopsCommand(event)));
     const saved = this.openingSave;
     this.enter(OPENING_PLACEMENTS.maps[saved.map] ? saved.map : 'bedroom', saved.position);
@@ -97,7 +101,7 @@ export class OpeningScene extends Phaser.Scene {
     this.factStamp = JSON.stringify(facts);
     this.groundArt = this.add.image(0, 0, `opening:ground:${id}${map.groundState === 'wet' ? ':wet' : ''}`).setOrigin(0).setDepth(-100);
     this.displays.push(this.groundArt); this.objectArts = new Map(); this.peopleArts = new Map();
-    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers&&!ANIMAL_CARE_IDS[this.map.id]&&!FARM_WORKSHOPS_IDS[this.map.id]) || Boolean(this.workers?.occupied(x, y)) || Boolean(ANIMAL_CARE_IDS[this.map.id]&&this.animalWorkers?.occupied(this.map.id,x,y)) || Boolean(FARM_WORKSHOPS_IDS[this.map.id]&&this.workshopWorkers?.occupied(this.map.id,x,y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
+    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers&&!ANIMAL_CARE_IDS[this.map.id]&&!FARM_WORKSHOPS_IDS[this.map.id]&&!HARVEST_IDS[this.map.id]) || Boolean(this.workers?.occupied(x, y)) || Boolean(ANIMAL_CARE_IDS[this.map.id]&&this.animalWorkers?.occupied(this.map.id,x,y)) || Boolean(FARM_WORKSHOPS_IDS[this.map.id]&&this.workshopWorkers?.occupied(this.map.id,x,y)) || Boolean(HARVEST_IDS[this.map.id]&&this.harvestWorkers?.occupied(this.map.id,x,y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
     this.createPeople(map);
     this.drawMapObjects(map);
     this.playerArt = this.add.image(point.x * 16, point.y * 16 - 8, 'opening:people', directionRows[point.dir] * 4).setOrigin(0);
@@ -283,6 +287,7 @@ export class OpeningScene extends Phaser.Scene {
     if(state.oasisJourney.makers&&makerWorkDue(state.oasisJourney.makers,state.time.totalGameMinutes))store.dispatch(makerCommand({type:'tick'}));
     this.animalWorkers.tick(delta);
     if(!document.hidden)this.workshopWorkers.tick(delta);
+    if(!document.hidden)this.harvestWorkers?.tick(delta);
     this.refreshLife();
     let direction = null;
     if (this.keys.UP.isDown || this.keys.W.isDown) direction = 'up';
@@ -311,6 +316,15 @@ export class OpeningScene extends Phaser.Scene {
       const d=this.workshopWorkers.display(person.id,this.map.id);if(!d)continue;
       const x=Math.round(d.x*16),y=Math.round(d.y*16)-8;
       this.peopleArts.get(person.id)?.setPosition(x,y).setDepth(y+24).setFrame(OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+d.frame);
+    }
+    for(const person of this.map.people){
+      const d=this.harvestWorkers?.display(person.id,this.map.id);if(!d)continue;
+      const x=Math.round(d.x*16),y=Math.round(d.y*16)-8,depth=y+24;
+      this.peopleArts.get(person.id)?.setPosition(x,y).setDepth(depth).setFrame(OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+d.frame);
+      for(const cargo of this.map.sprites.filter(p=>p.carrierId===person.id)){
+        const grip=OPENING_PLACEMENTS.harvestWorkerGrips[d.dir][d.frame];
+        this.objectArts.get(cargo.id)?.setPosition(x+grip.x,y+grip.y).setDepth(depth+(grip.layer==='front'?1:-1));
+      }
     }
     for (const sprite of this.map.sprites) if (sprite.animate) this.objectArts.get(sprite.id)?.setFrame(Math.floor(_time / 100) % sprite.frames);
     if (Phaser.Input.Keyboard.JustDown(this.keys.SPACE)) this.talk();

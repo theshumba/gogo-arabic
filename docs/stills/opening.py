@@ -20,6 +20,7 @@ def render():
         base = Image.open(ART / f'ground-{map_id}{ground_state}.png').convert('RGBA')
         items = []
         for sprite in definition['sprites']:
+            if state.get('harvestWorkerPose') and sprite.get('carrierId') == state['harvestWorkerPose']['person']: continue
             art = Image.open(ART / f"{sprite['asset']}.png").convert('RGBA')
             if sprite['frames'] > 1: art = art.crop((0, 0, sprite['width'], sprite['height']))
             items.append((sprite['depth'], sprite['x'], sprite['y'], art))
@@ -55,7 +56,7 @@ def render():
             if label == 'full': camera_x = camera_y = 0
             view = Image.new('RGBA', (native_w, native_h), data['palette']['void']); view.alpha_composite(base, (-camera_x, -camera_y))
             filename = f'{state_id}-{label}.png'; view.resize((native_w * zoom, native_h * zoom), Image.Resampling.NEAREST).crop((0, 0, width, height)).save(OUT / filename)
-            things = [{'name': item['objectId'], 'kind': item['asset'], 'x': item['x'] / 16, 'y': item['y'] / 16, 'w': item['width'] / 16, 'h': item['height'] / 16, 'note': f"support={item.get('supportId', 'ground')}; layer={item['depth']}"} for item in definition['sprites']]
+            things = [{'name': item['objectId'], 'kind': item['asset'], 'x': item['x'] / 16, 'y': item['y'] / 16, 'w': item['width'] / 16, 'h': item['height'] / 16, 'note': f"support={item.get('supportId', 'ground')}; layer={item['depth']}"} for item in definition['sprites'] if not (state.get('harvestWorkerPose') and item.get('carrierId') == state['harvestWorkerPose']['person'])]
             things += [{'name': item['id'], 'kind': item['kind'], 'x': item['x'], 'y': item['y'], 'w': item.get('w', 1), 'h': item.get('h', 1), 'note': f"shared ground bounds; jump={item.get('jumpDirection', 'none')}"} for item in definition['interactions'] if item.get('ground') or item['kind'] in ('channel', 'garden', 'bridge')]
             things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'} for npc in definition['people']]
             if worker_carry: things.append(worker_carry)

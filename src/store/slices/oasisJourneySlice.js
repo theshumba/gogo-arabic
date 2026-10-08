@@ -1,3 +1,4 @@
+import {canonicalHarvestCommand} from '../../data/oasis/harvestCommands.js';
 import {freshHarvest,applyHarvestEvent} from '../../data/oasis/harvest.js';
 import {rememberFarmWorkshops} from './openingSlice.js';
 import {freshFarmWorkshops,applyFarmWorkshopsEvent} from '../../data/oasis/farmWorkshops.js';
@@ -752,3 +753,6 @@ export const animalCareCommand=event=>(dispatch,getState)=>{const canonical=cano
 
 export const {resetDemoFarmWorkshops}=slice.actions;
 export const farmWorkshopsCommand=event=>(dispatch,getState)=>{const canonical=canonicalFarmWorkshopsCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.farmWorkshopsEvent(canonical));const next=getState().oasisJourney.farmWorkshops;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberFarmWorkshops());}};
+
+export const {resetDemoHarvest}=slice.actions;
+export const harvestCommand=event=>(dispatch,getState)=>{const canonical=canonicalHarvestCommand(getState(),event,IS_DEMO);if(canonical)dispatch(slice.actions.harvestEvent(canonical));};

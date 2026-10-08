@@ -10033,6 +10033,33 @@
     "journey": {
       "harvest": {
         "phase": "field-work",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10087,6 +10114,33 @@
     "journey": {
       "harvest": {
         "phase": "field-ready",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10141,6 +10195,33 @@
     "journey": {
       "harvest": {
         "phase": "allocating",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10195,6 +10276,33 @@
     "journey": {
       "harvest": {
         "phase": "kitchen-talk",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10249,6 +10357,33 @@
     "journey": {
       "harvest": {
         "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10303,6 +10438,33 @@
     "journey": {
       "harvest": {
         "phase": "preparing",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10357,6 +10519,33 @@
     "journey": {
       "harvest": {
         "phase": "preparing",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10411,6 +10600,33 @@
     "journey": {
       "harvest": {
         "phase": "ready-to-serve",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10465,6 +10681,33 @@
     "journey": {
       "harvest": {
         "phase": "served",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10519,6 +10762,33 @@
     "journey": {
       "harvest": {
         "phase": "reported",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10573,6 +10843,33 @@
     "journey": {
       "harvest": {
         "phase": "reported",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10627,6 +10924,33 @@
     "journey": {
       "harvest": {
         "phase": "reported",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10681,6 +11005,33 @@
     "journey": {
       "harvest": {
         "phase": "barn-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10741,6 +11092,33 @@
     "journey": {
       "harvest": {
         "phase": "barn-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10801,6 +11179,33 @@
     "journey": {
       "harvest": {
         "phase": "barn-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10861,6 +11266,33 @@
     "journey": {
       "harvest": {
         "phase": "barn-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10921,6 +11353,33 @@
     "journey": {
       "harvest": {
         "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -10981,6 +11440,33 @@
     "journey": {
       "harvest": {
         "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -11041,6 +11527,33 @@
     "journey": {
       "harvest": {
         "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -11101,6 +11614,33 @@
     "journey": {
       "harvest": {
         "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 21,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
         "inspected": [
           "plan-table",
           "ready-stock",
@@ -11150,5 +11690,497 @@
       "quantity": 2,
       "constructionOnly": true
     }
+  },
+  "farm-harvest-grower-at-ready-stock": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 20,
+      "y": 24,
+      "dir": "up"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "field-work",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 23,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestfieldroute",
+            "x": 23,
+            "y": 28,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 20,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": false,
+        "carrierAgreed": false,
+        "collectedBarn": false,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
+  },
+  "farm-harvest-carrier-to-barn-saved-square": {
+    "map": "harvestgreen",
+    "player": {
+      "x": 64,
+      "y": 33,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "barn-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestgreen",
+            "x": 60,
+            "y": 31,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 18,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
+  },
+  "farm-harvest-carrier-at-barn": {
+    "map": "harvestbarn",
+    "player": {
+      "x": 18,
+      "y": 9,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "barn-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestbarn",
+            "x": 18,
+            "y": 11,
+            "dir": "left"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 18,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
+  },
+  "farm-harvest-carrier-to-kitchen-saved-square": {
+    "map": "harvestgreen",
+    "player": {
+      "x": 32,
+      "y": 17,
+      "dir": "right"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestgreen",
+            "x": 30,
+            "y": 15,
+            "dir": "right"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 18,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
+  },
+  "farm-harvest-carrier-at-kitchen": {
+    "map": "harvestkitchen",
+    "player": {
+      "x": 18,
+      "y": 12,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestkitchen",
+            "x": 15,
+            "y": 12,
+            "dir": "up"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 18,
+            "y": 11,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": null,
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
+  },
+  "farm-harvest-cook-at-serving-table": {
+    "map": "harvestkitchen",
+    "player": {
+      "x": 18,
+      "y": 12,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "ready-to-serve",
+        "workers": {
+          "coordinator": {
+            "map": "harvestgreen",
+            "x": 39,
+            "y": 25,
+            "dir": "left"
+          },
+          "grower": {
+            "map": "harvestfieldroute",
+            "x": 18,
+            "y": 24,
+            "dir": "up"
+          },
+          "carrier": {
+            "map": "harvestkitchen",
+            "x": 15,
+            "y": 12,
+            "dir": "up"
+          },
+          "cook": {
+            "map": "harvestkitchen",
+            "x": 18,
+            "y": 16,
+            "dir": "left"
+          }
+        },
+        "preparationMinute": 362,
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": true,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 2,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "evidence": "canonical saved square from the actual Harvest controller exercise; chapter/language/media/player fixtures explicit"
   }
 }

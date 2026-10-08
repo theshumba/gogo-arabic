@@ -1,4 +1,4 @@
-// Native construction: workers remain at their declared homes until actual walking is connected.
+// Shared native work placements: homes, distinct service sides and supported stock surfaces.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths as paths} from './nativePlaceTools.js';
 const district='farmland:harvest';
 export const HARVEST_NAMES={harvestgreen:'The harvest green',harvestfieldroute:'The field route',harvestbarn:'The assembly barn',harvestkitchen:'The communal kitchen',seedlibrary:'The seed library',camproad:'The camp road'};
@@ -13,8 +13,8 @@ export const HARVEST_WORKER_GRIPS=Object.fromEntries(['down','left','right','up'
 export const HARVEST_WORKER_STATIONS={
  coordinator:{person:'fathicoordinator',home:{map:'harvestgreen',x:39,y:25,dir:'left'},site:{map:'harvestgreen',x:39,y:25,dir:'left'}},
  grower:{person:'hamzagrower',home:{map:'harvestfieldroute',x:18,y:24,dir:'up'},site:{map:'harvestfieldroute',x:18,y:23,dir:'up'}},
- carrier:{person:'munawarcarrier',home:{map:'harvestfieldroute',x:23,y:28,dir:'left'},site:{map:'harvestfieldroute',x:21,y:28,dir:'left'}},
- cook:{person:'maimunacook',home:{map:'harvestkitchen',x:21,y:11,dir:'left'},site:{map:'harvestkitchen',x:18,y:11,dir:'left'}},
+ carrier:{person:'munawarcarrier',home:{map:'harvestfieldroute',x:23,y:28,dir:'left'},site:{map:'harvestfieldroute',x:21,y:28,dir:'left'},barn:{map:'harvestbarn',x:18,y:11,dir:'left'},meal:{map:'harvestbarn',x:21,y:11,dir:'right'},kitchen:{map:'harvestkitchen',x:15,y:12,dir:'up'}},
+ cook:{person:'maimunacook',home:{map:'harvestkitchen',x:21,y:11,dir:'left'},site:{map:'harvestkitchen',x:18,y:11,dir:'left'},serving:{map:'harvestkitchen',x:18,y:16,dir:'left'}},
 };
 const worker=role=>({id:HARVEST_WORKER_STATIONS[role].person,...HARVEST_WORKER_STATIONS[role].home,activity:'harvest-role',role});
 const study=(map,x,y)=>[table('harvest-study-table:'+map,x,y),item('harvest-study:'+map,'journal',x,y,'harvest-study-table:'+map,'harvest-study',{study:map})];

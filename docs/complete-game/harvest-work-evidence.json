@@ -1,0 +1,646 @@
+{
+  "scope": "Actual controller and canonical Redux work with source-level chapter/page, candidate taught-word, completed-model, player-square and minute fixtures; no Firefox journey, lessons, real media ends or learning outcome",
+  "sourceCheckpoint": "b1a2ec161bb6fa6f73028a0b4fc2b2b0fbabee0f",
+  "checks": {
+    "affected": 205,
+    "files": 13,
+    "newCommandChecks": 10,
+    "newSceneRenderingPauseChecks": 5,
+    "terminalHandle": 27530,
+    "exitCode": 0
+  },
+  "build": {
+    "base": "GitHub Pages",
+    "version": "0a8e505fcc92",
+    "precacheFiles": 3961,
+    "terminalHandle": 33846,
+    "exitCode": 0,
+    "browserJourneyOnThisBuild": false
+  },
+  "stills": {
+    "total": 853,
+    "newActualSavedSquareViews": 6,
+    "prior847ImagesByteIdentical": true,
+    "terminalHandle": 22003,
+    "exitCode": 0,
+    "visuallyInspectedFinalImages": {
+      "farm-harvest-grower-at-ready-stock-laptop.png": "a1643ddf1c363eeeb06150535ff822d16326bc727e729496221152349d81649f",
+      "farm-harvest-carrier-to-barn-saved-square-laptop.png": "3526bba596cb6a0916199d0110717cc088b93978b2bb79cc988e496b7b30f3e3",
+      "farm-harvest-carrier-at-barn-laptop.png": "5f2a83945d1b8b7b2a965153530da39888341aafb1b3d3ed508ba0435fdb1fa7",
+      "farm-harvest-carrier-to-kitchen-saved-square-laptop.png": "e568908fc95f47dfd8fd1df084fa4004096b94594377841d43ee755b861cb5e6",
+      "farm-harvest-carrier-at-kitchen-laptop.png": "e6914fb6af0331874ed352cb47a9bd000958605f6d8f6ed99cae74a77fa114d7",
+      "farm-harvest-cook-at-serving-table-laptop.png": "8836caf007773290d4949d31829af0f28991f3499eb3f111199c75030d106f91"
+    }
+  },
+  "controllerExercise": {
+    "scope": "Actual controller and canonical Redux work with source-level chapter/page, candidate taught-word, completed-model, player-square and minute fixtures; no Firefox journey, lessons, real media ends or learning outcome",
+    "walks": [
+      {
+        "role": "grower",
+        "station": "site",
+        "ticks": 7,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestfieldroute"
+        ],
+        "first": {
+          "map": "harvestfieldroute",
+          "x": 18,
+          "y": 24,
+          "dir": "up"
+        },
+        "last": {
+          "map": "harvestfieldroute",
+          "x": 18,
+          "y": 23,
+          "dir": "up"
+        },
+        "traceSha256": "c0b75caf4acbe6a0056e44f0d44d824dffffc164d98c4e40aa763f94bfa8b81c",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "site",
+        "ticks": 14,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestfieldroute"
+        ],
+        "first": {
+          "map": "harvestfieldroute",
+          "x": 23,
+          "y": 28,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestfieldroute",
+          "x": 21,
+          "y": 28,
+          "dir": "left"
+        },
+        "traceSha256": "f48140f51adeb4160f57738f0a35a7c52aeff2c3a7f859a8768ad7a616e6f1ee",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "barn",
+        "ticks": 761,
+        "frameMs": 50,
+        "midWalkJsonRestore": true,
+        "visitedMaps": [
+          "harvestfieldroute",
+          "harvestgreen",
+          "harvestbarn"
+        ],
+        "first": {
+          "map": "harvestfieldroute",
+          "x": 21,
+          "y": 28,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestbarn",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "traceSha256": "31f0b0a23a9b71e52979e73e8bbfaeeab6db9347f36d7a3a52fa61f06b68c595",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "cook",
+        "station": "site",
+        "ticks": 0,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "traceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "meal",
+        "ticks": 21,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestbarn"
+        ],
+        "first": {
+          "map": "harvestbarn",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestbarn",
+          "x": 21,
+          "y": 11,
+          "dir": "right"
+        },
+        "traceSha256": "65c650858ced5abaf6119bc4121acec4ceee05bd0dfab0df41abacf30c85cfcb",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "kitchen",
+        "ticks": 496,
+        "frameMs": 50,
+        "midWalkJsonRestore": true,
+        "visitedMaps": [
+          "harvestbarn",
+          "harvestgreen",
+          "harvestkitchen"
+        ],
+        "first": {
+          "map": "harvestbarn",
+          "x": 21,
+          "y": 11,
+          "dir": "right"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 15,
+          "y": 12,
+          "dir": "up"
+        },
+        "traceSha256": "095c5baffe28a803c59d548c4516f0c326fccfe2c8b700ddc016135f534f0df0",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "cook",
+        "station": "serving",
+        "ticks": 37,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestkitchen"
+        ],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 16,
+          "dir": "left"
+        },
+        "traceSha256": "70856aac32a0eec601bf895026e4ea4677bf9b8ba1388ca42fc843df5639c4fe",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "home",
+        "ticks": 488,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestkitchen",
+          "harvestgreen",
+          "harvestfieldroute"
+        ],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 15,
+          "y": 12,
+          "dir": "up"
+        },
+        "last": {
+          "map": "harvestfieldroute",
+          "x": 23,
+          "y": 28,
+          "dir": "left"
+        },
+        "traceSha256": "48d39746d4a1702ffa9cbcd652f2d1b9df8c25dc2885bafb5eb03ecbd4921fb8",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "cook",
+        "station": "home",
+        "ticks": 0,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 21,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 21,
+          "y": 11,
+          "dir": "left"
+        },
+        "traceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "collisionAndReservedSquareChecks": true
+      }
+    ],
+    "production": [
+      {
+        "beat": 1,
+        "minute": 361
+      },
+      {
+        "beat": 2,
+        "minute": 362
+      }
+    ],
+    "playerPositionFixtures": [
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 34,
+          "y": 22,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 15,
+          "y": 18,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 13,
+          "y": 9,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 13,
+          "y": 4,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 8,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 14,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 15,
+          "y": 18,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 21,
+          "y": 27,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 21,
+          "y": 27,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 16,
+          "y": 26,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 13,
+          "y": 9,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 8,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 18,
+          "y": 10,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 22,
+          "y": 9,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 8,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 14,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 18,
+          "y": 23,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 23,
+          "y": 27,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 21,
+          "y": 10,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "seedlibrary",
+        "position": {
+          "x": 15,
+          "y": 6,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "seedlibrary",
+        "position": {
+          "x": 15,
+          "y": 12,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "camproad",
+        "position": {
+          "x": 43,
+          "y": 26,
+          "dir": "down"
+        }
+      }
+    ],
+    "correctReplies": 17,
+    "recoverableWrongReplies": 3,
+    "familiarWritesBeforeCurrentHelp": 2,
+    "repetitions": 2,
+    "partialCarrierJsonRestores": 2,
+    "partialPreparationJsonRestore": true,
+    "timePausedHoldsWork": true,
+    "stock": {
+      "atField": 0,
+      "fieldCounter": 0,
+      "carriedToBarn": 0,
+      "barnCounter": 0,
+      "barnReserve": 1,
+      "mealCounter": 0,
+      "carriedToKitchen": 0,
+      "rawAtKitchen": 0,
+      "preparedAtKitchen": 0,
+      "sharedMeal": 2
+    },
+    "cargo": null,
+    "finalWorkers": {
+      "coordinator": {
+        "map": "harvestgreen",
+        "x": 39,
+        "y": 25,
+        "dir": "left"
+      },
+      "grower": {
+        "map": "harvestfieldroute",
+        "x": 18,
+        "y": 24,
+        "dir": "up"
+      },
+      "carrier": {
+        "map": "harvestfieldroute",
+        "x": 23,
+        "y": 28,
+        "dir": "left"
+      },
+      "cook": {
+        "map": "harvestkitchen",
+        "x": 21,
+        "y": 11,
+        "dir": "left"
+      }
+    },
+    "returns": [
+      "grower",
+      "carrier",
+      "cook",
+      "coordinator"
+    ],
+    "earlierJourneysWordsFactsUnchanged": true,
+    "releaseReady": false,
+    "terminalHandle": 8723,
+    "exitCode": 0,
+    "arrivalExercises": 9,
+    "nonzeroTrackedWalks": 7,
+    "alreadyReachedArrivals": 2
+  },
+  "publicBackupExercise": {
+    "scope": "Public backup codec exercised against actual earlier three-profile Workshop checkpoints. Harvest cargo is an actual source-controller capture; partial preparation is a derived canonical source fixture, not browser Harvest play.",
+    "profiles": [
+      {
+        "profile": "reader",
+        "sourceCheckpointSha256": "a99d500f7278b655cdb7d9473834dae9bda347331f103e47fcd0d9010d52a788",
+        "missingLeafOnlyAdded": true,
+        "allEarlierPersistedSlicesUnchanged": true,
+        "carrierCargoAndSavedSquareRoundTrip": true,
+        "partialPreparationAndMinuteRoundTrip": true,
+        "oldNewFieldsDefaultOnlyHomesAndNullClock": true,
+        "invalidWorkerRejectedWithoutMutation": true,
+        "harvestPlayerJourney": false
+      },
+      {
+        "profile": "letters",
+        "sourceCheckpointSha256": "ebbab9ad34506e4cb32da0f816bed392f7eaa3ce6f4f2056a1450adc4672ef13",
+        "missingLeafOnlyAdded": true,
+        "allEarlierPersistedSlicesUnchanged": true,
+        "carrierCargoAndSavedSquareRoundTrip": true,
+        "partialPreparationAndMinuteRoundTrip": true,
+        "oldNewFieldsDefaultOnlyHomesAndNullClock": true,
+        "invalidWorkerRejectedWithoutMutation": true,
+        "harvestPlayerJourney": false
+      },
+      {
+        "profile": "beginner",
+        "sourceCheckpointSha256": "ad9b141292a77f8c20911d80a40640766677a8cbeb29d1c137b3550176e9cbc0",
+        "missingLeafOnlyAdded": true,
+        "allEarlierPersistedSlicesUnchanged": true,
+        "carrierCargoAndSavedSquareRoundTrip": true,
+        "partialPreparationAndMinuteRoundTrip": true,
+        "oldNewFieldsDefaultOnlyHomesAndNullClock": true,
+        "invalidWorkerRejectedWithoutMutation": true,
+        "harvestPlayerJourney": false
+      }
+    ],
+    "successfulRoundTrips": 12,
+    "invalidImportsRejected": 3,
+    "releaseReady": false,
+    "exitCode": 0
+  },
+  "initialCaptureFailure": {
+    "exitCode": 1,
+    "message": "AssertionError: true !== false at capture line36, caller line69",
+    "cause": "Proposed still camera square crossed library frontage; worker collision checks passed. Capture selection now uses clear off-portal squares.",
+    "rawLogRetained": false
+  },
+  "counts": {
+    "sourcePlaces": 152,
+    "earlierPlayerConnectedPlaces": 146,
+    "castRows": 137,
+    "artEntries": 778,
+    "registeredDefinitions": 329,
+    "registeredDevelopmentModels": 765,
+    "districtTrials": 23,
+    "masterChallengesAndPages": 3
+  },
+  "priorMediaPreserved": {
+    "baselineFiles": 2906,
+    "unchangedFiles": 2905,
+    "expectedCreditChange": [
+      "public/assets/opening/CREDITS.txt"
+    ],
+    "whole137RowSheetByteIdentical": true,
+    "privateBaselineSha256": "5c4bf442045510323b3c0565b778ae53b3c92cf4a352bfe009df12ec6b175ac4"
+  },
+  "actualWorkerWalking": true,
+  "savedWorkerPositions": true,
+  "physicalCommandBoundary": true,
+  "canonicalClockPreparation": true,
+  "openingSceneRenderingConnected": true,
+  "nativeWordsRegistered": false,
+  "newVoicesGenerated": false,
+  "normalForwardGateConnected": false,
+  "playerPanelsConnected": false,
+  "newTrialConnected": false,
+  "newScholarOrFourthPage": false,
+  "normalAndDemoHarvestFirefoxJourney": false,
+  "humanLanguageVoiceSceneLearnerDurationDeviceControllerTransferReview": "pending",
+  "fullRegression": "pending",
+  "releaseReady": false,
+  "sourceSha256": {
+    "src/data/oasis/harvest.js": "ac4cebee84eba40966fba806e30a4a8bf9b39d2d1cc12c4f3d833f3b7c930aaa",
+    "src/data/oasis/harvestWork.js": "87c9d60bbb7987a3f043ad23abaa7873f80a427a9e31a6e2b0203395e457eced",
+    "src/data/oasis/harvestCommands.js": "cb11a89aa0371f9e6357862f20d922b6574e1bcb6b9ea01f52ecfa1b7cdc4c1c",
+    "src/data/oasis/harvestPlaces.js": "4352bb434e5fc361a74954243c36093ea26402a42d4c9bb14059b30b4bb8bb8b",
+    "src/data/opening/placements.js": "b99668de19b67914468f5e5ffc2514b4a0af1986c1696ec1f6d7505226e14ac9",
+    "src/game/systems/HarvestWorkers.js": "07dc27e75bd7802de7417957e23473a55569818d33c3bd4cd1be19ab0853bee6",
+    "src/game/scenes/OpeningScene.js": "c8e48cbeb42eb39429589370ebb6cfb08e99f7a34c1c09322e3575e0c79672d8",
+    "src/store/slices/oasisJourneySlice.js": "e8f0e9282e2c9b3f325f2cec147f42499e0bcba56eeb760b9623dcb5d950fd0c",
+    "src/data/__tests__/harvestCommands.test.js": "f6410a6680873dbdf9c39aa81156967c247f2cc089bf21c9725df0c504179d8e",
+    "src/game/scenes/__tests__/OpeningScene.harvest.test.js": "2609cf8becc957b3d6e330869640bab8f9376fe1ada80f50eb8c7ed91e8f2cde",
+    "docs/stills/opening.py": "acc6f886f1737b9804949ba6b70d3ea4462d6f5ec443470bb053da82ff5f5b88",
+    "docs/complete-game/harvest-worker-still-recipes.json": "074cf523c4887cb7c1adb34ff3e2d2b7a2df495dccace41bb2849177cc4f191a",
+    "scripts/build-opening.mjs": "7a662218a4b6726431f38b3298e8cd2bcae091253a8f2a755db827a7affa8ace",
+    "scripts/exercise-harvest-work.mjs": "dadd23cc616a06e60baf75659d31a61be1f10bfa54d6a39780f2fe61f6331515",
+    "scripts/exercise-harvest-backups.mjs": "00f356ebf060a2fe4ab46763e9c1c89eac9b3f7ad52cfcd669e0b1eb01569737",
+    "scripts/record-harvest-work.py": "ceda3608a2e4abf5a5b6543295487bd4ca1fcb31dab43e2f9b9fa2597ddcef1a"
+  },
+  "privateLogSha256": {
+    "tests": "deefa1669617b264b08d6a734432294aca7cfc9d4d109538e2d7b73a2fd5c41c",
+    "build": "953ba734319f684640bdd3d8710a865a0200944dc5c1468651ebf1b56dabe49b",
+    "stills": "703f828a690744baeca5830bba037c0bbee4950c057359f1d5d82ac87cf13dce",
+    "controller": "e6bae1a7dd5c5d2710f369a45176756b4eceeb102efe927e95a44ba911dcda9f",
+    "controllerLog": "cc131a578dbc658c36037b36996fedbfdc9644a96faff9753cbbad31eff9034b",
+    "backups": "85a690d334e29dd6bcecd5abe062e6e94841d427502cd4b7d61d00b40971c97f",
+    "backupLog": "6b1ef0ed9868a63b7c0ea14196cd8dcee726760a6c7feacc4b16cabe663ec96c"
+  }
+}
