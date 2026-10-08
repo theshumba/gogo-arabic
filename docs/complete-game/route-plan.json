@@ -1658,42 +1658,66 @@
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Choose suitable produce and explain the differences",
-      "status": "planned"
+      "status": "native-scene-construction; player-controls-and-human-review-pending",
+      "nativeSource": "src/data/oasis/orchardPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:orchard:fruit-path",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at fruit path",
-      "status": "planned"
+      "status": "native-scene-construction; player-controls-and-human-review-pending",
+      "nativeSource": "src/data/oasis/orchardPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:orchard:sorting-yard",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at sorting yard",
-      "status": "planned"
+      "status": "native-scene-construction; player-controls-and-human-review-pending",
+      "nativeSource": "src/data/oasis/orchardPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:orchard:fruit-store",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at fruit store",
-      "status": "planned"
+      "status": "native-scene-construction; player-controls-and-human-review-pending",
+      "nativeSource": "src/data/oasis/orchardPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:orchard:preserving-kitchen",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at preserving kitchen",
-      "status": "planned"
+      "status": "native-scene-construction; player-controls-and-human-review-pending",
+      "nativeSource": "src/data/oasis/orchardPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:orchard:orchard-home",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at orchard home",
-      "status": "planned"
+      "status": "native-scene-construction; player-controls-and-human-review-pending",
+      "nativeSource": "src/data/oasis/orchardPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:animals:keepers-yard",
@@ -9424,7 +9448,11 @@
       "arabicTask": "seasons",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "validated-source-construction; player-controls-pending",
+      "nativeSource": "src/data/oasis/orchard.js",
+      "save": "oasisJourney.orchard",
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "storyPlayable": false
     },
     {
       "id": "farmland:animals:trial",

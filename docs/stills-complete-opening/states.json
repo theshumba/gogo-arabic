@@ -5597,5 +5597,857 @@
         "attempts": []
       }
     }
+  },
+  "orchard-packed": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 31,
+      "dir": "left"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "packed",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": null,
+        "delivered": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-store-received": {
+    "map": "fruitstore",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "returning",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": null,
+        "delivered": [
+          "store"
+        ],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-first-stock-left": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "sorting",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": null,
+        "delivered": [
+          "store"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-grapes-packed": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 31,
+      "dir": "left"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "packed",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": null,
+        "delivered": [
+          "store"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-kitchen-received": {
+    "map": "preservingkitchen",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "returning",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": null,
+        "delivered": [
+          "store",
+          "kitchen"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-reported": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "reported",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": null,
+        "delivered": [
+          "store",
+          "kitchen"
+        ],
+        "reports": [
+          "store",
+          "kitchen"
+        ],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-personal-grapes": {
+    "map": "orchardhome",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "reported",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": null,
+        "delivered": [
+          "store",
+          "kitchen"
+        ],
+        "reports": [
+          "store",
+          "kitchen"
+        ],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "grapes",
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "orchard-carry-apples-up": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        "delivered": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "apples"
+  },
+  "orchard-carry-grapes-up": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        },
+        "delivered": [
+          "store"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "grapes"
+  },
+  "orchard-carry-apples-down": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        "delivered": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "apples"
+  },
+  "orchard-carry-grapes-down": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        },
+        "delivered": [
+          "store"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "grapes"
+  },
+  "orchard-carry-apples-left": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        "delivered": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "apples"
+  },
+  "orchard-carry-grapes-left": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        },
+        "delivered": [
+          "store"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "grapes"
+  },
+  "orchard-carry-apples-right": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          }
+        ],
+        "carried": {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        "delivered": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "apples"
+  },
+  "orchard-carry-grapes-right": {
+    "map": "sortingyard",
+    "player": {
+      "x": 34,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "orchard": {
+        "phase": "carrying",
+        "inspected": [
+          "firm-apples",
+          "soft-apples",
+          "sweet-grapes",
+          "sour-pomegranates",
+          "store-bench",
+          "kitchen-bench"
+        ],
+        "confirmed": [
+          "store",
+          "kitchen"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "allocations": [
+          {
+            "id": "store",
+            "lot": "firm-apples",
+            "quantity": 2
+          },
+          {
+            "id": "kitchen",
+            "lot": "sweet-grapes",
+            "quantity": 3
+          }
+        ],
+        "carried": {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        },
+        "delivered": [
+          "store"
+        ],
+        "reports": [
+          "store"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingOrchard": "grapes"
   }
 }

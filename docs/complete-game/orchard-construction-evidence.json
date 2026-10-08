@@ -1,0 +1,1335 @@
+{
+  "scope": "Local source, additive save validation, original art and shared-data stills only. Orchard player controls, normal entry, teaching, trial, voices and Firefox journeys remain unconnected. No human review or release claim.",
+  "sourceBaseCommit": "a3204b39db05a8131458d707612206806a955edf",
+  "nativeSceneDefinitions": 134,
+  "priorConnectedPlaces": 128,
+  "nativeWordDefinitions": 299,
+  "runtimeDevelopmentModels": 656,
+  "nativeDistrictTrials": 20,
+  "manuscriptPages": 3,
+  "castRows": 118,
+  "requiredArtEntries": 644,
+  "sharedStills": 708,
+  "first112CastRows": {
+    "idsUnchanged": true,
+    "rgbaPixelsIdentical": true,
+    "oldSize": [
+      256,
+      2688
+    ],
+    "newSize": [
+      256,
+      2832
+    ]
+  },
+  "newOrchardStills": [
+    {
+      "path": "docs/stills-complete-opening/png/orchardgate-full.png",
+      "sha256": "493a36ad15e5e8b5bb9af7749a1468690e0c0d859644d55207ded46dc471056f"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardgate-phone.png",
+      "sha256": "c8d6898421b9b844533eac54f6198bee345ed6f637e7b4d23b4ae5972a7e7b3e"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardgate-laptop.png",
+      "sha256": "fc2954cb82f03580418e36bbb82498359b8419a26bc6a4b23625c5a4db5f29f2"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardgate-monitor.png",
+      "sha256": "ec35d63eb4f09a7a5f3a9d67a3e20a5ee0fd4f3642425a581851bbf5e72b4bab"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitpath-full.png",
+      "sha256": "7d15d213401becbc725afe8d294621a22c6ea8b9640c7c9be3cee857ca8eef0e"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitpath-phone.png",
+      "sha256": "fa58f07a5648236e465cc4192935ff7a82d073102b362a217fa32f81984dd13f"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitpath-laptop.png",
+      "sha256": "bb667abede4a44c216a6a2f810a3d8b685349103f52773d35a0165b3e1c2938e"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitpath-monitor.png",
+      "sha256": "ac51d844bd4aed1b3b19642961ad67f813c4403baec0a9c0d9877ab8fbb39ffb"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sortingyard-full.png",
+      "sha256": "a58a79d1c29e0e9f1d36d04263d2114b7860354de94a1cc033bba127320f3817"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sortingyard-phone.png",
+      "sha256": "229ff716ae6ee2cec8b19bfc8293505741a4e7fe0a96438d4d07d345342ffa61"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sortingyard-laptop.png",
+      "sha256": "d8d120d874f19f0a6cbc643e23e0cd9b3a5d55b917dd5efa76bbf81e58bdbc50"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sortingyard-monitor.png",
+      "sha256": "7f238c8e774ff716ffa8791a7fc4bf816353bdb60bd8465a051a4df738904d6a"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitstore-full.png",
+      "sha256": "b68674bf001dd5a1a74103b511353a464898753d5dedd38b9bed7543cd88d8ce"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitstore-phone.png",
+      "sha256": "8c11ff2046741eb5d1c09e6ff13ff11d6bb1a2c899a4293252b52050dcffff50"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitstore-laptop.png",
+      "sha256": "6402dbfbc630ba34a515a3a36158dc9afd113c9983c7aecedfc294fb7b1119aa"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/fruitstore-monitor.png",
+      "sha256": "5d51ace365bed97c39f3f99d96f8e15f12314ef83670ac186788539848aba86b"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/preservingkitchen-full.png",
+      "sha256": "6ea5031e4851413fd9266b456c415ae4ff13631b9f411fc2c672ada26bb99b10"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/preservingkitchen-phone.png",
+      "sha256": "df0dc2012ebbd952ca036ec78be2dc674697508fbe615b4da11e63ecea848bc7"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/preservingkitchen-laptop.png",
+      "sha256": "f0a0aa1948255e7dd5cd3e152462ddcd692da412a4a1313791949ecb653d0e46"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/preservingkitchen-monitor.png",
+      "sha256": "7cee2c3036e7cf998e5c6a173de73d939e25f874cd92e3b170fda48ac184d76f"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardhome-full.png",
+      "sha256": "6712433acfffe6eb1a0101521f9f5aadfb7e87ef63484683b33c11d5794962a2"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardhome-phone.png",
+      "sha256": "e46659383481d990c847fd51ccffe1f07909471b6560ee006ef86fce9af14d22"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardhome-laptop.png",
+      "sha256": "670f4eca4a0e8bd847613556489cdd0756e4e7c4b2aacaf60488f79b66c3f3cd"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchardhome-monitor.png",
+      "sha256": "f3cc583f83a2ea7705859fd1f744d995ce773e028d682fbf91342d9a4f352d89"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-packed-laptop.png",
+      "sha256": "6bdb706827d607835df09b8f2544e49eb8c01b26ae98e269933b1a709bff5fe0"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-store-received-laptop.png",
+      "sha256": "b01000cf2f38b6a11601027af08e86afe7e3b2fe0ee444ec05b7a52308fad0f2"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-first-stock-left-laptop.png",
+      "sha256": "5d6030624bc98a276246f70af6a09411fe769e026010703bef8ee68a3b84a3c8"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-grapes-packed-laptop.png",
+      "sha256": "3cb752bfcf2ac4c84444d0c81a3919b1015d9a6fd397de8855a68d0aae6925b0"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-kitchen-received-laptop.png",
+      "sha256": "e8a8377d235f6374e234704cf86b4fb0251a2327ba9ca539f6e727fe1089ebfe"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-reported-laptop.png",
+      "sha256": "e2a77a5864909d7ff0d5ff59351b94f043552b2f5ccfe7823f98f2c96b161b90"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-personal-grapes-laptop.png",
+      "sha256": "e9c1965991a4eec483ad106f9b1f7f9407a3a021ba7fcad6b7b866f35f7a1eee"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-apples-up-laptop.png",
+      "sha256": "31ef8c9701466dd6decc31ab9750ba4349677ad0d82d70544c0a632005b0dfd3"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-grapes-up-laptop.png",
+      "sha256": "c5a5cb0e25f8ed87e50bb8ffaeb4b98557d4b1ec9df258df73507bdd851045bb"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-apples-down-laptop.png",
+      "sha256": "1c660acccfcb040db2c1ed7691edb9d253231eb06bfa0a33bd4afae1ff1661b0"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-grapes-down-laptop.png",
+      "sha256": "1b9dd68429587061b19789a816cce9cfa42d56fb56a3fafde8137e2d5e0ec101"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-apples-left-laptop.png",
+      "sha256": "a2882fd414990148b488d5c967441dc2c1cde480d0bb82d5ad8aab960c9c7619"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-grapes-left-laptop.png",
+      "sha256": "37b54956a4d680372c2887eee9cd4e31ee67e9070ee56143a2bc174849cb9d3a"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-apples-right-laptop.png",
+      "sha256": "9da35d4b314c8a1442bde416c43172a08c51d91976080be4299c7402e92c6015"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/orchard-carry-grapes-right-laptop.png",
+      "sha256": "8823134dcc7bf6c300c22563c131078b0d53d1f3204bec4f097c1612098e1770"
+    }
+  ],
+  "originalArt": [
+    {
+      "id": "orchard-afriz",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-afriz.png",
+      "sha256": "82d941eb10c46abaa851554fd0a9a486250017ce4176ff8fde1a0e987ddbb1fb"
+    },
+    {
+      "id": "orchard-akhtar",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-akhtar.png",
+      "sha256": "82d941eb10c46abaa851554fd0a9a486250017ce4176ff8fde1a0e987ddbb1fb"
+    },
+    {
+      "id": "orchard-apple-tree",
+      "w": 48,
+      "h": 64,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-apple-tree.png",
+      "sha256": "4aac3eabff117f6de12afee3c6977fd636ecdd017d53472c63018b133981bdcb"
+    },
+    {
+      "id": "orchard-card-apples",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-card-apples.png",
+      "sha256": "de5d427339cb89c06da61205acded7a0dab280ce3410733f7de3084b9d2ca1f4"
+    },
+    {
+      "id": "orchard-card-grapes",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-card-grapes.png",
+      "sha256": "f05bf09dcd134bc8a82b620bc6eb9b270a65793c54be03d83c134c1ec41df9ca"
+    },
+    {
+      "id": "orchard-carried-apples",
+      "w": 14,
+      "h": 12,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-carried-apples.png",
+      "sha256": "2dd9aec6fc3bc1fc5fafb2d78932797332fec98561c6613ae9979c78a81cd70c"
+    },
+    {
+      "id": "orchard-carried-grapes",
+      "w": 14,
+      "h": 12,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-carried-grapes.png",
+      "sha256": "4a9ddd6d5bfbb31b7e2412750cea7264ba493722747abeab98bc706eac3d4bd4"
+    },
+    {
+      "id": "orchard-compare-size",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-compare-size.png",
+      "sha256": "301fbf51d289308a05f107a3bb0e8cefcb0293a5b0f9b2c95ae2578b4a41f82d"
+    },
+    {
+      "id": "orchard-compare-taste",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-compare-taste.png",
+      "sha256": "6cf2a73b737ef2517ca8692291f210e717731568f63d224b9197c9b1c4b74206"
+    },
+    {
+      "id": "orchard-discovery-note",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-discovery-note.png",
+      "sha256": "caa054471626ceca5b9bdd84f53bfbd3b87780337de44e7c7e182533dad4c2f6"
+    },
+    {
+      "id": "orchard-gate-post",
+      "w": 32,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-gate-post.png",
+      "sha256": "bfa915716dc8ce69bf23ecb7845ddec7cdd5f8a8d2e585d8f306ee4b3cf00235"
+    },
+    {
+      "id": "orchard-grape-vine",
+      "w": 64,
+      "h": 32,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-grape-vine.png",
+      "sha256": "56f14fc51e188228db7aed536c56dc989175245e9d724035bfb56f578913f06c"
+    },
+    {
+      "id": "orchard-hamidTaste",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-hamidTaste.png",
+      "sha256": "0b9a6ac0fda24bfea25b011ce5cde484e5776031d740cc6f7d705eeddf4f6036"
+    },
+    {
+      "id": "orchard-hulw",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-hulw.png",
+      "sha256": "0644550086eebbeede9ca8a39f4a8b7f19cacd70657cbdb6290242210714f8c1"
+    },
+    {
+      "id": "orchard-inab",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-inab.png",
+      "sha256": "1d79fdb0b45d6c7711761e2decd47972cf623f4a8119f5684e6adedf867e3a2a"
+    },
+    {
+      "id": "orchard-nadij",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-nadij.png",
+      "sha256": "e6c2a64a55b879c0fdfbcb014b4562e6389c290cd02e070474a9d489fdec5fc3"
+    },
+    {
+      "id": "orchard-packing-apples",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-packing-apples.png",
+      "sha256": "0ed223ba7d241b896762871ef55cb180b6dae782873c54aab0c6bcbdb1d3c6c5"
+    },
+    {
+      "id": "orchard-packing-empty",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-packing-empty.png",
+      "sha256": "776257a13ac70a6ed2f0a92c7dea0cf1de383ca2b81311b8d1e5c752ce3b7edc"
+    },
+    {
+      "id": "orchard-packing-grapes",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-packing-grapes.png",
+      "sha256": "16763ff6e3fada93dc9991c3cf31e379ae052cb896f23aa82a392e614ac204cb"
+    },
+    {
+      "id": "orchard-plan-done",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-plan-done.png",
+      "sha256": "1f2e9b84ccbc93267b90f09bddbd532721a24d93c2ffa9f13d78d94ceda02f5c"
+    },
+    {
+      "id": "orchard-plan-open",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-plan-open.png",
+      "sha256": "22db4c2f0a6294e93cd799c5aff295bd3e903ec4b8faf62faaf45634e43d3d25"
+    },
+    {
+      "id": "orchard-plan-store",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-plan-store.png",
+      "sha256": "f6128e26c014dee07e2cac0847efb54d1b223193bac156cd4069746cb1ec5642"
+    },
+    {
+      "id": "orchard-pomegranate-tree",
+      "w": 48,
+      "h": 64,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-pomegranate-tree.png",
+      "sha256": "9c7c3bbac81167d8dcd29c3e861270833019ef13c7229fbbb55b22229d8ebb80"
+    },
+    {
+      "id": "orchard-receiving-apples",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-receiving-apples.png",
+      "sha256": "0ed223ba7d241b896762871ef55cb180b6dae782873c54aab0c6bcbdb1d3c6c5"
+    },
+    {
+      "id": "orchard-receiving-empty",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-receiving-empty.png",
+      "sha256": "776257a13ac70a6ed2f0a92c7dea0cf1de383ca2b81311b8d1e5c752ce3b7edc"
+    },
+    {
+      "id": "orchard-receiving-grapes",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-receiving-grapes.png",
+      "sha256": "16763ff6e3fada93dc9991c3cf31e379ae052cb896f23aa82a392e614ac204cb"
+    },
+    {
+      "id": "orchard-rumman",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-rumman.png",
+      "sha256": "00400ededfb7bc957705ca55a8b3585e8badd579187fb1de684e858a05f3a133"
+    },
+    {
+      "id": "orchard-stock-firm-apples-0",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-firm-apples-0.png",
+      "sha256": "33421541d348f8a5fdfbe3768eeb0b1d4b9ef15e42db6e9279b150ebb8a28163"
+    },
+    {
+      "id": "orchard-stock-firm-apples-1",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-firm-apples-1.png",
+      "sha256": "c85913dc5781bc24c2e308dfc7ef3e6376e5771fe3a28e84b1e15c55782886cc"
+    },
+    {
+      "id": "orchard-stock-firm-apples-2",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-firm-apples-2.png",
+      "sha256": "1641ed8add8ef38a5a75d52a0b25fea0f4ec2e781beeab5eb9280d664ee702d6"
+    },
+    {
+      "id": "orchard-stock-firm-apples-3",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-firm-apples-3.png",
+      "sha256": "8cb5394087c0c26616788e554c59e6107fd81ee556f57eb779509cc6842a06a4"
+    },
+    {
+      "id": "orchard-stock-soft-apples-0",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-soft-apples-0.png",
+      "sha256": "33421541d348f8a5fdfbe3768eeb0b1d4b9ef15e42db6e9279b150ebb8a28163"
+    },
+    {
+      "id": "orchard-stock-soft-apples-1",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-soft-apples-1.png",
+      "sha256": "1ba6ef1a2bef4ebac58200284cc9dff3cae5980b3efad79a1b34b660eb3a556c"
+    },
+    {
+      "id": "orchard-stock-soft-apples-2",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-soft-apples-2.png",
+      "sha256": "6b0da55b29bf8eefe0c622d98ddc6e0e5b0b9879d9ee0092e2f86300a8fb8c66"
+    },
+    {
+      "id": "orchard-stock-sour-pomegranates-0",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sour-pomegranates-0.png",
+      "sha256": "33421541d348f8a5fdfbe3768eeb0b1d4b9ef15e42db6e9279b150ebb8a28163"
+    },
+    {
+      "id": "orchard-stock-sour-pomegranates-1",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sour-pomegranates-1.png",
+      "sha256": "759ec01595f9ff5dd0e62f40080a9748bf68c44ac9a4820a809174c310e1858c"
+    },
+    {
+      "id": "orchard-stock-sour-pomegranates-2",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sour-pomegranates-2.png",
+      "sha256": "e6364ea4bf04b400e5fa65982673306d4fc5b72a0aae030b74689559dce88f5e"
+    },
+    {
+      "id": "orchard-stock-sweet-grapes-0",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sweet-grapes-0.png",
+      "sha256": "33421541d348f8a5fdfbe3768eeb0b1d4b9ef15e42db6e9279b150ebb8a28163"
+    },
+    {
+      "id": "orchard-stock-sweet-grapes-1",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sweet-grapes-1.png",
+      "sha256": "c191b7ccc5fbdff0cd37c752fec5d79407b17014b1a314c9ee0a41388c816b08"
+    },
+    {
+      "id": "orchard-stock-sweet-grapes-2",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sweet-grapes-2.png",
+      "sha256": "ef1d16c551acb1368cd9a36b74e07ddaaacc4a71392e2538e032996652c9fcae"
+    },
+    {
+      "id": "orchard-stock-sweet-grapes-3",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sweet-grapes-3.png",
+      "sha256": "ebfef436c6c118891466054f56128288cecd5ffc42f16b11af39403b11f19b5d"
+    },
+    {
+      "id": "orchard-stock-sweet-grapes-4",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-stock-sweet-grapes-4.png",
+      "sha256": "e176771bb18ff4d425166f800a44f38f0037ab04aca891718b48cbee10e9d165"
+    },
+    {
+      "id": "orchard-sulb",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-sulb.png",
+      "sha256": "9355e06d87dd85286fd650cf12cec9e90fea00c51d2f5edb83d7ee8ac2139d46"
+    },
+    {
+      "id": "orchard-tari",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-tari.png",
+      "sha256": "3fbd25380ba43f82666c624a7399d0c933a5e7ad847e63a5ec8fcfad96ed1ff4"
+    },
+    {
+      "id": "orchard-tuffah",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-orchard-assets.py",
+      "path": "assets/opening/orchard-tuffah.png",
+      "sha256": "67838562cd60adeceb200a51cd559b45dceed0c3aba8b51182c0243b3db44cac"
+    }
+  ],
+  "compiledTraversal": [
+    {
+      "id": "orchardgate",
+      "mapId": "farmland:orchard:orchard-gate",
+      "reachableSquares": 2689,
+      "activitiesAndPeople": [
+        {
+          "id": "orchard-study:orchardgate",
+          "reachable": true
+        },
+        {
+          "id": "orchard-canal-return",
+          "reachable": true
+        },
+        {
+          "id": "orchard-fruit-path",
+          "reachable": true
+        },
+        {
+          "id": "dalialabelkeeper",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "orchard-canal-return",
+          "to": "channelroute",
+          "safe": true
+        },
+        {
+          "id": "orchard-fruit-path",
+          "to": "fruitpath",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "fruitpath",
+      "mapId": "farmland:orchard:fruit-path",
+      "reachableSquares": 3151,
+      "activitiesAndPeople": [
+        {
+          "id": "orchard-path-note",
+          "reachable": true
+        },
+        {
+          "id": "orchard-study:fruitpath",
+          "reachable": true
+        },
+        {
+          "id": "orchard-gate-return",
+          "reachable": true
+        },
+        {
+          "id": "orchard-yard-path",
+          "reachable": true
+        },
+        {
+          "id": "husamorchardwalker",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "orchard-gate-return",
+          "to": "orchardgate",
+          "safe": true
+        },
+        {
+          "id": "orchard-yard-path",
+          "to": "sortingyard",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "sortingyard",
+      "mapId": "farmland:orchard:sorting-yard",
+      "reachableSquares": 2801,
+      "activitiesAndPeople": [
+        {
+          "id": "orchard-store-front:door:14",
+          "reachable": true
+        },
+        {
+          "id": "orchard-kitchen-front:door:52",
+          "reachable": true
+        },
+        {
+          "id": "orchard-home-front:door:52",
+          "reachable": true
+        },
+        {
+          "id": "orchard-lot:firm-apples",
+          "reachable": true
+        },
+        {
+          "id": "orchard-lot:soft-apples",
+          "reachable": true
+        },
+        {
+          "id": "orchard-lot:sweet-grapes",
+          "reachable": true
+        },
+        {
+          "id": "orchard-lot:sour-pomegranates",
+          "reachable": true
+        },
+        {
+          "id": "orchard-plan-board",
+          "reachable": true
+        },
+        {
+          "id": "orchard-packing-bench",
+          "reachable": true
+        },
+        {
+          "id": "orchard-study:sortingyard",
+          "reachable": true
+        },
+        {
+          "id": "orchard-path-return",
+          "reachable": true
+        },
+        {
+          "id": "salihsorter",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "orchard-store-front:door:14",
+          "to": "fruitstore",
+          "safe": true
+        },
+        {
+          "id": "orchard-kitchen-front:door:52",
+          "to": "preservingkitchen",
+          "safe": true
+        },
+        {
+          "id": "orchard-home-front:door:52",
+          "to": "orchardhome",
+          "safe": true
+        },
+        {
+          "id": "orchard-path-return",
+          "to": "fruitpath",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "fruitstore",
+      "mapId": "farmland:orchard:fruit-store",
+      "reachableSquares": 694,
+      "activitiesAndPeople": [
+        {
+          "id": "orchard-store-receiving",
+          "reachable": true
+        },
+        {
+          "id": "orchard-study:fruitstore",
+          "reachable": true
+        },
+        {
+          "id": "orchard-store-return",
+          "reachable": true
+        },
+        {
+          "id": "fouadstorekeeper",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "orchard-store-return",
+          "to": "sortingyard",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "preservingkitchen",
+      "mapId": "farmland:orchard:preserving-kitchen",
+      "reachableSquares": 679,
+      "activitiesAndPeople": [
+        {
+          "id": "orchard-kitchen-receiving",
+          "reachable": true
+        },
+        {
+          "id": "orchard-study:preservingkitchen",
+          "reachable": true
+        },
+        {
+          "id": "orchard-kitchen-return",
+          "reachable": true
+        },
+        {
+          "id": "asmafruitcook",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "orchard-kitchen-return",
+          "to": "sortingyard",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "orchardhome",
+      "mapId": "farmland:orchard:orchard-home",
+      "reachableSquares": 699,
+      "activitiesAndPeople": [
+        {
+          "id": "orchard-comparison-cards",
+          "reachable": true
+        },
+        {
+          "id": "orchard-personal-card",
+          "reachable": true
+        },
+        {
+          "id": "orchard-study:orchardhome",
+          "reachable": true
+        },
+        {
+          "id": "orchard-home-return",
+          "reachable": true
+        },
+        {
+          "id": "najathouseholder",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "orchard-home-return",
+          "to": "sortingyard",
+          "safe": true
+        }
+      ]
+    }
+  ],
+  "actualEventPresets": [
+    {
+      "name": "orchard-packed",
+      "map": "sortingyard",
+      "phase": "packed",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": null,
+      "delivered": [],
+      "reports": [],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-store-received",
+      "map": "fruitstore",
+      "phase": "returning",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": null,
+      "delivered": [
+        "store"
+      ],
+      "reports": [],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-first-stock-left",
+      "map": "sortingyard",
+      "phase": "sorting",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": null,
+      "delivered": [
+        "store"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-grapes-packed",
+      "map": "sortingyard",
+      "phase": "packed",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": null,
+      "delivered": [
+        "store"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-kitchen-received",
+      "map": "preservingkitchen",
+      "phase": "returning",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": null,
+      "delivered": [
+        "store",
+        "kitchen"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-reported",
+      "map": "sortingyard",
+      "phase": "reported",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": null,
+      "delivered": [
+        "store",
+        "kitchen"
+      ],
+      "reports": [
+        "store",
+        "kitchen"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-personal-grapes",
+      "map": "orchardhome",
+      "phase": "reported",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": null,
+      "delivered": [
+        "store",
+        "kitchen"
+      ],
+      "reports": [
+        "store",
+        "kitchen"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-apples-up",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": {
+        "id": "store",
+        "lot": "firm-apples",
+        "quantity": 2
+      },
+      "delivered": [],
+      "reports": [],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-grapes-up",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": {
+        "id": "kitchen",
+        "lot": "sweet-grapes",
+        "quantity": 3
+      },
+      "delivered": [
+        "store"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-apples-down",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": {
+        "id": "store",
+        "lot": "firm-apples",
+        "quantity": 2
+      },
+      "delivered": [],
+      "reports": [],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-grapes-down",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": {
+        "id": "kitchen",
+        "lot": "sweet-grapes",
+        "quantity": 3
+      },
+      "delivered": [
+        "store"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-apples-left",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": {
+        "id": "store",
+        "lot": "firm-apples",
+        "quantity": 2
+      },
+      "delivered": [],
+      "reports": [],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-grapes-left",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": {
+        "id": "kitchen",
+        "lot": "sweet-grapes",
+        "quantity": 3
+      },
+      "delivered": [
+        "store"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-apples-right",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        }
+      ],
+      "carried": {
+        "id": "store",
+        "lot": "firm-apples",
+        "quantity": 2
+      },
+      "delivered": [],
+      "reports": [],
+      "remainingBasketStock": [
+        1,
+        2,
+        4,
+        2
+      ],
+      "attempts": []
+    },
+    {
+      "name": "orchard-carry-grapes-right",
+      "map": "sortingyard",
+      "phase": "carrying",
+      "allocations": [
+        {
+          "id": "store",
+          "lot": "firm-apples",
+          "quantity": 2
+        },
+        {
+          "id": "kitchen",
+          "lot": "sweet-grapes",
+          "quantity": 3
+        }
+      ],
+      "carried": {
+        "id": "kitchen",
+        "lot": "sweet-grapes",
+        "quantity": 3
+      },
+      "delivered": [
+        "store"
+      ],
+      "reports": [
+        "store"
+      ],
+      "remainingBasketStock": [
+        1,
+        2,
+        1,
+        2
+      ],
+      "attempts": []
+    }
+  ],
+  "checks": {
+    "passing": 127,
+    "files": 9,
+    "orchardChecks": 16,
+    "finalGeometryRerun": {
+      "passing": 16,
+      "files": 1,
+      "overlapsAffectedSuite": true
+    },
+    "fullSuiteRun": false,
+    "correctedFailures": [
+      "Earlier aggregate assertions expected 112 cast rows and 128 scene definitions.",
+      "Initial cast assignment order shifted the earlier Canal rows; appending Orchard after Canal restores identical earlier pixels and IDs."
+    ]
+  },
+  "productionBuild": {
+    "passed": true,
+    "output": "private /tmp/gogo-orchard-construction-dist",
+    "browserRun": false,
+    "precacheGenerated": false
+  },
+  "plannedLearning": {
+    "newDefinitions": 10,
+    "unchangedReuses": 10,
+    "bankWords": 20,
+    "originalDialogueModels": 25,
+    "plannedNewModelClips": 35,
+    "registered": false,
+    "audioGenerated": false,
+    "qualifiedReviewed": 0
+  },
+  "sourceHashes": [
+    {
+      "path": "src/data/oasis/orchard.js",
+      "sha256": "aa76432756dc32c64fa7c21cfe5d84f98d5e76c9a1764db7f2eba26df126fc04"
+    },
+    {
+      "path": "src/data/oasis/orchardCurriculum.js",
+      "sha256": "12371d7cc1a26b8b45e280e92e65b9f0621b498c43f3fd7f07ca906a0aa4febc"
+    },
+    {
+      "path": "src/data/oasis/orchardPlaces.js",
+      "sha256": "861b7d18610445d69201900827c828dc99c1eed0ef6bb325200355eb3b81ef0f"
+    },
+    {
+      "path": "src/data/oasis/journey.js",
+      "sha256": "411157af93398ad7857432b633d389d61fe93905ecdaa56749681d78badfb9db"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "sha256": "cb15cf1eab21a620e084adfa16dd0dee9212d00f827e90f7cc3c81341656780a"
+    },
+    {
+      "path": "src/data/__tests__/orchard.test.js",
+      "sha256": "a4b674b3a8a82cdde1d93f8b435d46f29647cb3af0a8229a35be912ccdda5421"
+    },
+    {
+      "path": "scripts/build-opening.mjs",
+      "sha256": "f756c4c58fc06aa7331347291749a9cee360e1417dbcf4d7183b3190efe4cb2a"
+    },
+    {
+      "path": "scripts/build-opening-assets.py",
+      "sha256": "4b725e8db10ae0095abb65848534a61a0dc3c17b81ac85019e8da6a32d8abf2b"
+    },
+    {
+      "path": "scripts/build-orchard-assets.py",
+      "sha256": "1b2e2d0a59e9a53c9ae3b04be9967e0d84ce3aa69762116ec0158bdc74fe6819"
+    },
+    {
+      "path": "docs/stills/opening.py",
+      "sha256": "a58037766587bef5fb397463a7a211147e193e390b97a8b2f023eee25aea8de8"
+    },
+    {
+      "path": "docs/stills/sprites.py",
+      "sha256": "e0347e01e1833df33008a1368d3a1474081c13d73eeee1bd718b0349c1d10a07"
+    },
+    {
+      "path": "public/assets/opening/placements.json",
+      "sha256": "b0aac9dd8ebd3b0280248f2044f1301197ae2f36f8941c8ada344f4f74c882b1"
+    },
+    {
+      "path": "public/assets/opening/people.png",
+      "sha256": "6b56b2e8adf56ca9382e02b3f6972e752426201c24c96dd0f918b8e254521c55"
+    },
+    {
+      "path": "docs/stills-complete-opening/states.json",
+      "sha256": "c37b597415bddcc5af18639910b52cf23eeb378f52a71e429888fa7d393b0d83"
+    }
+  ],
+  "remaining": [
+    "Guarded commands, player moments and actual Channel Route forward gate after Canal pass and third page.",
+    "Registered ten words, twenty-word teaching/trial, 35 development clips and scoped independent demo controls.",
+    "Public and three fresh same-profile normal Firefox journeys, partial reload/public backup, actual cargo/destination recovery, normal-byte isolation and failed-art Canvas recovery.",
+    "Complete Orchard and the other three later Farmland districts, full regional bank, life, scholar and fourth page.",
+    "All other promised whole-game work and qualified/native, owner and real learner review."
+  ]
+}

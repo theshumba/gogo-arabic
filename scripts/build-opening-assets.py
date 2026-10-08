@@ -13,6 +13,9 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    spec = importlib.util.spec_from_file_location('orchard_assets', ROOT / 'scripts/build-orchard-assets.py')
+    orchard_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(orchard_assets)
+    orchard_assets.generate(DATA)
     spec = importlib.util.spec_from_file_location('canal_assets', ROOT / 'scripts/build-canal-junction-assets.py')
     canal_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(canal_assets)
     canal_assets.generate(DATA)

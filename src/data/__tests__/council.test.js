@@ -141,7 +141,7 @@ describe('Trade Council finite delivery agreements, native places and finite sto
   expect(s.getState().opening.facts.councilReady).toBe(true);expect(s.getState().opening.words).toEqual(o.words);s.dispatch(startOpeningTrial({district:'council',at}));expect(s.getState().opening.trial).toBe(null);
  });
  it('keeps all six stable place IDs and projected finite stock, cargo and delivered trays in one shared contract',()=>{
-  expect(Object.values(COUNCIL_IDS)).toHaveLength(6);expect(new Set(Object.values(OPENING_PLACEMENTS.maps).map(m=>m.mapId)).size).toBe(128);
+  expect(Object.values(COUNCIL_IDS)).toHaveLength(6);expect(new Set(Object.values(OPENING_PLACEMENTS.maps).map(m=>m.mapId)).size).toBe(134);
   const c=recorded();applyCouncilEvent(c,{type:'load',goods:'ruzz',amount:2});const projected=id=>getOpeningMap(id,{},null,undefined,{council:c});
   expect(projected('warehouse').sprites.find(s=>s.objectId==='council-actual-stock').asset).toBe('council-stock-4');
   expect(projected('traderoad').sprites.find(s=>s.objectId==='council-road-cart').asset).toBe('council-cart-loaded');expect(projected('warehouse').sprites.find(s=>s.objectId==='council-loading-cart').asset).toBe('council-cart-bay');

@@ -883,3 +883,14 @@ for _new,_old,_skin,_head,_canal_extras,_cloth,_shade in [
     ('water_ibtisam','farm_rahma','medium','hijab',['pattern','pin'],(97,119,173),(59,75,118)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_canal_extras,g=_cloth,G=_shade,child=False)
+
+# Six distinct faceless Orchard costumes append after every earlier stable cast row.
+for _new,_old,_skin,_head,_orchard_extras,_cloth,_shade in [
+    ('orchard_salih','farm_naim','deep','ghutra',['front','belt'],(119,136,94),(72,89,54)),
+    ('orchard_dalia','farm_hajar','medium','hijab',['pattern','pin'],(174,112,100),(117,65,65)),
+    ('orchard_fouad','farm_zubayr','light','turban',['imamah_tail','belt'],(115,104,149),(72,64,103)),
+    ('orchard_asma','farm_samah','dark','shayla',['tail','pin'],(182,155,102),(125,98,56)),
+    ('orchard_husam','farm_ashraf','tan','kufi',['pattern','belt'],(97,133,155),(54,82,106)),
+    ('orchard_najat','farm_rahma','medium','khimar',['khimar','pin'],(150,119,156),(96,73,104)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_orchard_extras,g=_cloth,G=_shade,child=False)

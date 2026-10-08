@@ -4773,6 +4773,74 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "orchardConstruction": {
+      "source": "src/data/oasis/orchardPlaces.js",
+      "artBuilder": "scripts/build-orchard-assets.py",
+      "story": "src/data/oasis/orchard.js",
+      "curriculum": "src/data/oasis/orchardCurriculum.js",
+      "save": "validated additive oasisJourney.orchard; older backups default it",
+      "sceneDefinitions": [
+        {
+          "id": "farmland:orchard:orchard-gate",
+          "activityCount": 1,
+          "people": [
+            "dalialabelkeeper"
+          ]
+        },
+        {
+          "id": "farmland:orchard:fruit-path",
+          "activityCount": 2,
+          "people": [
+            "husamorchardwalker"
+          ]
+        },
+        {
+          "id": "farmland:orchard:sorting-yard",
+          "activityCount": 7,
+          "people": [
+            "salihsorter"
+          ]
+        },
+        {
+          "id": "farmland:orchard:fruit-store",
+          "activityCount": 2,
+          "people": [
+            "fouadstorekeeper"
+          ]
+        },
+        {
+          "id": "farmland:orchard:preserving-kitchen",
+          "activityCount": 2,
+          "people": [
+            "asmafruitcook"
+          ]
+        },
+        {
+          "id": "farmland:orchard:orchard-home",
+          "activityCount": 3,
+          "people": [
+            "najathouseholder"
+          ]
+        }
+      ],
+      "originalArtEntries": 45,
+      "appendedCast": 6,
+      "newSharedStills": 39,
+      "storyStateTests": 16,
+      "plannedDistrictWords": 20,
+      "plannedNewDefinitions": 10,
+      "plannedReusedDefinitions": 10,
+      "originalDialogueModels": 25,
+      "plannedNewModelClips": 35,
+      "nativeWordsRegistered": false,
+      "voiceClipsGenerated": false,
+      "controlsConnected": false,
+      "normalRouteConnected": false,
+      "browserJourneyRecorded": false,
+      "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "reviewedWords": 0,
+      "releaseReady": false
+    },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
     "trial": "Normal Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
