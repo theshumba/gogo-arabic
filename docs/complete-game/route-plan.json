@@ -2060,7 +2060,7 @@
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Explain the harvest plan and share work without missing a step",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2073,14 +2073,15 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:harvest:field-route",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at field route",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2093,14 +2094,15 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:harvest:assembly-barn",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at assembly barn",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2113,14 +2115,15 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:harvest:communal-kitchen",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at communal kitchen",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2133,14 +2136,15 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:harvest:seed-library",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at seed library",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2153,14 +2157,15 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:harvest:camp-road",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at camp road",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2173,7 +2178,8 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "bedouin_camp:welcome:welcome-circle",
@@ -10088,12 +10094,13 @@
         "record": "farmland:harvest:demo-trial",
         "open": "farmland:master-scholar"
       },
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeTrial": "harvest",
       "evidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:harvest:story",
@@ -10102,7 +10109,7 @@
       "arabicTask": "explaining a routine",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "source-connected; public-demo-Firefox-recorded; three-normal-profiles-pending",
+      "status": "source-connected; public-demo-and-fresh-normal-reader-recorded; letters-beginner-pending",
       "nativeSource": "src/data/oasis/harvest.js",
       "curriculumSource": "src/data/oasis/harvestCurriculum.js",
       "save": "oasisJourney.harvest",
@@ -10123,7 +10130,8 @@
       "playerEvidence": "docs/complete-game/harvest-player-evidence.json",
       "publicDemoBrowserJourney": true,
       "normalBrowserJourney": false,
-      "publicEvidence": "docs/complete-game/harvest-build-evidence.json"
+      "publicEvidence": "docs/complete-game/harvest-build-evidence.json",
+      "normalReaderEvidence": "docs/complete-game/harvest-reader-evidence.json"
     },
     {
       "id": "farmland:master-scholar",
