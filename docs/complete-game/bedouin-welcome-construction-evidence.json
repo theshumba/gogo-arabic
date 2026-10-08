@@ -1,5 +1,5 @@
 {
-  "status": "construction only; no runtime registration, walking, saves, audio or player learning proof",
+  "status": "unregistered scenes and tested additive story/save groundwork; no playable Camp registration or new browser journey",
   "places": [
     "welcomecircle",
     "tentlane",
@@ -17,52 +17,112 @@
     "guesttent",
     "supplytent",
     "meetingshelter",
+    "arrival-rest",
+    "scarf-comparison",
+    "quiet-reading",
+    "shelter-reading",
     "camp-shade-loose",
     "camp-shade-working",
     "camp-shade-ready"
   ],
   "nativeSquarePx": 16,
-  "newArtEntries": 27,
+  "newArtEntries": 28,
   "releaseReady": false,
-  "sourceCheckpoint": "13005298d4e02d64779197cdf1a568f49c640bb9",
+  "sourceCheckpoint": "483b90c3c8606859a1ba8344c2bcef9b49073219",
   "sourceHashes": {
-    "src/data/oasis/bedouinWelcomePlaces.js": "bdad3adc32decf3cd7c4e068100e67cff03511aef51ae55c6d7fe7343ffd9448",
+    "src/data/oasis/bedouinWelcomePlaces.js": "ddc4447b956a7feef11f44d56df3f876ede717a3d2b222e6e92c0b3705ad529b",
     "src/data/oasis/bedouinWelcomeCurriculum.js": "2266138e25fab445d6a6381a3aac6914700329b1b8838318d6263847b1e4de94",
+    "src/data/oasis/bedouinWelcome.js": "02d130a5c8246cccd206a33c1ea56599f5c4456b03fa55764807840c538f0174",
+    "src/data/oasis/bedouinWelcomeWork.js": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd",
     "src/data/__tests__/bedouinWelcomePlaces.test.js": "41734c4d5f119f6c58c00dfcef49921de1ac324b62a033f1b545b4f281435100",
+    "src/data/__tests__/bedouinWelcome.test.js": "a4631cbe6cd342b6af814bacda70ab913a02197250e07687136d6e7f384db7be",
+    "src/store/slices/__tests__/bedouinWelcomeSave.test.js": "69b4bfc44ae7de038b3498020dd2922236baf6b89f281dd9f3843e936d745fe0",
+    "src/data/oasis/journey.js": "71e1a47c2aed0214f953d5c9a89554e6c15bea1717c9a1e6089fb9ab063a3885",
+    "src/store/slices/oasisJourneySlice.js": "3e83382f4ac34e81e9487cfe63c0006098a6ac993d2f838af54faaa04d31ee04",
     "src/data/opening/placements.js": "20c0eab157d1eddf2053cb949cecbb8a03ec089bae47dcdaafde06336f99533d",
     "docs/stills/opening.py": "c6ac1373e0a46ecbc6e48a71ab402a308fe41ca72b1f694c5b1d37b19edcbaa8",
     "docs/stills/sprites.py": "b714233038017d1bb10c745436046afa35889c99c3ee9e56376a93af15e52c70",
-    "scripts/build-bedouin-welcome-assets.py": "ccabf52eaeeaa401df5678504fa4f10eafa2be4d6554903df94599a7e6cb1f97",
-    "scripts/study-bedouin-welcome.py": "f270ce5f30409ea0953aa6e3d2be66d3a1299d3ababb05bde3a2564d7ab094a0",
-    "scripts/record-bedouin-welcome-construction.py": "e58307d3e14552f0b20b1eb0d0ee9c319def72e717332e7101770d98b960499e",
+    "scripts/build-bedouin-welcome-assets.py": "f0fa7a15bc0705b7102524fdccaa3368265ccd1a488cc4ffd4da6313bcb10250",
+    "scripts/study-bedouin-welcome.py": "75e2b90a0ace4a0a132f210db2ae6818a441801fbe16efdc81e932fee7bbabbf",
+    "scripts/check-bedouin-welcome-backups.mjs": "5adbfb22e2230daccd62177e1a38f7e8db59e7baf12042aae55b0f188bff15b4",
+    "scripts/record-bedouin-welcome-construction.py": "d0ddcdf91c086e6e2cfad38c7c6fee26bccb525943cc11b0cf590efed3345cf4",
     "docs/complete-game/bedouin-welcome-content-draft.json": "95fe50348d62b954c8f144fb3be3d36ab5d7b29823b74d10a7c6a3b43892ec15",
     "public/assets/kenmi/militarycamp/military-tents.png": "9327ad9b60c8da99801cc89512f7380cb0b246ab89611758e537ec9551bcbc82"
   },
   "productionBuild": {
-    "id": "656db3685f45",
+    "id": "0fc991af4ceb",
     "precacheFiles": 4024,
-    "terminalHandle": "85226",
+    "terminalHandle": "79262",
     "exitCode": 0,
-    "logHash": "ba2359abb916f1adbdb2b2ad0c460123d7eaf64755fe6cb91be48e909c845822"
+    "logHash": "488b821765dc6cb36b80947dd31f347d6d54d97754b0f7304041a306ec3d21b0"
   },
   "tests": {
-    "files": 126,
-    "checks": 2459,
-    "terminalHandle": "1762",
+    "files": 129,
+    "checks": 2484,
+    "terminalHandle": "49541",
     "exitCode": 0,
-    "logHash": "49b726b0dfdec600c8a76b0bb44801e0e0b4b03c977c96fa411c9585dc9bd427"
+    "logHash": "d124a8126df3b2908ce02bb5a902103277636e4d991ac74271509fcc686703a8"
   },
   "productionStills": {
     "count": 856,
-    "terminalHandle": "44535",
+    "terminalHandle": "71611",
     "exitCode": 0,
     "logHash": "2e94a5ecf95efc9e08ee9ecf8a363356b591eeaa333b517f616a26d705e9f2c9"
   },
   "constructionRender": {
-    "count": 33,
+    "count": 45,
     "exitCode": 0,
-    "logHash": "c0012f79b484c7312a439d26e0715d2d80c4daaa35430ecfdf867cb89f7892ee",
+    "logHash": "ae3992ad94dc7a99dd91c404f6c3f6fbc8f2fe27a03c323aeebc930f96cc282d",
     "inspectedByAgent": true,
+    "newOrChangedViewsInspected": [
+      "png/arrival-rest-laptop.png",
+      "png/arrival-rest-monitor.png",
+      "png/arrival-rest-phone.png",
+      "png/camp-shade-loose-laptop.png",
+      "png/camp-shade-loose-monitor.png",
+      "png/camp-shade-ready-laptop.png",
+      "png/camp-shade-ready-monitor.png",
+      "png/camp-shade-working-laptop.png",
+      "png/camp-shade-working-monitor.png",
+      "png/guesttent-laptop.png",
+      "png/guesttent-monitor.png",
+      "png/guesttent-phone.png",
+      "png/meetingshelter-laptop.png",
+      "png/meetingshelter-monitor.png",
+      "png/quiet-reading-laptop.png",
+      "png/quiet-reading-monitor.png",
+      "png/quiet-reading-phone.png",
+      "png/scarf-comparison-laptop.png",
+      "png/scarf-comparison-monitor.png",
+      "png/scarf-comparison-phone.png",
+      "png/shelter-reading-laptop.png",
+      "png/shelter-reading-monitor.png",
+      "png/shelter-reading-phone.png",
+      "png/tentlane-laptop.png",
+      "png/tentlane-monitor.png",
+      "png/tentlane-phone.png",
+      "png/welcomecircle-monitor.png",
+      "full/png/guesttent-full.png",
+      "full/png/meetingshelter-full.png",
+      "full/png/tentlane-full.png",
+      "full/png/welcomecircle-full.png"
+    ],
+    "unchangedEarlierInspectedViews": [
+      "png/camp-shade-loose-phone.png",
+      "png/camp-shade-ready-phone.png",
+      "png/camp-shade-working-phone.png",
+      "png/hosttent-laptop.png",
+      "png/hosttent-monitor.png",
+      "png/hosttent-phone.png",
+      "png/meetingshelter-phone.png",
+      "png/supplytent-laptop.png",
+      "png/supplytent-monitor.png",
+      "png/supplytent-phone.png",
+      "png/welcomecircle-laptop.png",
+      "png/welcomecircle-phone.png",
+      "full/png/hosttent-full.png",
+      "full/png/supplytent-full.png"
+    ],
     "identicalLooseAndBaseViews": true,
     "ownerApproval": false
   },
@@ -85,15 +145,65 @@
     "unchangedReuses": 14,
     "directedInternalPortals": 12
   },
+  "storyGroundwork": {
+    "leaf": "oasisJourney.campWelcome",
+    "originalModelCandidates": 42,
+    "correctConversationTurns": 19,
+    "actualReplayEventsRequired": 4,
+    "familiarWritingSteps": 3,
+    "supportedStudies": 4,
+    "selectedGuestVariants": 2,
+    "workerRoutesExercisedWithNativeGridWalkerInTests": true,
+    "sceneWorkerLoopAndPhysicalCommandsWired": false,
+    "sourceStateAndPublicBackupCodecOnly": true,
+    "priorActualFourPageCheckpointMigration": {
+      "scope": "Public backup codec exercised locally over three earlier actual Farmland scholar checkpoints; no new Camp browser play claimed.",
+      "profiles": {
+        "reader": {
+          "priorCheckpointSha256": "739f4a3985e3e142be527870e6ece5b3c05083fcb167572264d3028a84541374",
+          "allEarlierPersistentSlicesPreserved": true,
+          "allEarlierJourneyLeavesPreserved": true,
+          "fourPagesAndActualMasterPassPreserved": true,
+          "onlyNewWelcomeLeafDefaulted": true,
+          "privateCheckpointUnchanged": true
+        },
+        "letters": {
+          "priorCheckpointSha256": "b4a168aa0359417e2daaf128a18533d35a415b35933a4fefb70c4d2caff197d3",
+          "allEarlierPersistentSlicesPreserved": true,
+          "allEarlierJourneyLeavesPreserved": true,
+          "fourPagesAndActualMasterPassPreserved": true,
+          "onlyNewWelcomeLeafDefaulted": true,
+          "privateCheckpointUnchanged": true
+        },
+        "beginner": {
+          "priorCheckpointSha256": "b32a458e09afbb10ee9ff49ec538abc38ab37618a3e09a607a0bb62fc3492091",
+          "allEarlierPersistentSlicesPreserved": true,
+          "allEarlierJourneyLeavesPreserved": true,
+          "fourPagesAndActualMasterPassPreserved": true,
+          "onlyNewWelcomeLeafDefaulted": true,
+          "privateCheckpointUnchanged": true
+        }
+      },
+      "sourceHashes": {
+        "src/data/oasis/bedouinWelcome.js": "02d130a5c8246cccd206a33c1ea56599f5c4456b03fa55764807840c538f0174",
+        "src/data/oasis/bedouinWelcomeWork.js": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd",
+        "src/data/oasis/bedouinWelcomePlaces.js": "ddc4447b956a7feef11f44d56df3f876ede717a3d2b222e6e92c0b3705ad529b",
+        "src/data/oasis/journey.js": "71e1a47c2aed0214f953d5c9a89554e6c15bea1717c9a1e6089fb9ab063a3885",
+        "src/store/slices/oasisJourneySlice.js": "3e83382f4ac34e81e9487cfe63c0006098a6ac993d2f838af54faaa04d31ee04",
+        "src/services/saveManager.js": "d895175579a9e34771a77149e051f523ad00567540b634e6e3ea12106f0e8886",
+        "scripts/check-bedouin-welcome-backups.mjs": "5adbfb22e2230daccd62177e1a38f7e8db59e7baf12042aae55b0f188bff15b4"
+      },
+      "releaseReady": false
+    }
+  },
   "unfinished": [
-    "outer stretches need purposeful scene detail before registration",
-    "welcome story state and actual worker/guest walks",
-    "dialogue and model audio",
-    "additive normal saves and isolated demo",
-    "actual Farmland arrival and district trial",
+    "runtime registration, actual scene worker/guest walks and physical command guards",
+    "player conversations, teaching and model audio",
+    "normal trial and isolated playable demo controls",
+    "actual guarded Farmland arrival and return",
     "public and three normal Firefox journeys",
     "qualified/native language and recording review",
     "owner scene review",
-    "full-game regression and human outcome assessment"
+    "full regional life and full-game regression/human outcome assessment"
   ]
 }

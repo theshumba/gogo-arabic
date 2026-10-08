@@ -47,6 +47,15 @@ def generate(data, art_root=None):
                 box((8,24,38,27),'woodSide','woodInk')
             elif name=='shade-post':
                 box((6,0,10,62),'woodSide','woodInk');d.line((7,2,7,60),fill=p['woodLight']);box((3,61,13,63),'soil','woodInk')
+            elif name=='scarf-frame':
+                # Both are green. The contrasting lengths, not the colour, explain the comparison.
+                for x in (2,89):
+                    box((x,2,x+4,76),'woodSide','woodInk');box((x-1,76,x+6,79),'soil','woodInk')
+                box((0,2,95,7),'woodTop','woodInk');d.line((5,4,90,4),fill=p['woodLight'])
+                for x,end in ((18,63),(57,37)):
+                    box((x,5,x+18,end),'clothGreen','woodInk')
+                    for y in range(10,end-4,8):d.line((x+3,y,x+15,y),fill=p['clothWhite'])
+                    for xx in range(x+2,x+18,4):d.line((xx,end,xx,end+3),fill=p['clothGreen'])
             elif name in ('pole-rack','cloth-rack'):
                 for x in (4,55):box((x,18,x+4,45),'woodSide','woodInk')
                 box((0,16,63,25),'woodTop','woodInk');box((5,36,58,40),'woodSide','woodInk')

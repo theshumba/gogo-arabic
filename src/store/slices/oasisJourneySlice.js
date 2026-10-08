@@ -1,3 +1,4 @@
+import {freshBedouinWelcome,applyBedouinWelcomeEvent} from '../../data/oasis/bedouinWelcome.js';
 import {rememberHarvest} from './openingSlice.js';
 import {canonicalHarvestCommand} from '../../data/oasis/harvestCommands.js';
 import {freshHarvest,applyHarvestEvent} from '../../data/oasis/harvest.js';
@@ -59,6 +60,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  bedouinWelcomeEvent(state,{payload}) {applyBedouinWelcomeEvent(state.campWelcome??=freshBedouinWelcome(),payload,IS_DEMO);},
+  resetDemoBedouinWelcome(state) {if(IS_DEMO)state.campWelcome=freshBedouinWelcome();},
   harvestEvent(state,{payload}) {applyHarvestEvent(state.harvest??=freshHarvest(),payload,IS_DEMO);},
   resetDemoHarvest(state) {if(IS_DEMO)state.harvest=freshHarvest();},
   farmWorkshopsEvent(state,{payload}) {applyFarmWorkshopsEvent(state.farmWorkshops??=freshFarmWorkshops(),payload,IS_DEMO);},
@@ -759,5 +762,6 @@ export const {resetDemoFarmWorkshops}=slice.actions;
 export const farmWorkshopsCommand=event=>(dispatch,getState)=>{const canonical=canonicalFarmWorkshopsCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.farmWorkshopsEvent(canonical));const next=getState().oasisJourney.farmWorkshops;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberFarmWorkshops());}};
 
 export const {resetDemoHarvest}=slice.actions;
+export const {resetDemoBedouinWelcome}=slice.actions;
 export const {resetDemoFarmlandScholar}=slice.actions;
 export const harvestCommand=event=>(dispatch,getState)=>{const canonical=canonicalHarvestCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.harvestEvent(canonical));const next=getState().oasisJourney.harvest;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberHarvest());}};

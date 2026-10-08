@@ -16,6 +16,11 @@ if(OPENING_PLACE_IDS.some(id=>ids[id]))throw new Error('Construction must remain
 const data={...full,maps:Object.fromEntries(Object.keys(ids).map(id=>[id,full.maps[id]]))};
 for(const map of Object.values(data.maps))map.review={composition:'unregistered construction; pending owner review',language:'pending-native-review',audio:'not-authored'};
 const states=Object.fromEntries(Object.entries(data.maps).map(([id,map])=>[id,{map,player:map.start,constructionOnly:true}]));
+for(const [id,place,x,y] of [['arrival-rest','welcomecircle',14,29],['scarf-comparison','tentlane',16,14],['quiet-reading','tentlane',54,34],['shelter-reading','meetingshelter',40,16]]){
+ const map=data.maps[place];
+ if(openingBlocked(map,x,y))throw new Error('Blocked construction view: '+id);
+ states[id]={map,player:{x,y,dir:'up'},constructionOnly:true};
+}
 for(const stage of ['loose','working','ready']){
  const map=structuredClone(data.maps.meetingshelter);
  map.sprites.find(p=>p.objectId==='camp-meeting-shade').asset='camp-welcome-shade-'+stage;
