@@ -42,7 +42,11 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
                 wx, wy = npc['xPx']+worker_grip['x'], npc['yPx']+worker_grip['y']
                 items.append((npc['depth']+(1 if worker_grip['layer']=='front' else -1),wx,wy,Image.open(ART / f'{worker_asset}.png').convert('RGBA')))
                 worker_carry = {'name': 'Munawar carries '+str(pose['quantity'])+' portions', 'kind': worker_asset, 'x': wx/16, 'y': wy/16, 'w': 1, 'h': .75, 'note': 'static construction grip, '+pose['dir']+'; '+worker_grip['layer']+'; no walking claim'}
-            items.append((npc['depth'], npc['xPx'], npc['yPx'], person(npc_frame)))
+            npc_art=person(npc_frame)
+            if npc.get('poseAsset'):
+                npc_art=Image.open(ART / (npc['poseAsset']+'.png')).convert('RGBA')
+                frame_index=npc.get('poseFrame',0);npc_art=npc_art.crop((frame_index*16,0,(frame_index+1)*16,24))
+            items.append((npc['depth'], npc['xPx'], npc['yPx'], npc_art))
         start = state['player']; direction = start.get('dir', 'down')
         frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]
         player_x, player_y, player_depth = start['x'] * 16, start['y'] * 16 - 8, (start['y'] + 1) * 16
@@ -64,7 +68,7 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
             filename = f'{state_id}-{label}.png'; view.resize((native_w * zoom, native_h * zoom), Image.Resampling.NEAREST).crop((0, 0, width, height)).save(out_dir / filename)
             things = [{'name': item['objectId'], 'kind': item['asset'], 'x': item['x'] / 16, 'y': item['y'] / 16, 'w': item['width'] / 16, 'h': item['height'] / 16, 'note': f"support={item.get('supportId', 'ground')}; layer={item['depth']}"} for item in definition['sprites'] if not (state.get('harvestWorkerPose') and item.get('carrierId') == state['harvestWorkerPose']['person'])]
             things += [{'name': item['id'], 'kind': item['kind'], 'x': item['x'], 'y': item['y'], 'w': item.get('w', 1), 'h': item.get('h', 1), 'note': f"shared ground bounds; jump={item.get('jumpDirection', 'none')}"} for item in definition['interactions'] if item.get('ground') or item['kind'] in ('channel', 'garden', 'bridge')]
-            things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'} for npc in definition['people']]
+            things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'+('; pose='+npc['poseAsset']+'; frame='+str(npc.get('poseFrame',0)) if npc.get('poseAsset') else '')} for npc in definition['people']]
             if worker_carry: things.append(worker_carry)
             things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
             if state.get('carryingWorkshops') or state.get('carryingOrchard') or state.get('carryingFarm') or state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):

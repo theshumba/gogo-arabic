@@ -1,5 +1,13 @@
 import {BEDOUIN_WELCOME_SPACES as spaces,BEDOUIN_WELCOME_STATIONS as stations} from './bedouinWelcomePlaces.js';
 
+import {bedouinWelcomeWorkerAt} from './bedouinWelcomeWork.js';
+
+// A remembered arrival never substitutes for the person's actual reserved square.
+export function bedouinWelcomePose(s,role){
+ if(role==='maker')return s.phase==='shade-work'&&s.makerAgreed&&!s.shadeSecured&&bedouinWelcomeWorkerAt(s,role)?'camp-welcome-working-qudama':null;
+ return role===s.variant&&s.guestSeated&&s.invited.includes(role)&&bedouinWelcomeWorkerAt(s,role,'seat')?'camp-welcome-seated-'+role:null;
+}
+
 const directions={down:0,left:1,right:2,up:3};
 const residents=new Set(Object.values(stations).map(t=>t.person));
 const templates=Object.values(spaces).flatMap(m=>m.people);
@@ -12,6 +20,7 @@ const currentPeople=(id,s,people)=>[
  ...people.filter(p=>!residents.has(p.id)),
  ...Object.entries(stations).filter(([role])=>s.workers[role].map===id).map(([role,t])=>({
   ...templates.find(p=>p.id===t.person),...s.workers[role],role,
+  ...(bedouinWelcomePose(s,role)?{poseAsset:bedouinWelcomePose(s,role)}:{}),
  })),
 ];
 

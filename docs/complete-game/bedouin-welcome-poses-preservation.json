@@ -1,0 +1,39 @@
+{
+  "compared": 3112,
+  "changed": [
+    "public/assets/opening/placements.json",
+    "docs/stills-complete-opening/png/camp-welcome-gathering-rania-phone.png",
+    "docs/stills-complete-opening/png/camp-welcome-gathering-rania-laptop.png",
+    "docs/stills-complete-opening/png/camp-welcome-gathering-munira-laptop.png",
+    "docs/stills-complete-opening/png/camp-welcome-shade-working-laptop.png",
+    "docs/stills-complete-opening/png/camp-welcome-shade-working-monitor.png",
+    "docs/stills-complete-opening/png/camp-welcome-gathering-munira-phone.png",
+    "docs/stills-complete-opening/png/camp-welcome-gathering-munira-monitor.png",
+    "docs/stills-complete-opening/png/camp-welcome-reported-laptop.png",
+    "docs/stills-complete-opening/png/camp-welcome-shade-working-phone.png",
+    "docs/stills-complete-opening/png/camp-welcome-reported-monitor.png",
+    "docs/stills-complete-opening/png/camp-welcome-shade-loose-phone.png",
+    "docs/stills-complete-opening/png/camp-welcome-shade-loose-laptop.png",
+    "docs/stills-complete-opening/png/camp-welcome-shade-loose-monitor.png",
+    "docs/stills-complete-opening/png/camp-welcome-reported-phone.png",
+    "docs/stills-complete-opening/png/camp-welcome-gathering-rania-monitor.png"
+  ],
+  "unchanged": 3096,
+  "peopleSheetByteIdentical": true,
+  "walkingCastRows": 144,
+  "allEarlierVoiceAndGroundFilesByteIdentical": true,
+  "changedMainStillViews": 15,
+  "changedMainViewsMatchInspectedConstruction": true,
+  "mainStillViews": 901,
+  "newPoseFiles": [
+    "camp-welcome-seated-rania.png",
+    "camp-welcome-seated-munira.png",
+    "camp-welcome-working-qudama.png"
+  ],
+  "sourceHashes": {
+    "public/assets/opening/people.png": "e2809da35752865d6a9c28b9ecc7054fa2e1c8f8711788610778215979251a90",
+    "public/assets/opening/placements.json": "0c293e82ed815a6536f8b52dc29387b504fe5bedf8745bc18e4e85adce2238ef",
+    "docs/stills/opening.py": "8eb4c7bb17742c6479e2840e52e3b09db8f90c367862d31f50eb6f431a90835e",
+    "docs/stills/sprites.py": "e3df62aac7ced5267225516bfcdb6421a89cc3aed849b3fcbf3dae1a69381fff"
+  }
+}

@@ -2,12 +2,13 @@ import {NativeGridWalker,GRID_FEEL} from './NativeGridWalker.js';
 import {BEDOUIN_WELCOME_SPACES as spaces,BEDOUIN_WELCOME_STATIONS as stations} from '../../data/oasis/bedouinWelcomePlaces.js';
 import {bedouinWelcomeWorkerRoute,bedouinWelcomeWorkerAt} from '../../data/oasis/bedouinWelcomeWork.js';
 import {bedouinWelcomeWorkerActive} from '../../data/oasis/bedouinWelcomeCommands.js';
+import {bedouinWelcomePose} from '../../data/oasis/bedouinWelcomeProjection.js';
 import {nativeSpaceBlocked} from '../../data/oasis/nativePlaceTools.js';
 
 const residents=new Set(Object.values(stations).map(t=>t.person));
 const portals=map=>spaces[map].objects.flatMap(o=>[...(o.warp?[{x:o.x,y:o.y}]:[]),...(o.doors||[]).map(d=>({x:d.x,y:d.y}))]);
 export class BedouinWelcomeWorkers{
- constructor(state,player,command,halted=()=>false,demo=false){this.state=state;this.player=player;this.command=command;this.halted=halted;this.demo=demo;this.walkers=new Map();this.maps=new Map();this.turns=new Map();this.goals=new Map();}
+ constructor(state,player,command,halted=()=>false,demo=false){this.state=state;this.player=player;this.command=command;this.halted=halted;this.demo=demo;this.walkers=new Map();this.maps=new Map();this.turns=new Map();this.goals=new Map();this.workElapsed=0;}
  available(){const state=this.state();return this.demo||Boolean(state.opening?.facts?.farmlandMasterPassed&&state.oasisJourney.campaign?.pages.includes('farmland'));}
  snapshot(id){return this.state().oasisJourney.campWelcome.workers[id];}
  currentWalker(id){
@@ -64,11 +65,13 @@ export class BedouinWelcomeWorkers{
   if(s.phase==='maker-walking'&&bedouinWelcomeWorkerAt(s,'maker'))this.emit({type:'maker-arrived'});
   else if(s.phase==='shade-work'&&bedouinWelcomeWorkerAt(s,'maker'))this.emit({type:'secure-shade',role:'maker'});
   if(s.phase==='guest-walking'&&bedouinWelcomeWorkerAt(s,s.variant,'seat'))this.emit({type:'seat',guest:s.variant});
+  this.workElapsed=bedouinWelcomePose(this.state().oasisJourney.campWelcome,'maker')?(this.workElapsed+dt)%(4*GRID_FEEL.stepMs):0;
  }
  display(person,map){
   const id=Object.keys(stations).find(id=>stations[id].person===person);
   if(!id||!this.available())return null;
   const w=this.currentWalker(id);
-  return w&&this.maps.get(id)===map?{...w.display,dir:this.turns.has(id)?bedouinWelcomeWorkerRoute(this.state().oasisJourney.campWelcome,id).dir:w.position.dir}:null;
+  const poseAsset=bedouinWelcomePose(this.state().oasisJourney.campWelcome,id);
+  return w&&this.maps.get(id)===map?{...w.display,...(poseAsset?{poseAsset,poseFrame:id==='maker'&&!this.state().settings?.reducedMotion?Math.floor(this.workElapsed/GRID_FEEL.stepMs):0}:{}),dir:this.turns.has(id)?bedouinWelcomeWorkerRoute(this.state().oasisJourney.campWelcome,id).dir:w.position.dir}:null;
  }
 }

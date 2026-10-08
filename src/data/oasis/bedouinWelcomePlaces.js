@@ -8,6 +8,8 @@ const builder='scripts/build-bedouin-welcome-assets.py';
 export const BEDOUIN_WELCOME_ART=Object.fromEntries([
  ...['mudif','zaair','mashghul','mutab','mustaid','latif','tawil','wishah','description-card','introduction-card','name-card','welcome-record-open','welcome-record-ready','welcome-record-done','discovery-card'].map(id=>[id,{w:32,h:24,original:builder}]),
  ...['shade-loose','shade-working','shade-ready'].map(id=>[id,{w:144,h:64,original:builder}]),
+ ...['rania','munira'].map(id=>['seated-'+id,{w:16,h:24,original:builder}]),
+ ['working-qudama',{w:64,h:24,frames:4,original:builder}],
  ['welcome-banner',{w:32,h:64,original:builder}],['rest-bench',{w:48,h:32,original:builder}],['shade-post',{w:16,h:64,original:builder}],['pole-rack',{w:64,h:48,original:builder}],['cloth-rack',{w:64,h:48,original:builder}],['scarf-frame',{w:96,h:80,original:builder}],
  ...[['host-front',0],['guest-front',192],['supply-front',96],['lane-front',288]].map(([id,y])=>[id,{w:80,h:80,source:'public/assets/kenmi/militarycamp/military-tents.png',crop:[80,y,80,80],licence:'existing documented Kenmi militarycamp',inspected:'individual open tent frame; native size retained'}]),
 ].map(([id,meta])=>['camp-welcome-'+id,meta]));

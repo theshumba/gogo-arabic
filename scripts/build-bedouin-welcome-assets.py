@@ -1,6 +1,7 @@
 """Native Camp grids and cloth ground, usable in isolated studies and later runtime builds."""
 from pathlib import Path
 from PIL import Image, ImageDraw
+import sys
 ROOT=Path(__file__).resolve().parents[1]
 BUILDER='scripts/build-bedouin-welcome-assets.py'
 
@@ -8,9 +9,16 @@ def generate(data, art_root=None):
     dest=Path(art_root) if art_root else ROOT/'public/assets/opening'
     dest.mkdir(parents=True,exist_ok=True)
     p=data['palette']
+    sys.path.insert(0,str(ROOT/'docs/stills'))
+    from sprites import camp_action_sprite
     for key,meta in data['assets'].items():
         if not key.startswith('camp-welcome-'):continue
-        if meta.get('crop'):
+        if key in ('camp-welcome-seated-rania','camp-welcome-seated-munira'):
+            im=camp_action_sprite('camp_'+key.rsplit('-',1)[1],'seated')
+        elif key=='camp-welcome-working-qudama':
+            im=Image.new('RGBA',(64,24))
+            for frame in range(4):im.alpha_composite(camp_action_sprite('camp_qudama','working',frame),(frame*16,0))
+        elif meta.get('crop'):
             x,y,w,h=meta['crop']
             im=Image.open(ROOT/meta['source']).convert('RGBA').crop((x,y,x+w,y+h))
         elif meta.get('original')==BUILDER:

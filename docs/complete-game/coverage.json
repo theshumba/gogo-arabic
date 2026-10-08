@@ -124,7 +124,8 @@
           "docs/complete-game/bedouin-welcome-reader-evidence.json",
           "docs/complete-game/bedouin-welcome-letters-evidence.json",
           "docs/complete-game/bedouin-welcome-beginner-evidence.json"
-        ]
+        ],
+        "poseEvidence": "docs/complete-game/bedouin-welcome-poses-evidence.json"
       }
     },
     {
@@ -1744,7 +1745,7 @@
     "sourceSceneCount": 158,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "158 native places source-connected, including six Camp welcome places. Public Camp demo completes either selected guest; all three normal Camp profiles are recorded. Full regional life, review and later content remain unfinished.",
+    "runtime": "158 native places source-connected, including six Camp welcome places. Public Camp demo completes either selected guest; all three normal Camp profiles are recorded. Full regional life, review and later content remain unfinished. Native Camp sitting and work poses derive from actual saved reserved stations; the four-frame work gesture holds under panels and time pause.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7100,7 +7101,7 @@
       "demo": "six arbitrary destinations, eight bounded moments for either guest, independent skips/reveal/trial and Camp-only reset without learning credit",
       "newSharedStillViews": 45,
       "mainStills": 901,
-      "distinctSittingAndWorkPoses": "unfinished",
+      "distinctSittingAndWorkPoses": "native-saved-stations-and-measured-work-frames",
       "qualifiedNativeLanguageAudioSceneLearnerDeviceDurationTransfer": "pending",
       "releaseReady": false,
       "normalEvidence": [
@@ -7112,7 +7113,10 @@
       "publicCameraCorrectionEvidence": "docs/complete-game/bedouin-welcome-camera-build-evidence.json",
       "allThreeNormalRuntimeDriverHashSetsIdentical": true,
       "normalProfileLimits": "Actual same-profile four-page Farmland checkpoints with inherited earlier campaign/letter fixtures; current six new lessons and twenty delayed recalls/trial answers. Reader and letter-aware use reading and three familiar writes; beginner uses listening and selected replies throughout. Media ends/recall clock controlled; optional microphone configured but not invoked.",
-      "historicalPublicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
+      "historicalPublicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+      "poseEvidence": "docs/complete-game/bedouin-welcome-poses-evidence.json",
+      "posePreservation": "docs/complete-game/bedouin-welcome-poses-preservation.json",
+      "publicAndNormalFullJourneyScope": "Full public camera and three normal learning proofs are pre-pose source snapshots. Current pose build restores/reloads all three actual normal checkpoints without learning or earlier-journey changes, and exercises public seated pixels, actual maker walk/work and panel hold separately."
     }
   },
   "learning": {

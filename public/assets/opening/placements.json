@@ -874,6 +874,18 @@
       "original": "scripts/build-bedouin-welcome-assets.py",
       "path": "assets/opening/camp-welcome-scarf-frame.png"
     },
+    "camp-welcome-seated-munira": {
+      "w": 16,
+      "h": 24,
+      "original": "scripts/build-bedouin-welcome-assets.py",
+      "path": "assets/opening/camp-welcome-seated-munira.png"
+    },
+    "camp-welcome-seated-rania": {
+      "w": 16,
+      "h": 24,
+      "original": "scripts/build-bedouin-welcome-assets.py",
+      "path": "assets/opening/camp-welcome-seated-rania.png"
+    },
     "camp-welcome-shade-loose": {
       "w": 144,
       "h": 64,
@@ -947,6 +959,13 @@
       "h": 24,
       "original": "scripts/build-bedouin-welcome-assets.py",
       "path": "assets/opening/camp-welcome-wishah.png"
+    },
+    "camp-welcome-working-qudama": {
+      "w": 64,
+      "h": 24,
+      "frames": 4,
+      "original": "scripts/build-bedouin-welcome-assets.py",
+      "path": "assets/opening/camp-welcome-working-qudama.png"
     },
     "camp-welcome-zaair": {
       "w": 32,

@@ -940,3 +940,83 @@ for _new,_old,_skin,_head,_camp_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('camp_firyal','orchard_najat','tan','hijab',['pattern','pin'],(140,132,173),(83,75,118),(163,113,119),(102,63,68)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_camp_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+# Camp actions remain native 16x24 and separate from every preserved walking row.
+CAMP_SEATED_BODY = [
+    '..agggggggggGa..',
+    '.agggggggggggGa.',
+    '.aggggGGGGgggGa.',
+    'agggggGaaggggGGa',
+    '.affaaaGGaaaaff.',
+    '..dddddddddddd..',
+]
+CAMP_WORK_BODY = [
+    [
+        '...agggggggGa...',
+        '...agggggggGacc.',
+        '...agggggggGabba',
+        '...agggggggGa...',
+        '...appppppppa...',
+        '...agggggggGa...',
+        '...aggggggGGa...',
+        '..agggggggGGGa..',
+        '..agggggggGGGa..',
+        '..daafaaaaffad..',
+        '..dddddddddddd..',
+    ],
+    [
+        '...agggggggGacca',
+        '...agggggggGabba',
+        '...agggggggGa...',
+        '...agggggggGa...',
+        '...appppppppa...',
+        '...agggggggGa...',
+        '...aggggggGGa...',
+        '..agggggggGGGa..',
+        '..agggggggGGGa..',
+        '..daafaaaaffad..',
+        '..dddddddddddd..',
+    ],
+    [
+        '...agggggggGacc.',
+        '...agggggggGabba',
+        '...agggggggGa...',
+        '...agggggggGa...',
+        '...appppppppa...',
+        '...agggggggGa...',
+        '...aggggggGGa...',
+        '..agggggggGGGa..',
+        '..agggggggGGGa..',
+        '..daafaaaaffad..',
+        '..dddddddddddd..',
+    ],
+    [
+        '...agggggggGa...',
+        '...agggggggGa...',
+        '...agggggggGacc.',
+        '...agggggggGabba',
+        '...appppppppa...',
+        '...agggggggGa...',
+        '...aggggggGGa...',
+        '..agggggggGGGa..',
+        '..agggggggGGGa..',
+        '..daafaaaaffad..',
+        '..dddddddddddd..',
+    ],
+]
+_check({'seated': CAMP_SEATED_BODY, **{i: grid for i, grid in enumerate(CAMP_WORK_BODY)}},16)
+
+def camp_action_sprite(key, action, frame=0):
+    """Only authored mat-facing guests and left-facing shade work, no face or scale change."""
+    out=Image.new('RGBA',(16,24));pal=_pal(key)
+    if action=='seated':
+        assert key in ('camp_rania','camp_munira') and frame==0
+        _paint(out,CAMP_SEATED_BODY,pal,oy=18)
+        out.alpha_composite(cast_sprite(key,'up').crop((0,0,16,13)),(0,5))
+    elif action=='working':
+        assert key=='camp_qudama' and frame in range(4)
+        _paint(out,CAMP_WORK_BODY[frame],pal,oy=13)
+        out.alpha_composite(cast_sprite(key,'side').crop((0,0,16,13)),(int(frame in (1,2)),0))
+        out=flip(out)
+    else:raise ValueError('Unknown Camp action')
+    return out

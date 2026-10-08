@@ -1,0 +1,672 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "c86297c099da",
+  "precacheFiles": 4116,
+  "normal": [
+    {
+      "profile": "reader",
+      "variant": "munira",
+      "actualCheckpoint": "/tmp/gogo-bedouin-welcome-reader/trial-state.json",
+      "checkpointHash": "b7c11a300e41996c5946db1a54c4741b44bcfbf7bc8e8ed91ae22ededfde4cd6",
+      "capturePositionOnlyFixture": true,
+      "sprite": {
+        "texture": "opening:camp-welcome-seated-munira",
+        "frame": "__BASE",
+        "width": 16,
+        "height": 24,
+        "x": 448,
+        "y": 296,
+        "depth": 320
+      },
+      "reloadAndEarlierJourneysLearningUnchanged": true,
+      "newLearningOrSpeechEvidence": false
+    },
+    {
+      "profile": "letters",
+      "variant": "munira",
+      "actualCheckpoint": "/tmp/gogo-bedouin-welcome-letters/trial-state.json",
+      "checkpointHash": "3d549a7d57f63b137fafb4b29731847e9ba06c093c72fb05b5554da1929d60e1",
+      "capturePositionOnlyFixture": true,
+      "sprite": {
+        "texture": "opening:camp-welcome-seated-munira",
+        "frame": "__BASE",
+        "width": 16,
+        "height": 24,
+        "x": 448,
+        "y": 296,
+        "depth": 320
+      },
+      "reloadAndEarlierJourneysLearningUnchanged": true,
+      "newLearningOrSpeechEvidence": false
+    },
+    {
+      "profile": "beginner",
+      "variant": "munira",
+      "actualCheckpoint": "/tmp/gogo-bedouin-welcome-beginner/trial-state.json",
+      "checkpointHash": "aa1cc99aaed107db874565eef308182c6ddbf348b914b41811fd46f400b0491c",
+      "capturePositionOnlyFixture": true,
+      "sprite": {
+        "texture": "opening:camp-welcome-seated-munira",
+        "frame": "__BASE",
+        "width": 16,
+        "height": 24,
+        "x": 448,
+        "y": 296,
+        "depth": 320
+      },
+      "reloadAndEarlierJourneysLearningUnchanged": true,
+      "newLearningOrSpeechEvidence": false
+    }
+  ],
+  "normalUsesDevelopmentInspection": true,
+  "seated": [
+    {
+      "variant": "rania",
+      "matches": [
+        {
+          "frame": 0,
+          "checked": 244,
+          "matching": 244,
+          "ratio": 1
+        }
+      ],
+      "selectedSeatAndUninvitedHome": true,
+      "reloaded": true
+    },
+    {
+      "variant": "munira",
+      "matches": [
+        {
+          "frame": 0,
+          "checked": 244,
+          "matching": 244,
+          "ratio": 1
+        }
+      ],
+      "selectedSeatAndUninvitedHome": true,
+      "reloaded": true
+    }
+  ],
+  "publicBuildHooksAbsent": true,
+  "publicPixelsActuallyMatchNativePoseAssets": true,
+  "work": {
+    "actualMakerWalk": true,
+    "heldMinute": 386,
+    "heldProgress": 0,
+    "openPanelHoldsFrameAndWork": true,
+    "framesObserved": [
+      0,
+      1,
+      3
+    ],
+    "samples": [
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 242,
+          "ratio": 1
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 242,
+          "ratio": 1
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 242,
+          "ratio": 1
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 242,
+          "ratio": 1
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 241,
+          "ratio": 0.9958677685950413
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 241,
+          "ratio": 0.9958677685950413
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 241,
+          "ratio": 0.9958677685950413
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 241,
+          "ratio": 0.9958677685950413
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ],
+      [
+        {
+          "frame": 0,
+          "checked": 241,
+          "matching": 241,
+          "ratio": 1
+        },
+        {
+          "frame": 1,
+          "checked": 242,
+          "matching": 175,
+          "ratio": 0.7231404958677686
+        },
+        {
+          "frame": 2,
+          "checked": 241,
+          "matching": 175,
+          "ratio": 0.7261410788381742
+        },
+        {
+          "frame": 3,
+          "checked": 241,
+          "matching": 236,
+          "ratio": 0.979253112033195
+        }
+      ]
+    ],
+    "standingAfterWork": [
+      {
+        "frame": 2260,
+        "checked": 232,
+        "matching": 232,
+        "ratio": 1
+      }
+    ],
+    "nativeFramesExactlyMatched": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "exactFramesDerivedAfterTerminalFromRecordedPixelSamples": true,
+    "frameMatchLimit": "Comparison uses fully opaque native pixels. The driver reports the first frame above 98 percent; exact frame matches across its complete recorded samples include all four frames."
+  },
+  "normalPublicStorageUnchanged": true,
+  "newLearningOrSpeakingOutcome": false,
+  "sourceHashes": {
+    "src/data/oasis/bedouinWelcomeProjection.js": "190ec4dd04cf08c3015e78e3ad07be7c0d376097c47d9e0c46290d4caf37839e",
+    "src/data/oasis/bedouinWelcomePlaces.js": "0addef1b889d9e2e4daf67dcbf090c93a9a2859c573e0f9a9a1457696fac2918",
+    "src/game/systems/BedouinWelcomeWorkers.js": "9c6c1b913ebb729b01adb882af5331be0a527040c5eabced8dfe005b3b6fa966",
+    "src/game/scenes/OpeningScene.js": "0e9c301c2a0f75dd113a6d01ffa2cc81c64a2945ab24a33424cefd746d061e0e",
+    "docs/stills/sprites.py": "e3df62aac7ced5267225516bfcdb6421a89cc3aed849b3fcbf3dae1a69381fff",
+    "docs/stills/opening.py": "8eb4c7bb17742c6479e2840e52e3b09db8f90c367862d31f50eb6f431a90835e",
+    "scripts/build-bedouin-welcome-assets.py": "9d2454b515318c4637a61393489d3925e524218931cd644584e5e6c25a86eb07",
+    "scripts/build-bedouin-welcome-pose-studies.py": "3b4acd901d83cce5d260c0af6830001eac91b69be7df347f4539b3f919eff5db",
+    "scripts/verify-bedouin-welcome-poses.mjs": "624f81262330d8c76c4502c77820b2be4793aed635bedc3d2ebf60dcd18c484f",
+    "public/assets/opening/placements.json": "0c293e82ed815a6536f8b52dc29387b504fe5bedf8745bc18e4e85adce2238ef",
+    "public/assets/opening/people.png": "e2809da35752865d6a9c28b9ecc7054fa2e1c8f8711788610778215979251a90",
+    "public/assets/opening/camp-welcome-seated-rania.png": "66091d166e7acd5abe69855e4e6861657d9932e38fbf8351b6f83cdf756a756e",
+    "public/assets/opening/camp-welcome-seated-munira.png": "a82a39a8f2ce89a7e6dede8d4eae3577e7a20ee36547533018826d42ab784d87",
+    "public/assets/opening/camp-welcome-working-qudama.png": "5698610a6318e272b4130560e29c79898ab09a5c4e697e1a2b4f53491a50aff0"
+  },
+  "errors": [],
+  "failed": [],
+  "humanReview": "pending",
+  "releaseReady": false,
+  "ownedHandle": 3895,
+  "terminalExitCode": 0,
+  "phoneImagesInspected": [
+    "reader-restored.png",
+    "letters-restored.png",
+    "beginner-restored.png",
+    "rania-public-seated.png",
+    "munira-public-seated.png",
+    "public-working.png"
+  ],
+  "publicNormalBaseline": "Fresh public context with empty normal storage; the three actual normal checkpoint restores use a separate development context.",
+  "constructionViews": 51,
+  "constructionComparisonBoards": 1,
+  "mainStillViews": 901,
+  "fullRegression": {
+    "passed": 6552,
+    "skipped": 11,
+    "filesPassed": 385,
+    "filesSkipped": 1,
+    "ownedHandle": 40253
+  },
+  "narrowChecks": {
+    "passed": 30,
+    "filesPassed": 5,
+    "ownedHandle": 86987
+  },
+  "pagesBuildHandle": 19378,
+  "mainRenderHandle": 27484,
+  "changedSourcePathsFromFullCameraJourney": [
+    "src/data/oasis/bedouinWelcomePlaces.js",
+    "src/data/oasis/bedouinWelcomeProjection.js",
+    "src/game/systems/BedouinWelcomeWorkers.js",
+    "src/game/scenes/OpeningScene.js",
+    "public/assets/opening/placements.json"
+  ]
+}

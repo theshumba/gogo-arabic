@@ -130,10 +130,21 @@ export class OpeningScene extends Phaser.Scene {
       store.dispatch(saveOasisWorker({ id, position }));
     }) : null;
     for (const person of map.people) {
-      const art = this.add.image(person.xPx, person.yPx, 'opening:people', person.frame).setOrigin(0).setDepth(person.depth);
+      const art = this.add.image(person.xPx, person.yPx, person.poseAsset?`opening:${person.poseAsset}`:'opening:people', person.poseAsset?(OPENING_PLACEMENTS.assets[person.poseAsset].frames>1?0:undefined):person.frame).setOrigin(0).setDepth(person.depth);
       this.peopleArts.set(person.id, art); this.displays.push(art);
       const walker = this.workers?.walkers.get(person.id);
       if (walker) Object.assign(person, walker.position);
+    }
+  }
+  drawCampPeople() {
+    if(!BEDOUIN_WELCOME_IDS[this.map?.id])return;
+    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    for(const person of this.map.people){
+      const d=this.campWorkers?.display(person.id,this.map.id)||{x:person.x,y:person.y,dir:person.dir,frame:0};
+      const art=this.peopleArts.get(person.id);if(!art)continue;
+      const x=Math.round(d.x*16),y=Math.round(d.y*16)-8,pose=person.poseAsset;
+      const frame=pose?(OPENING_PLACEMENTS.assets[pose].frames>1?(reduced?0:d.poseFrame||0):undefined):OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+d.frame;
+      art.setTexture(pose?`opening:${pose}`:'opening:people',frame).setPosition(x,y).setDepth(y+24);
     }
   }
   drawMapObjects(map) {
@@ -159,6 +170,7 @@ export class OpeningScene extends Phaser.Scene {
     this.map.sprites = updated.sprites;
     this.map.interactions = updated.interactions;
     this.map.groundState = updated.groundState;
+    this.drawCampPeople();
   }
   fitCamera() {
     if (!this.map) return;
@@ -330,11 +342,7 @@ export class OpeningScene extends Phaser.Scene {
         this.objectArts.get(cargo.id)?.setPosition(x+grip.x,y+grip.y).setDepth(depth+(grip.layer==='front'?1:-1));
       }
     }
-    for(const person of this.map.people){
-      const d=this.campWorkers?.display(person.id,this.map.id);if(!d)continue;
-      const x=Math.round(d.x*16),y=Math.round(d.y*16)-8;
-      this.peopleArts.get(person.id)?.setPosition(x,y).setDepth(y+24).setFrame(OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+d.frame);
-    }
+    this.drawCampPeople();
     for (const sprite of this.map.sprites) if (sprite.animate) this.objectArts.get(sprite.id)?.setFrame(Math.floor(_time / 100) % sprite.frames);
     if (Phaser.Input.Keyboard.JustDown(this.keys.SPACE)) this.talk();
     if (!IS_DEMO && !this.frozen && !this.walker.motion && !this.walker.path.length && Date.now() >= (this.nextReviewAt || 0)) {
