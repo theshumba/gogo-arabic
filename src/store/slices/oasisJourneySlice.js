@@ -1,3 +1,4 @@
+import {freshHarvest,applyHarvestEvent} from '../../data/oasis/harvest.js';
 import {rememberFarmWorkshops} from './openingSlice.js';
 import {freshFarmWorkshops,applyFarmWorkshopsEvent} from '../../data/oasis/farmWorkshops.js';
 import {canonicalFarmWorkshopsCommand} from '../../data/oasis/farmWorkshopsCommands.js';
@@ -55,6 +56,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  harvestEvent(state,{payload}) {applyHarvestEvent(state.harvest??=freshHarvest(),payload,IS_DEMO);},
+  resetDemoHarvest(state) {if(IS_DEMO)state.harvest=freshHarvest();},
   farmWorkshopsEvent(state,{payload}) {applyFarmWorkshopsEvent(state.farmWorkshops??=freshFarmWorkshops(),payload,IS_DEMO);},
   resetDemoFarmWorkshops(state) {if(IS_DEMO)state.farmWorkshops=freshFarmWorkshops();},
   animalCareEvent(state,{payload}) {applyAnimalCareEvent(state.animalCare??=freshAnimalCare(),payload,IS_DEMO);},

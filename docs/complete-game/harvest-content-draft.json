@@ -1,5 +1,5 @@
 {
-  "status": "inspected lexical candidates only; unregistered, unvoiced and unconnected",
+  "status": "Inspected lexical candidates and original fictional shared-team model groundwork only; no registered native words, voices, connected scenes or actual Harvest lessons.",
   "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
   "words": {
     "hasad": {
@@ -829,5 +829,211 @@
     ],
     "status": "plan only, no lesson, mastery, scholar or fourth page is implemented"
   },
-  "privateRawCandidateSha256": "2c6a95757ef0a038a72fb375af8038eb533682c95a84223152fbb353fe0202cb"
+  "privateRawCandidateSha256": "2c6a95757ef0a038a72fb375af8038eb533682c95a84223152fbb353fe0202cb",
+  "models": {
+    "hlWhatPlan": {
+      "ar": "مَا خُطَّتُكِ؟",
+      "en": "What is your plan?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlHelpTeam": {
+      "ar": "أُسَاعِدُ الْفَرِيقَ.",
+      "en": "I help the team.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlRest": {
+      "ar": "أَرْتَاحُ.",
+      "en": "I rest.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlFirst": {
+      "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+      "en": "What do you do first?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCollectFirst": {
+      "ar": "أَوَّلًا أَجْمَعُ الْحَصَادَ.",
+      "en": "First I collect the harvest.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlPrepareFirst": {
+      "ar": "أَوَّلًا أُجَهِّزُ اللِّقَاءَ.",
+      "en": "First I prepare the gathering.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlWhere": {
+      "ar": "إِلَى أَيْنَ يَذْهَبُ الْحَصَادُ؟",
+      "en": "Where does the harvest go?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlToBarn": {
+      "ar": "إِلَى الْمُسْتَوْدَعِ.",
+      "en": "To the barn store.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlToKitchen": {
+      "ar": "إِلَى الْمَطْبَخِ.",
+      "en": "To the kitchen.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlTogether": {
+      "ar": "كَيْفَ يَعْمَلُ الْفَرِيقُ؟",
+      "en": "How does the team work?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCooperate": {
+      "ar": "نَتَعَاوَنُ.",
+      "en": "We cooperate.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlAllRest": {
+      "ar": "نَرْتَاحُ.",
+      "en": "We rest.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlAllocation": {
+      "ar": "كَيْفَ تُقَسِّمِينَ الْحَصَادَ؟",
+      "en": "How do you divide the harvest?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlTwoAndOne": {
+      "ar": "قِسْمَانِ لِلْمَطْبَخِ وَقِسْمٌ لِلْمُسْتَوْدَعِ.",
+      "en": "Two portions for the kitchen and one for the barn store.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlAllKitchen": {
+      "ar": "ثَلَاثَةُ أَقْسَامٍ لِلْمَطْبَخِ.",
+      "en": "Three portions for the kitchen.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlWhatCarry": {
+      "ar": "مَاذَا أَحْمِلُ؟",
+      "en": "What do I carry?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCarryHarvest": {
+      "ar": "تَحْمِلُ الْحَصَادَ.",
+      "en": "You carry the harvest.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCarryBoards": {
+      "ar": "تَحْمِلُ اللَّوْحَيْنِ.",
+      "en": "You carry the two planks.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlAfterBarn": {
+      "ar": "مَاذَا تَفْعَلِينَ بَعْدَ ذَلِكَ؟",
+      "en": "What do you do after that?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlParticipate": {
+      "ar": "ثُمَّ أُشَارِكُ فِي تَقْسِيمِ الْحَصَادِ.",
+      "en": "Then I participate in dividing the harvest.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlSow": {
+      "ar": "ثُمَّ أَزْرَعُ الْبُذُورَ.",
+      "en": "Then I sow the seeds.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlPrepareMeeting": {
+      "ar": "أُجَهِّزُ اللِّقَاءَ.",
+      "en": "I prepare the gathering.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCollectHarvest": {
+      "ar": "أَجْمَعُ الْحَصَادَ.",
+      "en": "I collect the harvest.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlFinally": {
+      "ar": "مَاذَا تَفْعَلِينَ أَخِيرًا؟",
+      "en": "What do you do finally?",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlFinish": {
+      "ar": "أَخِيرًا أَنْتَهِي مِنَ الْعَمَلِ.",
+      "en": "Finally I finish the work.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlStart": {
+      "ar": "أَخِيرًا أَبْدَأُ الْعَمَلَ.",
+      "en": "Finally I begin the work.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCooperationNoun": {
+      "ar": "هَذَا تَعَاوُنٌ.",
+      "en": "This is cooperation.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlCooperationAction": {
+      "ar": "أَتَعَاوَنُ مَعَ الْفَرِيقِ.",
+      "en": "I cooperate with the team.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlBefore": {
+      "ar": "أَجْمَعُ الْحَصَادَ قَبْلَ اللِّقَاءِ.",
+      "en": "I collect the harvest before the gathering.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlAfter": {
+      "ar": "أَنْتَهِي مِنَ الْعَمَلِ بَعْدَ اللِّقَاءِ.",
+      "en": "I finish the work after the gathering.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlSpring": {
+      "ar": "هَذَا رَبِيعٌ.",
+      "en": "This is spring.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlAutumn": {
+      "ar": "هَذَا خَرِيفٌ.",
+      "en": "This is autumn.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlSummer": {
+      "ar": "هَذَا صَيْفٌ.",
+      "en": "This is summer.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    },
+    "hlWinter": {
+      "ar": "هَذَا شِتَاءٌ.",
+      "en": "This is winter.",
+      "source": "original fictional shared Harvest plan",
+      "review": "pending-native-review"
+    }
+  }
 }

@@ -1,0 +1,151 @@
+{
+  "scope": "Pure shared Harvest team-plan/curriculum groundwork, additive save defaults and actual earlier-profile public-backup migration. No new played district, worker movement, audio or lesson is claimed.",
+  "sourceCheckpoint": "4da6baae208440729094875c39851a565d63135d",
+  "checks": {
+    "affected": 170,
+    "files": 8,
+    "harvestStory": 22,
+    "terminalHandle": 86192,
+    "exitCode": 0
+  },
+  "initialFailure": {
+    "terminalHandle": 64777,
+    "exitCode": 1,
+    "passed": 21,
+    "failed": 1,
+    "reason": "Future carrier attempts were accepted at the preceding field-ready phase because equal stage counts were used. Validation now uses full phase order.",
+    "privateLogSha256": "6cbae0e9919074b406a9cea8d2bc75f5b19f2c3f5063384293a971c1243ee615"
+  },
+  "build": {
+    "base": "GitHub Pages",
+    "version": "f57b9a7dcce1",
+    "precacheFiles": 3903,
+    "terminalHandle": 61790,
+    "exitCode": 0,
+    "browserJourneyOnThisBuild": false
+  },
+  "candidateNewDefinitions": 14,
+  "unchangedDistrictReuses": 6,
+  "plannedDistrictWords": 20,
+  "regionalBankPlan": {
+    "existingDistinctWords": 86,
+    "candidateAdditions": 14,
+    "unchangedContextualReuses": 20,
+    "plannedDistinctWords": 120,
+    "implementedMasterOrFourthPage": false
+  },
+  "originalFullyVowelledDevelopmentModels": 34,
+  "sharedPlan": {
+    "conversationRoles": [
+      "coordinator",
+      "carrier",
+      "cook"
+    ],
+    "turnsBySpeaker": [
+      7,
+      5,
+      5
+    ],
+    "canonicalCorrectTurnsInSourceExercise": 17,
+    "actualRepeatEventsInSourceExercise": 2,
+    "familiarWrittenRepliesInSourceExercise": 2
+  },
+  "finiteProduce": {
+    "initialReadyPortions": 3,
+    "barnReserveAfterReport": 1,
+    "sharedMealAfterReport": 2,
+    "workerCargoAfterReport": null,
+    "allPartialStageLocationSums": 3
+  },
+  "separateCanonicalStages": [
+    "inspection",
+    "planAgreement",
+    "threeRoleAssignments",
+    "growerGathering",
+    "carrierConversation",
+    "carrierCollection",
+    "barnPlacement",
+    "twoMealOneReserveAllocation",
+    "cookConversation",
+    "mealCollection",
+    "kitchenPlacement",
+    "twoSequentialPreparationSteps",
+    "serving",
+    "playerVerification",
+    "coordinatorReport"
+  ],
+  "partialConversationsAssignmentsCargoAndPreparationRoundTrips": true,
+  "wrongRoleOrderRoomItemQuantityAllocationAndDuplicateRecovery": true,
+  "rawWritingAndRedundantMutableStockExcluded": true,
+  "fourSupportedComparisonsAndRememberedReturns": true,
+  "discoveryAndChangeablePersonalRole": true,
+  "independentMonotonicDemoStagesWithoutLearningEvidence": true,
+  "actualEarlierWorkshopProfileBackupMigrations": [
+    {
+      "profile": "reader",
+      "actualEarlierWorkshopPassRetained": true,
+      "earlierJourneyAndLearningUnchanged": true,
+      "publicBackupAddsOnlyMissingHarvestLeaf": true,
+      "privateSourceCheckpointSha256": "a99d500f7278b655cdb7d9473834dae9bda347331f103e47fcd0d9010d52a788"
+    },
+    {
+      "profile": "letters",
+      "actualEarlierWorkshopPassRetained": true,
+      "earlierJourneyAndLearningUnchanged": true,
+      "publicBackupAddsOnlyMissingHarvestLeaf": true,
+      "privateSourceCheckpointSha256": "ebbab9ad34506e4cb32da0f816bed392f7eaa3ce6f4f2056a1450adc4672ef13"
+    },
+    {
+      "profile": "beginner",
+      "actualEarlierWorkshopPassRetained": true,
+      "earlierJourneyAndLearningUnchanged": true,
+      "publicBackupAddsOnlyMissingHarvestLeaf": true,
+      "privateSourceCheckpointSha256": "ad9b141292a77f8c20911d80a40640766677a8cbeb29d1c137b3550176e9cbc0"
+    }
+  ],
+  "fixtures": "Pure source events declare their maps, roles, completed models, tokens, timestamps and sequential preparation. No physical position, reserved worker route, canonical world-clock preparation, actual model end or fresh Harvest lesson is exercised. Earlier campaign and letter fixtures remain inherited in the actual Workshop checkpoints.",
+  "countsUnchanged": {
+    "connectedPlaces": 146,
+    "castRows": 130,
+    "artEntries": 726,
+    "stills": 803,
+    "registeredDefinitions": 329,
+    "developmentModels": 765,
+    "districtTrials": 23,
+    "masterChallengesAndPages": 3
+  },
+  "allEarlierMediaAndStillsPreserved": {
+    "files": 2804,
+    "privateBaselineSha256": "760d57801bf8cb7804df8f72f20b6d8fc4b8aa401ab47d811a24b8abf2f0a5ba"
+  },
+  "additiveLeaf": "oasisJourney.harvest; older normal and demo imports default this missing leaf without replacing earlier records",
+  "nativeWordsRegistered": false,
+  "newVoicesGenerated": false,
+  "newSceneDefinitions": false,
+  "physicalCommandBoundary": false,
+  "actualWorkerWalking": false,
+  "savedWorkerPositions": false,
+  "canonicalClockPreparation": false,
+  "normalForwardGateConnected": false,
+  "playerPanelsConnected": false,
+  "normalAndDemoHarvestFirefoxJourney": false,
+  "newStillsRendered": false,
+  "fullRegression": "pending",
+  "qualifiedNativeVoiceSceneHumanDurationTransferReview": "pending",
+  "releaseReady": false,
+  "sourceSha256": {
+    "src/data/oasis/harvest.js": "9ed90199123ae0e522f481dbe9949634f5f29e24561b6c64878d139d5f8b5363",
+    "src/data/oasis/harvestCurriculum.js": "249c2e85b2abd4a634b50e382fa6c0c119c70c29c64a1edf6b04ddf9228fb6e2",
+    "src/data/oasis/journey.js": "bd2cbc3fc24497d4138ca4aeeb3f51f21d8131d0d5802a53c020df37b6cb0cb3",
+    "src/store/slices/oasisJourneySlice.js": "f8c1d9661bed7d7c8269cdaed9352bcb58e3c5069293e57ddc51de75b71f2ee6",
+    "src/data/__tests__/harvest.test.js": "0ef14391c25ff851a2e9b66f60a99a81519fe885fed59983b5c3c035deeec371",
+    "docs/complete-game/harvest-content-draft.json": "ad310a923e8b1a1a87fdf14c5c6e953a8ef98b6b47d51d14f1bfa1621b04b526",
+    "docs/complete-game/farm-harvest-next-addition.md": "63438efa9ef448e863dcf3366fae3961af52d07fcc304643cdf1078c5aa3ab35",
+    "scripts/record-harvest-groundwork.py": "b95ba3aed283d785452b1978bfda221204fd162d366daf75857dcf119b03526b"
+  },
+  "privateLogSha256": {
+    "tests": "c7d603157b58688cc64dcda71678c10955afe17564b66c57134e4afab831f3ee",
+    "build": "3226583a3b8c78dba2ed4c5f49c3b67074617b55f313d93e4d94e30f99db4246",
+    "actualProfileBackupMigrations": "9402500d36eedc9b304f37f19403fa602730824af847a01a6914a233baeba91d"
+  }
+}

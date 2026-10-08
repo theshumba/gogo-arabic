@@ -10019,7 +10019,19 @@
       "arabicTask": "explaining a routine",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "tested-shared-team-story-groundwork; native-places-controls-and-browser-journeys-pending",
+      "nativeSource": "src/data/oasis/harvest.js",
+      "curriculumSource": "src/data/oasis/harvestCurriculum.js",
+      "save": "oasisJourney.harvest",
+      "groundworkEvidence": "docs/complete-game/harvest-groundwork-evidence.json",
+      "candidateNewDefinitions": 14,
+      "unchangedReuses": 6,
+      "nativeWordsRegistered": false,
+      "voiceClipsGenerated": false,
+      "controlsConnected": false,
+      "normalRouteConnected": false,
+      "browserJourneyRecorded": false,
+      "actualWorkerWalking": false
     },
     {
       "id": "farmland:master-scholar",
