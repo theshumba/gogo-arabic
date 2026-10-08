@@ -117,7 +117,7 @@
         "nativeLanguageReview": "pending",
         "ownerSceneReview": "not inferred from source",
         "releaseReady": false,
-        "normalBrowserJourneys": 1,
+        "normalBrowserJourneys": 3,
         "historicalPhysicalEvidence": "docs/complete-game/bedouin-welcome-physical-evidence.json"
       }
     },
@@ -7087,8 +7087,8 @@
       "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
       "normalProfiles": {
         "reader": "recorded",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "recorded",
+        "beginner": "recorded"
       },
       "trial": "real Farmland master/fourth page, reported welcome/four supported comparisons, all twenty taught, delayed independent recall in taught modality, 97 percent strong and perfect answers; calm or timed",
       "demo": "six arbitrary destinations, eight bounded moments for either guest, independent skips/reveal/trial and Camp-only reset without learning credit",
@@ -7098,15 +7098,19 @@
       "qualifiedNativeLanguageAudioSceneLearnerDeviceDurationTransfer": "pending",
       "releaseReady": false,
       "normalEvidence": [
-        "docs/complete-game/bedouin-welcome-reader-evidence.json"
+        "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "docs/complete-game/bedouin-welcome-beginner-evidence.json"
       ],
       "camera": "Measured guidance card inset for Camp only; native pixel zoom and earlier place centres preserved.",
-      "publicCameraCorrectionEvidence": "pending; earlier public proof remains a separate source snapshot"
+      "publicCameraCorrectionEvidence": "pending; earlier public proof remains a separate source snapshot",
+      "allThreeNormalRuntimeDriverHashSetsIdentical": true,
+      "normalProfileLimits": "Actual same-profile four-page Farmland checkpoints with inherited earlier campaign/letter fixtures; current six new lessons and twenty delayed recalls/trial answers. Reader and letter-aware use reading and three familiar writes; beginner uses listening and selected replies throughout. Media ends/recall clock controlled; optional microphone configured but not invoked."
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "158 native places source-connected; Camp welcome public demo recorded for both guests on the previous camera source, and a fresh normal reader continuation now passes after the phone tent-exit correction. Letter-aware, beginner and corrected-public-camera proof remain pending. Earlier scholar/Harvest proofs remain historical snapshots; full campaign integration is unfinished.",
+    "campaignIntegration": "158 native places source-connected. Camp public demo records both guests on the earlier camera source; all three fresh normal Camp continuations now pass after the phone tent-exit correction, preserving their earlier journeys and four pages. Corrected public-camera proof remains pending. Earlier scholar/Harvest proofs remain historical source snapshots; the complete campaign remains unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

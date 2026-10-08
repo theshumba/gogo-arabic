@@ -1,0 +1,259 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "sourceHashes": {
+    "src/components/Opening/BedouinWelcomeMoment.jsx": "7e9ba6393966272c4a15f826cad96aa12f39e3ed2090f05807fcb5431d3dbd12",
+    "src/components/Opening/OpeningWorld.jsx": "97e6dc7c51bc171b405488130b6962fbb7362ea010a44922c588f3f0aacf1245",
+    "src/components/Opening/ModelledExchange.jsx": "9990e224c50cd5c2a427285208b67116430af365b138fbf59ea31a36c95f4220",
+    "src/data/oasis/bedouinWelcome.js": "d9733bce1e575a60ff7e7e42d68ba6b571bf48f8bfe4e351bcc826f227bba06a",
+    "src/data/oasis/bedouinWelcomePlaces.js": "265dc9b95fdea7f3ea47997be6d459d9f86dd9fdbbdffa768dc8057f8a69f6af",
+    "src/data/oasis/bedouinWelcomeDemo.js": "c8b2c3163a0804c138aeaf4623ef0b55b7b15abe41f230f67554773bfb989405",
+    "src/data/oasis/bedouinWelcomeCurriculum.js": "8e54786c28bacdc635f14937d4dff1a39fbb794b1c40d7c621d2a99fb731a30d",
+    "src/data/oasis/bedouinWelcomeCommands.js": "e97ab7c3ec2f1d79e23790e4535ad399ff0f5a7d2605f9f889fe69d9aed6ba25",
+    "src/data/oasis/bedouinWelcomeWork.js": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd",
+    "src/data/oasis/bedouinWelcomeProjection.js": "78030db6e9d289404f10a1a68a949605e64b86e1052f32537fda568d28517c0f",
+    "src/data/oasis/districtTrials.js": "a5eb06318ff4ba77847dd137863d1af77279b141643801d86b72f623f4da85dc",
+    "src/data/opening/placements.js": "4ee254214ee2cac124da1fffc1888101256b5ab00bf35e77afe55ab01e7062ef",
+    "src/data/opening/audioModels.json": "8680fa5eb931f6724457548c9e75bc7a7328a06c862b76717b8589ed75da6df2",
+    "src/game/systems/BedouinWelcomeWorkers.js": "4cad8cc8e87ddb3c7faa348f73748b9febc3cb47a1e0237f909eb6813339ea91",
+    "src/game/scenes/OpeningScene.js": "8b9c65414e5aa24e9de2712d0b20b0019a6f0cc18aea16d52c53e5eaf437ab15",
+    "src/store/slices/oasisJourneySlice.js": "713d18d025faf169e969b0005808e09129905ff02da0875795c4bec5daae498f",
+    "src/store/slices/openingSlice.js": "1cb6923d21636decb020ba552e2966a903ed3e67081564e8db78571929fbc2e3",
+    "src/store/slices/demoSlice.js": "5d21002482ea4ec015836911cfa5d8bbc0e38ffaf709be26c3f0919c72328322",
+    "scripts/bedouin-welcome-production-journey.mjs": "0d3646c674424fdca61124eff33446763a8acfaa51d9bd63187ce8af797979f8",
+    "scripts/verify-bedouin-welcome-build.mjs": "cd294bdd40751bf5bee55e996de5613bf7e947d02440964343128cda84cee8e5",
+    "public/assets/opening/placements.json": "a0976a232c6e88439981c1e4d75e95dd3c95ea2be476d2a7726428aadfed81a5",
+    "scripts/bedouin-welcome-public-portals.mjs": "4c93001fd77cded670467d65cfb192a7f576c852abd1e20d06c3f93505756809",
+    "scripts/verify-bedouin-welcome.mjs": "b62a10fa26909df20324069a6864c06b029ac1bc2760fd443750e6ff864da485",
+    "scripts/bedouin-welcome-normal-journey.mjs": "fa883e750b1236b7cddab5c8b8f8f7d0232b9977e2e2127a65e2336ab9abf818",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+  },
+  "actualSameProfileFourPageFarmlandCheckpoint": "/tmp/gogo-farmland-scholar-beginner/page-state.json",
+  "earlierCampaignAndLetterFixturesInherited": true,
+  "initialPlayerSquareAndMissingPagePassAreExplicitGateFixtures": true,
+  "sixNewLessonVisitsAndFourteenEarlierTaughtReuses": true,
+  "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "modality": "listen",
+  "variant": "munira",
+  "turns": [
+    {
+      "role": "host",
+      "turn": 0,
+      "answer": "cwShortGreen",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "host",
+      "turn": 1,
+      "answer": "cwWhichVisitor",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "host",
+      "turn": 2,
+      "answer": "dpRepeat",
+      "repeat": "cwShortGreen",
+      "mode": "selected"
+    },
+    {
+      "role": "host",
+      "turn": 3,
+      "answer": "cwToGuestTent",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "host",
+      "turn": 4,
+      "answer": "cwShortGreen",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "guest",
+      "turn": 0,
+      "answer": "cwCome",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "guest",
+      "turn": 1,
+      "answer": "cwRestFirst",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "guest",
+      "turn": 2,
+      "answer": "cwRepeatFemale",
+      "repeat": "cwReady",
+      "mode": "selected"
+    },
+    {
+      "role": "guest",
+      "turn": 3,
+      "answer": "cwMeetShade",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "guest",
+      "turn": 4,
+      "answer": "cwCome",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "custodian",
+      "turn": 0,
+      "answer": "cwWhoHelps",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "custodian",
+      "turn": 1,
+      "answer": "cwWhichMan",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "custodian",
+      "turn": 2,
+      "answer": "cwRepeatFemale",
+      "repeat": "cwByPoles",
+      "mode": "selected"
+    },
+    {
+      "role": "custodian",
+      "turn": 3,
+      "answer": "cwByPoles",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "maker",
+      "turn": 0,
+      "answer": "cwNeedShade",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "maker",
+      "turn": 1,
+      "answer": "cwAtMeeting",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "maker",
+      "turn": 2,
+      "answer": "dpRepeat",
+      "repeat": "cwCanHelp",
+      "mode": "selected"
+    },
+    {
+      "role": "maker",
+      "turn": 3,
+      "answer": "shukran",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "maker",
+      "turn": 4,
+      "answer": "cwNeedShade",
+      "repeat": null,
+      "mode": "selected"
+    }
+  ],
+  "wrongChoiceRecoveredInEachConversation": true,
+  "fourRepeatModels": true,
+  "actualMakerRouteAndSharedClockShadeWork": true,
+  "partialConversationsReloadAndBackup": [
+    {
+      "role": "host",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "guest",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "guest",
+      "turn": 2,
+      "publicBackup": true
+    },
+    {
+      "role": "custodian",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "maker",
+      "turn": 2,
+      "reload": true
+    }
+  ],
+  "partialWorkReload": [
+    {
+      "heldMinute": 2439,
+      "partialMinute": 2440,
+      "finishedMinute": 2441
+    }
+  ],
+  "shots": [
+    {
+      "id": "maker-agreement",
+      "path": "/tmp/gogo-bedouin-welcome-beginner/maker-agreement.png"
+    },
+    {
+      "id": "selected-guest-at-mat",
+      "path": "/tmp/gogo-bedouin-welcome-beginner/selected-guest-at-mat.png"
+    }
+  ],
+  "failedPromptAndReplyAudioCreateNoProgress": true,
+  "threeFamiliarWritesBeforeCurrentHelp": false,
+  "beginnerSelectedRepliesThroughout": true,
+  "openPanelHoldsWork": true,
+  "onlySelectedGuestWalksThroughDoors": true,
+  "guestArrivalReloadAndSeparateReport": true,
+  "fourSupportedComparisons": true,
+  "fiveRememberedReturns": true,
+  "changeableIntroductionRestAndDiscovery": true,
+  "normalLearningOrSpokenOutcome": false,
+  "storyLearningRecordsUnchanged": true,
+  "reportedPublicBackupRestored": true,
+  "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+  "onePassNoFifthPage": true,
+  "actualFarmlandMasterAndPageRoadGatesAndWorkshopReturn": true,
+  "allEarlierJourneysAndFourPagesRetained": true,
+  "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "controlledModelEndsAndRecallClock": true,
+  "optionalMicrophone": "configured denial, not invoked",
+  "errors": [],
+  "humanLanguageAudioSceneLearnerDeviceDurationTransferReview": "pending",
+  "releaseReady": false,
+  "additionalSourceHashes": {
+    "src/data/opening/camera.js": "9e5c217a9708be28b85fa2f004c0944a4735385e6ca69b6c80bdcae8d7c8be8f"
+  },
+  "additionalSourceHashCapturedAfterTerminalRun": true,
+  "phoneImagesInspected": [
+    "maker-agreement.png",
+    "selected-guest-at-mat.png"
+  ],
+  "phoneImageLimits": "The mat-arrival image is centred beside the shade, with the selected guest outside its crop; saved worker coordinates establish her reserved-mat arrival. No distinct sitting pose or owner approval is inferred."
+}

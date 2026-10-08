@@ -127,14 +127,16 @@
       "publicDemo": "recorded-both-guests",
       "normalProfiles": {
         "reader": "recorded",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "recorded",
+        "beginner": "recorded"
       },
       "regionalStoryComplete": false,
       "humanReview": "pending",
       "releaseReady": false,
       "normalEvidence": [
-        "docs/complete-game/bedouin-welcome-reader-evidence.json"
+        "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "docs/complete-game/bedouin-welcome-beginner-evidence.json"
       ]
     },
     {
@@ -11297,8 +11299,8 @@
       "nextDistrictNativeConnected": false,
       "normalBrowserEvidence": {
         "reader": "docs/complete-game/bedouin-welcome-reader-evidence.json",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-welcome-beginner-evidence.json"
       },
       "humanReview": "pending",
       "releaseReady": false
@@ -11320,8 +11322,8 @@
       "supportedComparisons": 4,
       "normalBrowserEvidence": {
         "reader": "docs/complete-game/bedouin-welcome-reader-evidence.json",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-welcome-beginner-evidence.json"
       },
       "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
       "humanReview": "pending",
