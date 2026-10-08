@@ -125,10 +125,17 @@
       "nativeMasterScholarPresent": false,
       "nativeManuscriptPagePresent": false,
       "publicDemo": "recorded-both-guests",
-      "normalProfiles": "pending",
+      "normalProfiles": {
+        "reader": "recorded",
+        "letters": "pending",
+        "beginner": "pending"
+      },
       "regionalStoryComplete": false,
       "humanReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "normalEvidence": [
+        "docs/complete-game/bedouin-welcome-reader-evidence.json"
+      ]
     },
     {
       "id": "mountain_village",
@@ -2737,42 +2744,42 @@
       "id": "mountain_village:terraces:terrace-green",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Plan tomorrow’s work around an observable weather change",
+      "purpose": "Plan tomorrow\u2019s work around an observable weather change",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:terrace-route",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow’s work around an observable weather change at terrace route",
+      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at terrace route",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:seed-room",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow’s work around an observable weather change at seed room",
+      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at seed room",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:weather-shelter",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow’s work around an observable weather change at weather shelter",
+      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at weather shelter",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:garden-house",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow’s work around an observable weather change at garden house",
+      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at garden house",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:grower-home",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow’s work around an observable weather change at grower home",
+      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at grower home",
       "status": "planned"
     },
     {
@@ -4198,7 +4205,7 @@
         "farmlandMasterPassed"
       ],
       "nativePageRequired": "farmland",
-      "normalBrowserEvidence": "pending",
+      "normalBrowserEvidence": "docs/complete-game/bedouin-welcome-reader-evidence.json",
       "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
     },
     {
@@ -11288,7 +11295,11 @@
       ],
       "nativeWords": 20,
       "nextDistrictNativeConnected": false,
-      "normalBrowserEvidence": "pending",
+      "normalBrowserEvidence": {
+        "reader": "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "letters": "pending",
+        "beginner": "pending"
+      },
       "humanReview": "pending",
       "releaseReady": false
     },
@@ -11307,7 +11318,11 @@
       "familiarWrites": 3,
       "physicalWork": "measured maker/selected guest routes, shared-clock shade stages and separate report",
       "supportedComparisons": 4,
-      "normalBrowserEvidence": "pending",
+      "normalBrowserEvidence": {
+        "reader": "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "letters": "pending",
+        "beginner": "pending"
+      },
       "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
       "humanReview": "pending",
       "releaseReady": false
@@ -11564,7 +11579,7 @@
     {
       "id": "mountain_village:terraces:story",
       "zoneId": "mountain_village",
-      "purpose": "Plan tomorrow’s work around an observable weather change",
+      "purpose": "Plan tomorrow\u2019s work around an observable weather change",
       "arabicTask": "asking for help",
       "wordBudget": 20,
       "languageReview": "pending",

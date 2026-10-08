@@ -176,7 +176,7 @@ import { resetDemoVillageChecks } from '../../store/slices/demoSlice.js';
 
 const names = { ...BEDOUIN_WELCOME_NAMES, bedroom: 'Your room', downstairs: 'Downstairs with Mum', village: 'Palm Village', bakery: "Fatima's bakery", ...OASIS_PLACE_NAMES, ...VILLAGE_PLACE_NAMES, ...ROAD_PLACE_NAMES, ...GROVE_PLACE_NAMES, ...SPRING_PLACE_NAMES, ...SOUK_PLACE_NAMES, ...SCHOLARS_PLACE_NAMES, ...CARAVAN_PLACE_NAMES, ...FARM_VILLAGE_NAMES,...CANAL_NAMES,...ORCHARD_NAMES,...ANIMAL_CARE_NAMES,...FARM_WORKSHOPS_NAMES,...HARVEST_NAMES,...COUNCIL_NAMES,...EVENING_NAMES,...EXCHANGE_NAMES,...MAKERS_NAMES,...PROVISIONS_NAMES,...MARKET_ARRIVAL_NAMES,...ARCHIVES_NAMES,...OBSERVATORY_NAMES,...SCRIPT_NAMES,...CATALOGUE_NAMES,...BINDERS_NAMES,...LIBRARY_ARRIVAL_NAMES };
 export default function OpeningWorld() {
-  const mount = useRef(null), game = useRef(null);
+  const mount = useRef(null), game = useRef(null), guidance=useRef(null);
   const dispatch = useDispatch();
   const profile = useSelector((state) => IS_DEMO ? state.demo.profile : state.opening.profile);
   const opening = useSelector((state) => IS_DEMO ? state.demo.opening || DEMO_OPENING_DEFAULT : state.opening);
@@ -292,10 +292,16 @@ export default function OpeningWorld() {
     : !facts.errand ? 'Go downstairs and talk to Mum.' : !facts.bread ? "Find Fatima's bakery, east of your home." : !facts.delivered ? 'Carry the bread home to Mum.' : facts.roadOpen ? 'Visit the workyard on the eastern path, or follow the northern road into the groves.'
     : !IS_DEMO && profile === 'beginner' && !opening.letters['ي'] ? "Visit Noor's raisin stall beside your home." : !IS_DEMO && progress.taught < progress.total ? 'Explore the village words, then meet Tariq at the northern road.'
       : !IS_DEMO && !progress.ready ? 'Let the words return for review, then meet Tariq at the northern road.' : 'Talk to Shaykh Tariq at the northern road.');
+  useEffect(()=>{
+    const card=guidance.current;if(!card||!game.current)return;
+    const measure=()=>{const scene=game.current?.scene.getScene('OpeningScene');if(scene)scene.guidanceInsetBottom=Math.ceil(window.innerHeight-card.getBoundingClientRect().top+12);};
+    measure();const observer=new ResizeObserver(measure);observer.observe(card);
+    return()=>observer.disconnect();
+  },[next,moment,tools,ready]);
   return <main className={styles.world}>
     <div ref={mount} className={styles.canvas} aria-label="Opening world" />
     {(IS_DEMO || hasOriginal || Object.values(opening.words).some((word) => word.heardAt)) && <button className={styles.toolsButton} disabled={!ready||Boolean(error)} onClick={() => setTools(true)}>{IS_DEMO ? 'Explore the opening' : 'Word book'}</button>}
-    {!moment && !tools && <div className={styles.nextAction}><span>{next}</span><div className={styles.movementControls}>{journey.road.introduced && !['bedroom', 'downstairs', 'bakery', 'salmahome', 'noorhome', 'hassanhome', 'farmerhut', 'datestore', 'caveentry', 'cavepool', 'spiceshop', 'weaverworkshop', 'smithworkshop', 'soukbakery', 'travellersinn', 'kuttab', 'ibrahimlibrary', 'scholarhome'].includes(opening.map) && <button aria-pressed={running} onClick={() => { setRunning(!running); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'run' }); }}>{running ? 'Walk' : 'Run'}</button>}<button onClick={() => EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'talk' })}>Look or talk</button></div></div>}
+    {!moment && !tools && <div ref={guidance} data-opening-guide className={styles.nextAction}><span>{next}</span><div className={styles.movementControls}>{journey.road.introduced && !['bedroom', 'downstairs', 'bakery', 'salmahome', 'noorhome', 'hassanhome', 'farmerhut', 'datestore', 'caveentry', 'cavepool', 'spiceshop', 'weaverworkshop', 'smithworkshop', 'soukbakery', 'travellersinn', 'kuttab', 'ibrahimlibrary', 'scholarhome'].includes(opening.map) && <button aria-pressed={running} onClick={() => { setRunning(!running); EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'run' }); }}>{running ? 'Walk' : 'Run'}</button>}<button onClick={() => EventBus.emit(EVENTS.OPENING_COMMAND, { command: 'talk' })}>Look or talk</button></div></div>}
     {(!ready || error) && <div className={styles.loading} role="status"><p>{error || 'Opening the village...'}</p><button onClick={returnToWorld}>Return to the campaign</button></div>}
     {tools && !IS_DEMO && <section className={styles.tools} role="dialog" aria-label="Opening word book">
       <button className={styles.close} onClick={() => setTools(false)}>Close</button>

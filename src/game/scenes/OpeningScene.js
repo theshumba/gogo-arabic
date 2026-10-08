@@ -28,6 +28,7 @@ import { IS_DEMO } from '../../services/playMode.js';
 import { setOpeningPosition } from '../../store/slices/openingSlice.js';
 import { freshOpeningLearning, nextOpeningLetter, openingDueWords } from '../../data/opening/learning.js';
 import { TimeSystem } from '../systems/TimeSystem.js';
+import {openingCameraFocus} from '../../data/opening/camera.js';
 import { NativeWorkers } from '../systems/NativeWorkers.js';
 import { startOasisLife, saveOasisWorker } from '../../store/slices/oasisLifeSlice.js';
 import { oasisWorkerGoals, householdBreadServed } from '../../data/oasis/life.js';
@@ -195,10 +196,9 @@ export class OpeningScene extends Phaser.Scene {
     this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasWorkshop && !hasOrchard && !hasFarm && !hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
     const honeyGrip=OPENING_PLACEMENTS.honeyGrips[direction][display.frame];
     this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasWorkshop && !hasOrchard&&!hasFarm&&!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
-    const camera = this.cameras.main, visibleWidth = this.scale.width / camera.zoom, visibleHeight = this.scale.height / camera.zoom;
-    const focusX = this.map.width * 16 < visibleWidth ? this.map.width * 8 : Phaser.Math.Clamp(x + 8, visibleWidth / 2, this.map.width * 16 - visibleWidth / 2);
-    const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(groundY + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);
-    camera.centerOn(focusX, focusY);
+    const camera=this.cameras.main,inset=BEDOUIN_WELCOME_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
+    const focus=openingCameraFocus(this.map,display,this.scale.width,this.scale.height,camera.zoom,inset);
+    camera.centerOn(focus.x,focus.y);
   }
   arrived(position, movement) {
     this.savePosition(this.map.id, position);
