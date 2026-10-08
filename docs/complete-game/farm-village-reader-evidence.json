@@ -99,5 +99,7 @@
   },
   "normalEvidenceUsesDevelopmentHooks": true,
   "optionalMicrophoneDenialExercised": false,
-  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json"
+  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json",
+  "wordBankScope": "Earlier local bank, before duplicate adaa was replaced by canonical Craft Streets adah.",
+  "currentSharedToolBankJourney": "pending"
 }

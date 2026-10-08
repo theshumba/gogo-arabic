@@ -32,7 +32,7 @@ describe('Trade Council finite delivery agreements, native places and finite sto
   expect(Object.keys(COUNCIL_WORDS)).toHaveLength(14);expect(COUNCIL_DISTRICT.words).toHaveLength(20);expect(new Set(COUNCIL_DISTRICT.words).size).toBe(20);
   for(const [id,w] of Object.entries(COUNCIL_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(w.source).toContain('Kaikki');}
   for(const id of COUNCIL_DISTRICT.words.filter(id=>!COUNCIL_WORDS[id]))expect(NATIVE_WORDS[id]).toBeTruthy();
-  expect(COUNCIL_WORDS.ardOffer.ar).not.toBe(NATIVE_WORDS.ard.ar);expect(Object.keys(NATIVE_WORDS)).toHaveLength(287);
+  expect(COUNCIL_WORDS.ardOffer.ar).not.toBe(NATIVE_WORDS.ard.ar);expect(Object.keys(NATIVE_WORDS)).toHaveLength(286);
  });
  it('reconciles the actual regional union with exactly 120 authored definitions and six actual pass IDs',()=>{
   const firstFive=[...new Set(MARKET_WORLD_DISTRICTS.slice(0,5).flatMap(d=>d.words))];expect(firstFive).toHaveLength(96);

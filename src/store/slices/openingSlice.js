@@ -1,5 +1,5 @@
 import { createSlice } from '@reduxjs/toolkit';
-import { freshOpeningLearning, WORDS, LETTERS, openingProgress, applyOpeningAnswer, nextOpeningLetter } from '../../data/opening/learning.js';
+import { freshOpeningLearning, WORDS, LETTERS, openingProgress, applyOpeningAnswer, nextOpeningLetter, reuseOpeningToolWord } from '../../data/opening/learning.js';
 import { importOpeningExperiment } from '../../data/opening/import.js';
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
 import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
@@ -112,7 +112,7 @@ export const { startOpening, setOpeningPosition, setOpeningProfile, setOpeningSu
 export const { recordOpeningVoice } = slice.actions;
 export const { recordOpeningRequest } = slice.actions;
 export const { importOriginalOpening, restoreBeforeOpeningImport } = slice.actions;
-export default slice.reducer;
+export default (state, action) => slice.reducer(reuseOpeningToolWord(state), action);
 
 export const {rememberCaravanSurvey}=slice.actions;
 

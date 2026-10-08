@@ -4564,7 +4564,7 @@
     "trial": "Normal Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "621 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "620 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -4876,12 +4876,12 @@
       "curriculum": "src/data/oasis/farmVillageCurriculum.js",
       "sourcePresent": true,
       "ownerDemoPlayable": true,
-      "normalJourney": "combined fresh reader passed across three actual-save runs; beginner and letter-aware pending",
+      "normalJourney": "earlier-bank combined reader and fresh beginner passed; current shared-tool bank fresh profiles pending",
       "places": 6,
       "districtWords": 20,
-      "newDefinitions": 13,
-      "reusedWords": 7,
-      "developmentModels": 31,
+      "newDefinitions": 12,
+      "reusedWords": 8,
+      "developmentModels": 30,
       "save": "bounded additive oasisJourney.farmVillage; older backups default it; canonical replies only and derived finite stock",
       "entry": "actual Marketplace master pass and owned third page, independent demo",
       "activities": [
@@ -4900,7 +4900,7 @@
       "readerEvidence": "docs/complete-game/farm-village-reader-evidence.json",
       "reviewedWords": 0,
       "remaining": [
-        "beginner/letter-aware normal journeys and complete-place regression",
+        "fresh current-bank normal journeys for all three profiles and complete-place regression",
         "other five Farmland districts, 120-word bank, scholar/page and regional life",
         "qualified/native, owner and learner/device/controller/duration/transfer review"
       ],

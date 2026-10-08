@@ -193,5 +193,7 @@
   "normalJourney": "combined reader passed across three actual-save runs; fresh beginner/letter-aware pending",
   "scope": "Six Farm Village places and routine controls, not the complete Farmland world or a learning outcome.",
   "readerEvidence": "docs/complete-game/farm-village-reader-evidence.json",
-  "previousPublicBuild": "5ce7359a7d7d passed before four phone-covered interior exits moved higher"
+  "previousPublicBuild": "5ce7359a7d7d passed before four phone-covered interior exits moved higher",
+  "wordBankScope": "Earlier local bank, before duplicate adaa was replaced by canonical Craft Streets adah.",
+  "currentSharedToolBankJourney": "pending"
 }

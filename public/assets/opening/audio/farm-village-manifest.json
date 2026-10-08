@@ -63,14 +63,6 @@
     "nativeHumanRecording": false,
     "review": "pending-native-review"
   },
-  "adaa": {
-    "file": "adaa.wav",
-    "ar": "أَدَاةٌ",
-    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma أداة; docs/complete-game/farm-village-next-addition.md",
-    "voice": "macOS Majed, generated development placeholder",
-    "nativeHumanRecording": false,
-    "review": "pending-native-review"
-  },
   "haql": {
     "file": "haql.wav",
     "ar": "حَقْلٌ",

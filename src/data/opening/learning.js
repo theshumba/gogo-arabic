@@ -11,6 +11,26 @@ const scheduler = fsrs(generatorParameters({ enable_fuzz: false }));
 export const freshOpeningLearning = () => ({ version: 1, started: false, map: 'bedroom', position: { x: 7, y: 3, dir: 'down' },
   profile: null, facts: {}, words: {}, letters: {}, exchanges: {}, requests: [], attempts: [], trial: null, trialHistory: [], showSupport: true });
 
+// Early local Farm Village saves used a second ID for the existing Craft Streets tool.
+// Keep each existing canonical modality authoritative, without adding attempts or strength.
+export function reuseOpeningToolWord(opening) {
+  const old = opening?.words?.adaa;
+  const hasTrialAlias = trial => trial?.words?.includes('adaa') || trial?.missed?.includes('adaa');
+  if (!old && !hasTrialAlias(opening?.trial) && !opening?.trialHistory?.some(hasTrialAlias)) return opening;
+  const words = { ...opening.words };
+  if (old) {
+    const current = words.adah || {};
+    words.adah = { ...old, ...current, modalities: { ...old.modalities, ...current.modalities } };
+    delete words.adaa;
+  }
+  const canonicalTrial = trial => !hasTrialAlias(trial) ? trial : {
+    ...trial,
+    ...(trial.words ? { words: trial.words.map(id => id === 'adaa' ? 'adah' : id) } : {}),
+    ...(trial.missed ? { missed: trial.missed.map(id => id === 'adaa' ? 'adah' : id) } : {}),
+  };
+  return { ...opening, words, trial: canonicalTrial(opening.trial), trialHistory: opening.trialHistory?.map(canonicalTrial) };
+}
+
 export function knownOpeningLetters(opening) {
   // Self-reported reading support is distinct from verified letter attempts.
   return opening.profile && opening.profile !== 'beginner' ? Object.fromEntries(ALPHABET.map((letter) => [letter, true])) : opening.letters;
