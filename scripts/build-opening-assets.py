@@ -13,6 +13,9 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    spec = importlib.util.spec_from_file_location('animal_care_assets', ROOT / 'scripts/build-animal-care-assets.py')
+    animal_care_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(animal_care_assets)
+    animal_care_assets.generate(DATA)
     spec = importlib.util.spec_from_file_location('orchard_assets', ROOT / 'scripts/build-orchard-assets.py')
     orchard_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(orchard_assets)
     orchard_assets.generate(DATA)
@@ -151,6 +154,12 @@ def generate():
             draw.line((0, row * 4, 15, row * 4), fill=P['stepTrim'])
         stairs.save(ART / f'stairs-{direction}.png')
     mat = Image.new('RGBA', (32, 6), P['mat']); ImageDraw.Draw(mat).rectangle((2, 2, 29, 3), fill=P['matTrim']); mat.save(ART / 'doormat.png')
+    fence_sheet = Image.open(ROOT / 'public/assets/kenmi/base/outdoor-decoration/fences.png').convert('RGBA')
+    def draw_native_fence(ground, item):
+        tile = fence_sheet.crop((32, 0, 48, 16)) if item['kind'] == 'fence-horizontal' else fence_sheet.crop((0, 16, 16, 32))
+        for dy in range(item.get('h', 1)):
+            for dx in range(item.get('w', 1)):
+                ground.alpha_composite(tile, ((item['x'] + dx) * 16, (item['y'] + dy) * 16))
     for map_id, definition in DATA['maps'].items():
         ground = Image.new('RGBA', (definition['width'] * 16, definition['height'] * 16), P['sand'] if not definition['interior'] else P['void'])
         draw = ImageDraw.Draw(ground)
@@ -164,6 +173,8 @@ def generate():
                 for x in range(definition['width']): ground.alpha_composite(image('wall'), (x * 16, y * 16))
             for x in range(definition['width']): ground.alpha_composite(image('wall-trim'), (x * 16, 0))
             draw.rectangle((0, 29, ground.width - 1, 31), fill=P['wallEdge'])
+            for item in definition['interactions']:
+                if item['kind'].startswith('fence-'): draw_native_fence(ground, item)
         else:
             for y, row in enumerate(definition['ground']):
                 for x, cell in enumerate(row):
@@ -185,10 +196,7 @@ def generate():
                     draw.rectangle((X, Y + 4, X + W - 1, Y + 5), fill=P['ledgeSide'])
                     continue
                 if item['kind'].startswith('fence-'):
-                    sheet = Image.open(ROOT / 'public/assets/kenmi/base/outdoor-decoration/fences.png').convert('RGBA')
-                    tile = sheet.crop((32, 0, 48, 16)) if item['kind'] == 'fence-horizontal' else sheet.crop((0, 16, 16, 32))
-                    for dy in range(item.get('h', 1)):
-                        for dx in range(item.get('w', 1)): ground.alpha_composite(tile, ((item['x'] + dx) * 16, (item['y'] + dy) * 16))
+                    draw_native_fence(ground, item)
                     continue
                 X, Y, W, H = item['x'] * 16, item['y'] * 16, item.get('w', 1) * 16, item.get('h', 1) * 16
                 if item['kind'] == 'channel':

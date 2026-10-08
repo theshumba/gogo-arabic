@@ -1760,42 +1760,60 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Report a simple animal-care problem and follow a response",
-      "status": "planned"
+      "status": "native-construction; controls-route-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "playable": false
     },
     {
       "id": "farmland:animals:pasture-route",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at pasture route",
-      "status": "planned"
+      "status": "native-construction; controls-route-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "playable": false
     },
     {
       "id": "farmland:animals:feed-store",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at feed store",
-      "status": "planned"
+      "status": "native-construction; controls-route-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "playable": false
     },
     {
       "id": "farmland:animals:stable",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at stable",
-      "status": "planned"
+      "status": "native-construction; controls-route-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "playable": false
     },
     {
       "id": "farmland:animals:care-room",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at care room",
-      "status": "planned"
+      "status": "native-construction; controls-route-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "playable": false
     },
     {
       "id": "farmland:animals:keeper-home",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at keeper home",
-      "status": "planned"
+      "status": "native-construction; controls-route-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "playable": false
     },
     {
       "id": "farmland:workshops:workshop-court",
@@ -9530,12 +9548,14 @@
       "arabicTask": "roots and word families",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "story-and-lexical-groundwork; scenes-controls-audio-review-pending",
+      "status": "native-construction-and-saved-story; controls-route-audio-review-pending",
       "nativeSource": "src/data/oasis/animalCare.js",
       "curriculumSource": "src/data/oasis/animalCareCurriculum.js",
       "save": "oasisJourney.animalCare",
       "evidence": "docs/complete-game/animal-care-groundwork-evidence.json",
-      "storyPlayable": false
+      "storyPlayable": false,
+      "constructionSource": "src/data/oasis/animalCarePlaces.js",
+      "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json"
     },
     {
       "id": "farmland:workshops:trial",

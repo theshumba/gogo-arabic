@@ -4908,7 +4908,71 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "animalCareConstruction": {
+      "source": "src/data/oasis/animalCarePlaces.js",
+      "artBuilder": "scripts/build-animal-care-assets.py",
+      "sceneDefinitions": [
+        {
+          "id": "farmland:animals:keepers-yard",
+          "activityCount": 2,
+          "people": [
+            "yahyaheadkeeper"
+          ]
+        },
+        {
+          "id": "farmland:animals:pasture-route",
+          "activityCount": 4,
+          "people": [
+            "sumayyaherder"
+          ]
+        },
+        {
+          "id": "farmland:animals:feed-store",
+          "activityCount": 3,
+          "people": [
+            "aymanfeedkeeper"
+          ]
+        },
+        {
+          "id": "farmland:animals:stable",
+          "activityCount": 3,
+          "people": [
+            "dawudstablekeeper"
+          ]
+        },
+        {
+          "id": "farmland:animals:care-room",
+          "activityCount": 2,
+          "people": [
+            "ruqayyarepairer"
+          ]
+        },
+        {
+          "id": "farmland:animals:keeper-home",
+          "activityCount": 3,
+          "people": [
+            "lubnahouseholder"
+          ]
+        }
+      ],
+      "newArtEntries": 35,
+      "originalGeneratedEntries": 31,
+      "derivedKenmiEntries": 4,
+      "appendedCast": 6,
+      "newSharedStills": 35,
+      "connectedChecks": 26,
+      "nativeWordsRegistered": false,
+      "voiceClipsGenerated": false,
+      "controlsConnected": false,
+      "normalRouteConnected": false,
+      "browserJourneyRecorded": false,
+      "stageProjectionsAreWalkingEvidence": false,
+      "evidence": "docs/complete-game/animal-care-construction-evidence.json",
+      "reviewedWords": 0,
+      "releaseReady": false
+    },
     "animalCareGroundwork": {
+      "historicalSnapshot": true,
       "story": "src/data/oasis/animalCare.js",
       "curriculum": "src/data/oasis/animalCareCurriculum.js",
       "save": "validated additive oasisJourney.animalCare; older backups default it",

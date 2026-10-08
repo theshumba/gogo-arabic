@@ -131,7 +131,7 @@ describe('Orchard conserved selection construction',()=>{
   const older=freshOasisJourney();delete older.orchard;const before=structuredClone(older),loaded=validateOasisJourney(older);
   expect(loaded.orchard).toEqual(freshOrchard());delete loaded.orchard;expect(loaded).toEqual(before);
   const current=freshOasisJourney();current.orchard=full();expect(validateOasisJourney(current)).toEqual(current);
-  expect(Object.keys(OPENING_PLACEMENTS.maps)).toHaveLength(134);
+  expect(Object.keys(OPENING_PLACEMENTS.maps)).toHaveLength(140);
  });
  it('guards the actual Canal pass, third page, physical inspection room and taught conversation alternatives',()=>{
   for(const [o,page]of [[taught('sortingyard',{}),true],[taught(),false]]){const st=store(o,freshOrchard(),page);st.dispatch(orchardCommand({type:'start'}));expect(st.getState().oasisJourney.orchard.phase).toBe('idle');}

@@ -1,6 +1,7 @@
 {
   "version": 1,
   "source": [
+    "src/data/oasis/animalCarePlaces.js",
     "src/data/oasis/orchardPlaces.js",
     "src/data/oasis/canalJunctionPlaces.js",
     "experiments/five/shared/data.js",
@@ -56,6 +57,9 @@
     "ringLight": "#f7d69b",
     "dateInk": "#493025",
     "dateSkin": "#8a5236",
+    "pastureGrass": "#739b57",
+    "pastureGrassLight": "#9abd70",
+    "pastureGrassShade": "#527749",
     "orchardLeafDeep": "#2d563b",
     "orchardLeafMid": "#527e46",
     "orchardLeafHighlight": "#a0b970",
@@ -84,6 +88,268 @@
       "w": 80,
       "h": 64,
       "path": "assets/opening/acacia.png"
+    },
+    "animal-care-araa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-araa.png"
+    },
+    "animal-care-baqara": {
+      "w": 32,
+      "h": 32,
+      "builder": "scripts/build-animal-care-assets.py",
+      "existing": "public/assets/kenmi/base/animals/cow/cow-01.png",
+      "nativeCells": [
+        [
+          0,
+          0,
+          32,
+          32
+        ]
+      ],
+      "licence": "existing Kenmi commercial record; web-use confirmation pending",
+      "path": "assets/opening/animal-care-baqara.png"
+    },
+    "animal-care-card-care": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-card-care.png"
+    },
+    "animal-care-card-repair": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-card-repair.png"
+    },
+    "animal-care-cow-idle": {
+      "w": 64,
+      "h": 32,
+      "builder": "scripts/build-animal-care-assets.py",
+      "existing": "public/assets/kenmi/base/animals/cow/cow-01.png",
+      "nativeCells": [
+        [
+          0,
+          0,
+          32,
+          32
+        ],
+        [
+          32,
+          0,
+          32,
+          32
+        ]
+      ],
+      "licence": "existing Kenmi commercial record; web-use confirmation pending",
+      "path": "assets/opening/animal-care-cow-idle.png"
+    },
+    "animal-care-discovery-note": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-discovery-note.png"
+    },
+    "animal-care-family-action-care": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-family-action-care.png"
+    },
+    "animal-care-family-person-place": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-family-person-place.png"
+    },
+    "animal-care-family-repair-action": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-family-repair-action.png"
+    },
+    "animal-care-family-repair-result": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-family-repair-result.png"
+    },
+    "animal-care-gate-broken": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-gate-broken.png"
+    },
+    "animal-care-gate-repaired": {
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-gate-repaired.png"
+    },
+    "animal-care-ghanam": {
+      "w": 32,
+      "h": 32,
+      "builder": "scripts/build-animal-care-assets.py",
+      "existing": "public/assets/kenmi/base/animals/sheep/sheep-01.png",
+      "nativeCells": [
+        [
+          0,
+          0,
+          32,
+          32
+        ]
+      ],
+      "licence": "existing Kenmi commercial record; web-use confirmation pending",
+      "path": "assets/opening/animal-care-ghanam.png"
+    },
+    "animal-care-grass-patch": {
+      "w": 192,
+      "h": 128,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-grass-patch.png"
+    },
+    "animal-care-held-kit": {
+      "w": 12,
+      "h": 10,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-held-kit.png"
+    },
+    "animal-care-held-water": {
+      "w": 8,
+      "h": 11,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-held-water.png"
+    },
+    "animal-care-maraa": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-maraa.png"
+    },
+    "animal-care-muslah": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-muslah.png"
+    },
+    "animal-care-pasture-sign": {
+      "w": 32,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-pasture-sign.png"
+    },
+    "animal-care-plan-done": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-plan-done.png"
+    },
+    "animal-care-plan-open": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-plan-open.png"
+    },
+    "animal-care-plan-water": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-plan-water.png"
+    },
+    "animal-care-raai": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-raai.png"
+    },
+    "animal-care-riaya": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-riaya.png"
+    },
+    "animal-care-sheep-idle": {
+      "w": 64,
+      "h": 32,
+      "builder": "scripts/build-animal-care-assets.py",
+      "existing": "public/assets/kenmi/base/animals/sheep/sheep-01.png",
+      "nativeCells": [
+        [
+          0,
+          0,
+          32,
+          32
+        ],
+        [
+          32,
+          0,
+          32,
+          32
+        ]
+      ],
+      "licence": "existing Kenmi commercial record; web-use confirmation pending",
+      "path": "assets/opening/animal-care-sheep-idle.png"
+    },
+    "animal-care-tool-bench-0": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-tool-bench-0.png"
+    },
+    "animal-care-tool-bench-1": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-tool-bench-1.png"
+    },
+    "animal-care-trough-full": {
+      "w": 240,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-trough-full.png"
+    },
+    "animal-care-trough-low": {
+      "w": 240,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-trough-low.png"
+    },
+    "animal-care-uballigh": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-uballigh.png"
+    },
+    "animal-care-ulahiz": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-ulahiz.png"
+    },
+    "animal-care-uslih": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-uslih.png"
+    },
+    "animal-care-water-store-0": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-water-store-0.png"
+    },
+    "animal-care-water-store-1": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-water-store-1.png"
+    },
+    "animal-care-water-store-2": {
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-animal-care-assets.py",
+      "path": "assets/opening/animal-care-water-store-2.png"
     },
     "archives-after": {
       "w": 32,
@@ -2982,7 +3248,7 @@
     },
     "people": {
       "w": 256,
-      "h": 2832,
+      "h": 2976,
       "rows": [
         "amal",
         "umm",
@@ -3101,7 +3367,13 @@
         "fouadstorekeeper",
         "asmafruitcook",
         "husamorchardwalker",
-        "najathouseholder"
+        "najathouseholder",
+        "yahyaheadkeeper",
+        "sumayyaherder",
+        "aymanfeedkeeper",
+        "dawudstablekeeper",
+        "ruqayyarepairer",
+        "lubnahouseholder"
       ],
       "frame": [
         16,
@@ -4094,6 +4366,5699 @@
     }
   },
   "maps": {
+    "keepersyard": {
+      "id": "keepersyard",
+      "mapId": "farmland:animals:keepers-yard",
+      "districtId": "farmland:animals",
+      "name": "The keeper’s yard",
+      "width": 72,
+      "height": 48,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB.......................pppppppppppppppppppp.........................BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB........pppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BB....................................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "animal-care-feed-front:0",
+          "objectId": "animal-care-feed-front",
+          "asset": "scholars-house-2story-a",
+          "x": 194,
+          "y": 85,
+          "width": 76,
+          "height": 107,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-care-front:1",
+          "objectId": "animal-care-care-front",
+          "asset": "scholars-house-2story-a",
+          "x": 786,
+          "y": 85,
+          "width": 76,
+          "height": 107,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-stable-front:2",
+          "objectId": "animal-care-stable-front",
+          "asset": "scholars-house-2story-a",
+          "x": 786,
+          "y": 373,
+          "width": 76,
+          "height": 107,
+          "depth": 480,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-home-front:3",
+          "objectId": "animal-care-home-front",
+          "asset": "scholars-house-2story-a",
+          "x": 194,
+          "y": 533,
+          "width": 76,
+          "height": 107,
+          "depth": 640,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-plan-board:4",
+          "objectId": "animal-care-plan-board",
+          "asset": "animal-care-plan-open",
+          "x": 448,
+          "y": 288,
+          "width": 80,
+          "height": 48,
+          "depth": 336,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study-table:keepersyard:5",
+          "objectId": "animal-care-study-table:keepersyard",
+          "asset": "table",
+          "x": 625,
+          "y": 347,
+          "width": 30,
+          "height": 21,
+          "depth": 368,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study:keepersyard:6",
+          "objectId": "animal-care-study:keepersyard",
+          "asset": "journal",
+          "x": 624,
+          "y": 343,
+          "width": 12,
+          "height": 10,
+          "depth": 369,
+          "frames": 1,
+          "supportId": "animal-care-study-table:keepersyard"
+        },
+        {
+          "id": "animal-care-camel:7",
+          "objectId": "animal-care-camel",
+          "asset": "caravan-camel",
+          "x": 176,
+          "y": 384,
+          "width": 48,
+          "height": 32,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-horse:8",
+          "objectId": "animal-care-horse",
+          "asset": "caravan-horse",
+          "x": 272,
+          "y": 384,
+          "width": 32,
+          "height": 32,
+          "depth": 416,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-yard-shade:0:9",
+          "objectId": "animal-care-yard-shade:0",
+          "asset": "acacia",
+          "x": 312,
+          "y": 112,
+          "width": 80,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-yard-shade:1:10",
+          "objectId": "animal-care-yard-shade:1",
+          "asset": "acacia",
+          "x": 712,
+          "y": 112,
+          "width": 80,
+          "height": 64,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-yard-shade:2:11",
+          "objectId": "animal-care-yard-shade:2",
+          "asset": "acacia",
+          "x": 712,
+          "y": 544,
+          "width": 80,
+          "height": 64,
+          "depth": 608,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-yard-shade:3:12",
+          "objectId": "animal-care-yard-shade:3",
+          "asset": "acacia",
+          "x": 360,
+          "y": 576,
+          "width": 80,
+          "height": 64,
+          "depth": 640,
+          "frames": 1
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1029,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1059,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1088,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1125,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1114,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1114,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1115,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1117,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1117,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1119,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1118,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1119,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1114,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1118,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1119,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1116,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1114,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1117,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -6,
+          "y": 702,
+          "width": 32,
+          "height": 32,
+          "depth": 734,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1114,
+          "y": 702,
+          "width": 32,
+          "height": 32,
+          "depth": 734,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -1,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 28,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 56,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 92,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 126,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 152,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 186,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 222,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 251,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 285,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 317,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 345,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 381,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 410,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 447,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 477,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 508,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 539,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 570,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 600,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 634,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 665,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 700,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 729,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 762,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 795,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 829,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 860,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 894,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 924,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 958,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 990,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1023,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:113",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1049,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:114",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1080,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:115",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1117,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "animal-care-feed-front",
+          "x": 12,
+          "y": 5,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "animal-care-care-front",
+          "x": 49,
+          "y": 5,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "animal-care-stable-front",
+          "x": 49,
+          "y": 23,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "animal-care-home-front",
+          "x": 12,
+          "y": 33,
+          "width": 5,
+          "height": 7
+        },
+        {
+          "id": "animal-care-working-yard:back",
+          "x": 25,
+          "y": 14,
+          "width": 20,
+          "height": 1
+        },
+        {
+          "id": "animal-care-working-yard:left",
+          "x": 25,
+          "y": 15,
+          "width": 1,
+          "height": 12
+        },
+        {
+          "id": "animal-care-working-yard:right",
+          "x": 44,
+          "y": 15,
+          "width": 1,
+          "height": 12
+        },
+        {
+          "id": "animal-care-working-yard:front-left",
+          "x": 25,
+          "y": 27,
+          "width": 7,
+          "height": 1
+        },
+        {
+          "id": "animal-care-working-yard:front-right",
+          "x": 38,
+          "y": 27,
+          "width": 7,
+          "height": 1
+        },
+        {
+          "id": "animal-care-plan-board",
+          "x": 28,
+          "y": 18,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "animal-care-study-table:keepersyard",
+          "x": 39,
+          "y": 22,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-familiar-pen:back",
+          "x": 9,
+          "y": 21,
+          "width": 12,
+          "height": 1
+        },
+        {
+          "id": "animal-care-familiar-pen:left",
+          "x": 9,
+          "y": 22,
+          "width": 1,
+          "height": 8
+        },
+        {
+          "id": "animal-care-familiar-pen:right",
+          "x": 20,
+          "y": 22,
+          "width": 1,
+          "height": 8
+        },
+        {
+          "id": "animal-care-familiar-pen:front-left",
+          "x": 9,
+          "y": 30,
+          "width": 5,
+          "height": 1
+        },
+        {
+          "id": "animal-care-familiar-pen:front-right",
+          "x": 18,
+          "y": 30,
+          "width": 3,
+          "height": 1
+        },
+        {
+          "id": "animal-care-camel",
+          "x": 11,
+          "y": 24,
+          "width": 3,
+          "height": 2
+        },
+        {
+          "id": "animal-care-horse",
+          "x": 17,
+          "y": 25,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-yard-shade:0",
+          "x": 21,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-yard-shade:1",
+          "x": 46,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-yard-shade:2",
+          "x": 46,
+          "y": 37,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-yard-shade:3",
+          "x": 24,
+          "y": 39,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "animal-care-feed-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 12,
+          "y": 5,
+          "w": 5,
+          "h": 7,
+          "look": "The feed store. A clear doorway leads to its supported work space.",
+          "doors": [
+            {
+              "x": 14,
+              "y": 11,
+              "to": "animalfeedstore",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 12,
+            "y": 5,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "animal-care-feed-front:door:14",
+          "kind": "door",
+          "word": "bab",
+          "x": 14,
+          "y": 11,
+          "to": "animalfeedstore",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "animalfeedstore",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-care-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 49,
+          "y": 5,
+          "w": 5,
+          "h": 7,
+          "look": "The care room. A clear doorway leads to its supported work space.",
+          "doors": [
+            {
+              "x": 51,
+              "y": 11,
+              "to": "animalcareroom",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 49,
+            "y": 5,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "animal-care-care-front:door:51",
+          "kind": "door",
+          "word": "bab",
+          "x": 51,
+          "y": 11,
+          "to": "animalcareroom",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "animalcareroom",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 51,
+            "y": 11,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-stable-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 49,
+          "y": 23,
+          "w": 5,
+          "h": 7,
+          "look": "The stable. A clear doorway leads to its supported work space.",
+          "doors": [
+            {
+              "x": 51,
+              "y": 29,
+              "to": "animalstable",
+              "ax": 14,
+              "ay": 20,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 49,
+            "y": 23,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "animal-care-stable-front:door:51",
+          "kind": "door",
+          "word": "bab",
+          "x": 51,
+          "y": 29,
+          "to": "animalstable",
+          "ax": 14,
+          "ay": 20,
+          "dir": "up",
+          "warp": {
+            "to": "animalstable",
+            "x": 14,
+            "y": 20,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 51,
+            "y": 29,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-home-front",
+          "kind": "native-art",
+          "asset": "scholars-house-2story-a",
+          "x": 12,
+          "y": 33,
+          "w": 5,
+          "h": 7,
+          "look": "The keeper’s home. A clear doorway leads to its supported work space.",
+          "doors": [
+            {
+              "x": 14,
+              "y": 39,
+              "to": "keeperhome",
+              "ax": 14,
+              "ay": 13,
+              "dir": "up"
+            }
+          ],
+          "bounds": {
+            "x": 12,
+            "y": 33,
+            "width": 5,
+            "height": 7
+          }
+        },
+        {
+          "id": "animal-care-home-front:door:14",
+          "kind": "door",
+          "word": "bab",
+          "x": 14,
+          "y": 39,
+          "to": "keeperhome",
+          "ax": 14,
+          "ay": 13,
+          "dir": "up",
+          "warp": {
+            "to": "keeperhome",
+            "x": 14,
+            "y": 13,
+            "dir": "up"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 39,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-working-yard:back",
+          "kind": "fence-horizontal",
+          "x": 25,
+          "y": 14,
+          "w": 20,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 25,
+            "y": 14,
+            "width": 20,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-working-yard:left",
+          "kind": "fence-vertical",
+          "x": 25,
+          "y": 15,
+          "w": 1,
+          "h": 12,
+          "ground": true,
+          "bounds": {
+            "x": 25,
+            "y": 15,
+            "width": 1,
+            "height": 12
+          }
+        },
+        {
+          "id": "animal-care-working-yard:right",
+          "kind": "fence-vertical",
+          "x": 44,
+          "y": 15,
+          "w": 1,
+          "h": 12,
+          "ground": true,
+          "bounds": {
+            "x": 44,
+            "y": 15,
+            "width": 1,
+            "height": 12
+          }
+        },
+        {
+          "id": "animal-care-working-yard:front-left",
+          "kind": "fence-horizontal",
+          "x": 25,
+          "y": 27,
+          "w": 7,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 25,
+            "y": 27,
+            "width": 7,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-working-yard:front-right",
+          "kind": "fence-horizontal",
+          "x": 38,
+          "y": 27,
+          "w": 7,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 38,
+            "y": 27,
+            "width": 7,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-plan-board",
+          "kind": "native-art",
+          "asset": "animal-care-plan-open",
+          "x": 28,
+          "y": 18,
+          "w": 5,
+          "h": 3,
+          "activity": "animal-care-plan",
+          "bounds": {
+            "x": 28,
+            "y": 18,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "animal-care-study-table:keepersyard",
+          "kind": "table",
+          "x": 39,
+          "y": 22,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 39,
+            "y": 22,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study:keepersyard",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 39,
+          "y": 22,
+          "on": "animal-care-study-table:keepersyard",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "keepersyard",
+          "bounds": {
+            "x": 39,
+            "y": 22,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-familiar-pen:back",
+          "kind": "fence-horizontal",
+          "x": 9,
+          "y": 21,
+          "w": 12,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 9,
+            "y": 21,
+            "width": 12,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-familiar-pen:left",
+          "kind": "fence-vertical",
+          "x": 9,
+          "y": 22,
+          "w": 1,
+          "h": 8,
+          "ground": true,
+          "bounds": {
+            "x": 9,
+            "y": 22,
+            "width": 1,
+            "height": 8
+          }
+        },
+        {
+          "id": "animal-care-familiar-pen:right",
+          "kind": "fence-vertical",
+          "x": 20,
+          "y": 22,
+          "w": 1,
+          "h": 8,
+          "ground": true,
+          "bounds": {
+            "x": 20,
+            "y": 22,
+            "width": 1,
+            "height": 8
+          }
+        },
+        {
+          "id": "animal-care-familiar-pen:front-left",
+          "kind": "fence-horizontal",
+          "x": 9,
+          "y": 30,
+          "w": 5,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 9,
+            "y": 30,
+            "width": 5,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-familiar-pen:front-right",
+          "kind": "fence-horizontal",
+          "x": 18,
+          "y": 30,
+          "w": 3,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 18,
+            "y": 30,
+            "width": 3,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-camel",
+          "kind": "native-art",
+          "asset": "caravan-camel",
+          "x": 11,
+          "y": 24,
+          "w": 3,
+          "h": 2,
+          "look": "A familiar camel rests in the feed-store pen.",
+          "bounds": {
+            "x": 11,
+            "y": 24,
+            "width": 3,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-horse",
+          "kind": "native-art",
+          "asset": "caravan-horse",
+          "x": 17,
+          "y": 25,
+          "w": 2,
+          "h": 1,
+          "look": "A familiar native horse stands within the fenced pen.",
+          "bounds": {
+            "x": 17,
+            "y": 25,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-yard-shade:0",
+          "kind": "native-art",
+          "asset": "acacia",
+          "x": 21,
+          "y": 10,
+          "w": 2,
+          "h": 1,
+          "look": "Shade borders the dry service squares.",
+          "bounds": {
+            "x": 21,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-yard-shade:1",
+          "kind": "native-art",
+          "asset": "acacia",
+          "x": 46,
+          "y": 10,
+          "w": 2,
+          "h": 1,
+          "look": "Shade borders the dry service squares.",
+          "bounds": {
+            "x": 46,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-yard-shade:2",
+          "kind": "native-art",
+          "asset": "acacia",
+          "x": 46,
+          "y": 37,
+          "w": 2,
+          "h": 1,
+          "look": "Shade borders the dry service squares.",
+          "bounds": {
+            "x": 46,
+            "y": 37,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-yard-shade:3",
+          "kind": "native-art",
+          "asset": "acacia",
+          "x": 24,
+          "y": 39,
+          "w": 2,
+          "h": 1,
+          "look": "Shade borders the dry service squares.",
+          "bounds": {
+            "x": 24,
+            "y": 39,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-orchard-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 30,
+          "solid": false,
+          "warp": {
+            "to": "fruitpath",
+            "x": 68,
+            "y": 29,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-pasture-path",
+          "kind": "exit",
+          "x": 67,
+          "y": 30,
+          "solid": false,
+          "warp": {
+            "to": "pastureroute",
+            "x": 7,
+            "y": 30,
+            "dir": "right"
+          },
+          "bounds": {
+            "x": 67,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "animal-care-study-table:keepersyard",
+          "kind": "table",
+          "x": 624,
+          "y": 347,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "yahyaheadkeeper",
+          "x": 34,
+          "y": 22,
+          "dir": "left",
+          "activity": "animal-care-plan",
+          "name": "Yahya",
+          "look": "yahyaheadkeeper",
+          "frame": 1892,
+          "width": 16,
+          "height": 24,
+          "xPx": 544,
+          "yPx": 344,
+          "depth": 368
+        }
+      ],
+      "start": {
+        "x": 32,
+        "y": 23,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-fenced-pasture-and-supported-keeper-response-centre; existing-Kenmi-cuts-and-unreviewed-Miniland-Necesse-work-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "pastureroute": {
+      "id": "pastureroute",
+      "mapId": "farmland:animals:pasture-route",
+      "districtId": "farmland:animals",
+      "name": "The pasture route",
+      "width": 76,
+      "height": 48,
+      "squarePx": 16,
+      "floor": "sand",
+      "interior": false,
+      "ground": [
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "BB..............................pppppppp..................................BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "pppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp............BB",
+        "BB..............................pppppppp..................................BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB................pppppppppppppppppppppppppppppppppppppppppp..............BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BB........................................................................BB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+        "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB"
+      ],
+      "sprites": [
+        {
+          "id": "animal-care-grass:0:0",
+          "objectId": "animal-care-grass:0",
+          "asset": "animal-care-grass-patch",
+          "x": 400,
+          "y": 240,
+          "width": 192,
+          "height": 128,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-grass:1:1",
+          "objectId": "animal-care-grass:1",
+          "asset": "animal-care-grass-patch",
+          "x": 576,
+          "y": 240,
+          "width": 192,
+          "height": 128,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-grass:2:2",
+          "objectId": "animal-care-grass:2",
+          "asset": "animal-care-grass-patch",
+          "x": 400,
+          "y": 368,
+          "width": 192,
+          "height": 128,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-grass:3:3",
+          "objectId": "animal-care-grass:3",
+          "asset": "animal-care-grass-patch",
+          "x": 576,
+          "y": 368,
+          "width": 192,
+          "height": 128,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-sheep:left:4",
+          "objectId": "animal-care-sheep:left",
+          "asset": "animal-care-sheep-idle",
+          "x": 432,
+          "y": 304,
+          "width": 32,
+          "height": 32,
+          "depth": 336,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640
+        },
+        {
+          "id": "animal-care-sheep:back:5",
+          "objectId": "animal-care-sheep:back",
+          "asset": "animal-care-sheep-idle",
+          "x": 688,
+          "y": 368,
+          "width": 32,
+          "height": 32,
+          "depth": 400,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640
+        },
+        {
+          "id": "animal-care-sheep:right:6",
+          "objectId": "animal-care-sheep:right",
+          "asset": "animal-care-sheep-idle",
+          "x": 736,
+          "y": 400,
+          "width": 32,
+          "height": 32,
+          "depth": 432,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640
+        },
+        {
+          "id": "animal-care-trough:7",
+          "objectId": "animal-care-trough",
+          "asset": "animal-care-trough-low",
+          "x": 512,
+          "y": 336,
+          "width": 80,
+          "height": 48,
+          "depth": 384,
+          "frames": 3,
+          "animated": true,
+          "frameMs": 320
+        },
+        {
+          "id": "animal-care-pasture-sign:8",
+          "objectId": "animal-care-pasture-sign",
+          "asset": "animal-care-pasture-sign",
+          "x": 320,
+          "y": 496,
+          "width": 32,
+          "height": 48,
+          "depth": 544,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-discovery-table:9",
+          "objectId": "animal-care-discovery-table",
+          "asset": "table",
+          "x": 257,
+          "y": 315,
+          "width": 30,
+          "height": 21,
+          "depth": 336,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-discovery:10",
+          "objectId": "animal-care-discovery",
+          "asset": "animal-care-discovery-note",
+          "x": 256,
+          "y": 297,
+          "width": 32,
+          "height": 24,
+          "depth": 337,
+          "frames": 1,
+          "supportId": "animal-care-discovery-table"
+        },
+        {
+          "id": "animal-care-study-table:pastureroute:11",
+          "objectId": "animal-care-study-table:pastureroute",
+          "asset": "table",
+          "x": 689,
+          "y": 555,
+          "width": 30,
+          "height": 21,
+          "depth": 576,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study:pastureroute:12",
+          "objectId": "animal-care-study:pastureroute",
+          "asset": "journal",
+          "x": 688,
+          "y": 551,
+          "width": 12,
+          "height": 10,
+          "depth": 577,
+          "frames": 1,
+          "supportId": "animal-care-study-table:pastureroute"
+        },
+        {
+          "id": "boundary:13",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -31,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:14",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 0,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:15",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 36,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:16",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 66,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:17",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 96,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:18",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 132,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:19",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 163,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:20",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 192,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:21",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 225,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:22",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 260,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:23",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 290,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:24",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 324,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:25",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 353,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:26",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 389,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:27",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 418,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:28",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 450,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:29",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 483,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:30",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 515,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:31",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 544,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:32",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 578,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:33",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 611,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:34",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 641,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:35",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 672,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:36",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 707,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:37",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 737,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:38",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 771,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:39",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 802,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:40",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 833,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:41",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 869,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:42",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 901,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:43",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 931,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:44",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 965,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:45",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 996,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:46",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1029,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:47",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1059,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:48",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1088,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:49",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1125,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:50",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1156,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:51",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1184,
+          "y": -2,
+          "width": 32,
+          "height": 32,
+          "depth": 30,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:52",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:53",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1178,
+          "y": 30,
+          "width": 32,
+          "height": 32,
+          "depth": 62,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:54",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:55",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1179,
+          "y": 62,
+          "width": 32,
+          "height": 32,
+          "depth": 94,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:56",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:57",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1181,
+          "y": 94,
+          "width": 32,
+          "height": 32,
+          "depth": 126,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:58",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:59",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1181,
+          "y": 126,
+          "width": 32,
+          "height": 32,
+          "depth": 158,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:60",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:61",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1183,
+          "y": 158,
+          "width": 32,
+          "height": 32,
+          "depth": 190,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:62",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:63",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1182,
+          "y": 190,
+          "width": 32,
+          "height": 32,
+          "depth": 222,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:64",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:65",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1183,
+          "y": 222,
+          "width": 32,
+          "height": 32,
+          "depth": 254,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:66",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:67",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1178,
+          "y": 254,
+          "width": 32,
+          "height": 32,
+          "depth": 286,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:68",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -8,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:69",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1182,
+          "y": 286,
+          "width": 32,
+          "height": 32,
+          "depth": 318,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:70",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -9,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:71",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1183,
+          "y": 318,
+          "width": 32,
+          "height": 32,
+          "depth": 350,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:72",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1182,
+          "y": 350,
+          "width": 32,
+          "height": 32,
+          "depth": 382,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:73",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1180,
+          "y": 382,
+          "width": 32,
+          "height": 32,
+          "depth": 414,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:74",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1180,
+          "y": 414,
+          "width": 32,
+          "height": 32,
+          "depth": 446,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:75",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1178,
+          "y": 446,
+          "width": 32,
+          "height": 32,
+          "depth": 478,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:76",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1180,
+          "y": 478,
+          "width": 32,
+          "height": 32,
+          "depth": 510,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:77",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1181,
+          "y": 510,
+          "width": 32,
+          "height": 32,
+          "depth": 542,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:78",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1182,
+          "y": 542,
+          "width": 32,
+          "height": 32,
+          "depth": 574,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:79",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:80",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1178,
+          "y": 574,
+          "width": 32,
+          "height": 32,
+          "depth": 606,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:81",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -5,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:82",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1183,
+          "y": 606,
+          "width": 32,
+          "height": 32,
+          "depth": 638,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:83",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:84",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1181,
+          "y": 638,
+          "width": 32,
+          "height": 32,
+          "depth": 670,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:85",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -10,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:86",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1183,
+          "y": 670,
+          "width": 32,
+          "height": 32,
+          "depth": 702,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:87",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -7,
+          "y": 702,
+          "width": 32,
+          "height": 32,
+          "depth": 734,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:88",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1182,
+          "y": 702,
+          "width": 32,
+          "height": 32,
+          "depth": 734,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:89",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": -4,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:90",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 29,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:91",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 56,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:92",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 90,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:93",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 124,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:94",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 156,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:95",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 187,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:96",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 221,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:97",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 253,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:98",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 280,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:99",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 314,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:100",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 344,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:101",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 380,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:102",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 412,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:103",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 441,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:104",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 477,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:105",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 509,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:106",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 537,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:107",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 572,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:108",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 605,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:109",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 636,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:110",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 669,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:111",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 698,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:112",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 730,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:113",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 765,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:114",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 797,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:115",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 830,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:116",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 860,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:117",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 890,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:118",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 920,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:119",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 955,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:120",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 984,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:121",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1020,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:122",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1054,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:123",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1083,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:124",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1112,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:125",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1144,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        },
+        {
+          "id": "boundary:126",
+          "objectId": "boundary",
+          "asset": "caravan-border-rock",
+          "x": 1182,
+          "y": 726,
+          "width": 32,
+          "height": 32,
+          "depth": 758,
+          "frames": 1,
+          "boundary": true
+        }
+      ],
+      "collision": [
+        {
+          "id": "animal-care-sheep-pen:back",
+          "x": 23,
+          "y": 13,
+          "width": 29,
+          "height": 1
+        },
+        {
+          "id": "animal-care-sheep-pen:left",
+          "x": 23,
+          "y": 14,
+          "width": 1,
+          "height": 18
+        },
+        {
+          "id": "animal-care-sheep-pen:right",
+          "x": 51,
+          "y": 14,
+          "width": 1,
+          "height": 18
+        },
+        {
+          "id": "animal-care-sheep-pen:front-left",
+          "x": 23,
+          "y": 32,
+          "width": 10,
+          "height": 1
+        },
+        {
+          "id": "animal-care-sheep-pen:front-right",
+          "x": 40,
+          "y": 32,
+          "width": 12,
+          "height": 1
+        },
+        {
+          "id": "animal-care-sheep:left",
+          "x": 27,
+          "y": 20,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-sheep:back",
+          "x": 43,
+          "y": 24,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-sheep:right",
+          "x": 46,
+          "y": 26,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-trough",
+          "x": 32,
+          "y": 21,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "animal-care-pasture-sign",
+          "x": 20,
+          "y": 31,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "animal-care-discovery-table",
+          "x": 16,
+          "y": 20,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-study-table:pastureroute",
+          "x": 43,
+          "y": 35,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "animal-care-grass:0",
+          "kind": "native-art",
+          "asset": "animal-care-grass-patch",
+          "x": 25,
+          "y": 15,
+          "w": 12,
+          "h": 8,
+          "ground": true,
+          "solid": false,
+          "bounds": {
+            "x": 25,
+            "y": 15,
+            "width": 12,
+            "height": 8
+          }
+        },
+        {
+          "id": "animal-care-grass:1",
+          "kind": "native-art",
+          "asset": "animal-care-grass-patch",
+          "x": 36,
+          "y": 15,
+          "w": 12,
+          "h": 8,
+          "ground": true,
+          "solid": false,
+          "bounds": {
+            "x": 36,
+            "y": 15,
+            "width": 12,
+            "height": 8
+          }
+        },
+        {
+          "id": "animal-care-grass:2",
+          "kind": "native-art",
+          "asset": "animal-care-grass-patch",
+          "x": 25,
+          "y": 23,
+          "w": 12,
+          "h": 8,
+          "ground": true,
+          "solid": false,
+          "bounds": {
+            "x": 25,
+            "y": 23,
+            "width": 12,
+            "height": 8
+          }
+        },
+        {
+          "id": "animal-care-grass:3",
+          "kind": "native-art",
+          "asset": "animal-care-grass-patch",
+          "x": 36,
+          "y": 23,
+          "w": 12,
+          "h": 8,
+          "ground": true,
+          "solid": false,
+          "bounds": {
+            "x": 36,
+            "y": 23,
+            "width": 12,
+            "height": 8
+          }
+        },
+        {
+          "id": "animal-care-sheep-pen:back",
+          "kind": "fence-horizontal",
+          "x": 23,
+          "y": 13,
+          "w": 29,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 23,
+            "y": 13,
+            "width": 29,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-sheep-pen:left",
+          "kind": "fence-vertical",
+          "x": 23,
+          "y": 14,
+          "w": 1,
+          "h": 18,
+          "ground": true,
+          "bounds": {
+            "x": 23,
+            "y": 14,
+            "width": 1,
+            "height": 18
+          }
+        },
+        {
+          "id": "animal-care-sheep-pen:right",
+          "kind": "fence-vertical",
+          "x": 51,
+          "y": 14,
+          "w": 1,
+          "h": 18,
+          "ground": true,
+          "bounds": {
+            "x": 51,
+            "y": 14,
+            "width": 1,
+            "height": 18
+          }
+        },
+        {
+          "id": "animal-care-sheep-pen:front-left",
+          "kind": "fence-horizontal",
+          "x": 23,
+          "y": 32,
+          "w": 10,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 23,
+            "y": 32,
+            "width": 10,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-sheep-pen:front-right",
+          "kind": "fence-horizontal",
+          "x": 40,
+          "y": 32,
+          "w": 12,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 40,
+            "y": 32,
+            "width": 12,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-sheep:left",
+          "kind": "native-art",
+          "asset": "animal-care-sheep-idle",
+          "x": 27,
+          "y": 20,
+          "w": 2,
+          "h": 1,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640,
+          "look": "An existing native Kenmi sheep idles inside its fenced space. No health judgement is inferred.",
+          "bounds": {
+            "x": 27,
+            "y": 20,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-sheep:back",
+          "kind": "native-art",
+          "asset": "animal-care-sheep-idle",
+          "x": 43,
+          "y": 24,
+          "w": 2,
+          "h": 1,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640,
+          "look": "An existing native Kenmi sheep idles inside its fenced space. No health judgement is inferred.",
+          "bounds": {
+            "x": 43,
+            "y": 24,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-sheep:right",
+          "kind": "native-art",
+          "asset": "animal-care-sheep-idle",
+          "x": 46,
+          "y": 26,
+          "w": 2,
+          "h": 1,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640,
+          "look": "An existing native Kenmi sheep idles inside its fenced space. No health judgement is inferred.",
+          "bounds": {
+            "x": 46,
+            "y": 26,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-trough",
+          "kind": "native-art",
+          "asset": "animal-care-trough-low",
+          "x": 32,
+          "y": 21,
+          "w": 5,
+          "h": 3,
+          "frames": 3,
+          "animated": true,
+          "frameMs": 320,
+          "activity": "animal-care-condition",
+          "inspection": "sheep-trough",
+          "case": "water",
+          "look": "Water stays within the trough rim. Its current level is a visible fictional condition.",
+          "bounds": {
+            "x": 32,
+            "y": 21,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "animal-care-pasture-sign",
+          "kind": "native-art",
+          "asset": "animal-care-pasture-sign",
+          "x": 20,
+          "y": 31,
+          "w": 2,
+          "h": 3,
+          "activity": "animal-care-observe",
+          "inspection": "pasture-sign",
+          "bounds": {
+            "x": 20,
+            "y": 31,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "animal-care-discovery-table",
+          "kind": "table",
+          "x": 16,
+          "y": 20,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 16,
+            "y": 20,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-discovery",
+          "kind": "on-surface",
+          "asset": "animal-care-discovery-note",
+          "x": 16,
+          "y": 20,
+          "on": "animal-care-discovery-table",
+          "offset": 0,
+          "activity": "animal-care-discover",
+          "bounds": {
+            "x": 16,
+            "y": 20,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study-table:pastureroute",
+          "kind": "table",
+          "x": 43,
+          "y": 35,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 43,
+            "y": 35,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study:pastureroute",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 43,
+          "y": 35,
+          "on": "animal-care-study-table:pastureroute",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "pastureroute",
+          "bounds": {
+            "x": 43,
+            "y": 35,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-yard-return",
+          "kind": "exit",
+          "x": 4,
+          "y": 30,
+          "solid": false,
+          "warp": {
+            "to": "keepersyard",
+            "x": 64,
+            "y": 30,
+            "dir": "left"
+          },
+          "bounds": {
+            "x": 4,
+            "y": 30,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "animal-care-discovery-table",
+          "kind": "table",
+          "x": 256,
+          "y": 315,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "animal-care-study-table:pastureroute",
+          "kind": "table",
+          "x": 688,
+          "y": 555,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "sumayyaherder",
+          "x": 37,
+          "y": 23,
+          "dir": "left",
+          "activity": "animal-care-worker",
+          "case": "water",
+          "name": "Sumayya",
+          "look": "sumayyaherder",
+          "frame": 1908,
+          "width": 16,
+          "height": 24,
+          "xPx": 592,
+          "yPx": 360,
+          "depth": 384
+        }
+      ],
+      "start": {
+        "x": 37,
+        "y": 25,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-fenced-pasture-and-supported-keeper-response-centre; existing-Kenmi-cuts-and-unreviewed-Miniland-Necesse-work-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "animalfeedstore": {
+      "id": "animalfeedstore",
+      "mapId": "farmland:animals:feed-store",
+      "districtId": "farmland:animals",
+      "name": "The feed store",
+      "width": 30,
+      "height": 24,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        ".............................."
+      ],
+      "sprites": [
+        {
+          "id": "animal-care-feed-window:0",
+          "objectId": "animal-care-feed-window",
+          "asset": "window",
+          "x": 218,
+          "y": 32,
+          "width": 12,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-feed-rack:1",
+          "objectId": "animal-care-feed-rack",
+          "asset": "bookshelf",
+          "x": 361,
+          "y": 18,
+          "width": 14,
+          "height": 30,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-water-store:2",
+          "objectId": "animal-care-water-store",
+          "asset": "animal-care-water-store-2",
+          "x": 80,
+          "y": 144,
+          "width": 80,
+          "height": 48,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-feed-table:3",
+          "objectId": "animal-care-feed-table",
+          "asset": "table",
+          "x": 305,
+          "y": 139,
+          "width": 30,
+          "height": 21,
+          "depth": 160,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-feed-rope:4",
+          "objectId": "animal-care-feed-rope",
+          "asset": "caravan-rope",
+          "x": 304,
+          "y": 129,
+          "width": 16,
+          "height": 16,
+          "depth": 161,
+          "frames": 1,
+          "supportId": "animal-care-feed-table"
+        },
+        {
+          "id": "animal-care-study-table:animalfeedstore:5",
+          "objectId": "animal-care-study-table:animalfeedstore",
+          "asset": "table",
+          "x": 305,
+          "y": 235,
+          "width": 30,
+          "height": 21,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study:animalfeedstore:6",
+          "objectId": "animal-care-study:animalfeedstore",
+          "asset": "journal",
+          "x": 304,
+          "y": 231,
+          "width": 12,
+          "height": 10,
+          "depth": 257,
+          "frames": 1,
+          "supportId": "animal-care-study-table:animalfeedstore"
+        },
+        {
+          "id": "animal-care-feed-return:7",
+          "objectId": "animal-care-feed-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 281,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "animal-care-feed-window",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-feed-rack",
+          "x": 22,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-water-store",
+          "x": 5,
+          "y": 9,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "animal-care-feed-table",
+          "x": 19,
+          "y": 9,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-study-table:animalfeedstore",
+          "x": 19,
+          "y": 15,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "animal-care-feed-window",
+          "kind": "native-art",
+          "asset": "window",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-feed-rack",
+          "kind": "native-art",
+          "asset": "bookshelf",
+          "x": 22,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "look": "Straw and rope have a raised storage shelf.",
+          "bounds": {
+            "x": 22,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-water-store",
+          "kind": "native-art",
+          "asset": "animal-care-water-store-2",
+          "x": 5,
+          "y": 9,
+          "w": 5,
+          "h": 3,
+          "activity": "animal-care-source",
+          "inspection": "water-store",
+          "case": "water",
+          "supply": "water-jar",
+          "bounds": {
+            "x": 5,
+            "y": 9,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "animal-care-feed-table",
+          "kind": "table",
+          "x": 19,
+          "y": 9,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 19,
+            "y": 9,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-feed-rope",
+          "kind": "on-surface",
+          "asset": "caravan-rope",
+          "x": 19,
+          "y": 9,
+          "on": "animal-care-feed-table",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "animalfeedstore",
+          "bounds": {
+            "x": 19,
+            "y": 9,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study-table:animalfeedstore",
+          "kind": "table",
+          "x": 19,
+          "y": 15,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 19,
+            "y": 15,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study:animalfeedstore",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 19,
+          "y": 15,
+          "on": "animal-care-study-table:animalfeedstore",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "animalfeedstore",
+          "bounds": {
+            "x": 19,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-feed-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 17,
+          "solid": false,
+          "warp": {
+            "to": "keepersyard",
+            "x": 14,
+            "y": 13,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "animal-care-feed-table",
+          "kind": "table",
+          "x": 304,
+          "y": 139,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "animal-care-study-table:animalfeedstore",
+          "kind": "table",
+          "x": 304,
+          "y": 235,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "aymanfeedkeeper",
+          "x": 14,
+          "y": 10,
+          "dir": "left",
+          "activity": "animal-care-return",
+          "returnId": "store",
+          "name": "Ayman",
+          "look": "aymanfeedkeeper",
+          "frame": 1924,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 152,
+          "depth": 176
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-fenced-pasture-and-supported-keeper-response-centre; existing-Kenmi-cuts-and-unreviewed-Miniland-Necesse-work-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "animalstable": {
+      "id": "animalstable",
+      "mapId": "farmland:animals:stable",
+      "districtId": "farmland:animals",
+      "name": "The stable",
+      "width": 34,
+      "height": 26,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        "..................................",
+        ".................................."
+      ],
+      "sprites": [
+        {
+          "id": "animal-care-stable-window:0",
+          "objectId": "animal-care-stable-window",
+          "asset": "window",
+          "x": 378,
+          "y": 32,
+          "width": 12,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-stable-shelf:1",
+          "objectId": "animal-care-stable-shelf",
+          "asset": "bookshelf",
+          "x": 393,
+          "y": 66,
+          "width": 14,
+          "height": 30,
+          "depth": 96,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-cow:2",
+          "objectId": "animal-care-cow",
+          "asset": "animal-care-cow-idle",
+          "x": 128,
+          "y": 208,
+          "width": 32,
+          "height": 32,
+          "depth": 240,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640
+        },
+        {
+          "id": "animal-care-stable-gate:3",
+          "objectId": "animal-care-stable-gate",
+          "asset": "animal-care-gate-broken",
+          "x": 144,
+          "y": 224,
+          "width": 64,
+          "height": 48,
+          "depth": 272,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study-table:animalstable:4",
+          "objectId": "animal-care-study-table:animalstable",
+          "asset": "table",
+          "x": 369,
+          "y": 187,
+          "width": 30,
+          "height": 21,
+          "depth": 208,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study:animalstable:5",
+          "objectId": "animal-care-study:animalstable",
+          "asset": "journal",
+          "x": 368,
+          "y": 183,
+          "width": 12,
+          "height": 10,
+          "depth": 209,
+          "frames": 1,
+          "supportId": "animal-care-study-table:animalstable"
+        },
+        {
+          "id": "animal-care-stable-return:6",
+          "objectId": "animal-care-stable-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 345,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "animal-care-stable-window",
+          "x": 23,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-stable-shelf",
+          "x": 24,
+          "y": 4,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-cow-pen:back",
+          "x": 4,
+          "y": 4,
+          "width": 14,
+          "height": 1
+        },
+        {
+          "id": "animal-care-cow-pen:left",
+          "x": 4,
+          "y": 5,
+          "width": 1,
+          "height": 11
+        },
+        {
+          "id": "animal-care-cow-pen:right",
+          "x": 17,
+          "y": 5,
+          "width": 1,
+          "height": 11
+        },
+        {
+          "id": "animal-care-cow-pen:front-left",
+          "x": 4,
+          "y": 16,
+          "width": 5,
+          "height": 1
+        },
+        {
+          "id": "animal-care-cow-pen:front-right",
+          "x": 13,
+          "y": 16,
+          "width": 5,
+          "height": 1
+        },
+        {
+          "id": "animal-care-cow",
+          "x": 8,
+          "y": 14,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-stable-gate",
+          "x": 9,
+          "y": 16,
+          "width": 4,
+          "height": 1
+        },
+        {
+          "id": "animal-care-cow-inspection",
+          "x": 14,
+          "y": 16,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-study-table:animalstable",
+          "x": 23,
+          "y": 12,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "animal-care-stable-window",
+          "kind": "native-art",
+          "asset": "window",
+          "x": 23,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 23,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-stable-shelf",
+          "kind": "native-art",
+          "asset": "bookshelf",
+          "x": 24,
+          "y": 4,
+          "w": 2,
+          "h": 2,
+          "look": "Folded gear stays on its wall shelf.",
+          "bounds": {
+            "x": 24,
+            "y": 4,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-cow-pen:back",
+          "kind": "fence-horizontal",
+          "x": 4,
+          "y": 4,
+          "w": 14,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 4,
+            "y": 4,
+            "width": 14,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-cow-pen:left",
+          "kind": "fence-vertical",
+          "x": 4,
+          "y": 5,
+          "w": 1,
+          "h": 11,
+          "ground": true,
+          "bounds": {
+            "x": 4,
+            "y": 5,
+            "width": 1,
+            "height": 11
+          }
+        },
+        {
+          "id": "animal-care-cow-pen:right",
+          "kind": "fence-vertical",
+          "x": 17,
+          "y": 5,
+          "w": 1,
+          "h": 11,
+          "ground": true,
+          "bounds": {
+            "x": 17,
+            "y": 5,
+            "width": 1,
+            "height": 11
+          }
+        },
+        {
+          "id": "animal-care-cow-pen:front-left",
+          "kind": "fence-horizontal",
+          "x": 4,
+          "y": 16,
+          "w": 5,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 4,
+            "y": 16,
+            "width": 5,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-cow-pen:front-right",
+          "kind": "fence-horizontal",
+          "x": 13,
+          "y": 16,
+          "w": 5,
+          "h": 1,
+          "ground": true,
+          "bounds": {
+            "x": 13,
+            "y": 16,
+            "width": 5,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-cow",
+          "kind": "native-art",
+          "asset": "animal-care-cow-idle",
+          "x": 8,
+          "y": 14,
+          "w": 2,
+          "h": 1,
+          "frames": 2,
+          "animated": true,
+          "frameMs": 640,
+          "look": "An existing native Kenmi cow idles inside its fenced space. No health judgement is inferred.",
+          "bounds": {
+            "x": 8,
+            "y": 14,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-stable-gate",
+          "kind": "native-art",
+          "asset": "animal-care-gate-broken",
+          "x": 9,
+          "y": 16,
+          "w": 4,
+          "h": 1,
+          "activity": "animal-care-condition",
+          "inspection": "stable-gate",
+          "case": "gate",
+          "look": "The latch changes after repair; the full gate remains closed and solid.",
+          "bounds": {
+            "x": 9,
+            "y": 16,
+            "width": 4,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-cow-inspection",
+          "kind": "fence-horizontal",
+          "x": 14,
+          "y": 16,
+          "w": 2,
+          "h": 1,
+          "ground": true,
+          "activity": "animal-care-observe",
+          "inspection": "cow-pen",
+          "look": "The cow remains behind the intact pen fence.",
+          "bounds": {
+            "x": 14,
+            "y": 16,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study-table:animalstable",
+          "kind": "table",
+          "x": 23,
+          "y": 12,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 23,
+            "y": 12,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study:animalstable",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 23,
+          "y": 12,
+          "on": "animal-care-study-table:animalstable",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "animalstable",
+          "bounds": {
+            "x": 23,
+            "y": 12,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-stable-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 21,
+          "solid": false,
+          "warp": {
+            "to": "keepersyard",
+            "x": 51,
+            "y": 31,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 21,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "animal-care-study-table:animalstable",
+          "kind": "table",
+          "x": 368,
+          "y": 187,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "dawudstablekeeper",
+          "x": 19,
+          "y": 17,
+          "dir": "left",
+          "activity": "animal-care-return",
+          "returnId": "stable",
+          "name": "Dawud",
+          "look": "dawudstablekeeper",
+          "frame": 1940,
+          "width": 16,
+          "height": 24,
+          "xPx": 304,
+          "yPx": 264,
+          "depth": 288
+        }
+      ],
+      "start": {
+        "x": 16,
+        "y": 18,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-fenced-pasture-and-supported-keeper-response-centre; existing-Kenmi-cuts-and-unreviewed-Miniland-Necesse-work-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "animalcareroom": {
+      "id": "animalcareroom",
+      "mapId": "farmland:animals:care-room",
+      "districtId": "farmland:animals",
+      "name": "The care room",
+      "width": 30,
+      "height": 24,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        ".............................."
+      ],
+      "sprites": [
+        {
+          "id": "animal-care-care-window:0",
+          "objectId": "animal-care-care-window",
+          "asset": "window",
+          "x": 218,
+          "y": 32,
+          "width": 12,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-care-shelf:1",
+          "objectId": "animal-care-care-shelf",
+          "asset": "bookshelf",
+          "x": 361,
+          "y": 18,
+          "width": 14,
+          "height": 30,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-repair-bench:2",
+          "objectId": "animal-care-repair-bench",
+          "asset": "animal-care-tool-bench-1",
+          "x": 80,
+          "y": 144,
+          "width": 80,
+          "height": 48,
+          "depth": 192,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study-table:animalcareroom:3",
+          "objectId": "animal-care-study-table:animalcareroom",
+          "asset": "table",
+          "x": 305,
+          "y": 219,
+          "width": 30,
+          "height": 21,
+          "depth": 240,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study:animalcareroom:4",
+          "objectId": "animal-care-study:animalcareroom",
+          "asset": "journal",
+          "x": 304,
+          "y": 215,
+          "width": 12,
+          "height": 10,
+          "depth": 241,
+          "frames": 1,
+          "supportId": "animal-care-study-table:animalcareroom"
+        },
+        {
+          "id": "animal-care-care-return:5",
+          "objectId": "animal-care-care-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 281,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "animal-care-care-window",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-care-shelf",
+          "x": 22,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-repair-bench",
+          "x": 5,
+          "y": 9,
+          "width": 5,
+          "height": 3
+        },
+        {
+          "id": "animal-care-study-table:animalcareroom",
+          "x": 19,
+          "y": 14,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "animal-care-care-window",
+          "kind": "native-art",
+          "asset": "window",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-care-shelf",
+          "kind": "native-art",
+          "asset": "bookshelf",
+          "x": 22,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "look": "Tools have assigned supported places.",
+          "bounds": {
+            "x": 22,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-repair-bench",
+          "kind": "native-art",
+          "asset": "animal-care-tool-bench-1",
+          "x": 5,
+          "y": 9,
+          "w": 5,
+          "h": 3,
+          "activity": "animal-care-source",
+          "inspection": "repair-bench",
+          "case": "gate",
+          "supply": "repair-kit",
+          "bounds": {
+            "x": 5,
+            "y": 9,
+            "width": 5,
+            "height": 3
+          }
+        },
+        {
+          "id": "animal-care-study-table:animalcareroom",
+          "kind": "table",
+          "x": 19,
+          "y": 14,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 19,
+            "y": 14,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study:animalcareroom",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 19,
+          "y": 14,
+          "on": "animal-care-study-table:animalcareroom",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "animalcareroom",
+          "bounds": {
+            "x": 19,
+            "y": 14,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-care-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 17,
+          "solid": false,
+          "warp": {
+            "to": "keepersyard",
+            "x": 51,
+            "y": 13,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "animal-care-study-table:animalcareroom",
+          "kind": "table",
+          "x": 304,
+          "y": 219,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "ruqayyarepairer",
+          "x": 12,
+          "y": 10,
+          "dir": "left",
+          "activity": "animal-care-worker",
+          "case": "gate",
+          "name": "Ruqayya",
+          "look": "ruqayyarepairer",
+          "frame": 1956,
+          "width": 16,
+          "height": 24,
+          "xPx": 192,
+          "yPx": 152,
+          "depth": 176
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-fenced-pasture-and-supported-keeper-response-centre; existing-Kenmi-cuts-and-unreviewed-Miniland-Necesse-work-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
+    "keeperhome": {
+      "id": "keeperhome",
+      "mapId": "farmland:animals:keeper-home",
+      "districtId": "farmland:animals",
+      "name": "The keeper’s home",
+      "width": 30,
+      "height": 24,
+      "squarePx": 16,
+      "floor": "wood",
+      "interior": true,
+      "ground": [
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        "..............................",
+        ".............................."
+      ],
+      "sprites": [
+        {
+          "id": "animal-care-home-bed:0",
+          "objectId": "animal-care-home-bed",
+          "asset": "bed",
+          "x": 89,
+          "y": 49,
+          "width": 14,
+          "height": 31,
+          "depth": 80,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-home-window:1",
+          "objectId": "animal-care-home-window",
+          "asset": "window",
+          "x": 218,
+          "y": 32,
+          "width": 12,
+          "height": 16,
+          "depth": 48,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-home-wardrobe:2",
+          "objectId": "animal-care-home-wardrobe",
+          "asset": "wardrobe",
+          "x": 360,
+          "y": 48,
+          "width": 16,
+          "height": 16,
+          "depth": 64,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-reading-table:3",
+          "objectId": "animal-care-reading-table",
+          "asset": "table",
+          "x": 129,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-family-cards:4",
+          "objectId": "animal-care-family-cards",
+          "asset": "animal-care-family-person-place",
+          "x": 128,
+          "y": 137,
+          "width": 32,
+          "height": 24,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "animal-care-reading-table"
+        },
+        {
+          "id": "animal-care-personal-table:5",
+          "objectId": "animal-care-personal-table",
+          "asset": "table",
+          "x": 305,
+          "y": 155,
+          "width": 30,
+          "height": 21,
+          "depth": 176,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-personal-card:6",
+          "objectId": "animal-care-personal-card",
+          "asset": "animal-care-card-care",
+          "x": 304,
+          "y": 137,
+          "width": 32,
+          "height": 24,
+          "depth": 177,
+          "frames": 1,
+          "supportId": "animal-care-personal-table"
+        },
+        {
+          "id": "animal-care-study-table:keeperhome:7",
+          "objectId": "animal-care-study-table:keeperhome",
+          "asset": "table",
+          "x": 305,
+          "y": 235,
+          "width": 30,
+          "height": 21,
+          "depth": 256,
+          "frames": 1
+        },
+        {
+          "id": "animal-care-study:keeperhome:8",
+          "objectId": "animal-care-study:keeperhome",
+          "asset": "journal",
+          "x": 304,
+          "y": 231,
+          "width": 12,
+          "height": 10,
+          "depth": 257,
+          "frames": 1,
+          "supportId": "animal-care-study-table:keeperhome"
+        },
+        {
+          "id": "animal-care-home-return:9",
+          "objectId": "animal-care-home-return",
+          "asset": "doormat",
+          "x": 216,
+          "y": 281,
+          "width": 32,
+          "height": 6,
+          "depth": 0,
+          "frames": 1
+        }
+      ],
+      "collision": [
+        {
+          "id": "animal-care-home-bed",
+          "x": 5,
+          "y": 2,
+          "width": 2,
+          "height": 3
+        },
+        {
+          "id": "animal-care-home-window",
+          "x": 13,
+          "y": 1,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-home-wardrobe",
+          "x": 22,
+          "y": 2,
+          "width": 2,
+          "height": 2
+        },
+        {
+          "id": "animal-care-reading-table",
+          "x": 8,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-personal-table",
+          "x": 19,
+          "y": 10,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "animal-care-study-table:keeperhome",
+          "x": 19,
+          "y": 15,
+          "width": 2,
+          "height": 1
+        }
+      ],
+      "interactions": [
+        {
+          "id": "animal-care-home-bed",
+          "kind": "native-art",
+          "asset": "bed",
+          "x": 5,
+          "y": 2,
+          "w": 2,
+          "h": 3,
+          "bounds": {
+            "x": 5,
+            "y": 2,
+            "width": 2,
+            "height": 3
+          }
+        },
+        {
+          "id": "animal-care-home-window",
+          "kind": "native-art",
+          "asset": "window",
+          "x": 13,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 13,
+            "y": 1,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-home-wardrobe",
+          "kind": "native-art",
+          "asset": "wardrobe",
+          "x": 22,
+          "y": 2,
+          "w": 2,
+          "h": 2,
+          "bounds": {
+            "x": 22,
+            "y": 2,
+            "width": 2,
+            "height": 2
+          }
+        },
+        {
+          "id": "animal-care-reading-table",
+          "kind": "table",
+          "x": 8,
+          "y": 10,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 8,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-family-cards",
+          "kind": "on-surface",
+          "asset": "animal-care-family-person-place",
+          "x": 8,
+          "y": 10,
+          "on": "animal-care-reading-table",
+          "offset": 0,
+          "activity": "animal-care-reading",
+          "bounds": {
+            "x": 8,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-personal-table",
+          "kind": "table",
+          "x": 19,
+          "y": 10,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 19,
+            "y": 10,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-personal-card",
+          "kind": "on-surface",
+          "asset": "animal-care-card-care",
+          "x": 19,
+          "y": 10,
+          "on": "animal-care-personal-table",
+          "offset": 0,
+          "activity": "animal-care-personal",
+          "bounds": {
+            "x": 19,
+            "y": 10,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study-table:keeperhome",
+          "kind": "table",
+          "x": 19,
+          "y": 15,
+          "w": 2,
+          "look": "The papers and samples have a supported place.",
+          "bounds": {
+            "x": 19,
+            "y": 15,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-study:keeperhome",
+          "kind": "on-surface",
+          "asset": "journal",
+          "x": 19,
+          "y": 15,
+          "on": "animal-care-study-table:keeperhome",
+          "offset": 0,
+          "activity": "animal-care-study",
+          "study": "keeperhome",
+          "bounds": {
+            "x": 19,
+            "y": 15,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "animal-care-home-return",
+          "kind": "doormat",
+          "x": 14,
+          "y": 17,
+          "solid": false,
+          "warp": {
+            "to": "keepersyard",
+            "x": 14,
+            "y": 41,
+            "dir": "down"
+          },
+          "bounds": {
+            "x": 14,
+            "y": 17,
+            "width": 1,
+            "height": 1
+          }
+        }
+      ],
+      "supports": [
+        {
+          "id": "animal-care-reading-table",
+          "kind": "table",
+          "x": 128,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "animal-care-personal-table",
+          "kind": "table",
+          "x": 304,
+          "y": 155,
+          "width": 32,
+          "height": 8
+        },
+        {
+          "id": "animal-care-study-table:keeperhome",
+          "kind": "table",
+          "x": 304,
+          "y": 235,
+          "width": 32,
+          "height": 8
+        }
+      ],
+      "people": [
+        {
+          "id": "lubnahouseholder",
+          "x": 14,
+          "y": 10,
+          "dir": "left",
+          "activity": "animal-care-reading",
+          "name": "Lubna",
+          "look": "lubnahouseholder",
+          "frame": 1972,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 152,
+          "depth": 176
+        }
+      ],
+      "start": {
+        "x": 14,
+        "y": 12,
+        "dir": "up"
+      },
+      "workplaces": null,
+      "review": {
+        "composition": "native-fenced-pasture-and-supported-keeper-response-centre; existing-Kenmi-cuts-and-unreviewed-Miniland-Necesse-work-edges; pending-owner-review",
+        "language": "pending-native-review",
+        "audio": "existing-generated-Majed-clips; native-recordings-pending"
+      },
+      "variants": {}
+    },
     "orchardgate": {
       "id": "orchardgate",
       "mapId": "farmland:orchard:orchard-gate",
@@ -139947,6 +145912,218 @@
       }
     ]
   },
+  "animalCareGrips": {
+    "down": [
+      {
+        "x": 5,
+        "y": 12,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": 5,
+        "y": 12,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": 5,
+        "y": 12,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": 5,
+        "y": 12,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "left": [
+      {
+        "x": -4,
+        "y": 12,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": -4,
+        "y": 12,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": -4,
+        "y": 12,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": -4,
+        "y": 12,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "right": [
+      {
+        "x": 10,
+        "y": 12,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": 10,
+        "y": 12,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": 10,
+        "y": 12,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": 10,
+        "y": 12,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "up": [
+      {
+        "x": -3,
+        "y": 8,
+        "layer": "behind",
+        "frame": 0
+      },
+      {
+        "x": -3,
+        "y": 8,
+        "layer": "behind",
+        "frame": 1
+      },
+      {
+        "x": -3,
+        "y": 8,
+        "layer": "behind",
+        "frame": 2
+      },
+      {
+        "x": -3,
+        "y": 8,
+        "layer": "behind",
+        "frame": 3
+      }
+    ]
+  },
+  "animalCareKitGrips": {
+    "down": [
+      {
+        "x": 1,
+        "y": 11,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": 1,
+        "y": 11,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": 1,
+        "y": 11,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": 1,
+        "y": 11,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "left": [
+      {
+        "x": -8,
+        "y": 11,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": -8,
+        "y": 11,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": -8,
+        "y": 11,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": -8,
+        "y": 11,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "right": [
+      {
+        "x": 9,
+        "y": 11,
+        "layer": "front",
+        "frame": 0
+      },
+      {
+        "x": 9,
+        "y": 11,
+        "layer": "front",
+        "frame": 1
+      },
+      {
+        "x": 9,
+        "y": 11,
+        "layer": "front",
+        "frame": 2
+      },
+      {
+        "x": 9,
+        "y": 11,
+        "layer": "front",
+        "frame": 3
+      }
+    ],
+    "up": [
+      {
+        "x": -8,
+        "y": 13,
+        "layer": "behind",
+        "frame": 0
+      },
+      {
+        "x": -8,
+        "y": 13,
+        "layer": "behind",
+        "frame": 1
+      },
+      {
+        "x": -8,
+        "y": 13,
+        "layer": "behind",
+        "frame": 2
+      },
+      {
+        "x": -8,
+        "y": 13,
+        "layer": "behind",
+        "frame": 3
+      }
+    ]
+  },
   "harvestGrips": {
     "down": [
       {
@@ -140163,7 +146340,13 @@
     "fouadstorekeeper": "orchard_fouad",
     "asmafruitcook": "orchard_asma",
     "husamorchardwalker": "orchard_husam",
-    "najathouseholder": "orchard_najat"
+    "najathouseholder": "orchard_najat",
+    "yahyaheadkeeper": "animal_yahya",
+    "sumayyaherder": "animal_sumayya",
+    "aymanfeedkeeper": "animal_ayman",
+    "dawudstablekeeper": "animal_dawud",
+    "ruqayyarepairer": "animal_ruqayya",
+    "lubnahouseholder": "animal_lubna"
   },
   "peopleRows": [
     "amal",
@@ -140283,7 +146466,13 @@
     "fouadstorekeeper",
     "asmafruitcook",
     "husamorchardwalker",
-    "najathouseholder"
+    "najathouseholder",
+    "yahyaheadkeeper",
+    "sumayyaherder",
+    "aymanfeedkeeper",
+    "dawudstablekeeper",
+    "ruqayyarepairer",
+    "lubnahouseholder"
   ],
   "wordIcons": {
     "sarir": {

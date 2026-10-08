@@ -1,0 +1,464 @@
+{
+  "scope": "Native construction and rendered saved-stage projections only, not a playable animal-care district",
+  "parentCheckpoint": "7351e4020616ff91def3c1689f81c8625e06dd77",
+  "sourceHashes": {
+    "src/data/oasis/animalCare.js": "4adf107a0dd5383ce9dadb09896bb95a95ddab9f8ea665ea08ae4f5a9f534805",
+    "src/data/oasis/animalCareCurriculum.js": "ffcfe05c59666cda557d21539e20df05855207c8fade958e14b9742a9d8636e3",
+    "src/data/oasis/animalCarePlaces.js": "2c79455d010928bb9befae8c449ab56c4f552a15be078fc9c32a01204d9db167",
+    "src/data/oasis/journey.js": "4b3aefe14d703aee38289b11ee7e1e3ebd06b69be7e847d166b83f20f128339b",
+    "src/data/opening/placements.js": "adbd008de121effb9f60d323882af190faf9a545ee4941a0830c126d451c82d1",
+    "src/data/__tests__/animalCare.test.js": "e5dddb540100125055114aab682009237d0645bc47f09e6c3c647d7ceb1d62a5",
+    "scripts/build-animal-care-assets.py": "20bab972adadd2d841b201668b374c23e88ef9cf8cff943acdc275930102a027",
+    "scripts/build-opening-assets.py": "166bfff64a1c879ea2ba5ed0230f5d909d6fca575557ece63944ca0eced7d0cb",
+    "scripts/build-opening.mjs": "f683eab7e1c46f26d6b281a8d5a321b47badd3c5c6c1aaf4104cebf06b2bb9cc",
+    "docs/stills/sprites.py": "e59d02ac953271216b259529d3dc44f95057c1b34c72f3819c6a50a88d4ff293",
+    "public/assets/opening/placements.json": "8c31176caa0f8c3adb018827865363e5925ae2f1127ec970553588ae5d5b8c00",
+    "docs/stills-complete-opening/states.json": "2cc18c8ec880f979dbe57bb88140deb96916bbd9eb0d5a943e634786bdbe5a90"
+  },
+  "registeredWordsUnchanged": 309,
+  "developmentModelsUnchanged": 691,
+  "nativeTrialCountUnchanged": 21,
+  "connectedPriorPlaces": 134,
+  "nativeSceneDefinitions": 140,
+  "newDistrictSceneIds": [
+    "farmland:animals:keepers-yard",
+    "farmland:animals:pasture-route",
+    "farmland:animals:feed-store",
+    "farmland:animals:stable",
+    "farmland:animals:care-room",
+    "farmland:animals:keeper-home"
+  ],
+  "newArtEntries": 35,
+  "originalGeneratedEntries": 31,
+  "derivedKenmiEntries": 4,
+  "newCastRows": 6,
+  "prior118RowsAndPixelsUnchanged": true,
+  "earlierArtHashesUnchanged": true,
+  "newNativeCellsPreserved": true,
+  "interiorFenceOpaquePixelsMatchNativeSource": true,
+  "actualMapAndArtDimensions": {
+    "keepersyard": [
+      72,
+      48
+    ],
+    "pastureroute": [
+      76,
+      48
+    ],
+    "animalfeedstore": [
+      30,
+      24
+    ],
+    "animalstable": [
+      34,
+      26
+    ],
+    "animalcareroom": [
+      30,
+      24
+    ],
+    "keeperhome": [
+      30,
+      24
+    ]
+  },
+  "artDimensionsAndHashes": {
+    "animal-care-araa": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-baqara": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "563faad28fd6d06c6a284cda981a452d4062b750374189abd04f7a7a6d9067bf",
+      "existing": "public/assets/kenmi/base/animals/cow/cow-01.png",
+      "original": null
+    },
+    "animal-care-card-care": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-card-repair": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5e0372aa87e84b7ba5f6387472161a3db8d962567ea877badcf58536bb303583",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-cow-idle": {
+      "dimensions": [
+        64,
+        32
+      ],
+      "sha256": "2e284b3f2eac6ae9e539510e80e85f78657eec4a5ed40496db9cf17c2e1d1185",
+      "existing": "public/assets/kenmi/base/animals/cow/cow-01.png",
+      "original": null
+    },
+    "animal-care-discovery-note": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "70cd9f224863baad9aec5199e3ca0cc47ca4d5f07bde8774dfe7d27bad8c4eec",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-family-action-care": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "7014c1888a69a32f2a525171611d813ab1ce811ef5e542d55bc3486970e63250",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-family-person-place": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "44bd98fa03c5f6e315c5c572bfaa82af58040295aaccb437d4cacd4fbf89f8d3",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-family-repair-action": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2bcdce57d8a45271b9e5a3226cdf46dc65678f2fbefcdd1645cceedab8ba25d8",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-family-repair-result": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "3af6f510ad8a6945de9348f521c6e5759eb7fcfa52d38511b52d9baf9ae2c433",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-gate-broken": {
+      "dimensions": [
+        64,
+        48
+      ],
+      "sha256": "612f30e414714d694f32d7f40d1f7a48e1d9f2499cd522b63df4922c26611308",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-gate-repaired": {
+      "dimensions": [
+        64,
+        48
+      ],
+      "sha256": "c3a2071ff35a8e5a55d7e9232200b1ba2ab46abc915706c4f312a6e1c48c023e",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-ghanam": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "255db8d998dc51d5c785a81311ad8935a991c682c05f59ea15bae24aa767f87f",
+      "existing": "public/assets/kenmi/base/animals/sheep/sheep-01.png",
+      "original": null
+    },
+    "animal-care-grass-patch": {
+      "dimensions": [
+        192,
+        128
+      ],
+      "sha256": "cdfa3a0480d366c2310589878d4b5d64fbefbacc3f6063b1b8682f42f7029639",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-held-kit": {
+      "dimensions": [
+        12,
+        10
+      ],
+      "sha256": "70912d2d8891fb0e441e02886effe2ac58e2faf27dffc79e6cc51fd09513ead7",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-held-water": {
+      "dimensions": [
+        8,
+        11
+      ],
+      "sha256": "adfcd7a39cfe7f440b58aa91b28d573db12628a6a5fdab19e23235b16b3184a5",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-maraa": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5cb7346e949341ac762a71e0fad7b12bd2759d59ad0073fe588db5dcb10f4c6e",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-muslah": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5e0372aa87e84b7ba5f6387472161a3db8d962567ea877badcf58536bb303583",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-pasture-sign": {
+      "dimensions": [
+        32,
+        48
+      ],
+      "sha256": "891d775beafefc6985799e625de22ea98e387439ebf67f06196670fdeae4ab44",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-plan-done": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "c30102e981d73d27a34be264ec98df773d1f79f49ab368d6251a39ca327e4eba",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-plan-open": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "41f615308ed07cfee8f33655e9baff8c0cd958bde55dc4d716c6e934202d1fda",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-plan-water": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "4c813a15407a056da4859746b6ff968f6a1bcd23429974beb775ff6ec9a5780b",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-raai": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-riaya": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-sheep-idle": {
+      "dimensions": [
+        64,
+        32
+      ],
+      "sha256": "be3c90b633509601a91cf7ed8c95b8c2811f3a3d39ed1506b457079717e63b7b",
+      "existing": "public/assets/kenmi/base/animals/sheep/sheep-01.png",
+      "original": null
+    },
+    "animal-care-tool-bench-0": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "30a190c5090b4f07454a437c917e2ddba0cacaaab72c02bd8741932d0d13cec5",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-tool-bench-1": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "f9c644ab06baa0d76ca00e42af7a817b5e4e9107770e80bf0593674b6049a5d8",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-trough-full": {
+      "dimensions": [
+        240,
+        48
+      ],
+      "sha256": "3ee6637d40f63682194ce4bb670a20577491f30d89e5e60fdddc292341c0d759",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-trough-low": {
+      "dimensions": [
+        240,
+        48
+      ],
+      "sha256": "4cffdda9708255d3fa60747600cd62f6bf8af41aa77bf9e57de9aadc27f1f9b0",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-uballigh": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5bb6c1d0db7501f16f78a55d20592055aa30f7d665441561fdc78044926eb243",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-ulahiz": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "49ccc095b2eb881a01e0056daff1190091f6ba330b70a15842ed1273dca81ef8",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-uslih": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "73034dbd67b81def1f9c51400b87c5944fe0d5aad40affa7208c82c70326bf11",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-water-store-0": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "1f0702e5a4c5a540c6b56e477f227ef65c5efda4c3c16a3c85409c38b9f248e7",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-water-store-1": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "99b227db4c31bd9e1b4ee8878e8f7ab883230d6fc06800b0a79c9c2e41cd73a3",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    },
+    "animal-care-water-store-2": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "9c5357007dd6b4830d779ad82b8b6876ec735de39af7e76244848e02b1cfc581",
+      "existing": null,
+      "original": "scripts/build-animal-care-assets.py"
+    }
+  },
+  "sharedStillCount": 743,
+  "newSharedStills": 35,
+  "validatedStateRecipes": [
+    "animal-care-water-assigned",
+    "animal-care-water-stock-left",
+    "animal-care-keeper-water-at-site",
+    "animal-care-trough-filled",
+    "animal-care-trough-checked",
+    "animal-care-kit-assigned",
+    "animal-care-kit-stock-left",
+    "animal-care-keeper-kit-at-site",
+    "animal-care-gate-repaired",
+    "animal-care-reported",
+    "animal-care-personal-repair"
+  ],
+  "stillHashes": {
+    "keepersyard-full.png": "c047789424f7efa591562b63cd5037a3bbb526a8a594d9863c706c27a7cdde02",
+    "keepersyard-phone.png": "541a2e6c43600c826286bf99d404171d1156437e56a113229eaba6595233395b",
+    "keepersyard-laptop.png": "c0418797a7686c3713194dd992f84ff741ef9e09a1186c5e581371b3da9ba91a",
+    "keepersyard-monitor.png": "8555938976e3eeb430db94c18ec0d042348beb314faf81f07b5b9fa5d1c84a7d",
+    "pastureroute-full.png": "4c632470e27eb9c0148438a10c280f6f628dacf4d84f7631e4edb3fa1fb0de29",
+    "pastureroute-phone.png": "db0654c6a71f65ec76ae883225811756ef48fcfc9fd43672e17796644305b56b",
+    "pastureroute-laptop.png": "dc61a9cd6e2507f30858905fe4125f9b8afda21a0552aadbc7dce313f6378842",
+    "pastureroute-monitor.png": "66f7424bce9e45d477eba0028f67ced44b5551ac8e05bb9590dcf5c6665d8a7c",
+    "animalfeedstore-full.png": "312b4135573a1b4dca085b222f264d10ff68d9101c7fe50d8303db9ce82b61c9",
+    "animalfeedstore-phone.png": "084f968c5aee82669000553efda23e860fd3bd62062adb85dbf2bc88e0917bb3",
+    "animalfeedstore-laptop.png": "13b963b8c69f878f0f146076082556804b852cbc7d131a0a6920d682d9b90147",
+    "animalfeedstore-monitor.png": "0ce307ba23103ecbff4b7881fa1ea784920e102e044a46e3a4785cdb96c0c200",
+    "animalstable-full.png": "b649624ca568df4d361b50d082771b1c69c1531c9f20286793dac6e4c7eccabc",
+    "animalstable-phone.png": "edb0c62e658f5bf2eda3f24a951f1cb1bfd52eb44afd3c3e8c9d4743e4216ba3",
+    "animalstable-laptop.png": "d499aff2d3784665bfc7e9222ad4145aeb77a9dd46f8b7a3b13bc9e175d1d5e9",
+    "animalstable-monitor.png": "7a51a530796b1426a9ff6b55a52fc52f9d4e20bbd8be38aa5f30d8bf8cafa367",
+    "animalcareroom-full.png": "ae7f3f4390413f592ea9804552d45fc0fae3d9afd735e3138ab2f7223f22a523",
+    "animalcareroom-phone.png": "18ddd4a361f11c42b3b5823d2a1c47120493f7b053e2d4d09ab5e08d80a28fc5",
+    "animalcareroom-laptop.png": "4a25c2ec9cabf444328beaf77f7bb7393926845fa401cd807693d42bad935f18",
+    "animalcareroom-monitor.png": "51c8906f2ae1d99053d1c3b877c9e3f9cdcc370cc5e186c0a46f5d5e146b2b1a",
+    "keeperhome-full.png": "be097711cdfd0e37ef936b8d0f37d1a26e22c47046867f43cf30bbf2356c9ab4",
+    "keeperhome-phone.png": "8aca52e0509f6ffbd2b76ffbac83c614585fc6b758029bb6dbafbcb7179a7367",
+    "keeperhome-laptop.png": "7c1b26ea8feb1c525fe70012116d389449633359aa6ca711ac005189c27889e0",
+    "keeperhome-monitor.png": "b67a57d697cbb20bb6d95f3edd643807567e2a060d01a2b8c2a3630defa5f08d",
+    "animal-care-water-assigned-laptop.png": "57647b5036d1ea88a9bfcb6dd5dbfaa7ea1ca93cfb8d2b37b6d7d305b290fff5",
+    "animal-care-water-stock-left-laptop.png": "654ae5ff0d72a7b5c19b4081a82c87a6c941290597935df8e31ed7f2794d0422",
+    "animal-care-keeper-water-at-site-laptop.png": "5fcf3476dd057d1886cad26407f0babd2704871196800d047d3707490e011de9",
+    "animal-care-trough-filled-laptop.png": "d96a16143e4b334f18deab1114a06ada0a8a2442dccf62c7c5733be1323aeedc",
+    "animal-care-trough-checked-laptop.png": "d96a16143e4b334f18deab1114a06ada0a8a2442dccf62c7c5733be1323aeedc",
+    "animal-care-kit-assigned-laptop.png": "4a25c2ec9cabf444328beaf77f7bb7393926845fa401cd807693d42bad935f18",
+    "animal-care-kit-stock-left-laptop.png": "4eefbedf23066c8549bd02a1440a4b21a39c71c2f1cde23966448ac886a024ec",
+    "animal-care-keeper-kit-at-site-laptop.png": "98dcae3f3665ffe45f9528b7cfd1935ddc5238f487dcfa0f257e6554a2b95bee",
+    "animal-care-gate-repaired-laptop.png": "a5d9b72b1ae215f810e34d69a2f112fdb40d8e4d0dbbfc0f4b0409ba13d7f111",
+    "animal-care-reported-laptop.png": "546c5370dd6228c4ade92bb20a4c049499101fbfa87d824d913ade7d669be953",
+    "animal-care-personal-repair-laptop.png": "24c86a5462e2206802efdb69548865f33061b56a3ca1813ace122a53f18e2da9"
+  },
+  "checks": {
+    "animalCare": 26,
+    "total": 127,
+    "files": 8,
+    "exitCode": 0,
+    "logSha256": "7cfab30b1b97e8e93ebd1a2a65aa264711f91a32e53c64cb7fa5e4aaf4f7803e"
+  },
+  "rootBuild": {
+    "id": "6584bc4048a6",
+    "precacheFiles": 3754,
+    "exitCode": 0,
+    "logSha256": "e6154a7941f3577e78583f089a45634c569bfeff8cc8e987e597707d1a2c80ba",
+    "publicBrowserProof": false
+  },
+  "finalRender": {
+    "exitCode": 0,
+    "afterBuildConfirmedTerminal": true,
+    "logSha256": "c3cbdefe44256c2d546288f78b6148bff6d2d8d1c02af56e3a1f84ffab2cb75f"
+  },
+  "stageProjectionsAreNotWalkingEvidence": true,
+  "sceneAndVoiceHumanReview": "pending",
+  "kenmiWebUseConfirmation": "pending per existing licence record",
+  "candidateDefinitionsUnregistered": 10,
+  "unchangedReusedDefinitions": 10,
+  "originalModelsUnvoiced": 28,
+  "controlsConnected": false,
+  "normalForwardGateConnected": false,
+  "normalAndDemoBrowserJourney": "not run",
+  "newDownloadPurchasePaidVoice": false,
+  "releaseReady": false
+}

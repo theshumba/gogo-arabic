@@ -6449,5 +6449,547 @@
       }
     },
     "carryingOrchard": "grapes"
+  },
+  "animal-care-water-assigned": {
+    "map": "animalfeedstore",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "dispatch",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [],
+        "worked": [],
+        "verified": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-water-stock-left": {
+    "map": "animalfeedstore",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "working",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water"
+        ],
+        "worked": [],
+        "verified": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-keeper-water-at-site": {
+    "map": "pastureroute",
+    "player": {
+      "x": 37,
+      "y": 25,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "working",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water"
+        ],
+        "worked": [],
+        "verified": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-trough-filled": {
+    "map": "pastureroute",
+    "player": {
+      "x": 37,
+      "y": 25,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "checking",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water"
+        ],
+        "worked": [
+          "water"
+        ],
+        "verified": [],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-trough-checked": {
+    "map": "pastureroute",
+    "player": {
+      "x": 37,
+      "y": 25,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "returning",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water"
+        ],
+        "worked": [
+          "water"
+        ],
+        "verified": [
+          "water"
+        ],
+        "reports": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-kit-assigned": {
+    "map": "animalcareroom",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "dispatch",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water",
+          "gate"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water"
+        ],
+        "worked": [
+          "water"
+        ],
+        "verified": [
+          "water"
+        ],
+        "reports": [
+          "water"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-kit-stock-left": {
+    "map": "animalcareroom",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "working",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water",
+          "gate"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water",
+          "gate"
+        ],
+        "worked": [
+          "water"
+        ],
+        "verified": [
+          "water"
+        ],
+        "reports": [
+          "water"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-keeper-kit-at-site": {
+    "map": "animalstable",
+    "player": {
+      "x": 16,
+      "y": 18,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "working",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water",
+          "gate"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water",
+          "gate"
+        ],
+        "worked": [
+          "water"
+        ],
+        "verified": [
+          "water"
+        ],
+        "reports": [
+          "water"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-gate-repaired": {
+    "map": "animalstable",
+    "player": {
+      "x": 16,
+      "y": 18,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "checking",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water",
+          "gate"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water",
+          "gate"
+        ],
+        "worked": [
+          "water",
+          "gate"
+        ],
+        "verified": [
+          "water"
+        ],
+        "reports": [
+          "water"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-reported": {
+    "map": "keepersyard",
+    "player": {
+      "x": 32,
+      "y": 23,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "reported",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water",
+          "gate"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water",
+          "gate"
+        ],
+        "worked": [
+          "water",
+          "gate"
+        ],
+        "verified": [
+          "water",
+          "gate"
+        ],
+        "reports": [
+          "water",
+          "gate"
+        ],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "animal-care-personal-repair": {
+    "map": "keeperhome",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "animalCare": {
+        "phase": "reported",
+        "inspected": [
+          "sheep-trough",
+          "pasture-sign",
+          "water-store",
+          "stable-gate",
+          "cow-pen",
+          "repair-bench"
+        ],
+        "confirmed": [
+          "water",
+          "gate"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "collected": [
+          "water",
+          "gate"
+        ],
+        "worked": [
+          "water",
+          "gate"
+        ],
+        "verified": [
+          "water",
+          "gate"
+        ],
+        "reports": [
+          "water",
+          "gate"
+        ],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "repair",
+        "discovery": false,
+        "attempts": []
+      }
+    }
   }
 }

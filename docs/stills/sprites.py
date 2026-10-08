@@ -894,3 +894,14 @@ for _new,_old,_skin,_head,_orchard_extras,_cloth,_shade in [
     ('orchard_najat','farm_rahma','medium','khimar',['khimar','pin'],(150,119,156),(96,73,104)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_orchard_extras,g=_cloth,G=_shade,child=False)
+
+# Appended keeper costumes preserve all prior native cast rows and their pixels.
+for _new,_old,_skin,_head,_animal_extras,_cloth,_shade in [
+    ('animal_yahya','orchard_salih','dark','turban',['imamah_tail','belt'],(147,116,90),(95,67,48)),
+    ('animal_sumayya','orchard_dalia','tan','khimar',['khimar','pin'],(111,146,128),(65,97,80)),
+    ('animal_ayman','orchard_husam','deep','kufi',['pattern','belt'],(179,150,98),(116,90,53)),
+    ('animal_dawud','orchard_fouad','medium','ghutra',['front','belt'],(128,142,163),(76,88,110)),
+    ('animal_ruqayya','orchard_asma','light','shayla',['tail','pin'],(158,111,137),(101,66,88)),
+    ('animal_lubna','orchard_najat','dark','hijab',['pattern','pin'],(132,124,168),(78,70,115)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_animal_extras,g=_cloth,G=_shade,child=False)

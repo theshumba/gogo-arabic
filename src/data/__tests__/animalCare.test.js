@@ -3,6 +3,8 @@ import {freshOasisJourney,validateOasisJourney} from '../oasis/journey.js';
 import {NATIVE_WORDS} from '../oasis/roadCurriculum.js';
 import {ANIMAL_CARE_WORDS,ANIMAL_CARE_DISTRICT,ANIMAL_CARE_STUDY} from '../oasis/animalCareCurriculum.js';
 import {ANIMAL_CARE_LINES,ANIMAL_CARE_CASES,ANIMAL_CARE_INSPECTIONS,ANIMAL_CARE_READING,freshAnimalCare,animalCareCase,animalCareTurn,applyAnimalCareEvent,validateAnimalCare,animalCareSupply,animalCareCargo,animalCareCondition,writtenAnimalCareReply,animalCareObjective} from '../oasis/animalCare.js';
+import {ANIMAL_CARE_IDS,ANIMAL_CARE_CAST,ANIMAL_CARE_ART,ANIMAL_CARE_GRIPS,ANIMAL_CARE_KIT_GRIPS,ANIMAL_CARE_WORKER_STATIONS} from '../oasis/animalCarePlaces.js';
+import {getOpeningMap,openingBlocked,OPENING_PLACEMENTS} from '../opening/placements.js';
 let nonce=0;
 const emit=(s,e,demo=false)=>{applyAnimalCareEvent(s,e,demo);expect(validateAnimalCare(s)).toEqual(s);return s;};
 const observed=()=>{const s=freshAnimalCare();emit(s,{type:'start'});ANIMAL_CARE_INSPECTIONS.forEach(i=>emit(s,{type:'inspect',...i}));return s;};
@@ -127,5 +129,59 @@ describe('Animal care observation and checked keeper response groundwork',()=>{
   const s=freshAnimalCare();expect(animalCareObjective('keepersyard',s)).toContain('Meet');expect(animalCareObjective('sortingyard',s)).toBe(null);
   for(const id of ['observe','water-plan','water','gate-plan','work']){emit(s,{type:'skip',id},true);expect(animalCareObjective('keepersyard',s)).toBeTruthy();}
   expect(animalCareObjective('animalstable',s,{animalCarePassed:true})).toContain('remembers');
+ });
+});
+
+describe('Animal care shared native scene construction',()=>{
+ it('preserves six stable IDs, appends six distinct faceless cast rows and distinguishes original art from native cuts',()=>{
+  expect(Object.values(ANIMAL_CARE_IDS)).toEqual(['keepers-yard','pasture-route','feed-store','stable','care-room','keeper-home'].map(id=>'farmland:animals:'+id));
+  expect(OPENING_PLACEMENTS.peopleRows.slice(118).map(id=>OPENING_PLACEMENTS.castKeys[id])).toEqual(ANIMAL_CARE_CAST.map(p=>p[2]));
+  expect(Object.keys(ANIMAL_CARE_ART)).toHaveLength(35);expect(Object.values(ANIMAL_CARE_ART).filter(a=>a.original)).toHaveLength(31);
+  expect(Object.values(ANIMAL_CARE_ART).filter(a=>a.existing)).toHaveLength(4);
+  expect(ANIMAL_CARE_ART['animal-care-sheep-idle'].nativeCells).toEqual([[0,0,32,32],[32,0,32,32]]);
+ });
+ it('reaches every control and person from the compiled dry start and every portal lands safely',()=>{
+  for(const id of Object.keys(ANIMAL_CARE_IDS)){
+   const map=getOpeningMap(id),q=[[map.start.x,map.start.y]],seen=new Set(q.map(([x,y])=>x+','+y));
+   expect(openingBlocked(map,map.start.x,map.start.y),id+' start').toBe(false);
+   for(let i=0;i<q.length;i++)for(const[dx,dy]of [[1,0],[-1,0],[0,1],[0,-1]]){const[x,y]=q[i],nx=x+dx,ny=y+dy,key=nx+','+ny;if(!seen.has(key)&&!openingBlocked(map,nx,ny)){seen.add(key);q.push([nx,ny]);}}
+   for(const target of [...map.interactions.filter(o=>o.activity||o.warp),...map.people]){
+    const b=target.bounds||{x:target.x,y:target.y,width:1,height:1};
+    expect(q.some(([x,y])=>Math.max(b.x-x,0,x-(b.x+b.width-1))+Math.max(b.y-y,0,y-(b.y+b.height-1))<=1),id+':'+target.id).toBe(true);
+    if(target.warp)expect(openingBlocked(getOpeningMap(target.warp.to),target.warp.x,target.warp.y),id+':'+target.id+' arrival').toBe(false);
+   }
+   for(const sprite of map.sprites.filter(s=>s.supportId))expect(map.supports.some(s=>s.id===sprite.supportId)).toBe(true);
+  }
+ });
+ it('puts work stations on dry object-free squares and its workers beside their actual controls',()=>{
+  for(const stations of Object.values(ANIMAL_CARE_WORKER_STATIONS))for(const name of ['home','source','site']){
+   const p=stations[name],map=getOpeningMap(p.map);expect(openingBlocked(map,p.x,p.y,false),stations.person+':'+name).toBe(false);
+  }
+  const s=agree(observed());
+  for(const step of [()=>{},collect,work,verify,report]){
+   step(s);
+   for(const id of Object.keys(ANIMAL_CARE_IDS))for(const person of getOpeningMap(id,{},null,undefined,{animalCare:s}).people)expect(openingBlocked(getOpeningMap(id),person.x,person.y,false),id+':'+person.id).toBe(false);
+  }
+ });
+ it('projects contained trough changes and gate repair without removing the pen collision',()=>{
+  const s=agree(observed()),low=getOpeningMap('pastureroute',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-trough');
+  expect(low).toMatchObject({asset:'animal-care-trough-low',width:80,height:48,frames:3,animated:true});collect(s);work(s);
+  expect(getOpeningMap('pastureroute',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-trough').asset).toBe('animal-care-trough-full');
+  const before=getOpeningMap('animalstable');verify(s);report(s);agree(s);collect(s);work(s);
+  const after=getOpeningMap('animalstable',{},null,undefined,{animalCare:s});expect(after.sprites.find(p=>p.objectId==='animal-care-stable-gate').asset).toBe('animal-care-gate-repaired');
+  expect(after.collision).toEqual(before.collision);expect(openingBlocked(after,10,16,false)).toBe(true);
+ });
+ it('projects derived stock, one native worker cargo and its receiving consequence from the same saved state',()=>{
+  const s=collect(agree(observed()));
+  expect(getOpeningMap('animalfeedstore',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-water-store').asset).toBe('animal-care-water-store-1');
+  const map=getOpeningMap('pastureroute',{},null,undefined,{animalCare:s}),cargo=map.sprites.filter(p=>p.carrierId);expect(cargo).toHaveLength(1);expect(cargo[0]).toMatchObject({asset:'animal-care-held-water',width:8,height:11,carrierId:'sumayyaherder'});
+  expect(getOpeningMap('animalfeedstore',{},null,undefined,{animalCare:s}).people.some(p=>p.id==='sumayyaherder')).toBe(false);expect(map.people.some(p=>p.id==='sumayyaherder')).toBe(true);
+  work(s);expect(getOpeningMap('pastureroute',{},null,undefined,{animalCare:s}).sprites.some(p=>p.carrierId)).toBe(false);
+ });
+ it('uses distinct native supply grids and directional frame grips rather than scaled word icons',()=>{
+  expect(ANIMAL_CARE_ART['animal-care-held-water']).toMatchObject({w:8,h:11});expect(ANIMAL_CARE_ART['animal-care-held-kit']).toMatchObject({w:12,h:10});
+  expect(Object.keys(ANIMAL_CARE_GRIPS)).toEqual(['down','left','right','up']);for(const grips of Object.values({...ANIMAL_CARE_GRIPS,...Object.fromEntries(Object.entries(ANIMAL_CARE_KIT_GRIPS).map(([dir,frames])=>[dir+'kit',frames]))})){expect(grips.map(g=>g.frame)).toEqual([0,1,2,3]);expect(grips.every(g=>Number.isInteger(g.x)&&Number.isInteger(g.y)&&['front','behind'].includes(g.layer))).toBe(true);}
+  const s=freshAnimalCare();expect(getOpeningMap('keepersyard',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-plan-board').asset).toBe('animal-care-plan-open');emit(s,{type:'skip',id:'work'},true);emit(s,{type:'personal',id:'repair'});
+  expect(getOpeningMap('keepersyard',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-plan-board').asset).toBe('animal-care-plan-done');expect(getOpeningMap('keeperhome',{},null,undefined,{animalCare:s}).sprites.find(p=>p.objectId==='animal-care-personal-card').asset).toBe('animal-care-card-repair');
  });
 });
