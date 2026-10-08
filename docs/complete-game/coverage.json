@@ -113,12 +113,18 @@
         "savedStateViews": 21,
         "runtimeRegisteredPlaces": 6,
         "browserJourneys": 2,
-        "evidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+        "evidence": "docs/complete-game/bedouin-welcome-camera-build-evidence.json",
         "nativeLanguageReview": "pending",
         "ownerSceneReview": "not inferred from source",
         "releaseReady": false,
         "normalBrowserJourneys": 3,
-        "historicalPhysicalEvidence": "docs/complete-game/bedouin-welcome-physical-evidence.json"
+        "historicalPhysicalEvidence": "docs/complete-game/bedouin-welcome-physical-evidence.json",
+        "historicalPublicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+        "normalEvidence": [
+          "docs/complete-game/bedouin-welcome-reader-evidence.json",
+          "docs/complete-game/bedouin-welcome-letters-evidence.json",
+          "docs/complete-game/bedouin-welcome-beginner-evidence.json"
+        ]
       }
     },
     {
@@ -417,7 +423,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_oasis",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           }
         ]
       },
@@ -437,7 +443,7 @@
             "targetZone": "oasis_village",
             "targetEntry": "from_library",
             "label": "Oasis Village",
-            "labelArabic": "\u0648\u0627\u062d\u064e\u0629 \u0627\u0644\u062d\u064f\u0631\u0648\u0641"
+            "labelArabic": "واحَة الحُروف"
           },
           {
             "id": "library-to-marketplace",
@@ -449,7 +455,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_library",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           }
         ]
       },
@@ -470,7 +476,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_marketplace",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           },
           {
             "id": "market-to-farmland",
@@ -482,7 +488,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_marketplace",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           }
         ]
       },
@@ -504,7 +510,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_farmland",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           },
           {
             "id": "farm-to-bedouin",
@@ -516,7 +522,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_farmland",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           }
         ]
       },
@@ -538,7 +544,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_bedouin",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           },
           {
             "id": "bedouin-to-mountain",
@@ -550,7 +556,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_bedouin",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           }
         ]
       },
@@ -572,7 +578,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_mountain",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           },
           {
             "id": "mountain-to-port",
@@ -584,7 +590,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_mountain",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       },
@@ -606,7 +612,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_port",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           },
           {
             "id": "port-to-palace",
@@ -618,7 +624,7 @@
             "targetZone": "royal_palace",
             "targetEntry": "from_port",
             "label": "Royal Palace",
-            "labelArabic": "\u0627\u0644\u0642\u064e\u0635\u0631 \u0627\u0644\u0645\u064e\u0644\u064e\u0643\u064a"
+            "labelArabic": "القَصر المَلَكي"
           }
         ]
       },
@@ -640,7 +646,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_palace",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       }
@@ -1738,7 +1744,7 @@
     "sourceSceneCount": 158,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "158 native places source-connected, including six Camp welcome places. Public Camp demo completes either selected guest; normal Camp profiles remain pending. Full regional life, review and later content remain unfinished.",
+    "runtime": "158 native places source-connected, including six Camp welcome places. Public Camp demo completes either selected guest; all three normal Camp profiles are recorded. Full regional life, review and later content remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -6306,7 +6312,7 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
     "modelVoice": "861 registered generated Majed development entries. Qualified/native recordings and review remain pending.",
@@ -7084,7 +7090,7 @@
       "newDevelopmentModels": 42,
       "newDevelopmentClips": 48,
       "save": "bounded additive oasisJourney.campWelcome",
-      "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-welcome-camera-build-evidence.json",
       "normalProfiles": {
         "reader": "recorded",
         "letters": "recorded",
@@ -7103,14 +7109,15 @@
         "docs/complete-game/bedouin-welcome-beginner-evidence.json"
       ],
       "camera": "Measured guidance card inset for Camp only; native pixel zoom and earlier place centres preserved.",
-      "publicCameraCorrectionEvidence": "pending; earlier public proof remains a separate source snapshot",
+      "publicCameraCorrectionEvidence": "docs/complete-game/bedouin-welcome-camera-build-evidence.json",
       "allThreeNormalRuntimeDriverHashSetsIdentical": true,
-      "normalProfileLimits": "Actual same-profile four-page Farmland checkpoints with inherited earlier campaign/letter fixtures; current six new lessons and twenty delayed recalls/trial answers. Reader and letter-aware use reading and three familiar writes; beginner uses listening and selected replies throughout. Media ends/recall clock controlled; optional microphone configured but not invoked."
+      "normalProfileLimits": "Actual same-profile four-page Farmland checkpoints with inherited earlier campaign/letter fixtures; current six new lessons and twenty delayed recalls/trial answers. Reader and letter-aware use reading and three familiar writes; beginner uses listening and selected replies throughout. Media ends/recall clock controlled; optional microphone configured but not invoked.",
+      "historicalPublicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "158 native places source-connected. Camp public demo records both guests on the earlier camera source; all three fresh normal Camp continuations now pass after the phone tent-exit correction, preserving their earlier journeys and four pages. Corrected public-camera proof remains pending. Earlier scholar/Harvest proofs remain historical source snapshots; the complete campaign remains unfinished.",
+    "campaignIntegration": "158 native places source-connected; public Camp welcome demo recorded for both guests; Camp normal profile journeys are recorded for reader, letter-aware and listening beginner. Earlier Farmland scholar and Harvest normal/public proofs remain separate historical source snapshots; wider full campaign integration remains unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

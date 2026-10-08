@@ -4207,8 +4207,13 @@
         "farmlandMasterPassed"
       ],
       "nativePageRequired": "farmland",
-      "normalBrowserEvidence": "docs/complete-game/bedouin-welcome-reader-evidence.json",
-      "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
+      "normalBrowserEvidence": [
+        "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "docs/complete-game/bedouin-welcome-beginner-evidence.json"
+      ],
+      "publicEvidence": "docs/complete-game/bedouin-welcome-camera-build-evidence.json",
+      "historicalPublicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
     },
     {
       "from": "mountain_village:arrival:step-square",
@@ -11297,11 +11302,11 @@
       ],
       "nativeWords": 20,
       "nextDistrictNativeConnected": false,
-      "normalBrowserEvidence": {
-        "reader": "docs/complete-game/bedouin-welcome-reader-evidence.json",
-        "letters": "docs/complete-game/bedouin-welcome-letters-evidence.json",
-        "beginner": "docs/complete-game/bedouin-welcome-beginner-evidence.json"
-      },
+      "normalBrowserEvidence": [
+        "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "docs/complete-game/bedouin-welcome-beginner-evidence.json"
+      ],
       "humanReview": "pending",
       "releaseReady": false
     },
@@ -11320,14 +11325,15 @@
       "familiarWrites": 3,
       "physicalWork": "measured maker/selected guest routes, shared-clock shade stages and separate report",
       "supportedComparisons": 4,
-      "normalBrowserEvidence": {
-        "reader": "docs/complete-game/bedouin-welcome-reader-evidence.json",
-        "letters": "docs/complete-game/bedouin-welcome-letters-evidence.json",
-        "beginner": "docs/complete-game/bedouin-welcome-beginner-evidence.json"
-      },
-      "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+      "normalBrowserEvidence": [
+        "docs/complete-game/bedouin-welcome-reader-evidence.json",
+        "docs/complete-game/bedouin-welcome-letters-evidence.json",
+        "docs/complete-game/bedouin-welcome-beginner-evidence.json"
+      ],
+      "publicEvidence": "docs/complete-game/bedouin-welcome-camera-build-evidence.json",
       "humanReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "historicalPublicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
     },
     {
       "id": "bedouin_camp:herds:trial",
