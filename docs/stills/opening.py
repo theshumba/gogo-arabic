@@ -26,11 +26,15 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
         for sprite in definition['sprites']:
             if state.get('harvestWorkerPose') and sprite.get('carrierId') == state['harvestWorkerPose']['person']: continue
             art = Image.open(ART / f"{sprite['asset']}.png").convert('RGBA')
-            if sprite['frames'] > 1: art = art.crop((0, 0, sprite['width'], sprite['height']))
+            if sprite['frames'] > 1:
+                native_frame = sprite.get('nativeFrame', 0)
+                assert isinstance(native_frame, int) and 0 <= native_frame < sprite['frames']
+                art = art.crop((native_frame * sprite['width'], 0, (native_frame + 1) * sprite['width'], sprite['height']))
             items.append((sprite['depth'], sprite['x'], sprite['y'], art))
         people = Image.open(ART / 'people.png').convert('RGBA')
         def person(frame): return people.crop(((frame % 16) * 16, (frame // 16) * 24, (frame % 16 + 1) * 16, (frame // 16 + 1) * 24))
         worker_carry = None
+        saved_carries = []
         for npc in definition['people']:
             pose = state.get('harvestWorkerPose')
             npc_frame = npc['frame']
@@ -46,6 +50,13 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
             if npc.get('poseAsset'):
                 npc_art=Image.open(ART / (npc['poseAsset']+'.png')).convert('RGBA')
                 frame_index=npc.get('poseFrame',0);npc_art=npc_art.crop((frame_index*16,0,(frame_index+1)*16,24))
+            if npc.get('carryAsset'):
+                held = Image.open(ART / (npc['carryAsset']+'.png')).convert('RGBA')
+                held_grip = npc['carryGrip']
+                hx, hy = npc['xPx']+held_grip['x'], npc['yPx']+held_grip['y']
+                assert held_grip['layer'] in ('front', 'behind')
+                items.append((npc['depth']+(1 if held_grip['layer']=='front' else -1),hx,hy,held))
+                saved_carries.append({'name': npc['name']+' carries feed', 'kind': npc['carryAsset'], 'x': hx/16, 'y': hy/16, 'w': held.width/16, 'h': held.height/16, 'note': 'saved native cargo; '+npc['dir']+'; '+held_grip['layer']})
             items.append((npc['depth'], npc['xPx'], npc['yPx'], npc_art))
         start = state['player']; direction = start.get('dir', 'down')
         frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]
@@ -70,6 +81,7 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
             things += [{'name': item['id'], 'kind': item['kind'], 'x': item['x'], 'y': item['y'], 'w': item.get('w', 1), 'h': item.get('h', 1), 'note': f"shared ground bounds; jump={item.get('jumpDirection', 'none')}"} for item in definition['interactions'] if item.get('ground') or item['kind'] in ('channel', 'garden', 'bridge')]
             things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'+('; pose='+npc['poseAsset']+'; frame='+str(npc.get('poseFrame',0)) if npc.get('poseAsset') else '')} for npc in definition['people']]
             if worker_carry: things.append(worker_carry)
+            things += saved_carries
             things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
             if state.get('carryingWorkshops') or state.get('carryingOrchard') or state.get('carryingFarm') or state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
                 things.append({'name': f'carried {asset}', 'kind': asset, 'x': (player_x + grip['x']) / 16, 'y': (player_y + grip['y']) / 16, 'w': data['assets'][asset]['w'] / 16, 'h': data['assets'][asset]['h'] / 16, 'note': f"Amal's {direction} grip; {grip['layer']}"})

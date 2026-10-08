@@ -8,7 +8,9 @@ def generate(data, art_root):
     dest=Path(art_root);dest.mkdir(parents=True,exist_ok=True);p=data['palette']
     for key,meta in data['assets'].items():
         if not key.startswith('camp-herds-'):continue
-        if meta.get('crop'):
+        if meta.get('derive'):
+            x,y,w,h=meta['nativeCrop'];im=Image.open(dest/('camp-herds-'+meta['derive']+'.png')).convert('RGBA').crop((x,y,x+w,y+h))
+        elif meta.get('crop'):
             x,y,w,h=meta['crop'];im=Image.open(ROOT/meta['source']).convert('RGBA').crop((x,y,x+w,y+h))
             if meta.get('flipCells'):
                 flipped=Image.new('RGBA',im.size);cw=meta['cellWidth']
@@ -69,6 +71,17 @@ def generate(data, art_root):
                     d.ellipse((5,5,14,10),fill=p['leaf']);d.line((10,10,10,15),fill=p['woodSide'])
                     d.polygon([(18,14),(21,10),(26,11),(28,15)],fill=p['channelShade'],outline=p['woodInk'])
                     d.line((4,19,27,19),fill=p['woodGrain'])
+                elif name in ('near-card','far-card'):
+                    # A location diagram, never newly drawn animal art.
+                    d.ellipse((4,4,12,9),fill=p['leaf']);d.line((8,9,8,17),fill=p['woodSide'])
+                    x=14 if name=='near-card' else 25
+                    box((x,12,x+3,17),'clothGreen');d.line((11,19,x+2,19),fill=p['woodGrain'])
+                elif name in ('similar-card','different-card'):
+                    for x in (4,19):box((x,5,x+8,17),'clothGreen');mark(x+2,7,'square' if x==19 and name=='different-card' else 'triangle',4)
+                elif name=='follow-card':
+                    for x,y in ((6,10),(20,4)):
+                        box((x+1,y,x+3,y+3),'clothWhite','woodInk');box((x,y+4,x+4,y+10),'clothGreen','woodInk')
+                    d.line((12,16,17,8),fill=p['woodGrain']);d.line((14,8,17,8,17,11),fill=p['woodGrain'])
                 else:raise AssertionError('Missing herd grid: '+name)
         assert im.size==(meta['w'],meta['h']) and im.getbbox(),key
         im.save(dest/(key+'.png'))

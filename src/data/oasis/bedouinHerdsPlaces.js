@@ -10,9 +10,13 @@ export const BEDOUIN_HERDS_ART=Object.fromEntries([
  ...['route-slip','group-record-open','group-record-done','keeper-notice','comparison-card'].map(id=>[id,{w:32,h:24,original:builder}]),
  ['route-board',{w:48,h:64,original:builder}],['feed-rack-full',{w:64,h:48,original:builder}],['feed-rack-used',{w:64,h:48,original:builder}],
  ...['empty','full','used'].map(id=>['trough-'+id,{w:80,h:32,original:builder}]),
+ ...['near-card','far-card','similar-card','different-card','follow-card'].map(id=>[id,{w:32,h:24,original:builder}]),
+ ['held-feed',{w:13,h:16,original:builder,derive:'feed-rack-full',nativeCrop:[2,2,13,16]}],
+ ['group-image',{w:96,h:32,source:'public/assets/kenmi/desert/animals/camel/camel-1.png',crop:[0,0,96,32],licence:'existing documented Kenmi desert animals; web-use confirmation pending'}],
  // Inspected native 48x32 cells. Row 1 is six side-facing walking poses.
  ...['left','right'].flatMap(dir=>[['camel-idle-'+dir,{w:96,h:32,source:'public/assets/kenmi/desert/animals/camel/camel-1.png',crop:[0,0,96,32],flipCells:dir==='right',cellWidth:48,frames:2,licence:'existing documented Kenmi desert animals'}],['camel-walk-'+dir,{w:288,h:32,source:'public/assets/kenmi/desert/animals/camel/camel-1.png',crop:[0,32,288,32],flipCells:dir==='right',cellWidth:48,frames:6,licence:'existing documented Kenmi desert animals'}]]),
 ].map(([id,meta])=>['camp-herds-'+id,meta]));
+export const BEDOUIN_HERDS_FEED_GRIPS=Object.fromEntries(['down','left','right','up'].map(dir=>[dir,[0,1,2,3].map(frame=>({x:dir==='left'?-7:dir==='right'?9:dir==='up'?-6:10,y:dir==='up'?8:9,layer:dir==='up'?'behind':'front',frame}))]));
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(row=>row.replaceAll('p','='));
 const person=(id,x,y,activity,dir='left')=>({id,x,y,dir,activity});
 const rug=(id,x,y,w=4,h=2,colour='green')=>({id,kind:'rug',x,y,w,h,colour,ground:true,solid:false});
@@ -25,7 +29,10 @@ export const BEDOUIN_HERDS_GROUPS={
  tree:{marker:'triangle',landmark:'tree',home:{map:'grazingroute',x:26,y:20,dir:'right'},water:{map:'waterstop',x:30,y:20,dir:'right'},members:['herds-tree-front','herds-tree-back']},
  rock:{marker:'square',landmark:'rock',home:{map:'grazingroute',x:26,y:30,dir:'right'},water:{map:'waterstop',x:30,y:30,dir:'right'},members:['herds-rock-front','herds-rock-back']},
 };
-export const BEDOUIN_HERDS_STATIONS={keeper:{person:'rafiherdkeeper',home:{map:'herdgate',x:27,y:25,dir:'left'}},herder:{person:'sahlaherder',home:{map:'grazingroute',x:35,y:14,dir:'left'}},waterkeeper:{person:'suadwaterkeeper',home:{map:'waterstop',x:43,y:25,dir:'left'}}};
+export const BEDOUIN_HERDS_STATIONS={keeper:{person:'rafiherdkeeper',home:{map:'herdgate',x:27,y:25,dir:'left'}},herder:{person:'sahlaherder',home:{map:'grazingroute',x:35,y:14,dir:'left'},source:{map:'feedshelter',x:8,y:9,dir:'up'}},waterkeeper:{person:'suadwaterkeeper',home:{map:'waterstop',x:43,y:25,dir:'left'}}};
+// The camel's last three-square source footprint and first destination footprint.
+// Each entity crosses independently; the tail does not jump with its leader.
+export const BEDOUIN_HERDS_TRANSFERS=Object.fromEntries(Object.entries(BEDOUIN_HERDS_GROUPS).map(([id,g])=>[id,{from:{map:'grazingroute',x:76,y:g.home.y,dir:'right'},to:{map:'waterstop',x:4,y:g.home.y,dir:'right'}}]));
 export const herdCamel=(id,x,y,dir='right',pose='idle')=>art(id,'camp-herds-camel-'+pose+'-'+dir,x,y,3,1,{frames:pose==='idle'?2:6,animated:false,frameMs:267,word:'jamal',herdMember:true,look:'Existing Kenmi camel at its authored group anchor. Construction has no live herd movement.'});
 const laneFence=(id,x,y,w)=>[{id:id+':back',kind:'fence-horizontal',x,y:y-3,w,h:1,ground:true},{id:id+':front',kind:'fence-horizontal',x,y:y+3,w,h:1,ground:true}];
 export const BEDOUIN_HERDS_SPACES={
