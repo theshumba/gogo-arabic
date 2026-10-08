@@ -1718,10 +1718,8 @@
     "sharedPlacements": "src/data/opening/placements.js",
     "sourceSceneCount": 152,
     "constructionOnlyDistricts": [],
-    "playerConnectionPendingBrowserDistricts": [
-      "farmland:harvest"
-    ],
-    "runtime": "146 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; all three fresh normal profiles are recorded. Six further Harvest places now have guided player/learning/trial and normal-road source connections, saved worker routes, physical commands and shared-clock preparation. Harvest public controls now pass with real muted models, reloads, conserved stock and scoped reset; the fresh normal reader is recorded and letter-aware/beginner journeys remain pending. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "playerConnectionPendingBrowserDistricts": [],
+    "runtime": "146 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; all three fresh normal profiles are recorded. Six further Harvest places now have guided player/learning/trial and normal-road source connections, saved worker routes, physical commands and shared-clock preparation. Harvest public controls now pass with real muted models, reloads, conserved stock and scoped reset; all three fresh normal Harvest profiles are recorded. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -5335,8 +5333,21 @@
         "controlledNormalModelEndsAndRecallClock": true,
         "optionalSpeechInvoked": false
       },
-      "letters": "pending",
-      "beginner": "pending",
+      "letters": {
+        "evidence": "docs/complete-game/harvest-letters-evidence.json",
+        "fresh": true,
+        "lessonsDelayedRecallsAndPerfectTrial": 20,
+        "correctReplies": 17,
+        "modality": "read"
+      },
+      "beginner": {
+        "evidence": "docs/complete-game/harvest-beginner-evidence.json",
+        "fresh": true,
+        "lessonsDelayedRecallsAndPerfectTrial": 20,
+        "correctReplies": 17,
+        "modality": "listen"
+      },
+      "allThreeRuntimeAndDriverHashSetsIdentical": true,
       "humanReview": "pending",
       "fullRegression": "pending",
       "releaseReady": false
@@ -5368,8 +5379,8 @@
       "allPriorMediaAndStillsByteIdenticalToSourceCheckpoint": true,
       "normalProfiles": {
         "reader": "recorded",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "recorded",
+        "beginner": "recorded"
       },
       "humanReview": "pending",
       "fullRegression": "pending",
@@ -5408,8 +5419,8 @@
       "historicalSourceSnapshot": true,
       "normalProfiles": {
         "reader": "recorded",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "recorded",
+        "beginner": "recorded"
       },
       "trial": "actual Workshop pass, checked/reported shared meal and four comparisons, all twenty taught, delayed independent recall in practised modality, 97% strength and perfect answers; calm mode unchanged",
       "activities": [
@@ -6810,7 +6821,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "152 native places source-connected; Harvest public browser proof recorded; fresh normal reader recorded, letter-aware/beginner pending, others connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "152 native places source-connected; Harvest public browser proof recorded; all three fresh normal Harvest profiles recorded, others connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

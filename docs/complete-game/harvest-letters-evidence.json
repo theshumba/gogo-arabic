@@ -1,0 +1,311 @@
+{
+  "sourceHashes": {
+    "scripts/harvest-production-journey.mjs": "8260ff2c0b45b374f55f7e3cf70bd4d79793cea271cb95a05e7d821f51179677",
+    "scripts/verify-harvest-build.mjs": "1c050ec455937fa8652d00779b65ee4986ebf47652ca44dc50b55509a974e168",
+    "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
+    "src/components/Opening/HarvestMoment.jsx": "66d324c6acb7a028e14be8c138747cff662437a236f2940efd1358503fef6c3f",
+    "src/components/Opening/OpeningWorld.jsx": "c423fdbbdf551188f09ccf80b8f3f79fbfac339b7d2e5e83bbaad2410a705c32",
+    "src/data/oasis/harvest.js": "877e85a7212215e1e905648cb3f168c4d5270f0a0cb9be9dc5b90b8549bdc93b",
+    "src/data/oasis/harvestCurriculum.js": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+    "src/data/oasis/harvestPlaces.js": "4352bb434e5fc361a74954243c36093ea26402a42d4c9bb14059b30b4bb8bb8b",
+    "src/data/oasis/harvestCommands.js": "b82cc1270e6b954ab003d49e0531e2cf83ece1d4faf40a9e282ac465d3a39d98",
+    "src/data/oasis/harvestWork.js": "87c9d60bbb7987a3f043ad23abaa7873f80a427a9e31a6e2b0203395e457eced",
+    "src/data/oasis/farmWorkshopsPlaces.js": "f4576a5faa403b6761d0fe0a157f6ac758010cafcde14a5548676371bf4c0555",
+    "src/data/opening/placements.js": "896bcc1d9be803e86faa1a825de9073fdb350e7ca33c3f06ab937906fe4fb2f8",
+    "src/game/systems/HarvestWorkers.js": "07dc27e75bd7802de7417957e23473a55569818d33c3bd4cd1be19ab0853bee6",
+    "src/game/scenes/OpeningScene.js": "c8e48cbeb42eb39429589370ebb6cfb08e99f7a34c1c09322e3575e0c79672d8",
+    "src/store/slices/oasisJourneySlice.js": "9110492eca0e2bff410fb9dc11aec4495705fb710d1f297c5901631c5b571323",
+    "src/store/slices/openingSlice.js": "4acb4747423d9373c4fc492c2fa7b9fda9d53a7b26eeb4729deecd96cb6b6670",
+    "src/store/slices/demoSlice.js": "22e30d474d5552690f5c62efa8962f879564f011cb9114a7414d4632d669da99",
+    "src/data/oasis/districtTrials.js": "7f91da7f74db2931100c5c2ec3ea3885b5c9e2ac0cfbad570a87bffe629f19b3",
+    "src/data/oasis/roadCurriculum.js": "ce7d48d1df49d0b132cd4e848992965cd5571ece5236ff3bd4f141f9732c59b6",
+    "scripts/verify-harvest.mjs": "927c658356ff641e6338e47686b3dda7d28480e2b70d813621c1b5600eb29fd8",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+  },
+  "allEarlierJourneysRetained": true,
+  "optionalMicrophone": "configured denial, not invoked",
+  "initialPlayerSquareAndMissingPagePassAreExplicitGateFixtures": true,
+  "browser": "Firefox",
+  "profile": "letters",
+  "earlierCampaignExplicitFixture": true,
+  "actualEarlierWorkshopPassRetained": true,
+  "earlierWorkshopSource": "/tmp/gogo-farm-workshops-letters/trial-state.json",
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "turns": [
+    {
+      "id": "plan",
+      "turn": 0,
+      "answer": "hlHelpTeam",
+      "mode": "selected"
+    },
+    {
+      "id": "plan",
+      "turn": 1,
+      "answer": "hlCollectFirst",
+      "mode": "selected"
+    },
+    {
+      "id": "plan",
+      "turn": 2,
+      "answer": "hlToBarn",
+      "mode": "selected"
+    },
+    {
+      "id": "plan",
+      "turn": 3,
+      "answer": "dpRepeat",
+      "mode": "selected"
+    },
+    {
+      "id": "plan",
+      "turn": 4,
+      "answer": "hlCooperate",
+      "mode": "selected"
+    },
+    {
+      "id": "plan",
+      "turn": 5,
+      "answer": "hlTwoAndOne",
+      "mode": "selected"
+    },
+    {
+      "id": "plan",
+      "turn": 6,
+      "answer": "hlCollectFirst",
+      "mode": "written",
+      "supportBeforeWritten": false
+    },
+    {
+      "id": "carrier",
+      "turn": 0,
+      "answer": "hlCarryHarvest",
+      "mode": "selected"
+    },
+    {
+      "id": "carrier",
+      "turn": 1,
+      "answer": "hlToBarn",
+      "mode": "selected"
+    },
+    {
+      "id": "carrier",
+      "turn": 2,
+      "answer": "dpRepeat",
+      "mode": "selected"
+    },
+    {
+      "id": "carrier",
+      "turn": 3,
+      "answer": "hlParticipate",
+      "mode": "selected"
+    },
+    {
+      "id": "carrier",
+      "turn": 4,
+      "answer": "hlToBarn",
+      "mode": "selected"
+    },
+    {
+      "id": "kitchen",
+      "turn": 0,
+      "answer": "hlHelpTeam",
+      "mode": "selected"
+    },
+    {
+      "id": "kitchen",
+      "turn": 1,
+      "answer": "hlPrepareMeeting",
+      "mode": "selected"
+    },
+    {
+      "id": "kitchen",
+      "turn": 2,
+      "answer": "hlTwoAndOne",
+      "mode": "selected"
+    },
+    {
+      "id": "kitchen",
+      "turn": 3,
+      "answer": "hlFinish",
+      "mode": "selected"
+    },
+    {
+      "id": "kitchen",
+      "turn": 4,
+      "answer": "hlTwoAndOne",
+      "mode": "written",
+      "supportBeforeWritten": false
+    }
+  ],
+  "restores": [
+    {
+      "conversation": "plan",
+      "turn": 2
+    },
+    {
+      "conversation": "carrier",
+      "turn": 2
+    },
+    {
+      "cargo": 3,
+      "workerBeforeReload": {
+        "map": "harvestfieldroute",
+        "x": 21,
+        "y": 29,
+        "dir": "down"
+      }
+    },
+    {
+      "conversation": "kitchen",
+      "turn": 2
+    },
+    {
+      "cargo": 2,
+      "workerBeforeReload": {
+        "map": "harvestbarn",
+        "x": 21,
+        "y": 12,
+        "dir": "down"
+      }
+    }
+  ],
+  "production": [
+    {
+      "placedMinute": 2203,
+      "partialMinute": 2204,
+      "finishedMinute": 2205
+    }
+  ],
+  "twoActualRepetitions": true,
+  "twoFamiliarWritesBeforeCurrentHelp": true,
+  "nativeCarrierRoutesAndPartialCargoReloads": true,
+  "canonicalClockPreparationAndPartialReload": true,
+  "openPanelHoldsPreparation": true,
+  "wrongSplitRecovery": true,
+  "sixSupportedInspections": true,
+  "fourSupportedReadingsAndRememberedReturns": true,
+  "seasonCardsUseTheirOwnCompleteModels": true,
+  "discoveryAndChangeablePersonalCard": true,
+  "stock": {
+    "atField": 0,
+    "fieldCounter": 0,
+    "carriedToBarn": 0,
+    "barnCounter": 0,
+    "barnReserve": 1,
+    "mealCounter": 0,
+    "carriedToKitchen": 0,
+    "rawAtKitchen": 0,
+    "preparedAtKitchen": 0,
+    "sharedMeal": 2
+  },
+  "normalLearningOrSpokenOutcome": false,
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyAndAllocationRecovery": true,
+  "partialConversationCargoAndPreparationReloadAndPublicBackupRestore": true,
+  "actualWorkshopPassAndPageRoadGatesNormalDoorsAndReturn": true,
+  "twoSharedPortionsAndOneBarnReserveConserved": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceCheckpoint": "0df7da3af03fa4464efcab2aa00a9b3b3a7597f8",
+  "driver": {
+    "terminalHandle": 8048,
+    "exitCode": 0
+  },
+  "scope": "One fresh disposable normal Harvest profile retains its actual same-profile Workshop pass and third page, with twenty lesson visits, delayed recalls, the shared work and perfect trial. Earlier campaign/letter fixtures are inherited. Normal model ends and recall time are controlled; actual native worker walking and world-clock preparation are retained. Public real-audio proof is separate. No human language, scene, duration, speech or unfamiliar transfer outcome.",
+  "wordBank": {
+    "words": 20,
+    "newDefinitions": 14,
+    "unchangedReuses": 6
+  },
+  "canonicalStorySummary": {
+    "phase": "reported",
+    "attempts": 20,
+    "correctReplies": 17,
+    "familiarWrittenReplies": 2,
+    "stock": {
+      "atField": 0,
+      "fieldCounter": 0,
+      "carriedToBarn": 0,
+      "barnCounter": 0,
+      "barnReserve": 1,
+      "mealCounter": 0,
+      "carriedToKitchen": 0,
+      "rawAtKitchen": 0,
+      "preparedAtKitchen": 0,
+      "sharedMeal": 2
+    },
+    "inspected": [
+      "plan-table",
+      "ready-stock",
+      "barn-counter",
+      "reserve-shelf",
+      "kitchen-preparation",
+      "serving-table"
+    ],
+    "assignments": [
+      "grower",
+      "carrier",
+      "cook"
+    ],
+    "prepareProgress": 2,
+    "preparationMinute": 2205,
+    "repetitions": 2,
+    "readings": [
+      "cooperation-noun",
+      "cooperation-action",
+      "before-gathering",
+      "after-gathering"
+    ],
+    "returns": [
+      "coordinator",
+      "grower",
+      "carrier",
+      "cook"
+    ],
+    "personal": "prepare",
+    "discovery": true
+  },
+  "privateCheckpointHashes": {
+    "taught-state": "f85c2673595730d8782756c5c91ef3aa78388b9e83a0e3348df2bb6f28ccd662",
+    "story-state": "9600dfb4a7b579f2171a9a858a7ed88ac3ffadac733513b62bb5366a5b089268",
+    "trial-state": "e5349bad0f478abbfd75acb8b59addb8b8295fb7f4c1e2fde26dc3b461ea6bfc",
+    "result": "a764b3d22fd83936d2985ad1a45934d510c894aa9805930c2a79c214d0744e3d"
+  },
+  "inheritedActualWorkshopCheckpointSha256": "ebbab9ad34506e4cb32da0f816bed392f7eaa3ce6f4f2056a1450adc4672ef13",
+  "driverLog": {
+    "path": "/tmp/gogo-harvest-letters-first.log",
+    "sha256": "636e8cb22a50644fea52c31cbc450d2f614af9f840015b450468d09ad089332f"
+  },
+  "phoneImageHashes": [
+    {
+      "id": "carrier-at-barn",
+      "privateImageSha256": "e3b41aef45ed5b03bbeb602d798cba7f4c5945e7cfe26d3d9cf66cbbcf5d2712"
+    },
+    {
+      "id": "carrier-at-kitchen",
+      "privateImageSha256": "8f5754f37b9f7a652ba6b066ca06b64b2c51f2edd6d5afefa43519a3860ddb41"
+    },
+    {
+      "id": "cook-at-serving",
+      "privateImageSha256": "877fa74b23cf1c742d43ae0e91619bac123f82d923a3d21892e7f72ffb4c2022"
+    }
+  ],
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/harvest-build-evidence.json",
+  "recorderSha256": "50955f6287e157cf87588d56655d22d4e81a119218b7c2f5d2ef46e6e004cff5",
+  "releaseReady": false
+}
