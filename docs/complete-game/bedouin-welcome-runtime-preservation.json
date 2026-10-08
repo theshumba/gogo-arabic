@@ -1,0 +1,28 @@
+{
+  "groups": [
+    {
+      "count": 2075,
+      "changed": [
+        "public/assets/opening/ground-camproad.png",
+        "public/assets/opening/people.png"
+      ],
+      "missing": []
+    },
+    {
+      "count": 856,
+      "changed": [
+        "docs/stills-complete-opening/png/camproad-full.png"
+      ],
+      "missing": []
+    }
+  ],
+  "distinctFiles": 2931,
+  "old137RowsPixelIdentical": true,
+  "purpose": "Exact comparison with private pre-registration hashes; required east Camp road and appended seven cast rows are the only prior-media changes.",
+  "unchangedOldMedia": 2928,
+  "oldMainStillsUnchanged": 855,
+  "newMainStillViews": 45,
+  "allMainStillViews": 901,
+  "humanSceneApproval": false,
+  "generatedStillImages": "Local reproducible output; shared recipes and renderer are committed."
+}

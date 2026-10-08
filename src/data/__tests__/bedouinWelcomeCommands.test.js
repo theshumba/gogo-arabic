@@ -178,7 +178,7 @@ describe('Camp physical descriptions, reserved walking and shade clock',()=>{
    expect(projected.guesttent.people.map(p=>p.id)).toEqual([stations[variant==='rania'?'munira':'rania'].person]);expect(projected.meetingshelter.sprites.find(p=>p.objectId==='camp-meeting-record').asset).toBe('camp-welcome-welcome-record-ready');
    for(const [id,m]of Object.entries(projected)){const source=projectBedouinWelcomeSpace(id,s);expect(m.people.map(p=>[p.id,p.x,p.y,p.dir])).toEqual(source.people.map(p=>[p.id,p.x,p.y,p.dir]));for(const p of m.people)expect(openingBlocked(m,p.x,p.y,false)).toBe(false);}
   }
-  expect(JSON.stringify(compiled.maps)).toBe(before);expect(Object.keys(OPENING_PLACEMENTS.maps).some(id=>ids[id])).toBe(false);
+  expect(JSON.stringify(compiled.maps)).toBe(before);expect(Object.keys(ids).every(id=>OPENING_PLACEMENTS.maps[id])).toBe(true);
  });
  it('keeps arbitrary demo skips coherent and normal word records/pages unchanged',()=>{
   const s=fixture(),before=structuredClone(s);refused(world(s),{type:'skip',id:'work'});

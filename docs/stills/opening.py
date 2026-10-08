@@ -53,6 +53,7 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
             items.append((player_depth + (1 if grip['layer'] == 'front' else -1), player_x + grip['x'], player_y + grip['y'], Image.open(ART / f'{asset}.png').convert('RGBA')))
         for _, x, y, art in sorted(items, key=lambda item: item[0]): base.alpha_composite(art, (round(x), round(y)))
         views = [('full', base.width * 4, base.height * 4, 4), ('phone', 390, 844, 2), ('laptop', 1280, 768, 4), ('monitor', 1920, 1080, 4)] if state_id in data['maps'] else [('laptop', 1280, 768, 4)]
+        if state.get('views'): views = state['views']
         if views_override is not None: views = views_override
         for label, width, height, zoom in views:
             native_w, native_h = (width + zoom - 1) // zoom, (height + zoom - 1) // zoom

@@ -1,4 +1,4 @@
-// Unregistered lexical groundwork, inspected locally; qualified/native review remains pending.
+// Registered development definitions, inspected locally; qualified/native review remains pending.
 export const BEDOUIN_WELCOME_WORDS = {
   "mudif": {
     "ar": "مُضِيفٌ",
@@ -50,3 +50,11 @@ export const BEDOUIN_WELCOME_WORDS = {
   }
 };
 export const BEDOUIN_WELCOME_DISTRICT = {id: "bedouin_camp:welcome", words: ["mudif", "zaair", "mashghul", "mutab", "mustaid", "latif", "tawil", "wishah", "khayma", "musafir", "dayf", "ism", "wasf", "hadi", "color_blue", "color_green", "color_red", "jadid", "qadim", "qasir"], strong: .97};
+export const BEDOUIN_WELCOME_STUDY={
+ welcomecircle:{title:'Arriving and introducing yourself',words:['mudif','zaair','mutab','mustaid','latif','wishah']},
+ hosttent:{title:'Describing the visiting reader',words:['mudif','wishah','tawil','qasir','color_green','color_blue','wasf','ism']},
+ guesttent:{title:'Visitors and how they feel',words:['zaair','musafir','dayf','mutab','mustaid','hadi','jadid','qadim']},
+ supplytent:{title:'Who can help',words:['mashghul','latif','color_blue','color_green','color_red']},
+ tentlane:{title:'Comparing scarves and people',words:['tawil','qasir','wishah','mashghul','mudif','latif']},
+ meetingshelter:{title:'A ready, quiet gathering',words:['mustaid','hadi','dayf','jadid','qadim']},
+};

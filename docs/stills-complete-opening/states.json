@@ -5598,6 +5598,573 @@
       }
     }
   },
+  "camp-welcome-gathering-rania": {
+    "map": "meetingshelter",
+    "player": {
+      "x": 26,
+      "y": 20,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "seated",
+        "variant": "rania",
+        "workers": {
+          "maker": {
+            "map": "meetingshelter",
+            "x": 30,
+            "y": 19,
+            "dir": "left"
+          },
+          "rania": {
+            "map": "meetingshelter",
+            "x": 24,
+            "y": 19,
+            "dir": "up"
+          },
+          "munira": {
+            "map": "guesttent",
+            "x": 18,
+            "y": 9,
+            "dir": "left"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": true,
+        "guestSeated": true,
+        "reported": false,
+        "invited": [
+          "rania"
+        ],
+        "shadeProgress": 2,
+        "workMinute": 362,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
+  "camp-welcome-maker-route": {
+    "map": "tentlane",
+    "player": {
+      "x": 38,
+      "y": 29,
+      "dir": "left"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "maker-walking",
+        "variant": "munira",
+        "workers": {
+          "maker": {
+            "map": "tentlane",
+            "x": 36,
+            "y": 29,
+            "dir": "down"
+          },
+          "rania": {
+            "map": "guesttent",
+            "x": 9,
+            "y": 9,
+            "dir": "right"
+          },
+          "munira": {
+            "map": "guesttent",
+            "x": 18,
+            "y": 9,
+            "dir": "left"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": false,
+        "guestSeated": false,
+        "reported": false,
+        "invited": [
+          "munira"
+        ],
+        "shadeProgress": 0,
+        "workMinute": null,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
+  "camp-welcome-shade-loose": {
+    "map": "meetingshelter",
+    "player": {
+      "x": 26,
+      "y": 20,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "shade-work",
+        "variant": "munira",
+        "workers": {
+          "maker": {
+            "map": "meetingshelter",
+            "x": 30,
+            "y": 19,
+            "dir": "left"
+          },
+          "rania": {
+            "map": "guesttent",
+            "x": 9,
+            "y": 9,
+            "dir": "right"
+          },
+          "munira": {
+            "map": "guesttent",
+            "x": 18,
+            "y": 9,
+            "dir": "left"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": false,
+        "guestSeated": false,
+        "reported": false,
+        "invited": [
+          "munira"
+        ],
+        "shadeProgress": 0,
+        "workMinute": 360,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
+  "camp-welcome-shade-working": {
+    "map": "meetingshelter",
+    "player": {
+      "x": 26,
+      "y": 20,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "shade-work",
+        "variant": "munira",
+        "workers": {
+          "maker": {
+            "map": "meetingshelter",
+            "x": 30,
+            "y": 19,
+            "dir": "left"
+          },
+          "rania": {
+            "map": "guesttent",
+            "x": 9,
+            "y": 9,
+            "dir": "right"
+          },
+          "munira": {
+            "map": "guesttent",
+            "x": 18,
+            "y": 9,
+            "dir": "left"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": false,
+        "guestSeated": false,
+        "reported": false,
+        "invited": [
+          "munira"
+        ],
+        "shadeProgress": 1,
+        "workMinute": 361,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
+  "camp-welcome-guest-route": {
+    "map": "guesttent",
+    "player": {
+      "x": 20,
+      "y": 12,
+      "dir": "left"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "guest-walking",
+        "variant": "munira",
+        "workers": {
+          "maker": {
+            "map": "meetingshelter",
+            "x": 30,
+            "y": 19,
+            "dir": "left"
+          },
+          "rania": {
+            "map": "guesttent",
+            "x": 9,
+            "y": 9,
+            "dir": "right"
+          },
+          "munira": {
+            "map": "guesttent",
+            "x": 18,
+            "y": 12,
+            "dir": "down"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": true,
+        "guestSeated": false,
+        "reported": false,
+        "invited": [
+          "munira"
+        ],
+        "shadeProgress": 2,
+        "workMinute": 362,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
+  "camp-welcome-gathering-munira": {
+    "map": "meetingshelter",
+    "player": {
+      "x": 26,
+      "y": 20,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "seated",
+        "variant": "munira",
+        "workers": {
+          "maker": {
+            "map": "meetingshelter",
+            "x": 30,
+            "y": 19,
+            "dir": "left"
+          },
+          "rania": {
+            "map": "guesttent",
+            "x": 9,
+            "y": 9,
+            "dir": "right"
+          },
+          "munira": {
+            "map": "meetingshelter",
+            "x": 28,
+            "y": 19,
+            "dir": "up"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": true,
+        "guestSeated": true,
+        "reported": false,
+        "invited": [
+          "munira"
+        ],
+        "shadeProgress": 2,
+        "workMinute": 362,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
+  "camp-welcome-reported": {
+    "map": "meetingshelter",
+    "player": {
+      "x": 26,
+      "y": 20,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campWelcome": {
+        "phase": "reported",
+        "variant": "munira",
+        "workers": {
+          "maker": {
+            "map": "tentlane",
+            "x": 36,
+            "y": 26,
+            "dir": "left"
+          },
+          "rania": {
+            "map": "guesttent",
+            "x": 9,
+            "y": 9,
+            "dir": "right"
+          },
+          "munira": {
+            "map": "meetingshelter",
+            "x": 28,
+            "y": 19,
+            "dir": "up"
+          }
+        },
+        "hostDescribed": true,
+        "guestInvited": true,
+        "availabilityConfirmed": true,
+        "makerAgreed": true,
+        "shadeSecured": true,
+        "guestSeated": true,
+        "reported": true,
+        "invited": [
+          "munira"
+        ],
+        "shadeProgress": 2,
+        "workMinute": 362,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "personal": null,
+        "rested": false,
+        "discovery": false
+      }
+    },
+    "evidence": "physical source construction; starting story/page/player/minute fixtures, not browser learning or earned story"
+  },
   "orchard-packed": {
     "map": "sortingyard",
     "player": {

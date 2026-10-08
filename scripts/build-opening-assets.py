@@ -13,6 +13,9 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    spec = importlib.util.spec_from_file_location("camp_assets", ROOT / "scripts/build-bedouin-welcome-assets.py")
+    camp_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(camp_assets)
+    camp_assets.generate(DATA)
     spec = importlib.util.spec_from_file_location('harvest_assets', ROOT / 'scripts/build-harvest-assets.py')
     harvest_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(harvest_assets)
     harvest_assets.generate(DATA)
@@ -265,6 +268,7 @@ def generate():
                 if target == 'reed-route-bed':
                     for y in range(Y + 8, Y + H - 3, 12): draw.line((X + 3, y, X + W - 4, y), fill=P['furrow'])
         ground.save(ART / f'ground-{map_id}.png')
+    camp_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:welcome'}}, ART)
     print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

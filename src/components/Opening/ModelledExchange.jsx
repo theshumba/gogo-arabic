@@ -3,7 +3,7 @@ import {IS_DEMO} from '../../services/playMode.js';
 import styles from './OpeningWorld.module.css';
 // One heard prompt, optional familiar writing, explicit models and a real repeat.
 // The district command remains responsible for room, teaching and save guards.
-export default function ModelledExchange({state,spec,order,actor,busy,play,command,lineOf,writtenReply,onSpeech,onNote,replyAttribute}){
+export default function ModelledExchange({state,spec,order,actor,busy,play,command,lineOf,writtenReply,onSpeech,onNote,replyAttribute,canWrite}){
  const [text,setText]=useState('');
  const submit=async(selected,mode='selected')=>{
   if(mode==='written')selected=writtenReply(text);
@@ -11,7 +11,7 @@ export default function ModelledExchange({state,spec,order,actor,busy,play,comma
   const answer=()=>{command('answer',{id:order.id,turn:state.turn,selected,mode,text:mode==='written'?text:undefined,token:crypto.randomUUID(),at:Date.now()});setText('');if(selected!==spec.answer)onNote('Hear the question again and compare the reply models with this request.');};
   if(spec.repeat&&selected===spec.answer)await play(spec.repeat,()=>{command('replay');answer();});else answer();
  };
- const written=IS_DEMO||spec.choices.every(id=>state.practised.includes(id));
+ const written=canWrite??(IS_DEMO||spec.choices.every(id=>state.practised.includes(id)));
  return <><p>{spec.cue}</p><button disabled={busy} onClick={()=>play(spec.prompt,()=>command('hear',{id:order.id,turn:state.turn}))}>Hear {actor}</button>
  {state.supported&&<><p className={styles.arabic} lang="ar" dir="rtl">{lineOf(spec.prompt).ar}</p><p>{lineOf(spec.prompt).en}</p></>}
  {state.heard&&<>{written&&<><label htmlFor="modelled-reply" className={styles.replyLabel}>Write the reply you have practised.</label><textarea rows={2} style={{resize:'vertical'}} id="modelled-reply" className={styles.arabicReply} lang="ar" dir="rtl" autoComplete="off" maxLength={120} disabled={busy} value={text} onChange={e=>setText(e.target.value)} /><button disabled={busy||!text.trim()} onClick={()=>submit(null,'written')}>Use my written reply</button></>}

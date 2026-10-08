@@ -108,15 +108,17 @@
         "originalModelCandidates": 42,
         "savedWelcomeLeaf": "oasisJourney.campWelcome",
         "physicalControllerAndCommandsPresent": true,
-        "sceneHooksDormantUntilRegistration": true,
+        "sceneHooksDormantUntilRegistration": false,
         "earlierConstructionViews": 45,
         "savedStateViews": 21,
-        "runtimeRegisteredPlaces": 0,
-        "browserJourneys": 0,
-        "evidence": "docs/complete-game/bedouin-welcome-physical-evidence.json",
+        "runtimeRegisteredPlaces": 6,
+        "browserJourneys": 2,
+        "evidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
         "nativeLanguageReview": "pending",
         "ownerSceneReview": "not inferred from source",
-        "releaseReady": false
+        "releaseReady": false,
+        "normalBrowserJourneys": 0,
+        "historicalPhysicalEvidence": "docs/complete-game/bedouin-welcome-physical-evidence.json"
       }
     },
     {
@@ -1733,10 +1735,10 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 152,
+    "sourceSceneCount": 158,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "152 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; all three fresh normal profiles are recorded. Six further Harvest places now have guided player/learning/trial and normal-road source connections, saved worker routes, physical commands and shared-clock preparation. Harvest public controls now pass with real muted models, reloads, conserved stock and scoped reset; all three fresh normal Harvest profiles are recorded. Farmland’s six-bank 120-word scholar and fourth page are connected with public and all three fresh normal profile proofs. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "158 native places source-connected, including six Camp welcome places. Public Camp demo completes either selected guest; normal Camp profiles remain pending. Full regional life, review and later content remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -1848,25 +1850,6 @@
           "harvest-personal-table",
           "harvest-scholar-desk",
           "harvest-study-table:seedlibrary"
-        ],
-        "languageReview": "pending-native-review",
-        "releaseReady": false
-      },
-      {
-        "id": "farmland:harvest:camp-road",
-        "districtId": "farmland:harvest",
-        "people": [
-          "tammamroutekeeper"
-        ],
-        "portals": [
-          {
-            "id": "harvest-road-return",
-            "to": "farmland:harvest:harvest-green"
-          }
-        ],
-        "supports": [
-          "harvest-discovery-table",
-          "harvest-study-table:camproad"
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
@@ -5255,6 +5238,184 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:welcome:welcome-circle",
+        "districtId": "bedouin_camp:welcome",
+        "people": [
+          "suhayrwelcome"
+        ],
+        "portals": [
+          {
+            "id": "camp-host-front:door:37",
+            "to": "bedouin_camp:welcome:host-tent"
+          },
+          {
+            "id": "camp-farmland-return",
+            "to": "farmland:harvest:camp-road"
+          },
+          {
+            "id": "camp-lane-path",
+            "to": "bedouin_camp:welcome:tent-lane"
+          },
+          {
+            "id": "camp-shelter-path",
+            "to": "bedouin_camp:welcome:meeting-shelter"
+          }
+        ],
+        "supports": [
+          "camp-welcome-record-table",
+          "camp-circle-water-stand",
+          "camp-study-table:welcomecircle",
+          "camp-arrival-notes-table",
+          "camp-arrival-water-stand",
+          "camp-route-notes-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:welcome:tent-lane",
+        "districtId": "bedouin_camp:welcome",
+        "people": [
+          "qudamamaker"
+        ],
+        "portals": [
+          {
+            "id": "camp-guest-front:door:29",
+            "to": "bedouin_camp:welcome:guest-tent"
+          },
+          {
+            "id": "camp-supply-front:door:41",
+            "to": "bedouin_camp:welcome:supply-tent"
+          },
+          {
+            "id": "camp-circle-return",
+            "to": "bedouin_camp:welcome:welcome-circle"
+          },
+          {
+            "id": "camp-lane-shelter-path",
+            "to": "bedouin_camp:welcome:meeting-shelter"
+          }
+        ],
+        "supports": [
+          "camp-scarf-notes-table",
+          "camp-quiet-reading-table",
+          "camp-study-table:tentlane"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:welcome:host-tent",
+        "districtId": "bedouin_camp:welcome",
+        "people": [
+          "sahmhost"
+        ],
+        "portals": [
+          {
+            "id": "camp-host-return",
+            "to": "bedouin_camp:welcome:welcome-circle"
+          }
+        ],
+        "supports": [
+          "camp-host-description-table",
+          "camp-host-name-table",
+          "camp-study-table:hosttent"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:welcome:guest-tent",
+        "districtId": "bedouin_camp:welcome",
+        "people": [
+          "raniaguest",
+          "muniraguest"
+        ],
+        "portals": [
+          {
+            "id": "camp-guest-return",
+            "to": "bedouin_camp:welcome:tent-lane"
+          }
+        ],
+        "supports": [
+          "camp-guest-rania-table",
+          "camp-guest-munira-table",
+          "camp-guest-introduction-table",
+          "camp-study-table:guesttent"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:welcome:supply-tent",
+        "districtId": "bedouin_camp:welcome",
+        "people": [
+          "nahlacustodian"
+        ],
+        "portals": [
+          {
+            "id": "camp-supply-return",
+            "to": "bedouin_camp:welcome:tent-lane"
+          }
+        ],
+        "supports": [
+          "camp-water-stand",
+          "camp-supply-description-table",
+          "camp-study-table:supplytent"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:welcome:meeting-shelter",
+        "districtId": "bedouin_camp:welcome",
+        "people": [
+          "firyalscribe"
+        ],
+        "portals": [
+          {
+            "id": "camp-shelter-circle-return",
+            "to": "bedouin_camp:welcome:welcome-circle"
+          },
+          {
+            "id": "camp-shelter-lane-return",
+            "to": "bedouin_camp:welcome:tent-lane"
+          }
+        ],
+        "supports": [
+          "camp-meeting-record-table",
+          "camp-study-table:meetingshelter",
+          "camp-discovery-table",
+          "camp-shelter-reading-table",
+          "camp-shelter-return-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:harvest:camp-road",
+        "districtId": "farmland:harvest",
+        "people": [
+          "tammamroutekeeper"
+        ],
+        "portals": [
+          {
+            "id": "harvest-road-return",
+            "to": "farmland:harvest:harvest-green"
+          },
+          {
+            "id": "camp-welcome-road",
+            "to": "bedouin_camp:welcome:welcome-circle"
+          }
+        ],
+        "supports": [
+          "harvest-discovery-table",
+          "harvest-study-table:camproad"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "canalJunctionConstruction": {
@@ -5409,7 +5570,8 @@
       "sceneReview": "pending-owner-review",
       "humanLearnerDeviceControllerDurationTransfer": "pending",
       "fullRegression": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "nextWorldNativeConnected": true
     },
     "harvestNormal": {
       "reader": {
@@ -6147,7 +6309,7 @@
     "trial": "Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "765 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "861 registered generated Majed development entries. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -6909,11 +7071,33 @@
       "language": "World-cued attempts only; model offering is assisted, optional recording is unassessed. No FSRS, word strength or demo learning evidence.",
       "people": "Authored daytime/evening locations; cross-world commutes pending",
       "nativeReview": "pending"
+    },
+    "bedouinWelcome": {
+      "source": "src/components/Opening/BedouinWelcomeMoment.jsx",
+      "curriculum": "src/data/oasis/bedouinWelcomeCurriculum.js",
+      "commands": "src/data/oasis/bedouinWelcomeCommands.js",
+      "places": 6,
+      "people": 7,
+      "districtWords": 20,
+      "newDefinitions": 6,
+      "reusedWords": 14,
+      "newDevelopmentModels": 42,
+      "newDevelopmentClips": 48,
+      "save": "bounded additive oasisJourney.campWelcome",
+      "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+      "normalProfiles": "pending",
+      "trial": "real Farmland master/fourth page, reported welcome/four supported comparisons, all twenty taught, delayed independent recall in taught modality, 97 percent strong and perfect answers; calm or timed",
+      "demo": "six arbitrary destinations, eight bounded moments for either guest, independent skips/reveal/trial and Camp-only reset without learning credit",
+      "newSharedStillViews": 45,
+      "mainStills": 901,
+      "distinctSittingAndWorkPoses": "unfinished",
+      "qualifiedNativeLanguageAudioSceneLearnerDeviceDurationTransfer": "pending",
+      "releaseReady": false
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "152 native places source-connected; Harvest public browser proof recorded; all three fresh normal Harvest profiles recorded, others connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "158 native places source-connected; public Camp welcome demo recorded for both guests; Camp normal profile journeys remain pending. Earlier Farmland scholar and Harvest normal/public proofs remain separate historical source snapshots; wider full campaign integration remains unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

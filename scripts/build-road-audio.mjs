@@ -1,3 +1,5 @@
+import {BEDOUIN_WELCOME_WORDS} from '../src/data/oasis/bedouinWelcomeCurriculum.js';
+import {BEDOUIN_WELCOME_LINES} from '../src/data/oasis/bedouinWelcome.js';
 import {FARM_HARVEST_WORDS} from '../src/data/oasis/harvestCurriculum.js';
 import {FARM_HARVEST_LINES} from '../src/data/oasis/harvest.js';
 import {FARM_WORKSHOPS_WORDS} from '../src/data/oasis/farmWorkshopsCurriculum.js';
@@ -58,6 +60,7 @@ const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
 const observatoryLines={...OBSERVATORY_WORDS,...OBSERVATORY_LINES};
 const archiveLines={...ARCHIVES_WORDS,...ARCHIVES_LINES};
+const campLines={...BEDOUIN_WELCOME_WORDS,...BEDOUIN_WELCOME_LINES};
 const harvestLines={...FARM_HARVEST_WORDS,...FARM_HARVEST_LINES};
 const farmWorkshopsLines={...FARM_WORKSHOPS_WORDS,...FARM_WORKSHOPS_LINES};
 const animalCareLines={...ANIMAL_CARE_WORDS,...ANIMAL_CARE_LINES};
@@ -70,7 +73,7 @@ const exchangeLines={...EXCHANGE_WORDS,...EXCHANGE_LINES};
 const makerLines={...MAKERS_WORDS,...MAKERS_LINES};
 const provisionLines={...PROVISIONS_WORDS,...PROVISIONS_LINES};
 const marketArrivalLines={...MARKET_ARRIVAL_WORDS,...MARKET_ARRIVAL_LINES};
-const lines = { ...harvestLines, ...farmWorkshopsLines, ...animalCareLines, ...orchardLines, ...canalLines, ...farmVillageLines, ...councilLines, ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const lines = { ...campLines, ...harvestLines, ...farmWorkshopsLines, ...animalCareLines, ...orchardLines, ...canalLines, ...farmVillageLines, ...councilLines, ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -134,4 +137,5 @@ writeFileSync(new URL('orchard-manifest.json',root),JSON.stringify(Object.fromEn
 writeFileSync(new URL('animal-care-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(animalCareLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('farm-workshops-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(farmWorkshopsLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('harvest-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(harvestLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('bedouin-welcome-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(campLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 await writeOpeningAudioManifest();

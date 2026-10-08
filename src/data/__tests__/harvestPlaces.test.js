@@ -69,7 +69,9 @@ describe('Harvest native construction',()=>{
   for(const id of Object.keys(HARVEST_IDS))expect(project(id,s).people).toEqual(getOpeningMap(id).people);
   expect(s.attempts).toEqual([]);expect(s.practised).toEqual([]);expect(asset('seedlibrary',s,'scholar-folio')).toBe('farm-harvest-folio-empty');
   const road=getOpeningMap('workshopcourt').interactions.find(i=>i.warp?.to==='harvestgreen');expect(road.requires).toEqual(['farmWorkshopsPassed']);expect(road.requiresMasterPage).toBe('desert_marketplace');expect(openingBlocked(getOpeningMap('workshopcourt'),road.x,road.y)).toBe(false);
-  expect(getOpeningMap('camproad').interactions.filter(i=>i.warp).every(i=>i.warp.to==='harvestgreen')).toBe(true);
+  const portals=getOpeningMap('camproad').interactions.filter(i=>i.warp);
+  expect(portals.map(i=>i.warp.to)).toEqual(['harvestgreen','welcomecircle']);
+  expect(portals[1]).toMatchObject({requires:['farmlandMasterPassed'],requiresMasterPage:'farmland'});
  });
  it('uses a dedicated hand-sized worker bundle and all sixteen grips, distinct from the older date basket',()=>{
   for(const n of [2,3])expect(HARVEST_ART['farm-harvest-held-produce-'+n]).toMatchObject({w:16,h:12});

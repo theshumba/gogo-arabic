@@ -6,6 +6,8 @@ ART = ROOT / 'public/assets/opening'
 K = ROOT / 'public/assets/kenmi'
 def generate_spring(data):
     for name, definition in data['assets'].items():
+        # Each district builder owns its crops and resolves its own source paths.
+        if not name.startswith(('spring-', 'cave-')): continue
         if not definition.get('source'): continue
         original = Image.open(K / definition['source']).convert('RGBA')
         if name == 'spring-cliff':

@@ -7,12 +7,14 @@ import {NATIVE_WORDS} from '../oasis/roadCurriculum.js';
 const construction=buildOpeningPlacements({spaces,ids,assets,cast});
 const nativeMaps=Object.fromEntries(Object.keys(ids).map(id=>[id,construction.maps[id]]));
 const lexical=JSON.parse(readFileSync('docs/complete-game/bedouin-welcome-content-draft.json','utf8'));
-describe('unconnected Bedouin welcome construction',()=>{
- it('preserves the production registration and every existing compiled place, asset and costume',()=>{
-  expect(OPENING_PLACE_IDS).toHaveLength(152);expect(OPENING_PLACEMENTS.peopleRows).toHaveLength(137);expect(Object.keys(NATIVE_WORDS)).toHaveLength(343);
-  for(const id of Object.keys(ids))expect(OPENING_PLACE_IDS).not.toContain(id);
+describe('registered Bedouin welcome places',()=>{
+ it('registers the six places once and keeps the construction compiler idempotent',()=>{
+  expect(OPENING_PLACE_IDS).toHaveLength(158);expect(OPENING_PLACEMENTS.peopleRows).toHaveLength(144);expect(Object.keys(NATIVE_WORDS)).toHaveLength(349);
+  for(const id of Object.keys(ids))expect(OPENING_PLACE_IDS).toContain(id);
   for(const [id,map]of Object.entries(OPENING_PLACEMENTS.maps))expect(construction.maps[id]).toEqual(map);
-  expect(construction.peopleRows.slice(0,137)).toEqual(OPENING_PLACEMENTS.peopleRows);
+  expect(construction.peopleRows).toEqual(OPENING_PLACEMENTS.peopleRows);
+  expect(new Set(construction.peopleRows).size).toBe(144);
+  expect(construction.peopleRows.slice(137)).toEqual(cast.map(([id])=>id));
   for(const [id,meta]of Object.entries(OPENING_PLACEMENTS.assets))if(id!=='people')expect(construction.assets[id]).toEqual(meta);
   expect(Object.keys(construction.maps)).toHaveLength(158);expect(construction.peopleRows).toHaveLength(144);
  });
@@ -34,14 +36,14 @@ describe('unconnected Bedouin welcome construction',()=>{
     const b=target.bounds||{x:target.x,y:target.y,width:1,height:1};
     expect(queue.some(([x,y])=>Math.max(b.x-x,0,x-(b.x+b.width-1))+Math.max(b.y-y,0,y-(b.y+b.height-1))<=1),id+':'+target.id).toBe(true);
     if(target.warp){
-     portals++;const p=target.warp,to=nativeMaps[p.to];expect(to,id+':'+target.id+' real destination').toBeTruthy();
+     portals++;const p=target.warp,to=construction.maps[p.to];expect(to,id+':'+target.id+' real destination').toBeTruthy();
      expect(openingBlocked(to,p.x,p.y),id+':'+target.id+' clear arrival').toBe(false);
      expect(to.interactions.some(i=>i.warp&&i.x===p.x&&i.y===p.y),id+':'+target.id+' off return portal').toBe(false);
     }
    }
    for(const sprite of map.sprites.filter(p=>p.supportId))expect(map.supports.some(s=>s.id===sprite.supportId),sprite.objectId+' support').toBe(true);
   }
-  expect(portals).toBe(12);
+  expect(portals).toBe(13);
  });
  it('keeps tent fabric solid except actual entrances, mats on the ground and all service poses clear',()=>{
   for(const map of Object.values(nativeMaps)){
@@ -59,10 +61,10 @@ describe('unconnected Bedouin welcome construction',()=>{
   for(const id of ['rania','munira']){const p=stations[id].seat;expect(p.x>=shade.x&&p.x<shade.x+shade.w&&p.y>=shade.y&&p.y<shade.y+shade.h,id+' seat under the canopy').toBe(true);}
   const supply=nativeMaps.supplytent;expect(supply.sprites.find(s=>s.objectId==='camp-water-jar').supportId).toBe('camp-water-stand');
  });
- it('uses six exact inspected new forms and fourteen unchanged reuses without registering development content',()=>{
+ it('registers six exact inspected forms and fourteen unchanged reuses with review status',()=>{
   expect(Object.keys(words)).toHaveLength(6);expect(new Set(district.words).size).toBe(20);expect(district.strong).toBe(.97);
   for(const [id,w]of Object.entries(words)){
-   expect(NATIVE_WORDS[id],id+' unregistered').toBeUndefined();expect(w.review).toBe('pending-native-review');
+   expect(NATIVE_WORDS[id],id+' registered').toEqual(w);expect(w.review).toBe('pending-native-review');
    expect(w.ar).toBe(lexical.words[id].evidence.inspectedForm);expect(w.tr).toBe(lexical.words[id].tr);
   }
   expect(words.mutab.ar).toBe('مُتْعَبٌ');expect(lexical.words.mutab.evidence.selectedRecordIndex).toBe(1);

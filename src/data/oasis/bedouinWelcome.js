@@ -55,7 +55,7 @@ export function bedouinWelcomeConversation(s){
  const opposite=s.variant==='munira'?'cwLongGreen':'cwShortGreen';
  return {
   'host-talk':{id:'host',map:'hosttent',person:'sahmhost',after:'find-guest',stage:'hostDescribed',turns:[
-   turn('cwWhoVisitor',description,'cwBlueScarf'),
+   turn('cwWhoVisitor',description,opposite),
    turn(description,'cwWhichVisitor','cwWhereTent'),
    turn(description,'dpRepeat','shukran',{repeat:description}),
    turn('cwGuestTent','cwToGuestTent','cwToSupplyTent'),

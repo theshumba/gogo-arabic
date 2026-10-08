@@ -1,4 +1,4 @@
-// Construction definitions only. Registration, saves and playable Camp access remain separate work.
+// Shared native Camp placements. Language, audio and owner scene review remain pending.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='bedouin_camp:welcome';
 export const BEDOUIN_WELCOME_NAMES={welcomecircle:'The welcome circle',tentlane:'Tent Lane',hosttent:'The host’s tent',guesttent:'The guest tent',supplytent:'The supply tent',meetingshelter:'The meeting shelter'};
@@ -50,7 +50,7 @@ export const BEDOUIN_WELCOME_SPACES={
   art('camp-onward-banner','camp-welcome-welcome-banner',58,28),
   table('camp-route-notes-table',59,34),item('camp-route-notes','camp-welcome-name-card',59,34,'camp-route-notes-table','camp-welcome-route-notes',{look:'The green guest tent and blue supply tent are east. The meeting shelter is south. Colours help find a tent, but do not identify a person.'}),
   ...edge('camp-circle',[[7,24],[23,27],[23,18],[52,18],[26,38],[50,38],[64,30],[62,13],[13,13]],[[5,16],[20,11],[30,10],[49,10],[70,20],[69,40],[16,43],[57,43]]),
-  exit('camp-lane-path',75,31,'tentlane',7,30,'right'),exit('camp-shelter-path',38,46,'meetingshelter',25,7,'down'),
+  exit('camp-farmland-return',4,31,'camproad',77,31,'left'),exit('camp-lane-path',75,31,'tentlane',7,30,'right'),exit('camp-shelter-path',38,46,'meetingshelter',25,7,'down'),
  ],people:[person('suhayrwelcome',40,24,'camp-welcome-start')]},
  tentlane:{name:BEDOUIN_WELCOME_NAMES.tentlane,districtId:district,w:72,h:46,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:25,w:9,h:11},{x:29,y:37,w:11,h:9}],start:{x:31,y:20,dir:'up'},ground:paths(72,46,[[0,28,61,7],[13,18,45,7],[17,13,4,22],[44,20,7,15],[31,24,6,22],[50,30,5,8]]),objects:[
   worn('camp-scarf-comparison-ground',10,10,14,12),worn('camp-lane-reading-ground',47,29,16,11),

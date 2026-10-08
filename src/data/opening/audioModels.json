@@ -1,4 +1,388 @@
 {
+  "mudif": {
+    "file": "mudif.wav",
+    "ar": "مُضِيفٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "zaair": {
+    "file": "zaair.wav",
+    "ar": "زَائِرٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mutab": {
+    "file": "mutab.wav",
+    "ar": "مُتْعَبٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mustaid": {
+    "file": "mustaid.wav",
+    "ar": "مُسْتَعِدٌّ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "latif": {
+    "file": "latif.wav",
+    "ar": "لَطِيفٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wishah": {
+    "file": "wishah.wav",
+    "ar": "وِشَاحٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhoVisitor": {
+    "file": "cwWhoVisitor.wav",
+    "ar": "مَنْ هِيَ الزَّائِرَةُ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwLongGreen": {
+    "file": "cwLongGreen.wav",
+    "ar": "وِشَاحُهَا أَخْضَرُ وَطَوِيلٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwShortGreen": {
+    "file": "cwShortGreen.wav",
+    "ar": "وِشَاحُهَا أَخْضَرُ وَقَصِيرٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwBlueScarf": {
+    "file": "cwBlueScarf.wav",
+    "ar": "وِشَاحُهَا أَزْرَقُ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhichVisitor": {
+    "file": "cwWhichVisitor.wav",
+    "ar": "أَيُّ زَائِرَةٍ تَقْصِدُ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhereTent": {
+    "file": "cwWhereTent.wav",
+    "ar": "أَيْنَ الْخَيْمَةُ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwGuestTent": {
+    "file": "cwGuestTent.wav",
+    "ar": "هِيَ فِي خَيْمَةِ الضُّيُوفِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwToGuestTent": {
+    "file": "cwToGuestTent.wav",
+    "ar": "أَذْهَبُ إِلَى خَيْمَةِ الضُّيُوفِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwToSupplyTent": {
+    "file": "cwToSupplyTent.wav",
+    "ar": "أَذْهَبُ إِلَى خَيْمَةِ اللَّوَازِمِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCome": {
+    "file": "cwCome.wav",
+    "ar": "تَعَالَيْ إِلَى اللِّقَاءِ، مِنْ فَضْلِكِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwStayTent": {
+    "file": "cwStayTent.wav",
+    "ar": "اِبْقَيْ فِي الْخَيْمَةِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwVisitor": {
+    "file": "cwVisitor.wav",
+    "ar": "أَنَا زَائِرَةٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwTraveller": {
+    "file": "cwTraveller.wav",
+    "ar": "أَنَا مُسَافِرَةٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwTired": {
+    "file": "cwTired.wav",
+    "ar": "أَنَا مُتْعَبَةٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwReady": {
+    "file": "cwReady.wav",
+    "ar": "أَنَا مُسْتَعِدَّةٌ لِلِّقَاءِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwRestFirst": {
+    "file": "cwRestFirst.wav",
+    "ar": "تَسْتَرِيحِينَ أَوَّلًا.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWorkFirst": {
+    "file": "cwWorkFirst.wav",
+    "ar": "تَعْمَلِينَ أَوَّلًا.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwMeetShade": {
+    "file": "cwMeetShade.wav",
+    "ar": "نَلْتَقِي فِي الظِّلِّ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwMeetSun": {
+    "file": "cwMeetSun.wav",
+    "ar": "نَلْتَقِي فِي الشَّمْسِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwRepeatFemale": {
+    "file": "cwRepeatFemale.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwBusy": {
+    "file": "cwBusy.wav",
+    "ar": "أَنَا مَشْغُولَةٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhoHelps": {
+    "file": "cwWhoHelps.wav",
+    "ar": "مَنْ يُسَاعِدُ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhatName": {
+    "file": "cwWhatName.wav",
+    "ar": "مَا اسْمُكِ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwBlueWorker": {
+    "file": "cwBlueWorker.wav",
+    "ar": "الْعَامِلُ يَلْبَسُ الْأَزْرَقَ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwHostBlue": {
+    "file": "cwHostBlue.wav",
+    "ar": "الْمُضِيفُ أَيْضًا يَلْبَسُ الْأَزْرَقَ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhichMan": {
+    "file": "cwWhichMan.wav",
+    "ar": "أَيُّ رَجُلٍ تَقْصِدِينَ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwByPoles": {
+    "file": "cwByPoles.wav",
+    "ar": "هُوَ عِنْدَ الْعِصِيِّ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwAtHostTent": {
+    "file": "cwAtHostTent.wav",
+    "ar": "هُوَ فِي خَيْمَةِ الْمُضِيفِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhatNeed": {
+    "file": "cwWhatNeed.wav",
+    "ar": "مَاذَا تَحْتَاجِينَ؟",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwNeedShade": {
+    "file": "cwNeedShade.wav",
+    "ar": "أَحْتَاجُ إِلَى ظِلٍّ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwNeedWater": {
+    "file": "cwNeedWater.wav",
+    "ar": "أَحْتَاجُ إِلَى مَاءٍ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCanHelp": {
+    "file": "cwCanHelp.wav",
+    "ar": "أَنَا مُسْتَعِدٌّ. أُسَاعِدُكِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwAtMeeting": {
+    "file": "cwAtMeeting.wav",
+    "ar": "نَلْتَقِي فِي مَكَانِ اللِّقَاءِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwAtSupply": {
+    "file": "cwAtSupply.wav",
+    "ar": "نَلْتَقِي فِي خَيْمَةِ اللَّوَازِمِ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwToShade": {
+    "file": "cwToShade.wav",
+    "ar": "أَذْهَبُ إِلَى الظِّلِّ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwScarfLong": {
+    "file": "cwScarfLong.wav",
+    "ar": "هَذَا وِشَاحٌ طَوِيلٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwScarfShort": {
+    "file": "cwScarfShort.wav",
+    "ar": "هَذَا وِشَاحٌ قَصِيرٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwKindHost": {
+    "file": "cwKindHost.wav",
+    "ar": "هَذَا مُضِيفٌ لَطِيفٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwBusyHost": {
+    "file": "cwBusyHost.wav",
+    "ar": "هَذَا مُضِيفٌ مَشْغُولٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwShadeReady": {
+    "file": "cwShadeReady.wav",
+    "ar": "مَكَانُ اللِّقَاءِ جَاهِزٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwShadeNotReady": {
+    "file": "cwShadeNotReady.wav",
+    "ar": "مَكَانُ اللِّقَاءِ لَيْسَ جَاهِزًا.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwPersonalReady": {
+    "file": "cwPersonalReady.wav",
+    "ar": "أَنَا مُسْتَعِدَّةٌ.",
+    "source": "original fictional Camp welcome",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "hasad": {
     "file": "hasad.wav",
     "ar": "حَصَادٌ",

@@ -97,7 +97,7 @@
         "beginner": "recorded"
       },
       "regionalStoryComplete": false,
-      "nextWorldNativeConnected": false,
+      "nextWorldNativeConnected": true,
       "humanReview": "pending",
       "releaseReady": false
     },
@@ -118,7 +118,17 @@
         "bedouin_camp:departure"
       ],
       "masterScholarId": "bedouin_camp:master-scholar",
-      "status": "planned"
+      "status": "native-welcome-intermediate",
+      "nativePlaces": 6,
+      "nativeDistinctPeople": 7,
+      "nativeDistrictTrials": 1,
+      "nativeMasterScholarPresent": false,
+      "nativeManuscriptPagePresent": false,
+      "publicDemo": "recorded-both-guests",
+      "normalProfiles": "pending",
+      "regionalStoryComplete": false,
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "mountain_village",
@@ -2368,42 +2378,66 @@
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:welcome",
       "purpose": "Describe yourself and learn how the camp helps visitors",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:tent-lane",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:welcome",
       "purpose": "Support describe yourself and learn how the camp helps visitors at tent lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:host-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:welcome",
       "purpose": "Support describe yourself and learn how the camp helps visitors at host tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:guest-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:welcome",
       "purpose": "Support describe yourself and learn how the camp helps visitors at guest tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:supply-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:welcome",
       "purpose": "Support describe yourself and learn how the camp helps visitors at supply tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:meeting-shelter",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:welcome",
       "purpose": "Support describe yourself and learn how the camp helps visitors at meeting shelter",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:herd-gate",
@@ -3928,20 +3962,6 @@
     },
     {
       "from": "bedouin_camp:welcome:welcome-circle",
-      "to": "bedouin_camp:welcome:tent-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:welcome:welcome-circle",
-      "to": "bedouin_camp:welcome:host-tent",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:welcome:welcome-circle",
       "to": "bedouin_camp:welcome:guest-tent",
       "return": true,
       "kind": "local-door-or-path",
@@ -3950,13 +3970,6 @@
     {
       "from": "bedouin_camp:welcome:welcome-circle",
       "to": "bedouin_camp:welcome:supply-tent",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:welcome:welcome-circle",
-      "to": "bedouin_camp:welcome:meeting-shelter",
       "return": true,
       "kind": "local-door-or-path",
       "safeEntry": "required-before-playable"
@@ -4178,8 +4191,15 @@
       "demoRequires": "built-and-safe",
       "return": true,
       "kind": "world-connection",
-      "nativeConnected": false,
-      "status": "planned-native-destination-unbuilt"
+      "nativeConnected": true,
+      "status": "native-welcome-road-connected",
+      "nativePortal": "camp-welcome-road",
+      "nativeFactsRequired": [
+        "farmlandMasterPassed"
+      ],
+      "nativePageRequired": "farmland",
+      "normalBrowserEvidence": "pending",
+      "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json"
     },
     {
       "from": "mountain_village:arrival:step-square",
@@ -9969,6 +9989,220 @@
       "nativeFactsRequired": [
         "marketMasterPassed"
       ]
+    },
+    {
+      "from": "bedouin_camp:welcome:welcome-circle",
+      "to": "bedouin_camp:welcome:host-tent",
+      "kind": "native-door-or-path",
+      "portal": "camp-host-front:door:37",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:welcome-circle",
+      "to": "farmland:harvest:camp-road",
+      "kind": "native-door-or-path",
+      "portal": "camp-farmland-return",
+      "arrival": {
+        "x": 77,
+        "y": 31,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:welcome-circle",
+      "to": "bedouin_camp:welcome:tent-lane",
+      "kind": "native-door-or-path",
+      "portal": "camp-lane-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:welcome-circle",
+      "to": "bedouin_camp:welcome:meeting-shelter",
+      "kind": "native-door-or-path",
+      "portal": "camp-shelter-path",
+      "arrival": {
+        "x": 25,
+        "y": 7,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:tent-lane",
+      "to": "bedouin_camp:welcome:guest-tent",
+      "kind": "native-door-or-path",
+      "portal": "camp-guest-front:door:29",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:tent-lane",
+      "to": "bedouin_camp:welcome:supply-tent",
+      "kind": "native-door-or-path",
+      "portal": "camp-supply-front:door:41",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:tent-lane",
+      "to": "bedouin_camp:welcome:welcome-circle",
+      "kind": "native-door-or-path",
+      "portal": "camp-circle-return",
+      "arrival": {
+        "x": 72,
+        "y": 31,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:tent-lane",
+      "to": "bedouin_camp:welcome:meeting-shelter",
+      "kind": "native-door-or-path",
+      "portal": "camp-lane-shelter-path",
+      "arrival": {
+        "x": 7,
+        "y": 25,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:host-tent",
+      "to": "bedouin_camp:welcome:welcome-circle",
+      "kind": "native-door-or-path",
+      "portal": "camp-host-return",
+      "arrival": {
+        "x": 37,
+        "y": 22,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:guest-tent",
+      "to": "bedouin_camp:welcome:tent-lane",
+      "kind": "native-door-or-path",
+      "portal": "camp-guest-return",
+      "arrival": {
+        "x": 29,
+        "y": 20,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:supply-tent",
+      "to": "bedouin_camp:welcome:tent-lane",
+      "kind": "native-door-or-path",
+      "portal": "camp-supply-return",
+      "arrival": {
+        "x": 41,
+        "y": 19,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:meeting-shelter",
+      "to": "bedouin_camp:welcome:welcome-circle",
+      "kind": "native-door-or-path",
+      "portal": "camp-shelter-circle-return",
+      "arrival": {
+        "x": 38,
+        "y": 43,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:meeting-shelter",
+      "to": "bedouin_camp:welcome:tent-lane",
+      "kind": "native-door-or-path",
+      "portal": "camp-shelter-lane-return",
+      "arrival": {
+        "x": 34,
+        "y": 39,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:harvest:camp-road",
+      "to": "bedouin_camp:welcome:welcome-circle",
+      "kind": "native-door-or-path",
+      "portal": "camp-welcome-road",
+      "arrival": {
+        "x": 7,
+        "y": 31,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "farmland",
+      "nativeFactsRequired": [
+        "farmlandMasterPassed"
+      ]
     }
   ],
   "storyDependencies": [
@@ -11022,7 +11256,7 @@
         "docs/complete-game/farmland-scholar-beginner-evidence.json"
       ],
       "regionalStoryComplete": false,
-      "nextWorldNativeConnected": false,
+      "nextWorldNativeConnected": true,
       "humanReview": "pending",
       "releaseReady": false
     },
@@ -11045,7 +11279,18 @@
         "record": "bedouin_camp:welcome:demo-trial",
         "open": "bedouin_camp:herds"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeTrial": "campWelcome",
+      "nativeFact": "campWelcomePassed",
+      "nativeConditions": [
+        "farmlandMasterPassed",
+        "campWelcomeReady"
+      ],
+      "nativeWords": 20,
+      "nextDistrictNativeConnected": false,
+      "normalBrowserEvidence": "pending",
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:story",
@@ -11054,7 +11299,18 @@
       "arabicTask": "describing people",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/bedouinWelcome.js",
+      "nativeSave": "oasisJourney.campWelcome",
+      "conversationTurns": 19,
+      "actualRepetitions": 4,
+      "familiarWrites": 3,
+      "physicalWork": "measured maker/selected guest routes, shared-clock shade stages and separate report",
+      "supportedComparisons": 4,
+      "normalBrowserEvidence": "pending",
+      "publicEvidence": "docs/complete-game/bedouin-welcome-build-evidence.json",
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:trial",

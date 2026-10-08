@@ -57,10 +57,11 @@ export const HARVEST_SPACES={
   table('harvest-scholar-desk',23,13),item('harvest-scholar-folio','farm-harvest-folio-empty',23,13,'harvest-scholar-desk','farmland-scholar'),
   ...study('seedlibrary',24,4),door('harvest-library-return',16,19,'harvestgreen',60,41),
  ],[{id:'rafaseedlibrarian',x:17,y:7,dir:'left',activity:'harvest-reading'},{id:'akramfarmscholar',x:25,y:13,dir:'left',activity:'farmland-scholar'}]),
- camproad:{name:HARVEST_NAMES.camproad,districtId:district,w:84,h:52,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11}],start:{x:39,y:29,dir:'right'},ground:paths(84,52,[[0,28,72,8],[25,17,24,25],[26,40,37,5]]),objects:[
+ camproad:{name:HARVEST_NAMES.camproad,districtId:district,w:84,h:52,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11},{x:75,y:26,w:9,h:11}],start:{x:39,y:29,dir:'right'},ground:paths(84,52,[[0,28,84,8],[25,17,24,25],[26,40,37,5]]),objects:[
   art('harvest-road-sign','farm-harvest-route-sign',36,25,2,3,{activity:'harvest-study',study:'camproad'}),
   table('harvest-discovery-table',43,27),item('harvest-discovery','farm-harvest-discovery-note',43,27,'harvest-discovery-table','harvest-discover'),
   ...study('camproad',35,36),...[[25,23],[50,23],[60,39],[21,40]].map(([x,y],i)=>art('harvest-road-shade:'+i,'acacia',x,y,2,1)),
   exit('harvest-road-return',4,30,'harvestgreen',77,43,'left'),
+  exit('camp-welcome-road',80,31,'welcomecircle',7,31,'right',{requires:['farmlandMasterPassed'],requiresMasterPage:'farmland',gateMessage:'Meet Akram in the seed library and complete the Farmland scholar trial before taking the Camp road.',pageGateMessage:'Collect the Farmland page from Akram’s folio before taking the Camp road.'}),
  ],people:[{id:'tammamroutekeeper',x:40,y:27,dir:'left',activity:'harvest-return',returnId:'coordinator'}]},
 };

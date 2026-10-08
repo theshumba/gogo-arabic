@@ -2,12 +2,6 @@ import {describe,it,expect,vi,beforeEach} from 'vitest';
 const fixture=vi.hoisted(()=>({state:null}));
 vi.mock('../../../store/store.js',()=>({store:{getState:()=>fixture.state,dispatch:vi.fn()}}));
 vi.mock('phaser',()=>({default:{Scene:class{},Events:{EventEmitter:class{}},Math:{Clamp:(v,min,max)=>Math.min(max,Math.max(min,v))},Input:{Keyboard:{JustDown:()=>false}}}}));
-// Compile the unregistered construction only for this scene harness. Production remains unchanged.
-vi.mock('../../../data/opening/placements.js',async()=>{
- const actual=await vi.importActual('../../../data/opening/placements.js');
- const {BEDOUIN_WELCOME_SPACES:spaces,BEDOUIN_WELCOME_IDS:ids,BEDOUIN_WELCOME_ART:assets,BEDOUIN_WELCOME_CAST:cast}=await import('../../../data/oasis/bedouinWelcomePlaces.js');
- return {...actual,OPENING_PLACEMENTS:actual.buildOpeningPlacements({spaces,ids,assets,cast})};
-});
 import {OpeningScene} from '../OpeningScene.js';
 import {freshOasisJourney} from '../../../data/oasis/journey.js';
 import {freshOpeningLearning} from '../../../data/opening/learning.js';
