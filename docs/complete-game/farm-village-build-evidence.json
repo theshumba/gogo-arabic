@@ -1,6 +1,6 @@
 {
   "browser": "Firefox",
-  "buildVersion": "5ef50c8d5b0e",
+  "buildVersion": "fc042934cd8f",
   "basePath": "/gogo-arabic/",
   "publicControlsOnly": true,
   "developmentHooks": false,
@@ -68,11 +68,6 @@
     {
       "id": "artah",
       "duration": 0.790522,
-      "ended": true
-    },
-    {
-      "id": "adaa",
-      "duration": 0.546667,
       "ended": true
     },
     {
@@ -186,14 +181,19 @@
       "ended": true
     }
   ],
-  "openingRequests": 2639,
+  "openingRequests": 2640,
   "allOpeningRequestsSuccessful": true,
   "errors": [],
   "humanReview": "pending",
-  "normalJourney": "combined reader passed across three actual-save runs; fresh beginner/letter-aware pending",
+  "normalJourney": "current-bank fresh profiles pending; earlier-bank combined reader and fresh beginner passed",
   "scope": "Six Farm Village places and routine controls, not the complete Farmland world or a learning outcome.",
-  "readerEvidence": "docs/complete-game/farm-village-reader-evidence.json",
-  "previousPublicBuild": "5ce7359a7d7d passed before four phone-covered interior exits moved higher",
-  "wordBankScope": "Earlier local bank, before duplicate adaa was replaced by canonical Craft Streets adah.",
-  "currentSharedToolBankJourney": "pending"
+  "sourceCheckpoint": "e90cc6d40c5bf2dcf73e594f1dbbb353d5eb9262",
+  "wordBank": {
+    "newDefinitions": 12,
+    "reusedWords": 8,
+    "toolId": "adah",
+    "distinctNativeDefinitions": 286,
+    "runtimeModelEntries": 620
+  },
+  "currentSharedToolBankJourney": "public demo passed"
 }

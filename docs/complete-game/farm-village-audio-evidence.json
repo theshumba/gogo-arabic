@@ -1,7 +1,7 @@
 {
-  "buildVersion": "5ef50c8d5b0e",
-  "entries": 31,
-  "newWordModels": 13,
+  "buildVersion": "fc042934cd8f",
+  "entries": 30,
+  "newWordModels": 12,
   "originalDialogueModels": 18,
   "voice": "installed macOS Majed development placeholder",
   "nativeHumanRecording": false,
@@ -47,11 +47,6 @@
       "file": "artah.wav",
       "sha256": "b50c3cf7904044addd8c2429de9c3e1cf8752ecacc0505524e4f35797c665813",
       "bytes": 38958
-    },
-    "adaa": {
-      "file": "adaa.wav",
-      "sha256": "a47ff1f4f6b72f6bfbca6ce63b1babb96195737c055752c210f3acba6da61828",
-      "bytes": 28204
     },
     "haql": {
       "file": "haql.wav",
@@ -206,11 +201,6 @@
       "ended": true
     },
     {
-      "id": "adaa",
-      "duration": 0.546667,
-      "ended": true
-    },
-    {
       "id": "haql",
       "duration": 0.757823,
       "ended": true
@@ -321,5 +311,6 @@
       "ended": true
     }
   ],
-  "qualifiedAudioReview": "pending"
+  "qualifiedAudioReview": "pending",
+  "toolReuse": "Existing Craft Streets adah.wav and canonical definition are unchanged; obsolete adaa.wav retained on disk outside active manifest."
 }
