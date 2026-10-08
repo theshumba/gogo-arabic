@@ -1,0 +1,322 @@
+{
+  "voice": "installed Majed development models",
+  "clips": 38,
+  "wavBytes": 3376046,
+  "pcm": [
+    {
+      "id": "ittifaq",
+      "file": "ittifaq.wav",
+      "bytes": 51520,
+      "frames": 23712,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "shart",
+      "file": "shart.wav",
+      "bytes": 38704,
+      "frames": 17304,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "ardOffer",
+      "file": "ardOffer.wav",
+      "bytes": 34850,
+      "frames": 15377,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "qubul",
+      "file": "qubul.wav",
+      "bytes": 36544,
+      "frames": 16224,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "rafd",
+      "file": "rafd.wav",
+      "bytes": 36392,
+      "frames": 16148,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "naql",
+      "file": "naql.wav",
+      "bytes": 36804,
+      "frames": 16354,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "humula",
+      "file": "humula.wav",
+      "bytes": 34280,
+      "frames": 15092,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "araba",
+      "file": "araba.wav",
+      "bytes": 29224,
+      "frames": 12564,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "waqt",
+      "file": "waqt.wav",
+      "bytes": 38206,
+      "frames": 17055,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "ghadan",
+      "file": "ghadan.wav",
+      "bytes": 32858,
+      "frames": 14381,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "masafa",
+      "file": "masafa.wav",
+      "bytes": 38698,
+      "frames": 17301,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "miqdar",
+      "file": "miqdar.wav",
+      "bytes": 46372,
+      "frames": 21138,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "muwafaqa",
+      "file": "muwafaqa.wav",
+      "bytes": 45852,
+      "frames": 20878,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "sharik",
+      "file": "sharik.wav",
+      "bytes": 46094,
+      "frames": 20999,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cNeed",
+      "file": "cNeed.wav",
+      "bytes": 57616,
+      "frames": 26760,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cRiceFour",
+      "file": "cRiceFour.wav",
+      "bytes": 153862,
+      "frames": 74883,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cRiceTwo",
+      "file": "cRiceTwo.wav",
+      "bytes": 105734,
+      "frames": 50819,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cWhere",
+      "file": "cWhere.wav",
+      "bytes": 60982,
+      "frames": 28443,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cKitchen",
+      "file": "cKitchen.wav",
+      "bytes": 53012,
+      "frames": 24458,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cCourt",
+      "file": "cCourt.wav",
+      "bytes": 44820,
+      "frames": 20362,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cCondition",
+      "file": "cCondition.wav",
+      "bytes": 44816,
+      "frames": 20360,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cTime",
+      "file": "cTime.wav",
+      "bytes": 41758,
+      "frames": 18831,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cMorning",
+      "file": "cMorning.wav",
+      "bytes": 47584,
+      "frames": 21744,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cEvening",
+      "file": "cEvening.wav",
+      "bytes": 45354,
+      "frames": 20629,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cOffer",
+      "file": "cOffer.wav",
+      "bytes": 43294,
+      "frames": 19599,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cTransport",
+      "file": "cTransport.wav",
+      "bytes": 50996,
+      "frames": 23450,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cTwoTrips",
+      "file": "cTwoTrips.wav",
+      "bytes": 61714,
+      "frames": 28809,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cOneTrip",
+      "file": "cOneTrip.wav",
+      "bytes": 86290,
+      "frames": 41097,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cAgree",
+      "file": "cAgree.wav",
+      "bytes": 103912,
+      "frames": 49908,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cRecord",
+      "file": "cRecord.wav",
+      "bytes": 63792,
+      "frames": 29848,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cFirstTerms",
+      "file": "cFirstTerms.wav",
+      "bytes": 263478,
+      "frames": 129691,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cFirstOverload",
+      "file": "cFirstOverload.wav",
+      "bytes": 287542,
+      "frames": 141723,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cFirstWrongPlace",
+      "file": "cFirstWrongPlace.wav",
+      "bytes": 268086,
+      "frames": 131995,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cSecondTerms",
+      "file": "cSecondTerms.wav",
+      "bytes": 240948,
+      "frames": 118426,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cSecondTooMuch",
+      "file": "cSecondTooMuch.wav",
+      "bytes": 266550,
+      "frames": 131227,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cSecondWrongTime",
+      "file": "cSecondWrongTime.wav",
+      "bytes": 241972,
+      "frames": 118938,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cAccept",
+      "file": "cAccept.wav",
+      "bytes": 91112,
+      "frames": 43508,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "cRefuse",
+      "file": "cRefuse.wav",
+      "bytes": 104424,
+      "frames": 50164,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    }
+  ],
+  "nativeHumanRecording": false,
+  "review": "pending-native-review",
+  "generation": "initial sandbox attempt produced zero samples and preserved existing files; installed local voice rerun succeeded",
+  "actualFirefoxDecodeAndEnd": {
+    "buildVersion": "ee348876db0b",
+    "browser": "Firefox",
+    "all38Completed": true,
+    "muted": true,
+    "playbackRate": 4,
+    "nativeQualityReview": "pending"
+  }
+}

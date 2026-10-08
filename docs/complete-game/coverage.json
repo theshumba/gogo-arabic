@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "110 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange and Evening Market, are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "116 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market and Trade Council, are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -4257,6 +4257,10 @@
           {
             "id": "evening-lane-return",
             "to": "desert_marketplace:night_market:lantern-lane"
+          },
+          {
+            "id": "evening-council-path",
+            "to": "desert_marketplace:agreement:council-court"
           }
         ],
         "supports": [
@@ -4281,14 +4285,149 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:agreement:council-court",
+        "districtId": "desert_marketplace:agreement",
+        "people": [
+          "sabircouncil"
+        ],
+        "portals": [
+          {
+            "id": "council-room-front:door:15",
+            "to": "desert_marketplace:agreement:council-room"
+          },
+          {
+            "id": "council-contract-front:door:51",
+            "to": "desert_marketplace:agreement:contract-room"
+          },
+          {
+            "id": "council-evening-return",
+            "to": "desert_marketplace:night_market:inn-court"
+          },
+          {
+            "id": "council-trade-path",
+            "to": "desert_marketplace:agreement:trade-road"
+          }
+        ],
+        "supports": [
+          "council-study-table:councilcourt",
+          "council-regional-table:councilcourt"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:agreement:trade-road",
+        "districtId": "desert_marketplace:agreement",
+        "people": [
+          "mazharcarrier"
+        ],
+        "portals": [
+          {
+            "id": "council-warehouse-front:door:49",
+            "to": "desert_marketplace:agreement:warehouse"
+          },
+          {
+            "id": "council-court-return",
+            "to": "desert_marketplace:agreement:council-court"
+          },
+          {
+            "id": "council-farmland-path",
+            "to": "desert_marketplace:agreement:farmland-road"
+          }
+        ],
+        "supports": [
+          "council-study-table:traderoad"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:agreement:council-room",
+        "districtId": "desert_marketplace:agreement",
+        "people": [
+          "fadilabuyer",
+          "basirabuyer"
+        ],
+        "portals": [
+          {
+            "id": "council-room-return",
+            "to": "desert_marketplace:agreement:council-court"
+          }
+        ],
+        "supports": [
+          "council-offer-table",
+          "council-study-table:councilroom",
+          "council-needs-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:agreement:contract-room",
+        "districtId": "desert_marketplace:agreement",
+        "people": [
+          "rimscribe"
+        ],
+        "portals": [
+          {
+            "id": "council-contract-return",
+            "to": "desert_marketplace:agreement:council-court"
+          }
+        ],
+        "supports": [
+          "council-study-table:contractroom",
+          "council-example-table",
+          "council-personal-table",
+          "council-regional-table:contractroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:agreement:warehouse",
+        "districtId": "desert_marketplace:agreement",
+        "people": [
+          "suhaylwarehouse"
+        ],
+        "portals": [
+          {
+            "id": "council-warehouse-return",
+            "to": "desert_marketplace:agreement:trade-road"
+          }
+        ],
+        "supports": [
+          "council-study-table:warehouse"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:agreement:farmland-road",
+        "districtId": "desert_marketplace:agreement",
+        "people": [],
+        "portals": [
+          {
+            "id": "council-trade-return",
+            "to": "desert_marketplace:agreement:trade-road"
+          }
+        ],
+        "supports": [
+          "council-study-table:farmlandroad",
+          "council-distance-table",
+          "council-regional-table:farmlandroad"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "552 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "590 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -4570,26 +4709,38 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
-    "councilConstruction": {
+    "council": {
+      "source": "src/data/oasis/councilPlaces.js",
       "story": "src/data/oasis/council.js",
       "curriculum": "src/data/oasis/councilCurriculum.js",
       "regionalCurriculum": "src/data/oasis/marketWorldCurriculum.js",
       "sourcePresent": true,
-      "playable": false,
-      "placesBuilt": 0,
-      "plannedPlaces": 6,
-      "districtWordsAuthored": 20,
-      "newDefinitionsAuthored": 14,
+      "ownerDemoPlayable": true,
+      "normalJourney": "pending",
+      "places": 6,
+      "districtWords": 20,
+      "newDefinitions": 14,
+      "reusedWords": 6,
       "regionalWordsAuthored": 120,
       "reviewedWords": 0,
-      "save": "bounded additive oasisJourney.council; older backups default it",
-      "evidence": "docs/complete-game/council-source-evidence.json",
+      "developmentModels": 38,
+      "save": "bounded additive oasisJourney.council; older backups default it; canonical replies only",
+      "activities": [
+        "actual six-bag rice stock and two-bag cart",
+        "fourteen negotiation turns, two requested repeats and familiar complete offers",
+        "buyer and carrier confirm identical terms, familiar record before loading",
+        "partial finite loads and three dispatched trips to supported recipient platforms",
+        "one projected cart location and empty alternate bay",
+        "four supported condition studies, discovery, marker and remembered returns",
+        "independent demo consequence skips, reveal, trial, reload and scoped reset"
+      ],
+      "evidence": "docs/complete-game/council-build-evidence.json",
+      "audioEvidence": "docs/complete-game/council-audio-evidence.json",
+      "castEvidence": "docs/complete-game/council-cast-evidence.json",
+      "constructionEvidence": "docs/complete-game/council-source-evidence.json",
       "remaining": [
-        "six connected places, supported art and faceless cast",
-        "audio, public normal/demo controls and scene consequences",
-        "strict district trial and regional study lessons",
+        "fresh normal beginner, reader and letter-aware journeys",
         "Marketplace scholar, third page and native Farmland route",
-        "Firefox normal/demo/save/asset-recovery journeys",
         "qualified/native, owner and real learner review"
       ],
       "releaseReady": false
@@ -4979,7 +5130,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "110 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "116 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

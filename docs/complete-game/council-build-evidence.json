@@ -1,0 +1,471 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "ee348876db0b",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "mode": "demo",
+  "actualMutedModels": true,
+  "sixPlacesVisited": true,
+  "fourteenHeardNegotiationTurnsTwoActualRepeatsEightFamiliarWrittenOffersConfirmationsAndRecords": true,
+  "positions": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "wrongReplyProposalAndLoadRecovery": true,
+  "partialBuyerConfirmationAndLoadedCartReload": true,
+  "boundedActualStockCartTripsAndRecipientTrays": true,
+  "fourRememberedReturnsSupportedAgreementStudiesDiscoveryAndChangeableMarker": true,
+  "independentDeliveryAndReadingSkipsRevealTrialReloadScopedReset": true,
+  "previousTrialAndBothPagesPreserved": true,
+  "normalSaveAbsent": true,
+  "allNewClipsDecodeAndEnd": [
+    {
+      "id": "ittifaq",
+      "duration": 1.075374,
+      "ended": true
+    },
+    {
+      "id": "shart",
+      "duration": 0.784762,
+      "ended": true
+    },
+    {
+      "id": "ardOffer",
+      "duration": 0.69737,
+      "ended": true
+    },
+    {
+      "id": "qubul",
+      "duration": 0.735782,
+      "ended": true
+    },
+    {
+      "id": "rafd",
+      "duration": 0.732336,
+      "ended": true
+    },
+    {
+      "id": "naql",
+      "duration": 0.741678,
+      "ended": true
+    },
+    {
+      "id": "humula",
+      "duration": 0.684444,
+      "ended": true
+    },
+    {
+      "id": "araba",
+      "duration": 0.569796,
+      "ended": true
+    },
+    {
+      "id": "waqt",
+      "duration": 0.773469,
+      "ended": true
+    },
+    {
+      "id": "ghadan",
+      "duration": 0.6522,
+      "ended": true
+    },
+    {
+      "id": "masafa",
+      "duration": 0.784626,
+      "ended": true
+    },
+    {
+      "id": "miqdar",
+      "duration": 0.958639,
+      "ended": true
+    },
+    {
+      "id": "muwafaqa",
+      "duration": 0.946848,
+      "ended": true
+    },
+    {
+      "id": "sharik",
+      "duration": 0.952336,
+      "ended": true
+    },
+    {
+      "id": "cNeed",
+      "duration": 1.213605,
+      "ended": true
+    },
+    {
+      "id": "cRiceFour",
+      "duration": 3.396054,
+      "ended": true
+    },
+    {
+      "id": "cRiceTwo",
+      "duration": 2.304717,
+      "ended": true
+    },
+    {
+      "id": "cWhere",
+      "duration": 1.289932,
+      "ended": true
+    },
+    {
+      "id": "cKitchen",
+      "duration": 1.109206,
+      "ended": true
+    },
+    {
+      "id": "cCourt",
+      "duration": 0.923447,
+      "ended": true
+    },
+    {
+      "id": "cCondition",
+      "duration": 0.923356,
+      "ended": true
+    },
+    {
+      "id": "cTime",
+      "duration": 0.854014,
+      "ended": true
+    },
+    {
+      "id": "cMorning",
+      "duration": 0.986122,
+      "ended": true
+    },
+    {
+      "id": "cEvening",
+      "duration": 0.935556,
+      "ended": true
+    },
+    {
+      "id": "cOffer",
+      "duration": 0.888844,
+      "ended": true
+    },
+    {
+      "id": "cTransport",
+      "duration": 1.063492,
+      "ended": true
+    },
+    {
+      "id": "cTwoTrips",
+      "duration": 1.306531,
+      "ended": true
+    },
+    {
+      "id": "cOneTrip",
+      "duration": 1.86381,
+      "ended": true
+    },
+    {
+      "id": "cAgree",
+      "duration": 2.263401,
+      "ended": true
+    },
+    {
+      "id": "cRecord",
+      "duration": 1.353651,
+      "ended": true
+    },
+    {
+      "id": "cFirstTerms",
+      "duration": 5.881678,
+      "ended": true
+    },
+    {
+      "id": "cFirstOverload",
+      "duration": 6.427347,
+      "ended": true
+    },
+    {
+      "id": "cFirstWrongPlace",
+      "duration": 5.986168,
+      "ended": true
+    },
+    {
+      "id": "cSecondTerms",
+      "duration": 5.370794,
+      "ended": true
+    },
+    {
+      "id": "cSecondTooMuch",
+      "duration": 5.951338,
+      "ended": true
+    },
+    {
+      "id": "cSecondWrongTime",
+      "duration": 5.394014,
+      "ended": true
+    },
+    {
+      "id": "cAccept",
+      "duration": 1.973152,
+      "ended": true
+    },
+    {
+      "id": "cRefuse",
+      "duration": 2.275011,
+      "ended": true
+    }
+  ],
+  "openingRequests": 2462,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "humanReview": "pending",
+  "normalJourney": "pending",
+  "previousPublicRun": {
+    "browser": "Firefox",
+    "buildVersion": "ab99aae96e60",
+    "basePath": "/gogo-arabic/",
+    "publicControlsOnly": true,
+    "developmentHooks": false,
+    "mode": "demo",
+    "actualMutedModels": true,
+    "sixPlacesVisited": true,
+    "fourteenHeardNegotiationTurnsTwoActualRepeatsEightFamiliarWrittenOffersConfirmationsAndRecords": true,
+    "positions": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "wrongReplyProposalAndLoadRecovery": true,
+    "partialBuyerConfirmationAndLoadedCartReload": true,
+    "boundedActualStockCartTripsAndRecipientTrays": true,
+    "fourRememberedReturnsSupportedAgreementStudiesDiscoveryAndChangeableMarker": true,
+    "independentDeliveryAndReadingSkipsRevealTrialReloadScopedReset": true,
+    "previousTrialAndBothPagesPreserved": true,
+    "normalSaveAbsent": true,
+    "allNewClipsDecodeAndEnd": [
+      {
+        "id": "ittifaq",
+        "duration": 1.075374,
+        "ended": true
+      },
+      {
+        "id": "shart",
+        "duration": 0.784762,
+        "ended": true
+      },
+      {
+        "id": "ardOffer",
+        "duration": 0.69737,
+        "ended": true
+      },
+      {
+        "id": "qubul",
+        "duration": 0.735782,
+        "ended": true
+      },
+      {
+        "id": "rafd",
+        "duration": 0.732336,
+        "ended": true
+      },
+      {
+        "id": "naql",
+        "duration": 0.741678,
+        "ended": true
+      },
+      {
+        "id": "humula",
+        "duration": 0.684444,
+        "ended": true
+      },
+      {
+        "id": "araba",
+        "duration": 0.569796,
+        "ended": true
+      },
+      {
+        "id": "waqt",
+        "duration": 0.773469,
+        "ended": true
+      },
+      {
+        "id": "ghadan",
+        "duration": 0.6522,
+        "ended": true
+      },
+      {
+        "id": "masafa",
+        "duration": 0.784626,
+        "ended": true
+      },
+      {
+        "id": "miqdar",
+        "duration": 0.958639,
+        "ended": true
+      },
+      {
+        "id": "muwafaqa",
+        "duration": 0.946848,
+        "ended": true
+      },
+      {
+        "id": "sharik",
+        "duration": 0.952336,
+        "ended": true
+      },
+      {
+        "id": "cNeed",
+        "duration": 1.213605,
+        "ended": true
+      },
+      {
+        "id": "cRiceFour",
+        "duration": 3.396054,
+        "ended": true
+      },
+      {
+        "id": "cRiceTwo",
+        "duration": 2.304717,
+        "ended": true
+      },
+      {
+        "id": "cWhere",
+        "duration": 1.289932,
+        "ended": true
+      },
+      {
+        "id": "cKitchen",
+        "duration": 1.109206,
+        "ended": true
+      },
+      {
+        "id": "cCourt",
+        "duration": 0.923447,
+        "ended": true
+      },
+      {
+        "id": "cCondition",
+        "duration": 0.923356,
+        "ended": true
+      },
+      {
+        "id": "cTime",
+        "duration": 0.854014,
+        "ended": true
+      },
+      {
+        "id": "cMorning",
+        "duration": 0.986122,
+        "ended": true
+      },
+      {
+        "id": "cEvening",
+        "duration": 0.935556,
+        "ended": true
+      },
+      {
+        "id": "cOffer",
+        "duration": 0.888844,
+        "ended": true
+      },
+      {
+        "id": "cTransport",
+        "duration": 1.063492,
+        "ended": true
+      },
+      {
+        "id": "cTwoTrips",
+        "duration": 1.306531,
+        "ended": true
+      },
+      {
+        "id": "cOneTrip",
+        "duration": 1.86381,
+        "ended": true
+      },
+      {
+        "id": "cAgree",
+        "duration": 2.263401,
+        "ended": true
+      },
+      {
+        "id": "cRecord",
+        "duration": 1.353651,
+        "ended": true
+      },
+      {
+        "id": "cFirstTerms",
+        "duration": 5.881678,
+        "ended": true
+      },
+      {
+        "id": "cFirstOverload",
+        "duration": 6.427347,
+        "ended": true
+      },
+      {
+        "id": "cFirstWrongPlace",
+        "duration": 5.986168,
+        "ended": true
+      },
+      {
+        "id": "cSecondTerms",
+        "duration": 5.370794,
+        "ended": true
+      },
+      {
+        "id": "cSecondTooMuch",
+        "duration": 5.951338,
+        "ended": true
+      },
+      {
+        "id": "cSecondWrongTime",
+        "duration": 5.394014,
+        "ended": true
+      },
+      {
+        "id": "cAccept",
+        "duration": 1.973152,
+        "ended": true
+      },
+      {
+        "id": "cRefuse",
+        "duration": 2.275011,
+        "ended": true
+      }
+    ],
+    "openingRequests": 2453,
+    "allOpeningRequestsSuccessful": true,
+    "errors": [],
+    "humanReview": "pending",
+    "normalJourney": "pending",
+    "sourceScope": "First passing public run, before the single-cart loading-bay projection and onward-return copy refinement."
+  },
+  "interruptedRuns": [
+    {
+      "step": "initial public preview entry",
+      "result": "terminal timeout waiting for Explore the opening",
+      "cause": "preview started with root base while serving Pages build; matching GH_PAGES preview corrected it"
+    },
+    {
+      "step": "first full journey clarification boundary",
+      "result": "terminal assertion, expected dpRepeat/shukran while next-time models were rendered",
+      "cause": "driver omitted saved-turn wait after actual repeat; runtime unchanged"
+    }
+  ]
+}

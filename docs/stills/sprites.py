@@ -772,6 +772,12 @@ for _new, _old, _skin, _extra in [
     ('evening_sundusguest','zainab_cardkeeper','medium','khimar'),
     ('evening_hindguest','rima_samplekeeper','light','tail'),
     ('evening_nashitguest','masud_accountant','deep','front'),
+    ('council_sabircouncil','nabil_master','medium','belt'),
+    ('council_fadilabuyer','sanaa_cook','tan','khimar'),
+    ('council_basirabuyer','zainab_cardkeeper','deep','tail'),
+    ('council_mazharcarrier','idris_metalworker','dark','imamah_tail'),
+    ('council_rimscribe','nawal_scribe','light','pin'),
+    ('council_suhaylwarehouse','harun_grainkeeper','medium','pattern'),
 ]:
     G_CAST[_new] = dict(G_CAST.get(_old) or CAST[_old], skin=_skin, extras=[_extra])
     CAST.setdefault(_new,G_CAST[_new])

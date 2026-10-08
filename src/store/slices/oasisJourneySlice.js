@@ -1,3 +1,4 @@
+import {rememberCouncil} from './openingSlice.js';
 import {freshCouncil,applyCouncilEvent,councilOrder,councilSpeaker,COUNCIL_TALK_WORDS,COUNCIL_READING,writtenCouncilReply} from '../../data/oasis/council.js';
 import {freshEvening,applyEveningEvent,eveningOrder,EVENING_READING,writtenEveningReply} from '../../data/oasis/evening.js';
 import {rememberEvening} from './openingSlice.js';
@@ -643,5 +644,6 @@ export const councilCommand=event=>(dispatch,getState)=>{
  if(!allowed)return;
  const canonical=event.type==='answer'?{type:'answer',id:event.id,turn:event.turn,selected:event.mode==='written'?writtenCouncilReply(s,event.text,{...NATIVE_WORDS}):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
  dispatch(slice.actions.councilEvent(canonical));
+ const next=getState().oasisJourney.council;if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberCouncil());
 };
 export const {resetDemoCouncil}=slice.actions;

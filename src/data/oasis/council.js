@@ -32,7 +32,7 @@ export const COUNCIL_CART_CAPACITY=2;
 export const COUNCIL_TALK_WORDS=['ittifaq','shart','ardOffer','qubul','rafd','naql','humula','araba','waqt','miqdar','muwafaqa','sharik','ruzz','adas','kis','matbakh','saha','munasib','mawjud','badil','num_2','num_4','rihla','sabahTime','masa','wathiqa'];
 export const COUNCIL_ORDERS=[
  {id:'kitchen',actor:'Fadila',map:'councilroom',quantity:4,destination:'provisionkitchen',time:'morning',trips:2,proposal:'cFirstTerms',alternatives:['cFirstOverload','cFirstWrongPlace']},
- {id:'court',actor:'Adnan',map:'councilroom',quantity:2,destination:'inncourt',time:'evening',trips:1,proposal:'cSecondTerms',alternatives:['cSecondTooMuch','cSecondWrongTime']},
+ {id:'court',actor:'Basira',map:'councilroom',quantity:2,destination:'inncourt',time:'evening',trips:1,proposal:'cSecondTerms',alternatives:['cSecondTooMuch','cSecondWrongTime']},
 ];
 export const COUNCIL_PROPOSALS={
  cFirstTerms:{order:'kitchen',goods:'ruzz',quantity:4,destination:'provisionkitchen',time:'morning',trips:2},
@@ -170,5 +170,5 @@ export function councilObjective(map,s=freshCouncil(),facts={}){
  if(s.phase==='loading')return 'Load the next two rice bags from the actual warehouse stock.';
  if(s.phase==='sending')return 'Return to the carrier on Trade Road and dispatch the loaded two-bag trip.';
  if(s.phase==='ready')return 'Report both fulfilled agreements to the council keeper.';
- return facts.councilPassed?'The agreements and trial are remembered. Revisit the recipients or meet the Marketplace scholar.':s.readings.length<4?'Compare the four supported agreement examples in the contract room.':'Meet the council keeper for the Trade Council word trial.';
+ return facts.councilPassed?'The agreements and trial are remembered. Revisit the recipients or return to Evening Market.':s.readings.length<4?'Compare the four supported agreement examples in the contract room.':'Meet the council keeper for the Trade Council word trial.';
 }

@@ -1,4 +1,308 @@
 {
+  "ittifaq": {
+    "file": "ittifaq.wav",
+    "ar": "اِتِّفَاقٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma اتفاق; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "shart": {
+    "file": "shart.wav",
+    "ar": "شَرْطٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma شرط; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ardOffer": {
+    "file": "ardOffer.wav",
+    "ar": "عَرْضٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma عرض; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qubul": {
+    "file": "qubul.wav",
+    "ar": "قَبُولٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma قبول; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "rafd": {
+    "file": "rafd.wav",
+    "ar": "رَفْضٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma رفض; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "naql": {
+    "file": "naql.wav",
+    "ar": "نَقْلٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma نقل; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "humula": {
+    "file": "humula.wav",
+    "ar": "حُمُولَةٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma حمولة; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "araba": {
+    "file": "araba.wav",
+    "ar": "عَرَبَةٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma عربة; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "waqt": {
+    "file": "waqt.wav",
+    "ar": "وَقْتٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma وقت; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ghadan": {
+    "file": "ghadan.wav",
+    "ar": "غَدًا",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma غدا; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "masafa": {
+    "file": "masafa.wav",
+    "ar": "مَسَافَةٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma مسافة; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "miqdar": {
+    "file": "miqdar.wav",
+    "ar": "مِقْدَارٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma مقدار; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "muwafaqa": {
+    "file": "muwafaqa.wav",
+    "ar": "مُوَافَقَةٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma موافقة; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sharik": {
+    "file": "sharik.wav",
+    "ar": "شَرِيكٌ",
+    "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma شريك; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cNeed": {
+    "file": "cNeed.wav",
+    "ar": "مَاذَا تُرِيدُ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cRiceFour": {
+    "file": "cRiceFour.wav",
+    "ar": "أُرِيدُ أَرْبَعَةَ أَكْيَاسٍ مِنَ الرُّزِّ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cRiceTwo": {
+    "file": "cRiceTwo.wav",
+    "ar": "أُرِيدُ كِيسَيْنِ مِنَ الرُّزِّ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cWhere": {
+    "file": "cWhere.wav",
+    "ar": "أَيْنَ التَّسْلِيمُ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cKitchen": {
+    "file": "cKitchen.wav",
+    "ar": "فِي الْمَطْبَخِ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cCourt": {
+    "file": "cCourt.wav",
+    "ar": "فِي السَّاحَةِ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cCondition": {
+    "file": "cCondition.wav",
+    "ar": "مَا الشَّرْطُ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cTime": {
+    "file": "cTime.wav",
+    "ar": "مَا الْوَقْتُ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cMorning": {
+    "file": "cMorning.wav",
+    "ar": "صَبَاحًا.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cEvening": {
+    "file": "cEvening.wav",
+    "ar": "مَسَاءً.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cOffer": {
+    "file": "cOffer.wav",
+    "ar": "مَا الْعَرْضُ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cTransport": {
+    "file": "cTransport.wav",
+    "ar": "كَيْفَ النَّقْلُ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cTwoTrips": {
+    "file": "cTwoTrips.wav",
+    "ar": "فِي رِحْلَتَيْنِ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cOneTrip": {
+    "file": "cOneTrip.wav",
+    "ar": "فِي رِحْلَةٍ وَاحِدَةٍ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cAgree": {
+    "file": "cAgree.wav",
+    "ar": "هَلْ هَذَا الْعَرْضُ مُنَاسِبٌ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cRecord": {
+    "file": "cRecord.wav",
+    "ar": "مَا فِي الْوَثِيقَةِ؟",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cFirstTerms": {
+    "file": "cFirstTerms.wav",
+    "ar": "أَرْبَعَةُ أَكْيَاسٍ مِنَ الرُّزِّ إِلَى الْمَطْبَخِ صَبَاحًا فِي رِحْلَتَيْنِ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cFirstOverload": {
+    "file": "cFirstOverload.wav",
+    "ar": "أَرْبَعَةُ أَكْيَاسٍ مِنَ الرُّزِّ إِلَى الْمَطْبَخِ صَبَاحًا فِي رِحْلَةٍ وَاحِدَةٍ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cFirstWrongPlace": {
+    "file": "cFirstWrongPlace.wav",
+    "ar": "أَرْبَعَةُ أَكْيَاسٍ مِنَ الرُّزِّ إِلَى السَّاحَةِ صَبَاحًا فِي رِحْلَتَيْنِ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cSecondTerms": {
+    "file": "cSecondTerms.wav",
+    "ar": "كِيسَانِ مِنَ الرُّزِّ إِلَى السَّاحَةِ مَسَاءً فِي رِحْلَةٍ وَاحِدَةٍ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cSecondTooMuch": {
+    "file": "cSecondTooMuch.wav",
+    "ar": "أَرْبَعَةُ أَكْيَاسٍ مِنَ الرُّزِّ إِلَى السَّاحَةِ مَسَاءً فِي رِحْلَتَيْنِ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cSecondWrongTime": {
+    "file": "cSecondWrongTime.wav",
+    "ar": "كِيسَانِ مِنَ الرُّزِّ إِلَى السَّاحَةِ صَبَاحًا فِي رِحْلَةٍ وَاحِدَةٍ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cAccept": {
+    "file": "cAccept.wav",
+    "ar": "هَذَا الْعَرْضُ مُنَاسِبٌ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cRefuse": {
+    "file": "cRefuse.wav",
+    "ar": "هَذَا الْعَرْضُ غَيْرُ مُنَاسِبٍ.",
+    "source": "original fictional delivery negotiation; docs/complete-game/trade-council.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "mawid": {
     "file": "mawid.wav",
     "ar": "مَوْعِدٌ",

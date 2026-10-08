@@ -1,3 +1,7 @@
+import {COUNCIL_IDS} from '../oasis/councilPlaces.js';
+import {OPENING_PLACEMENTS,getOpeningMap,openingBlocked} from '../opening/placements.js';
+import {startOpeningTrial} from '../../store/slices/openingSlice.js';
+import demoReducer,{setDemoOpeningFact,completeDemoCheck,resetDemoCouncilChecks} from '../../store/slices/demoSlice.js';
 import {describe,it,expect} from 'vitest';
 import {configureStore} from '@reduxjs/toolkit';
 import {COUNCIL_WORDS,COUNCIL_DISTRICT,COUNCIL_REGIONAL_STUDY} from '../oasis/councilCurriculum.js';
@@ -23,12 +27,12 @@ function deliver(s=recorded()){const o=councilOrder(s);for(let i=0;i<o.trips;i++
 const complete=()=>deliver(recorded(propose(deliver())));
 const taught=(map='councilcourt',facts={eveningPassed:true})=>({...freshOpeningLearning(),started:true,profile:'reader',map,facts,words:Object.fromEntries([...Object.keys(NATIVE_WORDS),...Object.keys(COUNCIL_WORDS)].map(id=>[id,{taughtAt:at,heardAt:at,primary:'read',modalities:{read:{taughtAt:at,independent:0,assisted:0}}}]))});
 const store=(o=taught(),c=freshCouncil())=>configureStore({reducer:{opening:openingReducer,oasisJourney:journeyReducer},preloadedState:{opening:o,oasisJourney:{...freshOasisJourney(),council:c}}});
-describe('Trade Council finite delivery agreements, construction source',()=>{
- it('authors fourteen new definitions and six reused words without silently registering unbuilt lessons',()=>{
+describe('Trade Council finite delivery agreements, native places and finite stock',()=>{
+ it('authors fourteen new definitions and six reused words in the native bank',()=>{
   expect(Object.keys(COUNCIL_WORDS)).toHaveLength(14);expect(COUNCIL_DISTRICT.words).toHaveLength(20);expect(new Set(COUNCIL_DISTRICT.words).size).toBe(20);
-  for(const [id,w] of Object.entries(COUNCIL_WORDS)){expect(NATIVE_WORDS[id]).toBeUndefined();expect(w.review).toBe('pending-native-review');expect(w.source).toContain('Kaikki');}
+  for(const [id,w] of Object.entries(COUNCIL_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(w.source).toContain('Kaikki');}
   for(const id of COUNCIL_DISTRICT.words.filter(id=>!COUNCIL_WORDS[id]))expect(NATIVE_WORDS[id]).toBeTruthy();
-  expect(COUNCIL_WORDS.ardOffer.ar).not.toBe(NATIVE_WORDS.ard.ar);expect(Object.keys(NATIVE_WORDS)).toHaveLength(260);
+  expect(COUNCIL_WORDS.ardOffer.ar).not.toBe(NATIVE_WORDS.ard.ar);expect(Object.keys(NATIVE_WORDS)).toHaveLength(274);
  });
  it('reconciles the actual regional union with exactly 120 authored definitions and six actual pass IDs',()=>{
   const firstFive=[...new Set(MARKET_WORLD_DISTRICTS.slice(0,5).flatMap(d=>d.words))];expect(firstFive).toHaveLength(96);
@@ -130,6 +134,25 @@ describe('Trade Council finite delivery agreements, construction source',()=>{
   expect(s.getState().oasisJourney.council.phase).toBe('proposing');expect(s.getState().oasisJourney.council.attempts.at(-1).selected).toBe('cFirstTerms');
   expect(JSON.stringify(s.getState().oasisJourney.council)).not.toContain(COUNCIL_LINES.cFirstTerms.ar);expect(s.getState().opening).toEqual(o);
   for(const id of COUNCIL_TALK_WORDS){const missing=taught('councilroom');delete missing.words[id];const x=store(missing,inspected());x.dispatch(councilCommand({type:'hear',id:'kitchen',turn:0}));expect(x.getState().oasisJourney.council.heard).toBe(false);}
+ });
+ it('requires the actual story and four supported studies before marking readiness, without fresh strength',()=>{
+  const c=complete();applyCouncilEvent(c,{type:'report'});const o=taught('contractroom'),s=store(o,c);
+  for(const r of COUNCIL_READING){for(const line of r.models)s.dispatch(councilCommand({type:'reading-model',id:r.id,line}));s.dispatch(councilCommand({type:'reading',id:r.id,selected:r.answer}));}
+  expect(s.getState().opening.facts.councilReady).toBe(true);expect(s.getState().opening.words).toEqual(o.words);s.dispatch(startOpeningTrial({district:'council',at}));expect(s.getState().opening.trial).toBe(null);
+ });
+ it('keeps all six stable place IDs and projected finite stock, cargo and delivered trays in one shared contract',()=>{
+  expect(Object.values(COUNCIL_IDS)).toHaveLength(6);expect(new Set(Object.values(OPENING_PLACEMENTS.maps).map(m=>m.mapId)).size).toBe(116);
+  const c=recorded();applyCouncilEvent(c,{type:'load',goods:'ruzz',amount:2});const projected=id=>getOpeningMap(id,{},null,undefined,{council:c});
+  expect(projected('warehouse').sprites.find(s=>s.objectId==='council-actual-stock').asset).toBe('council-stock-4');
+  expect(projected('traderoad').sprites.find(s=>s.objectId==='council-road-cart').asset).toBe('council-cart-loaded');expect(projected('warehouse').sprites.find(s=>s.objectId==='council-loading-cart').asset).toBe('council-cart-bay');
+  applyCouncilEvent(c,{type:'send',id:'kitchen'});expect(projected('traderoad').sprites.find(s=>s.objectId==='council-road-cart').asset).toBe('council-cart-bay');expect(projected('warehouse').sprites.find(s=>s.objectId==='council-loading-cart').asset).toBe('council-cart-empty');expect(projected('provisionkitchen').sprites.find(s=>s.objectId==='council-kitchen-delivery').asset).toBe('council-kitchen-2');
+  expect(projected('inncourt').sprites.find(s=>s.objectId==='council-court-delivery').asset).toBe('council-court-0');
+  for(const id of Object.keys(COUNCIL_IDS)){const m=projected(id);expect(m.mapId).toBe(COUNCIL_IDS[id]);expect(openingBlocked(m,m.start.x,m.start.y,false)).toBe(false);}
+ });
+ it('resets only this district’s demo checks and keeps the earlier pass and page checks',()=>{
+  let d=demoReducer(undefined,{type:'init'});for(const fact of ['eveningPassed','councilPassed','libraryMasterPassed'])d=demoReducer(d,setDemoOpeningFact(fact));
+  for(const id of ['council:first','evening:quiet','campaign:library-page'])d=demoReducer(d,completeDemoCheck(id));d=demoReducer(d,resetDemoCouncilChecks());
+  expect(d.opening.facts.councilPassed).toBeUndefined();expect(d.opening.facts.eveningPassed).toBe(true);expect(d.opening.facts.libraryMasterPassed).toBe(true);expect(d.completedChecks['council:first']).toBeUndefined();expect(d.completedChecks['campaign:library-page']).toBeTruthy();expect(d.completedChecks['evening:quiet']).toBeTruthy();
  });
  it('cannot reset Council progress in normal play or alter earlier journey leaves',()=>{
   const s=store(taught(),complete());const old=JSON.stringify(s.getState());s.dispatch(resetDemoCouncil());expect(JSON.stringify(s.getState())).toBe(old);

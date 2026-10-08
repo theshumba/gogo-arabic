@@ -1,3 +1,5 @@
+import {COUNCIL_WORDS} from '../src/data/oasis/councilCurriculum.js';
+import {COUNCIL_LINES} from '../src/data/oasis/council.js';
 import {writeOpeningAudioManifest} from './opening-audio-manifest.mjs';
 import {EVENING_WORDS} from '../src/data/oasis/eveningCurriculum.js';
 import {EVENING_LINES} from '../src/data/oasis/evening.js';
@@ -44,12 +46,13 @@ const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
 const observatoryLines={...OBSERVATORY_WORDS,...OBSERVATORY_LINES};
 const archiveLines={...ARCHIVES_WORDS,...ARCHIVES_LINES};
+const councilLines={...COUNCIL_WORDS,...COUNCIL_LINES};
 const eveningLines={...EVENING_WORDS,...EVENING_LINES};
 const exchangeLines={...EXCHANGE_WORDS,...EXCHANGE_LINES};
 const makerLines={...MAKERS_WORDS,...MAKERS_LINES};
 const provisionLines={...PROVISIONS_WORDS,...PROVISIONS_LINES};
 const marketArrivalLines={...MARKET_ARRIVAL_WORDS,...MARKET_ARRIVAL_LINES};
-const lines = { ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const lines = { ...councilLines, ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -106,4 +109,5 @@ writeFileSync(new URL('exchange-manifest.json',root),JSON.stringify(Object.fromE
 
 writeFileSync(new URL('evening-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(eveningLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 
+writeFileSync(new URL('council-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(councilLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 await writeOpeningAudioManifest();

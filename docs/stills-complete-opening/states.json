@@ -3993,6 +3993,401 @@
       }
     }
   },
+  "council-first-sent": {
+    "map": "warehouse",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "talking",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-loaded-cart": {
+    "map": "traderoad",
+    "player": {
+      "x": 31,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "sending",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          },
+          {
+            "id": "court",
+            "proposal": "cSecondTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 2,
+            "sent": 0
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-loaded-bay": {
+    "map": "warehouse",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "sending",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          },
+          {
+            "id": "court",
+            "proposal": "cSecondTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 2,
+            "sent": 0
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-fulfilled": {
+    "map": "councilcourt",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "reported",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          },
+          {
+            "id": "court",
+            "proposal": "cSecondTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 2,
+            "sent": 2
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-record-filed": {
+    "map": "contractroom",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "reported",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          },
+          {
+            "id": "court",
+            "proposal": "cSecondTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 2,
+            "sent": 2
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-kitchen-delivered": {
+    "map": "provisionkitchen",
+    "player": {
+      "x": 15,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "reported",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          },
+          {
+            "id": "court",
+            "proposal": "cSecondTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 2,
+            "sent": 2
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-court-delivered": {
+    "map": "inncourt",
+    "player": {
+      "x": 32,
+      "y": 26,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "reported",
+        "inspected": [
+          "stock",
+          "cart"
+        ],
+        "agreements": [
+          {
+            "id": "kitchen",
+            "proposal": "cFirstTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 4,
+            "sent": 4
+          },
+          {
+            "id": "court",
+            "proposal": "cSecondTerms",
+            "confirmed": [
+              "buyer",
+              "carrier"
+            ],
+            "recorded": true,
+            "loaded": 2,
+            "sent": 2
+          }
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "council-marker-blue": {
+    "map": "contractroom",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "council": {
+        "phase": "idle",
+        "inspected": [],
+        "agreements": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": "blue",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
   "evening-quiet-arrived": {
     "map": "storyroom",
     "player": {

@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoCouncilChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('council:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.councilPassed;},
     resetDemoEveningChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('evening:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.eveningPassed;},
     resetDemoExchangeChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('exchange:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.exchangePassed;},
     resetDemoMakersChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('makers:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.makersPassed;},
@@ -91,3 +92,5 @@ export const {resetDemoMakersChecks}=demoSlice.actions;
 export const {resetDemoExchangeChecks}=demoSlice.actions;
 
 export const {resetDemoEveningChecks}=demoSlice.actions;
+
+export const {resetDemoCouncilChecks}=demoSlice.actions;
