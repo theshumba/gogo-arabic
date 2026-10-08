@@ -5210,10 +5210,14 @@
       "newTrialConnected": true,
       "publicDemoBrowserJourney": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
       },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ],
+      "normalEvidence": "docs/complete-game/farm-workshops-reader-evidence.json",
       "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
       "connectedChecks": 220,
       "affectedTestFiles": 19,

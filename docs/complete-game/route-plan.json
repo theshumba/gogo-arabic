@@ -1874,7 +1874,7 @@
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Coordinate tools and ingredients through an instruction exchange",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1890,17 +1890,20 @@
       "nativeWordsRegistered": true,
       "voiceClipsGenerated": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:workshops:mill-route",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at mill route",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1916,17 +1919,20 @@
       "nativeWordsRegistered": true,
       "voiceClipsGenerated": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:workshops:mill",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at mill",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1942,17 +1948,20 @@
       "nativeWordsRegistered": true,
       "voiceClipsGenerated": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:workshops:joinery",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at joinery",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1968,17 +1977,20 @@
       "nativeWordsRegistered": true,
       "voiceClipsGenerated": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:workshops:seed-store",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at seed store",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1994,17 +2006,20 @@
       "nativeWordsRegistered": true,
       "voiceClipsGenerated": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:workshops:apprentice-home",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at apprentice home",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -2020,10 +2035,13 @@
       "nativeWordsRegistered": true,
       "voiceClipsGenerated": true,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:harvest:harvest-green",
@@ -9907,15 +9925,18 @@
         "record": "farmland:workshops:demo-trial",
         "open": "farmland:harvest"
       },
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeTrial": "farmWorkshops",
       "nativeSource": "src/data/oasis/districtTrials.js",
       "evidence": "docs/complete-game/farm-workshops-build-evidence.json",
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "passed",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:workshops:story",
@@ -9924,7 +9945,7 @@
       "arabicTask": "sequencing work",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-normal-reader; letters-beginner-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshops.js",
       "curriculumSource": "src/data/oasis/farmWorkshopsCurriculum.js",
       "save": "oasisJourney.farmWorkshops",
@@ -9944,7 +9965,15 @@
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
       "playerPanelsConnected": true,
-      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json"
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "normalProfiles": {
+        "reader": "passed",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/farm-workshops-reader-evidence.json"
+      ]
     },
     {
       "id": "farmland:harvest:trial",
