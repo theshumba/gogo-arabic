@@ -1658,72 +1658,102 @@
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Choose suitable produce and explain the differences",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
       "regionalStoryComplete": false,
-      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:fruit-path",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at fruit path",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
       "regionalStoryComplete": false,
-      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:sorting-yard",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at sorting yard",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
       "regionalStoryComplete": false,
-      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:fruit-store",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at fruit store",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
       "regionalStoryComplete": false,
-      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:preserving-kitchen",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at preserving kitchen",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
       "regionalStoryComplete": false,
-      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:orchard-home",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at orchard home",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
       "regionalStoryComplete": false,
-      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json"
+      "constructionEvidence": "docs/complete-game/orchard-construction-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:animals:keepers-yard",
@@ -9445,9 +9475,14 @@
         "record": "farmland:orchard:demo-trial",
         "open": "farmland:animals"
       },
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "evidence": "docs/complete-game/orchard-build-evidence.json",
-      "nativeSource": "src/data/oasis/districtTrials.js"
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:story",

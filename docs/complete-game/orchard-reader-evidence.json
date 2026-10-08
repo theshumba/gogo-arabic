@@ -1,0 +1,125 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "earlierCampaignExplicitFixture": true,
+  "actualEarlierCanalPassRetained": true,
+  "earlierCanalSource": "/tmp/gogo-canal-junction-reader/trial-state.json",
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyLotCountAndDestinationRecovery": true,
+  "partialConversationPackedCarriedReloadAndPublicBackupRestore": true,
+  "actualCanalPassAndPageRoadGatesNormalDoorsAndReturn": true,
+  "conservedElevenBasketsAndDistinctPackedHeldReceivedStates": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceCheckpoint": "9b52d0ac09204f2023707be3328eeeba443bbe70",
+  "driverExitCode": 0,
+  "wordBank": {
+    "newDefinitions": 10,
+    "reusedWords": 10,
+    "distinctNativeDefinitions": 309
+  },
+  "scope": "One fresh disposable Orchard journey inheriting the actual same-profile Canal pass: twenty actual lessons, two conserved sorting requests, delayed recalls and perfect trial, backup/reloads, return and storage/art recovery. Earlier campaign fixtures are retained from that Canal proof. Beginner/letter-aware retain earlier thirty letter-recognition fixtures; reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "589393c3a1acee46d7af65dc2892de2cbc21a95afd722679f26ac469fa200b93",
+    "story-state": "e3c76e51c80d9c832947d4e887dd8db0d4a7e2ed8a15fdc9441d26f72e32d17f",
+    "trial-state": "cb64e7526c0523d7073aaa4d0b1441399cab3b79d643b32d7a3dc48f1e62673a",
+    "result": "c426b7503caea2088b9324f9088fec74d5d15b19b8629d8975570629d30aff96"
+  },
+  "sourceHashes": {
+    "scripts/verify-orchard.mjs": "70910a8c6fdd28cd0a4cb1c071c2983d5d019d8dd6b3d52bb8bb84734dc8bc9b",
+    "scripts/orchard-production-journey.mjs": "aa627739c7a54a4c632ce8981eab9749dfad96e4fc65e1c7d9396f484a6a1031",
+    "src/components/Opening/OrchardMoment.jsx": "f476d9f31811d441e4d354b6a24930b44f2033ac63073f9905894df3c200a04b",
+    "src/components/Opening/OpeningWorld.jsx": "6c28222951d6e8bf65cf855bf83a60cfda157041d01ff28031e10051969ee53a",
+    "src/game/scenes/OpeningScene.js": "8309ac7d07d2620619fee26452cb1f547c3b4dad47aa6d46188212e2d8c76cf8",
+    "src/store/slices/oasisJourneySlice.js": "b527fb8b5dd59aa2b4325cb08066d0ccab47a867012ba3fec4777f899e226cbc",
+    "src/store/slices/openingSlice.js": "8efa50aed2243dcc86d0977f82e9e040326a99c4ba41be19ea917f098ed2e364",
+    "src/store/slices/demoSlice.js": "52d36ba9045d3becac09b09cb8ca8f742fd1d2204b5f57bab6fa05cb8e909089",
+    "src/data/oasis/orchard.js": "aa76432756dc32c64fa7c21cfe5d84f98d5e76c9a1764db7f2eba26df126fc04",
+    "src/data/oasis/orchardCurriculum.js": "59f8142876e8d6e5a94c067c84e98293ea6d1965296ea8aea3b43f579d62a08a",
+    "src/data/oasis/districtTrials.js": "23dc5dd9a154ee7046f56b47ef197a42fedc129df74cf0a00ba031963aa63d6a",
+    "src/data/opening/placements.js": "3ef2b6d05412507a6b58814208a34265f6dba642c7f41594c0ebd02edb7fa5bd",
+    "public/assets/opening/placements.json": "040a4dba41fdac85e158d201ec69e834c5c110d735237f8e2d0b80cbc80bdf77"
+  },
+  "canonicalStorySummary": {
+    "attempts": 15,
+    "correct": 14,
+    "writtenCorrect": 2,
+    "remainingBasketStock": [
+      1,
+      2,
+      1,
+      2
+    ],
+    "remainingPlusAllocated": 11,
+    "phase": "reported",
+    "reported": true,
+    "repetitions": 2,
+    "allocations": [
+      {
+        "id": "store",
+        "lot": "firm-apples",
+        "quantity": 2
+      },
+      {
+        "id": "kitchen",
+        "lot": "sweet-grapes",
+        "quantity": 3
+      }
+    ],
+    "carried": null,
+    "delivered": [
+      "store",
+      "kitchen"
+    ],
+    "reports": [
+      "store",
+      "kitchen"
+    ],
+    "returns": [
+      "store",
+      "kitchen",
+      "sorter",
+      "path"
+    ],
+    "readings": [
+      "size",
+      "taste",
+      "firm",
+      "soft"
+    ],
+    "personal": "grapes",
+    "discovery": true
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/orchard-build-evidence.json"
+}

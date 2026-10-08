@@ -4975,10 +4975,15 @@
       "evidence": "docs/complete-game/orchard-construction-evidence.json",
       "publicEvidence": "docs/complete-game/orchard-build-evidence.json",
       "normalProfiles": {
-        "reader": "pending",
-        "letters": "pending",
-        "beginner": "pending"
+        "reader": "passed",
+        "letters": "passed",
+        "beginner": "passed"
       },
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ],
       "connectedChecks": 23,
       "reviewedWords": 0,
       "releaseReady": false
