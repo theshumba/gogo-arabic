@@ -185,7 +185,7 @@
   "allOpeningRequestsSuccessful": true,
   "errors": [],
   "humanReview": "pending",
-  "normalJourney": "current-bank fresh profiles pending; earlier-bank combined reader and fresh beginner passed",
+  "normalJourney": "All three current-bank fresh profiles passed in separate scoped runs; see normal evidence files.",
   "scope": "Six Farm Village places and routine controls, not the complete Farmland world or a learning outcome.",
   "sourceCheckpoint": "e90cc6d40c5bf2dcf73e594f1dbbb353d5eb9262",
   "wordBank": {
@@ -195,5 +195,10 @@
     "distinctNativeDefinitions": 286,
     "runtimeModelEntries": 620
   },
-  "currentSharedToolBankJourney": "public demo passed"
+  "currentSharedToolBankJourney": "public demo passed",
+  "normalEvidenceSeparate": [
+    "docs/complete-game/farm-village-beginner-evidence.json",
+    "docs/complete-game/farm-village-letters-evidence.json",
+    "docs/complete-game/farm-village-reader-evidence.json"
+  ]
 }

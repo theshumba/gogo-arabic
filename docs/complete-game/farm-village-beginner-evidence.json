@@ -38,9 +38,54 @@
   },
   "errors": [],
   "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
-  "wordBankScope": "Earlier local bank, before duplicate adaa was replaced by canonical Craft Streets adah.",
-  "currentSharedToolBankJourney": "pending",
-  "scope": "Fresh actual twenty listening lessons, physical routine, delayed recalls, perfect trial and save recovery in a disposable Firefox profile; explicit earlier-campaign fixture and controlled model ends/review clock; no human outcome claim.",
-  "exitCode": 0,
-  "privateResultSHA256": "8c0d4f2d850d6ce54cac05568c5fc1d79fb9f0926d78b1db0060810e755b443a"
+  "sourceCheckpoint": "d352f70a53d8f1b73dd9be42330ee1b48c14d5e8",
+  "wordBank": {
+    "newDefinitions": 12,
+    "reusedWords": 8,
+    "toolId": "adah",
+    "distinctNativeDefinitions": 286
+  },
+  "currentSharedToolBankJourney": "fresh beginner passed",
+  "driverExitCode": 0,
+  "scope": "One fresh disposable normal Firefox journey through twenty actual lessons, the physical routine, delayed recalls and perfect trial, backup/reload and storage/art recovery. Earlier campaign passes/pages/teaching are explicit fixtures; letter-aware/beginner use thirty earlier letter-recognition fixtures, reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "0a7f69a32cb86f751d66f249f09e1c839da65cca577ad6811bb1cacbcf047c4f",
+    "story-state": "e68de38d22cc66561392216744ed1fe6fa9c58bd703512a450f5f828e36c9f6e",
+    "trial-state": "76a9acc8069fdf7446c1dc46ce8dfcdaf7fb8a70ed5eeb4b447126d2fa4bf17c",
+    "result": "8c0d4f2d850d6ce54cac05568c5fc1d79fb9f0926d78b1db0060810e755b443a"
+  },
+  "canonicalStorySummary": {
+    "phase": "reported",
+    "attempts": 15,
+    "correct": 14,
+    "writtenCorrect": 2,
+    "repetitions": 2,
+    "sown": [
+      "north",
+      "south"
+    ],
+    "harvested": [
+      "north",
+      "south"
+    ],
+    "stocked": true,
+    "prepared": true,
+    "returns": [
+      "kitchen",
+      "grower",
+      "shed",
+      "field"
+    ],
+    "readings": [
+      "washing",
+      "sowing",
+      "carrying",
+      "evening"
+    ],
+    "personal": "evening",
+    "discovery": true
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json"
 }
