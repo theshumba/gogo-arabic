@@ -1,3 +1,5 @@
+import {rememberOrchard} from './openingSlice.js';
+import {freshOrchard,applyOrchardEvent,orchardOrder,ORCHARD_LOTS,ORCHARD_TALK_WORDS,ORCHARD_READING,writtenOrchardReply} from '../../data/oasis/orchard.js';
 import {rememberCanal} from './openingSlice.js';
 import {freshCanal,applyCanalEvent,canalOrder,CANAL_TALK_WORDS,CANAL_READING,writtenCanalReply} from '../../data/oasis/canalJunction.js';
 import {rememberFarmVillage} from './openingSlice.js';
@@ -47,6 +49,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  orchardEvent(state,{payload}) {applyOrchardEvent(state.orchard??=freshOrchard(),payload,IS_DEMO);},
+  resetDemoOrchard(state) {if(IS_DEMO)state.orchard=freshOrchard();},
   canalEvent(state,{payload}) {applyCanalEvent(state.water??=freshCanal(),payload,IS_DEMO);},
   resetDemoCanal(state) {if(IS_DEMO)state.water=freshCanal();},
   farmVillageEvent(state,{payload}) {applyFarmVillageEvent(state.farmVillage??=freshFarmVillage(),payload,IS_DEMO);},
@@ -686,6 +690,27 @@ export const farmVillageCommand=event=>(dispatch,getState)=>{
 };
 
 export const {resetDemoCanal}=slice.actions;
+export const {resetDemoOrchard}=slice.actions;
+export const orchardCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.orchard||freshOrchard();
+ if(!event||!IS_DEMO&&(!o.facts.canalPassed||!state.oasisJourney.campaign.pages.includes('desert_marketplace')))return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),request=orchardOrder(s),r=ORCHARD_READING.find(r=>r.id===event.id);let allowed=false;
+ if(['start','report'].includes(event.type)&&o.map==='sortingyard')allowed=true;
+ if(event.type==='inspect'&&(ORCHARD_LOTS.some(l=>l.id===event.id)?o.map==='sortingyard':({'store-bench':'fruitstore','kitchen-bench':'preservingkitchen'})[event.id]===o.map))allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&request&&o.map==='sortingyard'&&taught(ORCHARD_TALK_WORDS))allowed=true;
+ if(event.type==='allocate'&&o.map==='sortingyard'&&event.bench===event.lot){const lot=ORCHARD_LOTS.find(l=>l.id===event.lot);if(lot&&taught([lot.fruit,...lot.qualities,'akhtar','afriz','salla','num_2','num_3']))allowed=true;}
+ if(event.type==='load'&&o.map==='sortingyard'&&taught(['salla','num_2','num_3']))allowed=true;
+ if(event.type==='deliver'&&['fruitstore','preservingkitchen'].includes(o.map)&&event.destination===o.map&&taught(ORCHARD_TALK_WORDS))allowed=true;
+ if(event.type==='return'&&({sorter:'sortingyard',store:'fruitstore',kitchen:'preservingkitchen',path:'fruitpath'})[event.id]===o.map)allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='orchardhome'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='orchardhome'&&taught(['tuffah','inab','akhtar']))allowed=true;
+ if(event.type==='discover'&&o.map==='fruitpath')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',id:event.id,turn:event.turn,selected:event.mode==='written'?writtenOrchardReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.orchardEvent(canonical));const next=getState().oasisJourney.orchard;
+ if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberOrchard());
+};
 export const canalCommand=event=>(dispatch,getState)=>{
  const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.water||freshCanal();
  if(!event||!IS_DEMO&&(!o.facts.farmVillagePassed||!o.facts.marketMasterPassed||!state.oasisJourney.campaign.pages.includes('desert_marketplace')))return;

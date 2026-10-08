@@ -32,7 +32,7 @@ export class OpeningScene extends Phaser.Scene {
     const framed = {...Object.fromEntries(Object.entries(OPENING_PLACEMENTS.assets).filter(([,a])=>a.frames>1).map(([id,a])=>[id,{width:a.w/a.frames,height:a.h}])),...Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])))};
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
+      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !id.startsWith('orchard-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -97,7 +97,8 @@ export class OpeningScene extends Phaser.Scene {
     this.honeyArt = this.add.image(0,0,'opening:souk-honey-order').setOrigin(0).setVisible(false);
     this.waterArt = this.add.image(0, 0, 'opening:carried-water').setOrigin(0).setVisible(false);
     this.farmProduceArt=this.add.image(0,0,'opening:farm-village-carried-produce').setOrigin(0).setVisible(false);
-    this.displays.push(this.playerArt, this.breadArt, this.waterArt, this.harvestArt, this.honeyArt,this.farmProduceArt);
+    this.orchardArt=this.add.image(0,0,'opening:orchard-carried-apples').setOrigin(0).setVisible(false);
+    this.displays.push(this.playerArt, this.breadArt, this.waterArt, this.harvestArt, this.honeyArt,this.farmProduceArt,this.orchardArt);
     this.fitCamera(); this.drawPlayer();
     this.savePosition(id, point);
     EventBus.emit(EVENTS.OPENING_READY, { map: id, name: map.name });
@@ -157,17 +158,22 @@ export class OpeningScene extends Phaser.Scene {
     const breadTexture = town?.bag.bread ? 'opening:bread-order' : 'opening:bread';
     if (this.breadArt.texture.key !== breadTexture) this.breadArt.setTexture(breadTexture);
     this.breadArt.setPosition(x + grip.x, y + grip.y).setDepth(this.playerArt.depth + (grip.layer === 'front' ? 1 : -1));
-    const hasFarm=Boolean(store.getState().oasisJourney.farmVillage?.carried);
-    const hasBread = !hasFarm && Boolean(facts.bread && !facts.delivered || town?.bag.bread);
+    const orchardCargo=store.getState().oasisJourney.orchard?.carried,hasOrchard=Boolean(orchardCargo);
+    const orchardGrip=OPENING_PLACEMENTS.orchardBasketGrips[direction][display.frame];
+    const orchardTexture='opening:orchard-carried-'+(orchardCargo?.id==='kitchen'?'grapes':'apples');
+    if(this.orchardArt.texture.key!==orchardTexture)this.orchardArt.setTexture(orchardTexture);
+    this.orchardArt.setPosition(x+orchardGrip.x,y+orchardGrip.y).setDepth(this.playerArt.depth+(orchardGrip.layer==='front'?1:-1)).setVisible(hasOrchard);
+    const hasFarm=!hasOrchard&&Boolean(store.getState().oasisJourney.farmVillage?.carried);
+    const hasBread = !hasOrchard && !hasFarm && Boolean(facts.bread && !facts.delivered || town?.bag.bread);
     this.breadArt.setVisible(hasBread);
     const farmGrip=OPENING_PLACEMENTS.farmProduceGrips[direction][display.frame];
     this.farmProduceArt.setPosition(x+farmGrip.x,y+farmGrip.y).setDepth(this.playerArt.depth+(farmGrip.layer==='front'?1:-1)).setVisible(hasFarm);
     const waterGrip = OPENING_PLACEMENTS.waterGrips[direction][display.frame];
-    this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasFarm && !hasBread && (town?.bag.water || store.getState().oasisJourney.spring?.supply === 'carrying')));
+    this.waterArt.setPosition(x + waterGrip.x, y + waterGrip.y).setDepth(this.playerArt.depth + (waterGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasOrchard && !hasFarm && !hasBread && (town?.bag.water || store.getState().oasisJourney.spring?.supply === 'carrying')));
     const harvestGrip = OPENING_PLACEMENTS.harvestGrips[direction][display.frame];
-    this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasFarm && !hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
+    this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasOrchard && !hasFarm && !hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
     const honeyGrip=OPENING_PLACEMENTS.honeyGrips[direction][display.frame];
-    this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasFarm&&!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
+    this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasOrchard&&!hasFarm&&!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
     const camera = this.cameras.main, visibleWidth = this.scale.width / camera.zoom, visibleHeight = this.scale.height / camera.zoom;
     const focusX = this.map.width * 16 < visibleWidth ? this.map.width * 8 : Phaser.Math.Clamp(x + 8, visibleWidth / 2, this.map.width * 16 - visibleWidth / 2);
     const focusY = this.map.height * 16 < visibleHeight ? this.map.height * 8 : Phaser.Math.Clamp(groundY + 16, visibleHeight / 2, this.map.height * 16 - visibleHeight / 2);

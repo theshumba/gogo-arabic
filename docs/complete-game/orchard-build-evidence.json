@@ -1,0 +1,256 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "3d382df72ec7",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "mode": "demo",
+  "actualMutedModels": true,
+  "sixPlacesVisited": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "finalStock": [
+    1,
+    2,
+    1,
+    2
+  ],
+  "twoRequests": true,
+  "wrongReplyLotCountAndDestinationRecovery": true,
+  "conservedElevenBasketsAndDistinctPackedHeldReceivedStates": true,
+  "partialConversationPackedAndCarriedReload": true,
+  "fourRememberedReturnsSupportedExamplesDiscoveryAndChangeableCard": true,
+  "independentWorkSkipReadingRevealTrialReloadAndScopedReset": true,
+  "earlierCanalFarmVillageWordsAndThreePagesPreserved": true,
+  "normalSaveAbsent": true,
+  "allNewClipsDecodeAndEnd": [
+    {
+      "id": "tuffah",
+      "duration": 0.819546,
+      "ended": true
+    },
+    {
+      "id": "inab",
+      "duration": 0.732336,
+      "ended": true
+    },
+    {
+      "id": "rumman",
+      "duration": 0.940907,
+      "ended": true
+    },
+    {
+      "id": "nadij",
+      "duration": 0.683628,
+      "ended": true
+    },
+    {
+      "id": "tari",
+      "duration": 0.656916,
+      "ended": true
+    },
+    {
+      "id": "hulw",
+      "duration": 0.765714,
+      "ended": true
+    },
+    {
+      "id": "hamidTaste",
+      "duration": 0.89415,
+      "ended": true
+    },
+    {
+      "id": "sulb",
+      "duration": 0.772925,
+      "ended": true
+    },
+    {
+      "id": "akhtar",
+      "duration": 0.709206,
+      "ended": true
+    },
+    {
+      "id": "afriz",
+      "duration": 0.639138,
+      "ended": true
+    },
+    {
+      "id": "ohNeedApples",
+      "duration": 2.745896,
+      "ended": true
+    },
+    {
+      "id": "ohNeedGrapes",
+      "duration": 2.536916,
+      "ended": true
+    },
+    {
+      "id": "ohChooseApples",
+      "duration": 2.897506,
+      "ended": true
+    },
+    {
+      "id": "ohChooseGrapes",
+      "duration": 2.676916,
+      "ended": true
+    },
+    {
+      "id": "ohWhy",
+      "duration": 2.259456,
+      "ended": true
+    },
+    {
+      "id": "ohFirmReason",
+      "duration": 2.305896,
+      "ended": true
+    },
+    {
+      "id": "ohSoftReason",
+      "duration": 2.201406,
+      "ended": true
+    },
+    {
+      "id": "ohAmount",
+      "duration": 0.900454,
+      "ended": true
+    },
+    {
+      "id": "ohTwo",
+      "duration": 0.7678,
+      "ended": true
+    },
+    {
+      "id": "ohThree",
+      "duration": 0.756825,
+      "ended": true
+    },
+    {
+      "id": "ohWhere",
+      "duration": 2.334376,
+      "ended": true
+    },
+    {
+      "id": "ohStore",
+      "duration": 1.057687,
+      "ended": true
+    },
+    {
+      "id": "ohKitchen",
+      "duration": 1.138957,
+      "ended": true
+    },
+    {
+      "id": "ohSort",
+      "duration": 1.5278,
+      "ended": true
+    },
+    {
+      "id": "ohSortApples",
+      "duration": 2.747029,
+      "ended": true
+    },
+    {
+      "id": "ohSortGrapes",
+      "duration": 2.54966,
+      "ended": true
+    },
+    {
+      "id": "ohConfirm",
+      "duration": 1.60907,
+      "ended": true
+    },
+    {
+      "id": "ohCompareApples",
+      "duration": 2.031202,
+      "ended": true
+    },
+    {
+      "id": "ohBigApples",
+      "duration": 2.299683,
+      "ended": true
+    },
+    {
+      "id": "ohSmallApples",
+      "duration": 2.311293,
+      "ended": true
+    },
+    {
+      "id": "ohCompareTaste",
+      "duration": 1.682902,
+      "ended": true
+    },
+    {
+      "id": "ohSweetGrapes",
+      "duration": 1.904943,
+      "ended": true
+    },
+    {
+      "id": "ohSourPoms",
+      "duration": 2.276463,
+      "ended": true
+    },
+    {
+      "id": "ohCardApple",
+      "duration": 1.695964,
+      "ended": true
+    },
+    {
+      "id": "ohCardGrape",
+      "duration": 1.278005,
+      "ended": true
+    }
+  ],
+  "openingRequests": 3766,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "humanReview": "pending",
+  "normalJourney": "pending",
+  "scope": "Six Orchard places and two conserved fruit requests, not the complete Farmland world or a learning outcome.",
+  "sourceBaseCommit": "9f838e0784ec7c08c6444c583667aeb193df8432",
+  "driverExitCode": 0,
+  "finalRunAfterStillsTerminal": true,
+  "sourceHashes": {
+    "scripts/verify-orchard-build.mjs": "fa0d330f913b722adf0542b2e62d76b06726566503c9a8822bde67f009c81be0",
+    "scripts/orchard-production-journey.mjs": "aa627739c7a54a4c632ce8981eab9749dfad96e4fc65e1c7d9396f484a6a1031",
+    "src/components/Opening/OrchardMoment.jsx": "f476d9f31811d441e4d354b6a24930b44f2033ac63073f9905894df3c200a04b",
+    "src/components/Opening/OpeningWorld.jsx": "6c28222951d6e8bf65cf855bf83a60cfda157041d01ff28031e10051969ee53a",
+    "src/game/scenes/OpeningScene.js": "8309ac7d07d2620619fee26452cb1f547c3b4dad47aa6d46188212e2d8c76cf8",
+    "src/store/slices/oasisJourneySlice.js": "b527fb8b5dd59aa2b4325cb08066d0ccab47a867012ba3fec4777f899e226cbc",
+    "src/store/slices/openingSlice.js": "8efa50aed2243dcc86d0977f82e9e040326a99c4ba41be19ea917f098ed2e364",
+    "src/store/slices/demoSlice.js": "52d36ba9045d3becac09b09cb8ca8f742fd1d2204b5f57bab6fa05cb8e909089",
+    "src/data/oasis/orchard.js": "aa76432756dc32c64fa7c21cfe5d84f98d5e76c9a1764db7f2eba26df126fc04",
+    "src/data/oasis/orchardCurriculum.js": "59f8142876e8d6e5a94c067c84e98293ea6d1965296ea8aea3b43f579d62a08a",
+    "src/data/oasis/districtTrials.js": "23dc5dd9a154ee7046f56b47ef197a42fedc129df74cf0a00ba031963aa63d6a",
+    "src/data/opening/placements.js": "3ef2b6d05412507a6b58814208a34265f6dba642c7f41594c0ebd02edb7fa5bd",
+    "public/assets/opening/placements.json": "040a4dba41fdac85e158d201ec69e834c5c110d735237f8e2d0b80cbc80bdf77",
+    "src/data/opening/audioModels.json": "29d11e759a1ff7e2fffeef7f111132895e8cc58c0ec4eed9555fba43c9ab3727"
+  },
+  "affectedChecks": {
+    "passing": 171,
+    "files": 14,
+    "orchardChecks": 23,
+    "fullSuiteRun": false,
+    "correctedInitialFailure": "Drafted bank omitted the existing 0.97 strong setting; adding it restored strict readiness."
+  },
+  "productionBuild": {
+    "base": "/gogo-arabic/",
+    "buildVersion": "3d382df72ec7",
+    "precacheFiles": 3713,
+    "rootBaseRun": false,
+    "existingWarnings": "large legacy chunks and mixed audioConfig import"
+  },
+  "firstSandboxVoiceAttempt": "zero samples for tuffah; existing files preserved; installed macOS service rerun produced all 35"
+}

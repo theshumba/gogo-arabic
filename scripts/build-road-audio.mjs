@@ -1,3 +1,5 @@
+import {ORCHARD_WORDS} from '../src/data/oasis/orchardCurriculum.js';
+import {ORCHARD_LINES} from '../src/data/oasis/orchard.js';
 import {CANAL_WORDS} from '../src/data/oasis/canalJunctionCurriculum.js';
 import {CANAL_LINES} from '../src/data/oasis/canalJunction.js';
 import {FARM_VILLAGE_WORDS} from '../src/data/oasis/farmVillageCurriculum.js';
@@ -50,6 +52,7 @@ const binderLines={...BINDERS_WORDS,...BINDERS_LINES};
 const libraryLines={...LIBRARY_WORDS,...LIBRARY_LINES};
 const observatoryLines={...OBSERVATORY_WORDS,...OBSERVATORY_LINES};
 const archiveLines={...ARCHIVES_WORDS,...ARCHIVES_LINES};
+const orchardLines={...ORCHARD_WORDS,...ORCHARD_LINES};
 const canalLines={...CANAL_WORDS,...CANAL_LINES};
 const farmVillageLines={...FARM_VILLAGE_WORDS,...FARM_VILLAGE_LINES};
 const councilLines={...COUNCIL_WORDS,...COUNCIL_LINES};
@@ -58,7 +61,7 @@ const exchangeLines={...EXCHANGE_WORDS,...EXCHANGE_LINES};
 const makerLines={...MAKERS_WORDS,...MAKERS_LINES};
 const provisionLines={...PROVISIONS_WORDS,...PROVISIONS_LINES};
 const marketArrivalLines={...MARKET_ARRIVAL_WORDS,...MARKET_ARRIVAL_LINES};
-const lines = { ...canalLines, ...farmVillageLines, ...councilLines, ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
+const lines = { ...orchardLines, ...canalLines, ...farmVillageLines, ...councilLines, ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -118,4 +121,5 @@ writeFileSync(new URL('evening-manifest.json',root),JSON.stringify(Object.fromEn
 writeFileSync(new URL('council-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(councilLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('farm-village-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(farmVillageLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('canal-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(canalLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('orchard-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(orchardLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 await writeOpeningAudioManifest();

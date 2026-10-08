@@ -1,3 +1,4 @@
+import {ORCHARD_DISTRICT} from './orchardCurriculum.js';
 import {CANAL_DISTRICT} from './canalJunctionCurriculum.js';
 import {FARM_VILLAGE_DISTRICT} from './farmVillageCurriculum.js';
 import {COUNCIL_DISTRICT} from './councilCurriculum.js';
@@ -22,6 +23,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  orchard:{...ORCHARD_DISTRICT,fact:'orchardPassed',requires:['canalPassed','orchardReady'],gate:'canalPassed',title:'Salih’s Orchard trial',label:'Orchard',storyMessage:'Inspect the four fruit lots and both receiving benches, agree and deliver both sorted batches, report them to Salih, then study the four supported comparison examples first.',after:'Both fruit requests and your word work are remembered. Revisit the sorting yard, receiving benches and fruit path, or return to Canal Junction.'},
   canal:{...CANAL_DISTRICT,fact:'canalPassed',requires:['farmVillagePassed','canalReady'],gate:'farmVillagePassed',title:'Hamid’s Canal Junction trial',label:'Canal Junction',storyMessage:'Inspect the source, controls and basins, agree both routes, carry out their ordered controls, observe and report both basins, then study Lubna’s four supported instruction examples first.',after:'Hamid remembers both water routes and your word work. Return to the controls and receiving basins, or follow the village path back to Field Lane.'},
   farmVillage:{...FARM_VILLAGE_DISTRICT,fact:'farmVillagePassed',requires:['marketMasterPassed','farmVillageReady'],gate:'marketMasterPassed',title:'Naim’s Farm Village trial',label:'Farm Village',storyMessage:'Inspect both kinds of bed, agree and carry out both routines, prepare the kitchen meal, report and study the four supported verb examples first.',after:'Naim remembers the village routine and your word work. Return to the fields, kitchen and neighbours whenever you like.'},
   marketMaster:{words:MARKET_WORLD_WORDS,strong:.97,fact:'marketMasterPassed',requires:MARKET_WORLD_FACTS,gate:'councilPassed',title:'Tahir’s Marketplace scholar challenge',label:'Marketplace scholar',storyMessage:'Pass all six Marketplace district trials before meeting this world challenge.',after:'The Marketplace scholar challenge is passed. Collect the third manuscript page from Tahir’s folio in the Contract room. Return to the Marketplace people and their work whenever you like.'},
@@ -49,6 +51,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  orchard:{id:'salihsorter',activity:'orchard-plan',map:'sortingyard',trial:true},
   canal:{id:'hamidcaretaker',activity:'canal-plan',map:'canaljunction',trial:true},
   farmVillage:{id:'naimfarmer',activity:'farm-village-plan',map:'farmsquare',trial:true},
   marketMaster:{id:'market-master-folio',activity:'market-scholar',map:'contractroom',trial:true},

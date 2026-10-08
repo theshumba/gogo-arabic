@@ -1,7 +1,13 @@
 import {describe,it,expect} from 'vitest';
+import {configureStore} from '@reduxjs/toolkit';
+import openingReducer,{startOpeningTrial,answerOpeningTrial} from '../../store/slices/openingSlice.js';
+import journeyReducer,{orchardCommand,resetDemoOrchard} from '../../store/slices/oasisJourneySlice.js';
+import demoReducer,{setDemoOpeningFact,completeDemoCheck,resetDemoOrchardChecks} from '../../store/slices/demoSlice.js';
+import {freshOpeningLearning,applyOpeningAnswer} from '../opening/learning.js';
+import {NATIVE_TRIALS,NATIVE_TRIAL_MOMENTS} from '../oasis/districtTrials.js';
 import {ORCHARD_DISTRICT,ORCHARD_WORDS,ORCHARD_STUDY} from '../oasis/orchardCurriculum.js';
 import {ORCHARD_IDS,ORCHARD_ART,ORCHARD_CAST} from '../oasis/orchardPlaces.js';
-import {ORCHARD_LOTS,ORCHARD_ORDERS,ORCHARD_INSPECTIONS,ORCHARD_READING,freshOrchard,orchardOrder,orchardTurn,applyOrchardEvent,validateOrchard,orchardAvailable,orchardPacked,writtenOrchardReply,orchardObjective} from '../oasis/orchard.js';
+import {ORCHARD_LINES,ORCHARD_LOTS,ORCHARD_ORDERS,ORCHARD_INSPECTIONS,ORCHARD_TALK_WORDS,ORCHARD_READING,freshOrchard,orchardOrder,orchardTurn,applyOrchardEvent,validateOrchard,orchardAvailable,orchardPacked,writtenOrchardReply,orchardObjective} from '../oasis/orchard.js';
 import {freshOasisJourney,validateOasisJourney} from '../oasis/journey.js';
 import {NATIVE_WORDS} from '../oasis/roadCurriculum.js';
 import {getOpeningMap,openingBlocked,OPENING_PLACEMENTS} from '../opening/placements.js';
@@ -21,12 +27,16 @@ const finish=s=>{const o=orchardOrder(s);allocate(s);emit(s,{type:'load',id:o.id
 const full=()=>{const s=freshOrchard();inspect(s);agree(s);finish(s);agree(s);finish(s);return s;};
 const total=s=>ORCHARD_LOTS.reduce((n,l)=>n+orchardAvailable(s,l.id),0)+s.allocations.reduce((n,a)=>n+a.quantity,0);
 const refused=(s,e)=>{const before=structuredClone(s);emit(s,e);expect(s).toEqual(before);};
+const at=1700000000000;
+const taught=(map='sortingyard',facts={canalPassed:true})=>({...freshOpeningLearning(),started:true,profile:'reader',map,facts,words:Object.fromEntries(Object.keys(NATIVE_WORDS).map(id=>[id,{taughtAt:at,heardAt:at,primary:'read',modalities:{read:{taughtAt:at,independent:0,assisted:0}}}]))});
+const store=(o=taught(),orchard=freshOrchard(),page=true)=>{const j=freshOasisJourney();j.orchard=orchard;if(page){j.campaign.pages=['desert_marketplace'];j.campaign.met=['desert_marketplace'];}return configureStore({reducer:{opening:openingReducer,oasisJourney:journeyReducer},preloadedState:{opening:o,oasisJourney:j}});};
 describe('Orchard conserved selection construction',()=>{
- it('keeps its ten inspected forms outside the prior active bank and reuses ten definitions unchanged',()=>{
-  expect(Object.keys(NATIVE_WORDS)).toHaveLength(299);expect(Object.keys(ORCHARD_WORDS)).toHaveLength(10);
+ it('registers its ten inspected forms and reuses ten definitions unchanged',()=>{
+  expect(Object.keys(NATIVE_WORDS)).toHaveLength(309);expect(Object.keys(ORCHARD_WORDS)).toHaveLength(10);
   expect(ORCHARD_DISTRICT.words).toHaveLength(20);expect(new Set(ORCHARD_DISTRICT.words).size).toBe(20);
   expect(ORCHARD_DISTRICT.words.filter(id=>!ORCHARD_WORDS[id]).every(id=>NATIVE_WORDS[id])).toBe(true);
-  expect(Object.keys(ORCHARD_WORDS).every(id=>!NATIVE_WORDS[id])).toBe(true);
+  for(const [id,w]of Object.entries(ORCHARD_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(w.source).toContain('Kaikki');}
+  const senses=Object.values(NATIVE_WORDS).map(w=>w.ar.replace(/[\u064b-\u065f\u0670]/g,'')+'|'+w.en);expect(new Set(senses).size).toBe(senses.length);expect(Object.keys(ORCHARD_LINES)).toHaveLength(25);
   expect(new Set(Object.values(ORCHARD_STUDY).flatMap(s=>s.words))).toEqual(new Set(ORCHARD_DISTRICT.words));
  });
  it('uses the six stable places, original native drawing metadata and six distinct appended people',()=>{
@@ -122,5 +132,43 @@ describe('Orchard conserved selection construction',()=>{
   expect(loaded.orchard).toEqual(freshOrchard());delete loaded.orchard;expect(loaded).toEqual(before);
   const current=freshOasisJourney();current.orchard=full();expect(validateOasisJourney(current)).toEqual(current);
   expect(Object.keys(OPENING_PLACEMENTS.maps)).toHaveLength(134);
+ });
+ it('guards the actual Canal pass, third page, physical inspection room and taught conversation alternatives',()=>{
+  for(const [o,page]of [[taught('sortingyard',{}),true],[taught(),false]]){const st=store(o,freshOrchard(),page);st.dispatch(orchardCommand({type:'start'}));expect(st.getState().oasisJourney.orchard.phase).toBe('idle');}
+  const wrong=store(taught('fruitstore'));wrong.dispatch(orchardCommand({type:'start'}));expect(wrong.getState().oasisJourney.orchard.phase).toBe('idle');
+  const started=freshOrchard();emit(started,{type:'start'});const wrongInspection=store(taught(),started);wrongInspection.dispatch(orchardCommand({type:'inspect',id:'store-bench'}));expect(wrongInspection.getState().oasisJourney.orchard.inspected).toEqual([]);
+  for(const id of ORCHARD_TALK_WORDS){const o=taught(),s=freshOrchard();inspect(s);delete o.words[id];const st=store(o,s);st.dispatch(orchardCommand({type:'hear',id:'store',turn:0}));expect(st.getState().oasisJourney.orchard.heard).toBe(false);}
+ });
+ it('requires the actual lot bench and matching taught qualities before reserving baskets',()=>{
+  const s=freshOrchard();inspect(s);agree(s);
+  for(const [map,bench]of [['fruitstore','firm-apples'],['sortingyard','soft-apples']]){const st=store(taught(map),s);st.dispatch(orchardCommand({type:'allocate',id:'store',lot:'firm-apples',bench,quantity:2}));expect(st.getState().oasisJourney.orchard.allocations).toEqual([]);}
+  const o=taught();delete o.words.sulb;const missing=store(o,s);missing.dispatch(orchardCommand({type:'allocate',id:'store',lot:'firm-apples',bench:'firm-apples',quantity:2}));expect(missing.getState().oasisJourney.orchard.allocations).toEqual([]);
+  const st=store(taught(),s);st.dispatch(orchardCommand({type:'allocate',id:'store',lot:'firm-apples',bench:'firm-apples',quantity:2}));expect(st.getState().oasisJourney.orchard.phase).toBe('packed');expect(total(st.getState().oasisJourney.orchard)).toBe(11);
+ });
+ it('keeps loaded cargo at a wrong physical bench and consumes it once at the correct receiving bench',()=>{
+  const s=freshOrchard();inspect(s);agree(s);allocate(s);emit(s,{type:'load',id:'store'});
+  for(const [map,destination]of [['preservingkitchen','fruitstore'],['preservingkitchen','preservingkitchen'],['sortingyard','fruitstore']]){const st=store(taught(map),s);st.dispatch(orchardCommand({type:'deliver',id:'store',destination}));expect(st.getState().oasisJourney.orchard.carried.quantity).toBe(2);expect(st.getState().oasisJourney.orchard.delivered).toEqual([]);}
+  const st=store(taught('fruitstore'),s);st.dispatch(orchardCommand({type:'deliver',id:'store',destination:'fruitstore'}));st.dispatch(orchardCommand({type:'deliver',id:'store',destination:'fruitstore'}));expect(st.getState().oasisJourney.orchard.delivered).toEqual(['store']);expect(st.getState().oasisJourney.orchard.carried).toBe(null);
+ });
+ it('stores canonical familiar writing and marks readiness only after both reports and four supported studies',()=>{
+  const s=freshOrchard();inspect(s);for(let i=0;i<6;i++)answer(s);emit(s,{type:'hear',id:'store',turn:6});const o=taught(),st=store(o,s);
+  st.dispatch(orchardCommand({type:'answer',id:'store',turn:6,mode:'written',text:ORCHARD_LINES.ohChooseApples.ar,token:'written-canonical',at}));expect(st.getState().oasisJourney.orchard.phase).toBe('sorting');expect(JSON.stringify(st.getState().oasisJourney.orchard)).not.toContain(ORCHARD_LINES.ohChooseApples.ar);expect(st.getState().opening).toEqual(o);
+  const ready=store(taught('orchardhome'),full());for(const r of ORCHARD_READING){for(const line of r.models)ready.dispatch(orchardCommand({type:'reading-model',id:r.id,line}));ready.dispatch(orchardCommand({type:'reading',id:r.id,selected:r.answer}));}expect(ready.getState().opening.facts.orchardReady).toBe(true);expect(ready.getState().opening.words).toEqual(taught().words);
+ });
+ it('retains all-taught delayed recall, 97 percent and perfect calm trial requirements across partial restore',()=>{
+  const o=taught('sortingyard',{delivered:true,canalPassed:true,orchardReady:true}),event={district:'orchard',words:ORCHARD_DISTRICT.words,token:'orchard-trial',at:at+120000,calm:true};expect(openingReducer(structuredClone(o),startOpeningTrial(event)).trial).toBeNull();
+  for(const id of ORCHARD_DISTRICT.words)applyOpeningAnswer(o,{id,correct:true,modality:'read',at:at+120000,token:'recall:'+id});
+  for(const fact of ['canalPassed','orchardReady']){const missing=structuredClone(o);delete missing.facts[fact];expect(openingReducer(missing,startOpeningTrial(event)).trial).toBeNull();}
+  const untaught=structuredClone(o);delete untaught.words.tuffah;expect(openingReducer(untaught,startOpeningTrial(event)).trial).toBeNull();
+  let next=openingReducer(o,startOpeningTrial(event));expect(next.trial.deadline).toBeNull();for(const [i,id]of ORCHARD_DISTRICT.words.entries()){if(i===8)next=JSON.parse(JSON.stringify(next));next=openingReducer(next,answerOpeningTrial({id,correct:true,token:'trial:'+i,at:at+121000}));}expect(next.facts.orchardPassed).toBe(true);
+  const wrong=openingReducer(o,startOpeningTrial({...event,token:'wrong'}));expect(openingReducer(wrong,answerOpeningTrial({id:ORCHARD_DISTRICT.words[0],correct:false,token:'miss',at:at+121000})).facts.orchardPassed).toBeUndefined();expect(NATIVE_TRIALS.orchard.requires).toEqual(['canalPassed','orchardReady']);expect(NATIVE_TRIAL_MOMENTS.orchard).toMatchObject({map:'sortingyard',activity:'orchard-plan',trial:true});
+ });
+ it('opens the actual channel road after Canal and the page with an off-portal return',()=>{
+  const m=getOpeningMap('channelroute'),forward=m.interactions.find(x=>x.id==='orchard-arrival-path');expect(forward.requires).toEqual(['canalPassed']);expect(forward.requiresMasterPage).toBe('desert_marketplace');expect(forward.warp.to).toBe('orchardgate');expect(openingBlocked(m,forward.x,forward.y)).toBe(false);
+  const back=getOpeningMap('orchardgate').interactions.find(x=>x.id==='orchard-canal-return');expect(back.warp.x).not.toBe(forward.x);expect(openingBlocked(m,back.warp.x,back.warp.y)).toBe(false);
+ });
+ it('keeps normal reset and skip inert and limits demo checks to Orchard while preserving prior passes',()=>{
+  const st=store(taught(),full()),before=structuredClone(st.getState());st.dispatch(resetDemoOrchard());st.dispatch(orchardCommand({type:'skip',id:'work'}));expect(st.getState()).toEqual(before);
+  let d=demoReducer(undefined,{type:'init'});for(const id of ['farmVillagePassed','canalPassed','orchardPassed'])d=demoReducer(d,setDemoOpeningFact(id));for(const id of ['canal:work','orchard:work'])d=demoReducer(d,completeDemoCheck(id));d=demoReducer(d,resetDemoOrchardChecks());expect(d.opening.facts).toMatchObject({farmVillagePassed:true,canalPassed:true});expect(d.opening.facts.orchardPassed).toBeUndefined();expect(d.completedChecks['canal:work']).toBeTruthy();expect(d.completedChecks['orchard:work']).toBeUndefined();
  });
 });

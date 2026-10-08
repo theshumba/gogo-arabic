@@ -1,4 +1,4 @@
-// Inspected source forms and unchanged reuses; registration and native review remain pending.
+// Registered inspected source forms and unchanged reuses; native review remains pending.
 export const ORCHARD_WORDS={
   "tuffah": {
     "ar": "تُفَّاحٌ",
@@ -83,6 +83,7 @@ export const ORCHARD_WORDS={
 };
 export const ORCHARD_DISTRICT={
   "id": "orchard",
+  "strong": 0.97,
   "words": [
     "tuffah",
     "inab",

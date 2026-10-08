@@ -1716,8 +1716,139 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "128 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village and Canal Junction, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "134 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction and Orchard, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
+      {
+        "id": "farmland:orchard:orchard-gate",
+        "districtId": "farmland:orchard",
+        "people": [
+          "dalialabelkeeper"
+        ],
+        "portals": [
+          {
+            "id": "orchard-canal-return",
+            "to": "farmland:water:channel-route"
+          },
+          {
+            "id": "orchard-fruit-path",
+            "to": "farmland:orchard:fruit-path"
+          }
+        ],
+        "supports": [
+          "orchard-study-table:orchardgate"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:orchard:fruit-path",
+        "districtId": "farmland:orchard",
+        "people": [
+          "husamorchardwalker"
+        ],
+        "portals": [
+          {
+            "id": "orchard-gate-return",
+            "to": "farmland:orchard:orchard-gate"
+          },
+          {
+            "id": "orchard-yard-path",
+            "to": "farmland:orchard:sorting-yard"
+          }
+        ],
+        "supports": [
+          "orchard-path-note-table",
+          "orchard-study-table:fruitpath"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:orchard:sorting-yard",
+        "districtId": "farmland:orchard",
+        "people": [
+          "salihsorter"
+        ],
+        "portals": [
+          {
+            "id": "orchard-store-front:door:14",
+            "to": "farmland:orchard:fruit-store"
+          },
+          {
+            "id": "orchard-kitchen-front:door:52",
+            "to": "farmland:orchard:preserving-kitchen"
+          },
+          {
+            "id": "orchard-home-front:door:52",
+            "to": "farmland:orchard:orchard-home"
+          },
+          {
+            "id": "orchard-path-return",
+            "to": "farmland:orchard:fruit-path"
+          }
+        ],
+        "supports": [
+          "orchard-study-table:sortingyard"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:orchard:fruit-store",
+        "districtId": "farmland:orchard",
+        "people": [
+          "fouadstorekeeper"
+        ],
+        "portals": [
+          {
+            "id": "orchard-store-return",
+            "to": "farmland:orchard:sorting-yard"
+          }
+        ],
+        "supports": [
+          "orchard-study-table:fruitstore"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:orchard:preserving-kitchen",
+        "districtId": "farmland:orchard",
+        "people": [
+          "asmafruitcook"
+        ],
+        "portals": [
+          {
+            "id": "orchard-kitchen-return",
+            "to": "farmland:orchard:sorting-yard"
+          }
+        ],
+        "supports": [
+          "orchard-study-table:preservingkitchen"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:orchard:orchard-home",
+        "districtId": "farmland:orchard",
+        "people": [
+          "najathouseholder"
+        ],
+        "portals": [
+          {
+            "id": "orchard-home-return",
+            "to": "farmland:orchard:sorting-yard"
+          }
+        ],
+        "supports": [
+          "orchard-reading-table",
+          "orchard-personal-table",
+          "orchard-study-table:orchardhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
       {
         "id": "farmland:water:canal-junction",
         "districtId": "farmland:water",
@@ -1766,6 +1897,10 @@
           {
             "id": "canal-junction-return",
             "to": "farmland:water:canal-junction"
+          },
+          {
+            "id": "orchard-arrival-path",
+            "to": "farmland:orchard:orchard-gate"
           }
         ],
         "supports": [
@@ -4826,27 +4961,34 @@
       "originalArtEntries": 45,
       "appendedCast": 6,
       "newSharedStills": 39,
-      "storyStateTests": 16,
+      "storyStateTests": 23,
       "plannedDistrictWords": 20,
       "plannedNewDefinitions": 10,
       "plannedReusedDefinitions": 10,
       "originalDialogueModels": 25,
       "plannedNewModelClips": 35,
-      "nativeWordsRegistered": false,
-      "voiceClipsGenerated": false,
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "evidence": "docs/complete-game/orchard-construction-evidence.json",
+      "publicEvidence": "docs/complete-game/orchard-build-evidence.json",
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "connectedChecks": 23,
       "reviewedWords": 0,
       "releaseReady": false
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "656 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "691 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",

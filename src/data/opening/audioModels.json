@@ -1,4 +1,284 @@
 {
+  "tuffah": {
+    "file": "tuffah.wav",
+    "ar": "تُفَّاحٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma تفاح; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "inab": {
+    "file": "inab.wav",
+    "ar": "عِنَبٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma عنب; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "rumman": {
+    "file": "rumman.wav",
+    "ar": "رُمَّانٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma رمان; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nadij": {
+    "file": "nadij.wav",
+    "ar": "نَاضِجٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma ناضج; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tari": {
+    "file": "tari.wav",
+    "ar": "طَرِيٌّ",
+    "source": "inspected local Kaikki selected form/sense, lemma طري; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hulw": {
+    "file": "hulw.wav",
+    "ar": "حُلْوٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma حلو; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hamidTaste": {
+    "file": "hamidTaste.wav",
+    "ar": "حَامِضٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma حامض; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sulb": {
+    "file": "sulb.wav",
+    "ar": "صُلْبٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma صلب; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "akhtar": {
+    "file": "akhtar.wav",
+    "ar": "أَخْتَارُ",
+    "source": "inspected local Kaikki selected form/sense, lemma اختار; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "afriz": {
+    "file": "afriz.wav",
+    "ar": "أَفْرِزُ",
+    "source": "inspected local Kaikki selected form/sense, lemma فرز; docs/complete-game/orchard-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohNeedApples": {
+    "file": "ohNeedApples.wav",
+    "ar": "أُرِيدُ التُّفَّاحَ النَّاضِجَ الصُّلْبَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohNeedGrapes": {
+    "file": "ohNeedGrapes.wav",
+    "ar": "أُرِيدُ الْعِنَبَ الطَّرِيَّ الْحُلْوَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohChooseApples": {
+    "file": "ohChooseApples.wav",
+    "ar": "أَخْتَارُ التُّفَّاحَ النَّاضِجَ الصُّلْبَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohChooseGrapes": {
+    "file": "ohChooseGrapes.wav",
+    "ar": "أَخْتَارُ الْعِنَبَ الطَّرِيَّ الْحُلْوَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohWhy": {
+    "file": "ohWhy.wav",
+    "ar": "لِمَاذَا تَخْتَارِينَ هَذَا؟",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohFirmReason": {
+    "file": "ohFirmReason.wav",
+    "ar": "لِأَنَّهُ نَاضِجٌ وَصُلْبٌ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSoftReason": {
+    "file": "ohSoftReason.wav",
+    "ar": "لِأَنَّهُ طَرِيٌّ وَحُلْوٌ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohAmount": {
+    "file": "ohAmount.wav",
+    "ar": "مَا الْعَدَدُ؟",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohTwo": {
+    "file": "ohTwo.wav",
+    "ar": "اِثْنَانِ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohThree": {
+    "file": "ohThree.wav",
+    "ar": "ثَلَاثَةٌ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohWhere": {
+    "file": "ohWhere.wav",
+    "ar": "إِلَى أَيْنَ تَحْمِلِينَ هَذَا؟",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohStore": {
+    "file": "ohStore.wav",
+    "ar": "إِلَى الْمَخْزَنِ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohKitchen": {
+    "file": "ohKitchen.wav",
+    "ar": "إِلَى الْمَطْبَخِ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSort": {
+    "file": "ohSort.wav",
+    "ar": "مَاذَا تَفْرِزِينَ؟",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSortApples": {
+    "file": "ohSortApples.wav",
+    "ar": "أَفْرِزُ التُّفَّاحَ النَّاضِجَ الصُّلْبَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSortGrapes": {
+    "file": "ohSortGrapes.wav",
+    "ar": "أَفْرِزُ الْعِنَبَ الطَّرِيَّ الْحُلْوَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohConfirm": {
+    "file": "ohConfirm.wav",
+    "ar": "مَاذَا تَخْتَارِينَ؟",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohCompareApples": {
+    "file": "ohCompareApples.wav",
+    "ar": "هَذَا التُّفَّاحُ كَبِيرٌ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohBigApples": {
+    "file": "ohBigApples.wav",
+    "ar": "أَخْتَارُ التُّفَّاحَ الْكَبِيرَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSmallApples": {
+    "file": "ohSmallApples.wav",
+    "ar": "أَخْتَارُ التُّفَّاحَ الصَّغِيرَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohCompareTaste": {
+    "file": "ohCompareTaste.wav",
+    "ar": "هَذَا الْعِنَبُ حُلْوٌ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSweetGrapes": {
+    "file": "ohSweetGrapes.wav",
+    "ar": "أَخْتَارُ الْعِنَبَ الْحُلْوَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohSourPoms": {
+    "file": "ohSourPoms.wav",
+    "ar": "أَخْتَارُ الرُّمَّانَ الْحَامِضَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohCardApple": {
+    "file": "ohCardApple.wav",
+    "ar": "أَخْتَارُ التُّفَّاحَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ohCardGrape": {
+    "file": "ohCardGrape.wav",
+    "ar": "أَخْتَارُ الْعِنَبَ.",
+    "source": "original fictional fruit sorting exchange; no food safety or preservation claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "iftahi": {
     "file": "iftahi.wav",
     "ar": "اِفْتَحِي",
