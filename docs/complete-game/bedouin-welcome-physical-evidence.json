@@ -1,0 +1,200 @@
+{
+  "status": "guarded physical controller, saved-state projection and dormant scene hooks; Camp remains unregistered and unreachable",
+  "sourceCheckpoint": "f94b771cb197025b931ec809e76fa66d8a1d1c6f",
+  "sourceHashes": {
+    "src/data/oasis/bedouinWelcome.js": "02d130a5c8246cccd206a33c1ea56599f5c4456b03fa55764807840c538f0174",
+    "src/data/oasis/bedouinWelcomeWork.js": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd",
+    "src/data/oasis/bedouinWelcomePlaces.js": "ddc4447b956a7feef11f44d56df3f876ede717a3d2b222e6e92c0b3705ad529b",
+    "src/data/oasis/bedouinWelcomeCurriculum.js": "2266138e25fab445d6a6381a3aac6914700329b1b8838318d6263847b1e4de94",
+    "src/data/oasis/bedouinWelcomeCommands.js": "e97ab7c3ec2f1d79e23790e4535ad399ff0f5a7d2605f9f889fe69d9aed6ba25",
+    "src/data/oasis/bedouinWelcomeProjection.js": "78030db6e9d289404f10a1a68a949605e64b86e1052f32537fda568d28517c0f",
+    "src/game/systems/BedouinWelcomeWorkers.js": "4cad8cc8e87ddb3c7faa348f73748b9febc3cb47a1e0237f909eb6813339ea91",
+    "src/game/scenes/OpeningScene.js": "742df17cd8e938b3838f40f12136e8ec0083e7cb2c56f09db4d4b65298068c67",
+    "src/data/opening/placements.js": "18fd0535c74d909e2d18a017bce9d767a1b08bc393db7ff541daa2d72fdbc2ff",
+    "src/store/slices/oasisJourneySlice.js": "4069fca2bfb94b6e24fc15aa68b3ef66b4ae8a2f4ab90763d35548faf4b63fe9",
+    "src/data/__tests__/bedouinWelcomeCommands.test.js": "3894e83a8d74b6aea3760903a8d36ba6947724fd0891732577829cf7d4f632cf",
+    "src/game/scenes/__tests__/OpeningScene.bedouinWelcome.test.js": "d68506454e9eed558e9d52a82c38addfa4ff694e2aea422f925bcf833b308481",
+    "src/store/slices/__tests__/bedouinWelcomeSave.test.js": "69b4bfc44ae7de038b3498020dd2922236baf6b89f281dd9f3843e936d745fe0",
+    "scripts/exercise-bedouin-welcome-physical.mjs": "bcfe0ae598e5801cf66f67ea42497d4e0fd6d6e3343ac73cf7a844569dc5a242",
+    "scripts/study-bedouin-welcome-state.py": "af9af30a746cd9cac7ae8d31a3ab6b8084ce1666de9ea4582cfa9a96631d4495",
+    "scripts/record-bedouin-welcome-physical.py": "12ad6b88986b6758ce31f222ec2bafb3c657529be1df1ebd21e22cb24ef956e9",
+    "docs/stills/opening.py": "c6ac1373e0a46ecbc6e48a71ab402a308fe41ca72b1f694c5b1d37b19edcbaa8"
+  },
+  "physicalCommands": {
+    "actualFarmlandMasterAndFourthPageRequired": true,
+    "nearCurrentPersonAndSupportedObject": true,
+    "taughtPrimaryModalityRequired": true,
+    "optionalFamiliarWritingRequiresReadTeaching": true,
+    "rawWrittenInputDiscarded": true,
+    "workerStepsAndAuthoredDoorwaysOnly": true,
+    "savedAndLivePlayerWorkerReservations": true,
+    "pausedClockAndFrozenHiddenPageHeld": true,
+    "authoritativeSequentialWorkClockAndBackwardRebase": true,
+    "staleResetMotionDropped": true,
+    "noSpeakingOrFSRSCredit": true
+  },
+  "sceneIntegration": {
+    "controllerHookAndNativeFrameProjectionPresent": true,
+    "controllerConstructedOnlyWhenAllSixPlacesRegistered": true,
+    "normalControllerRequiresMasterAndFourthPage": true,
+    "runtimeRegistration": false,
+    "sceneHarnessUsesMockedPhaserAndRealConstructionCompiler": true,
+    "seatedFlagMeansReservedMatArrival": true,
+    "distinctSeatedPostureStillPending": true
+  },
+  "constructionExercise": {
+    "scope": "unregistered physical controller and saved-state scene construction, not browser play",
+    "fixtures": [
+      "four prior pages/master pass",
+      "reader word teaching",
+      "completed model events",
+      "construction camera/player poses"
+    ],
+    "variants": {
+      "rania": {
+        "workerSteps": 164,
+        "workerWarps": 4,
+        "correctConversationTurns": 19,
+        "replayAcknowledgements": 4,
+        "chosenGuestOnly": true,
+        "makerReturnedHome": true
+      },
+      "munira": {
+        "workerSteps": 169,
+        "workerWarps": 4,
+        "correctConversationTurns": 19,
+        "replayAcknowledgements": 4,
+        "chosenGuestOnly": true,
+        "makerReturnedHome": true
+      }
+    },
+    "constructionStates": [
+      "gathering-rania",
+      "maker-route",
+      "shade-loose",
+      "shade-working",
+      "guest-route",
+      "gathering-munira",
+      "reported"
+    ],
+    "releaseReady": false
+  },
+  "render": {
+    "views": 21,
+    "inspectedByAgent": true,
+    "ownerApproval": false,
+    "imageHashes": {
+      "docs/stills-bedouin-welcome-state/png/gathering-munira-laptop.png": "7692b15a2bd073e508068375f8b60e30979b2a22df268aad42da6f5a3b5d3ea6",
+      "docs/stills-bedouin-welcome-state/png/gathering-munira-monitor.png": "c572106bbd82511c23e2418ffcfaf254efc8fad7ceeabd353c06fa626480601d",
+      "docs/stills-bedouin-welcome-state/png/gathering-munira-phone.png": "eaa613f529599bdecc548170bca953d8cca0ca06a2090070f27734bc4f47993a",
+      "docs/stills-bedouin-welcome-state/png/gathering-rania-laptop.png": "ff707e9a92fde71a0498ebfeac94e9e164e6c9e2205c810108b5d86f10a84305",
+      "docs/stills-bedouin-welcome-state/png/gathering-rania-monitor.png": "c9765ff38964337a78bb21b1742cfce31c81d8ba76af68895dd200970500fc5a",
+      "docs/stills-bedouin-welcome-state/png/gathering-rania-phone.png": "8a58996aed6298796984b443bde00a58ffbaee5b95f2ccf7f17f9714dc61e0d0",
+      "docs/stills-bedouin-welcome-state/png/guest-route-laptop.png": "2dbf78237137624b8067d43da2d3b6b1d072eb8f749158b12d8c4ff9659f04df",
+      "docs/stills-bedouin-welcome-state/png/guest-route-monitor.png": "02513feab504025feaf3f958a8e4d3f7b5e51bcd97e131320424ca3ab1de3b69",
+      "docs/stills-bedouin-welcome-state/png/guest-route-phone.png": "34149717288458c4da03ac9862953091457a2829378cbadd41ff25a5d02d69b8",
+      "docs/stills-bedouin-welcome-state/png/maker-route-laptop.png": "5e9a3c14ef6b424cf00d7332e3310a94a17029f542dfd227adf90df1fbdbc844",
+      "docs/stills-bedouin-welcome-state/png/maker-route-monitor.png": "601f1f6556e7192d8fffc08a901ca228923cedfbac19181b80bd339efa6e2cbd",
+      "docs/stills-bedouin-welcome-state/png/maker-route-phone.png": "7c7101b2da20c1a4629d7aacdab37d7453a16d7af97ae9e4e8086d86edf2609e",
+      "docs/stills-bedouin-welcome-state/png/reported-laptop.png": "5eaa8f8978914f2d991052b0e2c618797b3f1c56e29d7c2669ef4efbc1bc3d60",
+      "docs/stills-bedouin-welcome-state/png/reported-monitor.png": "dc3cbb91f051c26d55e077a20be2e9f1a1b3f730445c38d94c08eef441b680e9",
+      "docs/stills-bedouin-welcome-state/png/reported-phone.png": "ccfbca6fcdcafc88ef8e6d454556c5945f213a088b26fb9795949331051b6fff",
+      "docs/stills-bedouin-welcome-state/png/shade-loose-laptop.png": "5002af9cdea9cf344f58ab18b83a65d94717017ddba3c8ea8e356d5b84ae7f6d",
+      "docs/stills-bedouin-welcome-state/png/shade-loose-monitor.png": "11a8fe7a4fc9942cc95c8e94549fd440fec1d110c491988ad6d5ec8b31f4ed4d",
+      "docs/stills-bedouin-welcome-state/png/shade-loose-phone.png": "54642248e1686841143a0eea460c7766aebb1aa711cf5c58503f4805f1360aa5",
+      "docs/stills-bedouin-welcome-state/png/shade-working-laptop.png": "86ed274c9ed7dfc37e3ee540409c41af1b4078bb80f13ca80aeb4c559aa578ca",
+      "docs/stills-bedouin-welcome-state/png/shade-working-monitor.png": "f1163f9dc44ab953af1cbbdf0d66f691df6d2b64c8ae6460a3217562f946e41a",
+      "docs/stills-bedouin-welcome-state/png/shade-working-phone.png": "9a32eda3e4857b475888c1e687acb3018cd8375c0acf69e1c048da448b742c8a"
+    },
+    "metadataHash": "688d4350d543f5868fa9b413812d640023dbc74bf169366b7563415c2aa939ce",
+    "logHash": "35b4be5d7b493631820ac1a7d9820b42eeeb9eee1cfa715898c6350df7d50070",
+    "finalViewsMatchInspectedContactSheets": true,
+    "terminalHandle": "73762",
+    "exitCode": 0,
+    "inspectionContactSheetHashes": {
+      "phone": "3db7f9258d57003411ceeb37d86057735e482d80c66676bb49ad49115ce04e2b",
+      "laptop": "36a13072d9852622f9e3a0ad5317ba48e956bf5cce8dd58f13367a59bedf2d85",
+      "monitor": "6b9abc0f0ae7094fca0fc924b4a5ec896a1a9d35c4cb61a89ba778fa1aa25c5e"
+    }
+  },
+  "tests": {
+    "files": 135,
+    "checks": 2518,
+    "terminalHandle": "3303",
+    "exitCode": 0,
+    "logHash": "32e5cb6634ffaea95e0ebe36272e49242b86aa8cf2a777201314c7a4aa1a6416",
+    "earlierInitialFailures": "three harness failures, missing final choice model practice and incorrect backup return shape; corrected and rerun"
+  },
+  "build": {
+    "id": "dc566633f79b",
+    "precacheFiles": 4024,
+    "terminalHandle": "78132",
+    "exitCode": 0,
+    "logHash": "9b4f79a9a550bf6d60cc0a8d19ed476fcad16001df06fdb562bce0be2a1ad0ff",
+    "existingLargeChunkWarnings": true
+  },
+  "priorActualFourPageBackupMigration": {
+    "scope": "Public backup codec exercised locally over three earlier actual Farmland scholar checkpoints; no new Camp browser play claimed.",
+    "profiles": {
+      "reader": {
+        "priorCheckpointSha256": "739f4a3985e3e142be527870e6ece5b3c05083fcb167572264d3028a84541374",
+        "allEarlierPersistentSlicesPreserved": true,
+        "allEarlierJourneyLeavesPreserved": true,
+        "fourPagesAndActualMasterPassPreserved": true,
+        "onlyNewWelcomeLeafDefaulted": true,
+        "privateCheckpointUnchanged": true
+      },
+      "letters": {
+        "priorCheckpointSha256": "b4a168aa0359417e2daaf128a18533d35a415b35933a4fefb70c4d2caff197d3",
+        "allEarlierPersistentSlicesPreserved": true,
+        "allEarlierJourneyLeavesPreserved": true,
+        "fourPagesAndActualMasterPassPreserved": true,
+        "onlyNewWelcomeLeafDefaulted": true,
+        "privateCheckpointUnchanged": true
+      },
+      "beginner": {
+        "priorCheckpointSha256": "b32a458e09afbb10ee9ff49ec538abc38ab37618a3e09a607a0bb62fc3492091",
+        "allEarlierPersistentSlicesPreserved": true,
+        "allEarlierJourneyLeavesPreserved": true,
+        "fourPagesAndActualMasterPassPreserved": true,
+        "onlyNewWelcomeLeafDefaulted": true,
+        "privateCheckpointUnchanged": true
+      }
+    },
+    "sourceHashes": {
+      "src/data/oasis/bedouinWelcome.js": "02d130a5c8246cccd206a33c1ea56599f5c4456b03fa55764807840c538f0174",
+      "src/data/oasis/bedouinWelcomeWork.js": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd",
+      "src/data/oasis/bedouinWelcomePlaces.js": "ddc4447b956a7feef11f44d56df3f876ede717a3d2b222e6e92c0b3705ad529b",
+      "src/data/oasis/journey.js": "71e1a47c2aed0214f953d5c9a89554e6c15bea1717c9a1e6089fb9ab063a3885",
+      "src/store/slices/oasisJourneySlice.js": "4069fca2bfb94b6e24fc15aa68b3ef66b4ae8a2f4ab90763d35548faf4b63fe9",
+      "src/services/saveManager.js": "d895175579a9e34771a77149e051f523ad00567540b634e6e3ea12106f0e8886",
+      "scripts/check-bedouin-welcome-backups.mjs": "5adbfb22e2230daccd62177e1a38f7e8db59e7baf12042aae55b0f188bff15b4"
+    },
+    "releaseReady": false
+  },
+  "production": {
+    "places": 152,
+    "castRows": 137,
+    "artEntries": 778,
+    "registeredWords": 343,
+    "developmentModels": 813,
+    "districtTrials": 24,
+    "mastersAndPages": 4,
+    "earlierMediaAndMainStillsCompared": 2979,
+    "changed": [],
+    "earlierMainStillsRetained": 856,
+    "earlierConstructionViewsRetained": 45,
+    "mainStillsNotRerenderedThisCheckpoint": true
+  },
+  "browserJourneysThisCheckpoint": 0,
+  "nativeReview": false,
+  "releaseReady": false,
+  "unfinished": [
+    "register six places and seven cast rows; generate native art/ground and contextual teaching/model audio",
+    "player conversation and voice controls; strict district trial and remembered opening facts",
+    "actual guarded Farmland arrival and return; isolated owner demo travel/moments/reset",
+    "public and all three normal same-profile Firefox Camp journeys",
+    "distinct sitting/work poses and fuller regional life",
+    "qualified language/recording/scene review and full-game promise"
+  ]
+}

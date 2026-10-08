@@ -1,3 +1,5 @@
+import {projectBedouinWelcomeMap} from '../oasis/bedouinWelcomeProjection.js';
+import {BEDOUIN_WELCOME_IDS} from '../oasis/bedouinWelcomePlaces.js';
 import {harvestWorkerPositions} from '../oasis/harvestWork.js';
 import {HARVEST_SPACES,HARVEST_IDS,HARVEST_ART,HARVEST_CAST,HARVEST_WORKER_GRIPS,HARVEST_WORKER_STATIONS} from '../oasis/harvestPlaces.js';
 import {freshHarvest,harvestStock,harvestCargo} from '../oasis/harvest.js';
@@ -264,6 +266,7 @@ export const OPENING_PLACEMENTS = buildOpeningPlacements();
 export function getOpeningMap(id, facts = {}, life = null, village = freshVillageLife(), journey = freshOasisJourney()) {
   const source = OPENING_PLACEMENTS.maps[id];
   if (!source) return null;
+  if(BEDOUIN_WELCOME_IDS[id])return projectBedouinWelcomeMap(source,journey.campWelcome||freshOasisJourney().campWelcome,OPENING_PLACEMENTS.maps);
   const map = structuredClone(source);
   for (const [fact, shifts] of Object.entries(source.variants)) {
     if (!facts[fact]) continue;

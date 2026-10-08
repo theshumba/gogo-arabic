@@ -1,4 +1,5 @@
 import {freshBedouinWelcome,applyBedouinWelcomeEvent} from '../../data/oasis/bedouinWelcome.js';
+import {canonicalBedouinWelcomeCommand} from '../../data/oasis/bedouinWelcomeCommands.js';
 import {rememberHarvest} from './openingSlice.js';
 import {canonicalHarvestCommand} from '../../data/oasis/harvestCommands.js';
 import {freshHarvest,applyHarvestEvent} from '../../data/oasis/harvest.js';
@@ -765,3 +766,8 @@ export const {resetDemoHarvest}=slice.actions;
 export const {resetDemoBedouinWelcome}=slice.actions;
 export const {resetDemoFarmlandScholar}=slice.actions;
 export const harvestCommand=event=>(dispatch,getState)=>{const canonical=canonicalHarvestCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.harvestEvent(canonical));const next=getState().oasisJourney.harvest;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberHarvest());}};
+
+export const bedouinWelcomeCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalBedouinWelcomeCommand(getState(),event,IS_DEMO,physical);
+ if(canonical)dispatch(slice.actions.bedouinWelcomeEvent(canonical));
+};

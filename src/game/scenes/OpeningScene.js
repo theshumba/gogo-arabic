@@ -1,4 +1,6 @@
-import {harvestCommand} from '../../store/slices/oasisJourneySlice.js';
+import {bedouinWelcomeCommand,harvestCommand} from '../../store/slices/oasisJourneySlice.js';
+import {BedouinWelcomeWorkers} from '../systems/BedouinWelcomeWorkers.js';
+import {BEDOUIN_WELCOME_IDS} from '../../data/oasis/bedouinWelcomePlaces.js';
 import {HarvestWorkers} from '../systems/HarvestWorkers.js';
 import {HARVEST_IDS} from '../../data/oasis/harvestPlaces.js';
 import {farmWorkshopsCommand} from '../../store/slices/oasisJourneySlice.js';
@@ -72,6 +74,7 @@ export class OpeningScene extends Phaser.Scene {
     this.animalWorkers=new AnimalCareWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,event=>store.dispatch(animalCareCommand(event)));
     this.harvestWorkers=new HarvestWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,event=>store.dispatch(harvestCommand(event)));
     this.workshopWorkers=new FarmWorkshopsWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,event=>store.dispatch(farmWorkshopsCommand(event)));
+    this.campWorkers=Object.keys(BEDOUIN_WELCOME_IDS).every(id=>OPENING_PLACEMENTS.maps[id])?new BedouinWelcomeWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,(event,physical)=>store.dispatch(bedouinWelcomeCommand(event,physical)),()=>this.frozen||document.hidden,IS_DEMO):null;
     const saved = this.openingSave;
     this.enter(OPENING_PLACEMENTS.maps[saved.map] ? saved.map : 'bedroom', saved.position);
   }
@@ -101,7 +104,7 @@ export class OpeningScene extends Phaser.Scene {
     this.factStamp = JSON.stringify(facts);
     this.groundArt = this.add.image(0, 0, `opening:ground:${id}${map.groundState === 'wet' ? ':wet' : ''}`).setOrigin(0).setDepth(-100);
     this.displays.push(this.groundArt); this.objectArts = new Map(); this.peopleArts = new Map();
-    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers&&!ANIMAL_CARE_IDS[this.map.id]&&!FARM_WORKSHOPS_IDS[this.map.id]&&!HARVEST_IDS[this.map.id]) || Boolean(this.workers?.occupied(x, y)) || Boolean(ANIMAL_CARE_IDS[this.map.id]&&this.animalWorkers?.occupied(this.map.id,x,y)) || Boolean(FARM_WORKSHOPS_IDS[this.map.id]&&this.workshopWorkers?.occupied(this.map.id,x,y)) || Boolean(HARVEST_IDS[this.map.id]&&this.harvestWorkers?.occupied(this.map.id,x,y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
+    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers&&!ANIMAL_CARE_IDS[this.map.id]&&!FARM_WORKSHOPS_IDS[this.map.id]&&!HARVEST_IDS[this.map.id]&&!BEDOUIN_WELCOME_IDS[this.map.id]) || Boolean(this.workers?.occupied(x, y)) || Boolean(ANIMAL_CARE_IDS[this.map.id]&&this.animalWorkers?.occupied(this.map.id,x,y)) || Boolean(FARM_WORKSHOPS_IDS[this.map.id]&&this.workshopWorkers?.occupied(this.map.id,x,y)) || Boolean(HARVEST_IDS[this.map.id]&&this.harvestWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_WELCOME_IDS[this.map.id]&&this.campWorkers?.occupied(this.map.id,x,y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
     this.createPeople(map);
     this.drawMapObjects(map);
     this.playerArt = this.add.image(point.x * 16, point.y * 16 - 8, 'opening:people', directionRows[point.dir] * 4).setOrigin(0);
@@ -288,6 +291,7 @@ export class OpeningScene extends Phaser.Scene {
     this.animalWorkers.tick(delta);
     if(!document.hidden)this.workshopWorkers.tick(delta);
     if(!document.hidden)this.harvestWorkers?.tick(delta);
+    if(!document.hidden)this.campWorkers?.tick(delta);
     this.refreshLife();
     let direction = null;
     if (this.keys.UP.isDown || this.keys.W.isDown) direction = 'up';
@@ -325,6 +329,11 @@ export class OpeningScene extends Phaser.Scene {
         const grip=OPENING_PLACEMENTS.harvestWorkerGrips[d.dir][d.frame];
         this.objectArts.get(cargo.id)?.setPosition(x+grip.x,y+grip.y).setDepth(depth+(grip.layer==='front'?1:-1));
       }
+    }
+    for(const person of this.map.people){
+      const d=this.campWorkers?.display(person.id,this.map.id);if(!d)continue;
+      const x=Math.round(d.x*16),y=Math.round(d.y*16)-8;
+      this.peopleArts.get(person.id)?.setPosition(x,y).setDepth(y+24).setFrame(OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+d.frame);
     }
     for (const sprite of this.map.sprites) if (sprite.animate) this.objectArts.get(sprite.id)?.setFrame(Math.floor(_time / 100) % sprite.frames);
     if (Phaser.Input.Keyboard.JustDown(this.keys.SPACE)) this.talk();

@@ -100,7 +100,24 @@
       "expandedMapsComplete": 0,
       "releaseReady": false,
       "humanLanguageReview": "not recorded",
-      "humanSceneReview": "not inferred from source"
+      "humanSceneReview": "not inferred from source",
+      "nativeWelcomeGroundwork": {
+        "sourcePlaces": 6,
+        "distinctStudyCast": 7,
+        "wordCandidates": 20,
+        "originalModelCandidates": 42,
+        "savedWelcomeLeaf": "oasisJourney.campWelcome",
+        "physicalControllerAndCommandsPresent": true,
+        "sceneHooksDormantUntilRegistration": true,
+        "earlierConstructionViews": 45,
+        "savedStateViews": 21,
+        "runtimeRegisteredPlaces": 0,
+        "browserJourneys": 0,
+        "evidence": "docs/complete-game/bedouin-welcome-physical-evidence.json",
+        "nativeLanguageReview": "pending",
+        "ownerSceneReview": "not inferred from source",
+        "releaseReady": false
+      }
     },
     {
       "id": "mountain_village",
