@@ -1,3 +1,4 @@
+import {EVENING_DISTRICT} from './eveningCurriculum.js';
 import {EXCHANGE_DISTRICT} from './exchangeCurriculum.js';
 import {MAKERS_DISTRICT} from './makersCurriculum.js';
 import {PROVISIONS_DISTRICT} from './provisionsCurriculum.js';
@@ -17,6 +18,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  evening:{...EVENING_DISTRICT,fact:'eveningPassed',requires:['exchangePassed','eveningReady'],gate:'exchangePassed',title:'Safwan’s Evening Market trial',label:'Evening Market',storyMessage:'Inspect the alternatives, confirm and reserve rooms, invite both groups, report and compare four supported examples first.',after:'The two meetings are remembered. Revisit the guests or return to the Exchange.'},
   exchange:{...EXCHANGE_DISTRICT,fact:'exchangePassed',requires:['makersPassed','exchangeReady'],gate:'makersPassed',title:'Firas’s Exchange trial',label:'Exchange',storyMessage:'Compare the order and bill, explain and correct the amount, pay and return the change, then compare the four verb examples first.',after:'The corrected receipt is remembered. Revisit the traders or return to Craft Streets.'},
   makers:{...MAKERS_DISTRICT,fact:'makersPassed',requires:['provisionsPassed','makersReady'],gate:'provisionsPassed',title:'Nabil’s Craft Streets trial',label:'Craft Streets',storyMessage:'Inspect the defects, specify the repairs, choose supplies and return the finished pieces, then compare the four examples first.',after:'Nabil remembers the three repairs. Revisit the makers or return to the Provision Lanes.'},
   provisions:{...PROVISIONS_DISTRICT,fact:'provisionsPassed',requires:['marketArrivalPassed','provisionsReady'],gate:'marketArrivalPassed',title:'Rami’s Provision Lanes trial',label:'Provision Lanes',storyMessage:'Inspect the stock, agree on alternatives, reserve the quantities and restock the kitchen, then compare the four labels first.',after:'Rami remembers the kitchen plan. Revisit the shops and pantry, or return to the Caravan Market.'},
@@ -39,6 +41,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  evening:{id:'safwanhost',activity:'evening-plan',map:'eveningsquare',trial:true},
   exchange:{id:'firasaccountkeeper',activity:'exchange-plan',map:'exchangeplaza',trial:true},
   makers:{id:'nabilrepairkeeper',activity:'makers-plan',map:'makerscourt',trial:true},
   provisions:{id:'ramiprovisioner',activity:'provision-plan',map:'provisionsquare',trial:true},

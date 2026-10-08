@@ -3992,5 +3992,176 @@
         "attempts": []
       }
     }
+  },
+  "evening-quiet-arrived": {
+    "map": "storyroom",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "evening": {
+        "phase": "talking",
+        "inspected": [
+          "coffeeroom",
+          "storyroom",
+          "inncourt"
+        ],
+        "confirmed": [
+          "quiet"
+        ],
+        "reserved": [
+          {
+            "id": "quiet",
+            "room": "storyroom"
+          }
+        ],
+        "invited": [
+          "quiet"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "evening-larger-arrived": {
+    "map": "inncourt",
+    "player": {
+      "x": 32,
+      "y": 26,
+      "dir": "up"
+    },
+    "journey": {
+      "evening": {
+        "phase": "reported",
+        "inspected": [
+          "coffeeroom",
+          "storyroom",
+          "inncourt"
+        ],
+        "confirmed": [
+          "quiet",
+          "larger"
+        ],
+        "reserved": [
+          {
+            "id": "quiet",
+            "room": "storyroom"
+          },
+          {
+            "id": "larger",
+            "room": "inncourt"
+          }
+        ],
+        "invited": [
+          "quiet",
+          "larger"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "evening-meetings-recorded": {
+    "map": "eveningsquare",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "evening": {
+        "phase": "reported",
+        "inspected": [
+          "coffeeroom",
+          "storyroom",
+          "inncourt"
+        ],
+        "confirmed": [
+          "quiet",
+          "larger"
+        ],
+        "reserved": [
+          {
+            "id": "quiet",
+            "room": "storyroom"
+          },
+          {
+            "id": "larger",
+            "room": "inncourt"
+          }
+        ],
+        "invited": [
+          "quiet",
+          "larger"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": null,
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
+  },
+  "evening-note-blue": {
+    "map": "guestroom",
+    "player": {
+      "x": 14,
+      "y": 13,
+      "dir": "up"
+    },
+    "journey": {
+      "evening": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "reserved": [],
+        "invited": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "readings": [],
+        "readingModels": {},
+        "personal": "blue",
+        "discovery": false,
+        "returns": [],
+        "attempts": []
+      }
+    }
   }
 }

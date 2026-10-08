@@ -760,6 +760,22 @@ for _new, _old, _overrides in [
     CAST.setdefault(_new, G_CAST[_new])
 
 
+# Evening hosts and two finite guest groups append native faceless costume variants.
+for _new, _old, _skin, _extra in [
+    ('evening_safwanhost','nabil_master','dark','front'),
+    ('evening_maysunhost','rima_host','tan','pin'),
+    ('evening_razanhost','samira_teacher','light','khimar'),
+    ('evening_khawlaguest','huda_mender','deep','belt'),
+    ('evening_walidguest','lutfi_cardkeeper','medium','imamah_tail'),
+    ('evening_othmanguest','idris_metalworker','tan','pattern'),
+    ('evening_fawziguest','adnan_seller','dark','belt'),
+    ('evening_sundusguest','zainab_cardkeeper','medium','khimar'),
+    ('evening_hindguest','rima_samplekeeper','light','tail'),
+    ('evening_nashitguest','masud_accountant','deep','front'),
+]:
+    G_CAST[_new] = dict(G_CAST.get(_old) or CAST[_old], skin=_skin, extras=[_extra])
+    CAST.setdefault(_new,G_CAST[_new])
+
 def _pal(key):
     pal = dict(G_CAST.get(key) or CAST[key])
     c, b = SKIN[pal.get('skin', 'light')]

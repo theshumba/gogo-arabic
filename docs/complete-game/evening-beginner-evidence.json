@@ -1,0 +1,52 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "twenty-actual-new-lessons-in-this-run",
+  "optionalMicrophoneDenialExercised": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenTurnsTwoActualRepeatsTwoFamiliarWrittenReplies": true,
+  "positions": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyAndRoomRecovery": true,
+  "reservedRoomReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceBuild": "88675bd2aa55",
+  "interruptedRuns": [
+    {
+      "stop": "Caught application error loading public/assets/opening/audio/caravan-manifest.json?import.",
+      "pageErrors": [],
+      "correction": "Runtime imports generated source-tree models, preserving all records and override order."
+    },
+    {
+      "stop": "Task-owned development server had exited; the next disposable page could not open.",
+      "correction": "Server restarted, and diagnostic state reads tolerate an unavailable store without hiding the original failure."
+    }
+  ]
+}

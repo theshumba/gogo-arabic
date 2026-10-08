@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 
 // Disposable Firefox helpers, shared with the existing native-world journey.
-export function openingBrowser(page) {
+export function openingBrowser(page, { settleTimeout = 20000, readyTimeout = 20000 } = {}) {
 const state = () => page.evaluate(() => window.__GOGO_STORE__.getState());
 const flush = () => page.evaluate(() => window.__GOGO_PERSISTOR__.flush());
 const sceneState = () => page.evaluate(() => {
@@ -29,7 +29,7 @@ async function ready(map) {
   await page.waitForFunction((map) => {
     const game = window.__OPENING_GAME__, scene = game?.scene.getScene('OpeningScene');
     return scene?.walker && game.loop.frame > 2 && (!map || scene.map.id === map);
-  }, map);
+  }, map, { timeout: readyTimeout });
 }
 async function campaignReady() {
   await page.waitForFunction(() => {
@@ -46,7 +46,7 @@ async function settle() {
   await page.waitForFunction(() => {
     const scene = window.__OPENING_GAME__?.scene.getScene('OpeningScene');
     return scene?.walker && !scene.walker.motion && (scene.frozen || !scene.walker.path.length);
-  }, undefined, { timeout: 20000 });
+  }, undefined, { timeout: settleTimeout });
 }
 async function screenPoint(x, y) {
   return page.evaluate(({ x, y }) => {

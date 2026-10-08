@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { OPENING_PLACEMENTS, openingBlocked } from '../src/data/opening/placements.js';
+import { OPENING_PLACEMENTS, openingBlocked, getOpeningMap } from '../src/data/opening/placements.js';
 
 // Public controls and this disposable page's persisted position, without development hooks.
 export function openingProduction(page) {
@@ -23,7 +23,7 @@ export function openingProduction(page) {
   const visible = (p, bottom) => p.x > 16 && p.x < 374 && p.y > 80 && p.y < bottom;
   async function approach(id, person=false) {
     for (let attempt = 0; attempt < 28; attempt++) {
-      const saved = await opening(), map = OPENING_PLACEMENTS.maps[saved.map], target = (person?map.people:map.interactions).find((p) => p.id === id);
+      const saved = await opening(), map = getOpeningMap(saved.map, {}, null, undefined, await journey()), target = (person?map.people:map.interactions).find((p) => p.id === id);
       assert.ok(target, `Built production target ${id}`);
       const point = projection(map, saved.position, target);
       const worldBottom = Math.min(670, await page.getByRole('button', { name: 'Look or talk', exact: true }).evaluate(el => el.parentElement.parentElement.getBoundingClientRect().top) - 12);

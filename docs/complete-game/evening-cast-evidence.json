@@ -1,0 +1,19 @@
+{
+  "previousRows": 83,
+  "currentRows": 93,
+  "appendOnly": true,
+  "previousRGBAIdentical": true,
+  "previousRGBAsha256": "e0e5216cee04b20a07795117a4d62021ad2eca4ae6a2a27b12fb371f0411b9e3",
+  "review": "new faceless variants pending owner scene review",
+  "previousStillPNGsChanged": [
+    "ledgerlane-full.png",
+    "ledgerlane-phone.png"
+  ],
+  "previousStillMetadataChanged": [
+    "ledgerlane-full.png",
+    "ledgerlane-phone.png",
+    "ledgerlane-laptop.png",
+    "ledgerlane-monitor.png"
+  ],
+  "cause": "Existing Ledger Lane eastern return road to Evening Square; all other preceding screens unchanged."
+}

@@ -1394,42 +1394,54 @@
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:night_market",
       "purpose": "Find an alternative meeting place when plans change",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:night_market:lantern-lane",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:night_market",
       "purpose": "Support find an alternative meeting place when plans change at lantern lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:night_market:coffee-room",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:night_market",
       "purpose": "Support find an alternative meeting place when plans change at coffee room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:night_market:story-room",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:night_market",
       "purpose": "Support find an alternative meeting place when plans change at story room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:night_market:inn-court",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:night_market",
       "purpose": "Support find an alternative meeting place when plans change at inn court",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:night_market:guest-room",
       "zoneId": "desert_marketplace",
       "districtId": "desert_marketplace:night_market",
       "purpose": "Support find an alternative meeting place when plans change at guest room",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "sceneReview": "new-placement-review-pending",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:agreement:council-court",
@@ -3222,48 +3234,6 @@
       "demoRequires": "built-and-safe",
       "return": true,
       "kind": "world-connection"
-    },
-    {
-      "from": "desert_marketplace:night_market:evening-square",
-      "to": "desert_marketplace:night_market:lantern-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:night_market:evening-square",
-      "to": "desert_marketplace:night_market:coffee-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:night_market:evening-square",
-      "to": "desert_marketplace:night_market:story-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:night_market:evening-square",
-      "to": "desert_marketplace:night_market:inn-court",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:night_market:evening-square",
-      "to": "desert_marketplace:night_market:guest-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "desert_marketplace:exchange:exchange-plaza",
-      "to": "desert_marketplace:night_market:evening-square",
-      "normalRequires": "desert_marketplace:exchange:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
     },
     {
       "from": "desert_marketplace:agreement:council-court",
@@ -7846,7 +7816,7 @@
       "portal": "exchange-order-front:door:15",
       "arrival": {
         "x": 14,
-        "y": 14,
+        "y": 13,
         "dir": "up"
       },
       "safeEntry": "see-actual-native-portals",
@@ -7860,7 +7830,7 @@
       "portal": "exchange-counter-front:door:50",
       "arrival": {
         "x": 14,
-        "y": 14,
+        "y": 13,
         "dir": "up"
       },
       "safeEntry": "see-actual-native-portals",
@@ -7902,7 +7872,7 @@
       "portal": "exchange-account-front:door:18",
       "arrival": {
         "x": 14,
-        "y": 14,
+        "y": 13,
         "dir": "up"
       },
       "safeEntry": "see-actual-native-portals",
@@ -7916,7 +7886,7 @@
       "portal": "exchange-home-front:door:43",
       "arrival": {
         "x": 14,
-        "y": 14,
+        "y": 13,
         "dir": "up"
       },
       "safeEntry": "see-actual-native-portals",
@@ -7936,6 +7906,23 @@
       "safeEntry": "see-actual-native-portals",
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:exchange:ledger-lane",
+      "to": "desert_marketplace:night_market:evening-square",
+      "kind": "native-door-or-path",
+      "portal": "exchange-evening-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativeFactsRequired": [
+        "exchangePassed"
+      ]
     },
     {
       "from": "desert_marketplace:exchange:exchange-house",
@@ -8157,6 +8144,160 @@
       "portal": "makers-home-return",
       "arrival": {
         "x": 40,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:evening-square",
+      "to": "desert_marketplace:night_market:coffee-room",
+      "kind": "native-door-or-path",
+      "portal": "evening-coffee-front:door:15",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:evening-square",
+      "to": "desert_marketplace:night_market:story-room",
+      "kind": "native-door-or-path",
+      "portal": "evening-story-front:door:51",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:evening-square",
+      "to": "desert_marketplace:exchange:ledger-lane",
+      "kind": "native-door-or-path",
+      "portal": "evening-exchange-return",
+      "arrival": {
+        "x": 60,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:evening-square",
+      "to": "desert_marketplace:night_market:lantern-lane",
+      "kind": "native-door-or-path",
+      "portal": "evening-lantern-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:lantern-lane",
+      "to": "desert_marketplace:night_market:evening-square",
+      "kind": "native-door-or-path",
+      "portal": "evening-square-return",
+      "arrival": {
+        "x": 65,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:lantern-lane",
+      "to": "desert_marketplace:night_market:inn-court",
+      "kind": "native-door-or-path",
+      "portal": "evening-inn-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:coffee-room",
+      "to": "desert_marketplace:night_market:evening-square",
+      "kind": "native-door-or-path",
+      "portal": "evening-coffee-return",
+      "arrival": {
+        "x": 15,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:story-room",
+      "to": "desert_marketplace:night_market:evening-square",
+      "kind": "native-door-or-path",
+      "portal": "evening-story-return",
+      "arrival": {
+        "x": 51,
+        "y": 16,
+        "dir": "down"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:inn-court",
+      "to": "desert_marketplace:night_market:guest-room",
+      "kind": "native-door-or-path",
+      "portal": "evening-guest-front:door:48",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:inn-court",
+      "to": "desert_marketplace:night_market:lantern-lane",
+      "kind": "native-door-or-path",
+      "portal": "evening-lane-return",
+      "arrival": {
+        "x": 59,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "see-actual-native-portals",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:night_market:guest-room",
+      "to": "desert_marketplace:night_market:inn-court",
+      "kind": "native-door-or-path",
+      "portal": "evening-guest-return",
+      "arrival": {
+        "x": 48,
         "y": 16,
         "dir": "down"
       },
@@ -8763,7 +8904,10 @@
         "record": "desert_marketplace:night_market:demo-trial",
         "open": "desert_marketplace:agreement"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "eveningPassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending"
     },
     {
       "id": "desert_marketplace:night_market:story",

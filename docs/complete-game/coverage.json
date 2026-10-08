@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "Ninety-eight native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "110 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange and Evening Market, are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -3916,6 +3916,10 @@
           {
             "id": "exchange-court-return",
             "to": "desert_marketplace:exchange:exchange-plaza"
+          },
+          {
+            "id": "exchange-evening-path",
+            "to": "desert_marketplace:night_market:evening-square"
           }
         ],
         "supports": [
@@ -4142,6 +4146,141 @@
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:night_market:evening-square",
+        "districtId": "desert_marketplace:night_market",
+        "people": [
+          "safwanhost"
+        ],
+        "portals": [
+          {
+            "id": "evening-coffee-front:door:15",
+            "to": "desert_marketplace:night_market:coffee-room"
+          },
+          {
+            "id": "evening-story-front:door:51",
+            "to": "desert_marketplace:night_market:story-room"
+          },
+          {
+            "id": "evening-exchange-return",
+            "to": "desert_marketplace:exchange:ledger-lane"
+          },
+          {
+            "id": "evening-lantern-path",
+            "to": "desert_marketplace:night_market:lantern-lane"
+          }
+        ],
+        "supports": [
+          "evening-study-table:eveningsquare"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:night_market:lantern-lane",
+        "districtId": "desert_marketplace:night_market",
+        "people": [],
+        "portals": [
+          {
+            "id": "evening-square-return",
+            "to": "desert_marketplace:night_market:evening-square"
+          },
+          {
+            "id": "evening-inn-path",
+            "to": "desert_marketplace:night_market:inn-court"
+          }
+        ],
+        "supports": [
+          "evening-study-table:lanternlane",
+          "evening-alternative-table",
+          "evening-margin-table"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:night_market:coffee-room",
+        "districtId": "desert_marketplace:night_market",
+        "people": [
+          "maysunhost",
+          "nashitguest"
+        ],
+        "portals": [
+          {
+            "id": "evening-coffee-return",
+            "to": "desert_marketplace:night_market:evening-square"
+          }
+        ],
+        "supports": [
+          "evening-coffee-table",
+          "evening-study-table:coffeeroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:night_market:story-room",
+        "districtId": "desert_marketplace:night_market",
+        "people": [
+          "razanhost"
+        ],
+        "portals": [
+          {
+            "id": "evening-story-return",
+            "to": "desert_marketplace:night_market:evening-square"
+          }
+        ],
+        "supports": [
+          "evening-story-table",
+          "evening-study-table:storyroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:night_market:inn-court",
+        "districtId": "desert_marketplace:night_market",
+        "people": [
+          "khawlaguest",
+          "walidguest",
+          "othmanguest",
+          "fawziguest",
+          "sundusguest",
+          "hindguest"
+        ],
+        "portals": [
+          {
+            "id": "evening-guest-front:door:48",
+            "to": "desert_marketplace:night_market:guest-room"
+          },
+          {
+            "id": "evening-lane-return",
+            "to": "desert_marketplace:night_market:lantern-lane"
+          }
+        ],
+        "supports": [
+          "evening-study-table:inncourt"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "desert_marketplace:night_market:guest-room",
+        "districtId": "desert_marketplace:night_market",
+        "people": [],
+        "portals": [
+          {
+            "id": "evening-guest-return",
+            "to": "desert_marketplace:night_market:inn-court"
+          }
+        ],
+        "supports": [
+          "evening-personal-table",
+          "evening-study-table:guestroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
@@ -4149,7 +4288,7 @@
     "trial": "Normal Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "451 generated Majed development model entries across the native curriculum and dialogue, including thirty-six Script School and twenty-nine Observatory and forty Archives and twenty-eight Caravan Market and thirty-four Provision Lanes models. Qualified/native recordings and review remain pending.",
+    "modelVoice": "552 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -4429,6 +4568,42 @@
       ],
       "sceneReview": "pending-owner-review",
       "nativeReview": "pending",
+      "releaseReady": false
+    },
+    "evening": {
+      "source": "src/data/oasis/eveningPlaces.js",
+      "story": "src/data/oasis/evening.js",
+      "curriculum": "src/data/oasis/eveningCurriculum.js",
+      "save": "additive validated oasisJourney.evening leaf; canonical replies only",
+      "places": 6,
+      "districtWords": 20,
+      "reusedWords": 4,
+      "newDefinitions": 16,
+      "nativeDistinctWords": 260,
+      "developmentModels": 35,
+      "activities": [
+        "three physical room alternatives and occupied coffee seat",
+        "fourteen-turn two-group requests with two actual repeats and familiar writing",
+        "room capacity changes after first reservation",
+        "physical reservation before invitation and six unique guest positions",
+        "one report, four remembered returns, four supported studies, discovery and changeable note",
+        "independent demo skips/reset and strict normal trial"
+      ],
+      "trial": "actual Exchange pass, both invited meetings reported, four supported studies, all twenty taught, delayed independent recall, 97% strong and perfect answers; calm or timed",
+      "evidence": "docs/complete-game/evening-beginner-evidence.json",
+      "letterAwareEvidence": "docs/complete-game/evening-letters-evidence.json",
+      "readerEvidence": "docs/complete-game/evening-reader-evidence.json",
+      "audioEvidence": "docs/complete-game/evening-audio-evidence.json",
+      "buildEvidence": "docs/complete-game/evening-build-evidence.json",
+      "castEvidence": "docs/complete-game/evening-cast-evidence.json",
+      "runtimeEvidenceStatus": "combined actual reader, final-source fresh beginner/letter-aware and final public Pages passed; exact normal-byte isolation, Canvas recovery and all new clip playback; qualified review pending",
+      "assessment": "authored fictional requests and alternatives; no story FSRS, speech assessment or unfamiliar-transfer claim",
+      "remaining": [
+        "Trade Council, Marketplace scholar/page and fuller regional life",
+        "qualified/native and owner review, learner/device/controller/duration/transfer"
+      ],
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
       "releaseReady": false
     },
     "exchange": {
@@ -4780,7 +4955,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "Ninety-two native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "110 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

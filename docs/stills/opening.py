@@ -50,7 +50,13 @@ def render():
             if state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
                 things.append({'name': f'carried {asset}', 'kind': asset, 'x': (player_x + grip['x']) / 16, 'y': (player_y + grip['y']) / 16, 'w': data['assets'][asset]['w'] / 16, 'h': data['assets'][asset]['h'] / 16, 'note': f"Amal's {direction} grip; {grip['layer']}"})
             screens[filename] = {'label': f"{definition['name']}, {label}", 'squarePx': 16, 'zoom': zoom, 'camera': [camera_x, camera_y], 'things': things}
-    (OUT.parent / 'things.json').write_text(json.dumps({'screens': screens}, indent=2) + '\n')
+    metadata = OUT.parent / 'things.json'
+    if metadata.exists():
+        previous = json.loads(metadata.read_text()).get('screens', {})
+        ordered = {name: screens[name] for name in previous if name in screens}
+        ordered.update(screens)
+        screens = ordered
+    metadata.write_text(json.dumps({'screens': screens}, indent=2) + '\n')
     print(f'Rendered {len(screens)} opening stills from shared placements.')
 
 if __name__ == '__main__': render()

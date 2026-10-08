@@ -1,0 +1,282 @@
+{
+  "mawid": {
+    "file": "mawid.wav",
+    "ar": "مَوْعِدٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "liqa": {
+    "file": "liqa.wav",
+    "ar": "لِقَاءٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "duyuf": {
+    "file": "duyuf.wav",
+    "ar": "ضُيُوفٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maqad": {
+    "file": "maqad.wav",
+    "ar": "مَقْعَدٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qahwa": {
+    "file": "qahwa.wav",
+    "ar": "قَهْوَةٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fanus": {
+    "file": "fanus.wav",
+    "ar": "فَانُوسٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hadi": {
+    "file": "hadi.wav",
+    "ar": "هَادِئٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sakhib": {
+    "file": "sakhib.wav",
+    "ar": "صَاخِبٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wasi": {
+    "file": "wasi.wav",
+    "ar": "وَاسِعٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dayyiq": {
+    "file": "dayyiq.wav",
+    "ar": "ضَيِّقٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "farigh": {
+    "file": "farigh.wav",
+    "ar": "فَارِغٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mashghul": {
+    "file": "mashghul.wav",
+    "ar": "مَشْغُولٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "munasib": {
+    "file": "munasib.wav",
+    "ar": "مُنَاسِبٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "saha": {
+    "file": "saha.wav",
+    "ar": "سَاحَةٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qaa": {
+    "file": "qaa.wav",
+    "ar": "قَاعَةٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hudu": {
+    "file": "hudu.wav",
+    "ar": "هُدُوءٌ",
+    "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nNeed": {
+    "file": "nNeed.wav",
+    "ar": "مَاذَا تُرِيدُ؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nQuietWant": {
+    "file": "nQuietWant.wav",
+    "ar": "أُرِيدُ قَاعَةً هَادِئَةً.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nWideWant": {
+    "file": "nWideWant.wav",
+    "ar": "أُرِيدُ سَاحَةً وَاسِعَةً.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nCount": {
+    "file": "nCount.wav",
+    "ar": "كَمْ مَقْعَدًا؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nSeatEmpty": {
+    "file": "nSeatEmpty.wav",
+    "ar": "هَلْ هَذَا الْمَقْعَدُ فَارِغٌ؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nOccupied": {
+    "file": "nOccupied.wav",
+    "ar": "هَذَا الْمَقْعَدُ مَشْغُولٌ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nEmpty": {
+    "file": "nEmpty.wav",
+    "ar": "هَذَا الْمَقْعَدُ فَارِغٌ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nAlternative": {
+    "file": "nAlternative.wav",
+    "ar": "أَيْنَ الْبَدِيلُ؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nWhere": {
+    "file": "nWhere.wav",
+    "ar": "أَيْنَ اللِّقَاءُ؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nStory": {
+    "file": "nStory.wav",
+    "ar": "فِي غُرْفَةِ الْقِصَّةِ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nCourt": {
+    "file": "nCourt.wav",
+    "ar": "فِي السَّاحَةِ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nReadyHall": {
+    "file": "nReadyHall.wav",
+    "ar": "هَلْ هَذِهِ الْقَاعَةُ مُنَاسِبَةٌ؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nReadyCourt": {
+    "file": "nReadyCourt.wav",
+    "ar": "هَلْ هَذِهِ السَّاحَةُ مُنَاسِبَةٌ؟",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nYes": {
+    "file": "nYes.wav",
+    "ar": "نَعَمْ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nNo": {
+    "file": "nNo.wav",
+    "ar": "لَا.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nQuiet": {
+    "file": "nQuiet.wav",
+    "ar": "الْقَاعَةُ هَادِئَةٌ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nNoisy": {
+    "file": "nNoisy.wav",
+    "ar": "السَّاحَةُ صَاخِبَةٌ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nSpacious": {
+    "file": "nSpacious.wav",
+    "ar": "السَّاحَةُ وَاسِعَةٌ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "nNarrow": {
+    "file": "nNarrow.wav",
+    "ar": "الْقَاعَةُ ضَيِّقَةٌ.",
+    "source": "original fictional meeting and room alternatives; docs/complete-game/evening-market.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

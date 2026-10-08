@@ -1,0 +1,250 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "88675bd2aa55",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "mode": "demo",
+  "actualMutedModels": true,
+  "sixPlacesVisited": true,
+  "fourteenTurnsTwoActualRepeatsTwoFamiliarWrittenReplies": true,
+  "positions": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "wrongReplyAndRoomRecovery": true,
+  "reservedBeforeInvitationReload": true,
+  "boundedSeatsAndActualSixGuestRelocation": true,
+  "fourRememberedReturnsSupportedRequestStudiesDiscoveryAndChangeableMarker": true,
+  "independentGuestAndReadingSkipsRevealTrialReloadScopedReset": true,
+  "previousTrialAndBothPagesPreserved": true,
+  "normalSaveAbsent": true,
+  "allNewClipsDecodeAndEnd": [
+    {
+      "id": "mawid",
+      "duration": 0.900363,
+      "ended": true
+    },
+    {
+      "id": "liqa",
+      "duration": 0.901179,
+      "ended": true
+    },
+    {
+      "id": "duyuf",
+      "duration": 0.878821,
+      "ended": true
+    },
+    {
+      "id": "maqad",
+      "duration": 0.935193,
+      "ended": true
+    },
+    {
+      "id": "qahwa",
+      "duration": 0.561633,
+      "ended": true
+    },
+    {
+      "id": "fanus",
+      "duration": 0.853424,
+      "ended": true
+    },
+    {
+      "id": "hadi",
+      "duration": 0.846893,
+      "ended": true
+    },
+    {
+      "id": "sakhib",
+      "duration": 0.761315,
+      "ended": true
+    },
+    {
+      "id": "wasi",
+      "duration": 1.028844,
+      "ended": true
+    },
+    {
+      "id": "dayyiq",
+      "duration": 0.913651,
+      "ended": true
+    },
+    {
+      "id": "farigh",
+      "duration": 0.865397,
+      "ended": true
+    },
+    {
+      "id": "mashghul",
+      "duration": 1.016825,
+      "ended": true
+    },
+    {
+      "id": "munasib",
+      "duration": 1.062993,
+      "ended": true
+    },
+    {
+      "id": "saha",
+      "duration": 0.608345,
+      "ended": true
+    },
+    {
+      "id": "qaa",
+      "duration": 0.468753,
+      "ended": true
+    },
+    {
+      "id": "hudu",
+      "duration": 0.846168,
+      "ended": true
+    },
+    {
+      "id": "nNeed",
+      "duration": 1.213605,
+      "ended": true
+    },
+    {
+      "id": "nQuietWant",
+      "duration": 2.171701,
+      "ended": true
+    },
+    {
+      "id": "nWideWant",
+      "duration": 2.206531,
+      "ended": true
+    },
+    {
+      "id": "nCount",
+      "duration": 1.142449,
+      "ended": true
+    },
+    {
+      "id": "nSeatEmpty",
+      "duration": 2.275011,
+      "ended": true
+    },
+    {
+      "id": "nOccupied",
+      "duration": 2.077642,
+      "ended": true
+    },
+    {
+      "id": "nEmpty",
+      "duration": 1.973152,
+      "ended": true
+    },
+    {
+      "id": "nAlternative",
+      "duration": 1.127392,
+      "ended": true
+    },
+    {
+      "id": "nWhere",
+      "duration": 1.150612,
+      "ended": true
+    },
+    {
+      "id": "nStory",
+      "duration": 1.689342,
+      "ended": true
+    },
+    {
+      "id": "nCourt",
+      "duration": 0.923447,
+      "ended": true
+    },
+    {
+      "id": "nReadyHall",
+      "duration": 2.576871,
+      "ended": true
+    },
+    {
+      "id": "nReadyCourt",
+      "duration": 2.565261,
+      "ended": true
+    },
+    {
+      "id": "nYes",
+      "duration": 0.625578,
+      "ended": true
+    },
+    {
+      "id": "nNo",
+      "duration": 0.390295,
+      "ended": true
+    },
+    {
+      "id": "nQuiet",
+      "duration": 1.75424,
+      "ended": true
+    },
+    {
+      "id": "nNoisy",
+      "duration": 1.731429,
+      "ended": true
+    },
+    {
+      "id": "nSpacious",
+      "duration": 1.719819,
+      "ended": true
+    },
+    {
+      "id": "nNarrow",
+      "duration": 1.68458,
+      "ended": true
+    }
+  ],
+  "openingRequests": 1720,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "humanReview": "pending",
+  "normalJourney": "combined actual reader, fresh beginner and fresh letter-aware passed; reader predates the import-only voice-list fix",
+  "interruptedDriverRuns": [
+    {
+      "failure": "Reply controls were queried before painting, returning an empty list.",
+      "pageErrors": [],
+      "correction": "Wait for the first reply control before checking choices."
+    },
+    {
+      "failure": "Static placement metadata lacked Khawla after the actual invitation moved her.",
+      "pageErrors": [],
+      "correction": "Read shared runtime placement projection with the persisted journey."
+    },
+    {
+      "failure": "An initial helper call passed the journey as the life argument.",
+      "outcome": "Driver interrupted on discovery; correct fifth argument used in final passing run."
+    }
+  ],
+  "previousBuildJourneys": [
+    {
+      "buildVersion": "91ff9b396cae",
+      "completePublicJourney": true,
+      "openingRequests": 1721,
+      "allNewClipsDecodeAndEnd": 35,
+      "sceneDimensions": "before phone exit floor refinement"
+    },
+    {
+      "buildVersion": "fe4346ad9577",
+      "completePublicJourney": true,
+      "openingRequests": 1719,
+      "allNewClipsDecodeAndEnd": 35,
+      "sceneDimensions": "final phone dimensions, before source-tree voice-list import"
+    }
+  ],
+  "limitations": [
+    "Only the six new places and both earlier pages are traversed here; no complete 110-place sweep.",
+    "Actual audio is muted and accelerated; no pronunciation, duration or human assessment."
+  ]
+}

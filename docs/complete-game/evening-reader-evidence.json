@@ -1,0 +1,64 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "actual-earlier-twenty-lesson-checkpoint",
+  "optionalMicrophoneDenialExercised": true,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenTurnsTwoActualRepeatsTwoFamiliarWrittenReplies": true,
+  "positions": [
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyAndRoomRecovery": true,
+  "reservedRoomReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "actualLessonSequence": "Eight actual reading lessons saved before an outdoor timeout, then twelve remaining actual lessons; complete teaching checkpoint restored for final story/recall/trial.",
+  "interruptedRuns": [
+    {
+      "stop": "After twelve earlier lessons, phone exit lay behind footer approach.",
+      "pageErrors": [],
+      "result": "Interior floor extended by two rows; those earlier twelve are not substituted for final teaching."
+    },
+    {
+      "stop": "After eight final-dimension lessons, outdoor movement exceeded the 20-second driver bound.",
+      "pageErrors": [],
+      "result": "Actual eight-lesson checkpoint retained."
+    },
+    {
+      "stop": "After remaining twelve lessons and first seven turns, movement exceeded 20-second bound.",
+      "pageErrors": [],
+      "capturedScene": "Active, visible, settled walker, empty path, running loop."
+    },
+    {
+      "stop": "Ready wait expired at 20 seconds during scene loading.",
+      "pageErrors": [],
+      "result": "Explicit 60-second ready/movement bounds and public Run on the explicit earlier Road fixture."
+    }
+  ],
+  "sourceBuild": "fe4346ad9577"
+}

@@ -1,0 +1,466 @@
+{
+  "voice": "installed Majed development models",
+  "clips": 35,
+  "wavBytes": 2103550,
+  "pcm": [
+    {
+      "id": "mawid",
+      "file": "mawid.wav",
+      "bytes": 43802,
+      "frames": 19853,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "liqa",
+      "file": "liqa.wav",
+      "bytes": 43838,
+      "frames": 19871,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "duyuf",
+      "file": "duyuf.wav",
+      "bytes": 42852,
+      "frames": 19378,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "maqad",
+      "file": "maqad.wav",
+      "bytes": 45338,
+      "frames": 20621,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "qahwa",
+      "file": "qahwa.wav",
+      "bytes": 28864,
+      "frames": 12384,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "fanus",
+      "file": "fanus.wav",
+      "bytes": 41732,
+      "frames": 18818,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "hadi",
+      "file": "hadi.wav",
+      "bytes": 41444,
+      "frames": 18674,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "sakhib",
+      "file": "sakhib.wav",
+      "bytes": 37670,
+      "frames": 16787,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "wasi",
+      "file": "wasi.wav",
+      "bytes": 49468,
+      "frames": 22686,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "dayyiq",
+      "file": "dayyiq.wav",
+      "bytes": 44388,
+      "frames": 20146,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "farigh",
+      "file": "farigh.wav",
+      "bytes": 42260,
+      "frames": 19082,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "mashghul",
+      "file": "mashghul.wav",
+      "bytes": 48938,
+      "frames": 22421,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "munasib",
+      "file": "munasib.wav",
+      "bytes": 50974,
+      "frames": 23439,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "saha",
+      "file": "saha.wav",
+      "bytes": 30924,
+      "frames": 13414,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "qaa",
+      "file": "qaa.wav",
+      "bytes": 24768,
+      "frames": 10336,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "hudu",
+      "file": "hudu.wav",
+      "bytes": 41412,
+      "frames": 18658,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nNeed",
+      "file": "nNeed.wav",
+      "bytes": 57616,
+      "frames": 26760,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nQuietWant",
+      "file": "nQuietWant.wav",
+      "bytes": 99868,
+      "frames": 47886,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nWideWant",
+      "file": "nWideWant.wav",
+      "bytes": 101404,
+      "frames": 48654,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nCount",
+      "file": "nCount.wav",
+      "bytes": 54478,
+      "frames": 25191,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nSeatEmpty",
+      "file": "nSeatEmpty.wav",
+      "bytes": 104424,
+      "frames": 50164,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nOccupied",
+      "file": "nOccupied.wav",
+      "bytes": 95720,
+      "frames": 45812,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nEmpty",
+      "file": "nEmpty.wav",
+      "bytes": 91112,
+      "frames": 43508,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nAlternative",
+      "file": "nAlternative.wav",
+      "bytes": 53814,
+      "frames": 24859,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nWhere",
+      "file": "nWhere.wav",
+      "bytes": 54838,
+      "frames": 25371,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nStory",
+      "file": "nStory.wav",
+      "bytes": 78596,
+      "frames": 37250,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nCourt",
+      "file": "nCourt.wav",
+      "bytes": 44820,
+      "frames": 20362,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nReadyHall",
+      "file": "nReadyHall.wav",
+      "bytes": 117736,
+      "frames": 56820,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nReadyCourt",
+      "file": "nReadyCourt.wav",
+      "bytes": 117224,
+      "frames": 56564,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nYes",
+      "file": "nYes.wav",
+      "bytes": 31684,
+      "frames": 13794,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nNo",
+      "file": "nNo.wav",
+      "bytes": 21308,
+      "frames": 8606,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nQuiet",
+      "file": "nQuiet.wav",
+      "bytes": 81458,
+      "frames": 38681,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nNoisy",
+      "file": "nNoisy.wav",
+      "bytes": 80452,
+      "frames": 38178,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nSpacious",
+      "file": "nSpacious.wav",
+      "bytes": 79940,
+      "frames": 37922,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    },
+    {
+      "id": "nNarrow",
+      "file": "nNarrow.wav",
+      "bytes": 78386,
+      "frames": 37145,
+      "sampleRate": 22050,
+      "nonzeroPCM": true
+    }
+  ],
+  "actualFirefoxPlayback": [
+    {
+      "id": "mawid",
+      "duration": 0.900363,
+      "ended": true
+    },
+    {
+      "id": "liqa",
+      "duration": 0.901179,
+      "ended": true
+    },
+    {
+      "id": "duyuf",
+      "duration": 0.878821,
+      "ended": true
+    },
+    {
+      "id": "maqad",
+      "duration": 0.935193,
+      "ended": true
+    },
+    {
+      "id": "qahwa",
+      "duration": 0.561633,
+      "ended": true
+    },
+    {
+      "id": "fanus",
+      "duration": 0.853424,
+      "ended": true
+    },
+    {
+      "id": "hadi",
+      "duration": 0.846893,
+      "ended": true
+    },
+    {
+      "id": "sakhib",
+      "duration": 0.761315,
+      "ended": true
+    },
+    {
+      "id": "wasi",
+      "duration": 1.028844,
+      "ended": true
+    },
+    {
+      "id": "dayyiq",
+      "duration": 0.913651,
+      "ended": true
+    },
+    {
+      "id": "farigh",
+      "duration": 0.865397,
+      "ended": true
+    },
+    {
+      "id": "mashghul",
+      "duration": 1.016825,
+      "ended": true
+    },
+    {
+      "id": "munasib",
+      "duration": 1.062993,
+      "ended": true
+    },
+    {
+      "id": "saha",
+      "duration": 0.608345,
+      "ended": true
+    },
+    {
+      "id": "qaa",
+      "duration": 0.468753,
+      "ended": true
+    },
+    {
+      "id": "hudu",
+      "duration": 0.846168,
+      "ended": true
+    },
+    {
+      "id": "nNeed",
+      "duration": 1.213605,
+      "ended": true
+    },
+    {
+      "id": "nQuietWant",
+      "duration": 2.171701,
+      "ended": true
+    },
+    {
+      "id": "nWideWant",
+      "duration": 2.206531,
+      "ended": true
+    },
+    {
+      "id": "nCount",
+      "duration": 1.142449,
+      "ended": true
+    },
+    {
+      "id": "nSeatEmpty",
+      "duration": 2.275011,
+      "ended": true
+    },
+    {
+      "id": "nOccupied",
+      "duration": 2.077642,
+      "ended": true
+    },
+    {
+      "id": "nEmpty",
+      "duration": 1.973152,
+      "ended": true
+    },
+    {
+      "id": "nAlternative",
+      "duration": 1.127392,
+      "ended": true
+    },
+    {
+      "id": "nWhere",
+      "duration": 1.150612,
+      "ended": true
+    },
+    {
+      "id": "nStory",
+      "duration": 1.689342,
+      "ended": true
+    },
+    {
+      "id": "nCourt",
+      "duration": 0.923447,
+      "ended": true
+    },
+    {
+      "id": "nReadyHall",
+      "duration": 2.576871,
+      "ended": true
+    },
+    {
+      "id": "nReadyCourt",
+      "duration": 2.565261,
+      "ended": true
+    },
+    {
+      "id": "nYes",
+      "duration": 0.625578,
+      "ended": true
+    },
+    {
+      "id": "nNo",
+      "duration": 0.390295,
+      "ended": true
+    },
+    {
+      "id": "nQuiet",
+      "duration": 1.75424,
+      "ended": true
+    },
+    {
+      "id": "nNoisy",
+      "duration": 1.731429,
+      "ended": true
+    },
+    {
+      "id": "nSpacious",
+      "duration": 1.719819,
+      "ended": true
+    },
+    {
+      "id": "nNarrow",
+      "duration": 1.68458,
+      "ended": true
+    }
+  ],
+  "review": "pending qualified/native voice and language review; playback establishes decoding only",
+  "actualFirefoxBuild": "88675bd2aa55"
+}
