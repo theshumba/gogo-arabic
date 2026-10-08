@@ -1716,9 +1716,11 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 146,
-    "constructionOnlyDistricts": [],
-    "runtime": "146 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; three fresh normal profiles remain pending. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "sourceSceneCount": 152,
+    "constructionOnlyDistricts": [
+      "farmland:harvest"
+    ],
+    "runtime": "146 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; all three fresh normal profiles are recorded. Six further Harvest source places have construction/still evidence; actual workers, physical commands, clock preparation, player learning and the normal forward road remain unbuilt. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "farmland:workshops:workshop-court",
@@ -5181,7 +5183,82 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "harvestConstruction": {
+      "source": "src/data/oasis/harvestPlaces.js",
+      "artBuilder": "scripts/build-harvest-assets.py",
+      "evidence": "docs/complete-game/harvest-construction-evidence.json",
+      "sceneDefinitions": [
+        {
+          "id": "farmland:harvest:harvest-green",
+          "people": [
+            "fathicoordinator"
+          ]
+        },
+        {
+          "id": "farmland:harvest:field-route",
+          "people": [
+            "hamzagrower",
+            "munawarcarrier"
+          ]
+        },
+        {
+          "id": "farmland:harvest:assembly-barn",
+          "people": []
+        },
+        {
+          "id": "farmland:harvest:communal-kitchen",
+          "people": [
+            "maimunacook"
+          ]
+        },
+        {
+          "id": "farmland:harvest:seed-library",
+          "people": [
+            "rafaseedlibrarian",
+            "akramfarmscholar"
+          ]
+        },
+        {
+          "id": "farmland:harvest:camp-road",
+          "people": [
+            "tammamroutekeeper"
+          ]
+        }
+      ],
+      "sourcePlaces": 152,
+      "earlierConnectedPlaces": 146,
+      "newConstructionPlaces": 6,
+      "newOriginalArtEntries": 52,
+      "appendedFacelessRows": 7,
+      "castRows": 137,
+      "artEntries": 778,
+      "stills": 847,
+      "newSharedStills": 44,
+      "pureStockCardRecipes": 12,
+      "staticWorkerGripRecipes": 8,
+      "affectedChecks": 185,
+      "affectedTestFiles": 10,
+      "newSceneChecks": 8,
+      "allEarlier803StillsPreserved": true,
+      "allPrior130CastRowsPixelIdentical": true,
+      "nativeWordsRegistered": false,
+      "newVoicesGenerated": false,
+      "normalForwardGateConnected": false,
+      "actualWorkerWalking": false,
+      "savedWorkerPositions": false,
+      "physicalCommandBoundary": false,
+      "canonicalClockPreparation": false,
+      "playerPanelsConnected": false,
+      "newTrialConnected": false,
+      "newScholarOrFourthPage": false,
+      "browserJourneyRecorded": false,
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
+      "fullRegression": "pending",
+      "releaseReady": false
+    },
     "harvestGroundwork": {
+      "historicalSnapshot": true,
       "source": "src/data/oasis/harvest.js",
       "curriculum": "src/data/oasis/harvestCurriculum.js",
       "save": "validated additive oasisJourney.harvest, defaulting only the missing leaf",

@@ -1,0 +1,648 @@
+{
+  "scope": "Six native source places, original pixel grids, append-only cast, pure conserved stock projections and explicitly static carrier grip poses. No actual worker walking, physical commands, world-clock production, player lessons, model ends, trial, scholar meeting or fourth page is claimed.",
+  "sourceCheckpoint": "73f68a5f985667de47cfb4c1584d486a85e5aad3",
+  "checks": {
+    "affected": 185,
+    "files": 10,
+    "newSceneChecks": 8,
+    "storyChecks": 22,
+    "terminalHandle": 13134,
+    "exitCode": 0
+  },
+  "build": {
+    "base": "GitHub Pages",
+    "version": "3c4df0c12e16",
+    "precacheFiles": 3961,
+    "terminalHandle": 42204,
+    "exitCode": 0,
+    "browserJourneyOnThisBuild": false
+  },
+  "stills": {
+    "total": 847,
+    "new": 44,
+    "fourViewsPerBasePlace": 24,
+    "pureStockAndCardRecipes": 12,
+    "staticCarrierGripRecipes": 8,
+    "terminalHandle": 44211,
+    "exitCode": 0
+  },
+  "counts": {
+    "sourcePlaces": 152,
+    "earlierConnectedPlaces": 146,
+    "newConstructionPlaces": 6,
+    "castRows": 137,
+    "newFacelessRows": 7,
+    "artEntries": 778,
+    "newOriginalEntries": 52,
+    "registeredDefinitions": 329,
+    "registeredDevelopmentModels": 765,
+    "districtTrials": 23,
+    "masterChallengesAndPages": 3
+  },
+  "sceneDefinitions": [
+    {
+      "key": "harvestgreen",
+      "id": "farmland:harvest:harvest-green",
+      "people": [
+        "fathicoordinator"
+      ],
+      "activities": [
+        "harvest-plan-table",
+        "harvest-study:harvestgreen"
+      ]
+    },
+    {
+      "key": "harvestfieldroute",
+      "id": "farmland:harvest:field-route",
+      "people": [
+        "hamzagrower",
+        "munawarcarrier"
+      ],
+      "activities": [
+        "harvest-ready-stock",
+        "harvest-field-counter",
+        "harvest-study:harvestfieldroute"
+      ]
+    },
+    {
+      "key": "harvestbarn",
+      "id": "farmland:harvest:assembly-barn",
+      "people": [],
+      "activities": [
+        "harvest-barn-counter",
+        "harvest-reserve-shelf",
+        "harvest-meal-counter",
+        "harvest-study:harvestbarn"
+      ]
+    },
+    {
+      "key": "harvestkitchen",
+      "id": "farmland:harvest:communal-kitchen",
+      "people": [
+        "maimunacook"
+      ],
+      "activities": [
+        "harvest-kitchen-preparation",
+        "harvest-serving-table",
+        "harvest-study:harvestkitchen"
+      ]
+    },
+    {
+      "key": "seedlibrary",
+      "id": "farmland:harvest:seed-library",
+      "people": [
+        "rafaseedlibrarian",
+        "akramfarmscholar"
+      ],
+      "activities": [
+        "harvest-family-cards",
+        "harvest-season-cards",
+        "harvest-personal-card",
+        "harvest-scholar-folio",
+        "harvest-study:seedlibrary"
+      ]
+    },
+    {
+      "key": "camproad",
+      "id": "farmland:harvest:camp-road",
+      "people": [
+        "tammamroutekeeper"
+      ],
+      "activities": [
+        "harvest-road-sign",
+        "harvest-discovery",
+        "harvest-study:camproad"
+      ]
+    }
+  ],
+  "conservedPortions": {
+    "readyStock": 3,
+    "barnReserveAfterAllocation": 1,
+    "sharedMealAfterServing": 2,
+    "cargoOwner": "carrier, never Amal",
+    "allSourceStageSums": 3,
+    "stockLocationsDerived": true
+  },
+  "composition": "Initial phone views retain the whole main plan/crop/counters. Barn receiving, raised reserve and meal pickup are separate. Kitchen preparation and serving align vertically. Seed-library season/family/personal/folio cards have declared table supports. A distinct broad barn front has only its visible door carved. No absent Camp destination portal exists.",
+  "nativeArt": {
+    "farm-harvest-after-gathering": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "4e3ac214f87598a2e9508be5f213409daa51b0bf85a4808b628244d33fa948d6",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-antahi": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "4e3ac214f87598a2e9508be5f213409daa51b0bf85a4808b628244d33fa948d6",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-ataawan": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "42c13f442afc33ba6c736ab8652d475b9a72e845fbc9c383467693b1d2fbc546",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-barn-counter-0": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "38f605313a19d9e9c5e7921819c1ab5721e814475345e15576511dbe80b33dc5",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-barn-counter-1": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "1bcbe6abffd71c44b440a8e8fe6e28e93ca643557d5bca6f6ed345cead239c39",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-barn-counter-2": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "1c0ca6263feaaccceef756dec68a7afa9db55123f52aefd8a5686ec29c138f7a",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-barn-counter-3": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "844f92e9b05e897c1a5f49a4426f3c22df8c925a097405d10a7dd6e70d2eb9ed",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-barn-front": {
+      "nativeSize": [
+        128,
+        112
+      ],
+      "sha256": "d2f4c517ec333fadcb57279dc89683d8ac80740368929aa27de7536e45282ba1",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-before-gathering": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "3e847ad37c4f20571429d45395ffd4daaf9f1d7e0c164e5b1031875a06a398dc",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-card-carry": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "d1e0b474e64ccead23927de1e0b5fc208688ad30dd1d2196a5aa4970b1c28b1a",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-card-gather": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "3e847ad37c4f20571429d45395ffd4daaf9f1d7e0c164e5b1031875a06a398dc",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-card-prepare": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "0e94fccae401d604e95891b9ec1df4534bf7657d767233ae80a47a906e2a7889",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-discovery-note": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "9129b6ec44848a45b6f3aa0fe8841cef6a890f6bb0a77168273b304553986b11",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-family-action": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "42c13f442afc33ba6c736ab8652d475b9a72e845fbc9c383467693b1d2fbc546",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-family-noun": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "b131a480641d961027e2f7d594293fd3c5c7aabe0e7d8019a9b2cc9cbe3594f1",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-fariq": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "f1eaa31310f3803bbefbcec8c08c725664a037ec36e66645017f2ca6736f5ecc",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-field-counter-0": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "38f605313a19d9e9c5e7921819c1ab5721e814475345e15576511dbe80b33dc5",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-field-counter-1": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "1bcbe6abffd71c44b440a8e8fe6e28e93ca643557d5bca6f6ed345cead239c39",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-field-counter-2": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "1c0ca6263feaaccceef756dec68a7afa9db55123f52aefd8a5686ec29c138f7a",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-field-counter-3": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "844f92e9b05e897c1a5f49a4426f3c22df8c925a097405d10a7dd6e70d2eb9ed",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-folio-empty": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "b53a505207056f1ca41d534816fdab394cb0a289f7ecd107259cc2c8c021abf6",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-folio-page": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "5e86980469cba32b4bdc12a9cb480205bb6a7b4cdc0d8aa934524d2986b121d9",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-hasad": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "3e847ad37c4f20571429d45395ffd4daaf9f1d7e0c164e5b1031875a06a398dc",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-held-produce-2": {
+      "nativeSize": [
+        16,
+        12
+      ],
+      "sha256": "fedca31eaf1541552f8119dfeeebf81a891464c36fd7dab1d237664b87fe5164",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-held-produce-3": {
+      "nativeSize": [
+        16,
+        12
+      ],
+      "sha256": "66c000da47ae781d55ff425061ea3b3bbfc5a7ec6b1e47088da8d6ebd052e56d",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-kharif": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "b3e8467bdca50244ce33235fd9992f180b9d52769ed1fdace1a07c623b5696a7",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-khutta": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "9129b6ec44848a45b6f3aa0fe8841cef6a890f6bb0a77168273b304553986b11",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-mawsim": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "6bb7e36aa748143b85c97d2fcf3f5ad7343a383ee743c6bd68a28faef544a640",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-meal-counter-0": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "38f605313a19d9e9c5e7921819c1ab5721e814475345e15576511dbe80b33dc5",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-meal-counter-2": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "1c0ca6263feaaccceef756dec68a7afa9db55123f52aefd8a5686ec29c138f7a",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-plan-assigned": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "26b590551ffdcf8bd0cca6026361119dabb55fbd7be1ab542cc79e24c2600785",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-plan-done": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "c84a129e16fca14665e2eec10fcdf2b41a69deda84fd64c5ea2bd59570707330",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-plan-open": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "f51d3a4ebe125bbab31ec77a4e824e298f582c650f3422419bbe2d2fe2c43942",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-planted-row": {
+      "nativeSize": [
+        112,
+        64
+      ],
+      "sha256": "804891f02bc124869d2a7a0dae605a98061bf6be232eec9c46bee1f2f0a32de3",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-preparation-empty": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "38f605313a19d9e9c5e7921819c1ab5721e814475345e15576511dbe80b33dc5",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-preparation-raw": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "1c0ca6263feaaccceef756dec68a7afa9db55123f52aefd8a5686ec29c138f7a",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-preparation-ready": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "9d390eb70b04b704a14d1caa824eba23bb12dcadd2c78c71f22933f6ae054fb6",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-preparation-working": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "33204e0e6d91663da807f56348e22fd2aea8437b09149247437fbe84546fe542",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-rabiSeason": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "be5aae8420abcda89e84767ee9429db4b10254eee75050d2fcfc6d61427bd969",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-ready-stock-0": {
+      "nativeSize": [
+        112,
+        64
+      ],
+      "sha256": "3b5511b6f9855f79abc6d46b89fcb89f276996fa060ef78ab294761cff5a599c",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-ready-stock-3": {
+      "nativeSize": [
+        112,
+        64
+      ],
+      "sha256": "5a003e8513eecb1187698683a863bb59038511049c183a873701e372da913afc",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-reserve-0": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "de735f09029d05ab1e6e94d6a836fc9143e4fe72394ffbe22981e00c26cdc678",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-reserve-1": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "87768b5f5505e11fc338402392eebac017daebe1f13c4fec6c2c2e06c2370258",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-route-sign": {
+      "nativeSize": [
+        32,
+        48
+      ],
+      "sha256": "135676ec718271c1ddd6b4d5b894c6376aa966aa1df8640ed44a6b730d63d938",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-sayf": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "901aff7332c50781102b97ed6bb84532984272735ab16871b6fad125b1994f05",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-serving-0": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "38f605313a19d9e9c5e7921819c1ab5721e814475345e15576511dbe80b33dc5",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-serving-2": {
+      "nativeSize": [
+        80,
+        48
+      ],
+      "sha256": "ffb980419d008f8b6fe831dd119777688c390b51c7c2a93a9c0628bde37af90c",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-shita": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "8c6c2c28bc9e7c3e12e52b8448c71d00ddbfb1168fb795afcceb55c22d111bd0",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-taawun": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "b131a480641d961027e2f7d594293fd3c5c7aabe0e7d8019a9b2cc9cbe3594f1",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-taqsim": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "7f8bc178ee31f08eacc9267a27130c025d73fc6b1ca2bc671e6500f81d63b255",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-usaaid": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "b131a480641d961027e2f7d594293fd3c5c7aabe0e7d8019a9b2cc9cbe3594f1",
+      "source": "scripts/build-harvest-assets.py"
+    },
+    "farm-harvest-usharik": {
+      "nativeSize": [
+        32,
+        24
+      ],
+      "sha256": "f1eaa31310f3803bbefbcec8c08c725664a037ec36e66645017f2ca6736f5ecc",
+      "source": "scripts/build-harvest-assets.py"
+    }
+  },
+  "dedicatedWorkerBundle": "Two 16 by 12 native grids with four directions and four frame grips each; prior Groves date-basket and player carry flags are untouched. Static pose metadata explicitly disclaims walking.",
+  "allEarlierMediaAndStillsPreserved": {
+    "baselineFiles": 2804,
+    "unchangedFiles": 2801,
+    "priorStills": 803,
+    "priorCastRowsPixelIdentical": 130,
+    "expectedMetadataAndAppendedSheetChanges": [
+      "public/assets/opening/placements.json",
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png"
+    ],
+    "privateBaselineSha256": "36620dcb09311275062a0a0a12ed17075d05400143d810815a98716b644c3ea4"
+  },
+  "newStillSha256": {
+    "camproad-full.png": "aab8dae67ffaf917219dc3980f3ebb0a266fcb2fad8aa7af4823d51f4939e0c7",
+    "camproad-laptop.png": "5da8936c16378e4aa43298e2ec61e304b0c8c249504411c68e40e1fdb3a5ee87",
+    "camproad-monitor.png": "452f6f6aa3a28a0f08cd705295c2430f4f3262aa15acfa4913894ccd0dc4056d",
+    "camproad-phone.png": "6bfff50f0b8f8c662a21f977876d76ddffb7d0a1b1e899b49122ca6e055e6d68",
+    "farm-harvest-allocated-laptop.png": "49fb71f5c13eb0ece4cdee9c7642e062c1e7b6659a37e0e95c46644a819bd301",
+    "farm-harvest-assigned-laptop.png": "20bc77c7b836682624cb6b1dd72c364b7e8766da5f002eb1cd65306b0821c19f",
+    "farm-harvest-construction-grip-2-down-laptop.png": "29eb8a77b4226eacb1ba8451bbb6c6f72f4d8dc93e7ae83c66e7cd5401db9065",
+    "farm-harvest-construction-grip-2-left-laptop.png": "7e06116b4244217113eed614e86f45672b07a11952f54515c4e79af7fb7c2543",
+    "farm-harvest-construction-grip-2-right-laptop.png": "da1da7d8097c64e00322a0561e22581826aa38d9f4c61c2b99febb987d1a29dd",
+    "farm-harvest-construction-grip-2-up-laptop.png": "da595fc45e111953bbdfda3d660df7bbbe52e2e665d45d9251e5a0c3859c0454",
+    "farm-harvest-construction-grip-3-down-laptop.png": "2009dbb70215e95d22683422e7cf473fd1331cf284250e7096408c8e2ab17836",
+    "farm-harvest-construction-grip-3-left-laptop.png": "b8dc8698f43f2b05db85d88d729a94ea6965f1352544e8e6131db28f0a5bbc3e",
+    "farm-harvest-construction-grip-3-right-laptop.png": "c6eea5b3d8442b6018eab5cc6fa6696348aeb56bf805025eb4b8be882367bb46",
+    "farm-harvest-construction-grip-3-up-laptop.png": "da595fc45e111953bbdfda3d660df7bbbe52e2e665d45d9251e5a0c3859c0454",
+    "farm-harvest-gathered-laptop.png": "0e73b0adeef410d37981bfe518da89d235f8df75cb78a12038ed9126b1338120",
+    "farm-harvest-meal-collected-laptop.png": "393f8169b9778d6fa9defb4e751fc744fdfaefecccc2a8b7d50cc68ba9e382a0",
+    "farm-harvest-personal-carry-laptop.png": "2296d4d84ea71f72be789fafead1f9f10d074af6a57979e13731541edc2ba407",
+    "farm-harvest-personal-prepare-laptop.png": "5fcda944dafeaff71bc9d3815ce6ac616d11880c65de246aac1a5f7544618bb5",
+    "farm-harvest-prepared-laptop.png": "fe41d876701fef4a185019d983e0704f5a3ad1840bcdd79fc9f97bf29719a0ad",
+    "farm-harvest-preparing-laptop.png": "78ce2f355bbb295cc3fc8cf5b47d5cadd9545cf2a703ae973c00f786036f8684",
+    "farm-harvest-raw-laptop.png": "268531bea80c1ed766df05f2728e7c03a72c0e4c659770ae0ccb28109895f218",
+    "farm-harvest-received-laptop.png": "82f1cd03b449a5a8e6cd0f0dccf4f258cb826008188fa2b375105240acc6b52c",
+    "farm-harvest-reported-laptop.png": "455b40c561074989f1bf3ef0f5b32afae61fba6f0c4ab71a7027e51bc1010e66",
+    "farm-harvest-served-laptop.png": "8d61ad880d662816d9b05c223eb204cb7b7f11b2256b475d41cfee93878901dc",
+    "harvestbarn-full.png": "54efeeee23230ad58417ec69f6c91b01d543fcaa6bdb8f108dddfdc23b0a04b3",
+    "harvestbarn-laptop.png": "9e7ef35e18eccf7c000b949e15c715ba78288193624626af8f4bf0827791285c",
+    "harvestbarn-monitor.png": "a0b6cb9f049faf6e1a3869ce9e3f5973c0edecf368d08dc19260480aab332e04",
+    "harvestbarn-phone.png": "d650af7bdcf40a0a328b0cef44a4a5ec1e58a95878d4098a99157872e1c19bec",
+    "harvestfieldroute-full.png": "7f78875743bb43e61de067567fa8cefefee8aae8b0747082c0bdcffded8c6a55",
+    "harvestfieldroute-laptop.png": "df49e7ad076cae49ddfdacf39b2d6248c0454a4a4dcef7e9d8c293ff3f42898f",
+    "harvestfieldroute-monitor.png": "c704a01fa1d679a1e4fd6a11a466b8983a98140ed0717bde251f75e33febbd20",
+    "harvestfieldroute-phone.png": "56c149dc975ad56231c73f68be709e89272c9041b9e4bc955ad365dfcb03243e",
+    "harvestgreen-full.png": "cde9e41c5be697c8d4665792d1f45bb052d4a4645023e22a80953ab5691024f4",
+    "harvestgreen-laptop.png": "11e98c991c8bd6e41c291a6eed057bcfc66c8f25399ff72bb17ab58a6c25ff99",
+    "harvestgreen-monitor.png": "817a106bb24eec2989cd1dd7ca6297711ff4287762a44f0aca57f09031d69b49",
+    "harvestgreen-phone.png": "91919132a120667b52fec2a30713bd7e03ab1403777b820207246d206dcba1bb",
+    "harvestkitchen-full.png": "9d9c8a530e17ccd976564afd93450ccffd5d40e61294c057b1154a603fd9532d",
+    "harvestkitchen-laptop.png": "6e9b87b484172f2e2115db51ffe66fbd118f65e7d04c1e44296e1f1f1410c3d2",
+    "harvestkitchen-monitor.png": "660ed6e231801dbef0cb07ad3e8223ce8af289c825010538c9e17b5d11859b44",
+    "harvestkitchen-phone.png": "b4e7dfb2910aa0f1c92cb95f397d4c5c3dc87dc77059b303826be66a74b1e572",
+    "seedlibrary-full.png": "2a0d65b42313f44fa6fa151d0e7a57cc6b48c97367ca7f38b6cfc40ccf48ddd8",
+    "seedlibrary-laptop.png": "372af496985061f76ad53c1883478ab22e917287ad9bef8b68ad5d936abec129",
+    "seedlibrary-monitor.png": "1d3277e646da94a104e1bad466bf3a274a3f1638dc87c853f575401356b3bd63",
+    "seedlibrary-phone.png": "29c14bd50bf7392e87c005abbc90bf65d546d8973b55f54ca058239f2bfb9b05"
+  },
+  "visuallyInspectedFinalStills": {
+    "harvestgreen-phone.png": "91919132a120667b52fec2a30713bd7e03ab1403777b820207246d206dcba1bb",
+    "harvestfieldroute-phone.png": "56c149dc975ad56231c73f68be709e89272c9041b9e4bc955ad365dfcb03243e",
+    "harvestbarn-laptop.png": "9e7ef35e18eccf7c000b949e15c715ba78288193624626af8f4bf0827791285c",
+    "harvestkitchen-phone.png": "b4e7dfb2910aa0f1c92cb95f397d4c5c3dc87dc77059b303826be66a74b1e572",
+    "seedlibrary-laptop.png": "372af496985061f76ad53c1883478ab22e917287ad9bef8b68ad5d936abec129",
+    "camproad-phone.png": "6bfff50f0b8f8c662a21f977876d76ddffb7d0a1b1e899b49122ca6e055e6d68",
+    "harvestgreen-full.png": "cde9e41c5be697c8d4665792d1f45bb052d4a4645023e22a80953ab5691024f4",
+    "farm-harvest-allocated-laptop.png": "49fb71f5c13eb0ece4cdee9c7642e062c1e7b6659a37e0e95c46644a819bd301",
+    "farm-harvest-served-laptop.png": "8d61ad880d662816d9b05c223eb204cb7b7f11b2256b475d41cfee93878901dc",
+    "farm-harvest-construction-grip-3-left-laptop.png": "b8dc8698f43f2b05db85d88d729a94ea6965f1352544e8e6131db28f0a5bbc3e",
+    "farm-harvest-construction-grip-2-up-laptop.png": "da595fc45e111953bbdfda3d660df7bbbe52e2e665d45d9251e5a0c3859c0454"
+  },
+  "resources": "Existing semantic palette, faceless cast, native furniture and VectoRaith fronts. Inspected unreviewed Roots of Pacha 1245560-000, Necesse 1169040-014/002 and Travellers Rest 1139980-000 inform separate crop/work paths without pixel copies. Stillroom verdicts and open floor-jar circle are unchanged.",
+  "nativeWordsRegistered": false,
+  "newVoicesGenerated": false,
+  "normalForwardGateConnected": false,
+  "physicalCommandBoundary": false,
+  "actualWorkerWalking": false,
+  "savedWorkerPositions": false,
+  "canonicalClockPreparation": false,
+  "playerPanelsConnected": false,
+  "newTrialConnected": false,
+  "newScholarOrFourthPage": false,
+  "normalAndDemoHarvestFirefoxJourney": false,
+  "humanLanguageVoiceSceneLearnerDurationDeviceControllerTransferReview": "pending",
+  "fullRegression": "pending",
+  "releaseReady": false,
+  "sourceSha256": {
+    "src/data/oasis/harvestPlaces.js": "e1cff1f6fa2a370ab5fdd5704d36148782f88cf205d0a2e6d2ecfb0c845528b1",
+    "src/data/opening/placements.js": "85a36c6302c2b6c96f8dae34c2226b9dde70907a5542b5c6c0edb2366334737d",
+    "scripts/build-harvest-assets.py": "7be7db954ba0a0e38be351d1c8ab888a6e69605dca5190226eb5383fb9e8ce8b",
+    "scripts/build-opening-assets.py": "77f6c4c29b5a69eec5722ffe1188f0e2ccc9170107b570233b5c622ac4167e16",
+    "scripts/build-opening.mjs": "895b8a2dd1c339fe81ff85a16d8775a3397ee515fcf4f5297da2c81ee6b6253b",
+    "docs/stills/sprites.py": "b3082d46a735c63a31f454f8a6764a6d062b77653a2f083372ca3e5525a2a174",
+    "docs/stills/opening.py": "e097b5aa80ec56f26dfb22305110b4b2ecbf7391b431288933bc46e87381218b",
+    "src/data/__tests__/harvestPlaces.test.js": "9e8413549fa935812477386d37543495e664db439ca76ee4e4943efd04559e7a",
+    "scripts/record-harvest-construction.py": "9638ea712e72ba0275d52aa85fb657505a374ea1dcdc04b6552dc794f8b92e14"
+  },
+  "privateLogSha256": {
+    "tests": "c42e147d80be9db05d61b08d53921c801c71a4bceb909f03cc0436d88788fd07",
+    "build": "0a92367a814ae4fd05f6700f1207fb35fe87253bc2256d2a782eb9dc0f284924",
+    "stills": "c25d9ee96e40decb5cd5f29823bb94c62e004ef3b0b567521bc16e6e718e7646"
+  }
+}

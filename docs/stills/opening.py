@@ -25,7 +25,19 @@ def render():
             items.append((sprite['depth'], sprite['x'], sprite['y'], art))
         people = Image.open(ART / 'people.png').convert('RGBA')
         def person(frame): return people.crop(((frame % 16) * 16, (frame // 16) * 24, (frame % 16 + 1) * 16, (frame // 16 + 1) * 24))
-        for npc in definition['people']: items.append((npc['depth'], npc['xPx'], npc['yPx'], person(npc['frame'])))
+        worker_carry = None
+        for npc in definition['people']:
+            pose = state.get('harvestWorkerPose')
+            npc_frame = npc['frame']
+            if pose and pose['person'] == npc['id']:
+                assert pose['constructionOnly'] and definition['harvestCargo']['quantity'] == pose['quantity']
+                npc_frame = npc_frame // 16 * 16 + {'down': 0, 'left': 4, 'right': 8, 'up': 12}[pose['dir']]
+                worker_asset = 'farm-harvest-held-produce-'+str(pose['quantity'])
+                worker_grip = data['harvestWorkerGrips'][pose['dir']][0]
+                wx, wy = npc['xPx']+worker_grip['x'], npc['yPx']+worker_grip['y']
+                items.append((npc['depth']+(1 if worker_grip['layer']=='front' else -1),wx,wy,Image.open(ART / f'{worker_asset}.png').convert('RGBA')))
+                worker_carry = {'name': 'Munawar carries '+str(pose['quantity'])+' portions', 'kind': worker_asset, 'x': wx/16, 'y': wy/16, 'w': 1, 'h': .75, 'note': 'static construction grip, '+pose['dir']+'; '+worker_grip['layer']+'; no walking claim'}
+            items.append((npc['depth'], npc['xPx'], npc['yPx'], person(npc_frame)))
         start = state['player']; direction = start.get('dir', 'down')
         frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]
         player_x, player_y, player_depth = start['x'] * 16, start['y'] * 16 - 8, (start['y'] + 1) * 16
@@ -46,6 +58,7 @@ def render():
             things = [{'name': item['objectId'], 'kind': item['asset'], 'x': item['x'] / 16, 'y': item['y'] / 16, 'w': item['width'] / 16, 'h': item['height'] / 16, 'note': f"support={item.get('supportId', 'ground')}; layer={item['depth']}"} for item in definition['sprites']]
             things += [{'name': item['id'], 'kind': item['kind'], 'x': item['x'], 'y': item['y'], 'w': item.get('w', 1), 'h': item.get('h', 1), 'note': f"shared ground bounds; jump={item.get('jumpDirection', 'none')}"} for item in definition['interactions'] if item.get('ground') or item['kind'] in ('channel', 'garden', 'bridge')]
             things += [{'name': npc['name'], 'kind': 'person', 'x': npc['x'], 'y': npc['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'} for npc in definition['people']]
+            if worker_carry: things.append(worker_carry)
             things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
             if state.get('carryingWorkshops') or state.get('carryingOrchard') or state.get('carryingFarm') or state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
                 things.append({'name': f'carried {asset}', 'kind': asset, 'x': (player_x + grip['x']) / 16, 'y': (player_y + grip['y']) / 16, 'w': data['assets'][asset]['w'] / 16, 'h': data['assets'][asset]['h'] / 16, 'note': f"Amal's {direction} grip; {grip['layer']}"})

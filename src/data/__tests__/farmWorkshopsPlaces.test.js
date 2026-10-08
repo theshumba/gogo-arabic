@@ -7,7 +7,7 @@ const emit=(s,e)=>{applyFarmWorkshopsEvent(s,e,true);expect(validateFarmWorkshop
 describe('Farm Workshops native construction',()=>{
  it('preserves six stable IDs and appends six faceless rows without changing earlier identities',()=>{
   expect(Object.values(FARM_WORKSHOPS_IDS)).toEqual(['workshop-court','mill-route','mill','joinery','seed-store','apprentice-home'].map(id=>'farmland:workshops:'+id));
-  expect(OPENING_PLACEMENTS.peopleRows.slice(124).map(id=>OPENING_PLACEMENTS.castKeys[id])).toEqual(FARM_WORKSHOPS_CAST.map(p=>p[2]));
+  expect(OPENING_PLACEMENTS.peopleRows.slice(124,130).map(id=>OPENING_PLACEMENTS.castKeys[id])).toEqual(FARM_WORKSHOPS_CAST.map(p=>p[2]));
   expect(Object.keys(FARM_WORKSHOPS_ART)).toHaveLength(47);expect(Object.values(FARM_WORKSHOPS_ART).every(a=>a.original==='scripts/build-farm-workshops-assets.py')).toBe(true);
  });
  it('keeps every observation, door and useful interaction reachable and every portal arrival clear',()=>{

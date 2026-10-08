@@ -10022,5 +10022,1133 @@
       }
     },
     "carryingWorkshops": "tray"
+  },
+  "farm-harvest-assigned": {
+    "map": "harvestgreen",
+    "player": {
+      "x": 39,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "field-work",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": false,
+        "carrierAgreed": false,
+        "collectedBarn": false,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-gathered": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 20,
+      "y": 24,
+      "dir": "up"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "field-ready",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": false,
+        "collectedBarn": false,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-received": {
+    "map": "harvestbarn",
+    "player": {
+      "x": 18,
+      "y": 9,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "allocating",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-allocated": {
+    "map": "harvestbarn",
+    "player": {
+      "x": 18,
+      "y": 9,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-talk",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-meal-collected": {
+    "map": "harvestbarn",
+    "player": {
+      "x": 18,
+      "y": 9,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-raw": {
+    "map": "harvestkitchen",
+    "player": {
+      "x": 18,
+      "y": 12,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "preparing",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-preparing": {
+    "map": "harvestkitchen",
+    "player": {
+      "x": 18,
+      "y": 12,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "preparing",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 1,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-prepared": {
+    "map": "harvestkitchen",
+    "player": {
+      "x": 18,
+      "y": 12,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "ready-to-serve",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": true,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 2,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-served": {
+    "map": "harvestkitchen",
+    "player": {
+      "x": 18,
+      "y": 12,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "served",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": true,
+        "served": true,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 2,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-reported": {
+    "map": "harvestgreen",
+    "player": {
+      "x": 39,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "reported",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": true,
+        "served": true,
+        "checked": true,
+        "reported": true,
+        "prepareProgress": 2,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-personal-carry": {
+    "map": "seedlibrary",
+    "player": {
+      "x": 18,
+      "y": 7,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "reported",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": true,
+        "served": true,
+        "checked": true,
+        "reported": true,
+        "prepareProgress": 2,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "carry",
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-personal-prepare": {
+    "map": "seedlibrary",
+    "player": {
+      "x": 18,
+      "y": 7,
+      "dir": "left"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "reported",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": true,
+        "prepared": true,
+        "served": true,
+        "checked": true,
+        "reported": true,
+        "prepareProgress": 2,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "prepare",
+        "discovery": false
+      }
+    }
+  },
+  "farm-harvest-construction-grip-3-up": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "barn-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 1,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "up",
+      "quantity": 3,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-3-down": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "barn-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 1,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "down",
+      "quantity": 3,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-3-left": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "barn-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 1,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "left",
+      "quantity": 3,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-3-right": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "barn-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": false,
+        "allocated": false,
+        "kitchenAgreed": false,
+        "collectedMeal": false,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 1,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "right",
+      "quantity": 3,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-2-up": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "up",
+      "quantity": 2,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-2-down": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "down",
+      "quantity": 2,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-2-left": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "left",
+      "quantity": 2,
+      "constructionOnly": true
+    }
+  },
+  "farm-harvest-construction-grip-2-right": {
+    "map": "harvestfieldroute",
+    "player": {
+      "x": 25,
+      "y": 25,
+      "dir": "down"
+    },
+    "journey": {
+      "harvest": {
+        "phase": "kitchen-carrying",
+        "inspected": [
+          "plan-table",
+          "ready-stock",
+          "barn-counter",
+          "reserve-shelf",
+          "kitchen-preparation",
+          "serving-table"
+        ],
+        "assignments": [
+          "grower",
+          "carrier",
+          "cook"
+        ],
+        "planAgreed": true,
+        "assigned": true,
+        "gathered": true,
+        "carrierAgreed": true,
+        "collectedBarn": true,
+        "placedBarn": true,
+        "allocated": true,
+        "kitchenAgreed": true,
+        "collectedMeal": true,
+        "placedMeal": false,
+        "prepared": false,
+        "served": false,
+        "checked": false,
+        "reported": false,
+        "prepareProgress": 0,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "attempts": [],
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false
+      }
+    },
+    "harvestWorkerPose": {
+      "person": "munawarcarrier",
+      "dir": "right",
+      "quantity": 2,
+      "constructionOnly": true
+    }
   }
 }

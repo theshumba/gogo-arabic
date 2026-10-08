@@ -13,6 +13,9 @@ def image(asset):
     return Image.open(ART / f'{asset}.png').convert('RGBA')
 
 def generate():
+    spec = importlib.util.spec_from_file_location('harvest_assets', ROOT / 'scripts/build-harvest-assets.py')
+    harvest_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(harvest_assets)
+    harvest_assets.generate(DATA)
     spec = importlib.util.spec_from_file_location('farm_workshops_assets', ROOT / 'scripts/build-farm-workshops-assets.py')
     farm_workshops_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(farm_workshops_assets)
     farm_workshops_assets.generate(DATA)

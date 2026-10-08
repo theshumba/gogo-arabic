@@ -916,3 +916,15 @@ for _new,_old,_skin,_head,_workshop_extras,_cloth,_shade in [
     ('workshop_nuh','orchard_husam','medium','kufi',['belt'],(150,107,92),(98,62,51)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_workshop_extras,g=_cloth,G=_shade,child=False)
+
+# Seven appended Harvest costumes preserve all previous 130 native rows.
+for _new,_old,_skin,_head,_harvest_extras,_cloth,_shade in [
+    ('harvest_fathi','workshop_sadiq','dark','turban',['imamah_tail','belt'],(151,132,98),(94,77,49)),
+    ('harvest_hamza','workshop_imran','light','kufi',['pattern','belt'],(110,141,110),(62,88,62)),
+    ('harvest_munawar','workshop_marwan','deep','ghutra',['front','belt'],(112,135,168),(64,84,114)),
+    ('harvest_maimuna','workshop_samira','medium','khimar',['khimar','pin'],(173,116,102),(113,68,58)),
+    ('harvest_rafa','workshop_bushra','tan','hijab',['pattern','pin'],(133,123,169),(81,70,117)),
+    ('harvest_tammam','workshop_nuh','medium','kufi',['pattern','belt'],(156,151,108),(99,93,58)),
+    ('harvest_akram','workshop_sadiq','dark','turban',['imamah_tail','belt'],(102,143,137),(55,90,84)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_harvest_extras,g=_cloth,G=_shade,child=False)
