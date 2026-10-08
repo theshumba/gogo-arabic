@@ -1,0 +1,63 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "actual-twenty-lessons-deliveries-delayed-recalls-and-perfect-trial-from-interrupted-reader-runs",
+  "optionalMicrophoneDenialExercised": true,
+  "reportedDeliveryCheckpointResumed": false,
+  "perfectTrialCheckpointResumed": true,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsEightFamiliarWrittenOffersConfirmationsAndRecords": true,
+  "positions": [],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyProposalAndLoadRecovery": true,
+  "partialConfirmationAndLoadedCartReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "scope": "Combined normal reader across three disposable Firefox runs, using actual checkpoints. Earlier campaign is an explicit fixture; model ends and recall clock are controlled. Runtime source checkpoint da8b2edf09029577379ac043b731f4e3ac8a4871. No root production journey, complete-world sweep, full regression or human assessment.",
+  "runs": [
+    {
+      "result": "interrupted, terminal exit 1",
+      "completed": "Twenty actual new reading lessons, model-failure recovery, fourteen negotiation turns, two repetitions, eight familiar written offers/confirmations/records, loaded-cart reload/public backup, three dispatches, actual microphone denial and three returns.",
+      "reason": "Starting earlier-campaign fixture omitted exchangePassed. The return reached its functioning Exchange gate. No runtime change.",
+      "resume": "Actual reported save, with only the earlier Exchange fixture pass added."
+    },
+    {
+      "result": "interrupted, terminal exit 1",
+      "completed": "Remaining remembered returns, four supported studies, discovery/marker, unchanged word/letter/trial history, twenty actual delayed recalls, perfect twenty-word calm trial with reload at eight, physical return to inn court.",
+      "reason": "Driver asked for Reset the Trade Council; the public control is Reset Trade Council. No runtime change.",
+      "resume": "Actual passed-trial checkpoint."
+    },
+    {
+      "result": "passed, terminal exit 0",
+      "completed": "Separate demo skip/report/reset, exact normal localStorage/IndexedDB bytes unchanged, actual required-art abort and normal Canvas campaign recovery with two authored layers.",
+      "errors": []
+    }
+  ],
+  "checkpointHashes": {
+    "taught-state.json": "0dd83bfbe2a0f13602ab770c2c1c554f4b7fe573f7f8bbf38d8bca86e476defd",
+    "story-state.json": "32491368fff057c69150df4c87aa68909a9d42469f74dedc04d88c55679c5ff6",
+    "passedTrialBeforeIsolation": "9a9460180e744ac54d8af81b30117db1186bcfd7b99c732d7d496e79dbebf14b"
+  },
+  "canonicalAttemptSummary": {
+    "selectedAccepted": 12,
+    "familiarWrittenAccepted": 8,
+    "actualRepetitions": 2,
+    "sent": {
+      "kitchen": 4,
+      "court": 2
+    }
+  }
+}

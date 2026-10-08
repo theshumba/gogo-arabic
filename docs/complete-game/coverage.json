@@ -4716,7 +4716,7 @@
       "regionalCurriculum": "src/data/oasis/marketWorldCurriculum.js",
       "sourcePresent": true,
       "ownerDemoPlayable": true,
-      "normalJourney": "pending",
+      "normalJourney": "combined actual reader checkpoints passed; fresh beginner and letter-aware pending",
       "places": 6,
       "districtWords": 20,
       "newDefinitions": 14,
@@ -4737,9 +4737,10 @@
       "evidence": "docs/complete-game/council-build-evidence.json",
       "audioEvidence": "docs/complete-game/council-audio-evidence.json",
       "castEvidence": "docs/complete-game/council-cast-evidence.json",
+      "readerEvidence": "docs/complete-game/council-reader-evidence.json",
       "constructionEvidence": "docs/complete-game/council-source-evidence.json",
       "remaining": [
-        "fresh normal beginner, reader and letter-aware journeys",
+        "fresh normal beginner and letter-aware journeys",
         "Marketplace scholar, third page and native Farmland route",
         "qualified/native, owner and real learner review"
       ],
