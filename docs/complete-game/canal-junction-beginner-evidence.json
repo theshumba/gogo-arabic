@@ -1,0 +1,112 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "earlierCampaignExplicitFixture": true,
+  "actualEarlierFarmVillagePassRetained": true,
+  "earlierFarmVillageSource": "/tmp/gogo-farm-village-beginner/trial-state.json",
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplySideOrderAndDestinationRecovery": true,
+  "partialConversationAndClosedBeforeRedirectionReloadAndPublicBackupRestore": true,
+  "actualFarmVillagePassAndPageRoadGatesNormalDoorsAndReturn": true,
+  "singleSourceMutuallyExclusiveBranchesRetainedBasinsAndNoPlantAgeChange": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceCheckpoint": "84dcbf3d79122c2aa3a2f894dc9bc623632ea9c5",
+  "driverExitCode": 0,
+  "wordBank": {
+    "newDefinitions": 13,
+    "reusedWords": 7,
+    "distinctNativeDefinitions": 299
+  },
+  "scope": "One fresh disposable Canal journey inheriting the actual same-profile Farm Village pass: twenty actual lessons, two water routes, delayed recalls and perfect trial, backup/reloads, return and storage/art recovery. Earlier campaign fixtures are retained from that Farm proof. Beginner/letter-aware retain earlier thirty letter-recognition fixtures; reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "f1326db90e25914f654f0e0f4758f62f3bad2565d544bfc608ef02af1406fb53",
+    "story-state": "7194afb2bbc543ba913ae453ae42fb068442b47175f70a21dc3993d14897d4f8",
+    "trial-state": "e5e5f7cb467508622359c77a7b53f6124ecbb5f51c716c148ae60d39d134c4f5",
+    "result": "0ec799ab81e4b3d0128573a80b0ff22872ff659520b3439d039cd689b833a231"
+  },
+  "sourceHashes": {
+    "scripts/verify-canal.mjs": "e3ca73509acb5d8b5a7221891331240210a2c34ae6f8cd168bd86d41ac4c5bab",
+    "scripts/canal-production-journey.mjs": "7909034065fb9fbc778ad9981a6c58b69651ab31832f61c3aee2174b69ba5714",
+    "src/components/Opening/CanalJunctionMoment.jsx": "ab46ff454c63d226652606e3d220558628955fdffe988ef9f48c3baae1445a91",
+    "src/store/slices/oasisJourneySlice.js": "674473f5fd69f0bb096b2ed5b1ff9344c3e1317801348b1e5fd1a49745482851",
+    "src/store/slices/openingSlice.js": "ae0d87464cb43cc4dd691e917b7e2e70b30cf54d74df0698801c531af0f4028f",
+    "src/store/slices/demoSlice.js": "c1bcee160446889574695742e293ceebca5933adb112b9ce95f321be263b884c",
+    "src/data/oasis/canalJunction.js": "307b2fdcf69f75b4798adeb82536f2ed995c8126333ddbe83a33377a19525d0d",
+    "src/data/oasis/canalJunctionCurriculum.js": "a5852846112249113a4778847d3d64d1b59ddd20cba1a0019152658de750803c",
+    "src/data/oasis/districtTrials.js": "6adb21d8a7841b45785a53c4113eabaae885eed1289b347906eb3969ad5193dc",
+    "src/data/opening/placements.js": "241cf0792fc9c912b1df4fc80bfe88a47b77340b5a956fd7f26093046df7272d",
+    "public/assets/opening/placements.json": "5d2e36d3a1a74964a767d6be759f4f3aee596215a7380a7e781766ec46d98c5c"
+  },
+  "canonicalStorySummary": {
+    "attempts": 15,
+    "correct": 14,
+    "writtenCorrect": 2,
+    "phase": "reported",
+    "reported": true,
+    "repetitions": 2,
+    "operations": [
+      "redirect:left",
+      "open:left",
+      "close:left",
+      "redirect:right",
+      "open:right"
+    ],
+    "direction": "right",
+    "open": "right",
+    "delivered": [
+      "garden",
+      "store"
+    ],
+    "reports": [
+      "garden",
+      "store"
+    ],
+    "returns": [
+      "store",
+      "caretaker",
+      "garden",
+      "selector"
+    ],
+    "readings": [
+      "open",
+      "close",
+      "left",
+      "order"
+    ],
+    "personal": "right",
+    "discovery": true
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/canal-junction-build-evidence.json"
+}

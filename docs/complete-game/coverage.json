@@ -4758,7 +4758,17 @@
       "browserJourneyRecorded": true,
       "evidence": "docs/complete-game/canal-junction-construction-evidence.json",
       "publicEvidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "normalEvidence": "pending",
+      "normalEvidence": "docs/complete-game/canal-junction-reader-evidence.json",
+      "normalProfiles": {
+        "reader": "passed",
+        "letters": "passed",
+        "beginner": "passed"
+      },
+      "normalProfileEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ],
       "connectedChecks": 24,
       "reviewedWords": 0,
       "releaseReady": false

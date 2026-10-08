@@ -1,0 +1,318 @@
+{
+  "status": "inspected lexical draft, not connected or counted as native/playable content",
+  "localSource": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "register": "fusha; all teaching/acceptable answers/audio require qualified native review",
+  "words": {
+    "tuffah": {
+      "ar": "تُفَّاحٌ",
+      "tr": "tuffāḥ",
+      "en": "apples",
+      "evidence": {
+        "lemma": "تفاح",
+        "partOfSpeech": "noun",
+        "inspectedForm": "تُفَّاح",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "apples",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "inab": {
+      "ar": "عِنَبٌ",
+      "tr": "ʿinab",
+      "en": "grapes",
+      "evidence": {
+        "lemma": "عنب",
+        "partOfSpeech": "noun",
+        "inspectedForm": "عِنَب",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "grapes",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "rumman": {
+      "ar": "رُمَّانٌ",
+      "tr": "rummān",
+      "en": "pomegranates",
+      "evidence": {
+        "lemma": "رمان",
+        "partOfSpeech": "noun",
+        "inspectedForm": "رُمَّان",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "pomegranates",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "nadij": {
+      "ar": "نَاضِجٌ",
+      "tr": "nāḍij",
+      "en": "ripe",
+      "evidence": {
+        "lemma": "ناضج",
+        "partOfSpeech": "adj",
+        "inspectedForm": "نَاضِج",
+        "tags": [
+          "canonical"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "ripe",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "tari": {
+      "ar": "طَرِيٌّ",
+      "tr": "ṭariyy",
+      "en": "soft",
+      "evidence": {
+        "lemma": "طري",
+        "partOfSpeech": "adj",
+        "inspectedForm": "طَرِيّ",
+        "tags": [
+          "canonical"
+        ],
+        "selectedSenseIndex": 2,
+        "senseSelection": "soft",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "hulw": {
+      "ar": "حُلْوٌ",
+      "tr": "ḥulw",
+      "en": "sweet",
+      "evidence": {
+        "lemma": "حلو",
+        "partOfSpeech": "adj",
+        "inspectedForm": "حُلْو",
+        "tags": [
+          "canonical"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "sweet",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "hamidTaste": {
+      "ar": "حَامِضٌ",
+      "tr": "ḥāmiḍ",
+      "en": "sour",
+      "evidence": {
+        "lemma": "حامض",
+        "partOfSpeech": "adj",
+        "inspectedForm": "حَامِض",
+        "tags": [
+          "canonical"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "sour",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "sulb": {
+      "ar": "صُلْبٌ",
+      "tr": "ṣulb",
+      "en": "firm",
+      "evidence": {
+        "lemma": "صلب",
+        "partOfSpeech": "adj",
+        "inspectedForm": "صُلْب",
+        "tags": [
+          "canonical"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "firm",
+        "teachingEnding": "authored indefinite nominative tanwin"
+      },
+      "review": "pending-native-review"
+    },
+    "akhtar": {
+      "ar": "أَخْتَارُ",
+      "tr": "akhtāru",
+      "en": "I choose",
+      "evidence": {
+        "lemma": "اختار",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أَخْتَارُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "I choose",
+        "teachingEnding": "inspected first-person active indicative"
+      },
+      "review": "pending-native-review"
+    },
+    "afriz": {
+      "ar": "أَفْرِزُ",
+      "tr": "afrizu",
+      "en": "I sort",
+      "evidence": {
+        "lemma": "فرز",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أَفْرِزُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 1,
+        "senseSelection": "I sort",
+        "teachingEnding": "inspected first-person active indicative"
+      },
+      "review": "pending-native-review"
+    }
+  },
+  "reusedWords": {
+    "kabir": {
+      "ar": "كَبِيرٌ",
+      "tr": "kabīr",
+      "en": "big",
+      "icon": "library-big",
+      "source": "src/data/vocabulary.json#big_1",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "saghir": {
+      "ar": "صَغِيرٌ",
+      "tr": "ṣaghīr",
+      "en": "small",
+      "icon": "library-small",
+      "source": "src/data/vocabulary.json#small_1",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "munasib": {
+      "ar": "مُنَاسِبٌ",
+      "tr": "munāsib",
+      "en": "suitable",
+      "icon": "evening-munasib",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "salla": {
+      "ar": "سَلَّةٌ",
+      "tr": "salla",
+      "en": "basket",
+      "icon": "provision-salla",
+      "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "color_red": {
+      "ar": "أَحْمَرُ",
+      "tr": "aḥmar",
+      "en": "red",
+      "icon": "cloth-red",
+      "source": "src/data/vocabulary.json#color_red; authored masculine nominative teaching form, not a noun-agreement rule",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "color_green": {
+      "ar": "أَخْضَرُ",
+      "tr": "akhḍar",
+      "en": "green",
+      "icon": "cloth-green",
+      "source": "src/data/vocabulary.json#color_green; authored masculine nominative teaching form, not a noun-agreement rule",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "num_2": {
+      "ar": "اِثْنَان",
+      "tr": "ithnān",
+      "en": "two",
+      "quantity": 2,
+      "icon": "quantity-2",
+      "source": "src/data/vocabulary.json#num_2",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "num_3": {
+      "ar": "ثَلَاثَة",
+      "tr": "thalātha",
+      "en": "three",
+      "quantity": 3,
+      "icon": "quantity-3",
+      "source": "src/data/vocabulary.json#num_3",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "maa": {
+      "ar": "مَاءٌ",
+      "tr": "māʾ",
+      "en": "water",
+      "icon": "waterjar",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "tartib": {
+      "ar": "تَرْتِيبٌ",
+      "tr": "tartīb",
+      "en": "order, arrangement",
+      "icon": "binder-order",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma ترتيب; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    }
+  },
+  "wordBank": [
+    "tuffah",
+    "inab",
+    "rumman",
+    "nadij",
+    "tari",
+    "hulw",
+    "hamidTaste",
+    "sulb",
+    "akhtar",
+    "afriz",
+    "kabir",
+    "saghir",
+    "munasib",
+    "salla",
+    "color_red",
+    "color_green",
+    "num_2",
+    "num_3",
+    "maa",
+    "tartib"
+  ],
+  "semanticConstraints": [
+    "Three fruit nouns are collective, not counted singular fruit units. Count containers only with a separately reviewed full phrase.",
+    "Soft selects the inspected adjective sense, not the verb or a universal freshness claim.",
+    "Firm selects the inspected adjective sense; exclude the distinct verbs and nouns under the same unvowelled lemma.",
+    "I choose and I sort use inspected active first-person non-past indicative forms, not commands.",
+    "Sort finite fictional batches by the heard purpose and supported qualities; no food safety or preserving advice.",
+    "All comparison, agreement and selection frames remain to author and review."
+  ],
+  "next": "Inspect cleared fruit/basket art and composition references, then author two changing requests, supported comparisons and a conserved sorting record before runtime integration. Finish Canal profile proofs first.",
+  "currentNativeDefinitionsUnchanged": 299,
+  "privateInspectionSha256": "31cfedbb0d991429604b577c602d2a29a5f9e29a7cb22f8eab2464180225d804",
+  "nativeReviewedWords": 0
+}

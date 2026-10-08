@@ -265,5 +265,11 @@
     "cwCardLeft": "626b86fbd809fd9e22020ae593a6046695abca4470b3e03854df7f0e75298605",
     "cwCardRight": "ec95b7d1266c21f0d19316ab298fd08cfb2d5acf7794f569aba13524943e1fa7"
   },
-  "earlierFarmTrial": "Public demo completion fixture, not an actual normal Farm routine in this run."
+  "earlierFarmTrial": "Public demo completion fixture, not an actual normal Farm routine in this run.",
+  "connectedRuntimeCommit": "84dcbf3d79122c2aa3a2f894dc9bc623632ea9c5",
+  "normalEvidenceRecordedAfterPublicRun": [
+    "docs/complete-game/canal-junction-reader-evidence.json",
+    "docs/complete-game/canal-junction-letters-evidence.json",
+    "docs/complete-game/canal-junction-beginner-evidence.json"
+  ]
 }

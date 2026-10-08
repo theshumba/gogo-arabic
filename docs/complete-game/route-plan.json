@@ -1562,66 +1562,96 @@
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Give instructions that put irrigation in the correct order",
-      "status": "native-playable-public-demo; normal-profile-evidence-pending",
+      "status": "native-playable-normal-and-demo; human-review-pending",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "normalEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:water:channel-route",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at channel route",
-      "status": "native-playable-public-demo; normal-profile-evidence-pending",
+      "status": "native-playable-normal-and-demo; human-review-pending",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "normalEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:water:sluice-house",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at sluice house",
-      "status": "native-playable-public-demo; normal-profile-evidence-pending",
+      "status": "native-playable-normal-and-demo; human-review-pending",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "normalEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:water:pump-store",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at pump store",
-      "status": "native-playable-public-demo; normal-profile-evidence-pending",
+      "status": "native-playable-normal-and-demo; human-review-pending",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "normalEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:water:water-garden",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at water garden",
-      "status": "native-playable-public-demo; normal-profile-evidence-pending",
+      "status": "native-playable-normal-and-demo; human-review-pending",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "normalEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:water:caretaker-home",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at caretaker home",
-      "status": "native-playable-public-demo; normal-profile-evidence-pending",
+      "status": "native-playable-normal-and-demo; human-review-pending",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "normalEvidence": [
+        "docs/complete-game/canal-junction-reader-evidence.json",
+        "docs/complete-game/canal-junction-letters-evidence.json",
+        "docs/complete-game/canal-junction-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:orchard:orchard-gate",
@@ -9349,7 +9379,7 @@
         "record": "farmland:water:demo-trial",
         "open": "farmland:orchard"
       },
-      "status": "native-connected-strict-twenty-word-trial; normal-profile-evidence-pending",
+      "status": "native-strict-twenty-word-trial; three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/districtTrials.js",
       "fact": "canalPassed",
       "nextDistrictConnected": false

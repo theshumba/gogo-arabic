@@ -36,6 +36,13 @@ result.update(
     wordBank={'newDefinitions': source['newDefinitions'], 'reusedWords': 20-source['newDefinitions'], 'distinctNativeDefinitions': source['nativeDefinitions']},
     scope='One fresh disposable Canal journey inheriting the actual same-profile Farm Village pass: twenty actual lessons, two water routes, delayed recalls and perfect trial, backup/reloads, return and storage/art recovery. Earlier campaign fixtures are retained from that Farm proof. Beginner/letter-aware retain earlier thirty letter-recognition fixtures; reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.',
     privateCheckpointHashes={name: hashlib.sha256(path.read_bytes()).hexdigest() for name, path in files.items()},
+    sourceHashes={name: hashlib.sha256(Path(name).read_bytes()).hexdigest() for name in (
+        'scripts/verify-canal.mjs', 'scripts/canal-production-journey.mjs',
+        'src/components/Opening/CanalJunctionMoment.jsx',
+        'src/store/slices/oasisJourneySlice.js', 'src/store/slices/openingSlice.js',
+        'src/store/slices/demoSlice.js', 'src/data/oasis/canalJunction.js',
+        'src/data/oasis/canalJunctionCurriculum.js', 'src/data/oasis/districtTrials.js',
+        'src/data/opening/placements.js', 'public/assets/opening/placements.json')},
     canonicalStorySummary={
         'attempts': len(water['attempts']),
         'correct': sum(a['correct'] for a in water['attempts']),
