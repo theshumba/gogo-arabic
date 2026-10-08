@@ -42,7 +42,7 @@ describe('Farm Workshops native construction',()=>{
  });
  it('keeps construction projection from inventing actual maker movement, learning or new trial state',()=>{
   const s=freshFarmWorkshops();emit(s,{type:'skip',id:'work'});expect(project('farmmill',s).people.map(p=>({id:p.id,x:p.x,y:p.y}))).toEqual(getOpeningMap('farmmill').people.map(p=>({id:p.id,x:p.x,y:p.y})));
-  expect(s.attempts).toEqual([]);expect(s.practised).toEqual([]);expect(s).not.toHaveProperty('makers');
+  expect(s.attempts).toEqual([]);expect(s.practised).toEqual([]);expect(s.makers).toEqual(Object.fromEntries(Object.entries(FARM_WORKSHOPS_MAKER_STATIONS).map(([id,t])=>[id,t.home])));expect(s.productionMinute).toEqual({mill:null,joinery:null});
  });
  it('uses four dedicated native held grids and every direction/frame grip instead of inventory icon scaling',()=>{
   expect(FARM_WORKSHOPS_ART['farm-workshops-held-wheat']).toMatchObject({w:10,h:12});expect(FARM_WORKSHOPS_ART['farm-workshops-held-planks']).toMatchObject({w:20,h:7});expect(FARM_WORKSHOPS_ART['farm-workshops-held-tray']).toMatchObject({w:18,h:10});

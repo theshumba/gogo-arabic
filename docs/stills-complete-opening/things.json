@@ -427486,6 +427486,338 @@
           "note": "Amal's right grip; front"
         }
       ]
+    },
+    "farm-workshops-mill-maker-walking-laptop.png": {
+      "label": "The mill, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        8,
+        152
+      ],
+      "things": [
+        {
+          "name": "farm-workshops-mill-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "farm-workshops-mill-shelf",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "farm-workshops-mill-station",
+          "kind": "farm-workshops-mill-station-empty",
+          "x": 5.0,
+          "y": 10.0,
+          "w": 6.0,
+          "h": 4.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study-table:farmmill",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study:farmmill",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 12.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=farm-workshops-study-table:farmmill; layer=225"
+        },
+        {
+          "name": "farm-workshops-mill-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Marwan",
+          "kind": "person",
+          "x": 13,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farm-workshops-mill-maker-at-bench-laptop.png": {
+      "label": "The mill, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        8,
+        152
+      ],
+      "things": [
+        {
+          "name": "farm-workshops-mill-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "farm-workshops-mill-shelf",
+          "kind": "bookshelf",
+          "x": 25.5625,
+          "y": 2.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "farm-workshops-mill-station",
+          "kind": "farm-workshops-mill-station-empty",
+          "x": 5.0,
+          "y": 10.0,
+          "w": 6.0,
+          "h": 4.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study-table:farmmill",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study:farmmill",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 12.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=farm-workshops-study-table:farmmill; layer=225"
+        },
+        {
+          "name": "farm-workshops-mill-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Marwan",
+          "kind": "person",
+          "x": 11,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farm-workshops-joinery-maker-walking-laptop.png": {
+      "label": "The joinery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        8,
+        152
+      ],
+      "things": [
+        {
+          "name": "farm-workshops-joinery-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "farm-workshops-plank-rack",
+          "kind": "farm-workshops-plank-rack-4",
+          "x": 5.0,
+          "y": 3.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "farm-workshops-joinery-station",
+          "kind": "farm-workshops-joinery-station-empty",
+          "x": 5.0,
+          "y": 10.0,
+          "w": 6.0,
+          "h": 4.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study-table:farmjoinery",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study:farmjoinery",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 12.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=farm-workshops-study-table:farmjoinery; layer=225"
+        },
+        {
+          "name": "farm-workshops-joinery-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Imran",
+          "kind": "person",
+          "x": 13,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "farm-workshops-joinery-maker-at-bench-laptop.png": {
+      "label": "The joinery, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        8,
+        152
+      ],
+      "things": [
+        {
+          "name": "farm-workshops-joinery-window",
+          "kind": "window",
+          "x": 15.625,
+          "y": 2.0,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=48"
+        },
+        {
+          "name": "farm-workshops-plank-rack",
+          "kind": "farm-workshops-plank-rack-4",
+          "x": 5.0,
+          "y": 3.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=96"
+        },
+        {
+          "name": "farm-workshops-joinery-station",
+          "kind": "farm-workshops-joinery-station-empty",
+          "x": 5.0,
+          "y": 10.0,
+          "w": 6.0,
+          "h": 4.0,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study-table:farmjoinery",
+          "kind": "table",
+          "x": 24.0625,
+          "y": 12.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=224"
+        },
+        {
+          "name": "farm-workshops-study:farmjoinery",
+          "kind": "journal",
+          "x": 24.0,
+          "y": 12.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=farm-workshops-study-table:farmjoinery; layer=225"
+        },
+        {
+          "name": "farm-workshops-joinery-return",
+          "kind": "doormat",
+          "x": 15.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "Imran",
+          "kind": "person",
+          "x": 11,
+          "y": 11.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 10,
+          "y": 14.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
     }
   }
 }

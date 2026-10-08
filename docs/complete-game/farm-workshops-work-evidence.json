@@ -1,0 +1,418 @@
+{
+  "scope": "Automated actual saved Workshop makers, canonical physical handoffs, native rendering method checks and shared clock, not a Firefox/player learning journey",
+  "parentCheckpoint": "15a651d2f03bad471f498d3e06e8ca71c4d245b6",
+  "sourceSha256": {
+    "src/data/oasis/farmWorkshops.js": "dea9f75e66b469d0a44e7d9902ef5f8e171e0ec526ed483ad4bfe88e6ebd12ed",
+    "src/data/oasis/farmWorkshopsPlaces.js": "36b7c9efb85c35ce00ec53a59afc2debf5438702ee1c1ea7778cf8f8b04342f3",
+    "src/data/oasis/farmWorkshopsWork.js": "9e1b4e614f9b91d17e2334f18fab7cfa6352829b9bf423104a38cd78f3dd21f3",
+    "src/data/oasis/farmWorkshopsCommands.js": "edf69d8adbd90058daf4eed9be3982292d337fbe6fc471c6ea1515bebf87ddd8",
+    "src/data/opening/placements.js": "01d42bbc950430b6e6cba204a0f29658e3ea2057e0d7ef15b0e078a445ba7e23",
+    "src/game/systems/FarmWorkshopsWorkers.js": "ecaad56c64de16095fa8796003a88cf4270e264582f22e509f505c772ab02b13",
+    "src/game/scenes/OpeningScene.js": "6ef125409c6db70e3e538a2e60127ef5fc2cb2e3210e18bcbe968b914fba45b3",
+    "src/store/slices/oasisJourneySlice.js": "d5801bf247e3648b2692e8a30c4b352664b47a7b0afbf424ef8837ec0ddd6cbb",
+    "src/data/__tests__/farmWorkshopsCommands.test.js": "64723e8b1f95acb4ff615f6aecc531651fe35ce54ae15cd2d2a5b73a664a8e5c",
+    "src/game/scenes/__tests__/OpeningScene.workshops.test.js": "144471672f4ea25684123ca4214cc5d10aee5bdae92d2a197a99ceb93eab15c4",
+    "scripts/build-opening.mjs": "03d5a942b5f3c07bead61078a0032c2ee431f3731e838f9199b4123eca6b083d",
+    "scripts/record-farm-workshops-work.mjs": "aec7c5f79bc87771462b955f12579262388bd7d8e97924036b845b3cf66edbce"
+  },
+  "fixtures": "Animal-care pass and third page, candidate taught words, controlled completed-model/hear/replay dispatch, physical player-position fixtures and reducer minute ticks. No actual lessons/audio ends/browser input.",
+  "playerPositionFixtures": [
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-plan-board",
+      "position": {
+        "x": 29,
+        "y": 19,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopseedstore",
+      "target": "farm-workshops-wheat-stock",
+      "position": {
+        "x": 5,
+        "y": 7,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "farmjoinery",
+      "target": "farm-workshops-plank-rack",
+      "position": {
+        "x": 5,
+        "y": 2,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "farmmill",
+      "target": "farm-workshops-mill-station",
+      "position": {
+        "x": 5,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "farmjoinery",
+      "target": "farm-workshops-joinery-station",
+      "position": {
+        "x": 5,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-flour-receiving-table",
+      "position": {
+        "x": 41,
+        "y": 20,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopseedstore",
+      "target": "farm-workshops-tray-receiving-table",
+      "position": {
+        "x": 22,
+        "y": 7,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-plan-board",
+      "position": {
+        "x": 29,
+        "y": 19,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopseedstore",
+      "target": "farm-workshops-wheat-stock",
+      "position": {
+        "x": 5,
+        "y": 7,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "farmmill",
+      "target": "farm-workshops-mill-station",
+      "position": {
+        "x": 5,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopseedstore",
+      "target": "farm-workshops-tray-receiving-table",
+      "position": {
+        "x": 22,
+        "y": 7,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-flour-receiving-table",
+      "position": {
+        "x": 41,
+        "y": 20,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-plan-board",
+      "position": {
+        "x": 29,
+        "y": 19,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-plan-board",
+      "position": {
+        "x": 29,
+        "y": 19,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "farmjoinery",
+      "target": "farm-workshops-plank-rack",
+      "position": {
+        "x": 5,
+        "y": 2,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "farmjoinery",
+      "target": "farm-workshops-joinery-station",
+      "position": {
+        "x": 5,
+        "y": 9,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-flour-receiving-table",
+      "position": {
+        "x": 41,
+        "y": 20,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopseedstore",
+      "target": "farm-workshops-tray-receiving-table",
+      "position": {
+        "x": 22,
+        "y": 7,
+        "dir": "down"
+      }
+    },
+    {
+      "map": "workshopcourt",
+      "target": "farm-workshops-plan-board",
+      "position": {
+        "x": 29,
+        "y": 19,
+        "dir": "down"
+      }
+    }
+  ],
+  "walks": [
+    {
+      "maker": "mill",
+      "station": "site",
+      "ticks": 23,
+      "simulatedFrameMs": 50,
+      "midWalkJsonRestore": true,
+      "first": {
+        "map": "farmmill",
+        "x": 14,
+        "y": 12,
+        "dir": "left"
+      },
+      "last": {
+        "map": "farmmill",
+        "x": 11,
+        "y": 12,
+        "dir": "left"
+      },
+      "traceSha256": "58df840ef068cf027ae28be915d0e13295552433f21bdbec0479a598958f9ab1",
+      "collisionAndReservationChecks": true
+    },
+    {
+      "maker": "mill",
+      "station": "home",
+      "ticks": 23,
+      "simulatedFrameMs": 50,
+      "midWalkJsonRestore": false,
+      "first": {
+        "map": "farmmill",
+        "x": 11,
+        "y": 12,
+        "dir": "left"
+      },
+      "last": {
+        "map": "farmmill",
+        "x": 14,
+        "y": 12,
+        "dir": "left"
+      },
+      "traceSha256": "b2bf12dc2586fda1f1b6d7b524771612a5e5f13a940f586a7dd896b5d58d7c31",
+      "collisionAndReservationChecks": true
+    },
+    {
+      "maker": "joinery",
+      "station": "site",
+      "ticks": 23,
+      "simulatedFrameMs": 50,
+      "midWalkJsonRestore": true,
+      "first": {
+        "map": "farmjoinery",
+        "x": 14,
+        "y": 12,
+        "dir": "left"
+      },
+      "last": {
+        "map": "farmjoinery",
+        "x": 11,
+        "y": 12,
+        "dir": "left"
+      },
+      "traceSha256": "fc4b0e0902c1b6c3b02bfc3af06d087702c5178f2189a388c2119c0a00118895",
+      "collisionAndReservationChecks": true
+    },
+    {
+      "maker": "joinery",
+      "station": "home",
+      "ticks": 23,
+      "simulatedFrameMs": 50,
+      "midWalkJsonRestore": false,
+      "first": {
+        "map": "farmjoinery",
+        "x": 11,
+        "y": 12,
+        "dir": "left"
+      },
+      "last": {
+        "map": "farmjoinery",
+        "x": 14,
+        "y": 12,
+        "dir": "left"
+      },
+      "traceSha256": "42f9344866e4002f15c9f52c4842c8e66024c05862f56b55d1a5afe62af22bfc",
+      "collisionAndReservationChecks": true
+    }
+  ],
+  "production": [
+    {
+      "id": "mill",
+      "beat": 1,
+      "minute": 361
+    },
+    {
+      "id": "mill",
+      "beat": 2,
+      "minute": 362
+    },
+    {
+      "id": "mill",
+      "beat": 3,
+      "minute": 363
+    },
+    {
+      "id": "joinery",
+      "beat": 1,
+      "minute": 364
+    },
+    {
+      "id": "joinery",
+      "beat": 2,
+      "minute": 365
+    },
+    {
+      "id": "joinery",
+      "beat": 3,
+      "minute": 366
+    }
+  ],
+  "finalMakerPositions": {
+    "mill": {
+      "map": "farmmill",
+      "x": 14,
+      "y": 12,
+      "dir": "left"
+    },
+    "joinery": {
+      "map": "farmjoinery",
+      "x": 14,
+      "y": 12,
+      "dir": "left"
+    }
+  },
+  "finalStock": {
+    "mill": {
+      "available": 1,
+      "atSource": 1,
+      "reserved": 0,
+      "atStation": 0,
+      "consumed": 1
+    },
+    "joinery": {
+      "available": 2,
+      "atSource": 2,
+      "reserved": 0,
+      "atStation": 0,
+      "consumed": 2
+    }
+  },
+  "canonicalDelivered": [
+    "mill",
+    "joinery"
+  ],
+  "canonicalReports": [
+    "mill",
+    "joinery"
+  ],
+  "correctReplies": 14,
+  "recoverableWrongReplies": 2,
+  "familiarWrittenReplies": 2,
+  "actualRepetitionDispatches": 2,
+  "earlierJourneysAndLearningUnchanged": true,
+  "prior799StillAndAllArtAudioBytesUnchanged": true,
+  "newSavedPositionStills": [
+    {
+      "path": "docs/stills-complete-opening/png/farm-workshops-mill-maker-walking-laptop.png",
+      "sha256": "dc18f9d242f8b2ce111c1dcc4ccff092f020d1d4af851517087b76b46d789547"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/farm-workshops-mill-maker-at-bench-laptop.png",
+      "sha256": "bb361fdbeef9d49fbd8b5900730717dc49946936a0c663e08d854c0d05555568"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/farm-workshops-joinery-maker-walking-laptop.png",
+      "sha256": "04dfcd5de16d6d2dd78640eb48ab7d9cb0eae97e738da6a4d68c4a8a93b9fdbc"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/farm-workshops-joinery-maker-at-bench-laptop.png",
+      "sha256": "499b850d8aef7519c57d98680f2637f5e14f014a95b8d71b3be1861c5db80f43"
+    }
+  ],
+  "checks": {
+    "passed": 172,
+    "files": 12,
+    "handle": 66341,
+    "exitCode": 0,
+    "logSha256": "06418ae719e93af8aac0fff4604986714e29012fae2620bd1c2677b421f1c351"
+  },
+  "build": {
+    "id": "87f32a9d9657",
+    "precacheFiles": 3856,
+    "logSha256": "17717d784bdc3857344741210054c5b75d160ee7c2b879d9a39e25c3b768ae44",
+    "handle": 87242,
+    "exitCode": 0
+  },
+  "render": {
+    "count": 803,
+    "startedAfterBuildTerminal": true,
+    "logSha256": "b31a67aec8780e09d3323e3c81402a087e602529bf5d0b1e0f2fd52d1970feb1",
+    "handle": 58886,
+    "exitCode": 0
+  },
+  "newWordsRegistered": false,
+  "newVoicesGenerated": false,
+  "publicBrowserProof": false,
+  "normalBrowserProfiles": "not run",
+  "playerPanelsAndNormalRoad": "next",
+  "humanReview": "pending",
+  "fullRegression": "not run",
+  "releaseReady": false,
+  "simulation": {
+    "handle": 21601,
+    "exitCode": 0
+  },
+  "savedPositionViewsInspected": true,
+  "earlierFailures": [
+    {
+      "handle": 74377,
+      "exitCode": 1,
+      "reason": "old construction assertion expected no maker leaf; now explicitly requires default homes and null production minutes"
+    },
+    {
+      "handle": 40257,
+      "exitCode": 1,
+      "reason": "scene test Phaser stub lacked Events.EventEmitter; fixed test stub, five rendering/pause tests pass"
+    }
+  ]
+}

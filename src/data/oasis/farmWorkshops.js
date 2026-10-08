@@ -1,3 +1,4 @@
+import {freshFarmWorkshopsMakers,validateFarmWorkshopsMakers} from './farmWorkshopsWork.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {DEPARTURE_LINES} from './caravanDeparture.js';
 
@@ -179,7 +180,7 @@ export const FARM_WORKSHOPS_READING=[
 const IDS=FARM_WORKSHOPS_CASES.map(c=>c.id);
 const STAGES=['confirmed','reserved','collected','placed','produced','outputCollected','delivered','reports'];
 const RETURNS=['miller','joiner','store','court'];
-export const freshFarmWorkshops=()=>({phase:'idle',inspected:[],...Object.fromEntries(STAGES.map(k=>[k,[]])),progress:{mill:0,joinery:0},turn:0,heard:false,models:[],supported:false,replayed:false,repetitions:0,practised:[],reported:false,readings:[],readingModels:{},returns:[],personal:null,discovery:false,attempts:[]});
+export const freshFarmWorkshops=()=>({phase:'idle',makers:freshFarmWorkshopsMakers(),productionMinute:{mill:null,joinery:null},inspected:[],...Object.fromEntries(STAGES.map(k=>[k,[]])),progress:{mill:0,joinery:0},turn:0,heard:false,models:[],supported:false,replayed:false,repetitions:0,practised:[],reported:false,readings:[],readingModels:{},returns:[],personal:null,discovery:false,attempts:[]});
 export const farmWorkshopsCase=s=>FARM_WORKSHOPS_CASES[s.reports.length]||null;
 export function farmWorkshopsTurn(s){
  const c=farmWorkshopsCase(s);if(!c)return null;
@@ -201,7 +202,7 @@ export function farmWorkshopsStock(s,id){
  return {available:c.initial-(s.reserved.includes(id)?c.quantity:0),atSource:c.initial-(s.collected.includes(id)?c.quantity:0),reserved:s.reserved.includes(id)&&!s.collected.includes(id)?c.quantity:0,atStation:s.placed.includes(id)&&!s.produced.includes(id)?c.quantity:0,consumed:s.produced.includes(id)?c.quantity:0};
 }
 export const farmWorkshopsOutput=(s,id)=>s.produced.includes(id)&&!s.outputCollected.includes(id)?{id,item:FARM_WORKSHOPS_CASES.find(c=>c.id===id).output,quantity:1}:null;
-export function farmWorkshopsCargo(s){
+export function farmWorkshopsCargo(s=freshFarmWorkshops()){
  const c=farmWorkshopsCase(s);if(!c)return null;
  return s.phase==='input-carrying'?{id:c.id,item:c.input,quantity:c.quantity}:s.phase==='output-carrying'?{id:c.id,item:c.output,quantity:1}:null;
 }
@@ -210,6 +211,7 @@ const clearTurn=s=>{s.heard=false;s.models=[];s.supported=false;s.replayed=false
 const clear=s=>{s.turn=0;clearTurn(s);};
 export function applyFarmWorkshopsEvent(s,e,demo=false){
  if(!e)return;
+ if(e.type==='maker-position'&&IDS.includes(e.id)){s.makers??=freshFarmWorkshopsMakers();s.makers[e.id]={map:e.map,x:e.x,y:e.y,dir:e.dir};}
  if(e.type==='start'&&s.phase==='idle')s.phase='inspecting';
  if(e.type==='inspect'&&s.phase==='inspecting'&&FARM_WORKSHOPS_INSPECTIONS.some(i=>i.id===e.id&&i.map===e.map)){
   add(s.inspected,e.id);if(s.inspected.length===6)s.phase='talking';
@@ -231,9 +233,13 @@ export function applyFarmWorkshopsEvent(s,e,demo=false){
  if(c&&e.id===c.id){
   if(e.type==='reserve'&&s.phase==='reserving'&&e.map===c.source&&e.input===c.input&&e.quantity===c.quantity&&farmWorkshopsStock(s,c.id).available>=c.quantity){add(s.reserved,c.id);s.phase='input-ready';}
   if(e.type==='collect-input'&&s.phase==='input-ready'&&e.map===c.source&&e.input===c.input&&e.quantity===c.quantity){add(s.collected,c.id);s.phase='input-carrying';}
-  if(e.type==='place-input'&&s.phase==='input-carrying'&&e.map===c.site&&e.input===c.input&&e.quantity===c.quantity){add(s.placed,c.id);s.phase='producing';}
-  // A later guarded maker routine supplies sequential canonical beats. Arbitrary elapsed time is inert.
+  if(e.type==='place-input'&&s.phase==='input-carrying'&&e.map===c.site&&e.input===c.input&&e.quantity===c.quantity){add(s.placed,c.id);s.productionMinute??={mill:null,joinery:null};s.productionMinute[c.id]=Number.isSafeInteger(e.minute)&&e.minute>=0?e.minute:null;s.phase='producing';}
+  if(e.type==='production-clock'&&s.phase==='producing'&&Number.isSafeInteger(e.minute)&&e.minute>=0){s.productionMinute??={mill:null,joinery:null};const last=s.productionMinute[c.id];if(last===null||e.minute<last)s.productionMinute[c.id]=e.minute;}
+  // Timed runtime work uses the shared world minute. Earlier construction recipes remain explicitly untimed.
   if(e.type==='produce'&&s.phase==='producing'&&e.map===c.site&&e.step===s.progress[c.id]+1&&e.step<=3){
+   const last=s.productionMinute?.[c.id]??null;
+   if(last!==null&&(!Number.isSafeInteger(e.minute)||e.minute<=last))return;
+   if(Number.isSafeInteger(e.minute)&&e.minute>=0){s.productionMinute??={mill:null,joinery:null};s.productionMinute[c.id]=e.minute;}
    s.progress[c.id]=e.step;if(e.step===3){add(s.produced,c.id);s.phase='output-ready';}
   }
   if(e.type==='collect-output'&&s.phase==='output-ready'&&e.map===c.site&&e.output===c.output&&e.quantity===1){add(s.outputCollected,c.id);s.phase='output-carrying';}
@@ -275,6 +281,9 @@ export function validateFarmWorkshops(v){
  const progress=Object.fromEntries(IDS.map(id=>{
   const p=v.progress[id];if(!Number.isInteger(p)||p<0||p>3||ordered.produced.includes(id)&&p!==3||!ordered.placed.includes(id)&&p!==0||ordered.placed.includes(id)&&!ordered.produced.includes(id)&&p>=3)fail();return [id,p];
  }));
+ const clock=v.productionMinute??{mill:null,joinery:null};
+ if(!clock||typeof clock!=='object'||Array.isArray(clock)||Object.keys(clock).sort().join(',')!=='joinery,mill')fail();
+ const productionMinute=Object.fromEntries(IDS.map(id=>{const minute=clock[id];if(minute!==null&&(!Number.isSafeInteger(minute)||minute<0||!ordered.placed.includes(id)))fail();return [id,minute];}));
  const choices=[...new Set(IDS.flatMap((_,i)=>Array.from({length:7},(_,turn)=>farmWorkshopsTurn({reports:IDS.slice(0,i),turn}).choices).flat()))];
  const spec=farmWorkshopsTurn(v),models=list(v.models,spec?.choices||[]),practised=list(v.practised,choices);
  if(before&&practised.length||v.phase!=='talking'&&(v.turn||v.heard||models.length||v.supported||v.replayed)||models.length&&!v.supported||v.supported&&!v.heard||v.replayed&&(!spec?.repeat||!v.heard||!v.repetitions))fail();
@@ -289,7 +298,7 @@ export function validateFarmWorkshops(v){
   if(!step||!Number.isInteger(a.turn)||i>n||i===n&&v.phase==='talking'&&a.turn>v.turn||!step.choices.includes(a.selected)||!['selected','written'].includes(a.mode)||a.correct!==(a.selected===step.answer)||typeof a.supported!=='boolean'||a.mode==='selected'&&!a.supported||typeof a.token!=='string'||!a.token||a.token.length>160||tokens.has(a.token)||!Number.isFinite(a.at)||a.at<=0)fail();
   tokens.add(a.token);return {id:a.id,turn:a.turn,selected:a.selected,mode:a.mode,correct:a.correct,supported:a.supported,token:a.token,at:a.at,task:'familiar-workshop-sequencing'};
  });
- return {phase:v.phase,inspected,...ordered,progress,turn:v.turn,heard:v.heard,models,supported:v.supported,replayed:v.replayed,repetitions:v.repetitions,practised,reported:v.reported,readings,readingModels,returns,personal:v.personal,discovery:v.discovery,attempts};
+ return {phase:v.phase,makers:validateFarmWorkshopsMakers(v.makers),productionMinute,inspected,...ordered,progress,turn:v.turn,heard:v.heard,models,supported:v.supported,replayed:v.replayed,repetitions:v.repetitions,practised,reported:v.reported,readings,readingModels,returns,personal:v.personal,discovery:v.discovery,attempts};
 }
 export function farmWorkshopsObjective(map,s=freshFarmWorkshops(),facts={}){
  if(!['workshopcourt','millroute','farmmill','farmjoinery','workshopseedstore','apprenticehome'].includes(map))return null;

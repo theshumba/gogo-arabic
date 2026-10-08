@@ -7146,6 +7146,140 @@
       }
     }
   },
+  "farm-workshops-mill-maker-walking": {
+    "map": "farmmill",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "reserving",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 13,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [],
+        "collected": [],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-mill-maker-at-bench": {
+    "map": "farmmill",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "reserving",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 11,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [],
+        "collected": [],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
   "farm-workshops-wheat-reserved": {
     "map": "workshopseedstore",
     "player": {
@@ -7156,6 +7290,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-ready",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7207,6 +7359,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7260,6 +7430,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "producing",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7315,6 +7503,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "producing",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7370,6 +7576,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "producing",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7425,6 +7649,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-ready",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7482,6 +7724,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "returning",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7533,6 +7793,170 @@
       }
     }
   },
+  "farm-workshops-joinery-maker-walking": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "reserving",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 13,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-joinery-maker-at-bench": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "reserving",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 11,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
   "farm-workshops-planks-reserved": {
     "map": "farmjoinery",
     "player": {
@@ -7543,6 +7967,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-ready",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7608,6 +8050,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7674,6 +8134,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "producing",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7741,6 +8219,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "producing",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7808,6 +8304,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "producing",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7875,6 +8389,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-ready",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -7943,6 +8475,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "returning",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8013,6 +8563,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "reported",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8084,6 +8652,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "reported",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8155,6 +8741,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8209,6 +8813,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8269,6 +8891,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8336,6 +8976,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8406,6 +9064,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8460,6 +9136,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8520,6 +9214,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8587,6 +9299,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8657,6 +9387,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8711,6 +9459,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8771,6 +9537,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8838,6 +9622,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8908,6 +9710,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -8962,6 +9782,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -9022,6 +9860,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "input-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",
@@ -9089,6 +9945,24 @@
     "journey": {
       "farmWorkshops": {
         "phase": "output-carrying",
+        "makers": {
+          "mill": {
+            "map": "farmmill",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          },
+          "joinery": {
+            "map": "farmjoinery",
+            "x": 14,
+            "y": 12,
+            "dir": "left"
+          }
+        },
+        "productionMinute": {
+          "mill": null,
+          "joinery": null
+        },
         "inspected": [
           "wheat-stock",
           "plank-rack",

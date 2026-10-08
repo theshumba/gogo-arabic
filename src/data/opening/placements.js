@@ -1,4 +1,5 @@
-import {FARM_WORKSHOPS_SPACES,FARM_WORKSHOPS_IDS,FARM_WORKSHOPS_ART,FARM_WORKSHOPS_CAST,FARM_WORKSHOPS_GRIPS} from '../oasis/farmWorkshopsPlaces.js';
+import {farmWorkshopsMakerPositions} from '../oasis/farmWorkshopsWork.js';
+import {FARM_WORKSHOPS_SPACES,FARM_WORKSHOPS_IDS,FARM_WORKSHOPS_ART,FARM_WORKSHOPS_CAST,FARM_WORKSHOPS_GRIPS,FARM_WORKSHOPS_MAKER_STATIONS} from '../oasis/farmWorkshopsPlaces.js';
 import {freshFarmWorkshops,farmWorkshopsStock,farmWorkshopsOutput,farmWorkshopsCargo} from '../oasis/farmWorkshops.js';
 import {nativeObjectSolid} from '../oasis/nativePlaceTools.js';
 import {animalCareKeeperPositions} from '../oasis/animalCareWork.js';
@@ -325,6 +326,10 @@ export function getOpeningMap(id, facts = {}, life = null, village = freshVillag
       if(sprite.objectId==='farm-workshops-tray-receiving-table')sprite.asset='farm-workshops-tray-delivery-'+(work.delivered.includes('joinery')?1:0);
       if(sprite.objectId==='farm-workshops-plan-board')sprite.asset='farm-workshops-plan-'+(work.reported?'done':work.reports.includes('mill')?'mill':'open');
       if(sprite.objectId==='farm-workshops-personal-card')sprite.asset='farm-workshops-card-'+(work.personal==='joinery'?'joinery':'mill');
+    }
+    for(const [caseId,t]of Object.entries(FARM_WORKSHOPS_MAKER_STATIONS)){
+      const person=map.people.find(n=>n.id===t.person),position=farmWorkshopsMakerPositions(work)[caseId];
+      if(person){Object.assign(person,position);person.xPx=position.x*16;person.yPx=position.y*16-8;person.depth=(position.y+1)*16;person.frame=peopleRows.indexOf(person.look)*16+directions[position.dir]*4;}
     }
     map.farmWorkshopsCargo=farmWorkshopsCargo(work);
   }

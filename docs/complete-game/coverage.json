@@ -1720,7 +1720,7 @@
     "constructionOnlyDistricts": [
       "farmland:workshops"
     ],
-    "runtime": "140 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard and Animal care, are connected in normal/demo. Six additional Workshop construction scenes share placements but await the normal road, actual maker routine and player controls. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "140 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard and Animal care, are connected in normal/demo. Six additional Workshop construction scenes share placements but have saved measured maker routines and guarded Redux handoffs but await the normal road, player panels and learning connection. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "farmland:workshops:workshop-court",
@@ -5179,7 +5179,42 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "farmWorkshopsWork": {
+      "source": "src/game/systems/FarmWorkshopsWorkers.js",
+      "commands": "src/data/oasis/farmWorkshopsCommands.js",
+      "save": "validated bounded makers and nullable shared production minutes; older fields default homes and untimed work",
+      "nativeMakerWalking": true,
+      "physicalCommandBoundary": true,
+      "openingSceneRenderingConnected": true,
+      "canonicalSharedClock": true,
+      "automatedWalks": 4,
+      "midWalkJsonRestores": 2,
+      "productionBeats": 6,
+      "affectedChecks": 172,
+      "affectedTestFiles": 12,
+      "workshopCommandChecks": 16,
+      "sceneRenderingAndPauseChecks": 5,
+      "sourcePlaces": 146,
+      "castRows": 130,
+      "artEntries": 726,
+      "stills": 803,
+      "newSavedPositionStills": 4,
+      "prior799StillAndArtAudioBytesPreserved": true,
+      "normalForwardGateConnected": false,
+      "playerPanelsConnected": false,
+      "nativeWordsRegistered": false,
+      "newVoicesGenerated": false,
+      "newTrialConnected": false,
+      "browserJourneyRecorded": false,
+      "fixtureLimits": "chapter, candidate taught words, completed models, player positions and reducer clock; not actual lessons/audio ends or browser input",
+      "evidence": "docs/complete-game/farm-workshops-work-evidence.json",
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
+      "fullRegression": "pending",
+      "releaseReady": false
+    },
     "farmWorkshopsConstruction": {
+      "historicalSnapshot": true,
       "source": "src/data/oasis/farmWorkshopsPlaces.js",
       "artBuilder": "scripts/build-farm-workshops-assets.py",
       "story": "src/data/oasis/farmWorkshops.js",

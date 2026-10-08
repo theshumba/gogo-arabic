@@ -1,4 +1,4 @@
-import {FARM_WORKSHOPS_ART} from '../src/data/oasis/farmWorkshopsPlaces.js';
+import {FARM_WORKSHOPS_ART,FARM_WORKSHOPS_MAKER_STATIONS} from '../src/data/oasis/farmWorkshopsPlaces.js';
 import {freshFarmWorkshops,applyFarmWorkshopsEvent,validateFarmWorkshops} from '../src/data/oasis/farmWorkshops.js';
 import {ANIMAL_CARE_WORKER_STATIONS} from '../src/data/oasis/animalCarePlaces.js';
 import {ANIMAL_CARE_ART} from '../src/data/oasis/animalCarePlaces.js';
@@ -267,6 +267,13 @@ await fs.appendFile(new URL('CREDITS.txt',root),'Animal care construction: origi
 const workshopMill=freshFarmWorkshops();applyFarmWorkshopsEvent(workshopMill,{type:'skip',id:'mill-plan'},true);
 const workshopStates=[];
 const captureWorkshop=(name,map,work,player)=>{validateFarmWorkshops(work);workshopStates.push([name,{map,player:player||OPENING_PLACEMENTS.maps[map].start,journey:{farmWorkshops:structuredClone(work)}}]);};
+// Explicit saved-position views, separately from historical untimed construction recipes.
+const captureWorkshopMaker=(id,work)=>{
+ const snapshot=structuredClone(work),station=FARM_WORKSHOPS_MAKER_STATIONS[id];
+ applyFarmWorkshopsEvent(snapshot,{type:'maker-position',id,...station.home,x:13});captureWorkshop('farm-workshops-'+id+'-maker-walking',station.home.map,snapshot);
+ applyFarmWorkshopsEvent(snapshot,{type:'maker-position',id,...station.site});captureWorkshop('farm-workshops-'+id+'-maker-at-bench',station.site.map,snapshot);
+};
+captureWorkshopMaker('mill',workshopMill);
 applyFarmWorkshopsEvent(workshopMill,{type:'reserve',id:'mill',map:'workshopseedstore',input:'wheat-parcel',quantity:1},true);captureWorkshop('farm-workshops-wheat-reserved','workshopseedstore',workshopMill);
 applyFarmWorkshopsEvent(workshopMill,{type:'collect-input',id:'mill',map:'workshopseedstore',input:'wheat-parcel',quantity:1},true);const workshopWheat=structuredClone(workshopMill);captureWorkshop('farm-workshops-wheat-stock-left','workshopseedstore',workshopMill);
 applyFarmWorkshopsEvent(workshopMill,{type:'place-input',id:'mill',map:'farmmill',input:'wheat-parcel',quantity:1},true);captureWorkshop('farm-workshops-mill-input','farmmill',workshopMill);
@@ -274,6 +281,7 @@ for(let step=1;step<=3;step++){applyFarmWorkshopsEvent(workshopMill,{type:'produ
 applyFarmWorkshopsEvent(workshopMill,{type:'collect-output',id:'mill',map:'farmmill',output:'flour-parcel',quantity:1},true);const workshopFlour=structuredClone(workshopMill);
 applyFarmWorkshopsEvent(workshopMill,{type:'deliver',id:'mill',map:'workshopcourt',output:'flour-parcel',quantity:1},true);captureWorkshop('farm-workshops-flour-delivered','workshopcourt',workshopMill,{x:40,y:25,dir:'up'});
 applyFarmWorkshopsEvent(workshopMill,{type:'report',id:'mill',map:'workshopcourt'},true);applyFarmWorkshopsEvent(workshopMill,{type:'skip',id:'joinery-plan'},true);
+captureWorkshopMaker('joinery',workshopMill);
 applyFarmWorkshopsEvent(workshopMill,{type:'reserve',id:'joinery',map:'farmjoinery',input:'plank',quantity:2},true);captureWorkshop('farm-workshops-planks-reserved','farmjoinery',workshopMill,{x:12,y:7,dir:'left'});
 applyFarmWorkshopsEvent(workshopMill,{type:'collect-input',id:'joinery',map:'farmjoinery',input:'plank',quantity:2},true);const workshopPlanks=structuredClone(workshopMill);captureWorkshop('farm-workshops-planks-stock-left','farmjoinery',workshopMill,{x:12,y:7,dir:'left'});
 applyFarmWorkshopsEvent(workshopMill,{type:'place-input',id:'joinery',map:'farmjoinery',input:'plank',quantity:2},true);captureWorkshop('farm-workshops-joinery-input','farmjoinery',workshopMill);
