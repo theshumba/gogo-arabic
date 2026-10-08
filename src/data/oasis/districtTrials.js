@@ -1,3 +1,4 @@
+import {CANAL_DISTRICT} from './canalJunctionCurriculum.js';
 import {FARM_VILLAGE_DISTRICT} from './farmVillageCurriculum.js';
 import {COUNCIL_DISTRICT} from './councilCurriculum.js';
 import {EVENING_DISTRICT} from './eveningCurriculum.js';
@@ -21,6 +22,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  canal:{...CANAL_DISTRICT,fact:'canalPassed',requires:['farmVillagePassed','canalReady'],gate:'farmVillagePassed',title:'Hamid’s Canal Junction trial',label:'Canal Junction',storyMessage:'Inspect the source, controls and basins, agree both routes, carry out their ordered controls, observe and report both basins, then study Lubna’s four supported instruction examples first.',after:'Hamid remembers both water routes and your word work. Return to the controls and receiving basins, or follow the village path back to Field Lane.'},
   farmVillage:{...FARM_VILLAGE_DISTRICT,fact:'farmVillagePassed',requires:['marketMasterPassed','farmVillageReady'],gate:'marketMasterPassed',title:'Naim’s Farm Village trial',label:'Farm Village',storyMessage:'Inspect both kinds of bed, agree and carry out both routines, prepare the kitchen meal, report and study the four supported verb examples first.',after:'Naim remembers the village routine and your word work. Return to the fields, kitchen and neighbours whenever you like.'},
   marketMaster:{words:MARKET_WORLD_WORDS,strong:.97,fact:'marketMasterPassed',requires:MARKET_WORLD_FACTS,gate:'councilPassed',title:'Tahir’s Marketplace scholar challenge',label:'Marketplace scholar',storyMessage:'Pass all six Marketplace district trials before meeting this world challenge.',after:'The Marketplace scholar challenge is passed. Collect the third manuscript page from Tahir’s folio in the Contract room. Return to the Marketplace people and their work whenever you like.'},
   council:{...COUNCIL_DISTRICT,fact:'councilPassed',requires:['eveningPassed','councilReady'],gate:'eveningPassed',title:'Sabir’s Trade Council trial',label:'Trade Council',storyMessage:'Inspect the actual stock and cart, negotiate and confirm both agreements, record and dispatch the goods, report and compare four supported examples first.',after:'Both delivery agreements are remembered. Revisit the warehouse and recipients, or return to Evening Market.'},
@@ -47,6 +49,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  canal:{id:'hamidcaretaker',activity:'canal-plan',map:'canaljunction',trial:true},
   farmVillage:{id:'naimfarmer',activity:'farm-village-plan',map:'farmsquare',trial:true},
   marketMaster:{id:'market-master-folio',activity:'market-scholar',map:'contractroom',trial:true},
   council:{id:'sabircouncil',activity:'council-plan',map:'councilcourt',trial:true},

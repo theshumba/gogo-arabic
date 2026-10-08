@@ -1,0 +1,269 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "da85b0f7aa9a",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "mode": "demo",
+  "actualMutedModels": true,
+  "sixPlacesVisited": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+  ],
+  "wrongReplySideOrderAndDestinationRecovery": true,
+  "singleSourceMutuallyExclusiveBranchesAndRetainedBasins": true,
+  "partialConversationAndClosedBeforeRedirectReload": true,
+  "fourRememberedReturnsSupportedExamplesDiscoveryAndChangeableCard": true,
+  "independentWorkSkipReadingRevealTrialReloadAndScopedReset": true,
+  "earlierFarmVillageCouncilAndThreePagesPreserved": true,
+  "normalSaveAbsent": true,
+  "allNewClipsDecodeAndEnd": [
+    {
+      "id": "iftahi",
+      "duration": 0.871383,
+      "ended": true
+    },
+    {
+      "id": "aghliqi",
+      "duration": 0.790522,
+      "ended": true
+    },
+    {
+      "id": "wajjihi",
+      "duration": 0.739002,
+      "ended": true
+    },
+    {
+      "id": "aftah",
+      "duration": 0.697868,
+      "ended": true
+    },
+    {
+      "id": "ughliq",
+      "duration": 0.57941,
+      "ended": true
+    },
+    {
+      "id": "uwajjih",
+      "duration": 0.743673,
+      "ended": true
+    },
+    {
+      "id": "awwalan",
+      "duration": 0.788707,
+      "ended": true
+    },
+    {
+      "id": "thumma",
+      "duration": 0.544535,
+      "ended": true
+    },
+    {
+      "id": "yamin",
+      "duration": 0.871156,
+      "ended": true
+    },
+    {
+      "id": "yasar",
+      "duration": 0.882766,
+      "ended": true
+    },
+    {
+      "id": "qanaa",
+      "duration": 0.573243,
+      "ended": true
+    },
+    {
+      "id": "hawd",
+      "duration": 0.722993,
+      "ended": true
+    },
+    {
+      "id": "hadiqa",
+      "duration": 0.74322,
+      "ended": true
+    },
+    {
+      "id": "cwWhere",
+      "duration": 2.636236,
+      "ended": true
+    },
+    {
+      "id": "cwNext",
+      "duration": 1.876281,
+      "ended": true
+    },
+    {
+      "id": "cwLast",
+      "duration": 1.829841,
+      "ended": true
+    },
+    {
+      "id": "cwPlan",
+      "duration": 2.06195,
+      "ended": true
+    },
+    {
+      "id": "cwLeft",
+      "duration": 2.444308,
+      "ended": true
+    },
+    {
+      "id": "cwRight",
+      "duration": 2.432698,
+      "ended": true
+    },
+    {
+      "id": "cwOpenLeft",
+      "duration": 2.38712,
+      "ended": true
+    },
+    {
+      "id": "cwOpenRight",
+      "duration": 2.3639,
+      "ended": true
+    },
+    {
+      "id": "cwCloseLeft",
+      "duration": 2.421406,
+      "ended": true
+    },
+    {
+      "id": "cwCloseRight",
+      "duration": 2.409796,
+      "ended": true
+    },
+    {
+      "id": "cwGarden",
+      "duration": 3.059637,
+      "ended": true
+    },
+    {
+      "id": "cwStore",
+      "duration": 3.396327,
+      "ended": true
+    },
+    {
+      "id": "cwGardenInstruction",
+      "duration": 5.730975,
+      "ended": true
+    },
+    {
+      "id": "cwStoreInstruction",
+      "duration": 9.039229,
+      "ended": true
+    },
+    {
+      "id": "cwGardenPlan",
+      "duration": 4.487664,
+      "ended": true
+    },
+    {
+      "id": "cwStorePlan",
+      "duration": 6.630476,
+      "ended": true
+    },
+    {
+      "id": "cwOpenInstruction",
+      "duration": 1.573379,
+      "ended": true
+    },
+    {
+      "id": "cwOpen",
+      "duration": 1.325079,
+      "ended": true
+    },
+    {
+      "id": "cwCloseInstruction",
+      "duration": 1.550794,
+      "ended": true
+    },
+    {
+      "id": "cwClose",
+      "duration": 1.359501,
+      "ended": true
+    },
+    {
+      "id": "cwLeftInstruction",
+      "duration": 2.352472,
+      "ended": true
+    },
+    {
+      "id": "cwCardLeft",
+      "duration": 1.94,
+      "ended": true
+    },
+    {
+      "id": "cwCardRight",
+      "duration": 1.91678,
+      "ended": true
+    }
+  ],
+  "openingRequests": 3495,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "humanReview": "pending",
+  "normalJourney": "Separate normal evidence, pending when this public run ended",
+  "scope": "Six Canal Junction places and two ordered water routes, not the complete Farmland world or a learning outcome.",
+  "driverExitCode": 0,
+  "affectedChecks": {
+    "passed": 132,
+    "files": 11,
+    "fullRegression": false
+  },
+  "precachedFiles": 3616,
+  "sourceCheckpoint": "b688acd3bf744c22a2b160e9ffc142839965f67b",
+  "sourceCheckpointMeaning": "Scene and state base; connected runtime is the subsequent local checkpoint.",
+  "privateProofHash": "bc48ff428e2b2429087b5383614077243230a202878e614b04323f6ef3d516ce",
+  "audioHashes": {
+    "iftahi": "5d0566ec8ffa72c64eed29d53c9bfe5fdd5c3357430cff6982843ee23c57f5b0",
+    "aghliqi": "380fb2fdcb431785991023842b518efe6601bced07d5f911e65cffe7524e11c0",
+    "wajjihi": "ee9b44f74f87a9aadb75f883307ad30d870558a25e0594b4a9a084baee1b386f",
+    "aftah": "ce5b6cc25c8fd01bc9a8852f0c2ff625eb22ba1887c5aecaa63f241371207613",
+    "ughliq": "46771666aab7686922b25d5079f10c4df415b73999df455cae96e81958f5b005",
+    "uwajjih": "c31062f11b51e995bd93daf9ba34516c52f1191bc5d977f31f01e28e81d4b756",
+    "awwalan": "c7357f1fbda4c9985f6ca68f559c8ed0fa78d7eb639bb1727b2e11f69402c5e0",
+    "thumma": "8d2dd7ddf0e764b49deea3300a62e8be718df3728d0c72ca4a4e4d9aef3de8c2",
+    "yamin": "8462f271c4cd6fc085082cc9de76d66d6589dea2fea235919854dd29567911a7",
+    "yasar": "19755285cc41f23e9d44b5dbc36dbfa7553539eea8d0da00b3175f284898482e",
+    "qanaa": "bffd1b230d14b626e76ddee5be22769e0f9563d6f494babe714dc8478ce0af7f",
+    "hawd": "a94c9826d40a7117ef06cac160a3c2f64c0c10e3e029aed05fb104b921254896",
+    "hadiqa": "612c6bb7bcafd5cba90898d12bbac367cde690399213c4a20a4a864b6c1a6c80",
+    "cwWhere": "b6c77d47d748614eccba0af90ca3b7e17b83c9183c04731a04d6acc3f55ce40b",
+    "cwNext": "82cc3d2f8c8136236aeecef298cb636de67a412cbf317a97a666bf0685e57d15",
+    "cwLast": "6e489b80bd0f230bdb8d2094267446b5b3e4d7eb9df69de55645ef0f0390bfe6",
+    "cwPlan": "499b4f7a7ee85ddc61f0d3101aa27ae52f1544d8c0e8d344baad5ed9b07fa660",
+    "cwLeft": "4c37477cb4317c2ad03dce44f6c75244fe4c28c3fabf5f5f1646fdbfc6dddb70",
+    "cwRight": "2d37b0311ebf19698225977d332db0f9af817950081db1c2d1377729f49a1bd0",
+    "cwOpenLeft": "a2dae088f7fe447515867bf997babb4a8b23b6ab8368ce8c248e382e3d42865e",
+    "cwOpenRight": "6d4d012d1d063d412fa0ba2d69ca953adef4c10f943f642199309a1b3d5d2860",
+    "cwCloseLeft": "be93e56bc7199ec1c7fdf7188e4f711bb5e956669cf80d7c222fe8a886cfb394",
+    "cwCloseRight": "e55f5d63843dd447140899fff754333d50a2c383f63bf9ef6d82743c0aaa6fa9",
+    "cwGarden": "2903cb9d56f079d45a8663ca2a6987970a630c751ef2463ec0adaa1d3de02659",
+    "cwStore": "9aa1f9d6e9c5141eec7f6db31223ab525aa6207e16c2841eb1c436ff784b8db9",
+    "cwGardenInstruction": "ea68cf1c7c3e5c21dc92a10d6b7346c81a265eb5cb98013a0f9ec862ec581be3",
+    "cwStoreInstruction": "f0b75d6b87fa9f1b7ef8f64418ef4ecea54ec59684aef5b0fa20d3cf100c2e48",
+    "cwGardenPlan": "7bb7b8ed260f1d418d38ec24ee759a754dea2e402df228c3d6dfa50ca60637ad",
+    "cwStorePlan": "a941e4be33378f991a851c98c106e5e2b1d097b898c9a23cfaf2a681707c6e45",
+    "cwOpenInstruction": "e481b16415939da1df26e7aa635eaeeb977d28e0448ebe36a7ec75e86051b783",
+    "cwOpen": "0dd348269a2db65841660f54ac4c54d03aad4030269a34f2d4b1ed3cf47a96a9",
+    "cwCloseInstruction": "f662be696cdaad48a34d0e0c67798d495f97af429382b05b4d59b117c09999b9",
+    "cwClose": "22c27d09cd0652b2966feb99958bf2c424c88a15b736bf5ecc2f65910715549b",
+    "cwLeftInstruction": "daffed167cf1d5400eced9fc624238b3d24422f3a7a4accd9d6196fca72d6bd4",
+    "cwCardLeft": "626b86fbd809fd9e22020ae593a6046695abca4470b3e03854df7f0e75298605",
+    "cwCardRight": "ec95b7d1266c21f0d19316ab298fd08cfb2d5acf7794f569aba13524943e1fa7"
+  },
+  "earlierFarmTrial": "Public demo completion fixture, not an actual normal Farm routine in this run."
+}

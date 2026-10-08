@@ -103,6 +103,6 @@ export function farmVillageObjective(map,s=freshFarmVillage(),facts={}){
  if(s.phase==='carrying')return 'Carry the two baskets to Samah’s kitchen preparation counter.';
  if(s.phase==='stocked')return 'Ask Samah to prepare the shared meal from the two delivered portions.';
  if(s.phase==='prepared')return 'Report the completed routine to Naim in Farm Square.';
- if(facts.farmVillagePassed)return 'The routine and word trial are remembered. Revisit the beds, kitchen and neighbours, or return to the Marketplace.';
+ if(facts.farmVillagePassed)return 'The routine and word trial are remembered. Field Lane’s eastern path now leads to Canal Junction. Revisit the beds, kitchen and neighbours, or return to the Marketplace.';
  return s.readings.length<4?'Compare Ashraf’s four supported routine examples in the neighbour’s home.':'Meet Naim for the Farm Village word trial.';
 }

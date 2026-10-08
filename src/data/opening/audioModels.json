@@ -1,4 +1,292 @@
 {
+  "iftahi": {
+    "file": "iftahi.wav",
+    "ar": "اِفْتَحِي",
+    "source": "inspected local Kaikki form or noun sense, lemma فتح; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "aghliqi": {
+    "file": "aghliqi.wav",
+    "ar": "أَغْلِقِي",
+    "source": "inspected local Kaikki form or noun sense, lemma أغلق; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wajjihi": {
+    "file": "wajjihi.wav",
+    "ar": "وَجِّهِي",
+    "source": "inspected local Kaikki form or noun sense, lemma وجه; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "aftah": {
+    "file": "aftah.wav",
+    "ar": "أَفْتَحُ",
+    "source": "inspected local Kaikki form or noun sense, lemma فتح; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ughliq": {
+    "file": "ughliq.wav",
+    "ar": "أُغْلِقُ",
+    "source": "inspected local Kaikki form or noun sense, lemma أغلق; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "uwajjih": {
+    "file": "uwajjih.wav",
+    "ar": "أُوَجِّهُ",
+    "source": "inspected local Kaikki form or noun sense, lemma وجه; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "awwalan": {
+    "file": "awwalan.wav",
+    "ar": "أَوَّلًا",
+    "source": "inspected local Kaikki form or noun sense, lemma أولا; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "thumma": {
+    "file": "thumma.wav",
+    "ar": "ثُمَّ",
+    "source": "inspected local Kaikki form or noun sense, lemma ثم; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "yamin": {
+    "file": "yamin.wav",
+    "ar": "يَمِينٌ",
+    "source": "inspected local Kaikki form or noun sense, lemma يمين; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "yasar": {
+    "file": "yasar.wav",
+    "ar": "يَسَارٌ",
+    "source": "inspected local Kaikki form or noun sense, lemma يسار; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qanaa": {
+    "file": "qanaa.wav",
+    "ar": "قَنَاةٌ",
+    "source": "inspected local Kaikki form or noun sense, lemma قناة; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hawd": {
+    "file": "hawd.wav",
+    "ar": "حَوْضٌ",
+    "source": "inspected local Kaikki form or noun sense, lemma حوض; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hadiqa": {
+    "file": "hadiqa.wav",
+    "ar": "حَدِيقَةٌ",
+    "source": "inspected local Kaikki form or noun sense, lemma حديقة; docs/complete-game/canal-junction-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwWhere": {
+    "file": "cwWhere.wav",
+    "ar": "إِلَى أَيْنَ تُوَجِّهِينَ الْمَاءَ؟",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwNext": {
+    "file": "cwNext.wav",
+    "ar": "مَا الْخُطْوَةُ التَّالِيَةُ؟",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwLast": {
+    "file": "cwLast.wav",
+    "ar": "مَا الْخُطْوَةُ الْأَخِيرَةُ؟",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwPlan": {
+    "file": "cwPlan.wav",
+    "ar": "مَا تَرْتِيبُ الْخُطُوَاتِ؟",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwLeft": {
+    "file": "cwLeft.wav",
+    "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْيَسَارِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwRight": {
+    "file": "cwRight.wav",
+    "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْيَمِينِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwOpenLeft": {
+    "file": "cwOpenLeft.wav",
+    "ar": "أَفْتَحُ الْقَنَاةَ عَلَى الْيَسَارِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwOpenRight": {
+    "file": "cwOpenRight.wav",
+    "ar": "أَفْتَحُ الْقَنَاةَ عَلَى الْيَمِينِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCloseLeft": {
+    "file": "cwCloseLeft.wav",
+    "ar": "أُغْلِقُ الْقَنَاةَ عَلَى الْيَسَارِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCloseRight": {
+    "file": "cwCloseRight.wav",
+    "ar": "أُغْلِقُ الْقَنَاةَ عَلَى الْيَمِينِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwGarden": {
+    "file": "cwGarden.wav",
+    "ar": "أُوَجِّهُ الْمَاءَ إِلَى حَوْضِ الْحَدِيقَةِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwStore": {
+    "file": "cwStore.wav",
+    "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْحَوْضِ عَلَى الْيَمِينِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwGardenInstruction": {
+    "file": "cwGardenInstruction.wav",
+    "ar": "وَجِّهِي الْمَاءَ إِلَى الْيَسَارِ، ثُمَّ اِفْتَحِي الْقَنَاةَ عَلَى الْيَسَارِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwStoreInstruction": {
+    "file": "cwStoreInstruction.wav",
+    "ar": "أَغْلِقِي الْقَنَاةَ عَلَى الْيَسَارِ، ثُمَّ وَجِّهِي الْمَاءَ إِلَى الْيَمِينِ، ثُمَّ اِفْتَحِي الْقَنَاةَ عَلَى الْيَمِينِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwGardenPlan": {
+    "file": "cwGardenPlan.wav",
+    "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْيَسَارِ، ثُمَّ أَفْتَحُ الْقَنَاةَ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwStorePlan": {
+    "file": "cwStorePlan.wav",
+    "ar": "أُغْلِقُ الْقَنَاةَ، ثُمَّ أُوَجِّهُ الْمَاءَ إِلَى الْيَمِينِ، ثُمَّ أَفْتَحُ الْقَنَاةَ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwOpenInstruction": {
+    "file": "cwOpenInstruction.wav",
+    "ar": "اِفْتَحِي الْقَنَاةَ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwOpen": {
+    "file": "cwOpen.wav",
+    "ar": "أَفْتَحُ الْقَنَاةَ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCloseInstruction": {
+    "file": "cwCloseInstruction.wav",
+    "ar": "أَغْلِقِي الْقَنَاةَ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwClose": {
+    "file": "cwClose.wav",
+    "ar": "أُغْلِقُ الْقَنَاةَ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwLeftInstruction": {
+    "file": "cwLeftInstruction.wav",
+    "ar": "وَجِّهِي الْمَاءَ إِلَى الْيَسَارِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCardLeft": {
+    "file": "cwCardLeft.wav",
+    "ar": "الْقَنَاةُ عَلَى الْيَسَارِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "cwCardRight": {
+    "file": "cwCardRight.wav",
+    "ar": "الْقَنَاةُ عَلَى الْيَمِينِ.",
+    "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "amalWork": {
     "file": "amalWork.wav",
     "ar": "عَمَلٌ",

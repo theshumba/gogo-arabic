@@ -1,3 +1,5 @@
+import {rememberCanal} from './openingSlice.js';
+import {freshCanal,applyCanalEvent,canalOrder,CANAL_TALK_WORDS,CANAL_READING,writtenCanalReply} from '../../data/oasis/canalJunction.js';
 import {rememberFarmVillage} from './openingSlice.js';
 import {freshFarmVillage,applyFarmVillageEvent,farmVillageOrder,FARM_VILLAGE_TALK_WORDS,FARM_VILLAGE_READING,writtenFarmVillageReply} from '../../data/oasis/farmVillage.js';
 import {rememberCouncil} from './openingSlice.js';
@@ -45,6 +47,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  canalEvent(state,{payload}) {applyCanalEvent(state.water??=freshCanal(),payload,IS_DEMO);},
+  resetDemoCanal(state) {if(IS_DEMO)state.water=freshCanal();},
   farmVillageEvent(state,{payload}) {applyFarmVillageEvent(state.farmVillage??=freshFarmVillage(),payload,IS_DEMO);},
   resetDemoFarmVillage(state) {if(IS_DEMO){state.farmVillage=freshFarmVillage();state.campaign.arrivals=state.campaign.arrivals.filter(w=>w!=='farmland');}},
   councilEvent(state,{payload}) {applyCouncilEvent(state.council??=freshCouncil(),payload,IS_DEMO);},
@@ -679,4 +683,28 @@ export const farmVillageCommand=event=>(dispatch,getState)=>{
  const canonical=event.type==='answer'?{type:'answer',id:event.id,turn:event.turn,selected:event.mode==='written'?writtenFarmVillageReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
  dispatch(slice.actions.farmVillageEvent(canonical));const next=getState().oasisJourney.farmVillage;
  if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberFarmVillage());
+};
+
+export const {resetDemoCanal}=slice.actions;
+export const canalCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.water||freshCanal();
+ if(!event||!IS_DEMO&&(!o.facts.farmVillagePassed||!o.facts.marketMasterPassed||!state.oasisJourney.campaign.pages.includes('desert_marketplace')))return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),request=canalOrder(s),r=CANAL_READING.find(r=>r.id===event.id);let allowed=false;
+ if(['start','report'].includes(event.type)&&o.map==='canaljunction')allowed=true;
+ if(event.type==='inspect'&&({source:'canaljunction',selector:'canaljunction','left-control':'canaljunction','right-control':'canaljunction','garden-basin':'watergarden','store-basin':'pumpstore'})[event.id]===o.map)allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&request&&o.map===request.map&&taught(CANAL_TALK_WORDS))allowed=true;
+ if(event.type==='operate'&&o.map==='canaljunction'&&typeof event.operation==='string'){
+  const [action,side]=event.operation.split(':'),control=action==='redirect'?'selector':side;
+  if(event.control===control&&['redirect','open','close'].includes(action)&&['left','right'].includes(side)&&taught(['iftahi','aghliqi','wajjihi','aftah','ughliq','uwajjih','yasar','yamin','maa','qanaa','tartib']))allowed=true;
+ }
+ if(event.type==='observe'&&({garden:'watergarden',store:'pumpstore'})[event.id]===o.map&&taught(['maa','hawd','yasar','yamin']))allowed=true;
+ if(event.type==='return'&&({caretaker:'canaljunction',selector:'channelroute',garden:'watergarden',store:'pumpstore'})[event.id]===o.map)allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='sluicehouse'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='caretakerhome'&&taught(['qanaa','yasar','yamin']))allowed=true;
+ if(event.type==='discover'&&o.map==='channelroute')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',id:event.id,turn:event.turn,selected:event.mode==='written'?writtenCanalReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.canalEvent(canonical));const next=getState().oasisJourney.water;
+ if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberCanal());
 };

@@ -1,4 +1,4 @@
-// Authored construction bank; registration and native review are pending.
+// Locally inspected forms and unchanged word reuses; native review is pending.
 export const CANAL_WORDS={
   "iftahi": {
     "ar": "اِفْتَحِي",
