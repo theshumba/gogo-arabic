@@ -5170,5 +5170,432 @@
       }
     },
     "carryingFarm": true
+  },
+  "canal-garden-flow": {
+    "map": "canaljunction",
+    "player": {
+      "x": 32,
+      "y": 27,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "talking",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left"
+        ],
+        "direction": "left",
+        "open": "left",
+        "delivered": [
+          "garden"
+        ],
+        "reports": [
+          "garden"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-garden-basin": {
+    "map": "watergarden",
+    "player": {
+      "x": 34,
+      "y": 24,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "talking",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left"
+        ],
+        "direction": "left",
+        "open": "left",
+        "delivered": [
+          "garden"
+        ],
+        "reports": [
+          "garden"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-closed-before-redirect": {
+    "map": "canaljunction",
+    "player": {
+      "x": 32,
+      "y": 27,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "operating",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden",
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left",
+          "close:left"
+        ],
+        "direction": "left",
+        "open": null,
+        "delivered": [
+          "garden"
+        ],
+        "reports": [
+          "garden"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-redirected-right": {
+    "map": "canaljunction",
+    "player": {
+      "x": 32,
+      "y": 27,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "operating",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden",
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left",
+          "close:left",
+          "redirect:right"
+        ],
+        "direction": "right",
+        "open": null,
+        "delivered": [
+          "garden"
+        ],
+        "reports": [
+          "garden"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-store-flow": {
+    "map": "canaljunction",
+    "player": {
+      "x": 32,
+      "y": 27,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "returning",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden",
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left",
+          "close:left",
+          "redirect:right",
+          "open:right"
+        ],
+        "direction": "right",
+        "open": "right",
+        "delivered": [
+          "garden",
+          "store"
+        ],
+        "reports": [
+          "garden"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-store-basin": {
+    "map": "pumpstore",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "returning",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden",
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left",
+          "close:left",
+          "redirect:right",
+          "open:right"
+        ],
+        "direction": "right",
+        "open": "right",
+        "delivered": [
+          "garden",
+          "store"
+        ],
+        "reports": [
+          "garden"
+        ],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-reported": {
+    "map": "canaljunction",
+    "player": {
+      "x": 32,
+      "y": 27,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "reported",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden",
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left",
+          "close:left",
+          "redirect:right",
+          "open:right"
+        ],
+        "direction": "right",
+        "open": "right",
+        "delivered": [
+          "garden",
+          "store"
+        ],
+        "reports": [
+          "garden",
+          "store"
+        ],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "canal-personal-right": {
+    "map": "caretakerhome",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "water": {
+        "phase": "reported",
+        "inspected": [
+          "source",
+          "selector",
+          "left-control",
+          "right-control",
+          "garden-basin",
+          "store-basin"
+        ],
+        "confirmed": [
+          "garden",
+          "store"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "operations": [
+          "redirect:left",
+          "open:left",
+          "close:left",
+          "redirect:right",
+          "open:right"
+        ],
+        "direction": "right",
+        "open": "right",
+        "delivered": [
+          "garden",
+          "store"
+        ],
+        "reports": [
+          "garden",
+          "store"
+        ],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "right",
+        "discovery": false,
+        "attempts": []
+      }
+    }
   }
 }

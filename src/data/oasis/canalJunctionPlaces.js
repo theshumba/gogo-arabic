@@ -1,5 +1,5 @@
-// Shared native geometry draft, not imported by the game or counted as playable content.
-import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from '../../src/data/oasis/nativePlaceTools.js';
+// Native Canal Junction shared placement contracts; the route story and review remain pending.
+import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='farmland:water';
 export const CANAL_NAMES={canaljunction:'Canal Junction',channelroute:'The channel route',sluicehouse:'Sluice house',pumpstore:'Pump store',watergarden:'Water garden',caretakerhome:'Caretaker’s home'};
 export const CANAL_IDS=Object.fromEntries(['canal-junction','channel-route','sluice-house','pump-store','water-garden','caretaker-home'].map((id,i)=>[Object.keys(CANAL_NAMES)[i],`${district}:${id}`]));
@@ -10,13 +10,13 @@ export const CANAL_ART=Object.fromEntries([
  ...['selector-none','selector-left','selector-right'].map(id=>[id,48,32]),
  ...['gate-closed','gate-open','source-post'].map(id=>[id,32,32]),
  ...['basin-empty','basin-full'].map(id=>[id,64,48]),
- ...['flow-h-dry','flow-h-wet','flow-v-dry','flow-v-wet','junction-none','junction-left','junction-right'].map(id=>[id,16,16]),
-].map(([id,w,h])=>['canal-'+id,{w,h,original:'scripts/build-canal-junction-assets.py, not built yet'}]));
+ ...['flow-h-dry','flow-h-wet','flow-v-dry','flow-v-wet','pipe-h-dry','pipe-h-wet','junction-none','junction-left','junction-right'].map(id=>[id,id.endsWith('wet')?48:16,16]),
+].map(([id,w,h])=>['canal-'+id,{w,h,...(id.endsWith('wet')?{frames:3}:{}),original:'scripts/build-canal-junction-assets.py'}]));
 const study=(map,x,y)=>[table(`canal-study-table:${map}`,x,y),item(`canal-study:${map}`,'journal',x,y,`canal-study-table:${map}`,'canal-study',{study:map})];
 const front=(id,x,y,to)=>art(id,'scholars-house-2story-a',x,y,5,7,{look:CANAL_NAMES[to]+'. Follow the dry path to its doorway.',doors:[{x:x+2,y:y+6,to,ax:14,ay:13,dir:'up'}]});
 const palms=(id,points)=>points.map(([x,y],i)=>({id:`${id}:${i}`,kind:'palm',x,y,w:2,look:'A palm beside the dry working bank.'}));
 const tufts=(id,points)=>points.map(([x,y],i)=>art(`${id}:${i}`,'tuft',x,y,1,1,{solid:false}));
-const channels=(id,segments)=>segments.flatMap(([x,y,n,direction,branch])=>Array.from({length:n},(_,i)=>art(`${id}:${branch}:${direction}:${x+i*(direction==='h')}:${y+i*(direction==='v')}`,`canal-flow-${direction}-${branch==='source'?'wet':'dry'}`,x+i*(direction==='h'),y+i*(direction==='v'),1,1,{ground:true,solid:false,waterBranch:branch})));
+const channels=(id,segments)=>segments.flatMap(([x,y,n,direction,branch])=>Array.from({length:n},(_,i)=>art(`${id}:${branch}:${direction}:${x+i*(direction==='h')}:${y+i*(direction==='v')}`,`canal-flow-${direction}-${branch==='source'?'wet':'dry'}`,x+i*(direction==='h'),y+i*(direction==='v'),1,1,{ground:true,solid:false,waterBranch:branch,...(branch==='source'?{frames:3,animated:true,frameMs:240}:{})})));
 function ground(w,h,paths,segments,bridges=[],pond=[]){const rows=nativePaths(w,h,paths).map(row=>[...row]);for(const[x,y,n,dir]of segments)for(let i=0;i<n;i++)rows[y+i*(dir==='v')][x+i*(dir==='h')]='~';for(const[x,y,ww,hh]of pond)for(let dy=0;dy<hh;dy++)for(let dx=0;dx<ww;dx++)rows[y+dy][x+dx]='~';for(const[x,y,ww,hh]of bridges)for(let dy=0;dy<hh;dy++)for(let dx=0;dx<ww;dx++)rows[y+dy][x+dx]='=';return rows.map(row=>row.join(''));}
 const home=(id,objects,people)=>({name:CANAL_NAMES[id],districtId:district,w:30,h:24,interior:true,floor:'wood',start:{x:14,y:12,dir:'up'},ground:Array(24).fill('.'.repeat(30)),objects,people});
 const junctionSegments=[[32,12,9,'v','source'],[0,21,32,'h','left'],[33,21,39,'h','right']];
@@ -24,7 +24,7 @@ const bridges=[[13,21,3,1],[53,21,3,1]];
 const routeSegments=[[0,21,45,'h','right'],[44,11,10,'v','right'],[35,11,9,'h','right']];
 const gardenSegments=[[34,17,30,'h','left']];
 export const CANAL_SPACES={
- canaljunction:{name:CANAL_NAMES.canaljunction,districtId:district,w:72,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:23,w:8,h:7},{x:0,y:30,w:8,h:9},{x:64,y:23,w:8,h:13}],start:{x:32,y:27,dir:'up'},ground:ground(72,48,[[0,23,72,13],[12,13,45,16],[28,11,13,25]],junctionSegments,bridges,[[30,6,5,6]]),objects:[
+ canaljunction:{name:CANAL_NAMES.canaljunction,districtId:district,w:72,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:23,w:8,h:7},{x:0,y:30,w:8,h:9},{x:64,y:23,w:8,h:13}],start:{x:32,y:27,dir:'up'},ground:ground(72,48,[[0,23,72,13],[12,13,45,16],[28,11,13,25]],[...junctionSegments,[32,21,1,'h','junction']],bridges,[[30,6,5,6]]),objects:[
   front('canal-sluice-front',12,6,'sluicehouse'),front('canal-caretaker-front',51,6,'caretakerhome'),
   {id:'canal-main-source',kind:'pond',x:30,y:6,w:5,h:6,ground:true,word:'maa',look:'One source feeds the junction. The controls below choose which branch receives the next delivery.'},
   ...channels('canal-junction-flow',junctionSegments).filter(p=>!bridges.some(([x,y,w,h])=>p.x>=x&&p.x<x+w&&p.y>=y&&p.y<y+h)),
@@ -56,7 +56,7 @@ export const CANAL_SPACES={
  ],[{id:'lubnasluicekeeper',x:13,y:11,dir:'left',activity:'canal-reading'}]),
  pumpstore:home('pumpstore',[
   art('canal-store-window','window',13,1,2,2),art('canal-pump-bench','canal-pump-bench',19,4,5,3,{look:'A stored hand pump and its handles rest on a workbench.'}),
-  art('canal-store-basin','canal-basin-empty',4,9,4,3,{activity:'canal-basin',destination:'store',inspection:'store-basin',look:'The channel enters a stone receiving basin beside the workshop’s dry aisle.'}),...study('pumpstore',19,14),door('canal-pump-return',14,17,'channelroute',32,14),
+  ...Array.from({length:21},(_,i)=>art('canal-store-conduit:'+i,'canal-pipe-h-dry',8+i,9,1,1,{ground:true,solid:false,waterBranch:'right',waterPipe:true,look:'A closed conduit connects the wall inlet to the receiving basin. The working aisle stays dry.'})),art('canal-store-basin','canal-basin-empty',4,9,4,3,{activity:'canal-basin',destination:'store',inspection:'store-basin',look:'The channel enters a stone receiving basin beside the workshop’s dry aisle.'}),...study('pumpstore',19,14),door('canal-pump-return',14,17,'channelroute',32,14),
  ],[{id:'farismechanic',x:13,y:10,dir:'left',activity:'canal-basin',destination:'store',inspection:'store-basin'}]),
  caretakerhome:home('caretakerhome',[
   art('canal-home-bed','bed',5,2,2,3),art('canal-home-wardrobe','wardrobe',22,2,2,2),art('canal-home-window','window',13,1,2,2),

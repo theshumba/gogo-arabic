@@ -872,3 +872,14 @@ if __name__ == '__main__':
             sheet.alpha_composite(kenmi_sprite(k, d).resize((13 * S, 18 * S), Image.NEAREST), (x + 2 * S, 4 * S))
             sheet.alpha_composite(cast_sprite(k, d).resize((16 * S, 24 * S), Image.NEAREST), (x, 32 * S))
     sheet.save('/tmp/lineup-test.png')
+
+# Original native Canal Junction cast variants, six new adult working people.
+for _new,_old,_skin,_head,_canal_extras,_cloth,_shade in [
+    ('water_hamid','farm_naim','medium','kufi',['pattern','belt'],(73,99,118),(43,62,78)),
+    ('water_lubna','farm_hajar','light','shayla',['tail','pin'],(142,105,139),(99,67,99)),
+    ('water_faris','farm_zubayr','dark','ghutra',['front','belt'],(132,146,105),(83,99,65)),
+    ('water_hanan','farm_samah','tan','khimar',['khimar','pin'],(92,142,124),(50,94,82)),
+    ('water_shafi','farm_ashraf','deep','turban',['imamah_tail','belt'],(181,137,90),(124,88,52)),
+    ('water_ibtisam','farm_rahma','medium','hijab',['pattern','pin'],(97,119,173),(59,75,118)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_canal_extras,g=_cloth,G=_shade,child=False)

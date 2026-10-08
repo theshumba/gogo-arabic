@@ -1,0 +1,812 @@
+{
+  "scope": "Local source, save validation, original art and actual rendered scene groundwork. No Canal player-control or Firefox journey, native language/audio review or release-readiness claim.",
+  "sourceBaseCommit": "897d8dbe3db26649d9984b9299ffe1297c331676",
+  "nativeSceneDefinitions": 128,
+  "priorConnectedPlaces": 122,
+  "nativeWordDefinitions": 286,
+  "runtimeDevelopmentModels": 620,
+  "nativeDistrictTrials": 19,
+  "manuscriptPages": 3,
+  "castRows": 112,
+  "first106CastRows": {
+    "idsUnchanged": true,
+    "rgbaPixelsIdentical": true,
+    "oldSize": [
+      256,
+      2544
+    ],
+    "newSize": [
+      256,
+      2688
+    ]
+  },
+  "sharedStills": 669,
+  "newCanalStills": [
+    {
+      "path": "docs/stills-complete-opening/png/canaljunction-full.png",
+      "sha256": "c1990b61289da969a76b40bc4f7d0b32d1155319b3f98c164711152dc3b239f2"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canaljunction-phone.png",
+      "sha256": "2f0bfac7a42635dac19b544bd5152eaacd7c1ca644c4bc7f286cf01b4ae9e5c9"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canaljunction-laptop.png",
+      "sha256": "4a657a5e917c724a56a956eaa95f846765662dfc15cc9c70a3bbfbceb2e2b879"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canaljunction-monitor.png",
+      "sha256": "5ce7cc5dde8c95aa6844441d320ab43688e41053137bf9d78aae8255bd74ea44"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/channelroute-full.png",
+      "sha256": "fa32fcd6648d35d1820d583aa3b98accec35d1bc97bcc48b5c4ff7f12e042768"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/channelroute-phone.png",
+      "sha256": "0cb932a431fbacd16c4ef14fe118802e86430969ad23153db71929a0efe77569"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/channelroute-laptop.png",
+      "sha256": "0e208792f70ee0a7cef090df588ec0578d0a362b8bf0693e6fb17cac594beb02"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/channelroute-monitor.png",
+      "sha256": "bf79f75386384fe58be4e4d924a8cf77e95c0bfcc7c4dab99099840724f56909"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sluicehouse-full.png",
+      "sha256": "0981d14751054e5fa7e6f25c1b6dcda1ac198dff94354afff8f176b62072283e"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sluicehouse-phone.png",
+      "sha256": "8c33af076877ca3fc59fe6d552c2820ce76cdbd52e54de6a719f1f34c56f7654"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sluicehouse-laptop.png",
+      "sha256": "3c4fa2997e0819d58b7d343764751e928ae21625bd87108f4679879d1bf1604b"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/sluicehouse-monitor.png",
+      "sha256": "41d3794509f95698d9c431fd1e5a2fc8dbf0e19e0f2615a4be928d6741536575"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/pumpstore-full.png",
+      "sha256": "e274a229f0bac2069ff62c8639ebf2fa9f7d95b1c214152311123c3e6f4b1ddb"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/pumpstore-phone.png",
+      "sha256": "b62bffcabb95d6a43967da1d325ddeccf3cae82b99593933177bfa09b6e1fc70"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/pumpstore-laptop.png",
+      "sha256": "02f1bbb15a7295a92fd1c83710ea1f0a774a0e4239fb67e8982ef9d1fd60856b"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/pumpstore-monitor.png",
+      "sha256": "6dad9386c03fe43d35cd92c21a3799bed7e787131627c43ff835b1b6db77dfe4"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/watergarden-full.png",
+      "sha256": "23741962065f5ba01b94737710c54fdd784c47b1f393f550a9d0ef356f06077d"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/watergarden-phone.png",
+      "sha256": "6ab7780d03dc193a48ba4fb2159bf11b1a67a1a4b84541ecc7c32f829bb58527"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/watergarden-laptop.png",
+      "sha256": "9d31bb39d828a3047d9431a63e3cc6266ca5250afcb987bc8b370fd08d3b66b0"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/watergarden-monitor.png",
+      "sha256": "96db5342a15e211dcf504468e238ace8b831515f1bce45d95684612cac8feaf7"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/caretakerhome-full.png",
+      "sha256": "877bbcef274c584bf5e52962770ed5b6be588162b5622ff7f0a391a7bdbe575f"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/caretakerhome-phone.png",
+      "sha256": "ca6cf727bd348faad09b96e47cb562a43cc4129f51381abc863a86d0dcf45ba1"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/caretakerhome-laptop.png",
+      "sha256": "51c46f5cd50deeedc72d229c19dda236bd0a54ccb59cd383befaa65d7becc666"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/caretakerhome-monitor.png",
+      "sha256": "fbf7948f5fd87e2144b3e2166981a544b3ccadf5f7e0516e91ba0a2caaa5bb31"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-garden-flow-laptop.png",
+      "sha256": "d2f66ec141db44f09b3d05ed2b6e5318cfe8135d687f78f8d01dc2ac324595a3"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-garden-basin-laptop.png",
+      "sha256": "68f2acaa4cb8318815ca6991e5308a4af7ef672961d129bae4db09f0e434260e"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-closed-before-redirect-laptop.png",
+      "sha256": "589889057af94ee48f7e67bf158f9bbb84fe6c1c90a72992d14f4dfcad2736d9"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-redirected-right-laptop.png",
+      "sha256": "49f0ffc2310f4bba334b82de77f004f4e024a68033bf62ffe62c16004cdfd712"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-store-flow-laptop.png",
+      "sha256": "db7d6a52eac453c69bbef07086c8774e1d8bb26a188655377d6d6bd8396b1310"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-store-basin-laptop.png",
+      "sha256": "67396984e611e95019a24fc0bda65c0796ed62683424833dfdd85f3d043e477a"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-reported-laptop.png",
+      "sha256": "25edaeba093e19cb08b1829d97bf0d27cd795046c45a1db41f7a0ad253f723dc"
+    },
+    {
+      "path": "docs/stills-complete-opening/png/canal-personal-right-laptop.png",
+      "sha256": "d952dbc8a687d35005975be3d6811fb01f474ba2aadad53bea32c0803b82e717"
+    }
+  ],
+  "originalArt": [
+    {
+      "id": "canal-iftahi",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "03989d4106d62952381c6f48fd37c17d242be50f4afbb674763ef11692109fa9"
+    },
+    {
+      "id": "canal-aghliqi",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "f99e3048d82e9ec2bc778bf5547c7c30aa1b03fa981174adf25b40446b934a1a"
+    },
+    {
+      "id": "canal-wajjihi",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "30c97c749a9c1a24119af05f8c87dee5716eee1edf79f6768ab1a91e1de7560e"
+    },
+    {
+      "id": "canal-aftah",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "9914fdfed17cb61a5d9de13959b62b98c5c0d2091b53901f7d1835c75d4de9bb"
+    },
+    {
+      "id": "canal-ughliq",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "4f5abde6fe6562a6787778922a3c72eaedf22d3951b812a89a7a445c8b7f2dd7"
+    },
+    {
+      "id": "canal-uwajjih",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "5ff2db9bf970867df97e6bb6ac74d309a6885339e0c718d94b9b5311bb91ebb8"
+    },
+    {
+      "id": "canal-awwalan",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "251ba728ac9c13f3eea4b5469f8f7dae14542e2f6dfc4b4de9f10c8f08680546"
+    },
+    {
+      "id": "canal-thumma",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "388a2c29eb0a632a6c21e258aec9eff6f5d6bc8c6e299319e7b0abfd2e494c79"
+    },
+    {
+      "id": "canal-yamin",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "1502f9dacfd9a43a925bc3d91d59126e9ef22f890acc69b8652dc6ff1a151391"
+    },
+    {
+      "id": "canal-yasar",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "7945813f298e1881d5f5ec033ace72374eb39279d0a0e17ae630d398fbc449ad"
+    },
+    {
+      "id": "canal-qanaa",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "af67f9c46f1dc484b1c4c215efce8989f90440f4ae6679d6d047e203b455323a"
+    },
+    {
+      "id": "canal-hawd",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "e4fbb3addb3144573060fa3bc75f7218b6fe860683995c68d01cdde8fadf1a95"
+    },
+    {
+      "id": "canal-hadiqa",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "59e2eeb629604e98c008f7ec72f20bea2b1752cf0e1aa57b2b217a0e671ac48c"
+    },
+    {
+      "id": "canal-card-left",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "7945813f298e1881d5f5ec033ace72374eb39279d0a0e17ae630d398fbc449ad"
+    },
+    {
+      "id": "canal-card-right",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "1502f9dacfd9a43a925bc3d91d59126e9ef22f890acc69b8652dc6ff1a151391"
+    },
+    {
+      "id": "canal-discovery-note",
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "79def5dbd0da62afe0e1d63db5bbc0cd84b61bed59f8a42f7f7c61d611079d32"
+    },
+    {
+      "id": "canal-plan-open",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "afd4ec415072a48290e60ecbd8f78f1cf0c17f066c2601e34dc03b60c9661659"
+    },
+    {
+      "id": "canal-plan-garden",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "90ee5fd47f9643ae7c57a6aff641c8136afee2978f9ea8c475f908766eff777d"
+    },
+    {
+      "id": "canal-plan-done",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "f3038893b275281f548420ee0e02a2c69878097a0d4b56c5d824e41748d9fe2d"
+    },
+    {
+      "id": "canal-pump-bench",
+      "w": 80,
+      "h": 48,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "640eb3a29bdd9c7f414baacdb18209069736a1a7a215c8c456749a0671a8d0a4"
+    },
+    {
+      "id": "canal-selector-none",
+      "w": 48,
+      "h": 32,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "db0867bce50fd61a4e8e7cf304a93bbf2691f5da4a1423d3aa52083298ef746a"
+    },
+    {
+      "id": "canal-selector-left",
+      "w": 48,
+      "h": 32,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "7da1531192b2e6737ce38d71f81450df345d92c742b903b30dba6553cdb2dfc1"
+    },
+    {
+      "id": "canal-selector-right",
+      "w": 48,
+      "h": 32,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "fdcab61f0f8616d2ea74c3d4b15e272f2dd38e8a0cb0695f82305b3b93ad7998"
+    },
+    {
+      "id": "canal-gate-closed",
+      "w": 32,
+      "h": 32,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "d5f2cfb2d32936335d9ac14ba08bc6ccb5262c66ed75b2fda2911fc570ca1808"
+    },
+    {
+      "id": "canal-gate-open",
+      "w": 32,
+      "h": 32,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "e701bbeffd7faded3fca191a0fdcf65847104f257c51c2681fc9c3c7283d0736"
+    },
+    {
+      "id": "canal-source-post",
+      "w": 32,
+      "h": 32,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "646dd09bb83e66a0318313fc43812ba594260cbb36c549f8714dd74e3b2544b3"
+    },
+    {
+      "id": "canal-basin-empty",
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "819b8d034453eb069faca6c08d751d4c999cd367f7607e36abf4ceb50b1abae9"
+    },
+    {
+      "id": "canal-basin-full",
+      "w": 64,
+      "h": 48,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "d81d09ac6efb703021d5d79dc63c8a8d301f26fb9d2b0f6f9bbe865d958ffae6"
+    },
+    {
+      "id": "canal-flow-h-dry",
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "54cedbac99307b0b144129037274535f48694e7478ae7d3ac7118734d35a5aac"
+    },
+    {
+      "id": "canal-flow-h-wet",
+      "w": 48,
+      "h": 16,
+      "frames": 3,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "50cc73d6ea76651a1c69e5862d0efabdad848029863d9dd56e3b74ccb411935c"
+    },
+    {
+      "id": "canal-flow-v-dry",
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "9cb93b3bdebc022c2099d0420e2f000817ea156a5a140281f7e11a53e7d1bc4c"
+    },
+    {
+      "id": "canal-flow-v-wet",
+      "w": 48,
+      "h": 16,
+      "frames": 3,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "b375b0b4f4934498548e268c2285707d424b9b08eef5c71fc25f323caec7b857"
+    },
+    {
+      "id": "canal-pipe-h-dry",
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "4595116783830c6a7c58de29528528dd8a0fedd0f3ca0c679ec59c355ce7c9ab"
+    },
+    {
+      "id": "canal-pipe-h-wet",
+      "w": 48,
+      "h": 16,
+      "frames": 3,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "e7d5ae89a45cbcd1845eb1354a9c2feb0a559ee057db54d46d1f76c76c6e7a97"
+    },
+    {
+      "id": "canal-junction-none",
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "85de8e05d80f566c27380ff394cd891db2bdb0227088ff37998110b83983228e"
+    },
+    {
+      "id": "canal-junction-left",
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "d6cf414487b73f78f68074fa7d513e2c69b16da0a8a0999f4d1218267c3b8e0a"
+    },
+    {
+      "id": "canal-junction-right",
+      "w": 16,
+      "h": 16,
+      "original": "scripts/build-canal-junction-assets.py",
+      "sha256": "fbcebf9daf1de2f45e11c67161dd4d71d6e802fdb38b5294c2a72c56ba18d517"
+    }
+  ],
+  "compiledTraversal": [
+    {
+      "id": "canaljunction",
+      "mapId": "farmland:water:canal-junction",
+      "dryReachableSquares": 2827,
+      "activitiesAndPeople": [
+        {
+          "id": "canal-sluice-front:door:14",
+          "reachable": true
+        },
+        {
+          "id": "canal-caretaker-front:door:53",
+          "reachable": true
+        },
+        {
+          "id": "canal-source-inspection",
+          "reachable": true
+        },
+        {
+          "id": "canal-left-control",
+          "reachable": true
+        },
+        {
+          "id": "canal-selector",
+          "reachable": true
+        },
+        {
+          "id": "canal-right-control",
+          "reachable": true
+        },
+        {
+          "id": "canal-plan-board",
+          "reachable": true
+        },
+        {
+          "id": "canal-study:canaljunction",
+          "reachable": true
+        },
+        {
+          "id": "canal-village-return",
+          "reachable": true
+        },
+        {
+          "id": "canal-garden-path",
+          "reachable": true
+        },
+        {
+          "id": "canal-route-path",
+          "reachable": true
+        },
+        {
+          "id": "hamidcaretaker",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "canal-sluice-front:door:14",
+          "to": "sluicehouse",
+          "safe": true
+        },
+        {
+          "id": "canal-caretaker-front:door:53",
+          "to": "caretakerhome",
+          "safe": true
+        },
+        {
+          "id": "canal-village-return",
+          "to": "fieldlane",
+          "safe": true
+        },
+        {
+          "id": "canal-garden-path",
+          "to": "watergarden",
+          "safe": true
+        },
+        {
+          "id": "canal-route-path",
+          "to": "channelroute",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "channelroute",
+      "mapId": "farmland:water:channel-route",
+      "dryReachableSquares": 2467,
+      "activitiesAndPeople": [
+        {
+          "id": "canal-pump-front:door:32",
+          "reachable": true
+        },
+        {
+          "id": "canal-route-discovery-note",
+          "reachable": true
+        },
+        {
+          "id": "canal-study:channelroute",
+          "reachable": true
+        },
+        {
+          "id": "canal-junction-return",
+          "reachable": true
+        },
+        {
+          "id": "shafichannelkeeper",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "canal-pump-front:door:32",
+          "to": "pumpstore",
+          "safe": true
+        },
+        {
+          "id": "canal-junction-return",
+          "to": "canaljunction",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "sluicehouse",
+      "mapId": "farmland:water:sluice-house",
+      "dryReachableSquares": 696,
+      "activitiesAndPeople": [
+        {
+          "id": "canal-instruction-cards",
+          "reachable": true
+        },
+        {
+          "id": "canal-study:sluicehouse",
+          "reachable": true
+        },
+        {
+          "id": "canal-sluice-return",
+          "reachable": true
+        },
+        {
+          "id": "lubnasluicekeeper",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "canal-sluice-return",
+          "to": "canaljunction",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "pumpstore",
+      "mapId": "farmland:water:pump-store",
+      "dryReachableSquares": 686,
+      "activitiesAndPeople": [
+        {
+          "id": "canal-store-basin",
+          "reachable": true
+        },
+        {
+          "id": "canal-study:pumpstore",
+          "reachable": true
+        },
+        {
+          "id": "canal-pump-return",
+          "reachable": true
+        },
+        {
+          "id": "farismechanic",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "canal-pump-return",
+          "to": "channelroute",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "watergarden",
+      "mapId": "farmland:water:water-garden",
+      "dryReachableSquares": 2325,
+      "activitiesAndPeople": [
+        {
+          "id": "canal-garden-basin",
+          "reachable": true
+        },
+        {
+          "id": "canal-study:watergarden",
+          "reachable": true
+        },
+        {
+          "id": "canal-garden-return",
+          "reachable": true
+        },
+        {
+          "id": "hanangardener",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "canal-garden-return",
+          "to": "canaljunction",
+          "safe": true
+        }
+      ]
+    },
+    {
+      "id": "caretakerhome",
+      "mapId": "farmland:water:caretaker-home",
+      "dryReachableSquares": 701,
+      "activitiesAndPeople": [
+        {
+          "id": "canal-home-route-card",
+          "reachable": true
+        },
+        {
+          "id": "canal-study:caretakerhome",
+          "reachable": true
+        },
+        {
+          "id": "canal-home-return",
+          "reachable": true
+        },
+        {
+          "id": "ibtisamhouseholder",
+          "reachable": true
+        }
+      ],
+      "safeArrivals": [
+        {
+          "id": "canal-home-return",
+          "to": "canaljunction",
+          "safe": true
+        }
+      ]
+    }
+  ],
+  "actualEventPresets": [
+    {
+      "name": "canal-garden-flow",
+      "map": "canaljunction",
+      "phase": "talking",
+      "operations": [
+        "redirect:left",
+        "open:left"
+      ],
+      "delivered": [
+        "garden"
+      ]
+    },
+    {
+      "name": "canal-garden-basin",
+      "map": "watergarden",
+      "phase": "talking",
+      "operations": [
+        "redirect:left",
+        "open:left"
+      ],
+      "delivered": [
+        "garden"
+      ]
+    },
+    {
+      "name": "canal-closed-before-redirect",
+      "map": "canaljunction",
+      "phase": "operating",
+      "operations": [
+        "redirect:left",
+        "open:left",
+        "close:left"
+      ],
+      "delivered": [
+        "garden"
+      ]
+    },
+    {
+      "name": "canal-redirected-right",
+      "map": "canaljunction",
+      "phase": "operating",
+      "operations": [
+        "redirect:left",
+        "open:left",
+        "close:left",
+        "redirect:right"
+      ],
+      "delivered": [
+        "garden"
+      ]
+    },
+    {
+      "name": "canal-store-flow",
+      "map": "canaljunction",
+      "phase": "returning",
+      "operations": [
+        "redirect:left",
+        "open:left",
+        "close:left",
+        "redirect:right",
+        "open:right"
+      ],
+      "delivered": [
+        "garden",
+        "store"
+      ]
+    },
+    {
+      "name": "canal-store-basin",
+      "map": "pumpstore",
+      "phase": "returning",
+      "operations": [
+        "redirect:left",
+        "open:left",
+        "close:left",
+        "redirect:right",
+        "open:right"
+      ],
+      "delivered": [
+        "garden",
+        "store"
+      ]
+    },
+    {
+      "name": "canal-reported",
+      "map": "canaljunction",
+      "phase": "reported",
+      "operations": [
+        "redirect:left",
+        "open:left",
+        "close:left",
+        "redirect:right",
+        "open:right"
+      ],
+      "delivered": [
+        "garden",
+        "store"
+      ]
+    },
+    {
+      "name": "canal-personal-right",
+      "map": "caretakerhome",
+      "phase": "reported",
+      "operations": [
+        "redirect:left",
+        "open:left",
+        "close:left",
+        "redirect:right",
+        "open:right"
+      ],
+      "delivered": [
+        "garden",
+        "store"
+      ]
+    }
+  ],
+  "checks": {
+    "passing": 91,
+    "files": 9,
+    "canalNewChecks": 18,
+    "constructionAndPriorSaveChecks": 60,
+    "existingOpeningChecks": 31,
+    "firstFixtureFailure": "manuscript pages without matching met scholar fixture were correctly rejected; matching fixture records restored",
+    "fullSuiteRun": false
+  },
+  "productionBuild": {
+    "passed": true,
+    "output": "private /tmp/gogo-canal-junction-construction-dist",
+    "browserRun": false,
+    "precacheGenerated": false
+  },
+  "plannedLearning": {
+    "newDefinitions": 13,
+    "unchangedReuses": 7,
+    "bankWords": 20,
+    "newDialogueModels": 23,
+    "newModelClips": 36,
+    "registered": false,
+    "audioGenerated": false,
+    "qualifiedReviewed": 0
+  },
+  "remaining": [
+    "guarded slice commands and actual Field Lane forward gate",
+    "native teaching, strict trial and registered 13 words",
+    "23 dialogue plus 13 word development clips",
+    "player moments, remembered controls and scoped owner demo",
+    "public and three fresh normal Firefox journeys, audio playback and reload/backup/recovery",
+    "complete Canal and the other four later Farmland districts, full regional life, scholar and fourth page",
+    "all remaining whole-game work and qualified/native, owner and real learner review"
+  ]
+}

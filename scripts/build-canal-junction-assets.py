@@ -1,8 +1,8 @@
-"""Unconnected original native canal drawings; do not execute during a live learner driver."""
+"""Original native canal supports, controls, contained flow and receiving basins."""
 from pathlib import Path
 from PIL import Image, ImageDraw
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[1]
 
 def generate(data):
     p = data['palette']

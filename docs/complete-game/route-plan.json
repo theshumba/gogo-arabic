@@ -1562,42 +1562,60 @@
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Give instructions that put irrigation in the correct order",
-      "status": "planned"
+      "status": "native-scene-groundwork",
+      "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:water:channel-route",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at channel route",
-      "status": "planned"
+      "status": "native-scene-groundwork",
+      "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:water:sluice-house",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at sluice house",
-      "status": "planned"
+      "status": "native-scene-groundwork",
+      "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:water:pump-store",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at pump store",
-      "status": "planned"
+      "status": "native-scene-groundwork",
+      "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:water:water-garden",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at water garden",
-      "status": "planned"
+      "status": "native-scene-groundwork",
+      "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:water:caretaker-home",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at caretaker home",
-      "status": "planned"
+      "status": "native-scene-groundwork",
+      "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
+      "storyPlayable": false,
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:orchard:orchard-gate",
@@ -9334,7 +9352,10 @@
       "arabicTask": "instructions",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-scene-and-validated-story-source; player-controls-pending",
+      "nativeSource": "src/data/oasis/canalJunction.js",
+      "save": "oasisJourney.water",
+      "evidence": "docs/complete-game/canal-junction-construction-evidence.json"
     },
     {
       "id": "farmland:orchard:trial",
