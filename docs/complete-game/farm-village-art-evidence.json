@@ -1,0 +1,33 @@
+{
+  "castRows": 106,
+  "previousRows": 100,
+  "previousRowIdsUnchanged": true,
+  "previousPixelsUnchanged": true,
+  "previousRGBAHash": "55d42fa68155aa97085e00b0ec5aee49d7c630b8e184e18254313179c219666f",
+  "originalCastBuilder": "docs/stills/sprites.py",
+  "originalStationBuilder": "scripts/build-farm-village-assets.py",
+  "sharedPlacementSource": "src/data/oasis/farmVillagePlaces.js",
+  "maps": 122,
+  "requiredArtEntries": 562,
+  "sharedStills": 637,
+  "nativeTilePixels": 16,
+  "spritePixels": [
+    16,
+    24
+  ],
+  "viewedByAgent": [
+    "all six initial laptop compositions",
+    "all six revised laptop compositions",
+    "square and field phone compositions",
+    "first harvest and prepared kitchen",
+    "four held-produce directions"
+  ],
+  "corrections": [
+    "main interior and square work moved into the first view",
+    "field task beds narrowed at native pixel scale around the walk strip",
+    "separate held-produce grips expose the upward-held basket edge",
+    "basket, seed and crop projection conserves finite supplies"
+  ],
+  "ownerSceneReview": "pending",
+  "publicBuildVersion": "5ce7359a7d7d"
+}

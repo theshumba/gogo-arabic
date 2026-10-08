@@ -1,0 +1,195 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "5ce7359a7d7d",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "mode": "demo",
+  "actualMutedModels": true,
+  "sixPlacesVisited": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "wrongReplyWashSowHarvestLoadAndDeliveryRecovery": true,
+  "separateNewAndMatureBedsFiniteSeedProduceAndBasketConservation": true,
+  "growerConfirmationAndHeldDeliveryReload": true,
+  "fourRememberedReturnsSupportedExamplesDiscoveryAndChangeableCard": true,
+  "independentWorkSkipReadingRevealTrialReloadAndScopedReset": true,
+  "earlierCouncilAndThreePagesPreserved": true,
+  "normalSaveAbsent": true,
+  "allNewClipsDecodeAndEnd": [
+    {
+      "id": "amalWork",
+      "duration": 0.732744,
+      "ended": true
+    },
+    {
+      "id": "aamal",
+      "duration": 0.581678,
+      "ended": true
+    },
+    {
+      "id": "abda",
+      "duration": 0.512109,
+      "ended": true
+    },
+    {
+      "id": "aghsil",
+      "duration": 0.604898,
+      "ended": true
+    },
+    {
+      "id": "azra",
+      "duration": 0.581769,
+      "ended": true
+    },
+    {
+      "id": "ajma",
+      "duration": 0.558549,
+      "ended": true
+    },
+    {
+      "id": "ahmil",
+      "duration": 0.570023,
+      "ended": true
+    },
+    {
+      "id": "artah",
+      "duration": 0.790522,
+      "ended": true
+    },
+    {
+      "id": "adaa",
+      "duration": 0.546667,
+      "ended": true
+    },
+    {
+      "id": "haql",
+      "duration": 0.757823,
+      "ended": true
+    },
+    {
+      "id": "badhra",
+      "duration": 0.541633,
+      "ended": true
+    },
+    {
+      "id": "turab",
+      "duration": 0.729887,
+      "ended": true
+    },
+    {
+      "id": "khutwa",
+      "duration": 0.637914,
+      "ended": true
+    },
+    {
+      "id": "fvFirst",
+      "duration": 1.725351,
+      "ended": true
+    },
+    {
+      "id": "fvNext",
+      "duration": 2.177234,
+      "ended": true
+    },
+    {
+      "id": "fvWhere",
+      "duration": 1.104172,
+      "ended": true
+    },
+    {
+      "id": "fvCount",
+      "duration": 1.817687,
+      "ended": true
+    },
+    {
+      "id": "fvWash",
+      "duration": 1.267075,
+      "ended": true
+    },
+    {
+      "id": "fvSow",
+      "duration": 1.476009,
+      "ended": true
+    },
+    {
+      "id": "fvCollect",
+      "duration": 1.209025,
+      "ended": true
+    },
+    {
+      "id": "fvCarry",
+      "duration": 1.220771,
+      "ended": true
+    },
+    {
+      "id": "fvRest",
+      "duration": 1.522041,
+      "ended": true
+    },
+    {
+      "id": "fvField",
+      "duration": 1.522766,
+      "ended": true
+    },
+    {
+      "id": "fvKitchen",
+      "duration": 1.673696,
+      "ended": true
+    },
+    {
+      "id": "fvOne",
+      "duration": 2.172789,
+      "ended": true
+    },
+    {
+      "id": "fvTwo",
+      "duration": 1.52263,
+      "ended": true
+    },
+    {
+      "id": "fvGrowerPlan",
+      "duration": 3.368435,
+      "ended": true
+    },
+    {
+      "id": "fvCookPlan",
+      "duration": 4.587755,
+      "ended": true
+    },
+    {
+      "id": "fvMorning",
+      "duration": 1.673696,
+      "ended": true
+    },
+    {
+      "id": "fvEvening",
+      "duration": 1.672971,
+      "ended": true
+    },
+    {
+      "id": "fvBegin",
+      "duration": 1.83619,
+      "ended": true
+    }
+  ],
+  "openingRequests": 2640,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "humanReview": "pending",
+  "normalJourney": "pending",
+  "scope": "Six Farm Village places and routine controls, not the complete Farmland world or a learning outcome."
+}

@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoFarmVillageChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('farmVillage:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.farmVillagePassed;},
     resetDemoCouncilChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('council:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.councilPassed;},
     resetDemoEveningChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('evening:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.eveningPassed;},
     resetDemoExchangeChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('exchange:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.exchangePassed;},
@@ -97,3 +98,5 @@ export const {resetDemoEveningChecks}=demoSlice.actions;
 export const {resetDemoCouncilChecks}=demoSlice.actions;
 
 export const {resetDemoMarketScholarChecks}=demoSlice.actions;
+
+export const {resetDemoFarmVillageChecks}=demoSlice.actions;

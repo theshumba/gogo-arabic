@@ -1,0 +1,325 @@
+{
+  "buildVersion": "5ce7359a7d7d",
+  "entries": 31,
+  "newWordModels": 13,
+  "originalDialogueModels": 18,
+  "voice": "installed macOS Majed development placeholder",
+  "nativeHumanRecording": false,
+  "review": "pending-native-review",
+  "initialSandboxBuild": "amalWork generated zero samples; existing files preserved; installed local voice succeeded with macOS service access",
+  "files": {
+    "amalWork": {
+      "file": "amalWork.wav",
+      "sha256": "8c3b1dd795fc6715e394e7edadb2d976d8e38cd1d8ee2c44fb9c0e7b1c89270a",
+      "bytes": 36410
+    },
+    "aamal": {
+      "file": "aamal.wav",
+      "sha256": "ea9ab413917c88b4f77a2c456ee962c67cf65f83c7391322e56cf1d3b02864d7",
+      "bytes": 29748
+    },
+    "abda": {
+      "file": "abda.wav",
+      "sha256": "6ce6f082cfb57a382d05e1888ae8ccd9936b583b8441af98f90589c4ee07b77e",
+      "bytes": 26680
+    },
+    "aghsil": {
+      "file": "aghsil.wav",
+      "sha256": "e4f55bde5646158614a3716e8b247e79b6f74e404f6a00cf91ebfd6dbbad6976",
+      "bytes": 30772
+    },
+    "azra": {
+      "file": "azra.wav",
+      "sha256": "db6bdb40d1b073cf9ef7eb3bb763a7096795882f23296317197e73efc49c4d72",
+      "bytes": 29752
+    },
+    "ajma": {
+      "file": "ajma.wav",
+      "sha256": "e365e5cc0dd847124dd29d20a441dbb520522009701ef99719e97a897d7f539e",
+      "bytes": 28728
+    },
+    "ahmil": {
+      "file": "ahmil.wav",
+      "sha256": "04aab0f1c5d761d34828115186a939493b8e2f2501c79695248c9a92f3885edb",
+      "bytes": 29234
+    },
+    "artah": {
+      "file": "artah.wav",
+      "sha256": "b50c3cf7904044addd8c2429de9c3e1cf8752ecacc0505524e4f35797c665813",
+      "bytes": 38958
+    },
+    "adaa": {
+      "file": "adaa.wav",
+      "sha256": "a47ff1f4f6b72f6bfbca6ce63b1babb96195737c055752c210f3acba6da61828",
+      "bytes": 28204
+    },
+    "haql": {
+      "file": "haql.wav",
+      "sha256": "34127186a9715b8e148b7b60942a77b042e4c0a1b8b55fbed69ddc2e26321eca",
+      "bytes": 37516
+    },
+    "badhra": {
+      "file": "badhra.wav",
+      "sha256": "8738e3c0bfca51ea755dba7ae38ef1184bbd8675cbf1f34c10c552a1573e2b55",
+      "bytes": 27982
+    },
+    "turab": {
+      "file": "turab.wav",
+      "sha256": "ec5e3ef59a2c2e07a5edab8f8b5f1337d6fdc53a56348e634d5ac497f6b14e81",
+      "bytes": 36284
+    },
+    "khutwa": {
+      "file": "khutwa.wav",
+      "sha256": "f2bad0805efeed0ef2a3e89055116319550f842375b67cec062498cb2a9466fc",
+      "bytes": 32228
+    },
+    "fvFirst": {
+      "file": "fvFirst.wav",
+      "sha256": "a8d49f8b82aced67b9a94def4c8be8021ac3adf18911ed74917f5a33fbd86728",
+      "bytes": 80184
+    },
+    "fvNext": {
+      "file": "fvNext.wav",
+      "sha256": "1564fa39c5186c7cf6c7e1d27cf55941c5c972fc7993e9c11facfe0183535df9",
+      "bytes": 100112
+    },
+    "fvWhere": {
+      "file": "fvWhere.wav",
+      "sha256": "fa704eae248917e570137fa9f271fe7f7968ce94da893e4807adfd359fd98be4",
+      "bytes": 52790
+    },
+    "fvCount": {
+      "file": "fvCount.wav",
+      "sha256": "59f23e71c4ed5c761d8b51f7ddfc7b461407b5476b646222f3f85c6709241841",
+      "bytes": 84256
+    },
+    "fvWash": {
+      "file": "fvWash.wav",
+      "sha256": "d38e7e12b09d990921b32a98dacd193bb278b904f693357c2da9070134e8b012",
+      "bytes": 59974
+    },
+    "fvSow": {
+      "file": "fvSow.wav",
+      "sha256": "3641f9f95e131fe8c65fe1443f81da40c70ec922f5b0c8a09d3401971880832b",
+      "bytes": 69188
+    },
+    "fvCollect": {
+      "file": "fvCollect.wav",
+      "sha256": "ad16aacd1d2b645bcf764114a679c2bd42bc324ed8b3d181c8123732e5d8dfb9",
+      "bytes": 57414
+    },
+    "fvCarry": {
+      "file": "fvCarry.wav",
+      "sha256": "06301f7cc7ff1f9cf3b479834da25e4e14a12c65f7fa774a787de510b727e664",
+      "bytes": 57932
+    },
+    "fvRest": {
+      "file": "fvRest.wav",
+      "sha256": "b3357ccdc725e6af590704afb41aad603bc7386dcb30b07552c1a33b077a3c15",
+      "bytes": 71218
+    },
+    "fvField": {
+      "file": "fvField.wav",
+      "sha256": "f6b75b2ea55a3ea5d02cb1768445e6c225817b72f06501c2008648705c2c1728",
+      "bytes": 71250
+    },
+    "fvKitchen": {
+      "file": "fvKitchen.wav",
+      "sha256": "1d9d9f2204ca98e6f0f9f1353ef8986452dc7c90d085e95d7824452c053fa60a",
+      "bytes": 77906
+    },
+    "fvOne": {
+      "file": "fvOne.wav",
+      "sha256": "7b67223a80589172a69d9b46e3447ac4dbf6e10edd1e4e1eb32542b9c84255ee",
+      "bytes": 99916
+    },
+    "fvTwo": {
+      "file": "fvTwo.wav",
+      "sha256": "1f19865c0d926002b10b8d2109556412057dfeef058996fdfdea7addd0d9c43f",
+      "bytes": 71244
+    },
+    "fvGrowerPlan": {
+      "file": "fvGrowerPlan.wav",
+      "sha256": "eee04a5b8a0e30269063c266f83fed61cdb7b3992b5dfdeedc58d36185b8ea4a",
+      "bytes": 152644
+    },
+    "fvCookPlan": {
+      "file": "fvCookPlan.wav",
+      "sha256": "7b361240c089ea21b0433c523ca4a8952c780573039429bbdaa1f2c3674bd875",
+      "bytes": 206416
+    },
+    "fvMorning": {
+      "file": "fvMorning.wav",
+      "sha256": "c9fc0ffb85e7c8aad400de629a05e562f698b9888d86faa6889f493fd7f15199",
+      "bytes": 77906
+    },
+    "fvEvening": {
+      "file": "fvEvening.wav",
+      "sha256": "b37dcffa83ff86889cfd2bd69bcd251e1e3749799f829fa518eb31b995bf887e",
+      "bytes": 77874
+    },
+    "fvBegin": {
+      "file": "fvBegin.wav",
+      "sha256": "322e29f14d33eb8d3e3e51b4fc332179dce7a6801e71f3a1b044b8425daaf16f",
+      "bytes": 85072
+    }
+  },
+  "actualMutedFirefoxDecodeAndEnd": [
+    {
+      "id": "amalWork",
+      "duration": 0.732744,
+      "ended": true
+    },
+    {
+      "id": "aamal",
+      "duration": 0.581678,
+      "ended": true
+    },
+    {
+      "id": "abda",
+      "duration": 0.512109,
+      "ended": true
+    },
+    {
+      "id": "aghsil",
+      "duration": 0.604898,
+      "ended": true
+    },
+    {
+      "id": "azra",
+      "duration": 0.581769,
+      "ended": true
+    },
+    {
+      "id": "ajma",
+      "duration": 0.558549,
+      "ended": true
+    },
+    {
+      "id": "ahmil",
+      "duration": 0.570023,
+      "ended": true
+    },
+    {
+      "id": "artah",
+      "duration": 0.790522,
+      "ended": true
+    },
+    {
+      "id": "adaa",
+      "duration": 0.546667,
+      "ended": true
+    },
+    {
+      "id": "haql",
+      "duration": 0.757823,
+      "ended": true
+    },
+    {
+      "id": "badhra",
+      "duration": 0.541633,
+      "ended": true
+    },
+    {
+      "id": "turab",
+      "duration": 0.729887,
+      "ended": true
+    },
+    {
+      "id": "khutwa",
+      "duration": 0.637914,
+      "ended": true
+    },
+    {
+      "id": "fvFirst",
+      "duration": 1.725351,
+      "ended": true
+    },
+    {
+      "id": "fvNext",
+      "duration": 2.177234,
+      "ended": true
+    },
+    {
+      "id": "fvWhere",
+      "duration": 1.104172,
+      "ended": true
+    },
+    {
+      "id": "fvCount",
+      "duration": 1.817687,
+      "ended": true
+    },
+    {
+      "id": "fvWash",
+      "duration": 1.267075,
+      "ended": true
+    },
+    {
+      "id": "fvSow",
+      "duration": 1.476009,
+      "ended": true
+    },
+    {
+      "id": "fvCollect",
+      "duration": 1.209025,
+      "ended": true
+    },
+    {
+      "id": "fvCarry",
+      "duration": 1.220771,
+      "ended": true
+    },
+    {
+      "id": "fvRest",
+      "duration": 1.522041,
+      "ended": true
+    },
+    {
+      "id": "fvField",
+      "duration": 1.522766,
+      "ended": true
+    },
+    {
+      "id": "fvKitchen",
+      "duration": 1.673696,
+      "ended": true
+    },
+    {
+      "id": "fvOne",
+      "duration": 2.172789,
+      "ended": true
+    },
+    {
+      "id": "fvTwo",
+      "duration": 1.52263,
+      "ended": true
+    },
+    {
+      "id": "fvGrowerPlan",
+      "duration": 3.368435,
+      "ended": true
+    },
+    {
+      "id": "fvCookPlan",
+      "duration": 4.587755,
+      "ended": true
+    },
+    {
+      "id": "fvMorning",
+      "duration": 1.673696,
+      "ended": true
+    },
+    {
+      "id": "fvEvening",
+      "duration": 1.672971,
+      "ended": true
+    },
+    {
+      "id": "fvBegin",
+      "duration": 1.83619,
+      "ended": true
+    }
+  ],
+  "qualifiedAudioReview": "pending"
+}

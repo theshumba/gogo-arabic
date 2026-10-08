@@ -1,3 +1,5 @@
+import {rememberFarmVillage} from './openingSlice.js';
+import {freshFarmVillage,applyFarmVillageEvent,farmVillageOrder,FARM_VILLAGE_TALK_WORDS,FARM_VILLAGE_READING,writtenFarmVillageReply} from '../../data/oasis/farmVillage.js';
 import {rememberCouncil} from './openingSlice.js';
 import {freshCouncil,applyCouncilEvent,councilOrder,councilSpeaker,COUNCIL_TALK_WORDS,COUNCIL_READING,writtenCouncilReply} from '../../data/oasis/council.js';
 import {freshEvening,applyEveningEvent,eveningOrder,EVENING_READING,writtenEveningReply} from '../../data/oasis/evening.js';
@@ -43,6 +45,8 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  farmVillageEvent(state,{payload}) {applyFarmVillageEvent(state.farmVillage??=freshFarmVillage(),payload,IS_DEMO);},
+  resetDemoFarmVillage(state) {if(IS_DEMO){state.farmVillage=freshFarmVillage();state.campaign.arrivals=state.campaign.arrivals.filter(w=>w!=='farmland');}},
   councilEvent(state,{payload}) {applyCouncilEvent(state.council??=freshCouncil(),payload,IS_DEMO);},
   resetDemoCouncil(state) {if(IS_DEMO)state.council=freshCouncil();},
   eveningEvent(state,{payload}) {applyEveningEvent(state.evening??=freshEvening(),payload,IS_DEMO);},
@@ -391,6 +395,7 @@ export const campaignCommand=(event)=>(dispatch,getState)=>{
   if(event?.type==='page'&&event.world==='ancient_library'&&o.map==='archivestudy'&&(IS_DEMO||o.facts.libraryMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='meet'&&event.world==='desert_marketplace'&&o.map==='contractroom')dispatch(slice.actions.campaignEvent({type:'meet',world:event.world}));
   if(event?.type==='page'&&event.world==='desert_marketplace'&&o.map==='contractroom'&&(IS_DEMO||o.facts.marketMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
+  if(event?.type==='arrive'&&event.world==='farmland'&&o.map==='farmsquare'&&(IS_DEMO||o.facts.marketMasterPassed&&c.pages.includes('desert_marketplace')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
   if(event?.type==='arrive'&&event.world==='desert_marketplace'&&o.map==='marketarrival'&&(IS_DEMO||o.facts.libraryMasterPassed&&c.pages.includes('ancient_library')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
   if(event?.type==='arrive'&&event.world==='ancient_library'&&o.map==='librarycourt'&&(IS_DEMO||c.pages.includes('oasis_village')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
 };
@@ -652,3 +657,26 @@ export const councilCommand=event=>(dispatch,getState)=>{
 export const {resetDemoCouncil}=slice.actions;
 
 export const {resetDemoMarketScholar}=slice.actions;
+
+export const {resetDemoFarmVillage}=slice.actions;
+export const farmVillageCommand=event=>(dispatch,getState)=>{
+ const state=getState(),o=IS_DEMO?state.demo.opening:state.opening,s=state.oasisJourney.farmVillage||freshFarmVillage();
+ if(!event||!IS_DEMO&&(!o.facts.marketMasterPassed||!state.oasisJourney.campaign.pages.includes('desert_marketplace')))return;
+ const taught=ids=>IS_DEMO||ids.every(id=>o.words[id]?.taughtAt),request=farmVillageOrder(s),r=FARM_VILLAGE_READING.find(r=>r.id===event.id);let allowed=false;
+ if(['start','report'].includes(event.type)&&o.map==='farmsquare')allowed=true;
+ if(event.type==='inspect'&&({wash:'toolshed',seeds:'toolshed',prepared:'fieldlane',mature:'fieldlane'})[event.id]===o.map)allowed=true;
+ if(['hear','help','model','replay','answer'].includes(event.type)&&request&&o.map===request.map&&taught(FARM_VILLAGE_TALK_WORDS))allowed=true;
+ if(event.type==='wash'&&o.map==='toolshed'&&taught(['aghsil','maa','salla','num_2']))allowed=true;
+ if(event.type==='sow'&&o.map==='fieldlane'&&taught(['azra','badhra','turab','haql']))allowed=true;
+ if(['harvest','load'].includes(event.type)&&o.map==='fieldlane'&&taught(['ajma','ahmil','jazar','salla','num_2']))allowed=true;
+ if(['stock','prepare'].includes(event.type)&&o.map==='farmkitchen'&&taught(['ahmil','jazar','salla','num_2']))allowed=true;
+ if(event.type==='return'&&({grower:'farmsquare',shed:'toolshed',field:'fieldlane',kitchen:'farmkitchen'})[event.id]===o.map)allowed=true;
+ if(['reading-model','reading'].includes(event.type)&&o.map==='farmneighbour'&&r&&taught(r.words))allowed=true;
+ if(event.type==='personal'&&o.map==='farmhouse'&&taught(['aamal','artah','sabahTime','masa']))allowed=true;
+ if(event.type==='discover'&&o.map==='farmneighbour')allowed=true;
+ if(event.type==='skip'&&IS_DEMO)allowed=true;
+ if(!allowed)return;
+ const canonical=event.type==='answer'?{type:'answer',id:event.id,turn:event.turn,selected:event.mode==='written'?writtenFarmVillageReply(s,event.text,NATIVE_WORDS):event.selected,mode:event.mode,token:event.token,at:event.at}:event;
+ dispatch(slice.actions.farmVillageEvent(canonical));const next=getState().oasisJourney.farmVillage;
+ if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberFarmVillage());
+};

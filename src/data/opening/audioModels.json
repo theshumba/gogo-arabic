@@ -1,4 +1,252 @@
 {
+  "amalWork": {
+    "file": "amalWork.wav",
+    "ar": "عَمَلٌ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma عمل; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "aamal": {
+    "file": "aamal.wav",
+    "ar": "أَعْمَلُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma عمل; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "abda": {
+    "file": "abda.wav",
+    "ar": "أَبْدَأُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma بدأ; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "aghsil": {
+    "file": "aghsil.wav",
+    "ar": "أَغْسِلُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma غسل; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "azra": {
+    "file": "azra.wav",
+    "ar": "أَزْرَعُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma زرع; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ajma": {
+    "file": "ajma.wav",
+    "ar": "أَجْمَعُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma جمع; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ahmil": {
+    "file": "ahmil.wav",
+    "ar": "أَحْمِلُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma حمل; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "artah": {
+    "file": "artah.wav",
+    "ar": "أَرْتَاحُ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma ارتاح; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "adaa": {
+    "file": "adaa.wav",
+    "ar": "أَدَاةٌ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma أداة; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "haql": {
+    "file": "haql.wav",
+    "ar": "حَقْلٌ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma حقل; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "badhra": {
+    "file": "badhra.wav",
+    "ar": "بَذْرَةٌ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma بذرة; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "turab": {
+    "file": "turab.wav",
+    "ar": "تُرَابٌ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma تراب; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khutwa": {
+    "file": "khutwa.wav",
+    "ar": "خَطْوَةٌ",
+    "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma خطوة; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvFirst": {
+    "file": "fvFirst.wav",
+    "ar": "مَا الْخُطْوَةُ الْأُولَى؟",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvNext": {
+    "file": "fvNext.wav",
+    "ar": "مَاذَا تَعْمَلُ بَعْدَ ذَلِكَ؟",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvWhere": {
+    "file": "fvWhere.wav",
+    "ar": "أَيْنَ تَعْمَلُ؟",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvCount": {
+    "file": "fvCount.wav",
+    "ar": "كَمْ سَلَّةً تَحْمِلُ؟",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvWash": {
+    "file": "fvWash.wav",
+    "ar": "أَغْسِلُ السَّلَّةَ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvSow": {
+    "file": "fvSow.wav",
+    "ar": "أَزْرَعُ فِي الْحَقْلِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvCollect": {
+    "file": "fvCollect.wav",
+    "ar": "أَجْمَعُ الْجَزَرَ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvCarry": {
+    "file": "fvCarry.wav",
+    "ar": "أَحْمِلُ السَّلَّةَ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvRest": {
+    "file": "fvRest.wav",
+    "ar": "أَرْتَاحُ فِي الْبَيْتِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvField": {
+    "file": "fvField.wav",
+    "ar": "أَعْمَلُ فِي الْحَقْلِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvKitchen": {
+    "file": "fvKitchen.wav",
+    "ar": "أَعْمَلُ فِي الْمَطْبَخِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvOne": {
+    "file": "fvOne.wav",
+    "ar": "أَحْمِلُ سَلَّةً وَاحِدَةً.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvTwo": {
+    "file": "fvTwo.wav",
+    "ar": "أَحْمِلُ سَلَّتَيْنِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvGrowerPlan": {
+    "file": "fvGrowerPlan.wav",
+    "ar": "أَغْسِلُ السَّلَّةَ، ثُمَّ أَزْرَعُ فِي الْحَقْلِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvCookPlan": {
+    "file": "fvCookPlan.wav",
+    "ar": "أَجْمَعُ الْجَزَرَ، ثُمَّ أَحْمِلُ السَّلَّةَ إِلَى الْمَطْبَخِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvMorning": {
+    "file": "fvMorning.wav",
+    "ar": "أَعْمَلُ فِي الصَّبَاحِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvEvening": {
+    "file": "fvEvening.wav",
+    "ar": "أَرْتَاحُ فِي الْمَسَاءِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fvBegin": {
+    "file": "fvBegin.wav",
+    "ar": "أَبْدَأُ بِغَسْلِ السَّلَّةِ.",
+    "source": "original fictional daily-routine exchange; docs/complete-game/farm-village-next-addition.md",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "ittifaq": {
     "file": "ittifaq.wav",
     "ar": "اِتِّفَاقٌ",

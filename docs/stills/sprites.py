@@ -830,6 +830,18 @@ def _extras(img, pal, direction):
                 px[x, 17] = p
 
 
+# Farm Village workers append native faceless costume variants without altering earlier cast rows.
+for _new,_old,_skin,_head,_farm_extras in [
+    ('farm_naim','rami_provisioner','tan','ghutra',['front','belt']),
+    ('farm_hajar','huda_mender','dark','khimar',['khimar','pin']),
+    ('farm_rahma','duha_planner','deep','shayla',['tail','front']),
+    ('farm_samah','suha_baker','light','hijab',['pin','belt']),
+    ('farm_zubayr','idris_metalworker','medium','turban',['imamah_tail','belt']),
+    ('farm_ashraf','harun_grainkeeper','dark','kufi',['pattern','belt']),
+]:
+    G_CAST[_new]=dict(G_CAST.get(_old) or CAST[_old],skin=_skin,head=_head,extras=_farm_extras)
+    CAST.setdefault(_new,G_CAST[_new])
+
 def cast_sprite(key, direction):
     """Return a 16x24 RGBA image in our own redrawn style."""
     pal = _pal(key)

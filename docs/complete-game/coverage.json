@@ -1716,8 +1716,139 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "116 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market and Trade Council, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "122 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council and Farm Village, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
+      {
+        "id": "farmland:village:farm-square",
+        "districtId": "farmland:village",
+        "people": [
+          "naimfarmer"
+        ],
+        "portals": [
+          {
+            "id": "farm-village-farmhouse-front:door:14",
+            "to": "farmland:village:farmhouse"
+          },
+          {
+            "id": "farm-village-kitchen-front:door:52",
+            "to": "farmland:village:shared-kitchen"
+          },
+          {
+            "id": "farm-village-shed-front:door:14",
+            "to": "farmland:village:tool-shed"
+          },
+          {
+            "id": "farm-village-neighbour-front:door:52",
+            "to": "farmland:village:neighbour-home"
+          },
+          {
+            "id": "farm-village-market-return",
+            "to": "desert_marketplace:agreement:farmland-road"
+          },
+          {
+            "id": "farm-village-fields-path",
+            "to": "farmland:village:field-lane"
+          }
+        ],
+        "supports": [
+          "farm-village-study-table:farmsquare"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:village:field-lane",
+        "districtId": "farmland:village",
+        "people": [
+          "hajarfieldkeeper"
+        ],
+        "portals": [
+          {
+            "id": "farm-village-square-return",
+            "to": "farmland:village:farm-square"
+          }
+        ],
+        "supports": [
+          "farm-village-study-table:fieldlane"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:village:farmhouse",
+        "districtId": "farmland:village",
+        "people": [
+          "rahmahouseholder"
+        ],
+        "portals": [
+          {
+            "id": "farm-village-farmhouse-return",
+            "to": "farmland:village:farm-square"
+          }
+        ],
+        "supports": [
+          "farm-village-personal-table",
+          "farm-village-study-table:farmhouse"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:village:shared-kitchen",
+        "districtId": "farmland:village",
+        "people": [
+          "samahcook"
+        ],
+        "portals": [
+          {
+            "id": "farm-village-kitchen-return",
+            "to": "farmland:village:farm-square"
+          }
+        ],
+        "supports": [
+          "farm-village-study-table:farmkitchen"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:village:tool-shed",
+        "districtId": "farmland:village",
+        "people": [
+          "zubayrtoolkeeper"
+        ],
+        "portals": [
+          {
+            "id": "farm-village-shed-return",
+            "to": "farmland:village:farm-square"
+          }
+        ],
+        "supports": [
+          "farm-village-study-table:toolshed"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:village:neighbour-home",
+        "districtId": "farmland:village",
+        "people": [
+          "ashrafneighbour"
+        ],
+        "portals": [
+          {
+            "id": "farm-village-neighbour-return",
+            "to": "farmland:village:farm-square"
+          }
+        ],
+        "supports": [
+          "farm-village-discovery-table",
+          "farm-village-reading-table",
+          "farm-village-study-table:farmneighbour"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
       {
         "id": "oasis_village:palm_village:home-bedroom",
         "districtId": "oasis_village:palm_village",
@@ -4413,6 +4544,10 @@
           {
             "id": "council-trade-return",
             "to": "desert_marketplace:agreement:trade-road"
+          },
+          {
+            "id": "farm-village-arrival-path",
+            "to": "farmland:village:farm-square"
           }
         ],
         "supports": [
@@ -4426,10 +4561,10 @@
     ],
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "590 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "621 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -4730,9 +4865,44 @@
       "beginnerNormalEvidence": "docs/complete-game/market-scholar-beginner-evidence.json",
       "readerNormalEvidence": "docs/complete-game/market-scholar-reader-evidence.json",
       "normalProfiles": "beginner listening, combined letter-aware reading and reader continuations passed; earlier five-district progress/teaching explicit fixture; controlled models/clock",
-      "nativeFarmlandRoute": false,
+      "nativeFarmlandRoute": "six Farm Village places and guarded road; full world unfinished",
       "regionalLifeComplete": false,
       "humanReview": "pending",
+      "releaseReady": false
+    },
+    "farmVillage": {
+      "source": "src/data/oasis/farmVillagePlaces.js",
+      "story": "src/data/oasis/farmVillage.js",
+      "curriculum": "src/data/oasis/farmVillageCurriculum.js",
+      "sourcePresent": true,
+      "ownerDemoPlayable": true,
+      "normalJourney": "fresh reader in progress; beginner and letter-aware pending",
+      "places": 6,
+      "districtWords": 20,
+      "newDefinitions": 13,
+      "reusedWords": 7,
+      "developmentModels": 31,
+      "save": "bounded additive oasisJourney.farmVillage; older backups default it; canonical replies only and derived finite stock",
+      "entry": "actual Marketplace master pass and owned third page, independent demo",
+      "activities": [
+        "four physical station inspections",
+        "fourteen heard daily-routine turns and two actual repeats",
+        "two familiar written confirmations before current help",
+        "washing two baskets before finite sowing",
+        "separate already mature crop harvested into two baskets",
+        "native held baskets and conserved kitchen preparation",
+        "four supported verb examples, remembered returns, discovery and changeable card",
+        "strict trial and independent demo skips/reset"
+      ],
+      "buildEvidence": "docs/complete-game/farm-village-build-evidence.json",
+      "audioEvidence": "docs/complete-game/farm-village-audio-evidence.json",
+      "artEvidence": "docs/complete-game/farm-village-art-evidence.json",
+      "reviewedWords": 0,
+      "remaining": [
+        "fresh normal journeys and complete-place regression",
+        "other five Farmland districts, 120-word bank, scholar/page and regional life",
+        "qualified/native, owner and learner/device/controller/duration/transfer review"
+      ],
       "releaseReady": false
     },
     "council": {
@@ -4768,7 +4938,7 @@
       "letterAwareEvidence": "docs/complete-game/council-letters-evidence.json",
       "constructionEvidence": "docs/complete-game/council-source-evidence.json",
       "remaining": [
-        "native Farmland route and full regional life",
+        "full Farmland world and regional life",
         "qualified/native, owner and real learner review"
       ],
       "releaseReady": false
@@ -5158,7 +5328,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "116 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "122 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

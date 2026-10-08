@@ -14,7 +14,7 @@ export function applyCampaignEvent(state,event){
     if(!state.met.includes(event.world))state.met.push(event.world);
     if(!state.pages.includes(event.world))state.pages.push(event.world);
   }
-  if(event.type==='arrive'&&['ancient_library','desert_marketplace'].includes(event.world)&&!state.arrivals.includes(event.world))state.arrivals.push(event.world);
+  if(event.type==='arrive'&&['ancient_library','desert_marketplace','farmland'].includes(event.world)&&!state.arrivals.includes(event.world))state.arrivals.push(event.world);
 }
 export function validateCampaignJourney(value){
   if(value===undefined)return freshCampaignJourney();
@@ -22,7 +22,7 @@ export function validateCampaignJourney(value){
   if(!value||typeof value!=='object')fail();
   const out={};
   for(const key of ['met','pages','arrivals']){
-    const allowed=key==='arrivals'?['ancient_library','desert_marketplace']:['oasis_village','ancient_library','desert_marketplace'];
+    const allowed=key==='arrivals'?['ancient_library','desert_marketplace','farmland']:['oasis_village','ancient_library','desert_marketplace'];
     if(!Array.isArray(value[key])||value[key].length>allowed.length||new Set(value[key]).size!==value[key].length||value[key].some(id=>!allowed.includes(id)))fail();
     out[key]=[...value[key]];
   }

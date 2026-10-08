@@ -1502,42 +1502,60 @@
       "zoneId": "farmland",
       "districtId": "farmland:village",
       "purpose": "Follow a daily routine and explain which task needs doing next",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillagePlaces.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:village:field-lane",
       "zoneId": "farmland",
       "districtId": "farmland:village",
       "purpose": "Support follow a daily routine and explain which task needs doing next at field lane",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillagePlaces.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:village:farmhouse",
       "zoneId": "farmland",
       "districtId": "farmland:village",
       "purpose": "Support follow a daily routine and explain which task needs doing next at farmhouse",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillagePlaces.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:village:shared-kitchen",
       "zoneId": "farmland",
       "districtId": "farmland:village",
       "purpose": "Support follow a daily routine and explain which task needs doing next at shared kitchen",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillagePlaces.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:village:tool-shed",
       "zoneId": "farmland",
       "districtId": "farmland:village",
       "purpose": "Support follow a daily routine and explain which task needs doing next at tool shed",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillagePlaces.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:village:neighbour-home",
       "zoneId": "farmland",
       "districtId": "farmland:village",
       "purpose": "Support follow a daily routine and explain which task needs doing next at neighbour home",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillagePlaces.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false
     },
     {
       "id": "farmland:water:canal-junction",
@@ -3256,41 +3274,6 @@
       "kind": "world-connection"
     },
     {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:field-lane",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:farmhouse",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:shared-kitchen",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:tool-shed",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:neighbour-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
       "from": "farmland:water:canal-junction",
       "to": "farmland:water:channel-route",
       "return": true,
@@ -3324,13 +3307,6 @@
       "return": true,
       "kind": "local-door-or-path",
       "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:water:canal-junction",
-      "normalRequires": "farmland:village:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
     },
     {
       "from": "farmland:orchard:orchard-gate",
@@ -8445,6 +8421,178 @@
       "safeEntry": "see-actual-native-portals",
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:farmhouse",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-farmhouse-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:shared-kitchen",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-kitchen-front:door:52",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:tool-shed",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-shed-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:neighbour-home",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-neighbour-front:door:52",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "desert_marketplace:agreement:farmland-road",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-market-return",
+      "arrival": {
+        "x": 60,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:field-lane",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-fields-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:field-lane",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-square-return",
+      "arrival": {
+        "x": 65,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farmhouse",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-farmhouse-return",
+      "arrival": {
+        "x": 14,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:shared-kitchen",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-kitchen-return",
+      "arrival": {
+        "x": 52,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:tool-shed",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-shed-return",
+      "arrival": {
+        "x": 14,
+        "y": 40,
+        "dir": "down"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:neighbour-home",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-neighbour-return",
+      "arrival": {
+        "x": 52,
+        "y": 40,
+        "dir": "down"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:agreement:farmland-road",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "actual shared collision and affected reachability checks",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "normalRequires": [
+        "marketMasterPassed"
+      ],
+      "normalRequiresPage": "desert_marketplace"
     }
   ],
   "storyDependencies": [
@@ -9115,7 +9263,7 @@
       "nativeSource": "src/data/oasis/districtTrials.js",
       "languageReview": "pending",
       "regionalStoryComplete": false,
-      "nextWorldNativeConnected": false
+      "nextWorldNativeConnected": "six Farm Village places; full Farmland unfinished"
     },
     {
       "id": "farmland:village:trial",
@@ -9136,7 +9284,14 @@
         "record": "farmland:village:demo-trial",
         "open": "farmland:water"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeFact": "farmVillagePassed",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "normalPrerequisites": [
+        "marketMasterPassed",
+        "farmVillageReady"
+      ],
+      "nextDistrictNativeConnected": false
     },
     {
       "id": "farmland:village:story",
@@ -9145,7 +9300,11 @@
       "arabicTask": "daily actions",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeSource": "src/data/oasis/farmVillage.js",
+      "save": "oasisJourney.farmVillage",
+      "evidence": "docs/complete-game/farm-village-build-evidence.json",
+      "normalJourney": "reader in progress; other profiles pending"
     },
     {
       "id": "farmland:water:trial",

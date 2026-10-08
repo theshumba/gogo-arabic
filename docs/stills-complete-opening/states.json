@@ -4614,5 +4614,561 @@
         "attempts": []
       }
     }
+  },
+  "farm-village-sown": {
+    "map": "fieldlane",
+    "player": {
+      "x": 32,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "talking",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [],
+        "carried": false,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-seeds-used": {
+    "map": "toolshed",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "talking",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [],
+        "carried": false,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-first-harvest": {
+    "map": "fieldlane",
+    "player": {
+      "x": 32,
+      "y": 20,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "gathering",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north"
+        ],
+        "carried": false,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-one-empty-basket": {
+    "map": "toolshed",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "gathering",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north"
+        ],
+        "carried": false,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-stocked": {
+    "map": "farmkitchen",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "stocked",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": false,
+        "stocked": true,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-prepared": {
+    "map": "farmkitchen",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "reported",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": false,
+        "stocked": true,
+        "prepared": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-reported": {
+    "map": "farmsquare",
+    "player": {
+      "x": 32,
+      "y": 25,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "reported",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": false,
+        "stocked": true,
+        "prepared": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-evening-card": {
+    "map": "farmhouse",
+    "player": {
+      "x": 14,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "idle",
+        "inspected": [],
+        "confirmed": [],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": false,
+        "sown": [],
+        "harvested": [],
+        "carried": false,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "evening",
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-village-carry-up": {
+    "map": "fieldlane",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "carrying",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": true,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingFarm": true
+  },
+  "farm-village-carry-down": {
+    "map": "fieldlane",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "carrying",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": true,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingFarm": true
+  },
+  "farm-village-carry-left": {
+    "map": "fieldlane",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "carrying",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": true,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingFarm": true
+  },
+  "farm-village-carry-right": {
+    "map": "fieldlane",
+    "player": {
+      "x": 32,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "farmVillage": {
+        "phase": "carrying",
+        "inspected": [
+          "wash",
+          "seeds",
+          "prepared",
+          "mature"
+        ],
+        "confirmed": [
+          "grower",
+          "cook"
+        ],
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "washed": true,
+        "sown": [
+          "north",
+          "south"
+        ],
+        "harvested": [
+          "north",
+          "south"
+        ],
+        "carried": true,
+        "stocked": false,
+        "prepared": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingFarm": true
   }
 }
