@@ -5181,6 +5181,26 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "harvestPreparation": {
+      "guidance": "docs/complete-game/farm-harvest-next-addition.md",
+      "lexicalDraft": "docs/complete-game/harvest-content-draft.json",
+      "priorDistinctRegionalWords": 86,
+      "candidateNewDefinitions": 14,
+      "unchangedDistrictReuses": 6,
+      "unchangedSupplementalRegionalReuses": 20,
+      "plannedDistrictWords": 20,
+      "plannedRegionalWords": 120,
+      "plannedPlaces": 6,
+      "nativeWordsRegistered": false,
+      "newVoicesGenerated": false,
+      "newPlacesBuilt": false,
+      "playerPanelsConnected": false,
+      "newTrialConnected": false,
+      "newScholarOrFourthPage": false,
+      "browserJourneyRecorded": false,
+      "qualifiedNativeReview": "pending",
+      "releaseReady": false
+    },
     "farmWorkshops": {
       "source": "src/data/oasis/farmWorkshopsPlaces.js",
       "player": "src/components/Opening/FarmWorkshopsMoment.jsx",
@@ -5211,11 +5231,13 @@
       "publicDemoBrowserJourney": true,
       "normalProfiles": {
         "reader": "passed",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "passed",
+        "beginner": "passed"
       },
       "normalProfileEvidence": [
-        "docs/complete-game/farm-workshops-reader-evidence.json"
+        "docs/complete-game/farm-workshops-reader-evidence.json",
+        "docs/complete-game/farm-workshops-letters-evidence.json",
+        "docs/complete-game/farm-workshops-beginner-evidence.json"
       ],
       "normalEvidence": "docs/complete-game/farm-workshops-reader-evidence.json",
       "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",

@@ -1,0 +1,269 @@
+{
+  "browser": "Firefox",
+  "profile": "letters",
+  "earlierCampaignExplicitFixture": true,
+  "actualEarlierAnimalCarePassRetained": true,
+  "earlierAnimalCareSource": "/tmp/gogo-animal-care-letters/trial-state.json",
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "turns": [
+    {
+      "id": "mill",
+      "turn": 0,
+      "reply": "fwCarryWheat"
+    },
+    {
+      "id": "mill",
+      "turn": 1,
+      "reply": "fwFromStore"
+    },
+    {
+      "id": "mill",
+      "turn": 2,
+      "reply": "fwMillFirst"
+    },
+    {
+      "id": "mill",
+      "turn": 3,
+      "reply": "dpRepeat"
+    },
+    {
+      "id": "mill",
+      "turn": 4,
+      "reply": "fwMillWork"
+    },
+    {
+      "id": "mill",
+      "turn": 5,
+      "reply": "fwFlourDestination"
+    },
+    {
+      "id": "mill",
+      "turn": 6,
+      "reply": "fwMillFirst"
+    },
+    {
+      "id": "joinery",
+      "turn": 0,
+      "reply": "fwCarryBoards"
+    },
+    {
+      "id": "joinery",
+      "turn": 1,
+      "reply": "fwFromJoinery"
+    },
+    {
+      "id": "joinery",
+      "turn": 2,
+      "reply": "fwJoinFirst"
+    },
+    {
+      "id": "joinery",
+      "turn": 3,
+      "reply": "dpRepeat"
+    },
+    {
+      "id": "joinery",
+      "turn": 4,
+      "reply": "fwJoinWork"
+    },
+    {
+      "id": "joinery",
+      "turn": 5,
+      "reply": "fwTrayDestination"
+    },
+    {
+      "id": "joinery",
+      "turn": 6,
+      "reply": "fwJoinFirst"
+    }
+  ],
+  "production": [
+    {
+      "id": "mill",
+      "placedMinute": 1785,
+      "partialProgress": 1,
+      "finishedMinute": 1788
+    },
+    {
+      "id": "joinery",
+      "placedMinute": 1838,
+      "partialProgress": 1,
+      "finishedMinute": 1841
+    }
+  ],
+  "twoActualRepetitions": true,
+  "twoFamiliarWrites": true,
+  "twoFiniteInputsAndProducedOutputs": true,
+  "actualClockProductionAndPartialReload": true,
+  "wrongMaterialAndRecipientRecovery": true,
+  "sourceReservationAndCargoReload": true,
+  "fourSupportedReadingsReturnsDiscoveryAndChangeableCard": true,
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "partialConversationReservationInputProductionOutputReloadAndPublicBackupRestore": true,
+  "actualAnimalPassAndPageRoadGatesNormalDoorsAndReturn": true,
+  "oneWheatParcelTwoPlanksAndMatchingOutputsConserved": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceCheckpoint": "f9ef18e459b2a4cb7e8c412952891e3d4fb7a288",
+  "driverExitCode": 0,
+  "wordBank": {
+    "newDefinitions": 10,
+    "unchangedReuses": 10,
+    "distinctNativeDefinitions": 329
+  },
+  "scope": "One fresh disposable Workshop profile inheriting its actual same-profile Animal-care pass and third page: twenty actual lessons, two guarded finite production orders, delayed recalls and perfect trial, physical doors, backup/reloads, pasture return and storage/art recovery. Earlier campaign fixtures remain inherited from earlier proofs. Beginner/letter-aware retain earlier thirty letter-recognition fixtures; reader uses none. Normal media ends and recall time are controlled. Shared production clock advances in the actual world. No human duration, speech or unfamiliar transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "ecb87aceeac90c3b2a8c260833228ef0afff693fc512307a24ad03a7dbadc1d6",
+    "story-state": "ede44bb06bc0450da3331c8392b142a954e5dd407c21a7adb17ba2d0ef0b719c",
+    "trial-state": "ebbab9ad34506e4cb32da0f816bed392f7eaa3ce6f4f2056a1450adc4672ef13",
+    "result": "75180e52f303e990dd41b5b8a9ada1cc0b54333d2dc52458af0ce6b12bb86e02"
+  },
+  "inheritedActualAnimalCareCheckpointHash": "3676723c3d38a2585cd9edac6c468761a025710e32907bf8399eac087d0f229f",
+  "driverLog": {
+    "file": "/tmp/gogo-workshops-letters.log",
+    "sha256": "83527309d29324242c253314b3de70334d9ba7ab262baa6647574149c0a367dd"
+  },
+  "sourceHashes": {
+    "scripts/verify-farm-workshops.mjs": "00c4cacb203055436dd12c350d5ed71df81b6526e05b3dc7131b8b7f7b41968e",
+    "scripts/farm-workshops-production-journey.mjs": "da566feac5aee2b13f2bbb537cd743caac62b09a0f5696d0e0d560b4ea73817d",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "src/components/Opening/FarmWorkshopsMoment.jsx": "a6a6051c4f5fa67f21d4156dc8ea0fe91ffa765c0dd3369e8cf2738df88211de",
+    "src/components/Opening/OpeningWorld.jsx": "64c71ed3d8c0659b439ae3ec6b4486796c201845508916e073580b57131f684d",
+    "src/game/scenes/OpeningScene.js": "6ef125409c6db70e3e538a2e60127ef5fc2cb2e3210e18bcbe968b914fba45b3",
+    "src/game/systems/FarmWorkshopsWorkers.js": "ecaad56c64de16095fa8796003a88cf4270e264582f22e509f505c772ab02b13",
+    "src/store/slices/oasisJourneySlice.js": "fc54bf02ee9c65282e7e5bbce16bdfbdeca83e6c362d9369d1f2e6f4a08a51f5",
+    "src/store/slices/openingSlice.js": "c09e53621ff85f2db18bb9480718ae175f0a523258aeff6c1c703ea5261c1144",
+    "src/store/slices/demoSlice.js": "25aeaf8627eb64d8a21630b8b9334c263afe62ad2d84b8219d5383bea2c8d529",
+    "src/data/oasis/farmWorkshops.js": "dea9f75e66b469d0a44e7d9902ef5f8e171e0ec526ed483ad4bfe88e6ebd12ed",
+    "src/data/oasis/farmWorkshopsCurriculum.js": "65c9c548f629c11143e83331b7bb41191387f4c4b679cb6450e64d3b9ebdf2d4",
+    "src/data/oasis/farmWorkshopsCommands.js": "157270accb89717204f2354b70723fcfb0e41e0f512476ca157cdf5dd99103a1",
+    "src/data/oasis/farmWorkshopsWork.js": "9e1b4e614f9b91d17e2334f18fab7cfa6352829b9bf423104a38cd78f3dd21f3",
+    "src/data/oasis/farmWorkshopsPlaces.js": "4b26ed5062bf99c7084f899e103dc9b12c3c73f0ee22c65b70b96f168282e0bb",
+    "src/data/oasis/animalCarePlaces.js": "e68263be06d93c9f65b794bd1c9db47fa1ff5d50501bd01e9bbf18ec9073ae6f",
+    "src/data/oasis/districtTrials.js": "df431ab376639f9dbb14eaa67bad604f9b1f4895cd47daa97acfae551bd1b318",
+    "src/data/opening/placements.js": "01d42bbc950430b6e6cba204a0f29658e3ea2057e0d7ef15b0e078a445ba7e23",
+    "public/assets/opening/placements.json": "527cf69c146ef1ebf7386c19743418b1fda29d19dcf09fb4a798eb4da3e73c24"
+  },
+  "canonicalStorySummary": {
+    "attempts": 16,
+    "correct": 14,
+    "writtenCorrect": 2,
+    "finiteInputStock": {
+      "mill": {
+        "available": 1,
+        "atSource": 1,
+        "reserved": 0,
+        "atStation": 0,
+        "consumed": 1
+      },
+      "joinery": {
+        "available": 2,
+        "atSource": 2,
+        "reserved": 0,
+        "atStation": 0,
+        "consumed": 2
+      }
+    },
+    "heldCargo": null,
+    "uncollectedOutputs": [],
+    "phase": "reported",
+    "inspected": [
+      "wheat-stock",
+      "plank-rack",
+      "mill-table",
+      "joinery-bench",
+      "flour-receiving-table",
+      "tray-receiving-table"
+    ],
+    "confirmed": [
+      "mill",
+      "joinery"
+    ],
+    "reserved": [
+      "mill",
+      "joinery"
+    ],
+    "collected": [
+      "mill",
+      "joinery"
+    ],
+    "placed": [
+      "mill",
+      "joinery"
+    ],
+    "produced": [
+      "mill",
+      "joinery"
+    ],
+    "outputCollected": [
+      "mill",
+      "joinery"
+    ],
+    "delivered": [
+      "mill",
+      "joinery"
+    ],
+    "reports": [
+      "mill",
+      "joinery"
+    ],
+    "reported": true,
+    "progress": {
+      "mill": 3,
+      "joinery": 3
+    },
+    "productionMinute": {
+      "mill": 1788,
+      "joinery": 1841
+    },
+    "repetitions": 2,
+    "readings": [
+      "mill-before",
+      "mill-after",
+      "joinery-before",
+      "joinery-after"
+    ],
+    "readingModels": {
+      "mill-before": [
+        "fwBeforeWheat",
+        "fwAfterFlour"
+      ],
+      "mill-after": [
+        "fwBeforeWheat",
+        "fwAfterFlour"
+      ],
+      "joinery-before": [
+        "fwBeforeBoards",
+        "fwAfterTray"
+      ],
+      "joinery-after": [
+        "fwBeforeBoards",
+        "fwAfterTray"
+      ]
+    },
+    "returns": [
+      "miller",
+      "joiner",
+      "store",
+      "court"
+    ],
+    "personal": "joinery",
+    "discovery": true
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/farm-workshops-build-evidence.json"
+}

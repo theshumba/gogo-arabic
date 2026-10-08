@@ -1,0 +1,833 @@
+{
+  "status": "inspected lexical candidates only; unregistered, unvoiced and unconnected",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "words": {
+    "hasad": {
+      "ar": "حَصَادٌ",
+      "tr": "ḥaṣādun",
+      "en": "harvest",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حصاد",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 1,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "harvest, harvest time"
+        ],
+        "inspectedForm": "حَصَادٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "khutta": {
+      "ar": "خُطَّةٌ",
+      "tr": "ḵuṭṭatun",
+      "en": "plan",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "خطة",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "project, projected course, plan"
+        ],
+        "inspectedForm": "خُطَّةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "fariq": {
+      "ar": "فَرِيقٌ",
+      "tr": "farīqun",
+      "en": "team",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "فريق",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "team"
+        ],
+        "inspectedForm": "فَرِيقٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "taawun": {
+      "ar": "تَعَاوُنٌ",
+      "tr": "taʕāwunun",
+      "en": "cooperation",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تعاون",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 1,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "cooperation"
+        ],
+        "inspectedForm": "تَعَاوُنٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "taqsim": {
+      "ar": "تَقْسِيمٌ",
+      "tr": "taqsīmun",
+      "en": "distribution",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تقسيم",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 2,
+        "glosses": [
+          "distribution"
+        ],
+        "inspectedForm": "تَقْسِيمٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "mawsim": {
+      "ar": "مَوْسِمٌ",
+      "tr": "mawsimun",
+      "en": "season",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "موسم",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "season"
+        ],
+        "inspectedForm": "مَوْسِمٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "sayf": {
+      "ar": "صَيْفٌ",
+      "tr": "ṣayfun",
+      "en": "summer",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "صيف",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "summer"
+        ],
+        "inspectedForm": "صَيْفٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "shita": {
+      "ar": "شِتَاءٌ",
+      "tr": "šitāʔun",
+      "en": "winter",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "شتاء",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "winter"
+        ],
+        "inspectedForm": "شِتَاءٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "rabiSeason": {
+      "ar": "رَبِيعٌ",
+      "tr": "rabīʕun",
+      "en": "spring (season)",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ربيع",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "spring (season)"
+        ],
+        "inspectedForm": "رَبِيعٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "kharif": {
+      "ar": "خَرِيفٌ",
+      "tr": "ḵarīfun",
+      "en": "autumn",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "خريف",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "autumn, fall"
+        ],
+        "inspectedForm": "خَرِيفٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "usaaid": {
+      "ar": "أُسَاعِدُ",
+      "tr": "ʔusāʕidu",
+      "en": "I help",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ساعد",
+        "partOfSpeech": "verb",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "to help, to assist"
+        ],
+        "inspectedForm": "أُسَاعِدُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ]
+      }
+    },
+    "usharik": {
+      "ar": "أُشَارِكُ",
+      "tr": "ʔušāriku",
+      "en": "I participate",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "شارك",
+        "partOfSpeech": "verb",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "to share, to participate"
+        ],
+        "inspectedForm": "أُشَارِكُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ]
+      }
+    },
+    "antahi": {
+      "ar": "أَنْتَهِي",
+      "tr": "ʔantahī",
+      "en": "I finish",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "انتهى",
+        "partOfSpeech": "verb",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 2,
+        "glosses": [
+          "to finish (مِن (min) something)"
+        ],
+        "inspectedForm": "أَنْتَهِي",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ]
+      }
+    },
+    "ataawan": {
+      "ar": "أَتَعَاوَنُ",
+      "tr": "ʔataʕāwanu",
+      "en": "I cooperate",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تعاون",
+        "partOfSpeech": "verb",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "to cooperate, to work together, to help each other"
+        ],
+        "inspectedForm": "أَتَعَاوَنُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ]
+      }
+    }
+  },
+  "plannedDistrictWords": [
+    "hasad",
+    "khutta",
+    "fariq",
+    "taawun",
+    "taqsim",
+    "mawsim",
+    "sayf",
+    "shita",
+    "rabiSeason",
+    "kharif",
+    "usaaid",
+    "usharik",
+    "antahi",
+    "ataawan",
+    "awwalan",
+    "thumma",
+    "akhiran",
+    "ahmil",
+    "ajma",
+    "tartib"
+  ],
+  "unchangedReuses": {
+    "awwalan": {
+      "ar": "أَوَّلًا",
+      "tr": "awwalan",
+      "en": "firstly",
+      "icon": "canal-awwalan",
+      "source": "inspected local Kaikki form or noun sense, lemma أولا; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review",
+      "status": "unchanged reuse"
+    },
+    "thumma": {
+      "ar": "ثُمَّ",
+      "tr": "thumma",
+      "en": "then",
+      "icon": "canal-thumma",
+      "source": "inspected local Kaikki form or noun sense, lemma ثم; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review",
+      "status": "unchanged reuse"
+    },
+    "akhiran": {
+      "ar": "أَخِيرًا",
+      "tr": "akhīran",
+      "en": "finally",
+      "icon": "farm-workshops-akhiran",
+      "source": "inspected local Kaikki selected form/sense, lemma أخيرا; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "status": "unchanged reuse"
+    },
+    "ahmil": {
+      "ar": "أَحْمِلُ",
+      "tr": "aḥmilu",
+      "en": "I carry",
+      "icon": "farm-village-ahmil",
+      "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma حمل; docs/complete-game/farm-village-next-addition.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse"
+    },
+    "ajma": {
+      "ar": "أَجْمَعُ",
+      "tr": "ajmaʿu",
+      "en": "I collect",
+      "icon": "farm-village-ajma",
+      "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma جمع; docs/complete-game/farm-village-next-addition.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse"
+    },
+    "tartib": {
+      "ar": "تَرْتِيبٌ",
+      "tr": "tartīb",
+      "en": "order, arrangement",
+      "icon": "binder-order",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma ترتيب; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse"
+    }
+  },
+  "plannedRegionalSupplement": {
+    "seedlibrary": [
+      "waraqa",
+      "daftar",
+      "raqam",
+      "farigh"
+    ],
+    "assemblybarn": [
+      "mustawda",
+      "ghurfa",
+      "maqad",
+      "tawila"
+    ],
+    "communalkitchen": [
+      "khubz",
+      "dayf",
+      "duyuf",
+      "liqa"
+    ],
+    "harvestgreen": [
+      "waqt",
+      "nahar",
+      "yawm",
+      "tariq"
+    ],
+    "camproad": [
+      "shams",
+      "rih",
+      "matar",
+      "samaa"
+    ]
+  },
+  "unchangedRegionalReuses": {
+    "waraqa": {
+      "ar": "وَرَقَةٌ",
+      "tr": "waraqa",
+      "en": "sheet of paper",
+      "icon": "scholars-paper",
+      "source": "authored nominative noun; qualified review pending",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "daftar": {
+      "ar": "دَفْتَرٌ",
+      "tr": "daftar",
+      "en": "notebook",
+      "icon": "script-notebook",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma دفتر; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "raqam": {
+      "ar": "رَقْمٌ",
+      "tr": "raqm",
+      "en": "number",
+      "icon": "catalogue-number",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma رقم; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "farigh": {
+      "ar": "فَارِغٌ",
+      "tr": "fārigh",
+      "en": "empty",
+      "icon": "evening-farigh",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "mustawda": {
+      "ar": "مُسْتَوْدَعٌ",
+      "tr": "mustawdaʿ",
+      "en": "warehouse",
+      "icon": "market-warehouse",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma مستودع; original teaching form and gloss; docs/complete-game/caravan-market.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "ghurfa": {
+      "ar": "غُرْفَةٌ",
+      "tr": "ghurfa",
+      "en": "room",
+      "icon": "library-room",
+      "source": "src/data/vocabulary.json#num_3.exampleSentence; authored singular nominative",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "maqad": {
+      "ar": "مَقْعَدٌ",
+      "tr": "maqʿad",
+      "en": "seat",
+      "icon": "evening-maqad",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "tawila": {
+      "ar": "طَاوِلَةٌ",
+      "tr": "ṭāwila",
+      "en": "table",
+      "icon": "table",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "khubz": {
+      "ar": "خُبْزٌ",
+      "tr": "khubz",
+      "en": "bread",
+      "icon": "bread",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "dayf": {
+      "ar": "ضَيْفٌ",
+      "tr": "ḍayf",
+      "en": "guest",
+      "icon": "bed",
+      "source": "src/data/vocabulary.json#come_1.exampleSentence; authored nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "duyuf": {
+      "ar": "ضُيُوفٌ",
+      "tr": "ḍuyūf",
+      "en": "guests",
+      "icon": "evening-duyuf",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "liqa": {
+      "ar": "لِقَاءٌ",
+      "tr": "liqāʾ",
+      "en": "meeting",
+      "icon": "evening-liqa",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "waqt": {
+      "ar": "وَقْتٌ",
+      "tr": "waqt",
+      "en": "time",
+      "icon": "council-waqt",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma وقت; docs/complete-game/trade-council.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "nahar": {
+      "ar": "نَهَارٌ",
+      "tr": "nahār",
+      "en": "daytime",
+      "icon": "observatory-day",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma نهار; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "yawm": {
+      "ar": "يَوْمٌ",
+      "tr": "yawm",
+      "en": "day",
+      "icon": "archives-day",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma يوم; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "tariq": {
+      "ar": "طَرِيقٌ",
+      "tr": "ṭarīq",
+      "en": "road",
+      "icon": "scholars-road",
+      "source": "docs/learning-journey/letter-path.json:steps[26]",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "shams": {
+      "ar": "شَمْسٌ",
+      "tr": "shams",
+      "en": "sun",
+      "icon": "caravan-sun",
+      "source": "src/data/vocabulary.json#sun_w14; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "rih": {
+      "ar": "رِيحٌ",
+      "tr": "rīḥ",
+      "en": "wind",
+      "icon": "caravan-wind",
+      "source": "src/data/vocabulary.json#wind_w26; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "matar": {
+      "ar": "مَطَرٌ",
+      "tr": "maṭar",
+      "en": "rain",
+      "icon": "caravan-rain",
+      "source": "src/data/vocabulary.json#rain_w25; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    },
+    "samaa": {
+      "ar": "سَمَاءٌ",
+      "tr": "samāʾ",
+      "en": "sky",
+      "icon": "observatory-sky",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma سماء; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review",
+      "status": "unchanged reuse outside the earlier Farmland banks"
+    }
+  },
+  "regionalBankPlan": {
+    "priorDistinctWords": 86,
+    "harvestDistinctNewCandidates": 14,
+    "additionalExistingDefinitions": 20,
+    "totalDistinctPlannedWords": 120,
+    "priorBank": [
+      "amalWork",
+      "aamal",
+      "abda",
+      "aghsil",
+      "azra",
+      "ajma",
+      "ahmil",
+      "artah",
+      "haql",
+      "badhra",
+      "turab",
+      "khutwa",
+      "adah",
+      "tartib",
+      "sabahTime",
+      "masa",
+      "maa",
+      "num_2",
+      "salla",
+      "jazar",
+      "iftahi",
+      "aghliqi",
+      "wajjihi",
+      "aftah",
+      "ughliq",
+      "uwajjih",
+      "awwalan",
+      "thumma",
+      "yamin",
+      "yasar",
+      "qanaa",
+      "hawd",
+      "hadiqa",
+      "masdar",
+      "qabl",
+      "baad",
+      "miqbad",
+      "nabta",
+      "tuffah",
+      "inab",
+      "rumman",
+      "nadij",
+      "tari",
+      "hulw",
+      "hamidTaste",
+      "sulb",
+      "akhtar",
+      "afriz",
+      "kabir",
+      "saghir",
+      "munasib",
+      "color_red",
+      "color_green",
+      "num_3",
+      "raai",
+      "maraa",
+      "riaya",
+      "araa",
+      "ghanam",
+      "baqara",
+      "uslih",
+      "ulahiz",
+      "uballigh",
+      "muslah",
+      "bab",
+      "jamal",
+      "tibn",
+      "hisan",
+      "habl",
+      "maksur",
+      "islah",
+      "naqis",
+      "qamh",
+      "mathana",
+      "tahhan",
+      "najjar",
+      "lawh",
+      "siniyya",
+      "akhiran",
+      "athhan",
+      "ujahhiz",
+      "jahiz",
+      "daqiq",
+      "khashab",
+      "kis",
+      "taslim"
+    ],
+    "plannedBank": [
+      "amalWork",
+      "aamal",
+      "abda",
+      "aghsil",
+      "azra",
+      "ajma",
+      "ahmil",
+      "artah",
+      "haql",
+      "badhra",
+      "turab",
+      "khutwa",
+      "adah",
+      "tartib",
+      "sabahTime",
+      "masa",
+      "maa",
+      "num_2",
+      "salla",
+      "jazar",
+      "iftahi",
+      "aghliqi",
+      "wajjihi",
+      "aftah",
+      "ughliq",
+      "uwajjih",
+      "awwalan",
+      "thumma",
+      "yamin",
+      "yasar",
+      "qanaa",
+      "hawd",
+      "hadiqa",
+      "masdar",
+      "qabl",
+      "baad",
+      "miqbad",
+      "nabta",
+      "tuffah",
+      "inab",
+      "rumman",
+      "nadij",
+      "tari",
+      "hulw",
+      "hamidTaste",
+      "sulb",
+      "akhtar",
+      "afriz",
+      "kabir",
+      "saghir",
+      "munasib",
+      "color_red",
+      "color_green",
+      "num_3",
+      "raai",
+      "maraa",
+      "riaya",
+      "araa",
+      "ghanam",
+      "baqara",
+      "uslih",
+      "ulahiz",
+      "uballigh",
+      "muslah",
+      "bab",
+      "jamal",
+      "tibn",
+      "hisan",
+      "habl",
+      "maksur",
+      "islah",
+      "naqis",
+      "qamh",
+      "mathana",
+      "tahhan",
+      "najjar",
+      "lawh",
+      "siniyya",
+      "akhiran",
+      "athhan",
+      "ujahhiz",
+      "jahiz",
+      "daqiq",
+      "khashab",
+      "kis",
+      "taslim",
+      "hasad",
+      "khutta",
+      "fariq",
+      "taawun",
+      "taqsim",
+      "mawsim",
+      "sayf",
+      "shita",
+      "rabiSeason",
+      "kharif",
+      "usaaid",
+      "usharik",
+      "antahi",
+      "ataawan",
+      "waraqa",
+      "daftar",
+      "raqam",
+      "farigh",
+      "mustawda",
+      "ghurfa",
+      "maqad",
+      "tawila",
+      "khubz",
+      "dayf",
+      "duyuf",
+      "liqa",
+      "waqt",
+      "nahar",
+      "yawm",
+      "tariq",
+      "shams",
+      "rih",
+      "matar",
+      "samaa"
+    ],
+    "status": "plan only, no lesson, mastery, scholar or fourth page is implemented"
+  },
+  "privateRawCandidateSha256": "2c6a95757ef0a038a72fb375af8038eb533682c95a84223152fbb353fe0202cb"
+}
