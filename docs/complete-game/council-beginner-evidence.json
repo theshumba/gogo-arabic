@@ -1,0 +1,43 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "twenty-actual-new-lessons-in-this-run",
+  "optionalMicrophoneDenialExercised": false,
+  "reportedDeliveryCheckpointResumed": false,
+  "perfectTrialCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsEightFamiliarWrittenOffersConfirmationsAndRecords": true,
+  "positions": [
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyProposalAndLoadRecovery": true,
+  "partialConfirmationAndLoadedCartReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "scope": "Fresh Council beginner with twenty actual listening lessons in one terminal-zero run; earlier campaign is an explicit fixture; model ends and recall clock controlled. Runtime checkpoint c747b0be4e67fd4eb528fcf03370c59e39d37657, before Tahir registration. Human and full-game review pending."
+}

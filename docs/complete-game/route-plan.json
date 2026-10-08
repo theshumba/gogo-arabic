@@ -9108,7 +9108,14 @@
         "ending": false
       },
       "demoCompletionDistinct": true,
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeScholar": "Tahir",
+      "nativeTrial": "marketMaster",
+      "currentConnectedWords": 120,
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "languageReview": "pending",
+      "regionalStoryComplete": false,
+      "nextWorldNativeConnected": false
     },
     {
       "id": "farmland:village:trial",

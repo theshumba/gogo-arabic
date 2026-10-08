@@ -5,6 +5,7 @@ import {MAKERS_DISTRICT} from './makersCurriculum.js';
 import {PROVISIONS_DISTRICT} from './provisionsCurriculum.js';
 import {MARKET_ARRIVAL_DISTRICT} from './marketArrivalCurriculum.js';
 import {ARCHIVES_DISTRICT} from './archivesCurriculum.js';
+import {MARKET_WORLD_WORDS,MARKET_WORLD_FACTS} from './marketWorldCurriculum.js';
 import {LIBRARY_WORLD_WORDS,LIBRARY_WORLD_FACTS} from './libraryWorldCurriculum.js';
 import {OBSERVATORY_DISTRICT} from './observatoryCurriculum.js';
 import {SCRIPT_DISTRICT} from './scriptSchoolCurriculum.js';
@@ -19,6 +20,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  marketMaster:{words:MARKET_WORLD_WORDS,strong:.97,fact:'marketMasterPassed',requires:MARKET_WORLD_FACTS,gate:'councilPassed',title:'Tahir’s Marketplace scholar challenge',label:'Marketplace scholar',storyMessage:'Pass all six Marketplace district trials before meeting this world challenge.',after:'The Marketplace scholar challenge is passed. Collect the third manuscript page from Tahir’s folio in the Contract room. Return to the Marketplace people and their work whenever you like.'},
   council:{...COUNCIL_DISTRICT,fact:'councilPassed',requires:['eveningPassed','councilReady'],gate:'eveningPassed',title:'Sabir’s Trade Council trial',label:'Trade Council',storyMessage:'Inspect the actual stock and cart, negotiate and confirm both agreements, record and dispatch the goods, report and compare four supported examples first.',after:'Both delivery agreements are remembered. Revisit the warehouse and recipients, or return to Evening Market.'},
   evening:{...EVENING_DISTRICT,fact:'eveningPassed',requires:['exchangePassed','eveningReady'],gate:'exchangePassed',title:'Safwan’s Evening Market trial',label:'Evening Market',storyMessage:'Inspect the alternatives, confirm and reserve rooms, invite both groups, report and compare four supported examples first.',after:'The two meetings are remembered. Revisit the guests or return to the Exchange.'},
   exchange:{...EXCHANGE_DISTRICT,fact:'exchangePassed',requires:['makersPassed','exchangeReady'],gate:'makersPassed',title:'Firas’s Exchange trial',label:'Exchange',storyMessage:'Compare the order and bill, explain and correct the amount, pay and return the change, then compare the four verb examples first.',after:'The corrected receipt is remembered. Revisit the traders or return to Craft Streets.'},
@@ -43,6 +45,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  marketMaster:{id:'market-master-folio',activity:'market-scholar',map:'contractroom',trial:true},
   council:{id:'sabircouncil',activity:'council-plan',map:'councilcourt',trial:true},
   evening:{id:'safwanhost',activity:'evening-plan',map:'eveningsquare',trial:true},
   exchange:{id:'firasaccountkeeper',activity:'exchange-plan',map:'exchangeplaza',trial:true},

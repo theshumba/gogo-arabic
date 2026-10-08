@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parents[1]
 def generate(data):
  p=data['palette']
  for key,meta in data['assets'].items():
-  if not key.startswith('market-'):continue
+  if meta.get('original')!='scripts/build-market-arrival-assets.py':continue
   name=key[7:];im=Image.new('RGBA',(meta['w'],meta['h']));d=ImageDraw.Draw(im)
   def parcel(x,y,blue=False):
    d.rectangle((x,y,x+10,y+8),fill=p['woodSide'],outline=p['woodInk']);d.line((x+1,y+1,x+9,y+1),fill=p['woodLight']);d.line((x+5,y+1,x+5,y+7),fill=p['clothWhite']);d.rectangle((x+7,y+3,x+9,y+5),fill=p['clothBlue'] if blue else p['clothRed'])

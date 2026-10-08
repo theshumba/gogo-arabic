@@ -3993,6 +3993,62 @@
       }
     }
   },
+  "market-scholar-closed": {
+    "map": "contractroom",
+    "player": {
+      "x": 14,
+      "y": 7,
+      "dir": "up"
+    },
+    "facts": {},
+    "journey": {
+      "campaign": {
+        "met": [],
+        "pages": [],
+        "arrivals": []
+      }
+    }
+  },
+  "market-scholar-passed": {
+    "map": "contractroom",
+    "player": {
+      "x": 14,
+      "y": 7,
+      "dir": "up"
+    },
+    "facts": {
+      "marketMasterPassed": true
+    },
+    "journey": {
+      "campaign": {
+        "met": [],
+        "pages": [],
+        "arrivals": []
+      }
+    }
+  },
+  "market-scholar-page": {
+    "map": "contractroom",
+    "player": {
+      "x": 14,
+      "y": 7,
+      "dir": "up"
+    },
+    "facts": {
+      "marketMasterPassed": true
+    },
+    "journey": {
+      "campaign": {
+        "met": [
+          "desert_marketplace"
+        ],
+        "pages": [
+          "desert_marketplace"
+        ],
+        "arrivals": []
+      }
+    }
+  },
   "council-first-sent": {
     "map": "warehouse",
     "player": {

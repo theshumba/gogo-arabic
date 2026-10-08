@@ -278438,10 +278438,55 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
           "name": "Rim",
           "kind": "person",
           "x": 16,
           "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -278557,10 +278602,55 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
           "name": "Rim",
           "kind": "person",
           "x": 16,
           "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -278676,10 +278766,55 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
           "name": "Rim",
           "kind": "person",
           "x": 16,
           "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -278795,10 +278930,55 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
           "name": "Rim",
           "kind": "person",
           "x": 16,
           "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -285443,10 +285623,55 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
           "name": "Rim",
           "kind": "person",
           "x": 16,
           "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -286790,10 +287015,55 @@
           "note": "support=ground; layer=0"
         },
         {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
           "name": "Rim",
           "kind": "person",
           "x": 16,
           "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"
@@ -286877,6 +287147,498 @@
           "kind": "player",
           "x": 14,
           "y": 12.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "market-scholar-closed-laptop.png": {
+      "label": "Contract room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        72,
+        24
+      ],
+      "things": [
+        {
+          "name": "council-written-record",
+          "kind": "council-document-open",
+          "x": 10.0,
+          "y": 8.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "council-study-table:contractroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 15.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "council-study:contractroom",
+          "kind": "journal",
+          "x": 3.0,
+          "y": 15.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=council-study-table:contractroom; layer=273"
+        },
+        {
+          "name": "council-example-table",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "council-example-cards",
+          "kind": "council-shart",
+          "x": 20.0,
+          "y": 6.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=council-example-table; layer=145"
+        },
+        {
+          "name": "council-personal-table",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 13.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "council-personal-note",
+          "kind": "council-marker-green",
+          "x": 20.0,
+          "y": 12.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=council-personal-table; layer=241"
+        },
+        {
+          "name": "council-regional-table:contractroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "council-regional:contractroom",
+          "kind": "scholars-paper",
+          "x": 3.0,
+          "y": 7.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=council-regional-table:contractroom; layer=145"
+        },
+        {
+          "name": "council-contract-return",
+          "kind": "doormat",
+          "x": 13.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-closed",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
+          "name": "Rim",
+          "kind": "person",
+          "x": 16,
+          "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 14,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "market-scholar-passed-laptop.png": {
+      "label": "Contract room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        72,
+        24
+      ],
+      "things": [
+        {
+          "name": "council-written-record",
+          "kind": "council-document-open",
+          "x": 10.0,
+          "y": 8.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "council-study-table:contractroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 15.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "council-study:contractroom",
+          "kind": "journal",
+          "x": 3.0,
+          "y": 15.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=council-study-table:contractroom; layer=273"
+        },
+        {
+          "name": "council-example-table",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "council-example-cards",
+          "kind": "council-shart",
+          "x": 20.0,
+          "y": 6.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=council-example-table; layer=145"
+        },
+        {
+          "name": "council-personal-table",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 13.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "council-personal-note",
+          "kind": "council-marker-green",
+          "x": 20.0,
+          "y": 12.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=council-personal-table; layer=241"
+        },
+        {
+          "name": "council-regional-table:contractroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "council-regional:contractroom",
+          "kind": "scholars-paper",
+          "x": 3.0,
+          "y": 7.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=council-regional-table:contractroom; layer=145"
+        },
+        {
+          "name": "council-contract-return",
+          "kind": "doormat",
+          "x": 13.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-open",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
+          "name": "Rim",
+          "kind": "person",
+          "x": 16,
+          "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 14,
+          "y": 6.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        }
+      ]
+    },
+    "market-scholar-page-laptop.png": {
+      "label": "Contract room, laptop",
+      "squarePx": 16,
+      "zoom": 4,
+      "camera": [
+        72,
+        24
+      ],
+      "things": [
+        {
+          "name": "council-written-record",
+          "kind": "council-document-open",
+          "x": 10.0,
+          "y": 8.0,
+          "w": 5.0,
+          "h": 3.0,
+          "note": "support=ground; layer=176"
+        },
+        {
+          "name": "council-study-table:contractroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 15.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=272"
+        },
+        {
+          "name": "council-study:contractroom",
+          "kind": "journal",
+          "x": 3.0,
+          "y": 15.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=council-study-table:contractroom; layer=273"
+        },
+        {
+          "name": "council-example-table",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "council-example-cards",
+          "kind": "council-shart",
+          "x": 20.0,
+          "y": 6.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=council-example-table; layer=145"
+        },
+        {
+          "name": "council-personal-table",
+          "kind": "table",
+          "x": 20.0625,
+          "y": 13.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=240"
+        },
+        {
+          "name": "council-personal-note",
+          "kind": "council-marker-green",
+          "x": 20.0,
+          "y": 12.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=council-personal-table; layer=241"
+        },
+        {
+          "name": "council-regional-table:contractroom",
+          "kind": "table",
+          "x": 3.0625,
+          "y": 7.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=144"
+        },
+        {
+          "name": "council-regional:contractroom",
+          "kind": "scholars-paper",
+          "x": 3.0,
+          "y": 7.4375,
+          "w": 0.75,
+          "h": 0.625,
+          "note": "support=council-regional-table:contractroom; layer=145"
+        },
+        {
+          "name": "council-contract-return",
+          "kind": "doormat",
+          "x": 13.5,
+          "y": 19.5625,
+          "w": 2.0,
+          "h": 0.375,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5.5625,
+          "y": 0.125,
+          "w": 0.875,
+          "h": 1.875,
+          "note": "support=ground; layer=32"
+        },
+        {
+          "name": "market-scholar-window",
+          "kind": "window",
+          "x": 21.5,
+          "y": 0.125,
+          "w": 0.75,
+          "h": 1.0,
+          "note": "support=ground; layer=0"
+        },
+        {
+          "name": "market-master-folio-table",
+          "kind": "table",
+          "x": 11.0625,
+          "y": 2.6875,
+          "w": 1.875,
+          "h": 1.3125,
+          "note": "support=ground; layer=64"
+        },
+        {
+          "name": "market-master-folio",
+          "kind": "market-scholar-folio-open",
+          "x": 11.0,
+          "y": 1.5625,
+          "w": 2.0,
+          "h": 1.5,
+          "note": "support=market-master-folio-table; layer=65"
+        },
+        {
+          "name": "Rim",
+          "kind": "person",
+          "x": 16,
+          "y": 10.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Tahir",
+          "kind": "person",
+          "x": 14,
+          "y": 4.5,
+          "w": 1,
+          "h": 1.5,
+          "note": "original faceless cast"
+        },
+        {
+          "name": "Amal",
+          "kind": "player",
+          "x": 14,
+          "y": 6.5,
           "w": 1,
           "h": 1.5,
           "note": "original faceless cast"

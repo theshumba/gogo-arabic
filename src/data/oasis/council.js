@@ -159,7 +159,7 @@ export function validateCouncil(v){
  });
  return {phase:v.phase,inspected,agreements,turn:v.turn,heard:v.heard,models,supported:v.supported,replayed:v.replayed,repetitions:v.repetitions,practised,readings,readingModels,personal:v.personal,discovery:v.discovery,returns,attempts};
 }
-export function councilObjective(map,s=freshCouncil(),facts={}){
+export function councilObjective(map,s=freshCouncil(),facts={},campaign={}){
  if(!['councilcourt','traderoad','councilroom','contractroom','warehouse','farmlandroad'].includes(map))return null;
  if(s.phase==='idle')return 'Meet the council keeper beside the two delivery requests.';
  if(s.phase==='inspecting')return 'Inspect the warehouse’s actual rice stock and the two-bag cart capacity.';
@@ -170,5 +170,5 @@ export function councilObjective(map,s=freshCouncil(),facts={}){
  if(s.phase==='loading')return 'Load the next two rice bags from the actual warehouse stock.';
  if(s.phase==='sending')return 'Return to the carrier on Trade Road and dispatch the loaded two-bag trip.';
  if(s.phase==='ready')return 'Report both fulfilled agreements to the council keeper.';
- return facts.councilPassed?'The agreements and trial are remembered. Revisit the recipients or return to Evening Market.':s.readings.length<4?'Compare the four supported agreement examples in the contract room.':'Meet the council keeper for the Trade Council word trial.';
+ return facts.councilPassed?(campaign.pages?.includes('desert_marketplace')?'The Marketplace page is yours. Revisit the traders, both recipients or your Council record.':facts.marketMasterPassed?'Collect the third manuscript page from Tahir’s folio in the Contract room.':'Meet Tahir beside the northern folio desk in the Contract room for the Marketplace scholar challenge.'):s.readings.length<4?'Compare the four supported agreement examples in the contract room.':'Meet the council keeper for the Trade Council word trial.';
 }

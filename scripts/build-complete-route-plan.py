@@ -157,6 +157,9 @@ for node in story:
  if node['id'] in ['oasis_village:master-scholar','ancient_library:master-scholar']:
   oasis=node['id'].startswith('oasis_village:')
   node.update(status='native-connected-intermediate',nativeScholar='Nabil' if oasis else 'Ilyas',nativeTrial='oasisMaster' if oasis else 'libraryMaster',currentConnectedWords=85 if oasis else 120,nativeSource='src/data/oasis/districtTrials.js',languageReview='pending',regionalStoryComplete=False,nextWorldNativeConnected=True)
+for node in story:
+ if node['id']=='desert_marketplace:master-scholar':
+  node.update(status='native-connected-intermediate',nativeScholar='Tahir',nativeTrial='marketMaster',currentConnectedWords=120,nativeSource='src/data/oasis/districtTrials.js',languageReview='pending',regionalStoryComplete=False,nextWorldNativeConnected=False)
 story.append({'id':'campaign:ending','requires':[f'{w[0]}:master-scholar' for w in campaign],'consequence':['assembled-manuscript','teachers-return','continuing-home-and-work','post-story-journeys'],'status':'planned'})
 assert len(worlds)==24 and len({w['id'] for w in worlds})==24
 assert len([n for n in story if n['id'].endswith(':trial')])==48

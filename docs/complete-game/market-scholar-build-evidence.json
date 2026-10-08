@@ -1,0 +1,24 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "c662b0a64cc1",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "thirdPageRevealIndependentOfScholarAndSixDistrictPasses": true,
+  "thirdPagePersistedAndCollectionViewer": true,
+  "marketScholarCompletionThenPageCollectedOnce": true,
+  "scopedScholarResetPreservesCouncilAndBothEarlierPages": true,
+  "demoPersistsNoNormalOpeningLearningOrSave": true,
+  "folioAndScholarReachableThroughActualControls": true,
+  "openingRequests": 1181,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "scope": "Tahir and third-page public demo controls in the existing Contract room; not the complete 116-place journey or a normal 120-word scholar trial.",
+  "nativeFarmlandRoute": "not yet built",
+  "humanReview": "pending",
+  "interruptedRun": {
+    "terminalExit": 1,
+    "completed": "Third-page reveal, collection/reload, scoped reset, master skip and duplicate-page controls.",
+    "reason": "Final harness incorrectly parsed the deliberately excluded normal opening branch from demo storage. Corrected to assert its absence; no runtime change."
+  }
+}

@@ -1716,7 +1716,7 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "116 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market and Trade Council, are connected in normal/demo. The current 85-word Oasis master, first two pages and guarded northern route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "116 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market and Trade Council, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "oasis_village:palm_village:home-bedroom",
@@ -4368,7 +4368,8 @@
         "id": "desert_marketplace:agreement:contract-room",
         "districtId": "desert_marketplace:agreement",
         "people": [
-          "rimscribe"
+          "rimscribe",
+          "tahirmarketscholar"
         ],
         "portals": [
           {
@@ -4380,7 +4381,8 @@
           "council-study-table:contractroom",
           "council-example-table",
           "council-personal-table",
-          "council-regional-table:contractroom"
+          "council-regional-table:contractroom",
+          "market-master-folio-table"
         ],
         "languageReview": "pending-native-review",
         "releaseReady": false
@@ -4709,6 +4711,27 @@
       "nativeReview": "pending",
       "releaseReady": false
     },
+    "marketplaceScholar": {
+      "source": "src/data/oasis/marketScholarPlaces.js",
+      "curriculum": "src/data/oasis/marketWorldCurriculum.js",
+      "normalTrial": "marketMaster",
+      "scholar": "Tahir",
+      "words": 120,
+      "conditions": "six district passes, all taught, delayed independent recall, 97% strong, perfect answers, calm mode",
+      "page": "desert_marketplace",
+      "placesAdded": 0,
+      "castRowsAdded": 1,
+      "modelsAdded": 0,
+      "save": "additive canonical third page in oasisJourney.campaign; older two-page backups remain valid",
+      "publicDemo": "page reveal independent of six district passes and master; separate master completion/page collection; scoped reset preserves Council and both earlier pages",
+      "buildEvidence": "docs/complete-game/market-scholar-build-evidence.json",
+      "artEvidence": "docs/complete-game/market-scholar-art-evidence.json",
+      "normalEvidence": "pending: letter-aware Council plus actual 120-word recall/trial driver live",
+      "nativeFarmlandRoute": false,
+      "regionalLifeComplete": false,
+      "humanReview": "pending",
+      "releaseReady": false
+    },
     "council": {
       "source": "src/data/oasis/councilPlaces.js",
       "story": "src/data/oasis/council.js",
@@ -4716,7 +4739,7 @@
       "regionalCurriculum": "src/data/oasis/marketWorldCurriculum.js",
       "sourcePresent": true,
       "ownerDemoPlayable": true,
-      "normalJourney": "combined actual reader checkpoints passed; fresh beginner and letter-aware pending",
+      "normalJourney": "combined actual reader checkpoints and fresh beginner passed; fresh letter-aware with Marketplace scholar live",
       "places": 6,
       "districtWords": 20,
       "newDefinitions": 14,
@@ -4738,10 +4761,11 @@
       "audioEvidence": "docs/complete-game/council-audio-evidence.json",
       "castEvidence": "docs/complete-game/council-cast-evidence.json",
       "readerEvidence": "docs/complete-game/council-reader-evidence.json",
+      "beginnerEvidence": "docs/complete-game/council-beginner-evidence.json",
       "constructionEvidence": "docs/complete-game/council-source-evidence.json",
       "remaining": [
-        "fresh normal beginner and letter-aware journeys",
-        "Marketplace scholar, third page and native Farmland route",
+        "fresh normal letter-aware journey",
+        "normal Marketplace scholar profiles and native Farmland route",
         "qualified/native, owner and real learner review"
       ],
       "releaseReady": false

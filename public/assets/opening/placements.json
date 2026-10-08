@@ -1969,6 +1969,18 @@
       "original": "scripts/build-market-arrival-assets.py",
       "path": "assets/opening/market-scales-loaded.png"
     },
+    "market-scholar-folio-closed": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-scholar-assets.py",
+      "path": "assets/opening/market-scholar-folio-closed.png"
+    },
+    "market-scholar-folio-open": {
+      "w": 32,
+      "h": 24,
+      "original": "scripts/build-market-scholar-assets.py",
+      "path": "assets/opening/market-scholar-folio-open.png"
+    },
     "market-sort-dispatched": {
       "w": 80,
       "h": 48,
@@ -2229,7 +2241,7 @@
     },
     "people": {
       "w": 256,
-      "h": 2376,
+      "h": 2400,
       "rows": [
         "amal",
         "umm",
@@ -2329,7 +2341,8 @@
         "basirabuyer",
         "mazharcarrier",
         "rimscribe",
-        "suhaylwarehouse"
+        "suhaylwarehouse",
+        "tahirmarketscholar"
       ],
       "frame": [
         16,
@@ -111331,6 +111344,51 @@
           "height": 6,
           "depth": 0,
           "frames": 1
+        },
+        {
+          "id": "market-scholar-shelf:10",
+          "objectId": "market-scholar-shelf",
+          "asset": "bookshelf",
+          "x": 89,
+          "y": 2,
+          "width": 14,
+          "height": 30,
+          "depth": 32,
+          "frames": 1
+        },
+        {
+          "id": "market-scholar-window:11",
+          "objectId": "market-scholar-window",
+          "asset": "window",
+          "x": 344,
+          "y": 2,
+          "width": 12,
+          "height": 16,
+          "depth": 0,
+          "frames": 1
+        },
+        {
+          "id": "market-master-folio-table:12",
+          "objectId": "market-master-folio-table",
+          "asset": "table",
+          "x": 177,
+          "y": 43,
+          "width": 30,
+          "height": 21,
+          "depth": 64,
+          "frames": 1
+        },
+        {
+          "id": "market-master-folio:13",
+          "objectId": "market-master-folio",
+          "asset": "market-scholar-folio-closed",
+          "x": 176,
+          "y": 25,
+          "width": 32,
+          "height": 24,
+          "depth": 65,
+          "frames": 1,
+          "supportId": "market-master-folio-table"
         }
       ],
       "collision": [
@@ -111366,6 +111424,27 @@
           "id": "council-regional-table:contractroom",
           "x": 3,
           "y": 8,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-scholar-shelf",
+          "x": 5,
+          "y": 1,
+          "width": 2,
+          "height": 1
+        },
+        {
+          "id": "market-scholar-window",
+          "x": 22,
+          "y": 1,
+          "width": 1,
+          "height": 1
+        },
+        {
+          "id": "market-master-folio-table",
+          "x": 11,
+          "y": 3,
           "width": 2,
           "height": 1
         }
@@ -111527,6 +111606,61 @@
             "width": 1,
             "height": 1
           }
+        },
+        {
+          "id": "market-scholar-shelf",
+          "kind": "bookshelf",
+          "x": 5,
+          "y": 1,
+          "w": 2,
+          "bounds": {
+            "x": 5,
+            "y": 1,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-scholar-window",
+          "kind": "window",
+          "x": 22,
+          "y": 1,
+          "bounds": {
+            "x": 22,
+            "y": 1,
+            "width": 1,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-master-folio-table",
+          "kind": "table",
+          "x": 11,
+          "y": 3,
+          "w": 2,
+          "look": "Tahir keeps the Marketplace folio on this desk, separate from the current delivery record.",
+          "bounds": {
+            "x": 11,
+            "y": 3,
+            "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "market-master-folio",
+          "kind": "on-surface",
+          "asset": "market-scholar-folio-closed",
+          "x": 11,
+          "y": 3,
+          "on": "market-master-folio-table",
+          "offset": 0,
+          "activity": "market-scholar",
+          "bounds": {
+            "x": 11,
+            "y": 3,
+            "width": 1,
+            "height": 1
+          }
         }
       ],
       "supports": [
@@ -111561,6 +111695,14 @@
           "y": 123,
           "width": 32,
           "height": 8
+        },
+        {
+          "id": "market-master-folio-table",
+          "kind": "table",
+          "x": 176,
+          "y": 43,
+          "width": 32,
+          "height": 8
         }
       ],
       "people": [
@@ -111578,6 +111720,21 @@
           "xPx": 256,
           "yPx": 168,
           "depth": 192
+        },
+        {
+          "id": "tahirmarketscholar",
+          "x": 14,
+          "y": 5,
+          "dir": "left",
+          "activity": "market-scholar",
+          "name": "Tahir",
+          "look": "tahirmarketscholar",
+          "frame": 1588,
+          "width": 16,
+          "height": 24,
+          "xPx": 224,
+          "yPx": 72,
+          "depth": 96
         }
       ],
       "start": {
@@ -114131,7 +114288,8 @@
     "basirabuyer": "council_basirabuyer",
     "mazharcarrier": "council_mazharcarrier",
     "rimscribe": "council_rimscribe",
-    "suhaylwarehouse": "council_suhaylwarehouse"
+    "suhaylwarehouse": "council_suhaylwarehouse",
+    "tahirmarketscholar": "tahir_market_scholar"
   },
   "peopleRows": [
     "amal",
@@ -114232,7 +114390,8 @@
     "basirabuyer",
     "mazharcarrier",
     "rimscribe",
-    "suhaylwarehouse"
+    "suhaylwarehouse",
+    "tahirmarketscholar"
   ],
   "wordIcons": {
     "sarir": {

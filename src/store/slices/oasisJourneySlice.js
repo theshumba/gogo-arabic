@@ -57,6 +57,7 @@ const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourne
   resetDemoMarketArrival(state) {if(IS_DEMO){state.marketArrival=freshMarketArrival();state.campaign.arrivals=state.campaign.arrivals.filter(w=>w!=='desert_marketplace');}},
   archivesEvent(state,{payload}) {applyArchivesEvent(state.archives??=freshArchives(),payload,IS_DEMO);},
   resetDemoArchives(state) {if(IS_DEMO)state.archives=freshArchives();},
+  resetDemoMarketScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='desert_marketplace');c.pages=c.pages.filter(w=>w!=='desert_marketplace');}},
   resetDemoLibraryScholar(state) {if(IS_DEMO){const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='ancient_library');c.pages=c.pages.filter(w=>w!=='ancient_library');}},
   observatoryEvent(state,{payload}) {applyObservatoryEvent(state.observatory??=freshObservatory(),payload,IS_DEMO);},
   resetDemoObservatory(state) {if(IS_DEMO)state.observatory=freshObservatory();},
@@ -388,6 +389,8 @@ export const campaignCommand=(event)=>(dispatch,getState)=>{
   if(event?.type==='page'&&event.world==='oasis_village'&&o.map==='libraryborder'&&(IS_DEMO||o.facts.oasisMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='meet'&&event.world==='ancient_library'&&o.map==='archivestudy')dispatch(slice.actions.campaignEvent({type:'meet',world:event.world}));
   if(event?.type==='page'&&event.world==='ancient_library'&&o.map==='archivestudy'&&(IS_DEMO||o.facts.libraryMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
+  if(event?.type==='meet'&&event.world==='desert_marketplace'&&o.map==='contractroom')dispatch(slice.actions.campaignEvent({type:'meet',world:event.world}));
+  if(event?.type==='page'&&event.world==='desert_marketplace'&&o.map==='contractroom'&&(IS_DEMO||o.facts.marketMasterPassed))dispatch(slice.actions.campaignEvent({type:'page',world:event.world}));
   if(event?.type==='arrive'&&event.world==='desert_marketplace'&&o.map==='marketarrival'&&(IS_DEMO||o.facts.libraryMasterPassed&&c.pages.includes('ancient_library')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
   if(event?.type==='arrive'&&event.world==='ancient_library'&&o.map==='librarycourt'&&(IS_DEMO||c.pages.includes('oasis_village')))dispatch(slice.actions.campaignEvent({type:'arrive',world:event.world}));
 };
@@ -647,3 +650,5 @@ export const councilCommand=event=>(dispatch,getState)=>{
  const next=getState().oasisJourney.council;if(!IS_DEMO&&next.phase==='reported'&&next.readings.length===4)dispatch(rememberCouncil());
 };
 export const {resetDemoCouncil}=slice.actions;
+
+export const {resetDemoMarketScholar}=slice.actions;
