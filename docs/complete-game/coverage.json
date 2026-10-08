@@ -214,6 +214,23 @@
         "physicalControllerPresent": false,
         "browserJourneys": 0,
         "releaseReady": false
+      },
+      "nativeWeaversWork": {
+        "source": "src/game/systems/BedouinWeaversWorkers.js",
+        "evidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+        "physicalControllerPresent": true,
+        "runtimeConnected": false,
+        "registeredScenes": 0,
+        "savedWorkStates": 23,
+        "sceneViews": 69,
+        "nativeBoards": 7,
+        "studyArtEntries": 42,
+        "oldArtEntriesPreserved": 31,
+        "normalBrowserJourneys": 0,
+        "demoBrowserJourneys": 0,
+        "languageReview": "pending",
+        "ownerReview": "not inferred",
+        "releaseReady": false
       }
     },
     {
@@ -7434,6 +7451,23 @@
       "ownerReview": "not inferred",
       "physicalControllerPresent": false,
       "browserJourneys": 0,
+      "releaseReady": false
+    },
+    "bedouinWeaversWork": {
+      "source": "src/game/systems/BedouinWeaversWorkers.js",
+      "evidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "physicalControllerPresent": true,
+      "runtimeConnected": false,
+      "registeredScenes": 0,
+      "savedWorkStates": 23,
+      "sceneViews": 69,
+      "nativeBoards": 7,
+      "studyArtEntries": 42,
+      "oldArtEntriesPreserved": 31,
+      "normalBrowserJourneys": 0,
+      "demoBrowserJourneys": 0,
+      "languageReview": "pending",
+      "ownerReview": "not inferred",
       "releaseReady": false
     }
   },

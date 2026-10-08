@@ -1042,3 +1042,11 @@ for _new,_old,_skin,_head,_weavers_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('weavers_humayd','camp_qudama','medium','turban',['imamah_tail','belt'],(142,118,94),(90,72,50),(196,174,130),(131,110,71)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_weavers_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+def weavers_action_sprite(frame=0):
+    """Haniya's original right-facing 16x24 pull poses, with her unchanged faceless head."""
+    assert frame in range(4)
+    key='weavers_haniya';out=Image.new('RGBA',(16,24));pal=_pal(key)
+    _paint(out,CAMP_WORK_BODY[frame],pal,oy=13)
+    out.alpha_composite(cast_sprite(key,'side').crop((0,0,16,13)),(int(frame in (1,2)),0))
+    return out

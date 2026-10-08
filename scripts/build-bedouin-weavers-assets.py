@@ -10,6 +10,15 @@ def generate(data, art_root):
         if not key.startswith('camp-weavers-'):continue
         assert meta.get('original')==BUILDER,key
         name=key.removeprefix('camp-weavers-')
+        if meta.get('derive'):
+            x,y,w,h=meta['nativeCrop'];im=Image.open(dest/('camp-weavers-'+meta['derive']+'.png')).convert('RGBA').crop((x,y,x+w,y+h))
+            assert im.size==(meta['w'],meta['h']);im.save(dest/(key+'.png'));continue
+        if name=='working-haniya-right':
+            import sys
+            sys.path.insert(0,str(ROOT/'docs/stills'));from sprites import weavers_action_sprite
+            im=Image.new('RGBA',(64,24))
+            for frame in range(4):im.alpha_composite(weavers_action_sprite(frame),(frame*16,0))
+            im.save(dest/(key+'.png'));continue
         im=Image.new('RGBA',(meta['w'],meta['h']));d=ImageDraw.Draw(im)
         def box(b,c,e=None):d.rectangle(b,fill=p[c],outline=p[e] if e else None)
         def line(points,c,width=1):d.line(points,fill=p[c],width=width)
@@ -36,7 +45,7 @@ def generate(data, art_root):
             d.ellipse((x+2,y+2,x+r*2-2,y+r-2),fill=p[tone])
             line((x+4,y+3,x+r*2-5,y+3),'clothWhite')
             d.arc((x,y-2,x+r*2,y+r+5),0,180,fill=p['woodSide'],width=2)
-        if name.startswith('loom-'):
+        if name.startswith('loom-') and name!='loom-pull-cord':
             feet((6,85),4,78)
             for y in (6,57):
                 box((4,y,91,y+6),'woodTop','woodInk');line((8,y+1,87,y+1),'woodLight')
@@ -60,17 +69,23 @@ def generate(data, art_root):
                 for x in (25,68):line((x,7,x,12),'woodGrain',2)
         elif name.startswith('thread-rack-'):
             feet((4,55),18,46);box((0,18,63,26),'woodTop','woodInk');line((3,19,60,19),'woodLight');box((8,37,57,40),'woodSide','woodInk')
-            for i in range(4 if name.endswith('full') else 3):thread((2+i*15,2,14+i*15,18),'clothWhite' if i%2==0 else 'clothYellow')
+            slots={'wool-one':[0,2,3],'wool-zero':[0,2],'cotton-one':[1,2,3]}
+            indices=next((v for suffix,v in slots.items() if name.endswith(suffix)),range(4 if name.endswith('full') else 3))
+            for i in indices:thread((2+i*15,2,14+i*15,18),'clothWhite' if i%2==0 else 'clothYellow')
         elif name.startswith('dye-bench-'):
             feet((6,82),22,47);box((0,16,95,26),'woodTop','woodInk');line((3,17,92,17),'woodLight');box((11,36,85,40),'woodSide','woodInk')
-            for x,tone in ((11,'clothRed'),(43,'clothBlue')):bowl(x,5,tone,11 if name.endswith('full') else 9)
+            for x,tone in ((11,'clothRed'),(43,'clothBlue')):
+                used=name=='dye-bench-used' or name=='dye-bench-'+tone.removeprefix('cloth').lower()+'-used'
+                bowl(x,5,tone,9 if used else 11)
             # Stirring sticks rest on the bench, not in the walking lane.
             line((77,10,89,17),'woodInk',3);line((77,9,89,16),'woodLight')
         elif name.startswith('held-'):
             if name=='held-thread':thread((0,0,12,15))
-            elif name=='held-dye':
-                box((1,4,12,12),'woodSide','woodInk');box((2,2,11,5),'woodTop','woodInk');box((4,0,9,2),'clothBlue','woodInk');line((3,8,10,8),'clothWhite')
+            elif name.startswith('held-dye'):
+                box((1,4,12,12),'woodSide','woodInk');box((2,2,11,5),'woodTop','woodInk');box((4,0,9,2),'clothRed' if name.endswith('red') else 'clothBlue','woodInk');line((3,8,10,8),'clothWhite')
             else:cloth((0,0,14,17),name.split('-')[-1])
+        elif name=='loom-pull-cord':
+            line((1,6,8,6,10,4),'woodInk',2);line((1,5,8,5,10,3),'clothYellow')
         else:
             box((0,0,31,23),'clothWhite','woodInk')
             if name.startswith('sample-'):

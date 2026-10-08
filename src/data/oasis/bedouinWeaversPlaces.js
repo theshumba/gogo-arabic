@@ -13,8 +13,13 @@ export const BEDOUIN_WEAVERS_ART=Object.fromEntries([
  ...['wool','cotton','thick','thin','smooth','rough','wide','narrow','less','more'].map(sample=>['sample-'+sample,{w:32,h:24}]),
  ['pattern-card',{w:32,h:24}],...['open','done'].map(stage=>['work-record-'+stage,{w:32,h:24}]),
  ['held-thread',{w:13,h:16}],['held-dye',{w:14,h:14}],['held-cloth-stripes',{w:15,h:18}],['held-cloth-checks',{w:15,h:18}],
+ ...['wool-one','wool-zero','cotton-one'].map(stock=>['thread-rack-'+stock,{w:64,h:48}]),
+ ...['blue','red'].map(colour=>['dye-bench-'+colour+'-used',{w:96,h:48}]),
+ ...['blue','red'].map(colour=>['held-dye-'+colour,{w:14,h:14}]),
+ ['held-thread-wool',{w:13,h:17,derive:'thread-rack-full',nativeCrop:[17,2,13,17]}],['held-thread-cotton',{w:13,h:17,derive:'thread-rack-full',nativeCrop:[2,2,13,17]}],
+ ['working-haniya-right',{w:64,h:24,frames:4}],['loom-pull-cord',{w:24,h:16}],
 ].map(([id,meta])=>['camp-weavers-'+id,{...meta,original:builder}]));
-export const BEDOUIN_WEAVERS_GRIPS=Object.fromEntries(['down','left','right','up'].map(dir=>[dir,[0,1,2,3].map(frame=>({x:dir==='left'?-8:dir==='right'?9:dir==='up'?-7:9,y:dir==='up'?6:8,layer:dir==='up'?'behind':'front',frame}))]));
+export const BEDOUIN_WEAVERS_GRIPS=Object.fromEntries(['down','left','right','up'].map(dir=>[dir,[0,1,2,3].map(frame=>({x:dir==='left'?-8:dir==='right'?9:dir==='up'?-7:9,y:5,layer:dir==='up'?'behind':'front',frame}))]));
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(row=>row.replaceAll('p','='));
 const person=(id,x,y,activity,dir='left')=>({id,x,y,dir,activity});
 const rug=(id,x,y,w,h,colour='green')=>({id,kind:'rug',x,y,w,h,colour,ground:true,solid:false});
@@ -27,7 +32,7 @@ const samples=(id,x,y,left,right)=>[
 ];
 const room=(id,floor,objects,people)=>({name:BEDOUIN_WEAVERS_NAMES[id],districtId:district,w:28,h:22,interior:true,floor,nativeGroundLayers:true,start:{x:13,y:12,dir:'up'},ground:Array.from({length:22},(_,y)=>y<2||y===21?'#'.repeat(28):'#'+'.'.repeat(26)+'#'),objects,people});
 export const BEDOUIN_WEAVERS_STATIONS={
- weaver:{person:'haniyaweaver',home:{map:'weaverscourt',x:38,y:23,dir:'left'},thread:{map:'clothshelter',x:10,y:9,dir:'up'},dye:{map:'dyestore',x:11,y:9,dir:'up'},loom:{map:'weaverscourt',x:30,y:23,dir:'up'},drying:{map:'dyerslane',x:33,y:25,dir:'up'},report:{map:'weaverscourt',x:39,y:27,dir:'left'}},
+ weaver:{person:'haniyaweaver',home:{map:'weaverscourt',x:38,y:23,dir:'left'},thread:{map:'clothshelter',x:10,y:9,dir:'up'},dye:{map:'dyestore',x:11,y:9,dir:'up'},loom:{map:'weaverscourt',x:27,y:22,dir:'right'},drying:{map:'dyerslane',x:33,y:25,dir:'up'},display:{map:'weaverscourt',x:20,y:23,dir:'up'},report:{map:'weaverscourt',x:39,y:27,dir:'left'}},
  coordinator:{person:'munimcoordinator',home:{map:'weaverscourt',x:37,y:27,dir:'right'}},
  dyer:{person:'sundusdyer',home:{map:'dyerslane',x:27,y:21,dir:'up'}},
 };
@@ -35,7 +40,7 @@ export const BEDOUIN_WEAVERS_SPACES={
  weaverscourt:{name:BEDOUIN_WEAVERS_NAMES.weaverscourt,districtId:district,w:70,h:46,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:23,w:9,h:10},{x:61,y:21,w:9,h:12}],start:{x:33,y:25,dir:'up'},ground:paths(70,46,[[0,24,70,6],[8,12,49,4],[8,15,6,14],[18,15,6,14],[46,15,7,17],[29,15,8,19],[51,28,8,11],[19,32,35,4]]),objects:[
   front('weavers-weaving-front','host-front',8,8,'weavingtent'),front('weavers-dye-front','supply-front',19,8,'dyestore'),front('weavers-cloth-front','supply-front',47,8,'clothshelter'),front('weavers-home-front','guest-front',53,31,'weavertent'),
   {id:'weavers-court-worn-centre',kind:'sand-patch',x:24,y:15,w:20,h:18,ground:true,solid:false},
-  art('weavers-court-loom','camp-weavers-loom-empty',28,21,6,2,{activity:'camp-weavers-work',word:'nawl',look:'The upper and lower beams support the warp. The shuttle crosses between them; Haniya works from the clear south side.'}),
+  art('weavers-court-loom','camp-weavers-loom-empty',28,21,6,2,{activity:'camp-weavers-work',word:'nawl',look:'The upper and lower beams support the warp. Haniya works from the clear west square beside the pull cord.'}),
   art('weavers-court-display','camp-weavers-cloth-frame-open',17,22,6,1,{activity:'camp-weavers-inspect',look:'Both posts have feet. The completed sample hangs from the top crossbar.'}),
   table('weavers-request-table',36,26),item('weavers-request-record','camp-weavers-work-record-open',36,26,'weavers-request-table','camp-weavers-plan'),
   ...study('weaverscourt',29,33),...edge('weavers-court',[[6,18],[43,10],[60,18],[15,36],[44,39]],[[7,6],[27,6],[39,6],[60,8],[8,39],[25,40],[62,39]]),
