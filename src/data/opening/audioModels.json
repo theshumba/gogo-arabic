@@ -1,4 +1,292 @@
 {
+  "qamh": {
+    "file": "qamh.wav",
+    "ar": "قَمْحٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma قمح; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mathana": {
+    "file": "mathana.wav",
+    "ar": "مَطْحَنَةٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma مطحنة; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tahhan": {
+    "file": "tahhan.wav",
+    "ar": "طَحَّانٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma طحان; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "najjar": {
+    "file": "najjar.wav",
+    "ar": "نَجَّارٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma نجار; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "lawh": {
+    "file": "lawh.wav",
+    "ar": "لَوْحٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma لوح; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "siniyya": {
+    "file": "siniyya.wav",
+    "ar": "صِينِيَّةٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma صينية; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "akhiran": {
+    "file": "akhiran.wav",
+    "ar": "أَخِيرًا",
+    "source": "inspected local Kaikki selected form/sense, lemma أخيرا; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "athhan": {
+    "file": "athhan.wav",
+    "ar": "أَطْحَنُ",
+    "source": "inspected local Kaikki selected form/sense, lemma طحن; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ujahhiz": {
+    "file": "ujahhiz.wav",
+    "ar": "أُجَهِّزُ",
+    "source": "inspected local Kaikki selected form/sense, lemma جهز; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "jahiz": {
+    "file": "jahiz.wav",
+    "ar": "جَاهِزٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma جاهز; docs/complete-game/farm-workshops-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwWhatCarry": {
+    "file": "fwWhatCarry.wav",
+    "ar": "مَاذَا تَحْمِلِينَ؟",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwCarryWheat": {
+    "file": "fwCarryWheat.wav",
+    "ar": "أَحْمِلُ كِيسًا مِنَ الْقَمْحِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwCarryBoards": {
+    "file": "fwCarryBoards.wav",
+    "ar": "أَحْمِلُ لَوْحَيْنِ مِنَ الْخَشَبِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwSource": {
+    "file": "fwSource.wav",
+    "ar": "مِنْ أَيْنَ تَأْخُذِينَ هَذَا؟",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwFromStore": {
+    "file": "fwFromStore.wav",
+    "ar": "مِنَ الْمَخْزَنِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwFromJoinery": {
+    "file": "fwFromJoinery.wav",
+    "ar": "مِنْ عِنْدِ النَّجَّارِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwFirst": {
+    "file": "fwFirst.wav",
+    "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwMillFirst": {
+    "file": "fwMillFirst.wav",
+    "ar": "أَوَّلًا أَحْمِلُ الْقَمْحَ إِلَى الْمَطْحَنَةِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwJoinFirst": {
+    "file": "fwJoinFirst.wav",
+    "ar": "أَوَّلًا أَحْمِلُ اللَّوْحَيْنِ إِلَى النَّجَّارِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwThen": {
+    "file": "fwThen.wav",
+    "ar": "مَاذَا يَحْدُثُ بَعْدَ ذَلِكَ؟",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwMillWork": {
+    "file": "fwMillWork.wav",
+    "ar": "ثُمَّ يَطْحَنُ الطَّحَّانُ الْقَمْحَ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwJoinWork": {
+    "file": "fwJoinWork.wav",
+    "ar": "ثُمَّ يُجَهِّزُ النَّجَّارُ الصِّينِيَّةَ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwDestination": {
+    "file": "fwDestination.wav",
+    "ar": "إِلَى أَيْنَ تَحْمِلِينَ مَا هُوَ جَاهِزٌ؟",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwFlourDestination": {
+    "file": "fwFlourDestination.wav",
+    "ar": "أَخِيرًا أَحْمِلُ الدَّقِيقَ إِلَى السَّاحَةِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwTrayDestination": {
+    "file": "fwTrayDestination.wav",
+    "ar": "أَخِيرًا أَحْمِلُ الصِّينِيَّةَ إِلَى مَخْزَنِ الْبُذُورِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwConfirm": {
+    "file": "fwConfirm.wav",
+    "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwIGrind": {
+    "file": "fwIGrind.wav",
+    "ar": "أَطْحَنُ الْقَمْحَ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwIPrepare": {
+    "file": "fwIPrepare.wav",
+    "ar": "أُجَهِّزُ الصِّينِيَّةَ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwFlourReady": {
+    "file": "fwFlourReady.wav",
+    "ar": "الدَّقِيقُ جَاهِزٌ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwTrayReady": {
+    "file": "fwTrayReady.wav",
+    "ar": "الصِّينِيَّةُ جَاهِزَةٌ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwBeforeWheat": {
+    "file": "fwBeforeWheat.wav",
+    "ar": "أَحْمِلُ الْقَمْحَ قَبْلَ الطَّحْنِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwAfterFlour": {
+    "file": "fwAfterFlour.wav",
+    "ar": "أَحْمِلُ الدَّقِيقَ بَعْدَ الطَّحْنِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwBeforeBoards": {
+    "file": "fwBeforeBoards.wav",
+    "ar": "أَحْمِلُ اللَّوْحَيْنِ قَبْلَ الْعَمَلِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwAfterTray": {
+    "file": "fwAfterTray.wav",
+    "ar": "أَحْمِلُ الصِّينِيَّةَ بَعْدَ الْعَمَلِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwCardMill": {
+    "file": "fwCardMill.wav",
+    "ar": "أَخْتَارُ الطَّحْنَ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fwCardJoinery": {
+    "file": "fwCardJoinery.wav",
+    "ar": "أَخْتَارُ عَمَلَ النَّجَّارِ.",
+    "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "raai": {
     "file": "raai.wav",
     "ar": "رَاعٍ",

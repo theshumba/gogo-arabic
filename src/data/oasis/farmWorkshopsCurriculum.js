@@ -1,4 +1,4 @@
-// Inspected development candidates only, not yet registered or voiced. Native review remains pending.
+// Inspected registered development forms. Qualified/native review remains pending.
 export const FARM_WORKSHOPS_WORDS={
   "qamh": {
     "ar": "قَمْحٌ",

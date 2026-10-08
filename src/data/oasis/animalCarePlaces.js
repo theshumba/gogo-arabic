@@ -39,13 +39,14 @@ export const ANIMAL_CARE_SPACES={
   ...[[21,10],[46,10],[46,37],[24,39]].map(([x,y],i)=>art('animal-care-yard-shade:'+i,'acacia',x,y,2,1,{look:'Shade borders the dry service squares.'})),
   exit('animal-care-orchard-return',4,30,'fruitpath',68,36,'left'),exit('animal-care-pasture-path',67,30,'pastureroute',7,30,'right'),
  ],people:[{id:'yahyaheadkeeper',x:34,y:22,dir:'left',activity:'animal-care-plan'}]},
- pastureroute:{name:ANIMAL_CARE_NAMES.pastureroute,districtId:district,w:76,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11}],start:{x:37,y:25,dir:'up'},ground:paths(76,48,[[0,28,62,7],[18,12,42,6],[18,36,42,5],[32,15,8,22]]),objects:[
+ pastureroute:{name:ANIMAL_CARE_NAMES.pastureroute,districtId:district,w:76,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11},{x:67,y:33,w:9,h:10}],start:{x:37,y:25,dir:'up'},ground:paths(76,48,[[0,28,62,7],[18,12,42,6],[18,36,58,5],[32,15,8,22]]),objects:[
   ...[[25,15],[36,15],[25,23],[36,23]].map(([x,y],i)=>art('animal-care-grass:'+i,'animal-care-grass-patch',x,y,12,8,{ground:true,solid:false})),
   ...fence('animal-care-sheep-pen',23,13,29,20,33,7),animal('animal-care-sheep:left','sheep',27,20),animal('animal-care-sheep:back','sheep',43,24),animal('animal-care-sheep:right','sheep',46,26),
   art('animal-care-trough','animal-care-trough-low',32,21,5,3,{frames:3,animated:true,frameMs:320,activity:'animal-care-condition',inspection:'sheep-trough',case:'water',look:'Water stays within the trough rim. Its current level is a visible fictional condition.'}),
   art('animal-care-pasture-sign','animal-care-pasture-sign',20,31,2,3,{activity:'animal-care-observe',inspection:'pasture-sign'}),
   table('animal-care-discovery-table',16,20),item('animal-care-discovery','animal-care-discovery-note',16,20,'animal-care-discovery-table','animal-care-discover'),
   ...study('pastureroute',43,35),exit('animal-care-yard-return',4,30,'keepersyard',64,30,'left'),
+  exit('farm-workshops-arrival-path',71,38,'workshopcourt',7,30,'right',{requires:['animalCarePassed'],requiresMasterPage:'desert_marketplace',gateLabel:'Farm Workshops',pageGateMessage:'Collect the third manuscript page before following the workshop road.',gateMessage:'Pass Yahya’s Animal care word trial before following the workshop road.'}),
  ],people:[{id:'sumayyaherder',x:37,y:23,dir:'left',activity:'animal-care-worker',case:'water'}]},
  animalfeedstore:home('animalfeedstore',[
   art('animal-care-feed-window','window',13,1,2,2),art('animal-care-feed-rack','bookshelf',22,1,2,2,{look:'Straw and rope have a raised storage shelf.'}),

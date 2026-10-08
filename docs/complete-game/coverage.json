@@ -1717,10 +1717,8 @@
     ],
     "sharedPlacements": "src/data/opening/placements.js",
     "sourceSceneCount": 146,
-    "constructionOnlyDistricts": [
-      "farmland:workshops"
-    ],
-    "runtime": "140 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard and Animal care, are connected in normal/demo. Six additional Workshop construction scenes share placements but have saved measured maker routines and guarded Redux handoffs but await the normal road, player panels and learning connection. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "constructionOnlyDistricts": [],
+    "runtime": "146 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard, Animal care and Farm Workshops, are connected in normal/demo. Workshop public controls, conserved inputs and finished outputs, native maker arrivals, shared-clock production, registered teaching/trial and the Animal-pass/third-page road have a public Firefox proof; three fresh normal profiles remain pending. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
       {
         "id": "farmland:workshops:workshop-court",
@@ -1743,7 +1741,7 @@
           },
           {
             "id": "farm-workshops-animal-return",
-            "to": "farmland:animals:keepers-yard"
+            "to": "farmland:animals:pasture-route"
           },
           {
             "id": "farm-workshops-mill-path",
@@ -1901,6 +1899,10 @@
           {
             "id": "animal-care-yard-return",
             "to": "farmland:animals:keepers-yard"
+          },
+          {
+            "id": "farm-workshops-arrival-path",
+            "to": "farmland:workshops:workshop-court"
           }
         ],
         "supports": [
@@ -5179,7 +5181,55 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "farmWorkshops": {
+      "source": "src/data/oasis/farmWorkshopsPlaces.js",
+      "player": "src/components/Opening/FarmWorkshopsMoment.jsx",
+      "story": "src/data/oasis/farmWorkshops.js",
+      "curriculum": "src/data/oasis/farmWorkshopsCurriculum.js",
+      "places": 6,
+      "districtWords": 20,
+      "newDefinitions": 10,
+      "unchangedReuses": 10,
+      "developmentClips": 36,
+      "registeredDefinitions": 329,
+      "developmentModels": 765,
+      "save": "validated additive oasisJourney.farmWorkshops with bounded actual maker positions and shared production minutes",
+      "activities": [
+        "six actual supported observations",
+        "fourteen heard turns with two actual repetitions and familiar writes",
+        "one of two wheat parcels and two of four planks, separately reserved and collected",
+        "actual maker arrival and supported bench placement",
+        "three new shared clock minutes per produced output, separate collection, matched receiver and report",
+        "four supported before/after comparisons, four returns, discovery and changeable work note",
+        "independent demo skips, reveal, trial and scoped reset"
+      ],
+      "trial": "actual Animal-care pass, both delivered reports, four supported examples, all twenty taught, delayed independent recall in practised modality, 97% strength and perfect answers; calm mode",
+      "normalForwardGateConnected": true,
+      "nativeWordsRegistered": true,
+      "newVoicesGenerated": true,
+      "newTrialConnected": true,
+      "publicDemoBrowserJourney": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "connectedChecks": 220,
+      "affectedTestFiles": 19,
+      "sourcePlaces": 146,
+      "castRows": 130,
+      "artEntries": 726,
+      "stills": 803,
+      "nativeDistrictTrials": 23,
+      "masterChallengesAndPages": 3,
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "fullRegression": "pending",
+      "releaseReady": false
+    },
     "farmWorkshopsWork": {
+      "historicalSnapshot": true,
       "source": "src/game/systems/FarmWorkshopsWorkers.js",
       "commands": "src/data/oasis/farmWorkshopsCommands.js",
       "save": "validated bounded makers and nullable shared production minutes; older fields default homes and untimed work",
@@ -5562,10 +5612,10 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "729 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "765 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -6331,7 +6381,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "140 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "146 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

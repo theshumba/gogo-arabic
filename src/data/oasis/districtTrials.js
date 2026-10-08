@@ -1,3 +1,4 @@
+import {FARM_WORKSHOPS_DISTRICT} from './farmWorkshopsCurriculum.js';
 import {ANIMAL_CARE_DISTRICT} from './animalCareCurriculum.js';
 import {ORCHARD_DISTRICT} from './orchardCurriculum.js';
 import {CANAL_DISTRICT} from './canalJunctionCurriculum.js';
@@ -24,6 +25,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  farmWorkshops:{...FARM_WORKSHOPS_DISTRICT,fact:'farmWorkshopsPassed',requires:['animalCarePassed','farmWorkshopsReady'],gate:'animalCarePassed',title:'Sadiq’s Farm Workshops trial',label:'Farm Workshops',storyMessage:'Inspect all six stock, work and receiving places, agree both orders, reserve and carry their inputs, collect and deliver the two produced items, report and study the four supported before-and-after examples.',after:'Both delivered orders and your word work are remembered. Revisit the miller, joiner, seed store or apprentice’s home.'},
   animalCare:{...ANIMAL_CARE_DISTRICT,fact:'animalCarePassed',requires:['orchardPassed','animalCareReady'],gate:'orchardPassed',title:'Yahya’s Animal care trial',label:'Animal care',storyMessage:'Observe all six places, agree both keeper responses, collect matching supplies, check and report the changed trough and gate, then study the four supported word-family comparisons.',after:'Both checked keeper responses and your word work are remembered. Return to the pasture, stable or keeper’s home.'},
   orchard:{...ORCHARD_DISTRICT,fact:'orchardPassed',requires:['canalPassed','orchardReady'],gate:'canalPassed',title:'Salih’s Orchard trial',label:'Orchard',storyMessage:'Inspect the four fruit lots and both receiving benches, agree and deliver both sorted batches, report them to Salih, then study the four supported comparison examples first.',after:'Both fruit requests and your word work are remembered. Revisit the sorting yard, receiving benches and fruit path, or return to Canal Junction.'},
   canal:{...CANAL_DISTRICT,fact:'canalPassed',requires:['farmVillagePassed','canalReady'],gate:'farmVillagePassed',title:'Hamid’s Canal Junction trial',label:'Canal Junction',storyMessage:'Inspect the source, controls and basins, agree both routes, carry out their ordered controls, observe and report both basins, then study Lubna’s four supported instruction examples first.',after:'Hamid remembers both water routes and your word work. Return to the controls and receiving basins, or follow the village path back to Field Lane.'},
@@ -53,6 +55,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  farmWorkshops:{id:'sadiqcoordinator',activity:'farm-workshops-plan',map:'workshopcourt',trial:true},
   animalCare:{id:'yahyaheadkeeper',activity:'animal-care-plan',map:'keepersyard',trial:true},
   orchard:{id:'salihsorter',activity:'orchard-plan',map:'sortingyard',trial:true},
   canal:{id:'hamidcaretaker',activity:'canal-plan',map:'canaljunction',trial:true},

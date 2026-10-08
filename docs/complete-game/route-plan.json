@@ -1874,108 +1874,156 @@
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Coordinate tools and ingredients through an instruction exchange",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
       "commandSource": "src/data/oasis/farmWorkshopsCommands.js",
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:workshops:mill-route",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at mill route",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
       "commandSource": "src/data/oasis/farmWorkshopsCommands.js",
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:workshops:mill",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at mill",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
       "commandSource": "src/data/oasis/farmWorkshopsCommands.js",
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:workshops:joinery",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at joinery",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
       "commandSource": "src/data/oasis/farmWorkshopsCommands.js",
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:workshops:seed-store",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at seed store",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
       "commandSource": "src/data/oasis/farmWorkshopsCommands.js",
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:workshops:apprentice-home",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at apprentice home",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
       "commandSource": "src/data/oasis/farmWorkshopsCommands.js",
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:harvest:harvest-green",
@@ -3641,48 +3689,6 @@
       "from": "farmland:orchard:orchard-gate",
       "to": "farmland:animals:keepers-yard",
       "normalRequires": "farmland:orchard:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
-    {
-      "from": "farmland:workshops:workshop-court",
-      "to": "farmland:workshops:mill-route",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:workshops:workshop-court",
-      "to": "farmland:workshops:mill",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:workshops:workshop-court",
-      "to": "farmland:workshops:joinery",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:workshops:workshop-court",
-      "to": "farmland:workshops:seed-store",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:workshops:workshop-court",
-      "to": "farmland:workshops:apprentice-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:animals:keepers-yard",
-      "to": "farmland:workshops:workshop-court",
-      "normalRequires": "farmland:animals:trial",
       "demoRequires": "built-and-safe",
       "return": true
     },
@@ -8845,6 +8851,178 @@
         "marketMasterPassed"
       ],
       "normalRequiresPage": "desert_marketplace"
+    },
+    {
+      "from": "farmland:workshops:workshop-court",
+      "to": "farmland:workshops:joinery",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-joinery-front:door:13",
+      "arrival": {
+        "x": 16,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:workshop-court",
+      "to": "farmland:workshops:seed-store",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-store-front:door:58",
+      "arrival": {
+        "x": 16,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:workshop-court",
+      "to": "farmland:workshops:apprentice-home",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-home-front:door:58",
+      "arrival": {
+        "x": 16,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:workshop-court",
+      "to": "farmland:animals:pasture-route",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-animal-return",
+      "arrival": {
+        "x": 68,
+        "y": 38,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:workshop-court",
+      "to": "farmland:workshops:mill-route",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-mill-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:mill-route",
+      "to": "farmland:workshops:mill",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-mill-front:door:56",
+      "arrival": {
+        "x": 16,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:mill-route",
+      "to": "farmland:workshops:workshop-court",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-court-return",
+      "arrival": {
+        "x": 68,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:mill",
+      "to": "farmland:workshops:mill-route",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-mill-return",
+      "arrival": {
+        "x": 56,
+        "y": 23,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:joinery",
+      "to": "farmland:workshops:workshop-court",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-joinery-return",
+      "arrival": {
+        "x": 13,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:seed-store",
+      "to": "farmland:workshops:workshop-court",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-store-return",
+      "arrival": {
+        "x": 58,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:apprentice-home",
+      "to": "farmland:workshops:workshop-court",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-home-return",
+      "arrival": {
+        "x": 58,
+        "y": 41,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:pasture-route",
+      "to": "farmland:workshops:workshop-court",
+      "kind": "native-door-or-path",
+      "portal": "farm-workshops-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "desert_marketplace",
+      "nativeFactsRequired": [
+        "animalCarePassed"
+      ]
     }
   ],
   "storyDependencies": [
@@ -9664,8 +9842,8 @@
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalProfiles": {
         "reader": "passed",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "passed",
+        "beginner": "passed"
       },
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
@@ -9729,7 +9907,15 @@
         "record": "farmland:workshops:demo-trial",
         "open": "farmland:harvest"
       },
-      "status": "planned"
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
+      "nativeTrial": "farmWorkshops",
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "evidence": "docs/complete-game/farm-workshops-build-evidence.json",
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     },
     {
       "id": "farmland:workshops:story",
@@ -9738,18 +9924,18 @@
       "arabicTask": "sequencing work",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-scene-and-guarded-maker-work; player-learning-and-review-pending",
+      "status": "native-connected-public-demo; three-normal-profiles-and-review-pending",
       "nativeSource": "src/data/oasis/farmWorkshops.js",
       "curriculumSource": "src/data/oasis/farmWorkshopsCurriculum.js",
       "save": "oasisJourney.farmWorkshops",
       "groundworkEvidence": "docs/complete-game/farm-workshops-groundwork-evidence.json",
       "candidateNewDefinitions": 10,
       "unchangedReuses": 10,
-      "nativeWordsRegistered": false,
-      "voiceClipsGenerated": false,
-      "controlsConnected": false,
-      "normalRouteConnected": false,
-      "browserJourneyRecorded": false,
+      "nativeWordsRegistered": true,
+      "voiceClipsGenerated": true,
+      "controlsConnected": true,
+      "normalRouteConnected": true,
+      "browserJourneyRecorded": true,
       "constructionSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "makerWorkSource": "src/game/systems/FarmWorkshopsWorkers.js",
@@ -9757,7 +9943,8 @@
       "workEvidence": "docs/complete-game/farm-workshops-work-evidence.json",
       "nativeMakerWalking": true,
       "physicalCommandBoundary": true,
-      "playerPanelsConnected": false
+      "playerPanelsConnected": true,
+      "publicEvidence": "docs/complete-game/farm-workshops-build-evidence.json"
     },
     {
       "id": "farmland:harvest:trial",

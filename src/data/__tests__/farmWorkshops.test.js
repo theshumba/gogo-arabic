@@ -26,10 +26,10 @@ const report=s=>emit(s,{type:'report',id:farmWorkshopsCase(s).id,map:'workshopco
 const finish=s=>{for(const f of [reserve,collect,place,produce,collectOutput,deliver,report])f(s);return s;};
 const full=()=>{const s=observed();agree(s);finish(s);agree(s);finish(s);return s;};
 describe('Farm Workshops conserved production groundwork',()=>{
- it('deduplicates ten inspected candidates and ten unchanged reuses without registering definitions',()=>{
-  expect(Object.keys(NATIVE_WORDS)).toHaveLength(319);expect(Object.keys(FARM_WORKSHOPS_WORDS)).toHaveLength(10);
+ it('registers ten inspected development forms and keeps ten unchanged reuses',()=>{
+  expect(Object.keys(NATIVE_WORDS)).toHaveLength(329);expect(Object.keys(FARM_WORKSHOPS_WORDS)).toHaveLength(10);
   expect(FARM_WORKSHOPS_DISTRICT.strong).toBe(.97);expect(new Set(FARM_WORKSHOPS_DISTRICT.words).size).toBe(20);
-  for(const [id,w]of Object.entries(FARM_WORKSHOPS_WORDS)){expect(NATIVE_WORDS[id]).toBeUndefined();expect(w.review).toBe('pending-native-review');expect(Object.values(NATIVE_WORDS).some(n=>n.ar.normalize('NFC')===w.ar.normalize('NFC'))).toBe(false);}
+  for(const [id,w]of Object.entries(FARM_WORKSHOPS_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(Object.entries(NATIVE_WORDS).some(([key,n])=>key!==id&&n.ar.normalize('NFC')===w.ar.normalize('NFC'))).toBe(false);}
   expect(FARM_WORKSHOPS_DISTRICT.words.filter(id=>!FARM_WORKSHOPS_WORDS[id]).every(id=>NATIVE_WORDS[id])).toBe(true);
   expect(new Set(Object.values(FARM_WORKSHOPS_STUDY).flatMap(s=>s.words))).toEqual(new Set(FARM_WORKSHOPS_DISTRICT.words));
   expect(Object.keys(FARM_WORKSHOPS_LINES)).toHaveLength(26);

@@ -1,9 +1,10 @@
 import {describe,it,expect} from 'vitest';
 import {configureStore} from '@reduxjs/toolkit';
-import openingReducer from '../../store/slices/openingSlice.js';
+import openingReducer,{startOpeningTrial,answerOpeningTrial} from '../../store/slices/openingSlice.js';
 import journeyReducer,{farmWorkshopsCommand} from '../../store/slices/oasisJourneySlice.js';
 import timeReducer,{tickTime,setPaused} from '../../store/slices/timeSlice.js';
-import {freshOpeningLearning} from '../opening/learning.js';
+import {freshOpeningLearning,applyOpeningAnswer} from '../opening/learning.js';
+import {NATIVE_TRIALS,NATIVE_TRIAL_MOMENTS} from '../oasis/districtTrials.js';
 import {freshOasisJourney,validateOasisJourney} from '../oasis/journey.js';
 import {FARM_WORKSHOPS_DISTRICT} from '../oasis/farmWorkshopsCurriculum.js';
 import {freshFarmWorkshops,applyFarmWorkshopsEvent,validateFarmWorkshops,farmWorkshopsTurn,FARM_WORKSHOPS_CASES,FARM_WORKSHOPS_INSPECTIONS,FARM_WORKSHOPS_TALK_WORDS,FARM_WORKSHOPS_LINES,FARM_WORKSHOPS_READING,farmWorkshopsStock,farmWorkshopsCargo} from '../oasis/farmWorkshops.js';
@@ -52,6 +53,37 @@ const carriedMill=()=>{const s=agree(observed());for(const type of ['reserve','c
 const placedMill=()=>{const s=carriedMill();s.makers.mill={...FARM_WORKSHOPS_MAKER_STATIONS.mill.site};applyFarmWorkshopsEvent(s,{type:'place-input',...millInput(),map:'farmmill',minute:360});return s;};
 
 describe('Workshop physical handoffs and shared-clock makers',()=>{
+ it('requires both delivered reports and four supported studies for normal readiness without word strength',()=>{
+  const s=freshFarmWorkshops();applyFarmWorkshopsEvent(s,{type:'skip',id:'work'},true);
+  const st=make(fixture('apprenticehome',s,{x:8,y:11,dir:'up'})),words=structuredClone(st.getState().opening.words);
+  for(const r of FARM_WORKSHOPS_READING){
+   call(st,{type:'reading',id:r.id,selected:r.answer});expect(work(st).readings.includes(r.id)).toBe(false);
+   r.models.forEach(line=>call(st,{type:'reading-model',id:r.id,line}));call(st,{type:'reading',id:r.id,selected:r.answer});
+   expect(Boolean(st.getState().opening.facts.farmWorkshopsReady)).toBe(r===FARM_WORKSHOPS_READING.at(-1));
+  }
+  expect(st.getState().opening.words).toEqual(words);expect(st.getState().opening.facts.farmWorkshopsPassed).toBeUndefined();
+ });
+ it('retains delayed recall, all taught words, 97 percent strength, perfect answers and calm restore',()=>{
+  const at=1700000000000,o=freshOpeningLearning();o.profile='reader';o.facts={delivered:true,animalCarePassed:true,farmWorkshopsReady:true};
+  for(const id of FARM_WORKSHOPS_DISTRICT.words)o.words[id]={heardAt:at,taughtAt:at,primary:'read',modalities:{read:{taughtAt:at,assisted:0,independent:0,dueAt:at+120000}}};
+  const event={district:'farmWorkshops',words:FARM_WORKSHOPS_DISTRICT.words,token:'workshop-trial',at:at+120000,calm:true};
+  expect(openingReducer(structuredClone(o),startOpeningTrial(event)).trial).toBeNull();
+  for(const id of FARM_WORKSHOPS_DISTRICT.words)applyOpeningAnswer(o,{id,correct:true,modality:'read',at:at+120000,token:'workshop-recall:'+id});
+  for(const fact of ['animalCarePassed','farmWorkshopsReady']){const missing=structuredClone(o);delete missing.facts[fact];expect(openingReducer(missing,startOpeningTrial(event)).trial).toBeNull();}
+  const untaught=structuredClone(o);delete untaught.words.qamh;expect(openingReducer(untaught,startOpeningTrial(event)).trial).toBeNull();
+  let next=openingReducer(o,startOpeningTrial(event));expect(next.trial.deadline).toBeNull();
+  for(const [i,id]of FARM_WORKSHOPS_DISTRICT.words.entries()){if(i===8)next=JSON.parse(JSON.stringify(next));next=openingReducer(next,answerOpeningTrial({id,correct:true,token:'workshop-answer:'+i,at:at+121000}));}
+  expect(next.facts.farmWorkshopsPassed).toBe(true);
+  const failed=openingReducer(o,startOpeningTrial({...event,token:'failed'}));expect(openingReducer(failed,answerOpeningTrial({id:FARM_WORKSHOPS_DISTRICT.words[0],correct:false,token:'miss',at:at+121000})).facts.farmWorkshopsPassed).toBeUndefined();
+  expect(NATIVE_TRIALS.farmWorkshops.strong).toBe(.97);expect(NATIVE_TRIAL_MOMENTS.farmWorkshops).toMatchObject({map:'workshopcourt',activity:'farm-workshops-plan',trial:true});
+ });
+ it('opens the actual pasture road after the Animal pass and third page, returning safely off its portal',()=>{
+  const pasture=getOpeningMap('pastureroute'),road=pasture.interactions.find(i=>i.id==='farm-workshops-arrival-path');
+  expect(road.requires).toEqual(['animalCarePassed']);expect(road.requiresMasterPage).toBe('desert_marketplace');expect(road.warp).toEqual({to:'workshopcourt',x:7,y:30,dir:'right'});
+  expect(openingBlocked(getOpeningMap('workshopcourt'),7,30)).toBe(false);
+  const back=getOpeningMap('workshopcourt').interactions.find(i=>i.id==='farm-workshops-animal-return');expect(back.warp).toEqual({to:'pastureroute',x:68,y:38,dir:'left'});expect(openingBlocked(pasture,68,38)).toBe(false);
+  expect([back.warp.x,back.warp.y]).not.toEqual([road.x,road.y]);
+ });
  it('keeps saved and compiled floor, furniture and doorway collision identical',()=>{
   for(const [id,space]of Object.entries(FARM_WORKSHOPS_SPACES)){const map=getOpeningMap(id);for(let y=0;y<space.h;y++)for(let x=0;x<space.w;x++)expect(nativeSpaceBlocked(space,x,y),id+':'+x+','+y).toBe(openingBlocked(map,x,y,false));}
  });

@@ -1,3 +1,4 @@
+import {rememberFarmWorkshops} from './openingSlice.js';
 import {freshFarmWorkshops,applyFarmWorkshopsEvent} from '../../data/oasis/farmWorkshops.js';
 import {canonicalFarmWorkshopsCommand} from '../../data/oasis/farmWorkshopsCommands.js';
 import {rememberAnimalCare} from './openingSlice.js';
@@ -747,4 +748,4 @@ export const {resetDemoAnimalCare}=slice.actions;
 export const animalCareCommand=event=>(dispatch,getState)=>{const canonical=canonicalAnimalCareCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.animalCareEvent(canonical));const next=getState().oasisJourney.animalCare;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberAnimalCare());}};
 
 export const {resetDemoFarmWorkshops}=slice.actions;
-export const farmWorkshopsCommand=event=>(dispatch,getState)=>{const canonical=canonicalFarmWorkshopsCommand(getState(),event,IS_DEMO);if(canonical)dispatch(slice.actions.farmWorkshopsEvent(canonical));};
+export const farmWorkshopsCommand=event=>(dispatch,getState)=>{const canonical=canonicalFarmWorkshopsCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.farmWorkshopsEvent(canonical));const next=getState().oasisJourney.farmWorkshops;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberFarmWorkshops());}};

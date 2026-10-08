@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { OPENING_PLACEMENTS, openingBlocked, getOpeningMap } from '../src/data/opening/placements.js';
 
 // Public controls and this disposable page's persisted position, without development hooks.
-export function openingProduction(page) {
+export function openingProduction(page, { interactionRetryMs = 60000 } = {}) {
   const opening = () => page.evaluate(() => JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic') || '{}').demo || '{}').opening);
   const journey = () => page.evaluate(() => JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic') || '{}').oasisJourney || '{}'));
   async function travel(map) {
@@ -29,7 +29,13 @@ export function openingProduction(page) {
       const worldBottom = Math.min(670, await page.getByRole('button', { name: 'Look or talk', exact: true }).evaluate(el => el.parentElement.parentElement.getBoundingClientRect().top) - 12);
       if (visible(point, worldBottom)) {
         await page.mouse.click(point.x, point.y);
-        await page.getByRole('dialog', { name: 'Opening moment' }).waitFor(); return;
+        try {
+          await page.getByRole('dialog', { name: 'Opening moment' }).waitFor({ timeout: interactionRetryMs }); return;
+        } catch (error) {
+          // A worker may reserve a square after the tap. Read the resulting position and tap again.
+          if (interactionRetryMs === 60000 || error.name !== 'TimeoutError') throw error;
+          continue;
+        }
       }
       const key = (p) => `${p.x},${p.y}`, start = saved.position, queue = [start], previous = new Map([[key(start), null]]);
       const portals = new Set(map.interactions.filter((p) => p.warp).map(key)); let end;

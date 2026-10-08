@@ -1,4 +1,4 @@
-// Construction scenes only. Actual maker walking and guarded player controls follow separately.
+// Shared native Workshop placements for guarded maker/player work and stills.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths as paths} from './nativePlaceTools.js';
 const district='farmland:workshops';
 export const FARM_WORKSHOPS_NAMES={workshopcourt:'The workshop court',millroute:'The mill route',farmmill:'The mill',farmjoinery:'The joinery',workshopseedstore:'The workshop seed store',apprenticehome:'The apprentice’s home'};
@@ -27,7 +27,7 @@ export const FARM_WORKSHOPS_SPACES={
   art('farm-workshops-plan-board','farm-workshops-plan-open',29,20,5,3,{activity:'farm-workshops-plan'}),
   art('farm-workshops-flour-receiving-table','farm-workshops-flour-delivery-0',41,21,5,3,{activity:'farm-workshops-deliver',inspection:'flour-receiving-table',case:'mill'}),...study('workshopcourt',25,29),
   ...[[22,9],[50,9],[17,37],[48,39]].map(([x,y],i)=>art('farm-workshops-court-shade:'+i,'acacia',x,y,2,1,{look:'Shade borders the open service paths.'})),
-  exit('farm-workshops-animal-return',4,30,'keepersyard',64,30,'left'),exit('farm-workshops-mill-path',71,30,'millroute',7,30,'right'),
+  exit('farm-workshops-animal-return',4,30,'pastureroute',68,38,'left'),exit('farm-workshops-mill-path',71,30,'millroute',7,30,'right'),
  ],people:[{id:'sadiqcoordinator',x:35,y:22,dir:'left',activity:'farm-workshops-plan'}]},
  millroute:{name:FARM_WORKSHOPS_NAMES.millroute,districtId:district,w:80,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11}],start:{x:53,y:16,dir:'right'},ground:paths(80,48,[[0,28,67,7],[19,22,48,7],[51,18,12,15],[15,36,48,5]]),objects:[
   art('farm-workshops-mill-front','farm-workshops-mill-front',54,17,4,5,{look:'A narrow timber mill with a tall shaft holds the turning sails above its clear doorway.',doors:[{x:56,y:21,to:'farmmill',ax:16,ay:18,dir:'up'}]}),

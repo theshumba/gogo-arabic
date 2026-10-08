@@ -41,7 +41,7 @@ export function canonicalFarmWorkshopsCommand(state,event,demo=false){
  if(['hear','help','model','replay','answer'].includes(event.type))allowed=Boolean(c&&farmWorkshopsTurn(s)&&plan()&&taught(FARM_WORKSHOPS_TALK_WORDS));
  if(['reserve','collect-input'].includes(event.type))allowed=Boolean(c&&event.id===c.id&&o.map===c.source&&taught(FARM_WORKSHOPS_TALK_WORDS)&&by(t=>t.case===c.id&&t.activity==='farm-workshops-source'));
  if(event.type==='place-input')allowed=Boolean(c&&event.id===c.id&&o.map===c.site&&farmWorkshopsMakerAt(s,c.id)&&taught(FARM_WORKSHOPS_TALK_WORDS)&&by(t=>t.case===c.id&&t.activity==='farm-workshops-station'));
- if(event.type==='collect-output')allowed=Boolean(c&&event.id===c.id&&o.map===c.site&&farmWorkshopsMakerAt(s,c.id)&&taught([...FARM_WORKSHOPS_TALK_WORDS,'jahiz','daqiq'])&&by(t=>t.case===c.id&&t.activity==='farm-workshops-station'));
+ if(event.type==='collect-output')allowed=Boolean(c&&event.id===c.id&&o.map===c.site&&farmWorkshopsMakerAt(s,c.id)&&taught([...FARM_WORKSHOPS_TALK_WORDS,'jahiz',c.id==='mill'?'daqiq':'siniyya'])&&by(t=>t.case===c.id&&t.activity==='farm-workshops-station'));
  if(event.type==='deliver')allowed=Boolean(c&&event.id===c.id&&o.map===c.destination&&taught(FARM_WORKSHOPS_TALK_WORDS)&&by(t=>t.case===c.id&&t.activity==='farm-workshops-deliver'));
  if(event.type==='return')allowed=({miller:'farmmill',joiner:'farmjoinery',store:'workshopseedstore',court:'workshopcourt'})[event.id]===o.map&&by(t=>t.returnId===event.id||event.id==='court'&&t.activity==='farm-workshops-plan'||event.id==='miller'&&t.case==='mill'&&t.activity==='farm-workshops-maker'||event.id==='joiner'&&t.case==='joinery'&&t.activity==='farm-workshops-maker');
  const r=FARM_WORKSHOPS_READING.find(r=>r.id===event.id);
