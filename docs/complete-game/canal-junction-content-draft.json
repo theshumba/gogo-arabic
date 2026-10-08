@@ -1,0 +1,540 @@
+{
+  "status": "authored draft, not connected or counted as native/playable content",
+  "localSource": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "register": "fusha; commands address Amal in the feminine singular; all dialogue/answers/audio await qualified native review",
+  "words": {
+    "iftahi": {
+      "ar": "اِفْتَحِي",
+      "tr": "iftaḥī",
+      "en": "open!",
+      "evidence": {
+        "lemma": "فتح",
+        "canonical": "فَتَحَ",
+        "inspectedForm": "اِفْتَحِي",
+        "tags": [
+          "active",
+          "feminine",
+          "imperative",
+          "second-person",
+          "singular"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "aghliqi": {
+      "ar": "أَغْلِقِي",
+      "tr": "aghliqī",
+      "en": "close!",
+      "evidence": {
+        "lemma": "أغلق",
+        "canonical": "أَغْلَقَ",
+        "inspectedForm": "أَغْلِقِي",
+        "tags": [
+          "active",
+          "feminine",
+          "imperative",
+          "second-person",
+          "singular"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "wajjihi": {
+      "ar": "وَجِّهِي",
+      "tr": "wajjihī",
+      "en": "direct!",
+      "evidence": {
+        "lemma": "وجه",
+        "canonical": "وَجَّهَ",
+        "inspectedForm": "وَجِّهِي",
+        "tags": [
+          "active",
+          "feminine",
+          "imperative",
+          "second-person",
+          "singular"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "aftah": {
+      "ar": "أَفْتَحُ",
+      "tr": "aftaḥu",
+      "en": "I open",
+      "evidence": {
+        "lemma": "فتح",
+        "canonical": "فَتَحَ",
+        "inspectedForm": "أَفْتَحُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "ughliq": {
+      "ar": "أُغْلِقُ",
+      "tr": "ughliqu",
+      "en": "I close",
+      "evidence": {
+        "lemma": "أغلق",
+        "canonical": "أَغْلَقَ",
+        "inspectedForm": "أُغْلِقُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "uwajjih": {
+      "ar": "أُوَجِّهُ",
+      "tr": "uwajjihu",
+      "en": "I direct",
+      "evidence": {
+        "lemma": "وجه",
+        "canonical": "وَجَّهَ",
+        "inspectedForm": "أُوَجِّهُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "awwalan": {
+      "ar": "أَوَّلًا",
+      "tr": "awwalan",
+      "en": "firstly",
+      "evidence": {
+        "lemma": "أولا",
+        "canonical": "أَوَّلًا",
+        "inspectedForm": "أَوَّلًا",
+        "tags": [
+          "canonical"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "thumma": {
+      "ar": "ثُمَّ",
+      "tr": "thumma",
+      "en": "then",
+      "evidence": {
+        "lemma": "ثم",
+        "canonical": "ثُمَّ",
+        "inspectedForm": "ثُمَّ",
+        "tags": [
+          "canonical"
+        ],
+        "nounEnding": null
+      },
+      "review": "pending-native-review"
+    },
+    "yamin": {
+      "ar": "يَمِينٌ",
+      "tr": "yamīn",
+      "en": "right side",
+      "evidence": {
+        "lemma": "يمين",
+        "canonical": "يَمِين",
+        "inspectedForm": "يَمِين",
+        "tags": [
+          "canonical",
+          "feminine",
+          "masculine"
+        ],
+        "nounEnding": "Original nominative indefinite teaching ending, native review pending"
+      },
+      "review": "pending-native-review"
+    },
+    "yasar": {
+      "ar": "يَسَارٌ",
+      "tr": "yasār",
+      "en": "left side",
+      "evidence": {
+        "lemma": "يسار",
+        "canonical": "يَسَار",
+        "inspectedForm": "يَسَار",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "nounEnding": "Original nominative indefinite teaching ending, native review pending"
+      },
+      "review": "pending-native-review"
+    },
+    "qanaa": {
+      "ar": "قَنَاةٌ",
+      "tr": "qanāh",
+      "en": "canal",
+      "evidence": {
+        "lemma": "قناة",
+        "canonical": "قَنَاة",
+        "inspectedForm": "قَنَاة",
+        "tags": [
+          "canonical",
+          "feminine"
+        ],
+        "nounEnding": "Original nominative indefinite teaching ending, native review pending"
+      },
+      "review": "pending-native-review"
+    },
+    "hawd": {
+      "ar": "حَوْضٌ",
+      "tr": "ḥawḍ",
+      "en": "basin",
+      "evidence": {
+        "lemma": "حوض",
+        "canonical": "حَوْض",
+        "inspectedForm": "حَوْض",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "nounEnding": "Original nominative indefinite teaching ending, native review pending"
+      },
+      "review": "pending-native-review"
+    },
+    "hadiqa": {
+      "ar": "حَدِيقَةٌ",
+      "tr": "ḥadīqa",
+      "en": "garden",
+      "evidence": {
+        "lemma": "حديقة",
+        "canonical": "حَدِيقَة",
+        "inspectedForm": "حَدِيقَة",
+        "tags": [
+          "canonical",
+          "feminine"
+        ],
+        "nounEnding": "Original nominative indefinite teaching ending, native review pending"
+      },
+      "review": "pending-native-review"
+    }
+  },
+  "bank": [
+    "iftahi",
+    "aghliqi",
+    "wajjihi",
+    "aftah",
+    "ughliq",
+    "uwajjih",
+    "awwalan",
+    "thumma",
+    "yamin",
+    "yasar",
+    "qanaa",
+    "hawd",
+    "hadiqa",
+    "maa",
+    "masdar",
+    "qabl",
+    "baad",
+    "tartib",
+    "miqbad",
+    "nabta"
+  ],
+  "reusedDefinitions": {
+    "maa": {
+      "ar": "مَاءٌ",
+      "en": "water",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.maa"
+    },
+    "masdar": {
+      "ar": "مَصْدَرٌ",
+      "en": "source",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.masdar"
+    },
+    "qabl": {
+      "ar": "قَبْلَ",
+      "en": "before",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.qabl"
+    },
+    "baad": {
+      "ar": "بَعْدَ",
+      "en": "after",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.baad"
+    },
+    "tartib": {
+      "ar": "تَرْتِيبٌ",
+      "en": "order, arrangement",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.tartib"
+    },
+    "miqbad": {
+      "ar": "مِقْبَضٌ",
+      "en": "handle",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.miqbad"
+    },
+    "nabta": {
+      "ar": "نَبْتَةٌ",
+      "en": "plant",
+      "definitionSource": "src/data/oasis/roadCurriculum.js#NATIVE_WORDS.nabta"
+    }
+  },
+  "lines": {
+    "cwWhere": {
+      "ar": "إِلَى أَيْنَ تُوَجِّهِينَ الْمَاءَ؟",
+      "en": "Where do you direct the water?",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwNext": {
+      "ar": "مَا الْخُطْوَةُ التَّالِيَةُ؟",
+      "en": "What is the next step?",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwLast": {
+      "ar": "مَا الْخُطْوَةُ الْأَخِيرَةُ؟",
+      "en": "What is the final step?",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwPlan": {
+      "ar": "مَا تَرْتِيبُ الْخُطُوَاتِ؟",
+      "en": "What is the order of the steps?",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwLeft": {
+      "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْيَسَارِ.",
+      "en": "I direct the water to the left.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwRight": {
+      "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْيَمِينِ.",
+      "en": "I direct the water to the right.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwOpenLeft": {
+      "ar": "أَفْتَحُ الْقَنَاةَ عَلَى الْيَسَارِ.",
+      "en": "I open the canal on the left.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwOpenRight": {
+      "ar": "أَفْتَحُ الْقَنَاةَ عَلَى الْيَمِينِ.",
+      "en": "I open the canal on the right.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwCloseLeft": {
+      "ar": "أُغْلِقُ الْقَنَاةَ عَلَى الْيَسَارِ.",
+      "en": "I close the canal on the left.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwCloseRight": {
+      "ar": "أُغْلِقُ الْقَنَاةَ عَلَى الْيَمِينِ.",
+      "en": "I close the canal on the right.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwGarden": {
+      "ar": "أُوَجِّهُ الْمَاءَ إِلَى حَوْضِ الْحَدِيقَةِ.",
+      "en": "I direct the water to the garden basin.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwStore": {
+      "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْحَوْضِ عَلَى الْيَمِينِ.",
+      "en": "I direct the water to the basin on the right.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwGardenInstruction": {
+      "ar": "وَجِّهِي الْمَاءَ إِلَى الْيَسَارِ، ثُمَّ اِفْتَحِي الْقَنَاةَ عَلَى الْيَسَارِ.",
+      "en": "Direct the water to the left, then open the canal on the left.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwStoreInstruction": {
+      "ar": "أَغْلِقِي الْقَنَاةَ عَلَى الْيَسَارِ، ثُمَّ وَجِّهِي الْمَاءَ إِلَى الْيَمِينِ، ثُمَّ اِفْتَحِي الْقَنَاةَ عَلَى الْيَمِينِ.",
+      "en": "Close the canal on the left, then direct the water to the right, then open the canal on the right.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwGardenPlan": {
+      "ar": "أُوَجِّهُ الْمَاءَ إِلَى الْيَسَارِ، ثُمَّ أَفْتَحُ الْقَنَاةَ.",
+      "en": "I direct the water to the left, then I open the canal.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwStorePlan": {
+      "ar": "أُغْلِقُ الْقَنَاةَ، ثُمَّ أُوَجِّهُ الْمَاءَ إِلَى الْيَمِينِ، ثُمَّ أَفْتَحُ الْقَنَاةَ.",
+      "en": "I close the canal, then I direct the water to the right, then I open the canal.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwOpenInstruction": {
+      "ar": "اِفْتَحِي الْقَنَاةَ.",
+      "en": "Open the canal.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwOpen": {
+      "ar": "أَفْتَحُ الْقَنَاةَ.",
+      "en": "I open the canal.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwCloseInstruction": {
+      "ar": "أَغْلِقِي الْقَنَاةَ.",
+      "en": "Close the canal.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwClose": {
+      "ar": "أُغْلِقُ الْقَنَاةَ.",
+      "en": "I close the canal.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwLeftInstruction": {
+      "ar": "وَجِّهِي الْمَاءَ إِلَى الْيَسَارِ.",
+      "en": "Direct the water to the left.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwCardLeft": {
+      "ar": "الْقَنَاةُ عَلَى الْيَسَارِ.",
+      "en": "The canal is on the left.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    },
+    "cwCardRight": {
+      "ar": "الْقَنَاةُ عَلَى الْيَمِينِ.",
+      "en": "The canal is on the right.",
+      "source": "original fictional two-route instruction exchange; no agronomic or historical claim",
+      "review": "pending-native-review"
+    }
+  },
+  "reusedLines": [
+    "fvFirst",
+    "dpRepeat",
+    "shukran"
+  ],
+  "orders": [
+    {
+      "id": "garden",
+      "map": "canaljunction",
+      "first": "cwLeft",
+      "where": "cwGarden",
+      "next": "cwOpenLeft",
+      "last": "cwOpenLeft",
+      "plan": "cwGardenPlan",
+      "instruction": "cwGardenInstruction",
+      "operations": [
+        "redirect:left",
+        "open:left"
+      ],
+      "destination": "watergarden"
+    },
+    {
+      "id": "store",
+      "map": "canaljunction",
+      "first": "cwCloseLeft",
+      "where": "cwStore",
+      "next": "cwRight",
+      "last": "cwOpenRight",
+      "plan": "cwStorePlan",
+      "instruction": "cwStoreInstruction",
+      "operations": [
+        "close:left",
+        "redirect:right",
+        "open:right"
+      ],
+      "destination": "pumpstore"
+    }
+  ],
+  "inspections": [
+    "source",
+    "selector",
+    "left-control",
+    "right-control",
+    "garden-basin",
+    "store-basin"
+  ],
+  "studies": {
+    "canaljunction": [
+      "maa",
+      "masdar",
+      "qanaa",
+      "yasar",
+      "yamin"
+    ],
+    "channelroute": [
+      "qabl",
+      "baad",
+      "awwalan",
+      "thumma",
+      "tartib"
+    ],
+    "sluicehouse": [
+      "iftahi",
+      "aghliqi",
+      "wajjihi",
+      "aftah",
+      "ughliq",
+      "uwajjih"
+    ],
+    "pumpstore": [
+      "hawd",
+      "miqbad",
+      "maa",
+      "ughliq"
+    ],
+    "watergarden": [
+      "hadiqa",
+      "nabta",
+      "hawd",
+      "maa"
+    ],
+    "caretakerhome": [
+      "tartib",
+      "qabl",
+      "baad",
+      "yasar",
+      "yamin"
+    ]
+  },
+  "stateRules": [
+    "One source and at most one open branch. Redirect only with both branches closed.",
+    "First plan redirects left, opens left once, then requires a physical garden observation and report.",
+    "Second plan closes left, redirects right and opens right once, then requires a physical store observation and report.",
+    "Closing changes the channel while the delivered basin stays supplied. No instant crop change or real-time wait.",
+    "Wrong order, side or destination preserves operation history and derived water states.",
+    "Retain partial conversation/operation positions through backup/reload; no duplicate first-story deliveries.",
+    "First use needs heard prompts and actual models, clarification needs actual replay, and later familiar writing precedes current help.",
+    "Four supported studies and a final report gate the strict taught/delayed-recall trial. Demo skips/reset are scoped and independent."
+  ],
+  "reviewedWords": 0,
+  "newDefinitionsIfIntegrated": 13,
+  "reusedWords": 7,
+  "nativeDefinitionsBeforeIntegration": 286
+}

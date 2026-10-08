@@ -1,0 +1,91 @@
+{
+  "browser": "Firefox",
+  "profile": "letters",
+  "earlierCampaignExplicitFixture": true,
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyWashSowHarvestLoadAndDeliveryRecovery": true,
+  "partialGrowerConfirmationAndHeldBasketsReloadAndPublicBackupRestore": true,
+  "actualMasterAndPageRoadGatesNormalDoorsAndReturn": true,
+  "separateNewAndMatureBedsFiniteSuppliesConserved": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceCheckpoint": "993a54493abed84ce980b2125d001282ac2d8809",
+  "wordBank": {
+    "newDefinitions": 12,
+    "reusedWords": 8,
+    "toolId": "adah",
+    "distinctNativeDefinitions": 286
+  },
+  "currentSharedToolBankJourney": "fresh letters passed",
+  "driverExitCode": 0,
+  "scope": "One fresh disposable normal Firefox journey through twenty actual lessons, the physical routine, delayed recalls and perfect trial, backup/reload and storage/art recovery. Earlier campaign passes/pages/teaching are explicit fixtures; letter-aware/beginner use thirty earlier letter-recognition fixtures, reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "546ff040f25f936d668e98a160befeec549138e50f90a649db278f305336aaf2",
+    "story-state": "b3898f2ada611d14c1c106239239a867c788b9c44212829673569637df4946dc",
+    "trial-state": "0dbfaedd6a900ee06564af2e0478a7c27b306d7308741efef206ee41fd04e922",
+    "result": "cf87ea16d4f7a3c7040f25a85face897606000be44d672f322a2f4af25b26385"
+  },
+  "canonicalStorySummary": {
+    "phase": "reported",
+    "attempts": 15,
+    "correct": 14,
+    "writtenCorrect": 2,
+    "repetitions": 2,
+    "sown": [
+      "north",
+      "south"
+    ],
+    "harvested": [
+      "north",
+      "south"
+    ],
+    "stocked": true,
+    "prepared": true,
+    "returns": [
+      "kitchen",
+      "grower",
+      "shed",
+      "field"
+    ],
+    "readings": [
+      "washing",
+      "sowing",
+      "carrying",
+      "evening"
+    ],
+    "personal": "evening",
+    "discovery": true
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json"
+}
