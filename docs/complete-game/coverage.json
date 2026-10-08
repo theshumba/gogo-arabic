@@ -5044,6 +5044,43 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "farmWorkshopsGroundwork": {
+      "story": "src/data/oasis/farmWorkshops.js",
+      "curriculum": "src/data/oasis/farmWorkshopsCurriculum.js",
+      "save": "validated additive oasisJourney.farmWorkshops; earlier backups default only missing leaf",
+      "storyChecks": 20,
+      "affectedChecks": 128,
+      "affectedTestFiles": 7,
+      "draftDistrictWords": 20,
+      "candidateNewDefinitions": 10,
+      "unchangedReuses": 10,
+      "originalDialogueModels": 26,
+      "finiteInputs": {
+        "wheatParcels": [
+          2,
+          1
+        ],
+        "planks": [
+          4,
+          2
+        ]
+      },
+      "outputs": [
+        "one flour parcel",
+        "one empty seed tray"
+      ],
+      "separateReservationInputProductionOutputDelivery": true,
+      "nativeWordsRegistered": false,
+      "voiceClipsGenerated": false,
+      "controlsConnected": false,
+      "normalRouteConnected": false,
+      "newSceneDefinitions": false,
+      "nativeMakerWalking": false,
+      "browserJourneyRecorded": false,
+      "evidence": "docs/complete-game/farm-workshops-groundwork-evidence.json",
+      "reviewedWords": 0,
+      "releaseReady": false
+    },
     "animalCare": {
       "source": "src/data/oasis/animalCarePlaces.js",
       "player": "src/components/Opening/AnimalCareMoment.jsx",

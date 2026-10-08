@@ -1,0 +1,86 @@
+{
+  "scope": "Pure Workshop story/curriculum groundwork and additive save validation only, no played Workshop district",
+  "checks": {
+    "affected": 128,
+    "files": 7,
+    "workshopStory": 20,
+    "terminalHandle": 4001,
+    "exitCode": 0
+  },
+  "build": {
+    "base": "GitHub Pages",
+    "version": "e77848f81265",
+    "precacheFiles": 3803,
+    "terminalHandle": 91777,
+    "exitCode": 0,
+    "browserJourneyOnThisBuild": false
+  },
+  "newCandidateDefinitions": 10,
+  "unchangedReuses": 10,
+  "districtWords": 20,
+  "originalFullyVowelledModels": 26,
+  "finiteInputs": {
+    "mill": {
+      "initialWheatParcels": 2,
+      "consumed": 1,
+      "remaining": 1
+    },
+    "joinery": {
+      "initialPlanks": 4,
+      "consumed": 2,
+      "remaining": 2
+    }
+  },
+  "singleOutputs": [
+    "flour-parcel",
+    "empty-seed-tray"
+  ],
+  "separateCanonicalStages": [
+    "agreement",
+    "reservation",
+    "inputCollection",
+    "inputCarrying",
+    "supportedPlacement",
+    "threeSequentialProductionBeats",
+    "visibleOutput",
+    "outputCollection",
+    "outputCarrying",
+    "matchingDelivery",
+    "report"
+  ],
+  "partialDialogInputProductionOutputRoundTrips": true,
+  "wrongMaterialQuantitySourceOrderWorkplaceDestinationAndDuplicatesPreserveStock": true,
+  "rawWritingAndRedundantStockExcludedFromCanonicalSave": true,
+  "fourSupportedBeforeAfterComparisons": true,
+  "fourReturnsDiscoveryAndChangeableWorkNote": true,
+  "independentMonotonicDemoEventsWithoutLearningEvidence": true,
+  "additiveLeaf": "oasisJourney.farmWorkshops, missing earlier leaves default only this record",
+  "registeredWordsUnchanged": 319,
+  "developmentModelsUnchanged": 729,
+  "connectedPlacesUnchanged": 140,
+  "castRowsUnchanged": 124,
+  "artEntriesUnchanged": 679,
+  "stillsUnchanged": 743,
+  "nativeWordsRegistered": false,
+  "voicesGenerated": false,
+  "newSceneDefinitions": false,
+  "guardedPlayerCommands": false,
+  "nativeMakerWalkingAndArrivalEvidence": false,
+  "normalForwardGateConnected": false,
+  "playerPanelsConnected": false,
+  "normalAndDemoFirefoxJourney": false,
+  "newStillsRendered": false,
+  "fullRegression": "pending",
+  "qualifiedNativeVoiceSceneHumanDurationTransferReview": "pending",
+  "releaseReady": false,
+  "sourceSha256": {
+    "src/data/oasis/farmWorkshops.js": "304c5272cd0efa31d833abbe1de8a29664c6ba1c7fbf0f35917e6734258be93f",
+    "src/data/oasis/farmWorkshopsCurriculum.js": "b389a059b85b0a1e6216dd8af27dc47f193268f875a468f205d43488802f295d",
+    "src/data/oasis/journey.js": "faec4aa5f9e9b262aa0ad12689ca99ed4a2d41525859bc4400b99cb547b8ac25",
+    "src/data/__tests__/farmWorkshops.test.js": "03a2d0e3e6f6d45ec0d21df69db096f9b7cfa38b16880f915b3507953eaa41e1",
+    "docs/complete-game/farm-workshops-content-draft.json": "61312e6630ad377f32571bbbda0119e29bf95a74dc2c1c1993dd1d0de074fbc2",
+    "docs/complete-game/farm-workshops-preparation-evidence.json": "1a3dd1c790bf74829ea1896e0f22540ff327b80a46178179aadb957533464433"
+  },
+  "privateTestLogSha256": "9cb1c5e03c4828634b75012115ae0eb736c6306b2e536b724642a7bec67fdcaa",
+  "privateBuildLogSha256": "77d6ee197498554450dff614d64a4083680b94112d3c774fca6eb9473395fd15"
+}

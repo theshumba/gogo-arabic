@@ -9672,7 +9672,18 @@
       "arabicTask": "sequencing work",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-story-curriculum-groundwork; scenes-controls-and-review-pending",
+      "nativeSource": "src/data/oasis/farmWorkshops.js",
+      "curriculumSource": "src/data/oasis/farmWorkshopsCurriculum.js",
+      "save": "oasisJourney.farmWorkshops",
+      "groundworkEvidence": "docs/complete-game/farm-workshops-groundwork-evidence.json",
+      "candidateNewDefinitions": 10,
+      "unchangedReuses": 10,
+      "nativeWordsRegistered": false,
+      "voiceClipsGenerated": false,
+      "controlsConnected": false,
+      "normalRouteConnected": false,
+      "browserJourneyRecorded": false
     },
     {
       "id": "farmland:harvest:trial",
