@@ -353843,25 +353843,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.75,
-          "y": 33.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=574"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": -0.5,
-          "y": 35.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=606"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -353875,74 +353857,56 @@
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 37.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.625,
-          "y": 41.875,
+          "y": 39.875,
           "w": 2.0,
           "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.9375,
-          "y": 41.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
+          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.5,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.8125,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.625,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.0625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -353960,7 +353924,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -353969,7 +353933,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5,
+          "x": 5.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -353978,7 +353942,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.625,
+          "x": 7.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -353987,7 +353951,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.875,
+          "x": 9.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -353996,7 +353960,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 11.6875,
+          "x": 11.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354005,7 +353969,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 13.8125,
+          "x": 13.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354014,7 +353978,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.8125,
+          "x": 15.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354023,7 +353987,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 17.5625,
+          "x": 17.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354041,7 +354005,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 21.625,
+          "x": 21.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354050,7 +354014,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 23.9375,
+          "x": 23.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354059,7 +354023,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 25.8125,
+          "x": 25.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354068,7 +354032,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 27.75,
+          "x": 27.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354077,7 +354041,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 29.6875,
+          "x": 29.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354086,7 +354050,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354095,7 +354059,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.5,
+          "x": 33.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354113,7 +354077,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.5625,
+          "x": 37.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354122,7 +354086,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.75,
+          "x": 39.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354140,7 +354104,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.625,
+          "x": 43.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354149,7 +354113,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.6875,
+          "x": 45.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354158,7 +354122,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 47.8125,
+          "x": 47.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354167,7 +354131,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354176,7 +354140,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 51.875,
+          "x": 51.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354203,7 +354167,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 57.875,
+          "x": 57.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354212,7 +354176,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 59.9375,
+          "x": 59.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354221,7 +354185,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 61.5625,
+          "x": 61.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354230,7 +354194,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 63.5,
+          "x": 63.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354239,7 +354203,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 65.8125,
+          "x": 65.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354248,7 +354212,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 67.625,
+          "x": 67.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354257,7 +354221,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 69.9375,
+          "x": 69.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354266,7 +354230,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 71.6875,
+          "x": 71.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -354275,7 +354239,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.6875,
+          "x": 73.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355087,25 +355051,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.75,
-          "y": 33.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=574"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": -0.5,
-          "y": 35.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=606"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -355119,74 +355065,56 @@
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 37.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.625,
-          "y": 41.875,
+          "y": 39.875,
           "w": 2.0,
           "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.9375,
-          "y": 41.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
+          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.5,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.8125,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.625,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.0625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355204,7 +355132,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355213,7 +355141,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5,
+          "x": 5.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355222,7 +355150,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.625,
+          "x": 7.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355231,7 +355159,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.875,
+          "x": 9.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355240,7 +355168,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 11.6875,
+          "x": 11.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355249,7 +355177,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 13.8125,
+          "x": 13.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355258,7 +355186,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.8125,
+          "x": 15.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355267,7 +355195,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 17.5625,
+          "x": 17.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355285,7 +355213,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 21.625,
+          "x": 21.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355294,7 +355222,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 23.9375,
+          "x": 23.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355303,7 +355231,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 25.8125,
+          "x": 25.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355312,7 +355240,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 27.75,
+          "x": 27.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355321,7 +355249,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 29.6875,
+          "x": 29.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355330,7 +355258,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355339,7 +355267,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.5,
+          "x": 33.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355357,7 +355285,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.5625,
+          "x": 37.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355366,7 +355294,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.75,
+          "x": 39.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355384,7 +355312,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.625,
+          "x": 43.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355393,7 +355321,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.6875,
+          "x": 45.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355402,7 +355330,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 47.8125,
+          "x": 47.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355411,7 +355339,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355420,7 +355348,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 51.875,
+          "x": 51.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355447,7 +355375,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 57.875,
+          "x": 57.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355456,7 +355384,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 59.9375,
+          "x": 59.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355465,7 +355393,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 61.5625,
+          "x": 61.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355474,7 +355402,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 63.5,
+          "x": 63.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355483,7 +355411,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 65.8125,
+          "x": 65.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355492,7 +355420,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 67.625,
+          "x": 67.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355501,7 +355429,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 69.9375,
+          "x": 69.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355510,7 +355438,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 71.6875,
+          "x": 71.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -355519,7 +355447,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.6875,
+          "x": 73.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356331,25 +356259,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.75,
-          "y": 33.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=574"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": -0.5,
-          "y": 35.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=606"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -356363,74 +356273,56 @@
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 37.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.625,
-          "y": 41.875,
+          "y": 39.875,
           "w": 2.0,
           "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.9375,
-          "y": 41.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
+          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.5,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.8125,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.625,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.0625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356448,7 +356340,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356457,7 +356349,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5,
+          "x": 5.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356466,7 +356358,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.625,
+          "x": 7.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356475,7 +356367,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.875,
+          "x": 9.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356484,7 +356376,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 11.6875,
+          "x": 11.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356493,7 +356385,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 13.8125,
+          "x": 13.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356502,7 +356394,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.8125,
+          "x": 15.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356511,7 +356403,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 17.5625,
+          "x": 17.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356529,7 +356421,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 21.625,
+          "x": 21.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356538,7 +356430,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 23.9375,
+          "x": 23.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356547,7 +356439,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 25.8125,
+          "x": 25.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356556,7 +356448,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 27.75,
+          "x": 27.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356565,7 +356457,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 29.6875,
+          "x": 29.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356574,7 +356466,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356583,7 +356475,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.5,
+          "x": 33.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356601,7 +356493,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.5625,
+          "x": 37.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356610,7 +356502,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.75,
+          "x": 39.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356628,7 +356520,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.625,
+          "x": 43.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356637,7 +356529,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.6875,
+          "x": 45.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356646,7 +356538,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 47.8125,
+          "x": 47.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356655,7 +356547,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356664,7 +356556,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 51.875,
+          "x": 51.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356691,7 +356583,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 57.875,
+          "x": 57.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356700,7 +356592,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 59.9375,
+          "x": 59.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356709,7 +356601,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 61.5625,
+          "x": 61.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356718,7 +356610,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 63.5,
+          "x": 63.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356727,7 +356619,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 65.8125,
+          "x": 65.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356736,7 +356628,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 67.625,
+          "x": 67.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356745,7 +356637,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 69.9375,
+          "x": 69.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356754,7 +356646,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 71.6875,
+          "x": 71.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -356763,7 +356655,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.6875,
+          "x": 73.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357575,25 +357467,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.75,
-          "y": 33.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=574"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
           "x": -0.5,
-          "y": 35.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=606"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
           "y": 35.875,
           "w": 2.0,
           "h": 2.0,
@@ -357607,74 +357481,56 @@
           "w": 2.0,
           "h": 2.0,
           "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 37.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=638"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.375,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.625,
-          "y": 39.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.625,
-          "y": 41.875,
+          "y": 39.875,
           "w": 2.0,
           "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.9375,
-          "y": 41.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=702"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": -0.3125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
-        },
-        {
-          "name": "boundary",
-          "kind": "caravan-border-rock",
-          "x": 73.8125,
-          "y": 43.875,
-          "w": 2.0,
-          "h": 2.0,
-          "note": "support=ground; layer=734"
+          "note": "support=ground; layer=670"
         },
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
           "x": -0.5,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.8125,
+          "y": 41.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=702"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.375,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": 73.625,
+          "y": 43.875,
+          "w": 2.0,
+          "h": 2.0,
+          "note": "support=ground; layer=734"
+        },
+        {
+          "name": "boundary",
+          "kind": "caravan-border-rock",
+          "x": -0.0625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357692,7 +357548,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 3.875,
+          "x": 3.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357701,7 +357557,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 5.5,
+          "x": 5.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357710,7 +357566,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 7.625,
+          "x": 7.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357719,7 +357575,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 9.875,
+          "x": 9.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357728,7 +357584,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 11.6875,
+          "x": 11.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357737,7 +357593,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 13.8125,
+          "x": 13.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357746,7 +357602,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 15.8125,
+          "x": 15.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357755,7 +357611,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 17.5625,
+          "x": 17.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357773,7 +357629,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 21.625,
+          "x": 21.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357782,7 +357638,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 23.9375,
+          "x": 23.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357791,7 +357647,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 25.8125,
+          "x": 25.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357800,7 +357656,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 27.75,
+          "x": 27.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357809,7 +357665,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 29.6875,
+          "x": 29.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357818,7 +357674,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 31.625,
+          "x": 31.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357827,7 +357683,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 33.5,
+          "x": 33.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357845,7 +357701,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 37.5625,
+          "x": 37.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357854,7 +357710,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 39.75,
+          "x": 39.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357872,7 +357728,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 43.625,
+          "x": 43.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357881,7 +357737,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 45.6875,
+          "x": 45.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357890,7 +357746,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 47.8125,
+          "x": 47.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357899,7 +357755,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 49.75,
+          "x": 49.6875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357908,7 +357764,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 51.875,
+          "x": 51.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357935,7 +357791,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 57.875,
+          "x": 57.75,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357944,7 +357800,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 59.9375,
+          "x": 59.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357953,7 +357809,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 61.5625,
+          "x": 61.875,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357962,7 +357818,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 63.5,
+          "x": 63.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357971,7 +357827,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 65.8125,
+          "x": 65.5625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357980,7 +357836,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 67.625,
+          "x": 67.5,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357989,7 +357845,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 69.9375,
+          "x": 69.8125,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -357998,7 +357854,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 71.6875,
+          "x": 71.625,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,
@@ -358007,7 +357863,7 @@
         {
           "name": "boundary",
           "kind": "caravan-border-rock",
-          "x": 73.6875,
+          "x": 73.9375,
           "y": 45.375,
           "w": 2.0,
           "h": 2.0,

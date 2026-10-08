@@ -1,0 +1,955 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "a572566cfebe",
+  "basePath": "/gogo-arabic/",
+  "publicControlsOnly": true,
+  "developmentHooks": false,
+  "mode": "demo",
+  "actualMutedModels": true,
+  "sixPlacesVisited": true,
+  "turns": [
+    {
+      "id": "water",
+      "turn": 0,
+      "reply": "acWaterLow"
+    },
+    {
+      "id": "water",
+      "turn": 1,
+      "reply": "acPasture"
+    },
+    {
+      "id": "water",
+      "turn": 2,
+      "reply": "dpRepeat"
+    },
+    {
+      "id": "water",
+      "turn": 3,
+      "reply": "acWaterNeed"
+    },
+    {
+      "id": "water",
+      "turn": 4,
+      "reply": "acKeeperWater"
+    },
+    {
+      "id": "water",
+      "turn": 5,
+      "reply": "acCheckWater"
+    },
+    {
+      "id": "water",
+      "turn": 6,
+      "reply": "acWaterLow"
+    },
+    {
+      "id": "gate",
+      "turn": 0,
+      "reply": "acDoorBroken"
+    },
+    {
+      "id": "gate",
+      "turn": 1,
+      "reply": "acStable"
+    },
+    {
+      "id": "gate",
+      "turn": 2,
+      "reply": "dpRepeat"
+    },
+    {
+      "id": "gate",
+      "turn": 3,
+      "reply": "acRepairNeed"
+    },
+    {
+      "id": "gate",
+      "turn": 4,
+      "reply": "acKeeperRepair"
+    },
+    {
+      "id": "gate",
+      "turn": 5,
+      "reply": "acCheckDoor"
+    },
+    {
+      "id": "gate",
+      "turn": 6,
+      "reply": "acDoorBroken"
+    }
+  ],
+  "twoActualRepetitions": true,
+  "twoFamiliarWrites": true,
+  "twoFiniteResponses": true,
+  "physicalConditionChecks": true,
+  "keeperArrivalGuards": true,
+  "wrongReplySupplyAndConditionRecovery": true,
+  "oneJarAndOneKitConserved": true,
+  "partialConversationAndKeeperCargoReload": true,
+  "fourRememberedReturnsSupportedExamplesDiscoveryAndChangeableCard": true,
+  "independentWorkSkipReadingRevealTrialReloadAndScopedReset": true,
+  "earlierOrchardCanalFarmVillageWordsAndThreePagesPreserved": true,
+  "normalSaveAbsent": true,
+  "allNewClipsDecodeAndEnd": [
+    {
+      "id": "raai",
+      "duration": 0.488435,
+      "ended": true
+    },
+    {
+      "id": "maraa",
+      "duration": 0.761043,
+      "ended": true
+    },
+    {
+      "id": "riaya",
+      "duration": 0.778367,
+      "ended": true
+    },
+    {
+      "id": "araa",
+      "duration": 0.569524,
+      "ended": true
+    },
+    {
+      "id": "ghanam",
+      "duration": 0.779909,
+      "ended": true
+    },
+    {
+      "id": "baqara",
+      "duration": 0.597868,
+      "ended": true
+    },
+    {
+      "id": "uslih",
+      "duration": 0.73034,
+      "ended": true
+    },
+    {
+      "id": "ulahiz",
+      "duration": 0.859773,
+      "ended": true
+    },
+    {
+      "id": "uballigh",
+      "duration": 0.813288,
+      "ended": true
+    },
+    {
+      "id": "muslah",
+      "duration": 0.842404,
+      "ended": true
+    },
+    {
+      "id": "acNotice",
+      "duration": 1.69034,
+      "ended": true
+    },
+    {
+      "id": "acWaterLow",
+      "duration": 2.374875,
+      "ended": true
+    },
+    {
+      "id": "acDoorBroken",
+      "duration": 1.637914,
+      "ended": true
+    },
+    {
+      "id": "acWhere",
+      "duration": 0.930023,
+      "ended": true
+    },
+    {
+      "id": "acPasture",
+      "duration": 0.923447,
+      "ended": true
+    },
+    {
+      "id": "acStable",
+      "duration": 1.144036,
+      "ended": true
+    },
+    {
+      "id": "acNeed",
+      "duration": 1.56263,
+      "ended": true
+    },
+    {
+      "id": "acWaterNeed",
+      "duration": 1.91678,
+      "ended": true
+    },
+    {
+      "id": "acRepairNeed",
+      "duration": 1.99805,
+      "ended": true
+    },
+    {
+      "id": "acKeeperWork",
+      "duration": 2.177234,
+      "ended": true
+    },
+    {
+      "id": "acKeeperWater",
+      "duration": 2.149569,
+      "ended": true
+    },
+    {
+      "id": "acKeeperRepair",
+      "duration": 1.243401,
+      "ended": true
+    },
+    {
+      "id": "acNext",
+      "duration": 2.479093,
+      "ended": true
+    },
+    {
+      "id": "acCheckWater",
+      "duration": 2.235329,
+      "ended": true
+    },
+    {
+      "id": "acCheckDoor",
+      "duration": 1.42263,
+      "ended": true
+    },
+    {
+      "id": "acConfirm",
+      "duration": 1.65551,
+      "ended": true
+    },
+    {
+      "id": "acReportWater",
+      "duration": 4.000045,
+      "ended": true
+    },
+    {
+      "id": "acReportDoor",
+      "duration": 3.233787,
+      "ended": true
+    },
+    {
+      "id": "acShepherd",
+      "duration": 0.881723,
+      "ended": true
+    },
+    {
+      "id": "acPlace",
+      "duration": 1.089388,
+      "ended": true
+    },
+    {
+      "id": "acTend",
+      "duration": 1.080862,
+      "ended": true
+    },
+    {
+      "id": "acCare",
+      "duration": 1.298367,
+      "ended": true
+    },
+    {
+      "id": "acCow",
+      "duration": 1.147438,
+      "ended": true
+    },
+    {
+      "id": "acRepairNoun",
+      "duration": 1.449297,
+      "ended": true
+    },
+    {
+      "id": "acDoorRepaired",
+      "duration": 1.475374,
+      "ended": true
+    },
+    {
+      "id": "acWaterPresent",
+      "duration": 1.510385,
+      "ended": true
+    },
+    {
+      "id": "acCardCare",
+      "duration": 1.579864,
+      "ended": true
+    },
+    {
+      "id": "acCardRepair",
+      "duration": 1.649524,
+      "ended": true
+    }
+  ],
+  "openingRequests": 4734,
+  "allOpeningRequestsSuccessful": true,
+  "errors": [],
+  "sourceHashes": {
+    "src/data/oasis/animalCare.js": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a",
+    "src/data/oasis/animalCareCurriculum.js": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887",
+    "src/data/oasis/animalCarePlaces.js": "b91e8459545feac0d432d92166fca5c712f6881c7a3068dbd52e62d12e964670",
+    "src/data/oasis/animalCareCommands.js": "797c5dfd9e25d61a36555772637b7585e4635b2a6f2f9399611be9d452c2e525",
+    "src/data/oasis/animalCareWork.js": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28",
+    "src/data/opening/placements.js": "816e6b5e511ed31c85df323892957efe260541854e6fa87ee18d347cacdba6eb",
+    "src/components/Opening/AnimalCareMoment.jsx": "6161547b952087dd7f3f098555dec333376572b7c5618661eadf012a5a2e130c",
+    "src/components/Opening/OpeningWorld.jsx": "fd4ccff07bcf551d20da542801aecc8a6daeb2247cc992ca705051c792292ae4",
+    "src/game/scenes/OpeningScene.js": "00865780845a2b9fa0b760d5db8d0229a8222ab9c902c96cfd2520d853bb3ceb",
+    "src/game/systems/AnimalCareWorkers.js": "1d47fe8e03e4df4cf39383b89da620161aa1104de36936c01983ff8e43f9037c",
+    "src/store/slices/oasisJourneySlice.js": "3d779e6661de625fa5483a842481177a627c54d637bfd38039b8d2c55199e46a",
+    "src/store/slices/openingSlice.js": "be7f3df6ca3b4df11f22449462075e02a975124a963b6c24af83fc8973d52b0c",
+    "src/store/slices/demoSlice.js": "e5091372f4c4ae694d3857b2da3496ff7abc8c4c9aad8dc83cd0a0a9586a9765",
+    "src/data/oasis/districtTrials.js": "f8a18eecec6c0a84ea4f4de87ab1dc1f680d8fc993000eff69a4f7b4b91173fa",
+    "src/data/oasis/roadCurriculum.js": "bfdd1e0a034bb52d30ce35055dbd7f1dfe7dc96d266a6722378395d8a5f1d51c",
+    "scripts/animal-care-production-journey.mjs": "efa405109dbc0e9d239b9b0198e68daabb41bbc2ce3442356eb9e7fbb8b0377f",
+    "scripts/verify-animal-care-build.mjs": "30f5d2589ae6ad22a189f6becb471d1154e123d0950b0589067a193a6b640059"
+  },
+  "humanReview": "pending",
+  "normalJourney": "pending",
+  "scope": "Six Animal-care places and two checked keeper responses, not the complete Farmland world or a learning outcome.",
+  "parentCheckpoint": "eec8ddb4ded1acbde1a82df369e6740c94e4f2ab",
+  "counts": {
+    "words": 319,
+    "models": 729,
+    "trials": 25,
+    "nativeDistrictTrials": 22,
+    "masterChallengesAndPages": 3,
+    "connectedSourcePlaces": 140,
+    "cast": 124,
+    "art": 679,
+    "stills": 743
+  },
+  "wordBank": {
+    "newDefinitions": 10,
+    "unchangedReuses": 10,
+    "districtWords": 20,
+    "qualifiedReview": "pending"
+  },
+  "generatedLocalDevelopmentClips": {
+    "raai": {
+      "file": "raai.wav",
+      "frames": 10770,
+      "sampleRate": 22050,
+      "sha256": "e8255439bfc9885de06f4a46f0156e7a2381509ea2c65bce85d1e02bfa6331eb"
+    },
+    "maraa": {
+      "file": "maraa.wav",
+      "frames": 16781,
+      "sampleRate": 22050,
+      "sha256": "f59d4e66405bb9943fcab00ed46bf7d2d8d880f9215c8b7cf134f5801e127d15"
+    },
+    "riaya": {
+      "file": "riaya.wav",
+      "frames": 17163,
+      "sampleRate": 22050,
+      "sha256": "6374a94d1934039742f628241e7a6d10087e08656f7176eb8733757a8ba39274"
+    },
+    "araa": {
+      "file": "araa.wav",
+      "frames": 12558,
+      "sampleRate": 22050,
+      "sha256": "5b8890565814cfa74257d56cf76672bd0bd25900531ecc451c77b1acc96f354b"
+    },
+    "ghanam": {
+      "file": "ghanam.wav",
+      "frames": 17197,
+      "sampleRate": 22050,
+      "sha256": "c4d075d676a54ecd193f889763d155e0df785eb1024f828f16321af8a732a86c"
+    },
+    "baqara": {
+      "file": "baqara.wav",
+      "frames": 13183,
+      "sampleRate": 22050,
+      "sha256": "40920f94cd97d03e18391660c9838dc56157e2358459f7dd92b4ca2240f33840"
+    },
+    "uslih": {
+      "file": "uslih.wav",
+      "frames": 16104,
+      "sampleRate": 22050,
+      "sha256": "d0d60ee707e9ff3d71ae89d3e334029486a3601097374684372acab903aaa2c1"
+    },
+    "ulahiz": {
+      "file": "ulahiz.wav",
+      "frames": 18958,
+      "sampleRate": 22050,
+      "sha256": "044f449e39afcdb95af8a2dfa8b040fbbe67ae15379f258cdb248e5f087cb974"
+    },
+    "uballigh": {
+      "file": "uballigh.wav",
+      "frames": 17933,
+      "sampleRate": 22050,
+      "sha256": "26cc16da3640fa393a80d6c60717ea908fb52c102e37b97193b2fe3c5d53d5aa"
+    },
+    "muslah": {
+      "file": "muslah.wav",
+      "frames": 18575,
+      "sampleRate": 22050,
+      "sha256": "d006df237496c680caab6a2ba365f3e983d31036f375a3f6983bfcf21c325ddc"
+    },
+    "acNotice": {
+      "file": "acNotice.wav",
+      "frames": 37272,
+      "sampleRate": 22050,
+      "sha256": "d691205e9848743853e5ecfac1368937ba702904290c3c426ee922a78fec5ce1"
+    },
+    "acWaterLow": {
+      "file": "acWaterLow.wav",
+      "frames": 52366,
+      "sampleRate": 22050,
+      "sha256": "886bdc3ce74b0e309666d432cbd014ac500f81dd21a98a998c29e22464b4416a"
+    },
+    "acDoorBroken": {
+      "file": "acDoorBroken.wav",
+      "frames": 36116,
+      "sampleRate": 22050,
+      "sha256": "427c0fba0598b53b61724e1d2101c6abf3aab3060a6d0bdd5e6f7d2e702ab265"
+    },
+    "acWhere": {
+      "file": "acWhere.wav",
+      "frames": 20507,
+      "sampleRate": 22050,
+      "sha256": "227b5e87d6fe6850099c05ff26a2dcec94760ce81ab7ec5d06e4bdb7ae52d0a9"
+    },
+    "acPasture": {
+      "file": "acPasture.wav",
+      "frames": 20362,
+      "sampleRate": 22050,
+      "sha256": "759d5b8867df6ed49bfcca6d6c03799fd620e6fcf961418d07d2e038c91a7c6e"
+    },
+    "acStable": {
+      "file": "acStable.wav",
+      "frames": 25226,
+      "sampleRate": 22050,
+      "sha256": "8534284c201bb49d111fdbda9fab1cdf466d7e67c427c457278f0922d623f176"
+    },
+    "acNeed": {
+      "file": "acNeed.wav",
+      "frames": 34456,
+      "sampleRate": 22050,
+      "sha256": "e651644aac6b9dc7980f23830db2680698cf426493cadbda256388e8a1496d8a"
+    },
+    "acWaterNeed": {
+      "file": "acWaterNeed.wav",
+      "frames": 42265,
+      "sampleRate": 22050,
+      "sha256": "a22ed31fbfc61362d7fbbf764703241910ee7d137cc8b8dc85ce39e4e6876587"
+    },
+    "acRepairNeed": {
+      "file": "acRepairNeed.wav",
+      "frames": 44057,
+      "sampleRate": 22050,
+      "sha256": "bd47146b7e8e1b54546ce60f5a714d2f3750ae929039c42b1b2578f344d65b66"
+    },
+    "acKeeperWork": {
+      "file": "acKeeperWork.wav",
+      "frames": 48008,
+      "sampleRate": 22050,
+      "sha256": "dd467fd398aaee9b9c02bc62b4b4b5e653fa78cfe1188ec2a97d633b0dc76a4c"
+    },
+    "acKeeperWater": {
+      "file": "acKeeperWater.wav",
+      "frames": 47398,
+      "sampleRate": 22050,
+      "sha256": "5b544704f9b0c1a8dc6a59afbb689d964628d6e3d6c1182bb339eab8c68dc492"
+    },
+    "acKeeperRepair": {
+      "file": "acKeeperRepair.wav",
+      "frames": 27417,
+      "sampleRate": 22050,
+      "sha256": "0cba2863fa2f085fa776248b9f066ee4dff6f17cb2ad3e3780f30a93a7694138"
+    },
+    "acNext": {
+      "file": "acNext.wav",
+      "frames": 54664,
+      "sampleRate": 22050,
+      "sha256": "c37bad4f66dde4ac5f1f7dc88ee83104d251f20a64e926c506fd32d9df21ac70"
+    },
+    "acCheckWater": {
+      "file": "acCheckWater.wav",
+      "frames": 49289,
+      "sampleRate": 22050,
+      "sha256": "28dfff38114879fcaa8b79aadc5884f72f5b2f29f204ea5ab6e9cf6b5ee111af"
+    },
+    "acCheckDoor": {
+      "file": "acCheckDoor.wav",
+      "frames": 31369,
+      "sampleRate": 22050,
+      "sha256": "15b8632c363ba0a8251e3dc25a7c130017b15bd24b28a74d829162ae1277a504"
+    },
+    "acConfirm": {
+      "file": "acConfirm.wav",
+      "frames": 36504,
+      "sampleRate": 22050,
+      "sha256": "55c56929ad240cca723d0f5b92707b48969db85aa90679f92d8fc4216cebf8f4"
+    },
+    "acReportWater": {
+      "file": "acReportWater.wav",
+      "frames": 88201,
+      "sampleRate": 22050,
+      "sha256": "13680578b0fa216dc4ac63bc6eb8e076cb304f443dad1120bb1d03b9b32c5095"
+    },
+    "acReportDoor": {
+      "file": "acReportDoor.wav",
+      "frames": 71305,
+      "sampleRate": 22050,
+      "sha256": "ac11009c7effaa25028d18f860f8245c2cf7f570dae31fb53a7b2d2dbeb0cd54"
+    },
+    "acShepherd": {
+      "file": "acShepherd.wav",
+      "frames": 19442,
+      "sampleRate": 22050,
+      "sha256": "9cdd6be48601d040026726dbf343c656f950aef3f5888193ab44d94b46a0a9f9"
+    },
+    "acPlace": {
+      "file": "acPlace.wav",
+      "frames": 24021,
+      "sampleRate": 22050,
+      "sha256": "37b33501c768276f56a4d0f19b81146694f7cd890b3e89233ad0df24d27611aa"
+    },
+    "acTend": {
+      "file": "acTend.wav",
+      "frames": 23833,
+      "sampleRate": 22050,
+      "sha256": "de2ef48e61f9d799db117b5a46e548b07a557fd9c7aa30f8fdbad7760c8ffcd8"
+    },
+    "acCare": {
+      "file": "acCare.wav",
+      "frames": 28629,
+      "sampleRate": 22050,
+      "sha256": "54df1c102bf557a6daec3afa1c6a868a08b1d072d5486790d7f11586096e43ae"
+    },
+    "acCow": {
+      "file": "acCow.wav",
+      "frames": 25301,
+      "sampleRate": 22050,
+      "sha256": "b219983c880d23171a755d2acd79ac17a17f06c0b5f4187d413227476009ea78"
+    },
+    "acRepairNoun": {
+      "file": "acRepairNoun.wav",
+      "frames": 31957,
+      "sampleRate": 22050,
+      "sha256": "3d93bc4557df12f0f53d44b1347455813411b9e9b3e1382644123e6190adb207"
+    },
+    "acDoorRepaired": {
+      "file": "acDoorRepaired.wav",
+      "frames": 32532,
+      "sampleRate": 22050,
+      "sha256": "cbcfae1b9a6f223cb3716b22c1971cd61b90d6008c21ed603fb2ac72e08d6264"
+    },
+    "acWaterPresent": {
+      "file": "acWaterPresent.wav",
+      "frames": 33304,
+      "sampleRate": 22050,
+      "sha256": "cdc4c44e5b881abff2bb7ab95c3aac329c1baab487b32d61092e5653c8dae709"
+    },
+    "acCardCare": {
+      "file": "acCardCare.wav",
+      "frames": 34836,
+      "sampleRate": 22050,
+      "sha256": "ad50bf474461de99e3c487b0a3687aec73a06fb0b6e7075c14a07f0d5504249a"
+    },
+    "acCardRepair": {
+      "file": "acCardRepair.wav",
+      "frames": 36372,
+      "sampleRate": 22050,
+      "sha256": "c8efea85f8a9d40413f8ba4f6334fc4788adb187f047dd6562ce4139d6b8863a"
+    }
+  },
+  "prior717AudioFilesUnchanged": true,
+  "checks": {
+    "total": 148,
+    "files": 12,
+    "exitCode": 0,
+    "logSha256": "56b69a5f14f3601c94bee08e7b36d00eff0eff03f048ab7615f22b4051a339e1"
+  },
+  "pagesBuild": {
+    "id": "a572566cfebe",
+    "precacheFiles": 3803,
+    "exitCode": 0,
+    "logSha256": "93df099d72d4e0c4b8053dd7a3857b17b0fea4ef3b18ef7eb24ccaaa82343601"
+  },
+  "finalRender": {
+    "count": 743,
+    "exitCode": 0,
+    "afterBuildConfirmedTerminal": true,
+    "logSha256": "c3cbdefe44256c2d546288f78b6148bff6d2d8d1c02af56e3a1f84ffab2cb75f"
+  },
+  "assetDimensionsAndHashes": {
+    "animal-care-araa": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "animal-care-baqara": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "563faad28fd6d06c6a284cda981a452d4062b750374189abd04f7a7a6d9067bf"
+    },
+    "animal-care-card-care": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "animal-care-card-repair": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5e0372aa87e84b7ba5f6387472161a3db8d962567ea877badcf58536bb303583"
+    },
+    "animal-care-cow-idle": {
+      "dimensions": [
+        64,
+        32
+      ],
+      "sha256": "2e284b3f2eac6ae9e539510e80e85f78657eec4a5ed40496db9cf17c2e1d1185"
+    },
+    "animal-care-discovery-note": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "70cd9f224863baad9aec5199e3ca0cc47ca4d5f07bde8774dfe7d27bad8c4eec"
+    },
+    "animal-care-family-action-care": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "7014c1888a69a32f2a525171611d813ab1ce811ef5e542d55bc3486970e63250"
+    },
+    "animal-care-family-person-place": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "44bd98fa03c5f6e315c5c572bfaa82af58040295aaccb437d4cacd4fbf89f8d3"
+    },
+    "animal-care-family-repair-action": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2bcdce57d8a45271b9e5a3226cdf46dc65678f2fbefcdd1645cceedab8ba25d8"
+    },
+    "animal-care-family-repair-result": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "3af6f510ad8a6945de9348f521c6e5759eb7fcfa52d38511b52d9baf9ae2c433"
+    },
+    "animal-care-gate-broken": {
+      "dimensions": [
+        64,
+        48
+      ],
+      "sha256": "612f30e414714d694f32d7f40d1f7a48e1d9f2499cd522b63df4922c26611308"
+    },
+    "animal-care-gate-repaired": {
+      "dimensions": [
+        64,
+        48
+      ],
+      "sha256": "c3a2071ff35a8e5a55d7e9232200b1ba2ab46abc915706c4f312a6e1c48c023e"
+    },
+    "animal-care-ghanam": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "255db8d998dc51d5c785a81311ad8935a991c682c05f59ea15bae24aa767f87f"
+    },
+    "animal-care-grass-patch": {
+      "dimensions": [
+        192,
+        128
+      ],
+      "sha256": "cdfa3a0480d366c2310589878d4b5d64fbefbacc3f6063b1b8682f42f7029639"
+    },
+    "animal-care-held-kit": {
+      "dimensions": [
+        12,
+        10
+      ],
+      "sha256": "70912d2d8891fb0e441e02886effe2ac58e2faf27dffc79e6cc51fd09513ead7"
+    },
+    "animal-care-held-water": {
+      "dimensions": [
+        8,
+        11
+      ],
+      "sha256": "adfcd7a39cfe7f440b58aa91b28d573db12628a6a5fdab19e23235b16b3184a5"
+    },
+    "animal-care-maraa": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5cb7346e949341ac762a71e0fad7b12bd2759d59ad0073fe588db5dcb10f4c6e"
+    },
+    "animal-care-muslah": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5e0372aa87e84b7ba5f6387472161a3db8d962567ea877badcf58536bb303583"
+    },
+    "animal-care-pasture-sign": {
+      "dimensions": [
+        32,
+        48
+      ],
+      "sha256": "891d775beafefc6985799e625de22ea98e387439ebf67f06196670fdeae4ab44"
+    },
+    "animal-care-plan-done": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "c30102e981d73d27a34be264ec98df773d1f79f49ab368d6251a39ca327e4eba"
+    },
+    "animal-care-plan-open": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "41f615308ed07cfee8f33655e9baff8c0cd958bde55dc4d716c6e934202d1fda"
+    },
+    "animal-care-plan-water": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "4c813a15407a056da4859746b6ff968f6a1bcd23429974beb775ff6ec9a5780b"
+    },
+    "animal-care-raai": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "animal-care-riaya": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "animal-care-sheep-idle": {
+      "dimensions": [
+        64,
+        32
+      ],
+      "sha256": "be3c90b633509601a91cf7ed8c95b8c2811f3a3d39ed1506b457079717e63b7b"
+    },
+    "animal-care-tool-bench-0": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "30a190c5090b4f07454a437c917e2ddba0cacaaab72c02bd8741932d0d13cec5"
+    },
+    "animal-care-tool-bench-1": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "f9c644ab06baa0d76ca00e42af7a817b5e4e9107770e80bf0593674b6049a5d8"
+    },
+    "animal-care-trough-full": {
+      "dimensions": [
+        240,
+        48
+      ],
+      "sha256": "3ee6637d40f63682194ce4bb670a20577491f30d89e5e60fdddc292341c0d759"
+    },
+    "animal-care-trough-low": {
+      "dimensions": [
+        240,
+        48
+      ],
+      "sha256": "4cffdda9708255d3fa60747600cd62f6bf8af41aa77bf9e57de9aadc27f1f9b0"
+    },
+    "animal-care-uballigh": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5bb6c1d0db7501f16f78a55d20592055aa30f7d665441561fdc78044926eb243"
+    },
+    "animal-care-ulahiz": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "49ccc095b2eb881a01e0056daff1190091f6ba330b70a15842ed1273dca81ef8"
+    },
+    "animal-care-uslih": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "73034dbd67b81def1f9c51400b87c5944fe0d5aad40affa7208c82c70326bf11"
+    },
+    "animal-care-water-store-0": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "1f0702e5a4c5a540c6b56e477f227ef65c5efda4c3c16a3c85409c38b9f248e7"
+    },
+    "animal-care-water-store-1": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "99b227db4c31bd9e1b4ee8878e8f7ab883230d6fc06800b0a79c9c2e41cd73a3"
+    },
+    "animal-care-water-store-2": {
+      "dimensions": [
+        80,
+        48
+      ],
+      "sha256": "9c5357007dd6b4830d779ad82b8b6876ec735de39af7e76244848e02b1cfc581"
+    },
+    "word-raai": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "word-maraa": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5cb7346e949341ac762a71e0fad7b12bd2759d59ad0073fe588db5dcb10f4c6e"
+    },
+    "word-riaya": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "word-araa": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "2062a8c8dcd4439679a06eee16de274f2d589448a8c1a1dd5f7c133969a650da"
+    },
+    "word-ghanam": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "255db8d998dc51d5c785a81311ad8935a991c682c05f59ea15bae24aa767f87f"
+    },
+    "word-baqara": {
+      "dimensions": [
+        32,
+        32
+      ],
+      "sha256": "563faad28fd6d06c6a284cda981a452d4062b750374189abd04f7a7a6d9067bf"
+    },
+    "word-uslih": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "73034dbd67b81def1f9c51400b87c5944fe0d5aad40affa7208c82c70326bf11"
+    },
+    "word-ulahiz": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "49ccc095b2eb881a01e0056daff1190091f6ba330b70a15842ed1273dca81ef8"
+    },
+    "word-uballigh": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5bb6c1d0db7501f16f78a55d20592055aa30f7d665441561fdc78044926eb243"
+    },
+    "word-muslah": {
+      "dimensions": [
+        32,
+        24
+      ],
+      "sha256": "5e0372aa87e84b7ba5f6387472161a3db8d962567ea877badcf58536bb303583"
+    }
+  },
+  "stillHashes": {
+    "fruitpath-full.png": "622b3f538d444874e373a08b487b2ad68530c296c326d61c7de4f92f1bb9a828",
+    "keepersyard-full.png": "c047789424f7efa591562b63cd5037a3bbb526a8a594d9863c706c27a7cdde02",
+    "keepersyard-phone.png": "541a2e6c43600c826286bf99d404171d1156437e56a113229eaba6595233395b",
+    "keepersyard-laptop.png": "c0418797a7686c3713194dd992f84ff741ef9e09a1186c5e581371b3da9ba91a",
+    "keepersyard-monitor.png": "8555938976e3eeb430db94c18ec0d042348beb314faf81f07b5b9fa5d1c84a7d",
+    "pastureroute-full.png": "4c632470e27eb9c0148438a10c280f6f628dacf4d84f7631e4edb3fa1fb0de29",
+    "pastureroute-phone.png": "db0654c6a71f65ec76ae883225811756ef48fcfc9fd43672e17796644305b56b",
+    "pastureroute-laptop.png": "dc61a9cd6e2507f30858905fe4125f9b8afda21a0552aadbc7dce313f6378842",
+    "pastureroute-monitor.png": "66f7424bce9e45d477eba0028f67ced44b5551ac8e05bb9590dcf5c6665d8a7c",
+    "animalfeedstore-full.png": "312b4135573a1b4dca085b222f264d10ff68d9101c7fe50d8303db9ce82b61c9",
+    "animalfeedstore-phone.png": "084f968c5aee82669000553efda23e860fd3bd62062adb85dbf2bc88e0917bb3",
+    "animalfeedstore-laptop.png": "13b963b8c69f878f0f146076082556804b852cbc7d131a0a6920d682d9b90147",
+    "animalfeedstore-monitor.png": "0ce307ba23103ecbff4b7881fa1ea784920e102e044a46e3a4785cdb96c0c200",
+    "animalstable-full.png": "b649624ca568df4d361b50d082771b1c69c1531c9f20286793dac6e4c7eccabc",
+    "animalstable-phone.png": "edb0c62e658f5bf2eda3f24a951f1cb1bfd52eb44afd3c3e8c9d4743e4216ba3",
+    "animalstable-laptop.png": "d499aff2d3784665bfc7e9222ad4145aeb77a9dd46f8b7a3b13bc9e175d1d5e9",
+    "animalstable-monitor.png": "7a51a530796b1426a9ff6b55a52fc52f9d4e20bbd8be38aa5f30d8bf8cafa367",
+    "animalcareroom-full.png": "ae7f3f4390413f592ea9804552d45fc0fae3d9afd735e3138ab2f7223f22a523",
+    "animalcareroom-phone.png": "18ddd4a361f11c42b3b5823d2a1c47120493f7b053e2d4d09ab5e08d80a28fc5",
+    "animalcareroom-laptop.png": "4a25c2ec9cabf444328beaf77f7bb7393926845fa401cd807693d42bad935f18",
+    "animalcareroom-monitor.png": "51c8906f2ae1d99053d1c3b877c9e3f9cdcc370cc5e186c0a46f5d5e146b2b1a",
+    "keeperhome-full.png": "be097711cdfd0e37ef936b8d0f37d1a26e22c47046867f43cf30bbf2356c9ab4",
+    "keeperhome-phone.png": "8aca52e0509f6ffbd2b76ffbac83c614585fc6b758029bb6dbafbcb7179a7367",
+    "keeperhome-laptop.png": "7c1b26ea8feb1c525fe70012116d389449633359aa6ca711ac005189c27889e0",
+    "keeperhome-monitor.png": "b67a57d697cbb20bb6d95f3edd643807567e2a060d01a2b8c2a3630defa5f08d",
+    "animal-care-water-assigned-laptop.png": "57647b5036d1ea88a9bfcb6dd5dbfaa7ea1ca93cfb8d2b37b6d7d305b290fff5",
+    "animal-care-water-stock-left-laptop.png": "3e7a4651f6fed704c0d611febd4e2b6663cd186e022d6aeb2170cde34cefcbbf",
+    "animal-care-keeper-water-at-site-laptop.png": "5fcf3476dd057d1886cad26407f0babd2704871196800d047d3707490e011de9",
+    "animal-care-trough-filled-laptop.png": "d96a16143e4b334f18deab1114a06ada0a8a2442dccf62c7c5733be1323aeedc",
+    "animal-care-trough-checked-laptop.png": "d96a16143e4b334f18deab1114a06ada0a8a2442dccf62c7c5733be1323aeedc",
+    "animal-care-kit-assigned-laptop.png": "4a25c2ec9cabf444328beaf77f7bb7393926845fa401cd807693d42bad935f18",
+    "animal-care-kit-stock-left-laptop.png": "8dc6e30b5738787185038c3fc32c81be7f8976622985b29a57a165ada85b01cb",
+    "animal-care-keeper-kit-at-site-laptop.png": "98dcae3f3665ffe45f9528b7cfd1935ddc5238f487dcfa0f257e6554a2b95bee",
+    "animal-care-gate-repaired-laptop.png": "a5d9b72b1ae215f810e34d69a2f112fdb40d8e4d0dbbfc0f4b0409ba13d7f111",
+    "animal-care-reported-laptop.png": "546c5370dd6228c4ade92bb20a4c049499101fbfa87d824d913ade7d669be953",
+    "animal-care-personal-repair-laptop.png": "24c86a5462e2206802efdb69548865f33061b56a3ca1813ace122a53f18e2da9"
+  },
+  "additionalSourceHashes": {
+    "public/assets/opening/placements.json": "c7bb9bdc7816d33840152ab22843582a91a901a57e184f2e85bcc9f2ede65e32",
+    "public/assets/opening/ground-fruitpath.png": "1df1350ea422b1f57e58ec8585a393c2cad1dc3d7bc968fb27d17ed2c099ff5d",
+    "src/data/opening/audioModels.json": "f0f242dd164be57b088db4234b4fa3f2354f36081b6db8c4bba3db67e6fd44c1",
+    "scripts/build-road-audio.mjs": "b47fa887ed5af91a318857c3e192a544b4773ac429241754b4affd3b238d5d64",
+    "scripts/opening-audio-manifest.mjs": "3387bee2b605c330fa79912bcb9975df9b99fd2a96af2893dd47ed60eb658fa5",
+    "src/components/Opening/AnimalCareMoment.test.jsx": "c2005186425d84127b5d1218b03b938ffbb6b10154fe1929b433943f63caccb6",
+    "src/data/__tests__/animalCareCommands.test.js": "29899b64eed36985a8c21bc9cde0d3388ebd86afa6c4188c1ed464702931ac48",
+    "src/data/__tests__/animalCare.test.js": "5a3836c393a188361d69a87b44c9b5742403b57ea8449b6fe9a4aa2e8a7b9ca5"
+  },
+  "publicDriverLogSha256": "1955bed40ac627ef25bae7e093c718ae46d219b3988fc13737d9f95223b3bb10",
+  "normalProfiles": {
+    "reader": "pending",
+    "letters": "pending",
+    "beginner": "pending"
+  },
+  "fullRegression": "pending",
+  "humanDurationSpeechAndTransfer": "pending",
+  "ownerSceneReview": "pending",
+  "nativeLanguageAndVoiceReview": "pending",
+  "kenmiWebUseConfirmation": "pending per existing licence record",
+  "releaseReady": false
+}

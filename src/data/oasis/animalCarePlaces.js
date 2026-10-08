@@ -37,7 +37,7 @@ export const ANIMAL_CARE_SPACES={
   ...fence('animal-care-working-yard',25,14,20,14,32,6),art('animal-care-plan-board','animal-care-plan-open',28,18,5,3,{activity:'animal-care-plan'}),...study('keepersyard',39,22),
   ...fence('animal-care-familiar-pen',9,21,12,10,14,4),art('animal-care-camel','caravan-camel',11,24,3,2,{look:'A familiar camel rests in the feed-store pen.'}),art('animal-care-horse','caravan-horse',17,25,2,1,{look:'A familiar native horse stands within the fenced pen.'}),
   ...[[21,10],[46,10],[46,37],[24,39]].map(([x,y],i)=>art('animal-care-yard-shade:'+i,'acacia',x,y,2,1,{look:'Shade borders the dry service squares.'})),
-  exit('animal-care-orchard-return',4,30,'fruitpath',68,29,'left'),exit('animal-care-pasture-path',67,30,'pastureroute',7,30,'right'),
+  exit('animal-care-orchard-return',4,30,'fruitpath',68,36,'left'),exit('animal-care-pasture-path',67,30,'pastureroute',7,30,'right'),
  ],people:[{id:'yahyaheadkeeper',x:34,y:22,dir:'left',activity:'animal-care-plan'}]},
  pastureroute:{name:ANIMAL_CARE_NAMES.pastureroute,districtId:district,w:76,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:25,w:9,h:11}],start:{x:37,y:25,dir:'up'},ground:paths(76,48,[[0,28,62,7],[18,12,42,6],[18,36,42,5],[32,15,8,22]]),objects:[
   ...[[25,15],[36,15],[25,23],[36,23]].map(([x,y],i)=>art('animal-care-grass:'+i,'animal-care-grass-patch',x,y,12,8,{ground:true,solid:false})),

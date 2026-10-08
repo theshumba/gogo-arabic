@@ -1,4 +1,4 @@
-// Inspected draft only. Registration and human review remain pending.
+// Inspected local selected forms, registered for development. Qualified/native review remains pending.
 export const ANIMAL_CARE_WORDS={
   "raai": {
     "ar": "رَاعٍ",

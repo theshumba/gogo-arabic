@@ -1,8 +1,10 @@
 import {describe,it,expect} from 'vitest';
 import {configureStore} from '@reduxjs/toolkit';
-import openingReducer from '../../store/slices/openingSlice.js';
+import openingReducer,{startOpeningTrial,answerOpeningTrial} from '../../store/slices/openingSlice.js';
+import {ANIMAL_CARE_DISTRICT} from '../oasis/animalCareCurriculum.js';
+import {NATIVE_TRIALS,NATIVE_TRIAL_MOMENTS} from '../oasis/districtTrials.js';
 import journeyReducer,{animalCareCommand} from '../../store/slices/oasisJourneySlice.js';
-import {freshOpeningLearning} from '../opening/learning.js';
+import {freshOpeningLearning,applyOpeningAnswer} from '../opening/learning.js';
 import {freshOasisJourney,validateOasisJourney} from '../oasis/journey.js';
 import {ANIMAL_CARE_TALK_WORDS,ANIMAL_CARE_READING,ANIMAL_CARE_LINES,ANIMAL_CARE_INSPECTIONS,freshAnimalCare,applyAnimalCareEvent,animalCareTurn,validateAnimalCare} from '../oasis/animalCare.js';
 import {animalCareKeeperAt,animalCareKeeperPositions,animalCareKeeperGoal} from '../oasis/animalCareWork.js';
@@ -93,4 +95,24 @@ describe('Animal-care physical command and keeper movement boundary',()=>{
   const st=store(fixture()),before=structuredClone(st.getState().opening);st.dispatch(animalCareCommand({type:'skip',id:'work'}));expect(st.getState().opening).toEqual(before);expect(st.getState().oasisJourney.animalCare.phase).toBe('idle');
   const demo=fixture();demo.demo={opening:structuredClone(demo.opening)};const e=canonicalAnimalCareCommand(demo,{type:'skip',id:'work'},true);applyAnimalCareEvent(demo.oasisJourney.animalCare,e,true);expect(demo.oasisJourney.animalCare.reported).toBe(true);expect(demo.oasisJourney.animalCare.attempts).toEqual([]);expect(demo.opening).toEqual(before);
  });
+ it('requires checked reports and four real supported studies before normal readiness without word strength',()=>{
+  const s=freshAnimalCare();applyAnimalCareEvent(s,{type:'skip',id:'work'},true);const st=store(fixture('keeperhome',s,{x:8,y:11,dir:'up'})),words=structuredClone(st.getState().opening.words);
+  for(const r of ANIMAL_CARE_READING){st.dispatch(animalCareCommand({type:'reading',id:r.id,selected:r.answer}));expect(st.getState().oasisJourney.animalCare.readings.includes(r.id)).toBe(false);for(const line of r.models)st.dispatch(animalCareCommand({type:'reading-model',id:r.id,line}));st.dispatch(animalCareCommand({type:'reading',id:r.id,selected:r.answer}));}
+  expect(st.getState().opening.facts.animalCareReady).toBe(true);expect(st.getState().opening.words).toEqual(words);
+ });
+ it('retains delayed independent recall, 97 percent, practised modality, perfect answers and calm restore',()=>{
+  const at=1700000000000,o=freshOpeningLearning();o.profile='reader';o.facts={delivered:true,orchardPassed:true,animalCareReady:true};
+  for(const id of ANIMAL_CARE_DISTRICT.words)o.words[id]={heardAt:at,taughtAt:at,primary:'read',modalities:{read:{taughtAt:at,assisted:0,independent:0,dueAt:at+120000}}};
+  const event={district:'animalCare',words:ANIMAL_CARE_DISTRICT.words,token:'animal-trial',at:at+120000,calm:true};expect(openingReducer(structuredClone(o),startOpeningTrial(event)).trial).toBeNull();
+  for(const id of ANIMAL_CARE_DISTRICT.words)applyOpeningAnswer(o,{id,correct:true,modality:'read',at:at+120000,token:'animal-recall:'+id});
+  for(const fact of ['orchardPassed','animalCareReady']){const missing=structuredClone(o);delete missing.facts[fact];expect(openingReducer(missing,startOpeningTrial(event)).trial).toBeNull();}
+  const untaught=structuredClone(o);delete untaught.words.raai;expect(openingReducer(untaught,startOpeningTrial(event)).trial).toBeNull();
+  let next=openingReducer(o,startOpeningTrial(event));expect(next.trial.deadline).toBeNull();for(const [i,id]of ANIMAL_CARE_DISTRICT.words.entries()){if(i===8)next=JSON.parse(JSON.stringify(next));next=openingReducer(next,answerOpeningTrial({id,correct:true,token:'animal-answer:'+i,at:at+121000}));}expect(next.facts.animalCarePassed).toBe(true);
+  const failed=openingReducer(o,startOpeningTrial({...event,token:'failed'}));expect(openingReducer(failed,answerOpeningTrial({id:ANIMAL_CARE_DISTRICT.words[0],correct:false,token:'miss',at:at+121000})).facts.animalCarePassed).toBeUndefined();expect(NATIVE_TRIALS.animalCare.strong).toBe(.97);expect(NATIVE_TRIAL_MOMENTS.animalCare).toMatchObject({map:'keepersyard',activity:'animal-care-plan',trial:true});
+ });
+ it('opens the separate eastern Orchard branch after the pass and third page with a safe off-portal return',()=>{
+  const road=getOpeningMap('fruitpath').interactions.find(i=>i.id==='animal-care-arrival-path');expect(road.requires).toEqual(['orchardPassed']);expect(road.requiresMasterPage).toBe('desert_marketplace');expect(road.warp).toEqual({to:'keepersyard',x:7,y:30,dir:'right'});
+  expect(openingBlocked(getOpeningMap('keepersyard'),7,30)).toBe(false);const back=getOpeningMap('keepersyard').interactions.find(i=>i.id==='animal-care-orchard-return');expect(back.warp).toEqual({to:'fruitpath',x:68,y:36,dir:'left'});expect(openingBlocked(getOpeningMap('fruitpath'),68,36)).toBe(false);expect([back.warp.x,back.warp.y]).not.toEqual([road.x,road.y]);
+ });
+
 });

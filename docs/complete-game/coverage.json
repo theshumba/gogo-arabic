@@ -1716,8 +1716,140 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "134 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction and Orchard, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "runtime": "140 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard and Animal care, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
+      {
+        "id": "farmland:animals:keepers-yard",
+        "districtId": "farmland:animals",
+        "people": [
+          "yahyaheadkeeper"
+        ],
+        "portals": [
+          {
+            "id": "animal-care-feed-front:door:14",
+            "to": "farmland:animals:feed-store"
+          },
+          {
+            "id": "animal-care-care-front:door:51",
+            "to": "farmland:animals:care-room"
+          },
+          {
+            "id": "animal-care-stable-front:door:51",
+            "to": "farmland:animals:stable"
+          },
+          {
+            "id": "animal-care-home-front:door:14",
+            "to": "farmland:animals:keeper-home"
+          },
+          {
+            "id": "animal-care-orchard-return",
+            "to": "farmland:orchard:fruit-path"
+          },
+          {
+            "id": "animal-care-pasture-path",
+            "to": "farmland:animals:pasture-route"
+          }
+        ],
+        "supports": [
+          "animal-care-study-table:keepersyard"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:animals:pasture-route",
+        "districtId": "farmland:animals",
+        "people": [
+          "sumayyaherder"
+        ],
+        "portals": [
+          {
+            "id": "animal-care-yard-return",
+            "to": "farmland:animals:keepers-yard"
+          }
+        ],
+        "supports": [
+          "animal-care-discovery-table",
+          "animal-care-study-table:pastureroute"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:animals:feed-store",
+        "districtId": "farmland:animals",
+        "people": [
+          "aymanfeedkeeper"
+        ],
+        "portals": [
+          {
+            "id": "animal-care-feed-return",
+            "to": "farmland:animals:keepers-yard"
+          }
+        ],
+        "supports": [
+          "animal-care-feed-table",
+          "animal-care-study-table:animalfeedstore"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:animals:stable",
+        "districtId": "farmland:animals",
+        "people": [
+          "dawudstablekeeper"
+        ],
+        "portals": [
+          {
+            "id": "animal-care-stable-return",
+            "to": "farmland:animals:keepers-yard"
+          }
+        ],
+        "supports": [
+          "animal-care-study-table:animalstable"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:animals:care-room",
+        "districtId": "farmland:animals",
+        "people": [
+          "ruqayyarepairer"
+        ],
+        "portals": [
+          {
+            "id": "animal-care-care-return",
+            "to": "farmland:animals:keepers-yard"
+          }
+        ],
+        "supports": [
+          "animal-care-study-table:animalcareroom"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:animals:keeper-home",
+        "districtId": "farmland:animals",
+        "people": [
+          "lubnahouseholder"
+        ],
+        "portals": [
+          {
+            "id": "animal-care-home-return",
+            "to": "farmland:animals:keepers-yard"
+          }
+        ],
+        "supports": [
+          "animal-care-reading-table",
+          "animal-care-personal-table",
+          "animal-care-study-table:keeperhome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
       {
         "id": "farmland:orchard:orchard-gate",
         "districtId": "farmland:orchard",
@@ -1754,6 +1886,10 @@
           {
             "id": "orchard-yard-path",
             "to": "farmland:orchard:sorting-yard"
+          },
+          {
+            "id": "animal-care-arrival-path",
+            "to": "farmland:animals:keepers-yard"
           }
         ],
         "supports": [
@@ -4908,7 +5044,49 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "animalCare": {
+      "source": "src/data/oasis/animalCarePlaces.js",
+      "player": "src/components/Opening/AnimalCareMoment.jsx",
+      "story": "src/data/oasis/animalCare.js",
+      "curriculum": "src/data/oasis/animalCareCurriculum.js",
+      "places": 6,
+      "districtWords": 20,
+      "newDefinitions": 10,
+      "unchangedReuses": 10,
+      "developmentClips": 38,
+      "registeredDefinitions": 319,
+      "developmentModels": 729,
+      "save": "validated additive oasisJourney.animalCare with bounded actual keeper positions",
+      "activities": [
+        "six actual observations",
+        "fourteen heard turns with two actual repetitions and familiar writes",
+        "one conserved water jar and one repair kit",
+        "actual guarded source and site arrivals",
+        "changed trough and repaired closed gate, separate player checks and yard reports",
+        "four supported word-family examples",
+        "four remembered returns, discovery and changeable care/repair card",
+        "independent demo skips, reveal, trial and scoped reset"
+      ],
+      "trial": "actual Orchard pass, both reports, four supported examples, all twenty taught, delayed independent recall in practised modality, 97% strength and perfect answers; calm mode",
+      "normalForwardGateConnected": true,
+      "nativeWordsRegistered": true,
+      "newVoicesGenerated": true,
+      "publicDemoBrowserJourney": true,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "publicEvidence": "docs/complete-game/animal-care-build-evidence.json",
+      "connectedChecks": 148,
+      "affectedTestFiles": 12,
+      "sceneReview": "pending-owner-review",
+      "nativeReview": "pending",
+      "fullRegression": "pending",
+      "releaseReady": false
+    },
     "animalCareKeeperWork": {
+      "historicalSnapshot": true,
       "source": "src/game/systems/AnimalCareWorkers.js",
       "commands": "src/data/oasis/animalCareCommands.js",
       "save": "bounded animalCare.keepers; earlier construction saves default only keeper positions",
@@ -4928,6 +5106,7 @@
       "releaseReady": false
     },
     "animalCareConstruction": {
+      "historicalSnapshot": true,
       "source": "src/data/oasis/animalCarePlaces.js",
       "artBuilder": "scripts/build-animal-care-assets.py",
       "sceneDefinitions": [
@@ -5092,10 +5271,10 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Normal Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Normal Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "691 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
+    "modelVoice": "729 generated Majed development model entries across the native curriculum and dialogue. Qualified/native recordings and review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -5861,7 +6040,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "122 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
+    "campaignIntegration": "140 native places connected in normal/demo with additive opening/work/village/journey saves and three remembered village activities; shared wider campaign curriculum integration pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

@@ -24,10 +24,10 @@ const finish=s=>{collect(s);work(s);verify(s);report(s);return s;};
 const full=()=>{const s=observed();agree(s);finish(s);agree(s);finish(s);return s;};
 const refused=(s,e)=>{const before=structuredClone(s);emit(s,e);expect(s).toEqual(before);};
 describe('Animal care observation and checked keeper response groundwork',()=>{
- it('drafts ten inspected new forms, ten unchanged reuses and a strict twenty-word bank without registration',()=>{
-  expect(Object.keys(NATIVE_WORDS)).toHaveLength(309);expect(Object.keys(ANIMAL_CARE_WORDS)).toHaveLength(10);
+ it('registers ten inspected pending forms, ten unchanged reuses and a strict twenty-word bank',()=>{
+  expect(Object.keys(NATIVE_WORDS)).toHaveLength(319);expect(Object.keys(ANIMAL_CARE_WORDS)).toHaveLength(10);
   expect(ANIMAL_CARE_DISTRICT.strong).toBe(.97);expect(new Set(ANIMAL_CARE_DISTRICT.words).size).toBe(20);
-  expect(Object.keys(ANIMAL_CARE_WORDS).every(id=>!NATIVE_WORDS[id])).toBe(true);
+  for(const [id,w]of Object.entries(ANIMAL_CARE_WORDS))expect(NATIVE_WORDS[id]).toEqual(w);
   expect(ANIMAL_CARE_DISTRICT.words.filter(id=>!ANIMAL_CARE_WORDS[id]).every(id=>NATIVE_WORDS[id])).toBe(true);
   expect(new Set(Object.values(ANIMAL_CARE_STUDY).flatMap(s=>s.words))).toEqual(new Set(ANIMAL_CARE_DISTRICT.words));
   expect(Object.values(ANIMAL_CARE_WORDS).every(w=>w.review==='pending-native-review'&&w.source.includes('Kaikki'))).toBe(true);

@@ -32,7 +32,7 @@ const taught=(map='sortingyard',facts={canalPassed:true})=>({...freshOpeningLear
 const store=(o=taught(),orchard=freshOrchard(),page=true)=>{const j=freshOasisJourney();j.orchard=orchard;if(page){j.campaign.pages=['desert_marketplace'];j.campaign.met=['desert_marketplace'];}return configureStore({reducer:{opening:openingReducer,oasisJourney:journeyReducer},preloadedState:{opening:o,oasisJourney:j}});};
 describe('Orchard conserved selection construction',()=>{
  it('registers its ten inspected forms and reuses ten definitions unchanged',()=>{
-  expect(Object.keys(NATIVE_WORDS)).toHaveLength(309);expect(Object.keys(ORCHARD_WORDS)).toHaveLength(10);
+  expect(Object.keys(NATIVE_WORDS)).toHaveLength(319);expect(Object.keys(ORCHARD_WORDS)).toHaveLength(10);
   expect(ORCHARD_DISTRICT.words).toHaveLength(20);expect(new Set(ORCHARD_DISTRICT.words).size).toBe(20);
   expect(ORCHARD_DISTRICT.words.filter(id=>!ORCHARD_WORDS[id]).every(id=>NATIVE_WORDS[id])).toBe(true);
   for(const [id,w]of Object.entries(ORCHARD_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(w.source).toContain('Kaikki');}

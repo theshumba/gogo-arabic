@@ -1,3 +1,4 @@
+import {rememberAnimalCare} from './openingSlice.js';
 import {freshAnimalCare,applyAnimalCareEvent} from '../../data/oasis/animalCare.js';
 import {canonicalAnimalCareCommand} from '../../data/oasis/animalCareCommands.js';
 import {rememberOrchard} from './openingSlice.js';
@@ -739,4 +740,4 @@ export const canalCommand=event=>(dispatch,getState)=>{
 };
 
 export const {resetDemoAnimalCare}=slice.actions;
-export const animalCareCommand=event=>(dispatch,getState)=>{const canonical=canonicalAnimalCareCommand(getState(),event,IS_DEMO);if(canonical)dispatch(slice.actions.animalCareEvent(canonical));};
+export const animalCareCommand=event=>(dispatch,getState)=>{const canonical=canonicalAnimalCareCommand(getState(),event,IS_DEMO);if(canonical){dispatch(slice.actions.animalCareEvent(canonical));const next=getState().oasisJourney.animalCare;if(!IS_DEMO&&next.reported&&next.readings.length===4)dispatch(rememberAnimalCare());}};

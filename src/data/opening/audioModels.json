@@ -1,4 +1,308 @@
 {
+  "raai": {
+    "file": "raai.wav",
+    "ar": "رَاعٍ",
+    "source": "inspected local Kaikki selected form/sense, lemma راع; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "maraa": {
+    "file": "maraa.wav",
+    "ar": "مَرْعًى",
+    "source": "inspected local Kaikki selected form/sense, lemma مرعى; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "riaya": {
+    "file": "riaya.wav",
+    "ar": "رِعَايَةٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma رعاية; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "araa": {
+    "file": "araa.wav",
+    "ar": "أَرْعَى",
+    "source": "inspected local Kaikki selected form/sense, lemma رعى; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ghanam": {
+    "file": "ghanam.wav",
+    "ar": "غَنَمٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma غنم; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "baqara": {
+    "file": "baqara.wav",
+    "ar": "بَقَرَةٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma بقرة; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "uslih": {
+    "file": "uslih.wav",
+    "ar": "أُصْلِحُ",
+    "source": "inspected local Kaikki selected form/sense, lemma أصلح; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ulahiz": {
+    "file": "ulahiz.wav",
+    "ar": "أُلَاحِظُ",
+    "source": "inspected local Kaikki selected form/sense, lemma لاحظ; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "uballigh": {
+    "file": "uballigh.wav",
+    "ar": "أُبَلِّغُ",
+    "source": "inspected local Kaikki selected form/sense, lemma بلغ; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "muslah": {
+    "file": "muslah.wav",
+    "ar": "مُصْلَحٌ",
+    "source": "inspected local Kaikki selected form/sense, lemma أصلح; docs/complete-game/animal-care-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acNotice": {
+    "file": "acNotice.wav",
+    "ar": "مَاذَا تُلَاحِظِينَ؟",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acWaterLow": {
+    "file": "acWaterLow.wav",
+    "ar": "الْمَاءُ فِي الْحَوْضِ نَاقِصٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acDoorBroken": {
+    "file": "acDoorBroken.wav",
+    "ar": "الْبَابُ مَكْسُورٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acWhere": {
+    "file": "acWhere.wav",
+    "ar": "أَيْنَ هَذَا؟",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acPasture": {
+    "file": "acPasture.wav",
+    "ar": "فِي الْمَرْعَى.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acStable": {
+    "file": "acStable.wav",
+    "ar": "فِي الْإِسْطَبْلِ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acNeed": {
+    "file": "acNeed.wav",
+    "ar": "مَاذَا تَطْلُبِينَ؟",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acWaterNeed": {
+    "file": "acWaterNeed.wav",
+    "ar": "أَطْلُبُ الْمَاءَ لِلْحَوْضِ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acRepairNeed": {
+    "file": "acRepairNeed.wav",
+    "ar": "أَطْلُبُ إِصْلَاحَ الْبَابِ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acKeeperWork": {
+    "file": "acKeeperWork.wav",
+    "ar": "مَاذَا سَيَفْعَلُ الرَّاعِي؟",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acKeeperWater": {
+    "file": "acKeeperWater.wav",
+    "ar": "أَحْمِلُ الْمَاءَ إِلَى الْحَوْضِ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acKeeperRepair": {
+    "file": "acKeeperRepair.wav",
+    "ar": "أُصْلِحُ الْبَابَ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acNext": {
+    "file": "acNext.wav",
+    "ar": "مَاذَا تَفْعَلِينَ بَعْدَ ذَلِكَ؟",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acCheckWater": {
+    "file": "acCheckWater.wav",
+    "ar": "أُلَاحِظُ الْمَاءَ فِي الْحَوْضِ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acCheckDoor": {
+    "file": "acCheckDoor.wav",
+    "ar": "أُلَاحِظُ الْبَابَ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acConfirm": {
+    "file": "acConfirm.wav",
+    "ar": "مَاذَا تُبَلِّغِينَ؟",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acReportWater": {
+    "file": "acReportWater.wav",
+    "ar": "أُبَلِّغُ الرَّاعِيَ: الْمَاءُ فِي الْحَوْضِ نَاقِصٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acReportDoor": {
+    "file": "acReportDoor.wav",
+    "ar": "أُبَلِّغُ الرَّاعِيَ: الْبَابُ مَكْسُورٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acShepherd": {
+    "file": "acShepherd.wav",
+    "ar": "هَذَا رَاعٍ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acPlace": {
+    "file": "acPlace.wav",
+    "ar": "هَذَا مَرْعًى.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acTend": {
+    "file": "acTend.wav",
+    "ar": "أَرْعَى الْغَنَمَ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acCare": {
+    "file": "acCare.wav",
+    "ar": "هَذِهِ رِعَايَةٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acCow": {
+    "file": "acCow.wav",
+    "ar": "هَذِهِ بَقَرَةٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acRepairNoun": {
+    "file": "acRepairNoun.wav",
+    "ar": "هَذَا إِصْلَاحٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acDoorRepaired": {
+    "file": "acDoorRepaired.wav",
+    "ar": "الْبَابُ مُصْلَحٌ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acWaterPresent": {
+    "file": "acWaterPresent.wav",
+    "ar": "الْمَاءُ فِي الْحَوْضِ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acCardCare": {
+    "file": "acCardCare.wav",
+    "ar": "أَخْتَارُ الرِّعَايَةَ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "acCardRepair": {
+    "file": "acCardRepair.wav",
+    "ar": "أَخْتَارُ الْإِصْلَاحَ.",
+    "source": "original fictional keeper exchange; visible trough/gate conditions only, no veterinary or feeding advice",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "tuffah": {
     "file": "tuffah.wav",
     "ar": "تُفَّاحٌ",

@@ -25,7 +25,7 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed'].includes(action.payload)) return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,6 +37,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoAnimalCareChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('animalCare:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.animalCarePassed;},
     resetDemoOrchardChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('orchard:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.orchardPassed;},
     resetDemoCanalChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('canal:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.canalPassed;},
     resetDemoFarmVillageChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('farmVillage:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.farmVillagePassed;},
@@ -106,3 +107,5 @@ export const {resetDemoFarmVillageChecks}=demoSlice.actions;
 export const {resetDemoCanalChecks}=demoSlice.actions;
 
 export const {resetDemoOrchardChecks}=demoSlice.actions;
+
+export const {resetDemoAnimalCareChecks}=demoSlice.actions;

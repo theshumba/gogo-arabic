@@ -150,7 +150,7 @@ export function validateOrchard(v){
 }
 export function orchardObjective(map,s=freshOrchard(),facts={}){
  if(!['orchardgate','fruitpath','sortingyard','fruitstore','preservingkitchen','orchardhome'].includes(map))return null;
- if(facts.orchardPassed)return 'The two sorted batches are remembered. Return to Salih or explore the orchard.';
+ if(facts.orchardPassed)return 'The two sorted batches are remembered. Follow the lower eastern fruit-path branch to the keeper’s yard, or return to Salih.';
  if(s.phase==='idle')return 'Meet Salih at the sorting yard for two different fruit requests.';
  if(s.phase==='inspecting')return 'Inspect the four fruit batches and both destination benches.';
  if(s.phase==='talking')return 'Hear Salih’s current request and compare the fruit, qualities, number and destination.';
