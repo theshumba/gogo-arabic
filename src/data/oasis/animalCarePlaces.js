@@ -1,4 +1,4 @@
-// Native animal-care construction. Player controls, voices and human review remain pending.
+// Connected native animal-care places. Qualified/native and owner review remain pending.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths as paths} from './nativePlaceTools.js';
 const district='farmland:animals';
 export const ANIMAL_CARE_NAMES={keepersyard:'The keeper’s yard',pastureroute:'The pasture route',animalfeedstore:'The feed store',animalstable:'The stable',animalcareroom:'The care room',keeperhome:'The keeper’s home'};
@@ -28,7 +28,7 @@ const fence=(id,x,y,w,h,gapX,gapW=4)=>[
  {id:id+':front-left',kind:'fence-horizontal',x,y:y+h-1,w:gapX-x,h:1,ground:true},
  {id:id+':front-right',kind:'fence-horizontal',x:gapX+gapW,y:y+h-1,w:x+w-gapX-gapW,h:1,ground:true},
 ];
-const front=(id,x,y,to)=>art(id,'scholars-house-2story-a',x,y,5,7,{look:ANIMAL_CARE_NAMES[to]+'. A clear doorway leads to its supported work space.',doors:[{x:x+2,y:y+6,to,ax:14,ay:to==='animalstable'?20:13,dir:'up'}]});
+const front=(id,x,y,to)=>art(id,'scholars-house-2story-a',x,y,5,7,{look:ANIMAL_CARE_NAMES[to]+'. A clear doorway leads to its supported work space.',doors:[{x:x+2,y:y+6,to,ax:to==='animalstable'?16:14,ay:to==='animalstable'?20:13,dir:'up'}]});
 const animal=(id,kind,x,y)=>art(id,'animal-care-'+kind+'-idle',x,y,2,1,{frames:2,animated:true,frameMs:640,look:'An existing native Kenmi '+kind+' idles inside its fenced space. No health judgement is inferred.'});
 const home=(id,objects,people,w=30,h=24)=>({name:ANIMAL_CARE_NAMES[id],districtId:district,w,h,interior:true,floor:'wood',start:{x:id==='animalstable'?16:14,y:id==='animalstable'?18:12,dir:'up'},ground:Array(h).fill('.'.repeat(w)),objects,people});
 export const ANIMAL_CARE_SPACES={
@@ -58,7 +58,7 @@ export const ANIMAL_CARE_SPACES={
   ...fence('animal-care-cow-pen',4,4,14,13,9,4),animal('animal-care-cow','cow',8,14),
   art('animal-care-stable-gate','animal-care-gate-broken',9,16,4,1,{activity:'animal-care-condition',inspection:'stable-gate',case:'gate',look:'The latch changes after repair; the full gate remains closed and solid.'}),
   {id:'animal-care-cow-inspection',kind:'fence-horizontal',x:14,y:16,w:2,h:1,ground:true,activity:'animal-care-observe',inspection:'cow-pen',look:'The cow remains behind the intact pen fence.'},
-  ...study('animalstable',23,12),door('animal-care-stable-return',14,21,'keepersyard',51,31),
+  ...study('animalstable',23,12),door('animal-care-stable-return',14,19,'keepersyard',51,31),
  ],[{id:'dawudstablekeeper',x:19,y:17,dir:'left',activity:'animal-care-return',returnId:'stable'}],34,26),
  animalcareroom:home('animalcareroom',[
   art('animal-care-care-window','window',13,1,2,2),art('animal-care-care-shelf','bookshelf',22,1,2,2,{look:'Tools have assigned supported places.'}),

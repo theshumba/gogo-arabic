@@ -5069,6 +5069,7 @@
       ],
       "trial": "actual Orchard pass, both reports, four supported examples, all twenty taught, delayed independent recall in practised modality, 97% strength and perfect answers; calm mode",
       "normalForwardGateConnected": true,
+      "phoneStableReturnAboveControls": true,
       "nativeWordsRegistered": true,
       "newVoicesGenerated": true,
       "publicDemoBrowserJourney": true,

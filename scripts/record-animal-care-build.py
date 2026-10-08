@@ -6,6 +6,7 @@ ROOT=Path(__file__).resolve().parents[1]
 hash_file=lambda p:hashlib.sha256(Path(p).read_bytes()).hexdigest()
 proof=json.loads(Path('/tmp/gogo-animal-care-build-evidence.json').read_text())
 assert proof['browser']=='Firefox' and proof['publicControlsOnly'] and not proof['developmentHooks']
+assert proof['actualPhoneStableReturn']
 assert proof['normalSaveAbsent'] and not proof['errors'] and proof['allOpeningRequestsSuccessful']
 assert len(proof['turns'])==14 and len(proof['allNewClipsDecodeAndEnd'])==38
 for p,digest in proof['sourceHashes'].items():assert hash_file(ROOT/p)==digest,p

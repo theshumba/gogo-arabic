@@ -1,12 +1,13 @@
 {
   "browser": "Firefox",
-  "buildVersion": "a572566cfebe",
+  "buildVersion": "02abaae123c6",
   "basePath": "/gogo-arabic/",
   "publicControlsOnly": true,
   "developmentHooks": false,
   "mode": "demo",
   "actualMutedModels": true,
   "sixPlacesVisited": true,
+  "actualPhoneStableReturn": true,
   "turns": [
     {
       "id": "water",
@@ -283,13 +284,13 @@
       "ended": true
     }
   ],
-  "openingRequests": 4734,
+  "openingRequests": 4733,
   "allOpeningRequestsSuccessful": true,
   "errors": [],
   "sourceHashes": {
     "src/data/oasis/animalCare.js": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a",
     "src/data/oasis/animalCareCurriculum.js": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887",
-    "src/data/oasis/animalCarePlaces.js": "b91e8459545feac0d432d92166fca5c712f6881c7a3068dbd52e62d12e964670",
+    "src/data/oasis/animalCarePlaces.js": "69948ac92eb5466b5586a8cc513d4ba0371dcf93161193774f3cd8487e9673f1",
     "src/data/oasis/animalCareCommands.js": "797c5dfd9e25d61a36555772637b7585e4635b2a6f2f9399611be9d452c2e525",
     "src/data/oasis/animalCareWork.js": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28",
     "src/data/opening/placements.js": "816e6b5e511ed31c85df323892957efe260541854e6fa87ee18d347cacdba6eb",
@@ -303,12 +304,12 @@
     "src/data/oasis/districtTrials.js": "f8a18eecec6c0a84ea4f4de87ab1dc1f680d8fc993000eff69a4f7b4b91173fa",
     "src/data/oasis/roadCurriculum.js": "bfdd1e0a034bb52d30ce35055dbd7f1dfe7dc96d266a6722378395d8a5f1d51c",
     "scripts/animal-care-production-journey.mjs": "efa405109dbc0e9d239b9b0198e68daabb41bbc2ce3442356eb9e7fbb8b0377f",
-    "scripts/verify-animal-care-build.mjs": "30f5d2589ae6ad22a189f6becb471d1154e123d0950b0589067a193a6b640059"
+    "scripts/verify-animal-care-build.mjs": "addc5d291d8ca0120510143aa411f0df873d0aad155dd686285ae7f0848b068f"
   },
   "humanReview": "pending",
   "normalJourney": "pending",
   "scope": "Six Animal-care places and two checked keeper responses, not the complete Farmland world or a learning outcome.",
-  "parentCheckpoint": "eec8ddb4ded1acbde1a82df369e6740c94e4f2ab",
+  "parentCheckpoint": "d29cb5db7763fec92a01626a121ee690a78ddc79",
   "counts": {
     "words": 319,
     "models": 729,
@@ -561,13 +562,13 @@
     "total": 148,
     "files": 12,
     "exitCode": 0,
-    "logSha256": "56b69a5f14f3601c94bee08e7b36d00eff0eff03f048ab7615f22b4051a339e1"
+    "logSha256": "68ef2441ef7ac3db0a8692c36b63906593937b598260125ac883df7411e9da60"
   },
   "pagesBuild": {
-    "id": "a572566cfebe",
+    "id": "02abaae123c6",
     "precacheFiles": 3803,
     "exitCode": 0,
-    "logSha256": "93df099d72d4e0c4b8053dd7a3857b17b0fea4ef3b18ef7eb24ccaaa82343601"
+    "logSha256": "ba1acadd2c62a642e5155a893c07bc5decfe396154833866a09cb71346491bc9"
   },
   "finalRender": {
     "count": 743,
@@ -906,10 +907,10 @@
     "animalfeedstore-phone.png": "084f968c5aee82669000553efda23e860fd3bd62062adb85dbf2bc88e0917bb3",
     "animalfeedstore-laptop.png": "13b963b8c69f878f0f146076082556804b852cbc7d131a0a6920d682d9b90147",
     "animalfeedstore-monitor.png": "0ce307ba23103ecbff4b7881fa1ea784920e102e044a46e3a4785cdb96c0c200",
-    "animalstable-full.png": "b649624ca568df4d361b50d082771b1c69c1531c9f20286793dac6e4c7eccabc",
-    "animalstable-phone.png": "edb0c62e658f5bf2eda3f24a951f1cb1bfd52eb44afd3c3e8c9d4743e4216ba3",
-    "animalstable-laptop.png": "d499aff2d3784665bfc7e9222ad4145aeb77a9dd46f8b7a3b13bc9e175d1d5e9",
-    "animalstable-monitor.png": "7a51a530796b1426a9ff6b55a52fc52f9d4e20bbd8be38aa5f30d8bf8cafa367",
+    "animalstable-full.png": "7ecb61af4989f566922237c9012376432638da2f3250fb7cb956280d502c4263",
+    "animalstable-phone.png": "de51403bde8a354d1c2cd96eee5416e4798d105009d9eea151a215a0a76e3f89",
+    "animalstable-laptop.png": "ddf37ca99e648d3a47f8fc5e4ee6e6ddb1502d45dec26d3e8ccd4605816d74d3",
+    "animalstable-monitor.png": "275c451732b7fe45220ec9fb58e1773a9c19b1fbd563fddbbcabb2eb05a020b5",
     "animalcareroom-full.png": "ae7f3f4390413f592ea9804552d45fc0fae3d9afd735e3138ab2f7223f22a523",
     "animalcareroom-phone.png": "18ddd4a361f11c42b3b5823d2a1c47120493f7b053e2d4d09ab5e08d80a28fc5",
     "animalcareroom-laptop.png": "4a25c2ec9cabf444328beaf77f7bb7393926845fa401cd807693d42bad935f18",
@@ -925,13 +926,13 @@
     "animal-care-trough-checked-laptop.png": "d96a16143e4b334f18deab1114a06ada0a8a2442dccf62c7c5733be1323aeedc",
     "animal-care-kit-assigned-laptop.png": "4a25c2ec9cabf444328beaf77f7bb7393926845fa401cd807693d42bad935f18",
     "animal-care-kit-stock-left-laptop.png": "8dc6e30b5738787185038c3fc32c81be7f8976622985b29a57a165ada85b01cb",
-    "animal-care-keeper-kit-at-site-laptop.png": "98dcae3f3665ffe45f9528b7cfd1935ddc5238f487dcfa0f257e6554a2b95bee",
-    "animal-care-gate-repaired-laptop.png": "a5d9b72b1ae215f810e34d69a2f112fdb40d8e4d0dbbfc0f4b0409ba13d7f111",
+    "animal-care-keeper-kit-at-site-laptop.png": "ba9d821c21a463395610b4f0bd9f13aefbb4f87f880514c2dd7672d03b1308c5",
+    "animal-care-gate-repaired-laptop.png": "b3ba5eb344087275540bdc09c176572063c82c5e7748ffc1bd1e67ff3f4caa48",
     "animal-care-reported-laptop.png": "546c5370dd6228c4ade92bb20a4c049499101fbfa87d824d913ade7d669be953",
     "animal-care-personal-repair-laptop.png": "24c86a5462e2206802efdb69548865f33061b56a3ca1813ace122a53f18e2da9"
   },
   "additionalSourceHashes": {
-    "public/assets/opening/placements.json": "c7bb9bdc7816d33840152ab22843582a91a901a57e184f2e85bcc9f2ede65e32",
+    "public/assets/opening/placements.json": "74fd5d1ede1084fe446ae95f4ff491dbaa78d6db7855828c7e1b369100544041",
     "public/assets/opening/ground-fruitpath.png": "1df1350ea422b1f57e58ec8585a393c2cad1dc3d7bc968fb27d17ed2c099ff5d",
     "src/data/opening/audioModels.json": "f0f242dd164be57b088db4234b4fa3f2354f36081b6db8c4bba3db67e6fd44c1",
     "scripts/build-road-audio.mjs": "b47fa887ed5af91a318857c3e192a544b4773ac429241754b4affd3b238d5d64",
@@ -940,7 +941,7 @@
     "src/data/__tests__/animalCareCommands.test.js": "29899b64eed36985a8c21bc9cde0d3388ebd86afa6c4188c1ed464702931ac48",
     "src/data/__tests__/animalCare.test.js": "5a3836c393a188361d69a87b44c9b5742403b57ea8449b6fe9a4aa2e8a7b9ca5"
   },
-  "publicDriverLogSha256": "1955bed40ac627ef25bae7e093c718ae46d219b3988fc13737d9f95223b3bb10",
+  "publicDriverLogSha256": "00bcdf32ed7dafa1b7fccc48ad1dd895b95cc11eb754012d7deea67540dd9309",
   "normalProfiles": {
     "reader": "pending",
     "letters": "pending",

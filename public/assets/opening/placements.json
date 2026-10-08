@@ -6079,7 +6079,7 @@
               "x": 51,
               "y": 29,
               "to": "animalstable",
-              "ax": 14,
+              "ax": 16,
               "ay": 20,
               "dir": "up"
             }
@@ -6098,12 +6098,12 @@
           "x": 51,
           "y": 29,
           "to": "animalstable",
-          "ax": 14,
+          "ax": 16,
           "ay": 20,
           "dir": "up",
           "warp": {
             "to": "animalstable",
-            "x": 14,
+            "x": 16,
             "y": 20,
             "dir": "up"
           },
@@ -9034,7 +9034,7 @@
           "objectId": "animal-care-stable-return",
           "asset": "doormat",
           "x": 216,
-          "y": 345,
+          "y": 313,
           "width": 32,
           "height": 6,
           "depth": 0,
@@ -9318,7 +9318,7 @@
           "id": "animal-care-stable-return",
           "kind": "doormat",
           "x": 14,
-          "y": 21,
+          "y": 19,
           "solid": false,
           "warp": {
             "to": "keepersyard",
@@ -9328,7 +9328,7 @@
           },
           "bounds": {
             "x": 14,
-            "y": 21,
+            "y": 19,
             "width": 1,
             "height": 1
           }
