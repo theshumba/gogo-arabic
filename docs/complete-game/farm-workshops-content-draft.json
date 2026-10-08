@@ -1,0 +1,585 @@
+{
+  "status": "inspected lexical and original fictional-model draft only; unregistered, unvoiced and unconnected",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "words": {
+    "qamh": {
+      "ar": "قَمْحٌ",
+      "tr": "qamḥ",
+      "en": "wheat",
+      "icon": "farm-workshops-qamh",
+      "source": "inspected local Kaikki selected form/sense, lemma قمح; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قمح",
+        "partOfSpeech": "noun",
+        "inspectedForm": "قَمْحٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "wheat",
+        "teachingForm": "inspected nominative teaching form"
+      }
+    },
+    "mathana": {
+      "ar": "مَطْحَنَةٌ",
+      "tr": "maṭḥana",
+      "en": "mill (workplace)",
+      "icon": "farm-workshops-mathana",
+      "source": "inspected local Kaikki selected form/sense, lemma مطحنة; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مطحنة",
+        "partOfSpeech": "noun",
+        "inspectedForm": "مَطْحَنَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "mill (workplace)",
+        "teachingForm": "inspected nominative teaching form"
+      }
+    },
+    "tahhan": {
+      "ar": "طَحَّانٌ",
+      "tr": "ṭaḥḥān",
+      "en": "miller",
+      "icon": "farm-workshops-tahhan",
+      "source": "inspected local Kaikki selected form/sense, lemma طحان; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "طحان",
+        "partOfSpeech": "noun",
+        "inspectedForm": "طَحَّانٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "miller",
+        "teachingForm": "inspected nominative teaching form"
+      }
+    },
+    "najjar": {
+      "ar": "نَجَّارٌ",
+      "tr": "najjār",
+      "en": "carpenter",
+      "icon": "farm-workshops-najjar",
+      "source": "inspected local Kaikki selected form/sense, lemma نجار; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "نجار",
+        "partOfSpeech": "noun",
+        "inspectedForm": "نَجَّارٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "carpenter",
+        "teachingForm": "inspected nominative teaching form"
+      }
+    },
+    "lawh": {
+      "ar": "لَوْحٌ",
+      "tr": "lawḥ",
+      "en": "plank",
+      "icon": "farm-workshops-lawh",
+      "source": "inspected local Kaikki selected form/sense, lemma لوح; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "لوح",
+        "partOfSpeech": "noun",
+        "inspectedForm": "لَوْحٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "plank",
+        "teachingForm": "inspected nominative teaching form"
+      }
+    },
+    "siniyya": {
+      "ar": "صِينِيَّةٌ",
+      "tr": "ṣīniyya",
+      "en": "tray",
+      "icon": "farm-workshops-siniyya",
+      "source": "inspected local Kaikki selected form/sense, lemma صينية; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "صينية",
+        "partOfSpeech": "noun",
+        "inspectedForm": "صِينِيَّةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 3,
+        "senseSelection": "tray",
+        "teachingForm": "inspected nominative teaching form"
+      }
+    },
+    "akhiran": {
+      "ar": "أَخِيرًا",
+      "tr": "akhīran",
+      "en": "finally",
+      "icon": "farm-workshops-akhiran",
+      "source": "inspected local Kaikki selected form/sense, lemma أخيرا; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "أخيرا",
+        "partOfSpeech": "adv",
+        "inspectedForm": "أَخِيرًا",
+        "tags": [
+          "canonical"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "finally",
+        "teachingForm": "inspected canonical adverb"
+      }
+    },
+    "athhan": {
+      "ar": "أَطْحَنُ",
+      "tr": "aṭḥanu",
+      "en": "I grind",
+      "icon": "farm-workshops-athhan",
+      "source": "inspected local Kaikki selected form/sense, lemma طحن; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "طحن",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أَطْحَنُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "I grind",
+        "teachingForm": "inspected active first-person non-past indicative"
+      }
+    },
+    "ujahhiz": {
+      "ar": "أُجَهِّزُ",
+      "tr": "ujahhizu",
+      "en": "I prepare",
+      "icon": "farm-workshops-ujahhiz",
+      "source": "inspected local Kaikki selected form/sense, lemma جهز; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "جهز",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أُجَهِّزُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "I prepare",
+        "teachingForm": "inspected active first-person non-past indicative"
+      }
+    },
+    "jahiz": {
+      "ar": "جَاهِزٌ",
+      "tr": "jāhiz",
+      "en": "ready",
+      "icon": "farm-workshops-jahiz",
+      "source": "inspected local Kaikki selected form/sense, lemma جاهز; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "جاهز",
+        "partOfSpeech": "adj",
+        "inspectedForm": "جاهِزٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "ready",
+        "teachingForm": "authored initial short vowel plus inspected nominative ending"
+      }
+    }
+  },
+  "reusedWords": {
+    "daqiq": {
+      "ar": "دَقِيقٌ",
+      "tr": "daqīq",
+      "en": "flour",
+      "icon": "sacks"
+    },
+    "khashab": {
+      "ar": "خَشَبٌ",
+      "tr": "khashab",
+      "en": "wood",
+      "icon": "makers-khashab",
+      "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+      "review": "pending-native-review"
+    },
+    "kis": {
+      "ar": "كِيسٌ",
+      "tr": "kīs",
+      "en": "bag",
+      "icon": "provision-kis",
+      "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+      "review": "pending-native-review"
+    },
+    "ahmil": {
+      "ar": "أَحْمِلُ",
+      "tr": "aḥmilu",
+      "en": "I carry",
+      "icon": "farm-village-ahmil",
+      "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma حمل; docs/complete-game/farm-village-next-addition.md",
+      "review": "pending-native-review"
+    },
+    "awwalan": {
+      "ar": "أَوَّلًا",
+      "tr": "awwalan",
+      "en": "firstly",
+      "icon": "canal-awwalan",
+      "source": "inspected local Kaikki form or noun sense, lemma أولا; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "thumma": {
+      "ar": "ثُمَّ",
+      "tr": "thumma",
+      "en": "then",
+      "icon": "canal-thumma",
+      "source": "inspected local Kaikki form or noun sense, lemma ثم; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "qabl": {
+      "ar": "قَبْلَ",
+      "tr": "qabla",
+      "en": "before",
+      "icon": "archives-before",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma قبل; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review"
+    },
+    "baad": {
+      "ar": "بَعْدَ",
+      "tr": "baʿda",
+      "en": "after",
+      "icon": "archives-after",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma بعد; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review"
+    },
+    "taslim": {
+      "ar": "تَسْلِيمٌ",
+      "tr": "taslīm",
+      "en": "delivery",
+      "icon": "market-delivery",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma تسليم; original teaching form and gloss; docs/complete-game/caravan-market.md",
+      "review": "pending-native-review"
+    },
+    "badhra": {
+      "ar": "بَذْرَةٌ",
+      "tr": "badhra",
+      "en": "seed",
+      "icon": "farm-village-badhra",
+      "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma بذرة; docs/complete-game/farm-village-next-addition.md",
+      "review": "pending-native-review"
+    }
+  },
+  "wordBank": [
+    "qamh",
+    "mathana",
+    "tahhan",
+    "najjar",
+    "lawh",
+    "siniyya",
+    "akhiran",
+    "athhan",
+    "ujahhiz",
+    "jahiz",
+    "daqiq",
+    "khashab",
+    "kis",
+    "ahmil",
+    "awwalan",
+    "thumma",
+    "qabl",
+    "baad",
+    "taslim",
+    "badhra"
+  ],
+  "originalLines": {
+    "fwWhatCarry": {
+      "ar": "مَاذَا تَحْمِلِينَ؟",
+      "en": "What do you carry?",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwCarryWheat": {
+      "ar": "أَحْمِلُ كِيسًا مِنَ الْقَمْحِ.",
+      "en": "I carry a bag of wheat.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwCarryBoards": {
+      "ar": "أَحْمِلُ لَوْحَيْنِ مِنَ الْخَشَبِ.",
+      "en": "I carry two wooden planks.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwSource": {
+      "ar": "مِنْ أَيْنَ تَأْخُذِينَ هَذَا؟",
+      "en": "Where do you get this from?",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwFromStore": {
+      "ar": "مِنَ الْمَخْزَنِ.",
+      "en": "From the store.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwFromJoinery": {
+      "ar": "مِنْ عِنْدِ النَّجَّارِ.",
+      "en": "From the carpenter’s place.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwFirst": {
+      "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+      "en": "What do you do first?",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwMillFirst": {
+      "ar": "أَوَّلًا أَحْمِلُ الْقَمْحَ إِلَى الْمَطْحَنَةِ.",
+      "en": "First I carry the wheat to the mill.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwJoinFirst": {
+      "ar": "أَوَّلًا أَحْمِلُ اللَّوْحَيْنِ إِلَى النَّجَّارِ.",
+      "en": "First I carry the two planks to the carpenter.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwThen": {
+      "ar": "مَاذَا يَحْدُثُ بَعْدَ ذَلِكَ؟",
+      "en": "What happens after that?",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwMillWork": {
+      "ar": "ثُمَّ يَطْحَنُ الطَّحَّانُ الْقَمْحَ.",
+      "en": "Then the miller grinds the wheat.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwJoinWork": {
+      "ar": "ثُمَّ يُجَهِّزُ النَّجَّارُ الصِّينِيَّةَ.",
+      "en": "Then the carpenter prepares the tray.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwDestination": {
+      "ar": "إِلَى أَيْنَ تَحْمِلِينَ مَا هُوَ جَاهِزٌ؟",
+      "en": "Where do you carry what is ready?",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwFlourDestination": {
+      "ar": "أَخِيرًا أَحْمِلُ الدَّقِيقَ إِلَى السَّاحَةِ.",
+      "en": "Finally I carry the flour to the courtyard.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwTrayDestination": {
+      "ar": "أَخِيرًا أَحْمِلُ الصِّينِيَّةَ إِلَى مَخْزَنِ الْبُذُورِ.",
+      "en": "Finally I carry the tray to the seed store.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwConfirm": {
+      "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+      "en": "What do you do first?",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwIGrind": {
+      "ar": "أَطْحَنُ الْقَمْحَ.",
+      "en": "I grind the wheat.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwIPrepare": {
+      "ar": "أُجَهِّزُ الصِّينِيَّةَ.",
+      "en": "I prepare the tray.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwFlourReady": {
+      "ar": "الدَّقِيقُ جَاهِزٌ.",
+      "en": "The flour is ready.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwTrayReady": {
+      "ar": "الصِّينِيَّةُ جَاهِزَةٌ.",
+      "en": "The tray is ready.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwBeforeWheat": {
+      "ar": "أَحْمِلُ الْقَمْحَ قَبْلَ الطَّحْنِ.",
+      "en": "I carry the wheat before milling.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwAfterFlour": {
+      "ar": "أَحْمِلُ الدَّقِيقَ بَعْدَ الطَّحْنِ.",
+      "en": "I carry the flour after milling.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwBeforeBoards": {
+      "ar": "أَحْمِلُ اللَّوْحَيْنِ قَبْلَ الْعَمَلِ.",
+      "en": "I carry the two planks before the work.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwAfterTray": {
+      "ar": "أَحْمِلُ الصِّينِيَّةَ بَعْدَ الْعَمَلِ.",
+      "en": "I carry the tray after the work.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwCardMill": {
+      "ar": "أَخْتَارُ الطَّحْنَ.",
+      "en": "I choose milling.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    },
+    "fwCardJoinery": {
+      "ar": "أَخْتَارُ عَمَلَ النَّجَّارِ.",
+      "en": "I choose the carpenter’s work.",
+      "source": "original fictional workshop coordination; no operating, woodworking or food-processing instructions",
+      "review": "pending-native-review"
+    }
+  },
+  "plannedExchangeFrames": [
+    [
+      "fwWhatCarry",
+      [
+        "fwCarryWheat",
+        "fwCarryBoards"
+      ]
+    ],
+    [
+      "fwSource",
+      [
+        "fwFromStore",
+        "fwFromJoinery"
+      ]
+    ],
+    [
+      "fwFirst",
+      [
+        "fwMillFirst",
+        "fwJoinFirst"
+      ]
+    ],
+    [
+      "repeat",
+      [
+        "shukran",
+        "dpRepeat"
+      ]
+    ],
+    [
+      "fwThen",
+      [
+        "fwMillWork",
+        "fwJoinWork"
+      ]
+    ],
+    [
+      "fwDestination",
+      [
+        "fwFlourDestination",
+        "fwTrayDestination"
+      ]
+    ],
+    [
+      "fwConfirm",
+      [
+        "fwMillFirst",
+        "fwJoinFirst"
+      ]
+    ]
+  ],
+  "plannedCases": [
+    {
+      "id": "mill",
+      "input": "wheat-parcel",
+      "initialInput": 2,
+      "inputQuantity": 1,
+      "source": "seed-store",
+      "workplace": "mill",
+      "output": "flour-parcel",
+      "outputQuantity": 1,
+      "destination": "workshop-court"
+    },
+    {
+      "id": "joinery",
+      "input": "plank",
+      "initialInput": 4,
+      "inputQuantity": 2,
+      "source": "joinery-rack",
+      "workplace": "joinery-bench",
+      "output": "empty-seed-tray",
+      "outputQuantity": 1,
+      "destination": "seed-store"
+    }
+  ],
+  "semanticConstraints": [
+    "Workplace mathana has initial ma; the mi variant denotes a grinder and is excluded.",
+    "Occupation najjar is the carpenter noun, not a surname, origin noun or verb.",
+    "Siniyya selects the tray sense, not Chinese language, nationality or porcelain.",
+    "Lawh names a wooden plank here; earlier lawha remains an unchanged board definition.",
+    "Akhiran selects finally, not recently.",
+    "Athhan and ujahhiz are active first-person non-past indicative forms, not past, commands or passives.",
+    "Jahiz and the complete feminine tray result stay distinct; original phrase review remains pending.",
+    "Fictional reserved supplies and finished outputs are separate; no real operating or material-processing method is taught.",
+    "Raw dictionary records and future learner writing stay out of saved public evidence."
+  ],
+  "privateInspectionSha256": "857ccd375d19ee688f976c7cd8a51dcc692426648d4e4ee988169a31be5f3075",
+  "currentNativeDefinitionsUnchanged": 319,
+  "nativeReviewedWords": 0,
+  "runtimeRegistered": false,
+  "voicesGenerated": false,
+  "sourceScenesAdded": false
+}

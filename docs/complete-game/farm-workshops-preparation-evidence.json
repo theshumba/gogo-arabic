@@ -1,0 +1,51 @@
+{
+  "scope": "Local lexical and composition preparation only, no implemented Workshop scene or reviewed Arabic claim",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "draft": "docs/complete-game/farm-workshops-content-draft.json",
+  "draftSha256": "61312e6630ad377f32571bbbda0119e29bf95a74dc2c1c1993dd1d0de074fbc2",
+  "newCandidateDefinitions": 10,
+  "unchangedReuses": 10,
+  "originalUnvoicedModels": 26,
+  "registeredWordsUnchanged": 319,
+  "developmentModelsUnchanged": 729,
+  "ownerTasteAndFixRecordsRead": true,
+  "openJarCircleViewedAndUnchanged": true,
+  "referenceTasteFile": "absent",
+  "finderInitialMillWorkshopCarpentryGrainMatches": 0,
+  "finderBroaderInteriorWorkFarmMatches": 8,
+  "selectedUnreviewedReferences": [
+    {
+      "id": "1139980-000",
+      "game": "Travellers Rest",
+      "file": "media/1139980-000.jpg",
+      "source_page": "https://store.steampowered.com/app/1139980/",
+      "observedRelationship": "Tools and input stock rest on distinct tables; a clear central service path separates working stations.",
+      "ownerVerdict": "unreviewed",
+      "sha256": "c584e2a494fc2708a62a99c6f3f1378736a415f71d21cd87185b752e96c94d67"
+    },
+    {
+      "id": "1139980-006",
+      "game": "Travellers Rest",
+      "file": "media/1139980-006.jpg",
+      "source_page": "https://store.steampowered.com/app/1139980/",
+      "observedRelationship": "Tools and input stock rest on distinct tables; a clear central service path separates working stations.",
+      "ownerVerdict": "unreviewed",
+      "sha256": "fe0836a46300efefb9cfa0d168ae6089e4246f4cec6ae2a58865cd779a5837b2"
+    }
+  ],
+  "localImagesViewed": [
+    "docs/mockups/assets/windmill.png",
+    "asset-library/art/lpc/oga-lpc-woodshop/lpc-woodshop/woodshop.png"
+  ],
+  "woodshopNativeGrid": 32,
+  "woodshopUsage": "arrangement reference only; no source pixels adopted or rescaled",
+  "woodshopLicenceEvidence": [
+    "asset-library/art/lpc/oga-lpc-woodshop/SOURCE.txt",
+    "asset-library/art/lpc/oga-lpc-woodshop/lpc-woodshop/CREDITS-woodshop.txt",
+    "scripts/asset-library/licences.json"
+  ],
+  "externalPixelsAdopted": false,
+  "newToolDownloadPurchase": false,
+  "registered": false,
+  "humanLanguageVoiceSceneReview": "pending"
+}

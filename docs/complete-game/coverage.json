@@ -5075,9 +5075,14 @@
       "publicDemoBrowserJourney": true,
       "normalProfiles": {
         "reader": "passed",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "passed",
+        "beginner": "passed"
       },
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
+      ],
       "publicEvidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": "docs/complete-game/animal-care-reader-evidence.json",
       "connectedChecks": 148,

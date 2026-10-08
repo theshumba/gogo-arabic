@@ -1,0 +1,212 @@
+{
+  "browser": "Firefox",
+  "profile": "letters",
+  "earlierCampaignExplicitFixture": true,
+  "actualEarlierOrchardPassRetained": true,
+  "earlierOrchardSource": "/tmp/gogo-orchard-letters/trial-state.json",
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "turns": [
+    {
+      "id": "water",
+      "turn": 0,
+      "reply": "acWaterLow"
+    },
+    {
+      "id": "water",
+      "turn": 1,
+      "reply": "acPasture"
+    },
+    {
+      "id": "water",
+      "turn": 2,
+      "reply": "dpRepeat"
+    },
+    {
+      "id": "water",
+      "turn": 3,
+      "reply": "acWaterNeed"
+    },
+    {
+      "id": "water",
+      "turn": 4,
+      "reply": "acKeeperWater"
+    },
+    {
+      "id": "water",
+      "turn": 5,
+      "reply": "acCheckWater"
+    },
+    {
+      "id": "water",
+      "turn": 6,
+      "reply": "acWaterLow"
+    },
+    {
+      "id": "gate",
+      "turn": 0,
+      "reply": "acDoorBroken"
+    },
+    {
+      "id": "gate",
+      "turn": 1,
+      "reply": "acStable"
+    },
+    {
+      "id": "gate",
+      "turn": 2,
+      "reply": "dpRepeat"
+    },
+    {
+      "id": "gate",
+      "turn": 3,
+      "reply": "acRepairNeed"
+    },
+    {
+      "id": "gate",
+      "turn": 4,
+      "reply": "acKeeperRepair"
+    },
+    {
+      "id": "gate",
+      "turn": 5,
+      "reply": "acCheckDoor"
+    },
+    {
+      "id": "gate",
+      "turn": 6,
+      "reply": "acDoorBroken"
+    }
+  ],
+  "twoActualRepetitions": true,
+  "twoFamiliarWrites": true,
+  "twoFiniteResponses": true,
+  "physicalConditionChecks": true,
+  "keeperArrivalGuards": true,
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplySupplyAndConditionRecovery": true,
+  "partialConversationKeeperCargoReloadAndPublicBackupRestore": true,
+  "actualOrchardPassAndPageRoadGatesNormalDoorsAndReturn": true,
+  "oneJarAndOneKitConserved": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "sourceCheckpoint": "1350f87e1d2dc4fc7923e9a07fd330b050cb2eea",
+  "driverExitCode": 0,
+  "wordBank": {
+    "newDefinitions": 10,
+    "unchangedReuses": 10,
+    "distinctNativeDefinitions": 319
+  },
+  "scope": "One fresh disposable Animal-care journey inheriting the actual same-profile Orchard pass: twenty actual lessons, two guarded finite keeper jobs, delayed recalls and perfect trial, backup/reloads, return and storage/art recovery. Earlier campaign fixtures remain inherited from the Orchard proof. Beginner/letter-aware retain earlier thirty letter-recognition fixtures; reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "f76bb76124147bdf95218468b583b4ed62e71e33f3a8fb2a10ef7b02fba34edf",
+    "story-state": "8d59eb85df88743c7ab86a54bfc67c9669f598cc46605806ca9a847d4506db2d",
+    "trial-state": "3676723c3d38a2585cd9edac6c468761a025710e32907bf8399eac087d0f229f",
+    "result": "885054eb08d068c2c6a69a36abb0d5eb4d0be0a255ae1aabed3fc437dc296fa3"
+  },
+  "sourceHashes": {
+    "scripts/verify-animal-care.mjs": "9fcaaedf6959a6caa0544bd8170e4acef0e8355e516fc1260cab733cfab99d90",
+    "scripts/animal-care-production-journey.mjs": "efa405109dbc0e9d239b9b0198e68daabb41bbc2ce3442356eb9e7fbb8b0377f",
+    "src/components/Opening/AnimalCareMoment.jsx": "6161547b952087dd7f3f098555dec333376572b7c5618661eadf012a5a2e130c",
+    "src/components/Opening/OpeningWorld.jsx": "fd4ccff07bcf551d20da542801aecc8a6daeb2247cc992ca705051c792292ae4",
+    "src/game/scenes/OpeningScene.js": "00865780845a2b9fa0b760d5db8d0229a8222ab9c902c96cfd2520d853bb3ceb",
+    "src/game/systems/AnimalCareWorkers.js": "1d47fe8e03e4df4cf39383b89da620161aa1104de36936c01983ff8e43f9037c",
+    "src/store/slices/oasisJourneySlice.js": "3d779e6661de625fa5483a842481177a627c54d637bfd38039b8d2c55199e46a",
+    "src/store/slices/openingSlice.js": "be7f3df6ca3b4df11f22449462075e02a975124a963b6c24af83fc8973d52b0c",
+    "src/store/slices/demoSlice.js": "e5091372f4c4ae694d3857b2da3496ff7abc8c4c9aad8dc83cd0a0a9586a9765",
+    "src/data/oasis/animalCare.js": "f3e7f465129508113c2f118242d5531a86c4f8efb452a2d04158ce450f256a0a",
+    "src/data/oasis/animalCareCurriculum.js": "8e67bb406b8ab5e7782b16342b64c2096d63c607f4f422c4b53b9c7398e82887",
+    "src/data/oasis/animalCareCommands.js": "797c5dfd9e25d61a36555772637b7585e4635b2a6f2f9399611be9d452c2e525",
+    "src/data/oasis/animalCareWork.js": "96961c3afea93a909e28cabc41b133dde579f5b935be4d5b02986e45c17a9f28",
+    "src/data/oasis/districtTrials.js": "f8a18eecec6c0a84ea4f4de87ab1dc1f680d8fc993000eff69a4f7b4b91173fa",
+    "src/data/opening/placements.js": "816e6b5e511ed31c85df323892957efe260541854e6fa87ee18d347cacdba6eb",
+    "public/assets/opening/placements.json": "74fd5d1ede1084fe446ae95f4ff491dbaa78d6db7855828c7e1b369100544041"
+  },
+  "canonicalStorySummary": {
+    "attempts": 16,
+    "correct": 14,
+    "writtenCorrect": 2,
+    "remainingStock": {
+      "waterJars": 1,
+      "repairKits": 0
+    },
+    "phase": "reported",
+    "inspected": [
+      "sheep-trough",
+      "pasture-sign",
+      "water-store",
+      "stable-gate",
+      "cow-pen",
+      "repair-bench"
+    ],
+    "confirmed": [
+      "water",
+      "gate"
+    ],
+    "collected": [
+      "water",
+      "gate"
+    ],
+    "worked": [
+      "water",
+      "gate"
+    ],
+    "verified": [
+      "water",
+      "gate"
+    ],
+    "reports": [
+      "water",
+      "gate"
+    ],
+    "reported": true,
+    "repetitions": 2,
+    "readings": [
+      "person-place",
+      "action-care",
+      "repair-action",
+      "repair-result"
+    ],
+    "readingModels": {
+      "person-place": [
+        "acShepherd",
+        "acPlace"
+      ],
+      "action-care": [
+        "acTend",
+        "acCare"
+      ],
+      "repair-action": [
+        "acKeeperRepair",
+        "acRepairNoun"
+      ],
+      "repair-result": [
+        "acDoorBroken",
+        "acDoorRepaired"
+      ]
+    },
+    "returns": [
+      "pasture",
+      "stable",
+      "store",
+      "keeper"
+    ],
+    "personal": "repair",
+    "discovery": true
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/animal-care-build-evidence.json"
+}

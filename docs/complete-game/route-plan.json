@@ -1760,13 +1760,18 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Report a simple animal-care problem and follow a response",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -1774,13 +1779,18 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at pasture route",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -1788,13 +1798,18 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at feed store",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -1802,13 +1817,18 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at stable",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -1816,13 +1836,18 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at care room",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -1830,13 +1855,18 @@
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at keeper home",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -9563,7 +9593,7 @@
         "record": "farmland:animals:demo-trial",
         "open": "farmland:workshops"
       },
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeTrial": "animalCare",
       "evidence": "docs/complete-game/animal-care-build-evidence.json",
       "normalProfiles": {
@@ -9573,6 +9603,11 @@
       },
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
@@ -9582,7 +9617,7 @@
       "arabicTask": "roots and word families",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-connected-public-demo-and-normal-reader; two-profiles-and-review-pending",
+      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
       "nativeSource": "src/data/oasis/animalCare.js",
       "curriculumSource": "src/data/oasis/animalCareCurriculum.js",
       "save": "oasisJourney.animalCare",
@@ -9602,6 +9637,11 @@
       },
       "normalEvidence": [
         "docs/complete-game/animal-care-reader-evidence.json"
+      ],
+      "normalProfileEvidence": [
+        "docs/complete-game/animal-care-reader-evidence.json",
+        "docs/complete-game/animal-care-letters-evidence.json",
+        "docs/complete-game/animal-care-beginner-evidence.json"
       ]
     },
     {
