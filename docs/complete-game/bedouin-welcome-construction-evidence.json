@@ -1,0 +1,99 @@
+{
+  "status": "construction only; no runtime registration, walking, saves, audio or player learning proof",
+  "places": [
+    "welcomecircle",
+    "tentlane",
+    "hosttent",
+    "guesttent",
+    "supplytent",
+    "meetingshelter"
+  ],
+  "castRows": 144,
+  "earlierCastRowsPreserved": 137,
+  "constructionStates": [
+    "welcomecircle",
+    "tentlane",
+    "hosttent",
+    "guesttent",
+    "supplytent",
+    "meetingshelter",
+    "camp-shade-loose",
+    "camp-shade-working",
+    "camp-shade-ready"
+  ],
+  "nativeSquarePx": 16,
+  "newArtEntries": 27,
+  "releaseReady": false,
+  "sourceCheckpoint": "13005298d4e02d64779197cdf1a568f49c640bb9",
+  "sourceHashes": {
+    "src/data/oasis/bedouinWelcomePlaces.js": "bdad3adc32decf3cd7c4e068100e67cff03511aef51ae55c6d7fe7343ffd9448",
+    "src/data/oasis/bedouinWelcomeCurriculum.js": "2266138e25fab445d6a6381a3aac6914700329b1b8838318d6263847b1e4de94",
+    "src/data/__tests__/bedouinWelcomePlaces.test.js": "41734c4d5f119f6c58c00dfcef49921de1ac324b62a033f1b545b4f281435100",
+    "src/data/opening/placements.js": "20c0eab157d1eddf2053cb949cecbb8a03ec089bae47dcdaafde06336f99533d",
+    "docs/stills/opening.py": "c6ac1373e0a46ecbc6e48a71ab402a308fe41ca72b1f694c5b1d37b19edcbaa8",
+    "docs/stills/sprites.py": "b714233038017d1bb10c745436046afa35889c99c3ee9e56376a93af15e52c70",
+    "scripts/build-bedouin-welcome-assets.py": "ccabf52eaeeaa401df5678504fa4f10eafa2be4d6554903df94599a7e6cb1f97",
+    "scripts/study-bedouin-welcome.py": "f270ce5f30409ea0953aa6e3d2be66d3a1299d3ababb05bde3a2564d7ab094a0",
+    "scripts/record-bedouin-welcome-construction.py": "e58307d3e14552f0b20b1eb0d0ee9c319def72e717332e7101770d98b960499e",
+    "docs/complete-game/bedouin-welcome-content-draft.json": "95fe50348d62b954c8f144fb3be3d36ab5d7b29823b74d10a7c6a3b43892ec15",
+    "public/assets/kenmi/militarycamp/military-tents.png": "9327ad9b60c8da99801cc89512f7380cb0b246ab89611758e537ec9551bcbc82"
+  },
+  "productionBuild": {
+    "id": "656db3685f45",
+    "precacheFiles": 4024,
+    "terminalHandle": "85226",
+    "exitCode": 0,
+    "logHash": "ba2359abb916f1adbdb2b2ad0c460123d7eaf64755fe6cb91be48e909c845822"
+  },
+  "tests": {
+    "files": 126,
+    "checks": 2459,
+    "terminalHandle": "1762",
+    "exitCode": 0,
+    "logHash": "49b726b0dfdec600c8a76b0bb44801e0e0b4b03c977c96fa411c9585dc9bd427"
+  },
+  "productionStills": {
+    "count": 856,
+    "terminalHandle": "44535",
+    "exitCode": 0,
+    "logHash": "2e94a5ecf95efc9e08ee9ecf8a363356b591eeaa333b517f616a26d705e9f2c9"
+  },
+  "constructionRender": {
+    "count": 33,
+    "exitCode": 0,
+    "logHash": "c0012f79b484c7312a439d26e0715d2d80c4daaa35430ecfdf867cb89f7892ee",
+    "inspectedByAgent": true,
+    "identicalLooseAndBaseViews": true,
+    "ownerApproval": false
+  },
+  "productionMediaComparison": {
+    "checked": 2979,
+    "changed": [],
+    "baselineHash": "9144bfe45720937bc3f1b9a612f46abe89d8cd9f1276b09eb3e221302b98e8d6"
+  },
+  "productionTotals": {
+    "places": 152,
+    "castRows": 137,
+    "artEntries": 778,
+    "developmentModels": 813,
+    "registeredWords": 343
+  },
+  "studyOnly": {
+    "places": 6,
+    "castRows": 144,
+    "newWordCandidates": 6,
+    "unchangedReuses": 14,
+    "directedInternalPortals": 12
+  },
+  "unfinished": [
+    "outer stretches need purposeful scene detail before registration",
+    "welcome story state and actual worker/guest walks",
+    "dialogue and model audio",
+    "additive normal saves and isolated demo",
+    "actual Farmland arrival and district trial",
+    "public and three normal Firefox journeys",
+    "qualified/native language and recording review",
+    "owner scene review",
+    "full-game regression and human outcome assessment"
+  ]
+}

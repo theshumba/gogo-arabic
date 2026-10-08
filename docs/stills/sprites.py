@@ -928,3 +928,15 @@ for _new,_old,_skin,_head,_harvest_extras,_cloth,_shade in [
     ('harvest_akram','workshop_sadiq','dark','turban',['imamah_tail','belt'],(102,143,137),(55,90,84)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_harvest_extras,g=_cloth,G=_shade,child=False)
+
+# Unregistered Camp welcome construction costumes; earlier cast rows remain unchanged.
+for _new,_old,_skin,_head,_camp_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('camp_suhayr','harvest_fathi','tan','turban',['imamah_tail','belt'],(162,125,102),(104,73,52),(190,172,135),(125,108,77)),
+    ('camp_sahm','harvest_tammam','deep','ghutra',['front','belt'],(99,137,164),(53,86,113),(234,220,190),(175,151,119)),
+    ('camp_rania','harvest_maimuna','light','shayla',['tail','pin'],(161,121,149),(98,65,88),(91,145,109),(46,91,61)),
+    ('camp_munira','harvest_rafa','dark','wrap',['pattern','pin'],(202,161,106),(134,99,54),(91,145,109),(46,91,61)),
+    ('camp_qudama','workshop_marwan','medium','kufi',['pattern','belt'],(99,137,164),(53,86,113),(147,118,92),(94,70,47)),
+    ('camp_nahla','animal_lubna','deep','khimar',['khimar','pin'],(118,139,104),(65,89,54),(216,179,112),(145,113,55)),
+    ('camp_firyal','orchard_najat','tan','hijab',['pattern','pin'],(140,132,173),(83,75,118),(163,113,119),(102,63,68)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_camp_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)

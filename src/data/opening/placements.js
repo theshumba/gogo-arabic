@@ -83,7 +83,7 @@ export const OPENING_PALETTE = {
   sand: '#e4a066', sandDetail: '#d38f58', path: '#ecb47f', pathEdge: '#dca06a',
   boundaryGround: '#c98652', void: '#16121c', wallEdge: '#b0704a', ledgeTop: '#b0704a', ledgeSide: '#784830',
   woodInk: '#2c1815', woodTop: '#d9a46e', woodLight: '#f0c48e', woodSide: '#8a5236', woodGrain: '#6e3f2a',
-  mat: '#a64232', matTrim: '#d4a843', stepTrim: '#c88c60',
+  clothShadeGround: '#c78c58', mat: '#a64232', matTrim: '#d4a843', stepTrim: '#c88c60',
   water: '#00d1e0', waterLight: '#74edf2', channelRim: '#f3ddb2', channelInk: '#493025',
   waterDeep: '#00b8c7', channelStone: '#c48454', channelEdge: '#f0be8a', channelShade: '#875945',
   ringGold: '#d4a843', ringLight: '#f7d69b', dateInk: '#493025', dateSkin: '#8a5236',
@@ -116,8 +116,14 @@ export const FARM_PRODUCE_GRIPS=Object.fromEntries(Object.keys(directions).map(d
 export const HARVEST_GRIPS = Object.fromEntries(Object.keys(directions).map((direction) => [direction, [0,1,2,3].map((frame) => ({ x: direction === 'left' ? -7 : direction === 'right' ? 8 : direction === 'up' ? -6 : 2, y: direction === 'up' ? 8 : 9, layer: direction === 'up' ? 'behind' : 'front', frame }))]));
 
 function random(seed) { let value = seed >>> 0; return () => ((value = (value * 1664525 + 1013904223) >>> 0) / 4294967296); }
-export function buildOpeningPlacements() {
+// Optional construction inputs compile through the production rules without registering a place.
+export function buildOpeningPlacements(extra = {}) {
+  const placedCast = {...castKeys, ...Object.fromEntries((extra.cast || []).map(([id,,key]) => [id,key]))};
+  const placedRows = [...peopleRows, ...(extra.cast || []).map(([id]) => id)];
+  const placedPeople = {...people, ...Object.fromEntries((extra.cast || []).map(([id,name]) => [id,{name,look:id}]))};
   const assets = { ...HARVEST_ART, ...FARM_WORKSHOPS_ART, ...ANIMAL_CARE_ART, ...ORCHARD_ART, ...CANAL_ART, ...FARM_VILLAGE_ART, ...atlas, ...SPRING_ART, ...SOUK_ART, ...SCHOLARS_ART, ...CARAVAN_ART, ...LIBRARY_ART, ...BINDERS_ART, ...CATALOGUE_ART, ...SCRIPT_ART, ...OBSERVATORY_ART, ...ARCHIVES_ART, ...MARKET_ARRIVAL_ART, ...PROVISIONS_ART, ...MAKERS_ART, ...EXCHANGE_ART, ...EVENING_ART, ...COUNCIL_ART, ...MARKET_SCHOLAR_ART, seedling: { w: 12, h: 14 }, ring: { w: 9, h: 7 }, journal: { w: 12, h: 10 }, 'date-basket': { w: 16, h: 16 }, sand: { w: 16, h: 16 }, ...Object.fromEntries(Array.from({ length: 10 }, (_, i) => [`quantity-${i + 1}`, { w: 48, h: 32 }])),  straw: { w: 16, h: 16 }, people: { ...atlas.people, h: peopleRows.length * 24, rows: peopleRows }, counter: { w: 144, h: 18 }, 'stairs-up': { w: 16, h: 16 }, 'stairs-down': { w: 16, h: 16 }, doormat: { w: 32, h: 6 }, sluice: { w: 16, h: 16 }, 'sluice-open': { w: 16, h: 16 }, 'carried-water': { w: 8, h: 9 }, 'bread-order': { w: 14, h: 12 }, dough: { w: 12, h: 8 }, 'oven-cold': { w: 32, h: 48 } };
+  Object.assign(assets, extra.assets || {});
+  assets.people = {...assets.people, h: placedRows.length * 24, rows: placedRows};
   const maps = {};
   const spaces = {
     ...HARVEST_SPACES,
@@ -169,8 +175,9 @@ export function buildOpeningPlacements() {
         { id: 'pond-path', kind: 'exit', x: 11, y: 16, solid: false, gate: 'delivered', gateLabel: 'The pond path', warp: { to: 'pondedge', x: 11, y: 10, dir: 'right' } }],
       people: SPACES.village.people.map((person) => person.id === 'noor' ? { ...person, x: 10, y: 5, dir: 'left' } : person) },
   };
+  Object.assign(spaces, extra.spaces || {});
   for (const [id, definition] of Object.entries(spaces)) {
-    const map = { id, mapId: mapIds[id], districtId: definition.districtId || 'oasis_village:palm_village', name: definition.name, width: definition.w, height: definition.h,
+    const map = { id, mapId: (extra.ids?.[id] || mapIds[id]), districtId: definition.districtId || 'oasis_village:palm_village', name: definition.name, width: definition.w, height: definition.h,
       squarePx: 16, floor: definition.floor || 'sand', interior: definition.interior, ground: definition.ground,
       sprites: [], collision: [], interactions: [], supports: [], people: [], start: definition.start || { x: id === 'village' ? 3 : 6, y: id === 'village' ? 8 : 6, dir: 'down' },
       workplaces: definition.workplaces || null,
@@ -192,7 +199,7 @@ export function buildOpeningPlacements() {
       if (nativeObjectSolid(object)) map.collision.push({ id: object.id, x: object.x, y: object.y, width: object.w || 1, height: object.h || 1 });
       if (object.doors) for (const door of object.doors) map.interactions.push({ id: `${object.id}:door:${door.x}`, kind: 'door', word: 'bab', ...door, warp: door.to ? { to: door.to, x: door.ax, y: door.ay, dir: door.dir } : null, bounds: { x: door.x, y: door.y, width: 1, height: 1 } });
       switch (object.kind) {
-        case 'native-art': bottom(object, object.asset); if((CARAVAN_SPACES[id]||ANIMAL_CARE_SPACES[id])&&object.ground)map.sprites.at(-1).depth=0; if (object.frames) { const p = map.sprites.at(-1); p.x = X; p.frames = object.frames; p.width = assets[object.asset].w / object.frames; p.animated = Boolean(object.animated); p.frameMs = object.frameMs || 240; } break;
+        case 'native-art': bottom(object, object.asset); if((CARAVAN_SPACES[id]||ANIMAL_CARE_SPACES[id]||definition.nativeGroundLayers)&&object.ground)map.sprites.at(-1).depth=0; if (object.frames) { const p = map.sprites.at(-1); p.x = X; p.frames = object.frames; p.width = assets[object.asset].w / object.frames; p.animated = Boolean(object.animated); p.frameMs = object.frameMs || 240; } break;
         case 'window': place(object, 'window', X - 8, 2, 0); break;
         case 'mumsign': place(object, 'mumsign', X - 7, 9, 0); break;
         case 'rug': place(object, `rug-${object.colour}`, X + Math.round((width - assets[`rug-${object.colour}`].w) / 2), Y, 0); break;
@@ -244,13 +251,13 @@ export function buildOpeningPlacements() {
       for (let y = 3; y < definition.h - 2; y += 2) { if (!clear(0, y)) fence(palms ? (rng() < 0.7 ? 'palm' : 'palm-small') : 'caravan-border-rock', -10 + Math.floor(rng() * 6), y * 16 + 14); if (!clear(definition.w - 2, y)) fence(palms ? (rng() < 0.7 ? 'palm' : 'palm-small') : 'caravan-border-rock', (definition.w - 2) * 16 - 6 + Math.floor(rng() * 6), y * 16 + 14); }
       for (let x = 0; x < definition.w; x += 2) { if (clear(x, definition.h - 2)) continue; const value = rng(); fence(palms ? (value < 0.5 ? 'palm' : value < 0.75 ? 'palm-small' : 'rock-big') : 'caravan-border-rock', x * 16 - 8 + Math.floor(rng() * 8), (definition.h - 1) * 16 + 6); }
     }
-    for (const person of definition.people) map.people.push({ ...person, name: people[person.id].name, look: people[person.id].look, frame: peopleRows.indexOf(people[person.id].look) * 16 + directions[person.dir] * 4, width: 16, height: 24, xPx: person.x * 16, yPx: person.y * 16 - 8, depth: person.y * 16 + 16 });
+    for (const person of definition.people) map.people.push({ ...person, name: placedPeople[person.id].name, look: placedPeople[person.id].look, frame: placedRows.indexOf(placedPeople[person.id].look) * 16 + directions[person.dir] * 4, width: 16, height: 24, xPx: person.x * 16, yPx: person.y * 16 - 8, depth: person.y * 16 + 16 });
     maps[id] = map;
   }
   maps.village.interactions.find((item) => item.id === 'neighbour:door:3').locked = null;
   Object.assign(maps.village.interactions.find((item) => item.id === 'neighbour:door:3'), { gate: 'delivered', gateLabel: "Hassan's home", warp: { to: 'hassanhome', x: 6, y: 8, dir: 'up' } });
   Object.assign(maps.groveentry.interactions.find((item) => item.id === 'village-road'), { warp: { to: 'northroad', x: 12, y: 4, dir: 'down' } });
-  return { version: 1, source: ['src/data/oasis/harvestPlaces.js','src/data/oasis/farmWorkshopsPlaces.js','src/data/oasis/animalCarePlaces.js','src/data/oasis/orchardPlaces.js','src/data/oasis/canalJunctionPlaces.js','experiments/five/shared/data.js', 'src/data/oasis/places.js', 'src/data/oasis/villagePlaces.js', 'src/data/oasis/roadPlaces.js', 'src/data/oasis/grovePlaces.js', 'src/data/oasis/springPlaces.js', 'src/data/oasis/soukPlaces.js','src/data/oasis/scholarsPlaces.js','src/data/oasis/caravanPlaces.js','src/data/oasis/libraryArrivalPlaces.js','src/data/oasis/bindersPlaces.js','src/data/oasis/cataloguePlaces.js','src/data/oasis/scriptSchoolPlaces.js','src/data/oasis/observatoryPlaces.js','src/data/oasis/archivesPlaces.js','src/data/oasis/marketArrivalPlaces.js','src/data/oasis/provisionsPlaces.js','src/data/oasis/makersPlaces.js','src/data/oasis/exchangePlaces.js','src/data/oasis/eveningPlaces.js','src/data/oasis/councilPlaces.js','src/data/oasis/farmVillagePlaces.js'], palette: OPENING_PALETTE, assets, maps, breadGrips: BREAD_GRIPS, waterGrips: WATER_GRIPS, honeyGrips: HONEY_GRIPS, orderGrips: ORDER_GRIPS, farmProduceGrips:FARM_PRODUCE_GRIPS,orchardBasketGrips:FARM_PRODUCE_GRIPS,harvestWorkerGrips:HARVEST_WORKER_GRIPS,farmWorkshopsGrips:FARM_WORKSHOPS_GRIPS,animalCareGrips:ANIMAL_CARE_GRIPS,animalCareKitGrips:ANIMAL_CARE_KIT_GRIPS, harvestGrips: HARVEST_GRIPS, castKeys, peopleRows };
+  return { version: 1, source: ['src/data/oasis/harvestPlaces.js','src/data/oasis/farmWorkshopsPlaces.js','src/data/oasis/animalCarePlaces.js','src/data/oasis/orchardPlaces.js','src/data/oasis/canalJunctionPlaces.js','experiments/five/shared/data.js', 'src/data/oasis/places.js', 'src/data/oasis/villagePlaces.js', 'src/data/oasis/roadPlaces.js', 'src/data/oasis/grovePlaces.js', 'src/data/oasis/springPlaces.js', 'src/data/oasis/soukPlaces.js','src/data/oasis/scholarsPlaces.js','src/data/oasis/caravanPlaces.js','src/data/oasis/libraryArrivalPlaces.js','src/data/oasis/bindersPlaces.js','src/data/oasis/cataloguePlaces.js','src/data/oasis/scriptSchoolPlaces.js','src/data/oasis/observatoryPlaces.js','src/data/oasis/archivesPlaces.js','src/data/oasis/marketArrivalPlaces.js','src/data/oasis/provisionsPlaces.js','src/data/oasis/makersPlaces.js','src/data/oasis/exchangePlaces.js','src/data/oasis/eveningPlaces.js','src/data/oasis/councilPlaces.js','src/data/oasis/farmVillagePlaces.js'], palette: OPENING_PALETTE, assets, maps, breadGrips: BREAD_GRIPS, waterGrips: WATER_GRIPS, honeyGrips: HONEY_GRIPS, orderGrips: ORDER_GRIPS, farmProduceGrips:FARM_PRODUCE_GRIPS,orchardBasketGrips:FARM_PRODUCE_GRIPS,harvestWorkerGrips:HARVEST_WORKER_GRIPS,farmWorkshopsGrips:FARM_WORKSHOPS_GRIPS,animalCareGrips:ANIMAL_CARE_GRIPS,animalCareKitGrips:ANIMAL_CARE_KIT_GRIPS, harvestGrips: HARVEST_GRIPS, castKeys: placedCast, peopleRows: placedRows };
 }
 export const OPENING_PLACEMENTS = buildOpeningPlacements();
 

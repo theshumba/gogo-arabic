@@ -40,3 +40,8 @@ docs/reference-library/__pycache__/
 
 # Local copyrighted reference contact sheet.
 docs/complete-game/opening-references.jpg
+
+# Reproducible Camp construction copies, not player content or source evidence.
+docs/stills-bedouin-welcome-study/assets/
+docs/stills-bedouin-welcome-study/placements.json
+docs/complete-game/bedouin-welcome-reference-brief.jpg

@@ -6,8 +6,9 @@ ROOT = Path(__file__).resolve().parents[2]
 ART = ROOT / 'public/assets/opening'
 OUT = ROOT / 'docs/stills-complete-opening/png'
 
-def render(resolved_states=None, out_dir=OUT, views_override=None):
-    data = json.loads((ART / 'placements.json').read_text())
+def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=ART, placement_data=None):
+    ART = Path(art_dir)
+    data = placement_data if placement_data is not None else json.loads((ART / 'placements.json').read_text())
     out_dir.mkdir(parents=True, exist_ok=True)
     screens = {}
     states = {}

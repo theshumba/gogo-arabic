@@ -1,0 +1,207 @@
+{
+  "status": "Six new inspected lexical candidates, two inspected existing-form senses and twelve further unchanged reuses for unconnected welcome construction/story groundwork; no registered words, voices, native scenes or player lessons yet.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "words": {
+    "mudif": {
+      "ar": "مُضِيفٌ",
+      "tr": "muḍīfun",
+      "en": "host",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مضيف",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "host"
+        ],
+        "inspectedForm": "مُضِيفٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "zaair": {
+      "ar": "زَائِرٌ",
+      "tr": "zāʔirun",
+      "en": "visitor",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "زائر",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "visitor, guest, caller"
+        ],
+        "inspectedForm": "زَائِرٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "mutab": {
+      "ar": "مُتْعَبٌ",
+      "tr": "mutʕabun",
+      "en": "tired",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "متعب",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 1,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "tired"
+        ],
+        "inspectedForm": "مُتْعَبٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "mustaid": {
+      "ar": "مُسْتَعِدٌّ",
+      "tr": "mustaʕiddun",
+      "en": "ready",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مستعد",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "ready"
+        ],
+        "inspectedForm": "مُسْتَعِدٌّ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "latif": {
+      "ar": "لَطِيفٌ",
+      "tr": "laṭīfun",
+      "en": "kind",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "لطيف",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 4,
+        "glosses": [
+          "amiable, friendly, kind, nice"
+        ],
+        "inspectedForm": "لَطِيفٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "wishah": {
+      "ar": "وِشَاحٌ",
+      "tr": "wišāḥun",
+      "en": "scarf",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "وشاح",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "scarf"
+        ],
+        "inspectedForm": "وِشَاحٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    }
+  },
+  "reusedWords": [
+    "mashghul",
+    "tawil",
+    "khayma",
+    "musafir",
+    "dayf",
+    "ism",
+    "wasf",
+    "hadi",
+    "color_blue",
+    "color_green",
+    "color_red",
+    "jadid",
+    "qadim",
+    "qasir"
+  ],
+  "releaseReady": false,
+  "reuseEvidence": {
+    "mashghul": {
+      "ar": "مَشْغُولٌ",
+      "tr": "mašḡūlun",
+      "en": "busy",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مشغول",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "busy"
+        ],
+        "inspectedForm": "مَشْغُولٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    },
+    "tawil": {
+      "ar": "طَوِيلٌ",
+      "tr": "ṭawīlun",
+      "en": "long",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "طويل",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "long, tall"
+        ],
+        "inspectedForm": "طَوِيلٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ]
+      }
+    }
+  }
+}
