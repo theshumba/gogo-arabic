@@ -3,7 +3,7 @@ import {normalizeModelReply} from '../opening/modelReply.js';
 import {DEPARTURE_LINES} from './caravanDeparture.js';
 
 // Original fictional coordination, not agricultural or food-processing instructions.
-// These unvoiced models remain unregistered and pending qualified/native review.
+// Original development models remain pending qualified/native review.
 const line = (ar, en) => ({ar, en, source: 'original fictional shared Harvest plan', review: 'pending-native-review'});
 export const FARM_HARVEST_LINES = {
   hlWhatPlan: line('مَا خُطَّتُكِ؟', 'What is your plan?'),

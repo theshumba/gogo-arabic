@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {createServer} from 'vite';
 import {configureStore} from '@reduxjs/toolkit';
+const proofPrefix=process.env.GOGO_HARVEST_PROOF_PREFIX||'/tmp/gogo-harvest-worker';
 const hash=v=>createHash('sha256').update(v).digest('hex');
 const server=await createServer({server:{middlewareMode:true,hmr:false,ws:false}});
 try{
@@ -78,9 +79,9 @@ try{
  for(const id of ['grower','carrier','cook','coordinator']){const p=harvestWorkerPositions(work())[id];near(p.map,t=>t.role===id);call({type:'return',id});}
  near('seedlibrary',t=>t.activity==='harvest-reading');for(const r of FARM_HARVEST_READING){r.models.forEach(line=>call({type:'reading-model',id:r.id,line}));call({type:'reading',id:r.id,selected:r.answer});}assert.equal(work().readings.length,4);
  near('seedlibrary',t=>t.activity==='harvest-personal');call({type:'personal',id:'gather'});call({type:'personal',id:'prepare'});near('camproad',t=>t.activity==='harvest-discover');call({type:'discover'});
- assert.equal(work().attempts.filter(a=>a.correct).length,17);assert.equal(work().attempts.filter(a=>!a.correct).length,3);assert.equal(work().attempts.filter(a=>a.mode==='written'&&!a.supported).length,2);assert.equal(work().repetitions,2);assert.equal(work().returns.length,4);assert(work().discovery);assert.equal(work().personal,'prepare');assert.equal(harvestCargo(work()),null);assert.deepEqual(state().opening.words,words);assert.deepEqual(state().opening.facts,facts);for(const[k,v]of Object.entries(prior))assert.deepEqual(state().oasisJourney[k],v);
- const proof={scope:'Actual controller and canonical Redux work with source-level chapter/page, candidate taught-word, completed-model, player-square and minute fixtures; no Firefox journey, lessons, real media ends or learning outcome',walks,production,playerPositionFixtures:places,correctReplies:17,recoverableWrongReplies:3,familiarWritesBeforeCurrentHelp:2,repetitions:2,partialCarrierJsonRestores:2,partialPreparationJsonRestore:true,timePausedHoldsWork:true,stock:harvestStock(work()),cargo:harvestCargo(work()),finalWorkers:work().workers,returns:work().returns,earlierJourneysWordsFactsUnchanged:true,releaseReady:false};
- await fs.writeFile('/tmp/gogo-harvest-worker-exercise.json',JSON.stringify(proof,null,2)+'\n');
- await fs.writeFile('/tmp/gogo-harvest-worker-still-recipes.json',JSON.stringify(Object.fromEntries(captures),null,2)+'\n');
+ assert.equal(work().attempts.filter(a=>a.correct).length,17);assert.equal(work().attempts.filter(a=>!a.correct).length,3);assert.equal(work().attempts.filter(a=>a.mode==='written'&&!a.supported).length,2);assert.equal(work().repetitions,2);assert.equal(work().returns.length,4);assert(work().discovery);assert.equal(work().personal,'prepare');assert.equal(harvestCargo(work()),null);assert.deepEqual(state().opening.words,words);assert.deepEqual(state().opening.facts,{...facts,harvestReady:true});for(const[k,v]of Object.entries(prior))assert.deepEqual(state().oasisJourney[k],v);
+ const proof={scope:'Actual controller and canonical Redux work with source-level chapter/page, candidate taught-word, completed-model, player-square and minute fixtures; no Firefox journey, lessons, real media ends or learning outcome',walks,production,playerPositionFixtures:places,correctReplies:17,recoverableWrongReplies:3,familiarWritesBeforeCurrentHelp:2,repetitions:2,partialCarrierJsonRestores:2,partialPreparationJsonRestore:true,timePausedHoldsWork:true,stock:harvestStock(work()),cargo:harvestCargo(work()),finalWorkers:work().workers,returns:work().returns,earlierJourneysWordsFactsUnchanged:true,newHarvestReadyRecorded:true,releaseReady:false};
+ await fs.writeFile(proofPrefix+'-exercise.json',JSON.stringify(proof,null,2)+'\n');
+ await fs.writeFile(proofPrefix+'-still-recipes.json',JSON.stringify(Object.fromEntries(captures),null,2)+'\n');
  console.log(JSON.stringify({walks:walks.length,productionBeats:production.length,correctReplies:17,clearFamiliarWrites:2,savedSquareStills:captures.length,stock:proof.stock}));
 }finally{await server.close();}

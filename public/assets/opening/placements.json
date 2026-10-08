@@ -6928,7 +6928,7 @@
       "review": {
         "composition": "native-ready-stock-dry-carrier-aisles-and-separate-supported-reserve-preparation-serving; inspected-unreviewed-Roots-of-Pacha-Necesse-Travellers-Rest; pending-owner-review",
         "language": "pending-native-review",
-        "audio": "unregistered-unvoiced-construction; native-review-pending"
+        "audio": "generated-Majed-development-clips; native-recordings-and-review-pending"
       },
       "variants": {}
     },
@@ -8955,7 +8955,7 @@
       "review": {
         "composition": "native-ready-stock-dry-carrier-aisles-and-separate-supported-reserve-preparation-serving; inspected-unreviewed-Roots-of-Pacha-Necesse-Travellers-Rest; pending-owner-review",
         "language": "pending-native-review",
-        "audio": "unregistered-unvoiced-construction; native-review-pending"
+        "audio": "generated-Majed-development-clips; native-recordings-and-review-pending"
       },
       "variants": {}
     },
@@ -9254,7 +9254,7 @@
       "review": {
         "composition": "native-ready-stock-dry-carrier-aisles-and-separate-supported-reserve-preparation-serving; inspected-unreviewed-Roots-of-Pacha-Necesse-Travellers-Rest; pending-owner-review",
         "language": "pending-native-review",
-        "audio": "unregistered-unvoiced-construction; native-review-pending"
+        "audio": "generated-Majed-development-clips; native-recordings-and-review-pending"
       },
       "variants": {}
     },
@@ -9569,7 +9569,7 @@
       "review": {
         "composition": "native-ready-stock-dry-carrier-aisles-and-separate-supported-reserve-preparation-serving; inspected-unreviewed-Roots-of-Pacha-Necesse-Travellers-Rest; pending-owner-review",
         "language": "pending-native-review",
-        "audio": "unregistered-unvoiced-construction; native-review-pending"
+        "audio": "generated-Majed-development-clips; native-recordings-and-review-pending"
       },
       "variants": {}
     },
@@ -10130,7 +10130,7 @@
       "review": {
         "composition": "native-ready-stock-dry-carrier-aisles-and-separate-supported-reserve-preparation-serving; inspected-unreviewed-Roots-of-Pacha-Necesse-Travellers-Rest; pending-owner-review",
         "language": "pending-native-review",
-        "audio": "unregistered-unvoiced-construction; native-review-pending"
+        "audio": "generated-Majed-development-clips; native-recordings-and-review-pending"
       },
       "variants": {}
     },
@@ -12068,7 +12068,7 @@
       "review": {
         "composition": "native-ready-stock-dry-carrier-aisles-and-separate-supported-reserve-preparation-serving; inspected-unreviewed-Roots-of-Pacha-Necesse-Travellers-Rest; pending-owner-review",
         "language": "pending-native-review",
-        "audio": "unregistered-unvoiced-construction; native-review-pending"
+        "audio": "generated-Majed-development-clips; native-recordings-and-review-pending"
       },
       "variants": {}
     },
@@ -12122,11 +12122,11 @@
         "BB.........pppppppppppppppppppppppppppppppppppppppppppppppppppp...........BB",
         "BB.........pppppppppppppppppppppppppppppppppppppppppppppppppppp...........BB",
         "BB.........pppppppppppppppppppppppppppppppppppppppppppppppppppp...........BB",
-        "BB.........pppppppppppppppppppppppppppppppppppppppppppppppppppp...........BB",
-        "BB.........pppppppppppppppppppppppppppppppppppppppppppppppppppp...........BB",
-        "BB.........pppppppppppppppppppppppppppppppppppppppppppppppppppp...........BB",
-        "BB........................................................................BB",
-        "BB........................................................................BB",
+        "BB.........ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB.........ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB.........ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp",
+        "BB.....................................ppppppppppppppppppppppppppppppppppppp",
+        "BB.....................................ppppppppppppppppppppppppppppppppppppp",
         "BB........................................................................BB",
         "BB........................................................................BB",
         "BBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
@@ -12979,11 +12979,11 @@
           "id": "boundary:71",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 1180,
-          "y": 574,
+          "x": -8,
+          "y": 606,
           "width": 32,
           "height": 32,
-          "depth": 606,
+          "depth": 638,
           "frames": 1,
           "boundary": true
         },
@@ -12992,10 +12992,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
-          "y": 606,
+          "y": 638,
           "width": 32,
           "height": 32,
-          "depth": 638,
+          "depth": 670,
           "frames": 1,
           "boundary": true
         },
@@ -13003,11 +13003,11 @@
           "id": "boundary:73",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 1178,
-          "y": 606,
+          "x": -10,
+          "y": 670,
           "width": 32,
           "height": 32,
-          "depth": 638,
+          "depth": 702,
           "frames": 1,
           "boundary": true
         },
@@ -13016,10 +13016,10 @@
           "objectId": "boundary",
           "asset": "caravan-border-rock",
           "x": -8,
-          "y": 638,
+          "y": 702,
           "width": 32,
           "height": 32,
-          "depth": 670,
+          "depth": 734,
           "frames": 1,
           "boundary": true
         },
@@ -13027,11 +13027,11 @@
           "id": "boundary:75",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 1181,
-          "y": 638,
+          "x": -2,
+          "y": 726,
           "width": 32,
           "height": 32,
-          "depth": 670,
+          "depth": 758,
           "frames": 1,
           "boundary": true
         },
@@ -13039,11 +13039,11 @@
           "id": "boundary:76",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -6,
-          "y": 670,
+          "x": 25,
+          "y": 726,
           "width": 32,
           "height": 32,
-          "depth": 702,
+          "depth": 758,
           "frames": 1,
           "boundary": true
         },
@@ -13051,11 +13051,11 @@
           "id": "boundary:77",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 1178,
-          "y": 670,
+          "x": 63,
+          "y": 726,
           "width": 32,
           "height": 32,
-          "depth": 702,
+          "depth": 758,
           "frames": 1,
           "boundary": true
         },
@@ -13063,11 +13063,11 @@
           "id": "boundary:78",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -10,
-          "y": 702,
+          "x": 93,
+          "y": 726,
           "width": 32,
           "height": 32,
-          "depth": 734,
+          "depth": 758,
           "frames": 1,
           "boundary": true
         },
@@ -13075,11 +13075,11 @@
           "id": "boundary:79",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 1183,
-          "y": 702,
+          "x": 127,
+          "y": 726,
           "width": 32,
           "height": 32,
-          "depth": 734,
+          "depth": 758,
           "frames": 1,
           "boundary": true
         },
@@ -13087,7 +13087,7 @@
           "id": "boundary:80",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": -4,
+          "x": 157,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13099,7 +13099,7 @@
           "id": "boundary:81",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 24,
+          "x": 188,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13111,7 +13111,7 @@
           "id": "boundary:82",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 60,
+          "x": 221,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13123,7 +13123,7 @@
           "id": "boundary:83",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 94,
+          "x": 248,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13135,7 +13135,7 @@
           "id": "boundary:84",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 120,
+          "x": 282,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13147,7 +13147,7 @@
           "id": "boundary:85",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 154,
+          "x": 316,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13159,7 +13159,7 @@
           "id": "boundary:86",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 190,
+          "x": 348,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13171,7 +13171,7 @@
           "id": "boundary:87",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 219,
+          "x": 379,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13183,7 +13183,7 @@
           "id": "boundary:88",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 253,
+          "x": 413,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13195,7 +13195,7 @@
           "id": "boundary:89",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 285,
+          "x": 445,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13207,7 +13207,7 @@
           "id": "boundary:90",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 313,
+          "x": 472,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13219,7 +13219,7 @@
           "id": "boundary:91",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 349,
+          "x": 506,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13231,7 +13231,7 @@
           "id": "boundary:92",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 378,
+          "x": 536,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13243,7 +13243,7 @@
           "id": "boundary:93",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 415,
+          "x": 572,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13255,7 +13255,7 @@
           "id": "boundary:94",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 445,
+          "x": 604,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13267,7 +13267,7 @@
           "id": "boundary:95",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 476,
+          "x": 633,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13279,7 +13279,7 @@
           "id": "boundary:96",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 507,
+          "x": 669,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13291,7 +13291,7 @@
           "id": "boundary:97",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 538,
+          "x": 701,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13303,7 +13303,7 @@
           "id": "boundary:98",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 568,
+          "x": 729,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13315,7 +13315,7 @@
           "id": "boundary:99",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 602,
+          "x": 764,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13327,7 +13327,7 @@
           "id": "boundary:100",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 633,
+          "x": 797,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13339,7 +13339,7 @@
           "id": "boundary:101",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 668,
+          "x": 828,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13351,7 +13351,7 @@
           "id": "boundary:102",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 697,
+          "x": 861,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13363,7 +13363,7 @@
           "id": "boundary:103",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 730,
+          "x": 890,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13375,7 +13375,7 @@
           "id": "boundary:104",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 763,
+          "x": 922,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13387,7 +13387,7 @@
           "id": "boundary:105",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 797,
+          "x": 957,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13399,7 +13399,7 @@
           "id": "boundary:106",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 828,
+          "x": 989,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13411,127 +13411,7 @@
           "id": "boundary:107",
           "objectId": "boundary",
           "asset": "caravan-border-rock",
-          "x": 862,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:108",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 892,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:109",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 926,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:110",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 958,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:111",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 991,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:112",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 1017,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:113",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 1048,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:114",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 1085,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:115",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 1114,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:116",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 1151,
-          "y": 726,
-          "width": 32,
-          "height": 32,
-          "depth": 758,
-          "frames": 1,
-          "boundary": true
-        },
-        {
-          "id": "boundary:117",
-          "objectId": "boundary",
-          "asset": "caravan-border-rock",
-          "x": 1179,
+          "x": 1022,
           "y": 726,
           "width": 32,
           "height": 32,
@@ -13886,6 +13766,32 @@
             "x": 48,
             "y": 39,
             "width": 2,
+            "height": 1
+          }
+        },
+        {
+          "id": "harvest-arrival-path",
+          "kind": "exit",
+          "x": 71,
+          "y": 41,
+          "solid": false,
+          "warp": {
+            "to": "harvestgreen",
+            "x": 7,
+            "y": 31,
+            "dir": "right"
+          },
+          "requires": [
+            "farmWorkshopsPassed"
+          ],
+          "requiresMasterPage": "desert_marketplace",
+          "gateLabel": "Harvest",
+          "pageGateMessage": "Collect the third manuscript page before following the Harvest road.",
+          "gateMessage": "Pass Sadiq’s Farm Workshops word trial before following the Harvest road.",
+          "bounds": {
+            "x": 71,
+            "y": 41,
+            "width": 1,
             "height": 1
           }
         },
@@ -161109,6 +161015,62 @@
     },
     "jahiz": {
       "asset": "farm-workshops-jahiz",
+      "crop": null
+    },
+    "hasad": {
+      "asset": "farm-harvest-hasad",
+      "crop": null
+    },
+    "khutta": {
+      "asset": "farm-harvest-khutta",
+      "crop": null
+    },
+    "fariq": {
+      "asset": "farm-harvest-fariq",
+      "crop": null
+    },
+    "taawun": {
+      "asset": "farm-harvest-taawun",
+      "crop": null
+    },
+    "taqsim": {
+      "asset": "farm-harvest-taqsim",
+      "crop": null
+    },
+    "mawsim": {
+      "asset": "farm-harvest-mawsim",
+      "crop": null
+    },
+    "sayf": {
+      "asset": "farm-harvest-sayf",
+      "crop": null
+    },
+    "shita": {
+      "asset": "farm-harvest-shita",
+      "crop": null
+    },
+    "rabiSeason": {
+      "asset": "farm-harvest-rabiSeason",
+      "crop": null
+    },
+    "kharif": {
+      "asset": "farm-harvest-kharif",
+      "crop": null
+    },
+    "usaaid": {
+      "asset": "farm-harvest-usaaid",
+      "crop": null
+    },
+    "usharik": {
+      "asset": "farm-harvest-usharik",
+      "crop": null
+    },
+    "antahi": {
+      "asset": "farm-harvest-antahi",
+      "crop": null
+    },
+    "ataawan": {
+      "asset": "farm-harvest-ataawan",
       "crop": null
     }
   }

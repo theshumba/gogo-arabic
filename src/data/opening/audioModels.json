@@ -1,4 +1,388 @@
 {
+  "hasad": {
+    "file": "hasad.wav",
+    "ar": "حَصَادٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khutta": {
+    "file": "khutta.wav",
+    "ar": "خُطَّةٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "fariq": {
+    "file": "fariq.wav",
+    "ar": "فَرِيقٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "taawun": {
+    "file": "taawun.wav",
+    "ar": "تَعَاوُنٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "taqsim": {
+    "file": "taqsim.wav",
+    "ar": "تَقْسِيمٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mawsim": {
+    "file": "mawsim.wav",
+    "ar": "مَوْسِمٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "sayf": {
+    "file": "sayf.wav",
+    "ar": "صَيْفٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "shita": {
+    "file": "shita.wav",
+    "ar": "شِتَاءٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "rabiSeason": {
+    "file": "rabiSeason.wav",
+    "ar": "رَبِيعٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "kharif": {
+    "file": "kharif.wav",
+    "ar": "خَرِيفٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "usaaid": {
+    "file": "usaaid.wav",
+    "ar": "أُسَاعِدُ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "usharik": {
+    "file": "usharik.wav",
+    "ar": "أُشَارِكُ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "antahi": {
+    "file": "antahi.wav",
+    "ar": "أَنْتَهِي",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "ataawan": {
+    "file": "ataawan.wav",
+    "ar": "أَتَعَاوَنُ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlWhatPlan": {
+    "file": "hlWhatPlan.wav",
+    "ar": "مَا خُطَّتُكِ؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlHelpTeam": {
+    "file": "hlHelpTeam.wav",
+    "ar": "أُسَاعِدُ الْفَرِيقَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlRest": {
+    "file": "hlRest.wav",
+    "ar": "أَرْتَاحُ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlFirst": {
+    "file": "hlFirst.wav",
+    "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCollectFirst": {
+    "file": "hlCollectFirst.wav",
+    "ar": "أَوَّلًا أَجْمَعُ الْحَصَادَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlPrepareFirst": {
+    "file": "hlPrepareFirst.wav",
+    "ar": "أَوَّلًا أُجَهِّزُ اللِّقَاءَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlWhere": {
+    "file": "hlWhere.wav",
+    "ar": "إِلَى أَيْنَ يَذْهَبُ الْحَصَادُ؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlToBarn": {
+    "file": "hlToBarn.wav",
+    "ar": "إِلَى الْمُسْتَوْدَعِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlToKitchen": {
+    "file": "hlToKitchen.wav",
+    "ar": "إِلَى الْمَطْبَخِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlTogether": {
+    "file": "hlTogether.wav",
+    "ar": "كَيْفَ يَعْمَلُ الْفَرِيقُ؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCooperate": {
+    "file": "hlCooperate.wav",
+    "ar": "نَتَعَاوَنُ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlAllRest": {
+    "file": "hlAllRest.wav",
+    "ar": "نَرْتَاحُ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlAllocation": {
+    "file": "hlAllocation.wav",
+    "ar": "كَيْفَ تُقَسِّمِينَ الْحَصَادَ؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlTwoAndOne": {
+    "file": "hlTwoAndOne.wav",
+    "ar": "قِسْمَانِ لِلْمَطْبَخِ وَقِسْمٌ لِلْمُسْتَوْدَعِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlAllKitchen": {
+    "file": "hlAllKitchen.wav",
+    "ar": "ثَلَاثَةُ أَقْسَامٍ لِلْمَطْبَخِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlWhatCarry": {
+    "file": "hlWhatCarry.wav",
+    "ar": "مَاذَا أَحْمِلُ؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCarryHarvest": {
+    "file": "hlCarryHarvest.wav",
+    "ar": "تَحْمِلُ الْحَصَادَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCarryBoards": {
+    "file": "hlCarryBoards.wav",
+    "ar": "تَحْمِلُ اللَّوْحَيْنِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlAfterBarn": {
+    "file": "hlAfterBarn.wav",
+    "ar": "مَاذَا تَفْعَلِينَ بَعْدَ ذَلِكَ؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlParticipate": {
+    "file": "hlParticipate.wav",
+    "ar": "ثُمَّ أُشَارِكُ فِي تَقْسِيمِ الْحَصَادِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlSow": {
+    "file": "hlSow.wav",
+    "ar": "ثُمَّ أَزْرَعُ الْبُذُورَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlPrepareMeeting": {
+    "file": "hlPrepareMeeting.wav",
+    "ar": "أُجَهِّزُ اللِّقَاءَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCollectHarvest": {
+    "file": "hlCollectHarvest.wav",
+    "ar": "أَجْمَعُ الْحَصَادَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlFinally": {
+    "file": "hlFinally.wav",
+    "ar": "مَاذَا تَفْعَلِينَ أَخِيرًا؟",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlFinish": {
+    "file": "hlFinish.wav",
+    "ar": "أَخِيرًا أَنْتَهِي مِنَ الْعَمَلِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlStart": {
+    "file": "hlStart.wav",
+    "ar": "أَخِيرًا أَبْدَأُ الْعَمَلَ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCooperationNoun": {
+    "file": "hlCooperationNoun.wav",
+    "ar": "هَذَا تَعَاوُنٌ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlCooperationAction": {
+    "file": "hlCooperationAction.wav",
+    "ar": "أَتَعَاوَنُ مَعَ الْفَرِيقِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlBefore": {
+    "file": "hlBefore.wav",
+    "ar": "أَجْمَعُ الْحَصَادَ قَبْلَ اللِّقَاءِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlAfter": {
+    "file": "hlAfter.wav",
+    "ar": "أَنْتَهِي مِنَ الْعَمَلِ بَعْدَ اللِّقَاءِ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlSpring": {
+    "file": "hlSpring.wav",
+    "ar": "هَذَا رَبِيعٌ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlAutumn": {
+    "file": "hlAutumn.wav",
+    "ar": "هَذَا خَرِيفٌ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlSummer": {
+    "file": "hlSummer.wav",
+    "ar": "هَذَا صَيْفٌ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "hlWinter": {
+    "file": "hlWinter.wav",
+    "ar": "هَذَا شِتَاءٌ.",
+    "source": "original fictional shared Harvest plan",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
   "qamh": {
     "file": "qamh.wav",
     "ar": "قَمْحٌ",

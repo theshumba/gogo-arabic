@@ -26,10 +26,10 @@ const served = () => work(prepared(), 'serve', 'cook', 'harvestkitchen', 2);
 const full = () => emit(emit(served(), {type: 'check', map: 'harvestkitchen', condition: 'two-shared-one-reserved'}), {type: 'report', map: 'harvestgreen'});
 
 describe('Harvest shared-team saved groundwork', () => {
-  it('keeps fourteen inspected candidates unregistered and plans a distinct 120-word region', () => {
-    expect(Object.keys(NATIVE_WORDS)).toHaveLength(329); expect(Object.keys(FARM_HARVEST_WORDS)).toHaveLength(14);
+  it('registers fourteen inspected development forms and plans a distinct 120-word region', () => {
+    expect(Object.keys(NATIVE_WORDS)).toHaveLength(343); expect(Object.keys(FARM_HARVEST_WORDS)).toHaveLength(14);
     expect(FARM_HARVEST_DISTRICT.strong).toBe(.97); expect(new Set(FARM_HARVEST_DISTRICT.words).size).toBe(20);
-    for (const [id, word] of Object.entries(FARM_HARVEST_WORDS)) {expect(NATIVE_WORDS[id]).toBeUndefined(); expect(word.review).toBe('pending-native-review');}
+    for (const [id, word] of Object.entries(FARM_HARVEST_WORDS)) {expect(NATIVE_WORDS[id]).toEqual(word); expect(word.review).toBe('pending-native-review');}
     expect(new Set(Object.values(FARM_HARVEST_STUDY).flatMap(s => s.words))).toEqual(new Set(FARM_HARVEST_DISTRICT.words));
     expect(new Set(FARMLAND_PLANNED_WORDS).size).toBe(120); expect(Object.values(FARMLAND_REGIONAL_STUDY).flat()).toHaveLength(20);
     expect(FARMLAND_PLANNED_WORDS.every(id => FARM_HARVEST_WORDS[id] || NATIVE_WORDS[id])).toBe(true);

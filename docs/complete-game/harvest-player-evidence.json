@@ -1,0 +1,1163 @@
+{
+  "scope": "Guided Harvest player/teaching/trial/demo source connection, successful Pages build and sequential shared-data render. No Harvest public or fresh normal Firefox journey, real browser clip ends or human learning/scene approval is claimed.",
+  "sourceCheckpoint": "2b73af89af83b8260a681605e0c8ac112f81979b",
+  "checks": {
+    "affected": 266,
+    "files": 21,
+    "newPlayerChecks": 10,
+    "newConnectionChecks": 5,
+    "terminalHandle": 26432,
+    "exitCode": 0,
+    "finalTaughtOnlyRecallFixtureCorrection": {
+      "checks": 5,
+      "terminalHandle": 97316,
+      "exitCode": 0
+    }
+  },
+  "build": {
+    "base": "GitHub Pages",
+    "version": "5ed35be6b599",
+    "precacheFiles": 4024,
+    "terminalHandle": 57511,
+    "exitCode": 0,
+    "publicFirefoxJourney": false
+  },
+  "stills": {
+    "total": 853,
+    "new": 0,
+    "earlierImagesUnchanged": 852,
+    "onlyChangedImage": "workshopcourt-full.png",
+    "terminalHandle": 81810,
+    "exitCode": 0,
+    "visuallyInspectedRoadSha256": "4ede3ec47f87962635a453d61585fc6641406f44bcc0ba0260f4668aeb38d656"
+  },
+  "priorMedia": {
+    "baselineFiles": 2912,
+    "unchangedFiles": 2908,
+    "expectedChanges": [
+      "public/assets/opening/placements.json",
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/ground-workshopcourt.png",
+      "docs/stills-complete-opening/png/workshopcourt-full.png"
+    ],
+    "earlierAudioFilesByteIdentical": 793,
+    "wholeCastSheetByteIdentical": true
+  },
+  "voiceGeneration": {
+    "newWords": 14,
+    "newOriginalFictionalModels": 34,
+    "newClips": 48,
+    "firstSandboxExitCode": 1,
+    "firstSandboxError": "hasad: generated voice contains zero audio samples; existing file preserved",
+    "installedMacOSSpeechServiceHandle": 67061,
+    "exitCode": 0,
+    "nativeHumanRecordings": false,
+    "review": "pending-qualified-and-native-review",
+    "clips": {
+      "hasad": {
+        "file": "hasad.wav",
+        "ar": "حَصَادٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 16454,
+        "sampleRate": 22050,
+        "sha256": "f4b18c08c14d4c8d20aaa4472485589cf3766c4bc05545db5c859b5cf213a721"
+      },
+      "khutta": {
+        "file": "khutta.wav",
+        "ar": "خُطَّةٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 12244,
+        "sampleRate": 22050,
+        "sha256": "b938780bd5c6bc43e96a1fff21cd9848d875f8e46e3ef0121b6629cf99dcc833"
+      },
+      "fariq": {
+        "file": "fariq.wav",
+        "ar": "فَرِيقٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 19338,
+        "sampleRate": 22050,
+        "sha256": "32881004662c24e3cd078c5b0c950a4a7f4970406d21b5fe64577a696f25f44c"
+      },
+      "taawun": {
+        "file": "taawun.wav",
+        "ar": "تَعَاوُنٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 21655,
+        "sampleRate": 22050,
+        "sha256": "0d8b0e95f965f09dcca660a7f78545de59b139359ceda57727ed2c9afe785ced"
+      },
+      "taqsim": {
+        "file": "taqsim.wav",
+        "ar": "تَقْسِيمٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 21204,
+        "sampleRate": 22050,
+        "sha256": "02d7fff0635f6900363e131b03447069449f9776bb3321c517767b087f2ce07e"
+      },
+      "mawsim": {
+        "file": "mawsim.wav",
+        "ar": "مَوْسِمٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 20877,
+        "sampleRate": 22050,
+        "sha256": "7b9f03fdfdfd3627aa0e35211e055d32531b3256b0bad58ef9a2ec569cd3fd1f"
+      },
+      "sayf": {
+        "file": "sayf.wav",
+        "ar": "صَيْفٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 18323,
+        "sampleRate": 22050,
+        "sha256": "45f53a0234ddcce7b886a6a95cf9409589bcec4b4201e342f711fb5bd04aaa52"
+      },
+      "shita": {
+        "file": "shita.wav",
+        "ar": "شِتَاءٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 20999,
+        "sampleRate": 22050,
+        "sha256": "7b001b8e202d06597d63297a6ccedcd5427f0bc1e5ca5f6842edd6447d5f9226"
+      },
+      "rabiSeason": {
+        "file": "rabiSeason.wav",
+        "ar": "رَبِيعٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 20494,
+        "sampleRate": 22050,
+        "sha256": "ee1a86814a761909001067e7483023f7838ac5efb20640c4400c37c1d526d02c"
+      },
+      "kharif": {
+        "file": "kharif.wav",
+        "ar": "خَرِيفٌ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 19954,
+        "sampleRate": 22050,
+        "sha256": "dc73f9becf740d6f0f72bd9d7b58c544fe6dfe31530137e12988c8a8cb66357f"
+      },
+      "usaaid": {
+        "file": "usaaid.wav",
+        "ar": "أُسَاعِدُ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 18455,
+        "sampleRate": 22050,
+        "sha256": "158def1dffe96d1d516d64943bdf2714bfc6bc222910f884606712fa3f671e86"
+      },
+      "usharik": {
+        "file": "usharik.wav",
+        "ar": "أُشَارِكُ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 16654,
+        "sampleRate": 22050,
+        "sha256": "3b2f06dc6c1d5d0c79722d8b41c3f041211d2ce2a9cb58dcf15407e5f1cdd781"
+      },
+      "antahi": {
+        "file": "antahi.wav",
+        "ar": "أَنْتَهِي",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 14615,
+        "sampleRate": 22050,
+        "sha256": "f78d1dde8029bce35edb84f6b0d838280927e9399d8deafe21973f3eac0e4046"
+      },
+      "ataawan": {
+        "file": "ataawan.wav",
+        "ar": "أَتَعَاوَنُ",
+        "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 20883,
+        "sampleRate": 22050,
+        "sha256": "0097a7f40dac65fb8a6ce141647c759bd73557f6753a1beaff144a90738c01ff"
+      },
+      "hlWhatPlan": {
+        "file": "hlWhatPlan.wav",
+        "ar": "مَا خُطَّتُكِ؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 26760,
+        "sampleRate": 22050,
+        "sha256": "f9a31061fc2b4073e282d27445a32784a34cc8333366d73f72421ff9e4d30ce9"
+      },
+      "hlHelpTeam": {
+        "file": "hlHelpTeam.wav",
+        "ar": "أُسَاعِدُ الْفَرِيقَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 33170,
+        "sampleRate": 22050,
+        "sha256": "da46e4f08a26441a925ff099391da465a9b8b187966928cc297c86ae6d725927"
+      },
+      "hlRest": {
+        "file": "hlRest.wav",
+        "ar": "أَرْتَاحُ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 17431,
+        "sampleRate": 22050,
+        "sha256": "b50c3cf7904044addd8c2429de9c3e1cf8752ecacc0505524e4f35797c665813"
+      },
+      "hlFirst": {
+        "file": "hlFirst.wav",
+        "ar": "مَاذَا تَفْعَلِينَ أَوَّلًا؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 52104,
+        "sampleRate": 22050,
+        "sha256": "f388edc2a4064ae64440ceecd8e06c697327ef85f198bce400d39236d8a9a0f1"
+      },
+      "hlCollectFirst": {
+        "file": "hlCollectFirst.wav",
+        "ar": "أَوَّلًا أَجْمَعُ الْحَصَادَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 47646,
+        "sampleRate": 22050,
+        "sha256": "1e8cfcdbd12a91bc1a1db32e5413e094ffe32a86a0076e6228fdd005383e8b07"
+      },
+      "hlPrepareFirst": {
+        "file": "hlPrepareFirst.wav",
+        "ar": "أَوَّلًا أُجَهِّزُ اللِّقَاءَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 50593,
+        "sampleRate": 22050,
+        "sha256": "400194d3ebb1000f4dac70f63d8301d5d367da73b8a8530fe113958a13ad80f0"
+      },
+      "hlWhere": {
+        "file": "hlWhere.wav",
+        "ar": "إِلَى أَيْنَ يَذْهَبُ الْحَصَادُ؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 53003,
+        "sampleRate": 22050,
+        "sha256": "03f7d8a994438249e55220af4f99a31a63803193c4e3fdc7d74abd9ad943cbb8"
+      },
+      "hlToBarn": {
+        "file": "hlToBarn.wav",
+        "ar": "إِلَى الْمُسْتَوْدَعِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 27926,
+        "sampleRate": 22050,
+        "sha256": "54fda63c965bbbc11f5ce2dc21ba9c693e0d8e59a7604798a5b3f77540336e80"
+      },
+      "hlToKitchen": {
+        "file": "hlToKitchen.wav",
+        "ar": "إِلَى الْمَطْبَخِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 25114,
+        "sampleRate": 22050,
+        "sha256": "1a4549cfa37ce07d6674f2d086eaa8a9d1cd098f44039cf27968f30f4713c4c5"
+      },
+      "hlTogether": {
+        "file": "hlTogether.wav",
+        "ar": "كَيْفَ يَعْمَلُ الْفَرِيقُ؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 40090,
+        "sampleRate": 22050,
+        "sha256": "08ac0498c1b480edac7bc3f9b60c6e3bbf9170a0b114e8529101a4b6a39b6269"
+      },
+      "hlCooperate": {
+        "file": "hlCooperate.wav",
+        "ar": "نَتَعَاوَنُ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 23315,
+        "sampleRate": 22050,
+        "sha256": "1fb6747ef63a4566fb599b2ed23675cb5a103477e6ccab47b163afcbe2efca22"
+      },
+      "hlAllRest": {
+        "file": "hlAllRest.wav",
+        "ar": "نَرْتَاحُ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 19429,
+        "sampleRate": 22050,
+        "sha256": "31e5582d6d37155ca638ec170efd1ba893e9aa4d753c47acbddd70367fa94032"
+      },
+      "hlAllocation": {
+        "file": "hlAllocation.wav",
+        "ar": "كَيْفَ تُقَسِّمِينَ الْحَصَادَ؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 53658,
+        "sampleRate": 22050,
+        "sha256": "0c9eecc891cd016fe92d1d11b15f89cf81862c9330b5d7d6470022976b39acdb"
+      },
+      "hlTwoAndOne": {
+        "file": "hlTwoAndOne.wav",
+        "ar": "قِسْمَانِ لِلْمَطْبَخِ وَقِسْمٌ لِلْمُسْتَوْدَعِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 81457,
+        "sampleRate": 22050,
+        "sha256": "032f097d5c652f3a47ba16a4f7dbf8b0e99d4fbfee40a5545e7aa891bb7d5495"
+      },
+      "hlAllKitchen": {
+        "file": "hlAllKitchen.wav",
+        "ar": "ثَلَاثَةُ أَقْسَامٍ لِلْمَطْبَخِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 66537,
+        "sampleRate": 22050,
+        "sha256": "0c4ed14f694446df8d230cf563f364a71de2f128f4ad78e6c2d9bfcd6ca725ac"
+      },
+      "hlWhatCarry": {
+        "file": "hlWhatCarry.wav",
+        "ar": "مَاذَا أَحْمِلُ؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 28040,
+        "sampleRate": 22050,
+        "sha256": "fffcb0308a843b318e0e223f5f6c200abf7fa705d5086a610409290ad1619568"
+      },
+      "hlCarryHarvest": {
+        "file": "hlCarryHarvest.wav",
+        "ar": "تَحْمِلُ الْحَصَادَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 30103,
+        "sampleRate": 22050,
+        "sha256": "ea641b47b8f3dbbb08697a941881d22bea63e7c5cc32561d583892a63efd7e5c"
+      },
+      "hlCarryBoards": {
+        "file": "hlCarryBoards.wav",
+        "ar": "تَحْمِلُ اللَّوْحَيْنِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 32919,
+        "sampleRate": 22050,
+        "sha256": "d51085c1caebf71613a1e188a41718994683ee2b9fa3e8a9643ce2e7c38a2fd8"
+      },
+      "hlAfterBarn": {
+        "file": "hlAfterBarn.wav",
+        "ar": "مَاذَا تَفْعَلِينَ بَعْدَ ذَلِكَ؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 54664,
+        "sampleRate": 22050,
+        "sha256": "c37bad4f66dde4ac5f1f7dc88ee83104d251f20a64e926c506fd32d9df21ac70"
+      },
+      "hlParticipate": {
+        "file": "hlParticipate.wav",
+        "ar": "ثُمَّ أُشَارِكُ فِي تَقْسِيمِ الْحَصَادِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 72416,
+        "sampleRate": 22050,
+        "sha256": "dd6e296b49fdf1bde7f24dcc76fa469f0c954b62a65495ac3aac78f2f52b6e36"
+      },
+      "hlSow": {
+        "file": "hlSow.wav",
+        "ar": "ثُمَّ أَزْرَعُ الْبُذُورَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 36327,
+        "sampleRate": 22050,
+        "sha256": "f8fcd978985abf504a884b9af17993b60d00d530797733fd048c602b2038cac3"
+      },
+      "hlPrepareMeeting": {
+        "file": "hlPrepareMeeting.wav",
+        "ar": "أُجَهِّزُ اللِّقَاءَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 33924,
+        "sampleRate": 22050,
+        "sha256": "fa64d45318be867f6a147c20b444463bc1a74b28cbabd2cb41da3fcde4a301ce"
+      },
+      "hlCollectHarvest": {
+        "file": "hlCollectHarvest.wav",
+        "ar": "أَجْمَعُ الْحَصَادَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 30499,
+        "sampleRate": 22050,
+        "sha256": "5117a510efcd1b0ca9d7112228b2b60a68fa4e3c13b4627c25c4c7cda3749be8"
+      },
+      "hlFinally": {
+        "file": "hlFinally.wav",
+        "ar": "مَاذَا تَفْعَلِينَ أَخِيرًا؟",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 52104,
+        "sampleRate": 22050,
+        "sha256": "91a34c8fc80e7849c8be0389686d55a53cf8353ce3e559700e74c92295e67a5c"
+      },
+      "hlFinish": {
+        "file": "hlFinish.wav",
+        "ar": "أَخِيرًا أَنْتَهِي مِنَ الْعَمَلِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 52370,
+        "sampleRate": 22050,
+        "sha256": "e7fbbf72ac9bf8cf9d2d36e836895cb899edbf4888b28aab77a02c8a5b599353"
+      },
+      "hlStart": {
+        "file": "hlStart.wav",
+        "ar": "أَخِيرًا أَبْدَأُ الْعَمَلَ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 41236,
+        "sampleRate": 22050,
+        "sha256": "04f65bde905f8c280514f8cea390a53285e3ee1861271165f0c8719a79995614"
+      },
+      "hlCooperationNoun": {
+        "file": "hlCooperationNoun.wav",
+        "ar": "هَذَا تَعَاوُنٌ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 32469,
+        "sampleRate": 22050,
+        "sha256": "e9d957ff413ce451b0911a3173624dd086372095a27321812efd3e747ee9d608"
+      },
+      "hlCooperationAction": {
+        "file": "hlCooperationAction.wav",
+        "ar": "أَتَعَاوَنُ مَعَ الْفَرِيقِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 43154,
+        "sampleRate": 22050,
+        "sha256": "0a25674dfc469c1a2ea424a01185bfa1d1570fb47376534aed91b7539fc5b113"
+      },
+      "hlBefore": {
+        "file": "hlBefore.wav",
+        "ar": "أَجْمَعُ الْحَصَادَ قَبْلَ اللِّقَاءِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 57247,
+        "sampleRate": 22050,
+        "sha256": "b41846c05312c0bf05ca8c1b445da4a6f91ef0e03331833f4e12d85506b74536"
+      },
+      "hlAfter": {
+        "file": "hlAfter.wav",
+        "ar": "أَنْتَهِي مِنَ الْعَمَلِ بَعْدَ اللِّقَاءِ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 61597,
+        "sampleRate": 22050,
+        "sha256": "df0bff19d75fd299709691fe33f2a38ddf88918db409585d2438c84450a46962"
+      },
+      "hlSpring": {
+        "file": "hlSpring.wav",
+        "ar": "هَذَا رَبِيعٌ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 30165,
+        "sampleRate": 22050,
+        "sha256": "6343d2d3777e2db567f9aa641db160ccd555aa509a410915cdb29819300baadc"
+      },
+      "hlAutumn": {
+        "file": "hlAutumn.wav",
+        "ar": "هَذَا خَرِيفٌ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 28117,
+        "sampleRate": 22050,
+        "sha256": "9ac4be89f46e0c98e048b32e2c811feb16b9fd2f98adb2401c40204f296293ce"
+      },
+      "hlSummer": {
+        "file": "hlSummer.wav",
+        "ar": "هَذَا صَيْفٌ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 26868,
+        "sampleRate": 22050,
+        "sha256": "da67485e148f2729f046878cfbd5680056b042c0060791b6d222403228b2ba25"
+      },
+      "hlWinter": {
+        "file": "hlWinter.wav",
+        "ar": "هَذَا شِتَاءٌ.",
+        "source": "original fictional shared Harvest plan",
+        "voice": "macOS Majed, generated development placeholder",
+        "nativeHumanRecording": false,
+        "review": "pending-native-review",
+        "frames": 29397,
+        "sampleRate": 22050,
+        "sha256": "29810a973bddf9a9a78af333f235a022cce00f05640ef5a02ea33f48a6b3dbee"
+      }
+    },
+    "browserClipEnds": false
+  },
+  "counts": {
+    "nativeSourcePlaces": 152,
+    "registeredDevelopmentDefinitions": 343,
+    "developmentModels": 813,
+    "castRows": 137,
+    "artEntries": 778,
+    "stills": 853,
+    "districtTrials": 24,
+    "masterChallengesAndPages": 3
+  },
+  "normalRoad": "Actual Workshop pass and owned third page, lower eastern court road, clear off-portal arrivals and physical return.",
+  "playerActivities": [
+    "six actual supported inspections",
+    "seventeen heard-modelled turns with source repetitions and familiar writing before current help",
+    "three explicit role assignments",
+    "actual grower arrival and gathered stock",
+    "carrier collection, authored route arrivals and two distinct receiving surfaces",
+    "two-meal/one-reserve allocation with wrong-split recovery",
+    "two shared-clock preparation beats and separate serving/check/report",
+    "four supported comparisons, four remembered role returns, route discovery and changeable personal card",
+    "twenty district words and meaningful regional reuse study sets",
+    "strict delayed-recall trial and independent demo reveal/skip/reset"
+  ],
+  "trial": "Actual earlier pass and checked/reported story with four studies; all twenty taught, delayed independent recall in the practised modality, 97% strength, perfect answers and calm mode unchanged. Taught-only source fixture has delivery, pass/readiness and correct word list, but no recall, and is refused.",
+  "initialCheckFailures": "One construction check expected no forward road; five older district checks expected the prior 329 definitions. Expectations now require the guarded road and actual 343 development definitions.",
+  "currentControllerExercise": {
+    "scope": "Actual controller and canonical Redux work with source-level chapter/page, candidate taught-word, completed-model, player-square and minute fixtures; no Firefox journey, lessons, real media ends or learning outcome",
+    "walks": [
+      {
+        "role": "grower",
+        "station": "site",
+        "ticks": 7,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestfieldroute"
+        ],
+        "first": {
+          "map": "harvestfieldroute",
+          "x": 18,
+          "y": 24,
+          "dir": "up"
+        },
+        "last": {
+          "map": "harvestfieldroute",
+          "x": 18,
+          "y": 23,
+          "dir": "up"
+        },
+        "traceSha256": "c0b75caf4acbe6a0056e44f0d44d824dffffc164d98c4e40aa763f94bfa8b81c",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "site",
+        "ticks": 14,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestfieldroute"
+        ],
+        "first": {
+          "map": "harvestfieldroute",
+          "x": 23,
+          "y": 28,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestfieldroute",
+          "x": 21,
+          "y": 28,
+          "dir": "left"
+        },
+        "traceSha256": "f48140f51adeb4160f57738f0a35a7c52aeff2c3a7f859a8768ad7a616e6f1ee",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "barn",
+        "ticks": 761,
+        "frameMs": 50,
+        "midWalkJsonRestore": true,
+        "visitedMaps": [
+          "harvestfieldroute",
+          "harvestgreen",
+          "harvestbarn"
+        ],
+        "first": {
+          "map": "harvestfieldroute",
+          "x": 21,
+          "y": 28,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestbarn",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "traceSha256": "31f0b0a23a9b71e52979e73e8bbfaeeab6db9347f36d7a3a52fa61f06b68c595",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "cook",
+        "station": "site",
+        "ticks": 0,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "traceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "meal",
+        "ticks": 21,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestbarn"
+        ],
+        "first": {
+          "map": "harvestbarn",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestbarn",
+          "x": 21,
+          "y": 11,
+          "dir": "right"
+        },
+        "traceSha256": "65c650858ced5abaf6119bc4121acec4ceee05bd0dfab0df41abacf30c85cfcb",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "kitchen",
+        "ticks": 496,
+        "frameMs": 50,
+        "midWalkJsonRestore": true,
+        "visitedMaps": [
+          "harvestbarn",
+          "harvestgreen",
+          "harvestkitchen"
+        ],
+        "first": {
+          "map": "harvestbarn",
+          "x": 21,
+          "y": 11,
+          "dir": "right"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 15,
+          "y": 12,
+          "dir": "up"
+        },
+        "traceSha256": "095c5baffe28a803c59d548c4516f0c326fccfe2c8b700ddc016135f534f0df0",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "cook",
+        "station": "serving",
+        "ticks": 37,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestkitchen"
+        ],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 18,
+          "y": 16,
+          "dir": "left"
+        },
+        "traceSha256": "70856aac32a0eec601bf895026e4ea4677bf9b8ba1388ca42fc843df5639c4fe",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "carrier",
+        "station": "home",
+        "ticks": 488,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [
+          "harvestkitchen",
+          "harvestgreen",
+          "harvestfieldroute"
+        ],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 15,
+          "y": 12,
+          "dir": "up"
+        },
+        "last": {
+          "map": "harvestfieldroute",
+          "x": 23,
+          "y": 28,
+          "dir": "left"
+        },
+        "traceSha256": "48d39746d4a1702ffa9cbcd652f2d1b9df8c25dc2885bafb5eb03ecbd4921fb8",
+        "collisionAndReservedSquareChecks": true
+      },
+      {
+        "role": "cook",
+        "station": "home",
+        "ticks": 0,
+        "frameMs": 50,
+        "midWalkJsonRestore": false,
+        "visitedMaps": [],
+        "first": {
+          "map": "harvestkitchen",
+          "x": 21,
+          "y": 11,
+          "dir": "left"
+        },
+        "last": {
+          "map": "harvestkitchen",
+          "x": 21,
+          "y": 11,
+          "dir": "left"
+        },
+        "traceSha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "collisionAndReservedSquareChecks": true
+      }
+    ],
+    "production": [
+      {
+        "beat": 1,
+        "minute": 361
+      },
+      {
+        "beat": 2,
+        "minute": 362
+      }
+    ],
+    "playerPositionFixtures": [
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 34,
+          "y": 22,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 15,
+          "y": 18,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 13,
+          "y": 9,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 13,
+          "y": 4,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 8,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 14,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 15,
+          "y": 18,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 21,
+          "y": 27,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 21,
+          "y": 27,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 16,
+          "y": 26,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 13,
+          "y": 9,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 8,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 18,
+          "y": 10,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestbarn",
+        "position": {
+          "x": 22,
+          "y": 9,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 8,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 13,
+          "y": 14,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 18,
+          "y": 23,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestfieldroute",
+        "position": {
+          "x": 23,
+          "y": 27,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestkitchen",
+        "position": {
+          "x": 21,
+          "y": 10,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "harvestgreen",
+        "position": {
+          "x": 39,
+          "y": 24,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "seedlibrary",
+        "position": {
+          "x": 15,
+          "y": 6,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "seedlibrary",
+        "position": {
+          "x": 15,
+          "y": 12,
+          "dir": "down"
+        }
+      },
+      {
+        "map": "camproad",
+        "position": {
+          "x": 43,
+          "y": 26,
+          "dir": "down"
+        }
+      }
+    ],
+    "correctReplies": 17,
+    "recoverableWrongReplies": 3,
+    "familiarWritesBeforeCurrentHelp": 2,
+    "repetitions": 2,
+    "partialCarrierJsonRestores": 2,
+    "partialPreparationJsonRestore": true,
+    "timePausedHoldsWork": true,
+    "stock": {
+      "atField": 0,
+      "fieldCounter": 0,
+      "carriedToBarn": 0,
+      "barnCounter": 0,
+      "barnReserve": 1,
+      "mealCounter": 0,
+      "carriedToKitchen": 0,
+      "rawAtKitchen": 0,
+      "preparedAtKitchen": 0,
+      "sharedMeal": 2
+    },
+    "cargo": null,
+    "finalWorkers": {
+      "coordinator": {
+        "map": "harvestgreen",
+        "x": 39,
+        "y": 25,
+        "dir": "left"
+      },
+      "grower": {
+        "map": "harvestfieldroute",
+        "x": 18,
+        "y": 24,
+        "dir": "up"
+      },
+      "carrier": {
+        "map": "harvestfieldroute",
+        "x": 23,
+        "y": 28,
+        "dir": "left"
+      },
+      "cook": {
+        "map": "harvestkitchen",
+        "x": 21,
+        "y": 11,
+        "dir": "left"
+      }
+    },
+    "returns": [
+      "grower",
+      "carrier",
+      "cook",
+      "coordinator"
+    ],
+    "earlierJourneysWordsFactsUnchanged": true,
+    "newHarvestReadyRecorded": true,
+    "releaseReady": false,
+    "terminalHandle": 9773,
+    "exitCode": 0
+  },
+  "playerPanelsConnected": true,
+  "nativeWordsRegistered": true,
+  "developmentVoicesGenerated": true,
+  "normalForwardGateConnected": true,
+  "newTrialConnected": true,
+  "newScholarOrFourthPage": false,
+  "normalAndDemoHarvestFirefoxJourney": false,
+  "freshNormalProfiles": {
+    "reader": "pending",
+    "letters": "pending",
+    "beginner": "pending"
+  },
+  "qualifiedLanguageVoiceOwnerSceneLearnerDurationDeviceControllerTransferReview": "pending",
+  "fullRegression": "pending",
+  "releaseReady": false,
+  "sourceSha256": {
+    "scripts/exercise-harvest-work.mjs": "97f03534f786400582935b275c6b2b1a2a1b693c21fae31b78cda6e32e11d426",
+    "src/components/Opening/HarvestMoment.jsx": "645399a14f1e99bcd0116c425e3e931f9fe67b404452fd26794420d664d26e78",
+    "src/components/Opening/HarvestMoment.test.jsx": "628492696d9c128ed3d0cd1e843c0fc7b8b078bdab7987016840723fa85be4dd",
+    "src/components/Opening/OpeningWorld.jsx": "c423fdbbdf551188f09ccf80b8f3f79fbfac339b7d2e5e83bbaad2410a705c32",
+    "src/components/Opening/NativeWord.jsx": "54f1a53bfc5d1a0ba9006b6438545b38cd1be7885dbd5c605424fc8c3a03dc26",
+    "src/data/oasis/harvestCurriculum.js": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+    "src/data/oasis/harvest.js": "84e0b9d93864a26890d5bc2faccf4866ef3723bc1314e4371d05355939a1397e",
+    "src/data/oasis/roadCurriculum.js": "ce7d48d1df49d0b132cd4e848992965cd5571ece5236ff3bd4f141f9732c59b6",
+    "src/data/oasis/districtTrials.js": "7f91da7f74db2931100c5c2ec3ea3885b5c9e2ac0cfbad570a87bffe629f19b3",
+    "src/data/oasis/farmWorkshopsPlaces.js": "f4576a5faa403b6761d0fe0a157f6ac758010cafcde14a5548676371bf4c0555",
+    "src/data/oasis/farmWorkshops.js": "fd52f3a7ac7882a74ad0c3f6a6172d795997557770508eaf42052d9f23fe5208",
+    "src/data/opening/placements.js": "896bcc1d9be803e86faa1a825de9073fdb350e7ca33c3f06ab937906fe4fb2f8",
+    "src/store/slices/openingSlice.js": "4acb4747423d9373c4fc492c2fa7b9fda9d53a7b26eeb4729deecd96cb6b6670",
+    "src/store/slices/oasisJourneySlice.js": "9110492eca0e2bff410fb9dc11aec4495705fb710d1f297c5901631c5b571323",
+    "src/store/slices/demoSlice.js": "22e30d474d5552690f5c62efa8962f879564f011cb9114a7414d4632d669da99",
+    "src/data/__tests__/harvestConnection.test.js": "084568aafd8946fba461625d8f58d5dd4a50d6ec0c2254e24f31ae5bd5f26e02",
+    "src/data/__tests__/harvest.test.js": "7e54f0a93f81bd723ec84cd303eb2865d888b087d71fe7ed5924ff8a07e15bcc",
+    "src/data/__tests__/harvestPlaces.test.js": "6666699724d8c23ce7b1e43e2aa57f50ddf21fe38b0feef9f97e35bc870e6081",
+    "scripts/build-road-audio.mjs": "795cd7494c029be8c06f5a6288f00c31597f610dc2850c70129c67151464d76f",
+    "scripts/opening-audio-manifest.mjs": "557590045ae80cf2d4ef6ce91ca86c9c3d002c13a4f108eb9620b44e50678c83",
+    "scripts/build-opening.mjs": "5f42fc8bec1612eb00c4a8eadd05e64bae2363d1a54a92b2f2cd034f0bc0c0d0",
+    "scripts/record-harvest-player.py": "a10443d3b7c7a2f1f14f5d5ad530b2388e42818189b104179fcd784598d9d888"
+  },
+  "privateLogSha256": {
+    "affectedChecks": "c0c2fe9fc13e6dbd605a97cf0c5ce7111d91efdbd746abbdfb4713cf6dff9656",
+    "finalConnectionChecks": "0f02b25d8cf0518a939644900c2a5637e08b1d06a05317351ed86c03a6f71a56",
+    "build": "d6c356d3c18ddcf393be4c6415d033e46f7b5885cb7bd216c7c0995a6bff0a7e",
+    "stills": "703f828a690744baeca5830bba037c0bbee4950c057359f1d5d82ac87cf13dce",
+    "initialAudio": "1bb9bb6c1674d0f9e791d8740ef88df3dfbf6e5986417162ff13b0ea10d216ae",
+    "speechServiceAudio": "953543c07ee5d8c14a3c75d51516f8beb3634af84bfc979a80a9add78e4473fd",
+    "initialPlayerChecks": "425c910be2581b96a53432efcac41596d6d0e11feb8f4c71a8f502828fe14648",
+    "currentController": "e2e89635f90757034e4900206865ad9aec4dc758cb9c91fb82ec2639bc7084bf",
+    "currentControllerLog": "cc131a578dbc658c36037b36996fedbfdc9644a96faff9753cbbad31eff9034b"
+  }
+}

@@ -1,10 +1,10 @@
-// Inspected development candidates only. Not registered in NATIVE_WORDS or model audio yet.
+// Inspected development definitions; qualified/native review remains pending.
 export const FARM_HARVEST_WORDS = {
   "hasad": {
     "ar": "حَصَادٌ",
     "tr": "ḥaṣādun",
     "en": "harvest",
-    "icon": "harvest-hasad",
+    "icon": "farm-harvest-hasad",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -12,7 +12,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "خُطَّةٌ",
     "tr": "ḵuṭṭatun",
     "en": "plan",
-    "icon": "harvest-khutta",
+    "icon": "farm-harvest-khutta",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -20,7 +20,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "فَرِيقٌ",
     "tr": "farīqun",
     "en": "team",
-    "icon": "harvest-fariq",
+    "icon": "farm-harvest-fariq",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -28,7 +28,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "تَعَاوُنٌ",
     "tr": "taʕāwunun",
     "en": "cooperation",
-    "icon": "harvest-taawun",
+    "icon": "farm-harvest-taawun",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -36,7 +36,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "تَقْسِيمٌ",
     "tr": "taqsīmun",
     "en": "distribution",
-    "icon": "harvest-taqsim",
+    "icon": "farm-harvest-taqsim",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -44,7 +44,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "مَوْسِمٌ",
     "tr": "mawsimun",
     "en": "season",
-    "icon": "harvest-mawsim",
+    "icon": "farm-harvest-mawsim",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -52,7 +52,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "صَيْفٌ",
     "tr": "ṣayfun",
     "en": "summer",
-    "icon": "harvest-sayf",
+    "icon": "farm-harvest-sayf",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -60,7 +60,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "شِتَاءٌ",
     "tr": "šitāʔun",
     "en": "winter",
-    "icon": "harvest-shita",
+    "icon": "farm-harvest-shita",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -68,7 +68,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "رَبِيعٌ",
     "tr": "rabīʕun",
     "en": "spring (season)",
-    "icon": "harvest-rabiSeason",
+    "icon": "farm-harvest-rabiSeason",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -76,7 +76,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "خَرِيفٌ",
     "tr": "ḵarīfun",
     "en": "autumn",
-    "icon": "harvest-kharif",
+    "icon": "farm-harvest-kharif",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -84,7 +84,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "أُسَاعِدُ",
     "tr": "ʔusāʕidu",
     "en": "I help",
-    "icon": "harvest-usaaid",
+    "icon": "farm-harvest-usaaid",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -92,7 +92,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "أُشَارِكُ",
     "tr": "ʔušāriku",
     "en": "I participate",
-    "icon": "harvest-usharik",
+    "icon": "farm-harvest-usharik",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -100,7 +100,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "أَنْتَهِي",
     "tr": "ʔantahī",
     "en": "I finish",
-    "icon": "harvest-antahi",
+    "icon": "farm-harvest-antahi",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   },
@@ -108,7 +108,7 @@ export const FARM_HARVEST_WORDS = {
     "ar": "أَتَعَاوَنُ",
     "tr": "ʔataʕāwanu",
     "en": "I cooperate",
-    "icon": "harvest-ataawan",
+    "icon": "farm-harvest-ataawan",
     "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
     "review": "pending-native-review"
   }

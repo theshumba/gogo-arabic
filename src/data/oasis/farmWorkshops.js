@@ -302,7 +302,7 @@ export function validateFarmWorkshops(v){
 }
 export function farmWorkshopsObjective(map,s=freshFarmWorkshops(),facts={}){
  if(!['workshopcourt','millroute','farmmill','farmjoinery','workshopseedstore','apprenticehome'].includes(map))return null;
- if(facts.farmWorkshopsPassed)return 'Both finished orders are remembered. Revisit the makers or the apprentice’s home.';
+ if(facts.farmWorkshopsPassed)return 'Both finished orders are remembered. Follow the lower eastern court road to Harvest, or revisit the makers or the apprentice’s home.';
  const c=farmWorkshopsCase(s);
  const actions={idle:'Meet the workshop coordinator in the court for two different production orders.',inspecting:'Inspect the wheat stock, plank rack, two work surfaces and both receiving tables.',talking:'Agree the material, source, sequence and destination with the coordinator.',reserving:'Reserve the agreed input at its actual source.', 'input-ready':'Collect the reserved input from its supported source.', 'input-carrying':'Carry the input to the agreed maker’s work surface.',producing:'The maker works with the placed input. The finished output stays separate.', 'output-ready':'Collect the finished output from the maker’s work surface.', 'output-carrying':'Carry the finished output to its agreed receiving table.',returning:'Report the delivered output to the coordinator in the court.'};
  return actions[s.phase]||(s.readings.length<4?'Compare the four complete before/after examples in the apprentice’s home.':'Meet the coordinator for the Workshop word trial.');
