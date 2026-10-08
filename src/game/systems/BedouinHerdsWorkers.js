@@ -1,3 +1,4 @@
+import {freshBedouinHerds} from '../../data/oasis/bedouinHerds.js';
 import {NativeGridWalker,GRID_FEEL} from './NativeGridWalker.js';
 import {BEDOUIN_HERDS_SPACES as spaces,BEDOUIN_HERDS_STATIONS as stations} from '../../data/oasis/bedouinHerdsPlaces.js';
 import {bedouinHerdsAnimals,bedouinHerdsWorkerActive,bedouinHerdsWorkerRoute,bedouinHerdsLeadStart,bedouinHerdsEscortNext,bedouinHerdsWaterStation,herdSamePlace,herdFeet,herdTerrainBlocked,HERDS_ESCORT_END} from '../../data/oasis/bedouinHerdsWork.js';
@@ -7,7 +8,7 @@ import {bedouinHerdsCarry} from '../../data/oasis/bedouinHerdsProjection.js';
 const portals=id=>spaces[id].objects.flatMap(o=>[...(o.warp?[{x:o.x,y:o.y}]:[]),...(o.doors||[]).map(d=>({x:d.x,y:d.y}))]);
 export class BedouinHerdsWorkers{
  constructor(state,player,command,halted=()=>false,demo=false){this.state=state;this.player=player;this.command=command;this.halted=halted;this.demo=demo;this.walker=null;this.walkerMap=null;this.goal=null;this.turnRemaining=null;this.convoy=null;this.idleElapsed=0;}
- work(){return this.state().oasisJourney?.campHerds;}
+ work(){return this.state().oasisJourney?.campHerds??freshBedouinHerds();}
  opening(){return this.demo?this.state().demo?.opening:this.state().opening;}
  available(){const state=this.state();return Boolean(this.demo||state.opening?.facts?.farmlandMasterPassed&&state.opening?.facts?.campWelcomePassed&&state.oasisJourney.campaign?.pages.includes('farmland'));}
  currentWalker(){

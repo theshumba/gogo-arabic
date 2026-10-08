@@ -1,0 +1,392 @@
+{
+  "status": "Connected intermediate Herds district; public demo recorded, three normal learner continuations pending",
+  "counts": {
+    "sourcePlaces": 164,
+    "sourceArtDefinitions": 840,
+    "cast": 150,
+    "words": 361,
+    "trials": 26,
+    "masters": 4
+  },
+  "bundledArtEntries": 833,
+  "parentSaveIntegrated": true,
+  "olderMissingLeafStartsFreshWithoutReplacingEarlierJourneys": true,
+  "sourceSaveTests": {
+    "checks": 8,
+    "scope": "Legacy import, real bounded state/stock validation, partial and split-world JSON/save slots, cross-mode rejection and inert normal demo commands; not a public backup journey"
+  },
+  "trial": {
+    "words": 20,
+    "newDefinitions": 12,
+    "knownReuses": 8,
+    "requires": [
+      "campWelcomePassed",
+      "campHerdsReady"
+    ],
+    "strongPercent": 97,
+    "delayedIndependentRecallRequired": true,
+    "perfectAnswers": true,
+    "calmMode": true,
+    "fourthPageRoadRequirementPreserved": true,
+    "fifthScholarOrPage": false
+  },
+  "story": {
+    "turns": 21,
+    "requiredRepetitions": 4,
+    "familiarWrittenRepliesForReadingProfiles": 4,
+    "supportedComparisons": 4,
+    "rememberedReturnScreens": 6,
+    "publicReturnButtonsExercised": false,
+    "publicBranches": 2,
+    "finiteFinalStock": {
+      "feed": 3,
+      "water": 1
+    },
+    "positionsAndNativeFrames": "Actual canonical worker/animal records, current and next three-square feet, held-feed grips, pause and reduced motion"
+  },
+  "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+  "directedPortalDefinitions": [
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:keepers-tent",
+      "kind": "native-door-or-path",
+      "portal": "herds-keeper-front:door:25",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:feed-shelter",
+      "kind": "native-door-or-path",
+      "portal": "herds-feed-front:door:11",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:rest-tent",
+      "kind": "native-door-or-path",
+      "portal": "herds-rest-front:door:42",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:welcome:tent-lane",
+      "kind": "native-door-or-path",
+      "portal": "herds-gate-welcome-return",
+      "arrival": {
+        "x": 65,
+        "y": 31,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:grazing-route",
+      "kind": "native-door-or-path",
+      "portal": "herds-gate-route",
+      "arrival": {
+        "x": 7,
+        "y": 25,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:grazing-route",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-route-gate-return",
+      "arrival": {
+        "x": 52,
+        "y": 28,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:grazing-route",
+      "to": "bedouin_camp:herds:water-stop",
+      "kind": "native-door-or-path",
+      "portal": "herds-route-water-path",
+      "arrival": {
+        "x": 7,
+        "y": 25,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:keepers-tent",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-keeper-return",
+      "arrival": {
+        "x": 25,
+        "y": 19,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:feed-shelter",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-feed-return",
+      "arrival": {
+        "x": 11,
+        "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:water-stop",
+      "to": "bedouin_camp:herds:grazing-route",
+      "kind": "native-door-or-path",
+      "portal": "herds-water-route-return",
+      "arrival": {
+        "x": 72,
+        "y": 25,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:rest-tent",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-rest-return",
+      "arrival": {
+        "x": 42,
+        "y": 17,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:tent-lane",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "camp-herds-road",
+      "arrival": {
+        "x": 7,
+        "y": 28,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "farmland",
+      "nativeFactsRequired": [
+        "farmlandMasterPassed",
+        "campWelcomePassed"
+      ]
+    }
+  ],
+  "pagesBuild": {
+    "version": "e1d6dd9667da",
+    "precacheFiles": 4211,
+    "ownedHandle": "52936",
+    "terminalExitCode": 0
+  },
+  "mainStills": {
+    "views": 967,
+    "newInspectedViews": 66,
+    "ownedHandle": "77560",
+    "terminalExitCode": 0,
+    "fixtures": "Earlier pages/facts, taught modalities, model acknowledgements, approach squares and later local clock minutes are explicit; snapshots follow actual canonical controller steps."
+  },
+  "connectionStudy": {
+    "inspectedViewsBeforeRegistration": 8,
+    "thingsHash": "95baaa38a47a4a650e61ef80606c0b603f34c7ef9890db7f4f0508dcab9138dd"
+  },
+  "tests": {
+    "passed": 6600,
+    "failed": 0,
+    "skipped": 11,
+    "files": 392,
+    "ownedHandle": "15351",
+    "terminalExitCode": 0,
+    "initialFailures": "Six narrow fixture failures, one old worker-controller fixture and 23 outdated global count assertions were corrected; no skipped test was silently treated as passing."
+  },
+  "preservation": {
+    "previousFiles": 3115,
+    "unchanged": 3110,
+    "changed": [
+      "public/assets/opening/ground-tentlane.png",
+      "public/assets/opening/placements.json",
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "docs/stills-complete-opening/png/tentlane-full.png"
+    ],
+    "missing": [],
+    "earlier144CastRowsPixelIdentical": true,
+    "allEarlierVoiceBytesUnchanged": true,
+    "scope": "Earlier opening media including nested voices/manifests and all 901 previous main PNGs; cast appends six rows."
+  },
+  "sourceHashes": {
+    "src/components/Opening/BedouinHerdsMoment.jsx": "bd55a12eca5e188c505863aec2e94fc221ee0df37c15ca42c4dfc5fadf79e2a0",
+    "src/components/Opening/OpeningWorld.jsx": "c79a8b56ea49896dbaa98425ca32760ff3ba221025f3dfc26f99af4d68a59ddd",
+    "src/components/Opening/NativeWord.jsx": "ce6fac2dc19408f51e6870bbb60b05f4c2e1fa7a09cd8091a736590c464b0c4a",
+    "src/data/oasis/bedouinHerds.js": "2d8a7dd4771767717b4bea73179b0979312952e26fa04c3ed3b231c6de024058",
+    "src/data/oasis/bedouinHerdsPlaces.js": "5fae5b1042bbd0d04e1c744bbe688d88b6287d23de0d4026a92f9b742ec49517",
+    "src/data/oasis/bedouinHerdsDemo.js": "d2147d661dc744392e788d287b169fc4cebab63f2cd07fdbbb69296faa2c6af7",
+    "src/data/oasis/bedouinHerdsCommands.js": "fcb42778a5bcbccca4d3ae4a33400d98131515378f861525fef2a9d129fd565e",
+    "src/data/oasis/bedouinHerdsWork.js": "06ab63231897f09a0124052cbe8eba5cd8e213f246bde1e647d699d609fe543f",
+    "src/data/oasis/bedouinHerdsProjection.js": "692581730d61504b753cfc3e20eaf4ec0fe42ae18440c7afbc8e176d32cb1f40",
+    "src/data/oasis/bedouinHerdsCurriculum.js": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+    "src/data/oasis/districtTrials.js": "e57881928737d48ae0fc74246779c2314ab7ab68ad4af6f1c1ad5a13b96067af",
+    "src/data/oasis/journey.js": "4adf48e3a4ecddef451a1090b2bbfc3ae9425cf5623b4ec01765d9bbd4c61fed",
+    "src/data/opening/placements.js": "4bd3e7c8c710fc11b76b28bb2f42b59380b51a7080823ad97c0a93f46b3802c9",
+    "src/data/opening/audioModels.json": "c8b91974ecacd21ce10ebc4a7e0b852f7098a94da1c846c869eb8a7553b994b3",
+    "src/game/scenes/OpeningScene.js": "71ebd3bf223efa850560ff535b3c247f23bba5ee263a8ce3b180b9f285908c18",
+    "src/game/systems/BedouinHerdsWorkers.js": "1d58764af57b085ed93c62919a71c8433fb250b36e7d8552183fd51461b0b981",
+    "src/store/slices/oasisJourneySlice.js": "d471eb58cafe76c474e89dd4a94704a9c3447dd0d8924af224e5bf4d86028215",
+    "src/store/slices/openingSlice.js": "d6e4462965e96514eb61dbd06b8bc6cc6a5fdbd5453bade82a488e958017e13a",
+    "src/store/slices/demoSlice.js": "aae780c3e38c38b1c9afc355ce1e31cd655e9a34b9b24bdac33e516f516c89e7",
+    "scripts/verify-bedouin-herds-build.mjs": "e916f3b82f5108a9e44b81882d6a92c2530226c9ccee3df7c7a921637b728f12",
+    "scripts/bedouin-herds-public-helpers.mjs": "0c49a313bd0c23e33aea00cd8cb191865430d9376db5a1b591353921d900504f",
+    "public/assets/opening/placements.json": "55b4bee59824a246134bcb6d747be632273ec604840f6ec05577dc7d53fbfd85",
+    "scripts/bedouin-herds-still-recipes.mjs": "dfdb08c961810d899fa92c3a91a66a49e7f0e4245fa1f2dc74da85c8eb115a40",
+    "scripts/build-opening.mjs": "6601185170d6f9da8972b1e096737432c86593d42e8467c8b84f60592b49243a",
+    "scripts/build-opening-assets.py": "82140d28d63e2989fbac813e94436db8a1e1cafc9a5dd10d8fa9521febc5f10a",
+    "scripts/build-road-audio.mjs": "d83f5a1e9ad4e983e353576b2112ddb2748c01d0a504c880be3562f08cd4edc2",
+    "scripts/opening-audio-manifest.mjs": "bdeffae98f035ea362dddef4f84d7264f90af02b46aa72424e075199f33eb6b8",
+    "scripts/study-bedouin-herds-connection.py": "35a3c34ff12a31581ce6301fde38701f3c5e2085ebc9271c2c2ec799b818274d",
+    "scripts/record-bedouin-herds-integration.py": "2ba01c0fe2a5a765082d107629d1fc63d9920b438682b6b563ed3ce16d56178f",
+    "src/store/slices/__tests__/bedouinHerdsSave.test.js": "85ca9762f3b37237e8a7b9e8f417d7c8f7457eb19c0dff7864039ee91f609841",
+    "src/components/Opening/BedouinHerdsMoment.test.jsx": "c7f18ace4bc5f50cd81b20e535b05846c1868d02eb943d58ea12999a9dcb6500",
+    "src/game/scenes/__tests__/OpeningScene.bedouinHerds.test.js": "dd99f7163d39dbcb3594a21dce0dc8355b8820bba67cf1a715891ae9a2e112c4",
+    "src/data/__tests__/bedouinHerdsTrial.test.js": "ff7e900bb3995de2162b05c4bf1e4d124171eec1af376626dca97428d1dac229"
+  },
+  "inspectedImageHashes": {
+    "docs/stills-complete-opening/png/herdgate-full.png": "3b862cd55e343694a9204ce3a4c5949a552c1aad14e5f4dfd960ece0f00c0ab8",
+    "docs/stills-complete-opening/png/herdgate-phone.png": "e38bf4b5e01530f6cfd2f6a335efe57eb9477eba77250e1cb2783b63cc857fdc",
+    "docs/stills-complete-opening/png/herdgate-laptop.png": "bb31df37985a6271cee2d5f5a67ab8db241b5cd452a5f76a14e8984964f827c6",
+    "docs/stills-complete-opening/png/herdgate-monitor.png": "7156aba765982fe49a7bc16d9f5006a9875a45e09e458332f3a6a6d6178c7257",
+    "docs/stills-complete-opening/png/grazingroute-full.png": "b165dab3e6508c8bd9a8ab92948db49f14b753c45e8e12155c846a64c8580535",
+    "docs/stills-complete-opening/png/grazingroute-phone.png": "7c558207fc9335ae74433da6ade0de71a8d7e960232ef75fc58c5ff0877ffa4f",
+    "docs/stills-complete-opening/png/grazingroute-laptop.png": "da46c53af46883b1c8c22ff257fd28644547a80cf50bb9048fee432bcb2fd193",
+    "docs/stills-complete-opening/png/grazingroute-monitor.png": "eb7ed3e8895bfc1e09b049e54ead33818e60dfb81da9f60f78e7cc3c309c7001",
+    "docs/stills-complete-opening/png/keeperstent-full.png": "510e57f9aa98736b17db10f5fb98808ad3f8a8e6574cc6aee764cb3547997b76",
+    "docs/stills-complete-opening/png/keeperstent-phone.png": "ddfa1377b00fe188d39b0895c1576c2911ee6349491209c3db0f72226f730687",
+    "docs/stills-complete-opening/png/keeperstent-laptop.png": "11991a0dc2b8b7301ad4fbf8685b2436a86776a8a8cc81d14765c4655c520bde",
+    "docs/stills-complete-opening/png/keeperstent-monitor.png": "ab0a20ab581caa6b9b37e1494cc9e9130a431cf7f5e5fdb0f0f99e1d1401f6d1",
+    "docs/stills-complete-opening/png/feedshelter-full.png": "938bd78e3886569c00ed6ab2dd17b1d4d0b84ac351f368c12604e17f38dd7376",
+    "docs/stills-complete-opening/png/feedshelter-phone.png": "78f7f25fcea6720bac0eeba88b7440b807df785032e08df51cb235a2f0374df2",
+    "docs/stills-complete-opening/png/feedshelter-laptop.png": "02bb75e096149d7bdbac0b235c78fdc8f4d8f2b9fe4a85f429f2d0e486aa095f",
+    "docs/stills-complete-opening/png/feedshelter-monitor.png": "95461772321843d697aa6ad61ea6e4fa0e4f67fb8a8536e270ad824d44ef786c",
+    "docs/stills-complete-opening/png/waterstop-full.png": "131e2d40f7135f3f32699bd675f37ff59188444c8a71506d3355b0411940e5c8",
+    "docs/stills-complete-opening/png/waterstop-phone.png": "988655a75630b61e4c09cff21fcae46fbbb842d38801add7787f9ef2817b6381",
+    "docs/stills-complete-opening/png/waterstop-laptop.png": "fc8ebef92ba51d996c3c1400ab8ac6611eb70ac8b6c938966a6f1b24a2456033",
+    "docs/stills-complete-opening/png/waterstop-monitor.png": "2646846f4194f4645e1a3eca007c63767912e28f0e972d908be008e4d95017a5",
+    "docs/stills-complete-opening/png/resttent-full.png": "b70bd8d463a8e35b834fda866249aec4984858a369c1256da5d277de7ef4542d",
+    "docs/stills-complete-opening/png/resttent-phone.png": "5d3d39c6e9a5236fd13af2d32d1fdc369a37c62ea206f8689f1e6cec8c00fddf",
+    "docs/stills-complete-opening/png/resttent-laptop.png": "82f22443afd7d9a48b4d1101136ed7db6b1037ba169ac6ba7575cdaee9a12fcd",
+    "docs/stills-complete-opening/png/resttent-monitor.png": "2116b960f2194168a73169cbb3a3c5e06c140a51999eeba27a245b106e1c5041",
+    "docs/stills-complete-opening/png/camp-herds-tree-feed-collected-phone.png": "fec62ef87421571ee18f6a8c929deb8d68c039cfce922505da65a1a22ee9b61c",
+    "docs/stills-complete-opening/png/camp-herds-tree-feed-collected-laptop.png": "ef4b1f3ffc681b8ccd9cb17f026734fcea77fdbdb680221b2b3633eb19460e47",
+    "docs/stills-complete-opening/png/camp-herds-tree-feed-collected-monitor.png": "de42e8997a573cbc32627edc4717c06c3289dd11054d280290c5098cebf94fd5",
+    "docs/stills-complete-opening/png/camp-herds-tree-on-route-phone.png": "36162348046b51961d8ffb3c666e4db48903becf589f47430dc19b8d1eeb9e35",
+    "docs/stills-complete-opening/png/camp-herds-tree-on-route-laptop.png": "178da0fd7f7dd516331815668b04f8188991f501e2dcf9e29d9a481dbdcfd97d",
+    "docs/stills-complete-opening/png/camp-herds-tree-on-route-monitor.png": "516f13f804019b2f15ded3a675d2655854f6a88ce0aae773f494421048c8c9c9",
+    "docs/stills-complete-opening/png/camp-herds-tree-front-crossed-phone.png": "3f944718ac74e4f06b6c930d06568830efc85b56016c40195731652480a3e992",
+    "docs/stills-complete-opening/png/camp-herds-tree-front-crossed-laptop.png": "d9f75caa884c497f6af02e960317a87ae5b7ca466b55fad9b7a6d7d4f7b9525f",
+    "docs/stills-complete-opening/png/camp-herds-tree-front-crossed-monitor.png": "f10e9e58e906d2c4a0375a135508490b22d8361a4c6a42da63bbf3166c341287",
+    "docs/stills-complete-opening/png/camp-herds-tree-back-on-route-phone.png": "c337994c9d3593e9fadadc2dc5bd39ba2e5d1e158c2199e83bafeca2d28e663b",
+    "docs/stills-complete-opening/png/camp-herds-tree-back-on-route-laptop.png": "1c7c4f01f8ca7b3c963746213dd6b388a34db3614fcfc1debf9a72e2e57564d1",
+    "docs/stills-complete-opening/png/camp-herds-tree-back-on-route-monitor.png": "1eb94ea9120e5c800dad7021d2bcc3d230430048999450f2fd776d231d22b280",
+    "docs/stills-complete-opening/png/camp-herds-tree-at-water-phone.png": "3036f5c65fcee4f7a71958ffd9421f9b67d8186b2c50474fee83d3f9fd54f638",
+    "docs/stills-complete-opening/png/camp-herds-tree-at-water-laptop.png": "ccc3104805a17fe17337017d6a6360c7d6c99fc8a14ffa7ee55cff45052d7f37",
+    "docs/stills-complete-opening/png/camp-herds-tree-at-water-monitor.png": "be892ae04f5d65d0798836fa4bc50481c229d6a6dcdf808247cabc9310fb73d6",
+    "docs/stills-complete-opening/png/camp-herds-tree-water-used-phone.png": "36d983fa3a3f83fe4fb7b4a55edb366de0ccebfd23014944b1220e73bc86f51a",
+    "docs/stills-complete-opening/png/camp-herds-tree-water-used-laptop.png": "21eec97e226a578920cbdc50b2849ff7b8a1d339e67013ed975f909aeb2cac1b",
+    "docs/stills-complete-opening/png/camp-herds-tree-water-used-monitor.png": "b6e26b84d64b5f9e8b5771428826831f40f8247438c5ffc48a38310692cd1d0f",
+    "docs/stills-complete-opening/png/camp-herds-tree-reported-home-phone.png": "17efb94bb0996467f2b24d4e2cde64028ee4057c4e7d0d96d5e27f0f693c5ae4",
+    "docs/stills-complete-opening/png/camp-herds-tree-reported-home-laptop.png": "75e45696da6d2e161d81ca7b7ff7eb4a92f3a3a47570cf8a40b866383c74bfb5",
+    "docs/stills-complete-opening/png/camp-herds-tree-reported-home-monitor.png": "df2d159c818f625eb749868408ace962a046108b4864a2d35a6a3a7d363e037f",
+    "docs/stills-complete-opening/png/camp-herds-rock-feed-collected-phone.png": "fec62ef87421571ee18f6a8c929deb8d68c039cfce922505da65a1a22ee9b61c",
+    "docs/stills-complete-opening/png/camp-herds-rock-feed-collected-laptop.png": "ef4b1f3ffc681b8ccd9cb17f026734fcea77fdbdb680221b2b3633eb19460e47",
+    "docs/stills-complete-opening/png/camp-herds-rock-feed-collected-monitor.png": "de42e8997a573cbc32627edc4717c06c3289dd11054d280290c5098cebf94fd5",
+    "docs/stills-complete-opening/png/camp-herds-rock-on-route-phone.png": "aea929d274b3d8cbe62710c87aa4b886feb835849a5e4de307cc592148600893",
+    "docs/stills-complete-opening/png/camp-herds-rock-on-route-laptop.png": "d0f77f461e24ce5846d91696301cea521134356c356502c331facf6b94e43e48",
+    "docs/stills-complete-opening/png/camp-herds-rock-on-route-monitor.png": "12959621c750927cce61366a196177a0b8135bf78c848d3c2592edeaf6090695",
+    "docs/stills-complete-opening/png/camp-herds-rock-front-crossed-phone.png": "f08ed32c7e878d496b33af5627566186c551d5a999665f82b14c332f86165b2a",
+    "docs/stills-complete-opening/png/camp-herds-rock-front-crossed-laptop.png": "e42a16cf31bc4d0fd1fd2db15aadca9e0579196ecc1580f58a4ea2910ede0d86",
+    "docs/stills-complete-opening/png/camp-herds-rock-front-crossed-monitor.png": "222d00f9f0153126cd24e0f8e15584b32eb7b63c1860f1fc78922938e8d9c3f6",
+    "docs/stills-complete-opening/png/camp-herds-rock-back-on-route-phone.png": "ace8cac4c016def04dc1f1ea9ca50525a9ff707eecb9c1e2d4a3fd97f6107c2e",
+    "docs/stills-complete-opening/png/camp-herds-rock-back-on-route-laptop.png": "6c6514130cf45b5b57c056b6e9343a6e4513868b78cddf292908106f78e150d3",
+    "docs/stills-complete-opening/png/camp-herds-rock-back-on-route-monitor.png": "1dca82a967228f2573f6924c1f8a2835524aa17811e192703c34012784d2bee3",
+    "docs/stills-complete-opening/png/camp-herds-rock-at-water-phone.png": "97378878a505bbb9cbe85b17dbebfa18e70cf594ae2492403486b5fea7bac7b1",
+    "docs/stills-complete-opening/png/camp-herds-rock-at-water-laptop.png": "d616795df7d4310ed501876d7e9e79b54e29611d100a35e633ea2fc20c171154",
+    "docs/stills-complete-opening/png/camp-herds-rock-at-water-monitor.png": "814618d1fb103fe50d3ba05e8d45a34a7188043079c3fef3037a427286bc7f29",
+    "docs/stills-complete-opening/png/camp-herds-rock-water-used-phone.png": "ae9caf9642b5cb2b2ea12d2dd368419185883f85b79f0026d490ca3208f3f475",
+    "docs/stills-complete-opening/png/camp-herds-rock-water-used-laptop.png": "40186adfd00484781d408f09a1c3efb0f3a3eb8f2055970e8a0bdc39d5911ae7",
+    "docs/stills-complete-opening/png/camp-herds-rock-water-used-monitor.png": "888077d8422a3b2c4b32914c788f77f8a2297c5555cdbc547619f2089f6c7b4d",
+    "docs/stills-complete-opening/png/camp-herds-rock-reported-home-phone.png": "17efb94bb0996467f2b24d4e2cde64028ee4057c4e7d0d96d5e27f0f693c5ae4",
+    "docs/stills-complete-opening/png/camp-herds-rock-reported-home-laptop.png": "016d61e655749dc74a54af5e01892c50eaa8772693a120cebb1dd66b39c34de4",
+    "docs/stills-complete-opening/png/camp-herds-rock-reported-home-monitor.png": "2395ec91983b010bdcff5c186f0da74309e25cfc4189a8cced69cdfce84039e8",
+    "docs/stills-bedouin-herds-connection/png/herdgate-laptop.png": "98ead011e7ebab26d70f2f672e42a16794769674492c5ee9a6a90d49f971dabb",
+    "docs/stills-bedouin-herds-connection/png/herdgate-monitor.png": "3a76a77a1dc9533ac61c285a716be2efb25c3f00c5b4c3e96b65e2caf479bdf4",
+    "docs/stills-bedouin-herds-connection/png/herdgate-phone.png": "5a99931c054fbd7dfeb44ba74852836428cd93a2ccb36bef77474edd3848f413",
+    "docs/stills-bedouin-herds-connection/png/tentlane-laptop.png": "16d650f48b6d4ba87abb52cb67985fc15e9b0e58b1fc6f44386fc384d548ae32",
+    "docs/stills-bedouin-herds-connection/png/tentlane-monitor.png": "2804c584646e46be47568fb7177ec0412b393268b8d9fd2bf12537e7a7db494c",
+    "docs/stills-bedouin-herds-connection/png/tentlane-phone.png": "df8948babd4f45fb5f6655f543cb3ba922d250cc95ba6e245e9b21eec054f0b9",
+    "docs/stills-bedouin-herds-connection/full/png/herdgate-full.png": "a7f1bb1c857e6ad337f8b8844866c714a11716d7c68661ce291a023ecb6e11d2",
+    "docs/stills-bedouin-herds-connection/full/png/tentlane-full.png": "5d2f8474426a90b20301e34df0d2b9ba25c211eb99a62e8cbbe6810fa0eadccd"
+  },
+  "historicalProofs": "Construction, standalone work and earlier Welcome/Farmland browser snapshots remain unchanged historical evidence.",
+  "normalProfilesBackupFailedMediaAndDelayedTrial": "pending current Herds browser evidence",
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "learnerOrSpeakingOutcome": false,
+  "releaseReady": false
+}

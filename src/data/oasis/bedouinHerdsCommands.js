@@ -1,6 +1,6 @@
 import {BEDOUIN_HERDS_DISTRICT,BEDOUIN_HERDS_WORDS} from './bedouinHerdsCurriculum.js';
 import {BEDOUIN_HERDS_SPACES as spaces,BEDOUIN_HERDS_STATIONS as stations,BEDOUIN_HERDS_GROUPS as groups} from './bedouinHerdsPlaces.js';
-import {bedouinHerdsConversation,bedouinHerdsTurn,writtenBedouinHerdsReply,bedouinHerdsReadings,HERDS_RETURNS} from './bedouinHerds.js';
+import {freshBedouinHerds,bedouinHerdsConversation,bedouinHerdsTurn,writtenBedouinHerdsReply,bedouinHerdsReadings,HERDS_RETURNS} from './bedouinHerds.js';
 import {bedouinHerdsWorkerEvent,bedouinHerdsWorkerActive,bedouinHerdsEscortNext,bedouinHerdsAnimals,herdFeet,herdTerrainBlocked,herdSamePlace,bedouinHerdsLeadStart,bedouinHerdsWaterStation,HERDS_ESCORT_END,herdMoveIsAuthored} from './bedouinHerdsWork.js';
 import {projectBedouinHerdsSpace} from './bedouinHerdsProjection.js';
 import {nativeSpaceBlocked} from './nativePlaceTools.js';
@@ -21,7 +21,7 @@ export function bedouinHerdsCanWrite(o,s,demo=false){
  return Boolean(t?.familiarWrite&&(demo||t.choices.every(id=>s.practised.includes(id))&&BEDOUIN_HERDS_DISTRICT.words.every(id=>o.words[id]?.modalities?.read?.taughtAt)));
 }
 export function canonicalBedouinHerdsCommand(state,e,demo=false,physical={}){
- const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.campHerds;
+ const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.campHerds??freshBedouinHerds();
  if(!e||!o?.position||!s||!demo&&(!o.facts?.farmlandMasterPassed||!o.facts?.campWelcomePassed||!state.oasisJourney.campaign?.pages.includes('farmland')))return null;
  const minute=state.time?.totalGameMinutes,clock=Number.isSafeInteger(minute)&&minute>=0,halted=state.time?.isPaused||physical.halted;
  const taught=ids=>demo||ids.every(id=>o.words[id]?.taughtAt&&o.words[id].modalities?.[wordModality(o,id)]?.taughtAt);

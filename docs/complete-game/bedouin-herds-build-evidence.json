@@ -1,0 +1,690 @@
+{
+  "browser": "Firefox",
+  "publicBuild": true,
+  "buildVersion": "e1d6dd9667da",
+  "precacheFiles": 4211,
+  "developmentHooksAbsent": true,
+  "presets": [
+    {
+      "id": "gate",
+      "variant": "tree",
+      "phase": "gate-talk"
+    },
+    {
+      "id": "scribe",
+      "variant": "tree",
+      "phase": "scribe-talk"
+    },
+    {
+      "id": "supply",
+      "variant": "tree",
+      "phase": "supply-talk"
+    },
+    {
+      "id": "herder",
+      "variant": "tree",
+      "phase": "herder-talk"
+    },
+    {
+      "id": "feed",
+      "variant": "tree",
+      "phase": "fetch-feed"
+    },
+    {
+      "id": "arrival",
+      "variant": "tree",
+      "phase": "inspect-herd"
+    },
+    {
+      "id": "report",
+      "variant": "tree",
+      "phase": "report-talk"
+    },
+    {
+      "id": "remembered",
+      "variant": "tree",
+      "phase": "reported"
+    },
+    {
+      "id": "gate",
+      "variant": "rock",
+      "phase": "gate-talk"
+    },
+    {
+      "id": "scribe",
+      "variant": "rock",
+      "phase": "scribe-talk"
+    },
+    {
+      "id": "supply",
+      "variant": "rock",
+      "phase": "supply-talk"
+    },
+    {
+      "id": "herder",
+      "variant": "rock",
+      "phase": "herder-talk"
+    },
+    {
+      "id": "feed",
+      "variant": "rock",
+      "phase": "fetch-feed"
+    },
+    {
+      "id": "arrival",
+      "variant": "rock",
+      "phase": "inspect-herd"
+    },
+    {
+      "id": "report",
+      "variant": "rock",
+      "phase": "report-talk"
+    },
+    {
+      "id": "remembered",
+      "variant": "rock",
+      "phase": "reported"
+    }
+  ],
+  "journeys": [
+    {
+      "variant": "tree",
+      "turns": [
+        {
+          "role": "gate",
+          "turn": 0,
+          "answer": "chNearTree",
+          "repeat": null
+        },
+        {
+          "role": "gate",
+          "turn": 1,
+          "answer": "chWhichMark",
+          "repeat": null
+        },
+        {
+          "role": "gate",
+          "turn": 2,
+          "answer": "dpRepeat",
+          "repeat": "chTriangleLine"
+        },
+        {
+          "role": "gate",
+          "turn": 3,
+          "answer": "chTriangleMark",
+          "repeat": null
+        },
+        {
+          "role": "gate",
+          "turn": 4,
+          "answer": "chNearTree",
+          "repeat": null
+        },
+        {
+          "role": "scribe",
+          "turn": 0,
+          "answer": "chSameColour",
+          "repeat": null
+        },
+        {
+          "role": "scribe",
+          "turn": 1,
+          "answer": "chDifferentMarks",
+          "repeat": null
+        },
+        {
+          "role": "scribe",
+          "turn": 2,
+          "answer": "dpRepeat",
+          "repeat": "chNearTree"
+        },
+        {
+          "role": "scribe",
+          "turn": 3,
+          "answer": "chNearTree",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 0,
+          "answer": "chNeedWater",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 1,
+          "answer": "chToWater",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 2,
+          "answer": "chTriangleMark",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 3,
+          "answer": "chFollowHerder",
+          "repeat": null
+        },
+        {
+          "role": "herder",
+          "turn": 0,
+          "answer": "chHelpFemale",
+          "repeat": null
+        },
+        {
+          "role": "herder",
+          "turn": 1,
+          "answer": "chToWater",
+          "repeat": null
+        },
+        {
+          "role": "herder",
+          "turn": 2,
+          "answer": "chRepeatFemale",
+          "repeat": "chCanHelp"
+        },
+        {
+          "role": "herder",
+          "turn": 3,
+          "answer": "chFollowHerder",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 0,
+          "answer": "chTriangleGroup",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 1,
+          "answer": "chRepeatFemale",
+          "repeat": "chAtWater"
+        },
+        {
+          "role": "report",
+          "turn": 2,
+          "answer": "chHereWater",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 3,
+          "answer": "chTriangleGroup",
+          "repeat": null
+        }
+      ],
+      "midTaskReload": {
+        "phase": "escort",
+        "progress": 10
+      },
+      "panelHoldsWork": true,
+      "stock": {
+        "feed": 3,
+        "water": 1
+      },
+      "comparisons": [
+        "shapes",
+        "position",
+        "comparison",
+        "water"
+      ],
+      "normalLearningOrSpeech": false
+    },
+    {
+      "variant": "rock",
+      "turns": [
+        {
+          "role": "gate",
+          "turn": 0,
+          "answer": "chBehindRock",
+          "repeat": null
+        },
+        {
+          "role": "gate",
+          "turn": 1,
+          "answer": "chWhichMark",
+          "repeat": null
+        },
+        {
+          "role": "gate",
+          "turn": 2,
+          "answer": "dpRepeat",
+          "repeat": "chSquareLine"
+        },
+        {
+          "role": "gate",
+          "turn": 3,
+          "answer": "chSquareMark",
+          "repeat": null
+        },
+        {
+          "role": "gate",
+          "turn": 4,
+          "answer": "chBehindRock",
+          "repeat": null
+        },
+        {
+          "role": "scribe",
+          "turn": 0,
+          "answer": "chSameColour",
+          "repeat": null
+        },
+        {
+          "role": "scribe",
+          "turn": 1,
+          "answer": "chDifferentMarks",
+          "repeat": null
+        },
+        {
+          "role": "scribe",
+          "turn": 2,
+          "answer": "dpRepeat",
+          "repeat": "chBehindRock"
+        },
+        {
+          "role": "scribe",
+          "turn": 3,
+          "answer": "chBehindRock",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 0,
+          "answer": "chNeedWater",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 1,
+          "answer": "chToWater",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 2,
+          "answer": "chSquareMark",
+          "repeat": null
+        },
+        {
+          "role": "supply",
+          "turn": 3,
+          "answer": "chFollowHerder",
+          "repeat": null
+        },
+        {
+          "role": "herder",
+          "turn": 0,
+          "answer": "chHelpFemale",
+          "repeat": null
+        },
+        {
+          "role": "herder",
+          "turn": 1,
+          "answer": "chToWater",
+          "repeat": null
+        },
+        {
+          "role": "herder",
+          "turn": 2,
+          "answer": "chRepeatFemale",
+          "repeat": "chCanHelp"
+        },
+        {
+          "role": "herder",
+          "turn": 3,
+          "answer": "chFollowHerder",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 0,
+          "answer": "chSquareGroup",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 1,
+          "answer": "chRepeatFemale",
+          "repeat": "chAtWater"
+        },
+        {
+          "role": "report",
+          "turn": 2,
+          "answer": "chHereWater",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 3,
+          "answer": "chSquareGroup",
+          "repeat": null
+        }
+      ],
+      "midTaskReload": {
+        "phase": "escort",
+        "progress": 10
+      },
+      "panelHoldsWork": true,
+      "stock": {
+        "feed": 3,
+        "water": 1
+      },
+      "comparisons": [
+        "shapes",
+        "position",
+        "comparison",
+        "water"
+      ],
+      "normalLearningOrSpeech": false
+    }
+  ],
+  "scopedResetPreservesEarlierJourney": true,
+  "lateSkipDoesNotRegress": true,
+  "physicalCampRoadReturnAndReload": true,
+  "normalLocalStorageUnchanged": true,
+  "clips": [
+    {
+      "id": "qati",
+      "duration": 0.608073,
+      "ended": true
+    },
+    {
+      "id": "majmua",
+      "duration": 0.865896,
+      "ended": true
+    },
+    {
+      "id": "alama",
+      "duration": 0.708299,
+      "ended": true
+    },
+    {
+      "id": "khatt",
+      "duration": 0.661134,
+      "ended": true
+    },
+    {
+      "id": "muthallath",
+      "duration": 1.190748,
+      "ended": true
+    },
+    {
+      "id": "murabba",
+      "duration": 1.144308,
+      "ended": true
+    },
+    {
+      "id": "shajara",
+      "duration": 0.650476,
+      "ended": true
+    },
+    {
+      "id": "qareeb",
+      "duration": 0.770612,
+      "ended": true
+    },
+    {
+      "id": "baeed",
+      "duration": 0.843492,
+      "ended": true
+    },
+    {
+      "id": "mutashabih",
+      "duration": 1.016599,
+      "ended": true
+    },
+    {
+      "id": "mukhtalif",
+      "duration": 1.132698,
+      "ended": true
+    },
+    {
+      "id": "atbau",
+      "duration": 0.570113,
+      "ended": true
+    },
+    {
+      "id": "chWhichHerd",
+      "duration": 1.870703,
+      "ended": true
+    },
+    {
+      "id": "chNearTree",
+      "duration": 2.699955,
+      "ended": true
+    },
+    {
+      "id": "chBehindRock",
+      "duration": 2.154286,
+      "ended": true
+    },
+    {
+      "id": "chGreenMark",
+      "duration": 1.869116,
+      "ended": true
+    },
+    {
+      "id": "chWhichMark",
+      "duration": 1.62068,
+      "ended": true
+    },
+    {
+      "id": "chTriangleMark",
+      "duration": 2.240544,
+      "ended": true
+    },
+    {
+      "id": "chSquareMark",
+      "duration": 2.182494,
+      "ended": true
+    },
+    {
+      "id": "chTriangleLine",
+      "duration": 2.76907,
+      "ended": true
+    },
+    {
+      "id": "chSquareLine",
+      "duration": 2.69941,
+      "ended": true
+    },
+    {
+      "id": "chWhereHerd",
+      "duration": 1.185442,
+      "ended": true
+    },
+    {
+      "id": "chSameColour",
+      "duration": 1.685533,
+      "ended": true
+    },
+    {
+      "id": "chDifferentColour",
+      "duration": 1.801633,
+      "ended": true
+    },
+    {
+      "id": "chDifferentMarks",
+      "duration": 2.688571,
+      "ended": true
+    },
+    {
+      "id": "chSimilarMarks",
+      "duration": 2.793061,
+      "ended": true
+    },
+    {
+      "id": "chWhatNeed",
+      "duration": 1.57424,
+      "ended": true
+    },
+    {
+      "id": "chNeedWater",
+      "duration": 1.637914,
+      "ended": true
+    },
+    {
+      "id": "chNeedShade",
+      "duration": 1.881723,
+      "ended": true
+    },
+    {
+      "id": "chWaterReady",
+      "duration": 1.382676,
+      "ended": true
+    },
+    {
+      "id": "chWaterNotReady",
+      "duration": 2.090884,
+      "ended": true
+    },
+    {
+      "id": "chWhoFollows",
+      "duration": 1.341587,
+      "ended": true
+    },
+    {
+      "id": "chFollowHerder",
+      "duration": 1.395011,
+      "ended": true
+    },
+    {
+      "id": "chFollowCamel",
+      "duration": 1.220862,
+      "ended": true
+    },
+    {
+      "id": "chHelpFemale",
+      "duration": 2.500771,
+      "ended": true
+    },
+    {
+      "id": "chWhereGo",
+      "duration": 1.591111,
+      "ended": true
+    },
+    {
+      "id": "chToWater",
+      "duration": 1.660771,
+      "ended": true
+    },
+    {
+      "id": "chToTent",
+      "duration": 1.718821,
+      "ended": true
+    },
+    {
+      "id": "chCanHelp",
+      "duration": 0.889025,
+      "ended": true
+    },
+    {
+      "id": "chRepeatFemale",
+      "duration": 1.92839,
+      "ended": true
+    },
+    {
+      "id": "chAtWater",
+      "duration": 2.073243,
+      "ended": true
+    },
+    {
+      "id": "chFarWater",
+      "duration": 2.630295,
+      "ended": true
+    },
+    {
+      "id": "chWhichGroup",
+      "duration": 2.248118,
+      "ended": true
+    },
+    {
+      "id": "chTriangleGroup",
+      "duration": 4.221723,
+      "ended": true
+    },
+    {
+      "id": "chSquareGroup",
+      "duration": 4.152063,
+      "ended": true
+    },
+    {
+      "id": "chWhatChanged",
+      "duration": 1.609252,
+      "ended": true
+    },
+    {
+      "id": "chHereWater",
+      "duration": 0.962268,
+      "ended": true
+    },
+    {
+      "id": "chHereShade",
+      "duration": 1.001678,
+      "ended": true
+    },
+    {
+      "id": "chTriangle",
+      "duration": 1.553787,
+      "ended": true
+    },
+    {
+      "id": "chSquare",
+      "duration": 1.495737,
+      "ended": true
+    },
+    {
+      "id": "chSameDifferent",
+      "duration": 4.541542,
+      "ended": true
+    },
+    {
+      "id": "chDifferentSame",
+      "duration": 4.750522,
+      "ended": true
+    }
+  ],
+  "requests": 3953,
+  "errors": [],
+  "failed": [],
+  "sourceHashes": {
+    "src/components/Opening/BedouinHerdsMoment.jsx": "bd55a12eca5e188c505863aec2e94fc221ee0df37c15ca42c4dfc5fadf79e2a0",
+    "src/components/Opening/OpeningWorld.jsx": "c79a8b56ea49896dbaa98425ca32760ff3ba221025f3dfc26f99af4d68a59ddd",
+    "src/components/Opening/NativeWord.jsx": "ce6fac2dc19408f51e6870bbb60b05f4c2e1fa7a09cd8091a736590c464b0c4a",
+    "src/data/oasis/bedouinHerds.js": "2d8a7dd4771767717b4bea73179b0979312952e26fa04c3ed3b231c6de024058",
+    "src/data/oasis/bedouinHerdsPlaces.js": "5fae5b1042bbd0d04e1c744bbe688d88b6287d23de0d4026a92f9b742ec49517",
+    "src/data/oasis/bedouinHerdsDemo.js": "d2147d661dc744392e788d287b169fc4cebab63f2cd07fdbbb69296faa2c6af7",
+    "src/data/oasis/bedouinHerdsCommands.js": "fcb42778a5bcbccca4d3ae4a33400d98131515378f861525fef2a9d129fd565e",
+    "src/data/oasis/bedouinHerdsWork.js": "06ab63231897f09a0124052cbe8eba5cd8e213f246bde1e647d699d609fe543f",
+    "src/data/oasis/bedouinHerdsProjection.js": "692581730d61504b753cfc3e20eaf4ec0fe42ae18440c7afbc8e176d32cb1f40",
+    "src/data/oasis/bedouinHerdsCurriculum.js": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+    "src/data/oasis/districtTrials.js": "e57881928737d48ae0fc74246779c2314ab7ab68ad4af6f1c1ad5a13b96067af",
+    "src/data/oasis/journey.js": "4adf48e3a4ecddef451a1090b2bbfc3ae9425cf5623b4ec01765d9bbd4c61fed",
+    "src/data/opening/placements.js": "4bd3e7c8c710fc11b76b28bb2f42b59380b51a7080823ad97c0a93f46b3802c9",
+    "src/data/opening/audioModels.json": "c8b91974ecacd21ce10ebc4a7e0b852f7098a94da1c846c869eb8a7553b994b3",
+    "src/game/scenes/OpeningScene.js": "71ebd3bf223efa850560ff535b3c247f23bba5ee263a8ce3b180b9f285908c18",
+    "src/game/systems/BedouinHerdsWorkers.js": "1d58764af57b085ed93c62919a71c8433fb250b36e7d8552183fd51461b0b981",
+    "src/store/slices/oasisJourneySlice.js": "d471eb58cafe76c474e89dd4a94704a9c3447dd0d8924af224e5bf4d86028215",
+    "src/store/slices/openingSlice.js": "d6e4462965e96514eb61dbd06b8bc6cc6a5fdbd5453bade82a488e958017e13a",
+    "src/store/slices/demoSlice.js": "aae780c3e38c38b1c9afc355ce1e31cd655e9a34b9b24bdac33e516f516c89e7",
+    "scripts/verify-bedouin-herds-build.mjs": "e916f3b82f5108a9e44b81882d6a92c2530226c9ccee3df7c7a921637b728f12",
+    "scripts/bedouin-herds-public-helpers.mjs": "0c49a313bd0c23e33aea00cd8cb191865430d9376db5a1b591353921d900504f",
+    "public/assets/opening/placements.json": "55b4bee59824a246134bcb6d747be632273ec604840f6ec05577dc7d53fbfd85"
+  },
+  "threeNormalProfilesAndBackupFailedArt": "pending current Herds browser evidence; parent backup guards have separate source tests",
+  "humanLanguageAudioSceneLearnerDurationTransfer": "pending",
+  "releaseReady": false,
+  "recording": {
+    "ownedHandle": "50493",
+    "terminalExitCode": 0,
+    "inspectedScreenshots": {
+      "tree-complete.png": "574e9d154ca96a33ced5989d32a46a9e68175a5965a9aadfefcb0d4f063a2643",
+      "rock-complete.png": "574e9d154ca96a33ced5989d32a46a9e68175a5965a9aadfefcb0d4f063a2643"
+    },
+    "scope": "Public demo and actual muted accelerated media ends; no normal lesson, independent recall or spoken assessment."
+  }
+}

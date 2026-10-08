@@ -118,17 +118,17 @@
         "bedouin_camp:departure"
       ],
       "masterScholarId": "bedouin_camp:master-scholar",
-      "status": "native-welcome-intermediate",
-      "nativePlaces": 6,
-      "nativeDistinctPeople": 7,
-      "nativeDistrictTrials": 1,
+      "status": "native-welcome-and-herds-intermediate",
+      "nativePlaces": 12,
+      "nativeDistinctPeople": 13,
+      "nativeDistrictTrials": 2,
       "nativeMasterScholarPresent": false,
       "nativeManuscriptPagePresent": false,
-      "publicDemo": "recorded-both-guests",
+      "publicDemo": "Welcome both guests historical; Herds both groups current",
       "normalProfiles": {
-        "reader": "recorded",
-        "letters": "recorded",
-        "beginner": "recorded"
+        "reader": "Welcome recorded; Herds pending",
+        "letters": "Welcome recorded; Herds pending",
+        "beginner": "Welcome recorded; Herds pending"
       },
       "regionalStoryComplete": false,
       "humanReview": "pending",
@@ -137,7 +137,14 @@
         "docs/complete-game/bedouin-welcome-reader-evidence.json",
         "docs/complete-game/bedouin-welcome-letters-evidence.json",
         "docs/complete-game/bedouin-welcome-beginner-evidence.json"
-      ]
+      ],
+      "welcomeNormalProfiles": {
+        "reader": "recorded",
+        "letters": "recorded",
+        "beginner": "recorded"
+      },
+      "herdsPublicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "herdsNormalEvidence": "pending"
     },
     {
       "id": "mountain_village",
@@ -2453,66 +2460,90 @@
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Locate a group by describing marks and position",
-      "status": "native-unregistered-story-and-controller-groundwork",
-      "sceneReview": "inspected-construction-pending-owner",
+      "status": "native-connected-intermediate",
+      "sceneReview": "inspected-current-views-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
-      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json"
+      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:grazing-route",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at grazing route",
-      "status": "native-unregistered-story-and-controller-groundwork",
-      "sceneReview": "inspected-construction-pending-owner",
+      "status": "native-connected-intermediate",
+      "sceneReview": "inspected-current-views-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
-      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json"
+      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:keepers-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at keepers tent",
-      "status": "native-unregistered-story-and-controller-groundwork",
-      "sceneReview": "inspected-construction-pending-owner",
+      "status": "native-connected-intermediate",
+      "sceneReview": "inspected-current-views-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
-      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json"
+      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:feed-shelter",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at feed shelter",
-      "status": "native-unregistered-story-and-controller-groundwork",
-      "sceneReview": "inspected-construction-pending-owner",
+      "status": "native-connected-intermediate",
+      "sceneReview": "inspected-current-views-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
-      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json"
+      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:water-stop",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at water stop",
-      "status": "native-unregistered-story-and-controller-groundwork",
-      "sceneReview": "inspected-construction-pending-owner",
+      "status": "native-connected-intermediate",
+      "sceneReview": "inspected-current-views-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
-      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json"
+      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:rest-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at rest tent",
-      "status": "native-unregistered-story-and-controller-groundwork",
-      "sceneReview": "inspected-construction-pending-owner",
+      "status": "native-connected-intermediate",
+      "sceneReview": "inspected-current-views-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
-      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json"
+      "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:weavers:weavers-court",
@@ -4009,35 +4040,7 @@
     },
     {
       "from": "bedouin_camp:herds:herd-gate",
-      "to": "bedouin_camp:herds:grazing-route",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:herds:herd-gate",
-      "to": "bedouin_camp:herds:keepers-tent",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:herds:herd-gate",
-      "to": "bedouin_camp:herds:feed-shelter",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:herds:herd-gate",
       "to": "bedouin_camp:herds:water-stop",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "bedouin_camp:herds:herd-gate",
-      "to": "bedouin_camp:herds:rest-tent",
       "return": true,
       "kind": "local-door-or-path",
       "safeEntry": "required-before-playable"
@@ -10241,6 +10244,191 @@
       "nativeFactsRequired": [
         "farmlandMasterPassed"
       ]
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:keepers-tent",
+      "kind": "native-door-or-path",
+      "portal": "herds-keeper-front:door:25",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:feed-shelter",
+      "kind": "native-door-or-path",
+      "portal": "herds-feed-front:door:11",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:rest-tent",
+      "kind": "native-door-or-path",
+      "portal": "herds-rest-front:door:42",
+      "arrival": {
+        "x": 13,
+        "y": 18,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:welcome:tent-lane",
+      "kind": "native-door-or-path",
+      "portal": "herds-gate-welcome-return",
+      "arrival": {
+        "x": 65,
+        "y": 31,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:herd-gate",
+      "to": "bedouin_camp:herds:grazing-route",
+      "kind": "native-door-or-path",
+      "portal": "herds-gate-route",
+      "arrival": {
+        "x": 7,
+        "y": 25,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:grazing-route",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-route-gate-return",
+      "arrival": {
+        "x": 52,
+        "y": 28,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:grazing-route",
+      "to": "bedouin_camp:herds:water-stop",
+      "kind": "native-door-or-path",
+      "portal": "herds-route-water-path",
+      "arrival": {
+        "x": 7,
+        "y": 25,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:keepers-tent",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-keeper-return",
+      "arrival": {
+        "x": 25,
+        "y": 19,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:feed-shelter",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-feed-return",
+      "arrival": {
+        "x": 11,
+        "y": 18,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:water-stop",
+      "to": "bedouin_camp:herds:grazing-route",
+      "kind": "native-door-or-path",
+      "portal": "herds-water-route-return",
+      "arrival": {
+        "x": 72,
+        "y": 25,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:herds:rest-tent",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "herds-rest-return",
+      "arrival": {
+        "x": 42,
+        "y": 17,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "bedouin_camp:welcome:tent-lane",
+      "to": "bedouin_camp:herds:herd-gate",
+      "kind": "native-door-or-path",
+      "portal": "camp-herds-road",
+      "arrival": {
+        "x": 7,
+        "y": 28,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "farmland",
+      "nativeFactsRequired": [
+        "farmlandMasterPassed",
+        "campWelcomePassed"
+      ]
     }
   ],
   "storyDependencies": [
@@ -11325,7 +11513,7 @@
         "campWelcomeReady"
       ],
       "nativeWords": 20,
-      "nextDistrictNativeConnected": false,
+      "nextDistrictNativeConnected": true,
       "normalBrowserEvidence": [
         "docs/complete-game/bedouin-welcome-reader-evidence.json",
         "docs/complete-game/bedouin-welcome-letters-evidence.json",
@@ -11378,7 +11566,19 @@
         "record": "bedouin_camp:herds:demo-trial",
         "open": "bedouin_camp:weavers"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeTrial": "campHerds",
+      "nativeFact": "campHerdsPassed",
+      "nativeConditions": [
+        "campWelcomePassed",
+        "campHerdsReady"
+      ],
+      "nativeWords": 20,
+      "nextDistrictNativeConnected": false,
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "normalBrowserEvidence": "pending",
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:herds:story",
@@ -11387,17 +11587,26 @@
       "arabicTask": "describing places",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-unregistered-story-and-controller-groundwork",
+      "status": "native-connected-intermediate",
       "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
       "nativeScenes": 6,
       "lexicalCandidates": 12,
       "knownReuses": 8,
-      "runtimeConnected": false,
+      "runtimeConnected": true,
       "releaseReady": false,
       "workGroundworkEvidence": "docs/complete-game/bedouin-herds-work-evidence.json",
       "physicalControllerPresent": true,
-      "parentSaveIntegrated": false,
-      "modelCandidates": 40
+      "parentSaveIntegrated": true,
+      "modelCandidates": 40,
+      "nativeSave": "oasisJourney.campHerds",
+      "integrationEvidence": "docs/complete-game/bedouin-herds-integration-evidence.json",
+      "conversationTurns": 21,
+      "actualRepetitions": 4,
+      "familiarWrites": 4,
+      "supportedComparisons": 4,
+      "publicEvidence": "docs/complete-game/bedouin-herds-build-evidence.json",
+      "normalBrowserEvidence": "pending",
+      "humanReview": "pending"
     },
     {
       "id": "bedouin_camp:weavers:trial",

@@ -2,6 +2,7 @@ import fs from 'node:fs/promises';
 
 // Preserve the runtime override order and generate a source-tree JSON import for Vite.
 export const openingModelSources = [
+  "public/assets/opening/audio/bedouin-herds-manifest.json",
   "public/assets/opening/audio/bedouin-welcome-manifest.json",
   "public/assets/opening/audio/harvest-manifest.json",
   "public/assets/opening/audio/farm-workshops-manifest.json",

@@ -1,4 +1,4 @@
-// Unregistered development candidates. Exact inspected forms, pending qualified native review.
+// Registered development definitions. Exact inspected forms, pending qualified native review.
 export const BEDOUIN_HERDS_WORDS = {
   "qati": {
     "ar": "قَطِيعٌ",

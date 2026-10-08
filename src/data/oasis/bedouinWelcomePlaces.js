@@ -54,7 +54,7 @@ export const BEDOUIN_WELCOME_SPACES={
   ...edge('camp-circle',[[7,24],[23,27],[23,18],[52,18],[26,38],[50,38],[64,30],[62,13],[13,13]],[[5,16],[20,11],[30,10],[49,10],[70,20],[69,40],[16,43],[57,43]]),
   exit('camp-farmland-return',4,31,'camproad',77,31,'left'),exit('camp-lane-path',75,31,'tentlane',7,30,'right'),exit('camp-shelter-path',38,46,'meetingshelter',25,7,'down'),
  ],people:[person('suhayrwelcome',40,24,'camp-welcome-start')]},
- tentlane:{name:BEDOUIN_WELCOME_NAMES.tentlane,districtId:district,w:72,h:46,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:25,w:9,h:11},{x:29,y:37,w:11,h:9}],start:{x:31,y:20,dir:'up'},ground:paths(72,46,[[0,28,61,7],[13,18,45,7],[17,13,4,22],[44,20,7,15],[31,24,6,22],[50,30,5,8]]),objects:[
+ tentlane:{name:BEDOUIN_WELCOME_NAMES.tentlane,districtId:district,w:72,h:46,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:25,w:9,h:11},{x:29,y:37,w:11,h:9},{x:63,y:25,w:9,h:11}],start:{x:31,y:20,dir:'up'},ground:paths(72,46,[[0,28,72,7],[13,18,45,7],[17,13,4,22],[44,20,7,15],[31,24,6,22],[50,30,5,8]]),objects:[
   worn('camp-scarf-comparison-ground',10,10,14,12),worn('camp-lane-reading-ground',47,29,16,11),
   front('camp-guest-front','guest-front',27,14,'guesttent'),front('camp-supply-front','supply-front',39,13,'supplytent'),
   art('camp-pole-rack','camp-welcome-pole-rack',32,25,4,3,{activity:'camp-welcome-maker',look:'The maker’s bundled poles rest in a low supported rack.'}),
@@ -65,6 +65,8 @@ export const BEDOUIN_WELCOME_SPACES={
   rug('camp-quiet-reading-mat',50,35),
   ...study('tentlane',40,28),
   ...edge('camp-lane',[[9,12],[11,20],[54,29],[61,36],[18,38],[48,8]],[[7,8],[24,7],[56,10],[62,19],[60,23],[7,39],[46,40]]),
+  art('camp-herds-road-board','camp-welcome-welcome-banner',64,29,1,1,{activity:'camp-welcome-herds-road',look:'The two marked herd lanes continue east. Finish Sahm’s welcome trial before taking that road.'}),
+  exit('camp-herds-road',68,31,'herdgate',7,28,'right',{requires:['farmlandMasterPassed','campWelcomePassed'],requiresMasterPage:'farmland',gateMessage:'Pass Sahm’s welcome trial before following the herd road east.',pageGateMessage:'Collect Akram’s fourth manuscript page before following the herd road.'}),
   exit('camp-circle-return',4,30,'welcomecircle',72,31,'left'),exit('camp-lane-shelter-path',34,42,'meetingshelter',7,25,'right'),
  ],people:[person('qudamamaker',36,26,'camp-welcome-maker')]},
  hosttent:room('hosttent','woven-red',[

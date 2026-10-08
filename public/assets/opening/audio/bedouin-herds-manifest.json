@@ -1,0 +1,418 @@
+{
+  "qati": {
+    "file": "qati.wav",
+    "ar": "قَطِيعٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "majmua": {
+    "file": "majmua.wav",
+    "ar": "مَجْمُوعَةٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "alama": {
+    "file": "alama.wav",
+    "ar": "عَلَامَةٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "khatt": {
+    "file": "khatt.wav",
+    "ar": "خَطٌّ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "muthallath": {
+    "file": "muthallath.wav",
+    "ar": "مُثَلَّثٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "murabba": {
+    "file": "murabba.wav",
+    "ar": "مُرَبَّعٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "shajara": {
+    "file": "shajara.wav",
+    "ar": "شَجَرَةٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qareeb": {
+    "file": "qareeb.wav",
+    "ar": "قَرِيبٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "baeed": {
+    "file": "baeed.wav",
+    "ar": "بَعِيدٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mutashabih": {
+    "file": "mutashabih.wav",
+    "ar": "مُتَشَابِهٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "mukhtalif": {
+    "file": "mukhtalif.wav",
+    "ar": "مُخْتَلِفٌ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "atbau": {
+    "file": "atbau.wav",
+    "ar": "أَتْبَعُ",
+    "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-herds-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhichHerd": {
+    "file": "chWhichHerd.wav",
+    "ar": "أَيُّ قَطِيعٍ تَقْصِدُ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chNearTree": {
+    "file": "chNearTree.wav",
+    "ar": "الْقَطِيعُ قَرِيبٌ مِنَ الشَّجَرَةِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chBehindRock": {
+    "file": "chBehindRock.wav",
+    "ar": "الْقَطِيعُ خَلْفَ الصَّخْرَةِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chGreenMark": {
+    "file": "chGreenMark.wav",
+    "ar": "عَلَامَتُهُ خَضْرَاءُ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhichMark": {
+    "file": "chWhichMark.wav",
+    "ar": "مَا شَكْلُ الْعَلَامَةِ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chTriangleMark": {
+    "file": "chTriangleMark.wav",
+    "ar": "عَلَامَتُهُ مُثَلَّثٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSquareMark": {
+    "file": "chSquareMark.wav",
+    "ar": "عَلَامَتُهُ مُرَبَّعٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chTriangleLine": {
+    "file": "chTriangleLine.wav",
+    "ar": "فِي الْعَلَامَةِ مُثَلَّثٌ وَخَطٌّ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSquareLine": {
+    "file": "chSquareLine.wav",
+    "ar": "فِي الْعَلَامَةِ مُرَبَّعٌ وَخَطٌّ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhereHerd": {
+    "file": "chWhereHerd.wav",
+    "ar": "أَيْنَ الْقَطِيعُ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSameColour": {
+    "file": "chSameColour.wav",
+    "ar": "اللَّوْنُ مُتَشَابِهٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chDifferentColour": {
+    "file": "chDifferentColour.wav",
+    "ar": "اللَّوْنُ مُخْتَلِفٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chDifferentMarks": {
+    "file": "chDifferentMarks.wav",
+    "ar": "الْعَلَامَتَانِ مُخْتَلِفَتَانِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSimilarMarks": {
+    "file": "chSimilarMarks.wav",
+    "ar": "الْعَلَامَتَانِ مُتَشَابِهَتَانِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhatNeed": {
+    "file": "chWhatNeed.wav",
+    "ar": "مَاذَا تَحْتَاجِينَ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chNeedWater": {
+    "file": "chNeedWater.wav",
+    "ar": "أَحْتَاجُ إِلَى مَاءٍ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chNeedShade": {
+    "file": "chNeedShade.wav",
+    "ar": "أَحْتَاجُ إِلَى ظِلٍّ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWaterReady": {
+    "file": "chWaterReady.wav",
+    "ar": "الْمَاءُ جَاهِزٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWaterNotReady": {
+    "file": "chWaterNotReady.wav",
+    "ar": "الْمَاءُ لَيْسَ جَاهِزًا.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhoFollows": {
+    "file": "chWhoFollows.wav",
+    "ar": "مَنْ تَتْبَعِينَ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chFollowHerder": {
+    "file": "chFollowHerder.wav",
+    "ar": "أَتْبَعُ الرَّاعِيَةَ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chFollowCamel": {
+    "file": "chFollowCamel.wav",
+    "ar": "أَتْبَعُ الْجَمَلَ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chHelpFemale": {
+    "file": "chHelpFemale.wav",
+    "ar": "سَاعِدِينِي، مِنْ فَضْلِكِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhereGo": {
+    "file": "chWhereGo.wav",
+    "ar": "إِلَى أَيْنَ نَذْهَبُ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chToWater": {
+    "file": "chToWater.wav",
+    "ar": "نَذْهَبُ إِلَى الْمَاءِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chToTent": {
+    "file": "chToTent.wav",
+    "ar": "نَذْهَبُ إِلَى الْخَيْمَةِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chCanHelp": {
+    "file": "chCanHelp.wav",
+    "ar": "أُسَاعِدُكِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chRepeatFemale": {
+    "file": "chRepeatFemale.wav",
+    "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chAtWater": {
+    "file": "chAtWater.wav",
+    "ar": "الْقَطِيعُ عِنْدَ الْمَاءِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chFarWater": {
+    "file": "chFarWater.wav",
+    "ar": "الْقَطِيعُ بَعِيدٌ عَنِ الْمَاءِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhichGroup": {
+    "file": "chWhichGroup.wav",
+    "ar": "أَيُّ مَجْمُوعَةٍ وَصَلَتْ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chTriangleGroup": {
+    "file": "chTriangleGroup.wav",
+    "ar": "وَصَلَتِ الْمَجْمُوعَةُ ذَاتُ الْعَلَامَةِ الْمُثَلَّثَةِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSquareGroup": {
+    "file": "chSquareGroup.wav",
+    "ar": "وَصَلَتِ الْمَجْمُوعَةُ ذَاتُ الْعَلَامَةِ الْمُرَبَّعَةِ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chWhatChanged": {
+    "file": "chWhatChanged.wav",
+    "ar": "مَا الَّذِي تَغَيَّرَ؟",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chHereWater": {
+    "file": "chHereWater.wav",
+    "ar": "هُنَا الْمَاءُ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chHereShade": {
+    "file": "chHereShade.wav",
+    "ar": "هُنَا الظِّلُّ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chTriangle": {
+    "file": "chTriangle.wav",
+    "ar": "هَذَا مُثَلَّثٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSquare": {
+    "file": "chSquare.wav",
+    "ar": "هَذَا مُرَبَّعٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chSameDifferent": {
+    "file": "chSameDifferent.wav",
+    "ar": "اللَّوْنُ مُتَشَابِهٌ، وَلَكِنَّ الْعَلَامَةَ مُخْتَلِفَةٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "chDifferentSame": {
+    "file": "chDifferentSame.wav",
+    "ar": "اللَّوْنُ مُخْتَلِفٌ، وَلَكِنَّ الْعَلَامَةَ مُتَشَابِهَةٌ.",
+    "source": "original fictional Camp herd descriptions",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

@@ -1,4 +1,4 @@
-// Unregistered construction. Shared native placements, not a playable district yet.
+// Shared native Herds placements. Composition and language review remain pending.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='bedouin_camp:herds';
 export const BEDOUIN_HERDS_NAMES={herdgate:'The herd gate',grazingroute:'The grazing route',keeperstent:'The keeper’s tent',feedshelter:'The feed shelter',waterstop:'The water stop',resttent:'The rest tent'};
@@ -33,7 +33,7 @@ export const BEDOUIN_HERDS_STATIONS={keeper:{person:'rafiherdkeeper',home:{map:'
 // The camel's last three-square source footprint and first destination footprint.
 // Each entity crosses independently; the tail does not jump with its leader.
 export const BEDOUIN_HERDS_TRANSFERS=Object.fromEntries(Object.entries(BEDOUIN_HERDS_GROUPS).map(([id,g])=>[id,{from:{map:'grazingroute',x:76,y:g.home.y,dir:'right'},to:{map:'waterstop',x:4,y:g.home.y,dir:'right'}}]));
-export const herdCamel=(id,x,y,dir='right',pose='idle')=>art(id,'camp-herds-camel-'+pose+'-'+dir,x,y,3,1,{frames:pose==='idle'?2:6,animated:false,frameMs:267,word:'jamal',herdMember:true,look:'Existing Kenmi camel at its authored group anchor. Construction has no live herd movement.'});
+export const herdCamel=(id,x,y,dir='right',pose='idle')=>art(id,'camp-herds-camel-'+pose+'-'+dir,x,y,3,1,{frames:pose==='idle'?2:6,animated:false,frameMs:267,word:'jamal',herdMember:true,activity:'camp-herds-animal',look:'The group’s mark and position identify this familiar camel.'});
 const laneFence=(id,x,y,w)=>[{id:id+':back',kind:'fence-horizontal',x,y:y-3,w,h:1,ground:true},{id:id+':front',kind:'fence-horizontal',x,y:y+3,w,h:1,ground:true}];
 export const BEDOUIN_HERDS_SPACES={
  herdgate:{name:BEDOUIN_HERDS_NAMES.herdgate,districtId:district,w:60,h:42,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:24,w:9,h:10},{x:51,y:22,w:9,h:13}],start:{x:26,y:25,dir:'up'},ground:paths(60,42,[[0,26,60,7],[14,13,33,7],[24,19,7,10],[10,17,5,14],[41,17,5,16]]),objects:[
@@ -43,7 +43,7 @@ export const BEDOUIN_HERDS_SPACES={
   table('herds-request-table',26,23),item('herds-request-record','camp-herds-group-record-open',26,23,'herds-request-table','camp-herds-plan'),
   art('herds-gate-route-board','camp-herds-route-board',45,28,3,1,{activity:'camp-herds-route',look:'Two horizontal lanes lead east. Their green marks differ in shape and their groups stand by different landmarks.'}),
   ...study('herdgate',34,31),...edge('herds-gate',[[18,16],[37,18],[8,24],[47,35]],[[6,9],[17,7],[38,7],[52,13],[17,36],[35,37]]),
-  // Return will connect to Welcome only when the complete district is registered.
+  exit('herds-gate-welcome-return',4,28,'tentlane',65,31,'left'),
   exit('herds-gate-route',55,28,'grazingroute',7,25,'right'),
  ],people:[person('rafiherdkeeper',27,25,'camp-herds-plan')]},
  grazingroute:{name:BEDOUIN_HERDS_NAMES.grazingroute,districtId:district,w:80,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:19,w:9,h:13},{x:71,y:16,w:9,h:20}],start:{x:28,y:25,dir:'up'},ground:paths(80,44,[[0,23,80,5],[12,18,68,5],[12,28,68,5],[32,11,8,26],[9,13,53,3]]),objects:[
@@ -65,7 +65,7 @@ export const BEDOUIN_HERDS_SPACES={
   ...study('keeperstent',6,15),door('herds-keeper-return',13,20,'herdgate',25,19),
  ],[person('burhanroutescribe',15,8,'camp-herds-confirm')]),
  feedshelter:room('feedshelter','woven-blue',[
-  art('herds-feed-rack','camp-herds-feed-rack-full',6,6,4,3,{activity:'camp-herds-supply',look:'Four tied feed bundles rest on the raised rack. Future work must conserve this fictional stock.'}),
+  art('herds-feed-rack','camp-herds-feed-rack-full',6,6,4,3,{activity:'camp-herds-supply',look:'Tied feed bundles rest on the raised rack. Sahla takes one for the agreed group.'}),
   art('herds-rope-rack','camp-welcome-pole-rack',19,6,4,3,{look:'The spare poles remain on their rack, away from the doorway.'}),
   table('herds-feed-record-table',11,12),item('herds-feed-record','camp-herds-group-record-open',11,12,'herds-feed-record-table','camp-herds-supply'),
   ...study('feedshelter',20,14),door('herds-feed-return',13,20,'herdgate',11,18),
@@ -73,7 +73,7 @@ export const BEDOUIN_HERDS_SPACES={
  waterstop:{name:BEDOUIN_HERDS_NAMES.waterstop,districtId:district,w:56,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:16,w:9,h:20}],start:{x:31,y:25,dir:'up'},ground:paths(56,44,[[0,23,48,5],[0,18,34,5],[0,28,34,5],[40,13,6,23]]),objects:[
   ...laneFence('herds-water-tree-lane',11,20,22),...laneFence('herds-water-rock-lane',11,30,22),
   art('herds-water-triangle','camp-herds-marker-triangle',34,17,2,1,{activity:'camp-herds-observe',group:'tree'}),art('herds-water-square','camp-herds-marker-square',34,27,2,1,{activity:'camp-herds-observe',group:'rock'}),
-  art('herds-water-tree-trough','camp-herds-trough-full',34,20,5,2,{activity:'camp-herds-water',group:'tree',word:'maa',look:'The water is enclosed by this supported trough. No consumption is simulated in construction.'}),
+  art('herds-water-tree-trough','camp-herds-trough-full',34,20,5,2,{activity:'camp-herds-water',group:'tree',word:'maa',look:'The water is enclosed by this supported trough. Sahla tends the agreed group here.'}),
   art('herds-water-rock-trough','camp-herds-trough-full',34,30,5,2,{activity:'camp-herds-water',group:'rock',word:'maa'}),
   {id:'herds-water-reserve-stand',kind:'storage-shelf',x:44,y:18,w:2},{id:'herds-water-reserve-jar',kind:'waterjar',x:44,y:18,on:'herds-water-reserve-stand',activity:'camp-herds-supply'},
   table('herds-water-report-table',41,24),item('herds-water-report','camp-herds-group-record-open',41,24,'herds-water-report-table','camp-herds-report'),

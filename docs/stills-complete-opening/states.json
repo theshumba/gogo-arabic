@@ -12789,5 +12789,4021 @@
       }
     },
     "evidence": "actual native runtime projection from explicit master/pass/page state; capture pose, not a command, lesson or earned-page browser claim"
+  },
+  "camp-herds-tree-feed-collected": {
+    "map": "feedshelter",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "feed-return",
+        "variant": "tree",
+        "herder": {
+          "map": "feedshelter",
+          "x": 8,
+          "y": 9,
+          "dir": "up"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 0,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-tree-on-route": {
+    "map": "grazingroute",
+    "player": {
+      "x": 63,
+      "y": 22,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "escort",
+        "variant": "tree",
+        "herder": {
+          "map": "grazingroute",
+          "x": 67,
+          "y": 20,
+          "dir": "right"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 35,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-tree-front-crossed": {
+    "map": "waterstop",
+    "player": {
+      "x": 8,
+      "y": 22,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "escort",
+        "variant": "tree",
+        "herder": {
+          "map": "waterstop",
+          "x": 10,
+          "y": 20,
+          "dir": "right"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 51,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-tree-back-on-route": {
+    "map": "grazingroute",
+    "player": {
+      "x": 73,
+      "y": 22,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "escort",
+        "variant": "tree",
+        "herder": {
+          "map": "waterstop",
+          "x": 10,
+          "y": 20,
+          "dir": "right"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 51,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-tree-at-water": {
+    "map": "waterstop",
+    "player": {
+      "x": 33,
+      "y": 22,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "water-work",
+        "variant": "tree",
+        "herder": {
+          "map": "waterstop",
+          "x": 32,
+          "y": 18,
+          "dir": "down"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": true,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 77,
+        "waterProgress": 0,
+        "workMinute": 360,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-tree-water-used": {
+    "map": "waterstop",
+    "player": {
+      "x": 33,
+      "y": 22,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "inspect-herd",
+        "variant": "tree",
+        "herder": {
+          "map": "waterstop",
+          "x": 32,
+          "y": 18,
+          "dir": "down"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": true,
+        "watered": true,
+        "reported": false,
+        "collected": true,
+        "progress": 77,
+        "waterProgress": 2,
+        "workMinute": 362,
+        "stock": {
+          "feed": 3,
+          "water": 1
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-tree-reported-home": {
+    "map": "grazingroute",
+    "player": {
+      "x": 38,
+      "y": 16,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "reported",
+        "variant": "tree",
+        "herder": {
+          "map": "grazingroute",
+          "x": 35,
+          "y": 14,
+          "dir": "left"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": true,
+        "watered": true,
+        "reported": true,
+        "collected": true,
+        "progress": 77,
+        "waterProgress": 2,
+        "workMinute": 362,
+        "stock": {
+          "feed": 3,
+          "water": 1
+        },
+        "inspected": true,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 4,
+        "practised": [
+          "chNearTree",
+          "chBehindRock",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chTriangleMark",
+          "chSquareMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale",
+          "chTriangleGroup",
+          "chSquareGroup",
+          "chHereWater",
+          "chHereShade"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chNearTree",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:1",
+            "at": 2,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:2",
+            "at": 3,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:3",
+            "at": 4,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:4",
+            "at": 5,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:5",
+            "at": 6,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:6",
+            "at": 7,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:7",
+            "at": 8,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:8",
+            "at": 9,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chNearTree",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:9",
+            "at": 10,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:10",
+            "at": 11,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:11",
+            "at": 12,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chTriangleMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:12",
+            "at": 13,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:13",
+            "at": 14,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:14",
+            "at": 15,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:15",
+            "at": 16,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:16",
+            "at": 17,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:17",
+            "at": 18,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 0,
+            "selected": "chTriangleGroup",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:18",
+            "at": 19,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 1,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:19",
+            "at": 20,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 2,
+            "selected": "chHereWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:20",
+            "at": 21,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 3,
+            "selected": "chTriangleGroup",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:21",
+            "at": 22,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-feed-collected": {
+    "map": "feedshelter",
+    "player": {
+      "x": 10,
+      "y": 12,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "feed-return",
+        "variant": "rock",
+        "herder": {
+          "map": "feedshelter",
+          "x": 8,
+          "y": 9,
+          "dir": "up"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 0,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-on-route": {
+    "map": "grazingroute",
+    "player": {
+      "x": 63,
+      "y": 32,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "escort",
+        "variant": "rock",
+        "herder": {
+          "map": "grazingroute",
+          "x": 67,
+          "y": 30,
+          "dir": "right"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 35,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-front-crossed": {
+    "map": "waterstop",
+    "player": {
+      "x": 8,
+      "y": 32,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "escort",
+        "variant": "rock",
+        "herder": {
+          "map": "waterstop",
+          "x": 10,
+          "y": 30,
+          "dir": "right"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 51,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-back-on-route": {
+    "map": "grazingroute",
+    "player": {
+      "x": 73,
+      "y": 32,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "escort",
+        "variant": "rock",
+        "herder": {
+          "map": "waterstop",
+          "x": 10,
+          "y": 30,
+          "dir": "right"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": false,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 51,
+        "waterProgress": 0,
+        "workMinute": null,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-at-water": {
+    "map": "waterstop",
+    "player": {
+      "x": 33,
+      "y": 32,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "water-work",
+        "variant": "rock",
+        "herder": {
+          "map": "waterstop",
+          "x": 32,
+          "y": 28,
+          "dir": "down"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": true,
+        "watered": false,
+        "reported": false,
+        "collected": true,
+        "progress": 77,
+        "waterProgress": 0,
+        "workMinute": 360,
+        "stock": {
+          "feed": 3,
+          "water": 2
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-water-used": {
+    "map": "waterstop",
+    "player": {
+      "x": 33,
+      "y": 32,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "inspect-herd",
+        "variant": "rock",
+        "herder": {
+          "map": "waterstop",
+          "x": 32,
+          "y": 28,
+          "dir": "down"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": true,
+        "watered": true,
+        "reported": false,
+        "collected": true,
+        "progress": 77,
+        "waterProgress": 2,
+        "workMinute": 362,
+        "stock": {
+          "feed": 3,
+          "water": 1
+        },
+        "inspected": false,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 3,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
+  },
+  "camp-herds-rock-reported-home": {
+    "map": "grazingroute",
+    "player": {
+      "x": 38,
+      "y": 16,
+      "dir": "up"
+    },
+    "views": [
+      [
+        "phone",
+        390,
+        844,
+        2
+      ],
+      [
+        "laptop",
+        1280,
+        768,
+        4
+      ],
+      [
+        "monitor",
+        1920,
+        1080,
+        4
+      ]
+    ],
+    "journey": {
+      "campHerds": {
+        "phase": "reported",
+        "variant": "rock",
+        "herder": {
+          "map": "grazingroute",
+          "x": 35,
+          "y": 14,
+          "dir": "left"
+        },
+        "requested": true,
+        "located": true,
+        "supplied": true,
+        "guided": true,
+        "arrived": true,
+        "watered": true,
+        "reported": true,
+        "collected": true,
+        "progress": 77,
+        "waterProgress": 2,
+        "workMinute": 362,
+        "stock": {
+          "feed": 3,
+          "water": 1
+        },
+        "inspected": true,
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 4,
+        "practised": [
+          "chBehindRock",
+          "chNearTree",
+          "chWhichMark",
+          "chWhereHerd",
+          "dpRepeat",
+          "shukran",
+          "chSquareMark",
+          "chTriangleMark",
+          "chSameColour",
+          "chDifferentColour",
+          "chDifferentMarks",
+          "chSimilarMarks",
+          "chNeedWater",
+          "chNeedShade",
+          "chToWater",
+          "chToTent",
+          "chFollowHerder",
+          "chFollowCamel",
+          "chHelpFemale",
+          "chRepeatFemale",
+          "chSquareGroup",
+          "chTriangleGroup",
+          "chHereWater",
+          "chHereShade"
+        ],
+        "attempts": [
+          {
+            "id": "gate",
+            "turn": 0,
+            "selected": "chBehindRock",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:22",
+            "at": 23,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "selected": "chWhichMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:23",
+            "at": 24,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:24",
+            "at": 25,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:25",
+            "at": 26,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:26",
+            "at": 27,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 0,
+            "selected": "chSameColour",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:27",
+            "at": 28,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 1,
+            "selected": "chDifferentMarks",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:28",
+            "at": 29,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 2,
+            "selected": "dpRepeat",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:29",
+            "at": 30,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "scribe",
+            "turn": 3,
+            "selected": "chBehindRock",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:30",
+            "at": 31,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 0,
+            "selected": "chNeedWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:31",
+            "at": 32,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:32",
+            "at": 33,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 2,
+            "selected": "chSquareMark",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:33",
+            "at": 34,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "supply",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:34",
+            "at": 35,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 0,
+            "selected": "chHelpFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:35",
+            "at": 36,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 1,
+            "selected": "chToWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:36",
+            "at": 37,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 2,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:37",
+            "at": 38,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "herder",
+            "turn": 3,
+            "selected": "chFollowHerder",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:38",
+            "at": 39,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 0,
+            "selected": "chSquareGroup",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:39",
+            "at": 40,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 1,
+            "selected": "chRepeatFemale",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:40",
+            "at": 41,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 2,
+            "selected": "chHereWater",
+            "mode": "selected",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:41",
+            "at": 42,
+            "task": "familiar-herd-description-and-arrival"
+          },
+          {
+            "id": "report",
+            "turn": 3,
+            "selected": "chSquareGroup",
+            "mode": "written",
+            "correct": true,
+            "supported": true,
+            "token": "source-herds:42",
+            "at": 43,
+            "task": "familiar-herd-description-and-arrival"
+          }
+        ],
+        "readingModels": {},
+        "readings": [],
+        "returns": [],
+        "rested": false,
+        "discovery": false,
+        "personal": null
+      }
+    },
+    "evidence": "actual canonical controller squares; earlier story, taught words, model acknowledgements, approach positions and later clock minutes are fixtures, not browser learning or earned progress"
   }
 }

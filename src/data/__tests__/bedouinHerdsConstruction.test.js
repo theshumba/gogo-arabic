@@ -14,11 +14,12 @@ const reach=map=>{
  }
  return seen;
 };
-describe('unregistered Herds construction',()=>{
- it('keeps the six stable planned IDs outside current runtime and adds only study cast rows',()=>{
+describe('shared registered Herds construction',()=>{
+ it('registers the six stable IDs and appends six people without duplicating construction inputs',()=>{
   expect(Object.values(ids)).toHaveLength(6);
-  expect(Object.keys(ids).some(id=>OPENING_PLACE_IDS.includes(id))).toBe(false);
-  expect(buildOpeningPlacements().peopleRows).toHaveLength(144);
+  expect(Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id))).toBe(true);
+  expect(buildOpeningPlacements().peopleRows).toHaveLength(150);
+  expect(data.peopleRows).toEqual(buildOpeningPlacements().peopleRows);
   expect(data.peopleRows).toHaveLength(150);
  });
  for(const id of Object.keys(ids))it(id+' reaches every doorway, person and useful inspection from a clear start',()=>{
@@ -64,10 +65,10 @@ describe('unregistered Herds construction',()=>{
    expect(meta.source).toBe('public/assets/kenmi/desert/animals/camel/camel-1.png');
   }
  });
- it('keeps all twelve new lexical candidates out of taught runtime content and reuses eight known keys',()=>{
+ it('registers twelve inspected definitions with pending review and eight unchanged known keys',()=>{
   expect(Object.keys(draft.words)).toHaveLength(12);expect(draft.reuse).toHaveLength(8);
   for(const [key,word] of Object.entries(draft.words)){
-   expect(NATIVE_WORDS[key],key).toBeUndefined();expect(word.review).toBe('pending-native-review');
+   expect(NATIVE_WORDS[key].ar,key).toBe(word.ar);expect(word.review).toBe('pending-native-review');
    expect(word.evidence.inspectedForm).toBe(word.ar);expect(word.evidence.glosses.length).toBeGreaterThan(0);
   }
   for(const key of draft.reuse)expect(NATIVE_WORDS[key],key).toBeTruthy();

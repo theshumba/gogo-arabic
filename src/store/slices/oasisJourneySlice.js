@@ -1,3 +1,7 @@
+import {freshBedouinHerds,applyBedouinHerdsEvent} from '../../data/oasis/bedouinHerds.js';
+import {bedouinHerdsDemoMoment} from '../../data/oasis/bedouinHerdsDemo.js';
+import {canonicalBedouinHerdsCommand} from '../../data/oasis/bedouinHerdsCommands.js';
+import {rememberBedouinHerds} from './openingSlice.js';
 import {freshBedouinWelcome,applyBedouinWelcomeEvent} from '../../data/oasis/bedouinWelcome.js';
 import {bedouinWelcomeDemoMoment} from '../../data/oasis/bedouinWelcomeDemo.js';
 import {canonicalBedouinWelcomeCommand} from '../../data/oasis/bedouinWelcomeCommands.js';
@@ -62,6 +66,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  bedouinHerdsEvent(state,{payload}) {applyBedouinHerdsEvent(state.campHerds??=freshBedouinHerds(),payload,IS_DEMO);},
+  resetDemoBedouinHerds(state) {if(IS_DEMO)state.campHerds=freshBedouinHerds();},
+  setDemoBedouinHerdsMoment(state,{payload}) {if(IS_DEMO){const s=bedouinHerdsDemoMoment(payload?.id,payload?.variant,payload?.minute);if(s)state.campHerds=s;}},
   bedouinWelcomeEvent(state,{payload}) {applyBedouinWelcomeEvent(state.campWelcome??=freshBedouinWelcome(),payload,IS_DEMO);},
   resetDemoBedouinWelcome(state) {if(IS_DEMO)state.campWelcome=freshBedouinWelcome();},
   setDemoBedouinWelcomeMoment(state,{payload}) {if(IS_DEMO){const s=bedouinWelcomeDemoMoment(payload?.id,payload?.variant,payload?.minute);if(s)state.campWelcome=s;}},
@@ -772,4 +779,10 @@ export const harvestCommand=event=>(dispatch,getState)=>{const canonical=canonic
 export const bedouinWelcomeCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinWelcomeCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinWelcomeEvent(canonical));const s=getState().oasisJourney.campWelcome;if(!IS_DEMO&&s.reported&&s.readings.length===4)dispatch(rememberBedouinWelcome());}
+};
+
+export const {resetDemoBedouinHerds,setDemoBedouinHerdsMoment}=slice.actions;
+export const bedouinHerdsCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalBedouinHerdsCommand(getState(),event,IS_DEMO,physical);
+ if(canonical){dispatch(slice.actions.bedouinHerdsEvent(canonical));const s=getState().oasisJourney.campHerds;if(!IS_DEMO&&s.reported&&s.readings.length===4)dispatch(rememberBedouinHerds());}
 };
