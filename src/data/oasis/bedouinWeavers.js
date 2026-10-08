@@ -139,10 +139,11 @@ export function validateBedouinWeavers(v,{demo=false}={}){
  if(!v.reported&&(read.length||returns.length||v.discovery||Object.keys(readingModels).length)||read.some(id=>readingModels[id]?.length!==2))fail();
  return {phase:v.phase,variant:v.variant,revision:v.revision,work,...Object.fromEntries(stages.map(k=>[k,v[k]])),...dialogue,readingModels,readings:read,returns,rested:v.rested,discovery:v.discovery,personal:v.personal};
 }
-export function bedouinWeaversObjective(map,s){
+export function bedouinWeaversObjective(map,s,facts={}){
  if(!['weaverscourt','weavingtent','clothshelter','dyestore','dyerslane','weavertent'].includes(map))return null;
  const text={idle:'Ask Munim at the court table about the cloth design.','order-talk':'Agree the design, material and colour. Ask Munim to repeat the dye colour.','find-pattern':'Compare the samples with Rabia inside the weaving tent.','pattern-talk':'Describe the thickness and width, then confirm the sample.','find-thread':'Confirm the material and quantity with Jalal inside the cloth shelter.','thread-talk':'Explain the agreed material and thread quantity.','find-dyer':'Clarify the dye with Sundus beside the shaded bench in the dye lane.','dyer-talk':'Ask Sundus to repeat the dye colour, then confirm it.','find-weaver':'Take the confirmed request to Haniya at the court.','weaver-talk':'Agree where Haniya will work and confirm the design.','work-ready':'Ask Haniya to start the agreed cloth. The order can still change before she begins.','report-talk':'Describe the inspected cloth to Munim and confirm the finished design.'};
  if(text[s.phase])return text[s.phase];
  if(s.phase==='working')return s.work.phase==='await-inspection'?'Inspect the dry cloth on the supported frame in the dye lane.':s.work.phase==='return-report'?'Meet Munim after Haniya brings the inspected cloth to the court display.':'Haniya is making the agreed cloth. Leave her working places and doorways clear.';
+ if(s.readings.length===5&&facts.campWeaversPassed)return 'Your cloth work and trial are remembered. Revisit the samples or return along the Herds road.';
  return s.readings.length<5?'Revisit the five supported material, thickness, quantity, width and texture comparisons.':'Practise the twenty cloth words, then return to Munim for the district trial.';
 }

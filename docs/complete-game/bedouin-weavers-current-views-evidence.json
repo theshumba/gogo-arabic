@@ -1,0 +1,660 @@
+{
+  "renderedMainViews": 1111,
+  "newMainViewsInspected": 144,
+  "contactBoardsInspected": 15,
+  "ownerApproved": false,
+  "inspection": "Scene composition from native placement render, with detailed loom/drying/report views and two corrected public completion screens. No owner, device or learner approval. All 144 current image bytes match the inspection manifest after the guidance build.",
+  "recipeFixtures": "Earlier gates, all words taught, model acknowledgements, clear player approaches and local-minute source fixtures; demo chapter states are authored fixtures. These pictures are not played learning or duration evidence.",
+  "cameraFinding": "Report views centre Munim and Haniya; the distant court display is outside those cameras. Separate actual close display visits remain in the normal journey driver.",
+  "images": [
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-agreed-phone.png",
+      "sha256": "065ce625d9a1615beabfa3c84abacd034fed000b5723bef42e985e42dcbb9f51"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-atReport-phone.png",
+      "sha256": "c24b99962d621c61f33730f11586523090d2325414c1de4c82d7058cb8749ddc"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-drying-phone.png",
+      "sha256": "e90ee103f60784cd533adc035e3288d6d7e82e589505f880355fa21f4325dc9c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-dyer-phone.png",
+      "sha256": "9aacb2debd7a4f68f6f4da79384dd26f2395a1c1fffc4412284f9a64f4c28fef"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-inspection-phone.png",
+      "sha256": "e90ee103f60784cd533adc035e3288d6d7e82e589505f880355fa21f4325dc9c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-loom-phone.png",
+      "sha256": "68627837eb93df411b629735c23ad1c0f5b3e879aa99c3bb02a16c487310ce13"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-order-phone.png",
+      "sha256": "015362caa60155db29556ae55be0c27680b1d73156f1a67725516fa8a6dc52aa"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-pattern-phone.png",
+      "sha256": "9561f3876ff1a5be6d57332ff667ab93783c31f57c0b8789b5c1c740ad15df95"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-remembered-phone.png",
+      "sha256": "cd852421db090016ac7f8bb345aff946a95cb04562471223305ac7bb96f9a22a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-report-phone.png",
+      "sha256": "c24b99962d621c61f33730f11586523090d2325414c1de4c82d7058cb8749ddc"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-supplies-phone.png",
+      "sha256": "a8592b9ebf2936fc05c3ca34956419541363689ecef435058548adaed2bf41c2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-thread-phone.png",
+      "sha256": "5dcd9a719c1a27afdd56b59dd433f62b0c372f478aee444c47bcbdfc09f4bd8a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-weaver-phone.png",
+      "sha256": "cba662fbc84315701e69243ee86847583218777f68196f33661b166a59dc1d17"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-dry-phone.png",
+      "sha256": "e90ee103f60784cd533adc035e3288d6d7e82e589505f880355fa21f4325dc9c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-drying-phone.png",
+      "sha256": "e90ee103f60784cd533adc035e3288d6d7e82e589505f880355fa21f4325dc9c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-finished-phone.png",
+      "sha256": "065ce625d9a1615beabfa3c84abacd034fed000b5723bef42e985e42dcbb9f51"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-partialWeave-phone.png",
+      "sha256": "b75042dbfd11f1471e00d5c248405e7edea237bafee98455f9f11b8fd9e0358d"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-weaving-phone.png",
+      "sha256": "9338e6677b9951efc030d9f2d5eb5944e7adff57a3975eed2c1959a0a127762b"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-woven12-phone.png",
+      "sha256": "7a4155341245ff8e5f2eadb791ad2fd70f113c5f3e91980c59ac49dd5fd6af24"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-woven8-phone.png",
+      "sha256": "537148f934965eeaa63cbe9d29fcedb8388b60ca0413b424676fde73f9d2ca34"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-agreed-phone.png",
+      "sha256": "065ce625d9a1615beabfa3c84abacd034fed000b5723bef42e985e42dcbb9f51"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-atReport-phone.png",
+      "sha256": "c24b99962d621c61f33730f11586523090d2325414c1de4c82d7058cb8749ddc"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-drying-phone.png",
+      "sha256": "cc271ca3b623ac2b6a7729785ecdf4f452501640fb18149053bdc73d2392e7e5"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-dyer-phone.png",
+      "sha256": "9aacb2debd7a4f68f6f4da79384dd26f2395a1c1fffc4412284f9a64f4c28fef"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-inspection-phone.png",
+      "sha256": "cc271ca3b623ac2b6a7729785ecdf4f452501640fb18149053bdc73d2392e7e5"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-loom-phone.png",
+      "sha256": "cf76d71f0cd44db903858ac85a5caa374407448cc7563b5ad6b3915158355207"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-order-phone.png",
+      "sha256": "015362caa60155db29556ae55be0c27680b1d73156f1a67725516fa8a6dc52aa"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-pattern-phone.png",
+      "sha256": "9561f3876ff1a5be6d57332ff667ab93783c31f57c0b8789b5c1c740ad15df95"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-remembered-phone.png",
+      "sha256": "caf2f2868b3bd199811abd5806e6e6248811f1dbd9dae1e14eadcba6d1526659"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-report-phone.png",
+      "sha256": "c24b99962d621c61f33730f11586523090d2325414c1de4c82d7058cb8749ddc"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-supplies-phone.png",
+      "sha256": "a8592b9ebf2936fc05c3ca34956419541363689ecef435058548adaed2bf41c2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-thread-phone.png",
+      "sha256": "5dcd9a719c1a27afdd56b59dd433f62b0c372f478aee444c47bcbdfc09f4bd8a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-weaver-phone.png",
+      "sha256": "cba662fbc84315701e69243ee86847583218777f68196f33661b166a59dc1d17"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-dry-phone.png",
+      "sha256": "cc271ca3b623ac2b6a7729785ecdf4f452501640fb18149053bdc73d2392e7e5"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-drying-phone.png",
+      "sha256": "cc271ca3b623ac2b6a7729785ecdf4f452501640fb18149053bdc73d2392e7e5"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-finished-phone.png",
+      "sha256": "065ce625d9a1615beabfa3c84abacd034fed000b5723bef42e985e42dcbb9f51"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-partialWeave-phone.png",
+      "sha256": "4b96a6059e1e47cf8aac379b86e9735ce7b8b84e31a732c438337beaa8425ef7"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-weaving-phone.png",
+      "sha256": "9338e6677b9951efc030d9f2d5eb5944e7adff57a3975eed2c1959a0a127762b"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-woven12-phone.png",
+      "sha256": "0799d53505768b924a0707c906115e9dae72884c69d22307dafc7a98e26f35d4"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-woven8-phone.png",
+      "sha256": "0fa4ee06d93c611cb3e01b8796bae918bd2005382803bcb4d54c1d8b2b124220"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/clothshelter-phone.png",
+      "sha256": "9596ffa01035b470db53f31163a87a7913dc7c163c023e06ff8c938a919a3f93"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyerslane-phone.png",
+      "sha256": "ecde211ebfc068c3042600befb430ad7a97cb412dcb9b04ec4c1599e3dfce31b"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyestore-phone.png",
+      "sha256": "f4b07146cd8d0acb11c5cd9cb83bae65fbaeab1145fadd4a2697143990eb637e"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weaverscourt-phone.png",
+      "sha256": "fe3b9c7d99ff515ce7b28bb8db41d3e8a8d6af19b6723c486e0fd876139f4679"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavertent-phone.png",
+      "sha256": "95c86d793595d383cd183805c0f7ed8e2f1143e674bc3f1cde5d19a8d90fda7a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavingtent-phone.png",
+      "sha256": "0e31a6ca8370db67c8aba6547f9c7ea965678ce2b95d014a01acc4596d7e4075"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-agreed-laptop.png",
+      "sha256": "53603bde802b3f5f8faeb20f0e38eff118fb38f3d2b7ccb98b6a4367f9d8fa0a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-atReport-laptop.png",
+      "sha256": "14d2bba3ec80960151ac8e52ba32dfb8479076d4565ca0bda26d4dc80ea9b2be"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-drying-laptop.png",
+      "sha256": "7dc933860cbac29f451a422a6a03f73f721d70328d088642d5f12c52db197830"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-dyer-laptop.png",
+      "sha256": "6db4accf568eb68c347c11f4fbb2b3dd7dc4f6e514dbccb1dde7a177efff051e"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-inspection-laptop.png",
+      "sha256": "7dc933860cbac29f451a422a6a03f73f721d70328d088642d5f12c52db197830"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-loom-laptop.png",
+      "sha256": "64976daac3350592f2b7e2b8b7581a1120e2ff22c290096f3a908e96905163aa"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-order-laptop.png",
+      "sha256": "a7f471c8542cf2219cf6e697a7dd53461acffe2bf32cda6141315fedc3e907e6"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-pattern-laptop.png",
+      "sha256": "c912b3839d0dfa92493ee6f8374e9e1354432b06438d2a09abce460d6eab1dfc"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-remembered-laptop.png",
+      "sha256": "2b54be11c97e09e7dc71a4370d691dc75fa4d9377870542470fb0e7f00a07217"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-report-laptop.png",
+      "sha256": "14d2bba3ec80960151ac8e52ba32dfb8479076d4565ca0bda26d4dc80ea9b2be"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-supplies-laptop.png",
+      "sha256": "0c62eeaba2c1b293bee58183faa61f46680d4ef6aed0eed1d7978f95d62d4eb8"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-thread-laptop.png",
+      "sha256": "000eb34f6ba9c787272411369b3f61c0f442831e2e029496abcef600e6c3a800"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-weaver-laptop.png",
+      "sha256": "722ffa0c65de373ab2023d9faf739112a4124a09c216f3c02aae5547b82dac26"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-dry-laptop.png",
+      "sha256": "7dc933860cbac29f451a422a6a03f73f721d70328d088642d5f12c52db197830"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-drying-laptop.png",
+      "sha256": "7dc933860cbac29f451a422a6a03f73f721d70328d088642d5f12c52db197830"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-finished-laptop.png",
+      "sha256": "64e4cd6bc41ea44bb1b71a82e8c0cc036be7e0652aba57a25791c94e6b5c4fc2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-partialWeave-laptop.png",
+      "sha256": "6089fc7255678f7db368c2945841ed8728f69c05a6000c3b0fd2a513634a7d63"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-weaving-laptop.png",
+      "sha256": "0772946a45ccc3d52967b119804693510bd76e9860400864eaaceca6baf22819"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-woven12-laptop.png",
+      "sha256": "d33b432a18788ac14e6459c3f64d7e5ec4eec5e3ee2de99c54c34f3760443a80"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-woven8-laptop.png",
+      "sha256": "77da47c5f0be63fda27c669d75c9e491d3844a472d4de27aa838c21524510518"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-agreed-laptop.png",
+      "sha256": "53603bde802b3f5f8faeb20f0e38eff118fb38f3d2b7ccb98b6a4367f9d8fa0a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-atReport-laptop.png",
+      "sha256": "14d2bba3ec80960151ac8e52ba32dfb8479076d4565ca0bda26d4dc80ea9b2be"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-drying-laptop.png",
+      "sha256": "8da54b8fb59e517c41289cb2580551d7c71774bc255c1f4854877a7c9ee91697"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-dyer-laptop.png",
+      "sha256": "6db4accf568eb68c347c11f4fbb2b3dd7dc4f6e514dbccb1dde7a177efff051e"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-inspection-laptop.png",
+      "sha256": "8da54b8fb59e517c41289cb2580551d7c71774bc255c1f4854877a7c9ee91697"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-loom-laptop.png",
+      "sha256": "3a7d98593350d49e2a698d3e90cdfe3f2f61d44c0265b3251df3d28be76aec91"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-order-laptop.png",
+      "sha256": "a7f471c8542cf2219cf6e697a7dd53461acffe2bf32cda6141315fedc3e907e6"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-pattern-laptop.png",
+      "sha256": "c912b3839d0dfa92493ee6f8374e9e1354432b06438d2a09abce460d6eab1dfc"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-remembered-laptop.png",
+      "sha256": "2b54be11c97e09e7dc71a4370d691dc75fa4d9377870542470fb0e7f00a07217"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-report-laptop.png",
+      "sha256": "14d2bba3ec80960151ac8e52ba32dfb8479076d4565ca0bda26d4dc80ea9b2be"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-supplies-laptop.png",
+      "sha256": "0c62eeaba2c1b293bee58183faa61f46680d4ef6aed0eed1d7978f95d62d4eb8"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-thread-laptop.png",
+      "sha256": "000eb34f6ba9c787272411369b3f61c0f442831e2e029496abcef600e6c3a800"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-weaver-laptop.png",
+      "sha256": "722ffa0c65de373ab2023d9faf739112a4124a09c216f3c02aae5547b82dac26"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-dry-laptop.png",
+      "sha256": "8da54b8fb59e517c41289cb2580551d7c71774bc255c1f4854877a7c9ee91697"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-drying-laptop.png",
+      "sha256": "8da54b8fb59e517c41289cb2580551d7c71774bc255c1f4854877a7c9ee91697"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-finished-laptop.png",
+      "sha256": "e8fa185bd98b3b38a497c993b9393feda2a5b0b4fa320b0c05d5aee8d3e3277f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-partialWeave-laptop.png",
+      "sha256": "aa60527f1380c8faf5a032502f839cb679abc7b702add9120bf84c6742d2a372"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-weaving-laptop.png",
+      "sha256": "0772946a45ccc3d52967b119804693510bd76e9860400864eaaceca6baf22819"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-woven12-laptop.png",
+      "sha256": "74b64a3f4acb196ed95ab103a8298c9ae1e6c5d3b1442b2606f234c63a7d8216"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-woven8-laptop.png",
+      "sha256": "afbbfdc7e7783ec4f204d5a53d2eb2085b7fa64bef4a690001eeaf10e24dfb1f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/clothshelter-laptop.png",
+      "sha256": "5df29dbbf5891f1c18e2880dd3504749e6b2713f7fb65836c577f4018f932f94"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyerslane-laptop.png",
+      "sha256": "5b5ef2b381f910edc2a22cb6bba36387c9cebf5b1034971ced871524a6cc3fa4"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyestore-laptop.png",
+      "sha256": "9666e2486d99a2dfc6f86e300caf801e4fb9c2aae115f2561be3dd2b1ff2fb4e"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weaverscourt-laptop.png",
+      "sha256": "452ffe6a55a075cc4413785416d3957919ed83f145b3989989847b7915ecf08b"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavertent-laptop.png",
+      "sha256": "78bdd7b2cd5fd478c4261085f3cd62d4e31cea6e0573522e3e58e7766beca3d4"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavingtent-laptop.png",
+      "sha256": "dd0c80aa2ff56091c14f2f09ed0d8edae0ef65770f6160285fd3be54d01014a7"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-agreed-monitor.png",
+      "sha256": "5fc8b7c3854574c366af0108a2b875f871b7963cfd012d00c8353abc059ea41c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-atReport-monitor.png",
+      "sha256": "9ae81d18545b752a66c5ea812a0c3b0b0cccb724da144e3dda2fa0ead4bfe2f2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-drying-monitor.png",
+      "sha256": "44f9277d8a49b93793cd725e118120653d84ff6d916ce391e31d480b8630ffc9"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-dyer-monitor.png",
+      "sha256": "cc1f38a360352afe81aee59e489f3d92d348f08263b54fe30a813dbff35f177f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-inspection-monitor.png",
+      "sha256": "44f9277d8a49b93793cd725e118120653d84ff6d916ce391e31d480b8630ffc9"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-loom-monitor.png",
+      "sha256": "93deafbfd9f685def5e434ec4c7bdd470ab9c612dfc0ae534d771dabcb35d544"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-order-monitor.png",
+      "sha256": "46d00fec999f13ab6954b39e8495b9c61bdf320bffb8ac775b13d03484eeecc3"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-pattern-monitor.png",
+      "sha256": "35aa32ad09341fc1fd22cd0d05705923b26512b3c4040d770f0615aa6b3d4912"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-remembered-monitor.png",
+      "sha256": "93c1f81d5364ee5d2f9d03c05bfc0e602cbe1ab1db14e05adc9b6d52a767d4f1"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-report-monitor.png",
+      "sha256": "9ae81d18545b752a66c5ea812a0c3b0b0cccb724da144e3dda2fa0ead4bfe2f2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-supplies-monitor.png",
+      "sha256": "52e4d60b04889588d17b06c970776b345a8009c090e5c6bb359ced0416157c97"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-thread-monitor.png",
+      "sha256": "404be022ce075f10058cdd4d5682b5dda0f6e39b3bbb74eafeaed1578693cd41"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-demo-weaver-monitor.png",
+      "sha256": "74d4d07f3c3c6c221d44ef79140faeb7c4fc72c8a28aa8482b9059b9d8658b0f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-dry-monitor.png",
+      "sha256": "44f9277d8a49b93793cd725e118120653d84ff6d916ce391e31d480b8630ffc9"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-drying-monitor.png",
+      "sha256": "44f9277d8a49b93793cd725e118120653d84ff6d916ce391e31d480b8630ffc9"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-finished-monitor.png",
+      "sha256": "44c10444ee2c90cddf7263df6beb653f147a45454b3874a96a66d30bfc4f0b55"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-partialWeave-monitor.png",
+      "sha256": "8da4b4913944fd30b000a21ccde85aefbdbdf7a641e5bfb9f82bd47fa118585c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-weaving-monitor.png",
+      "sha256": "8d8edcb297f7fe5efdb20de25516c63a49d84e36fcfb90d2689e01b99959e0e9"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-woven12-monitor.png",
+      "sha256": "ceced9bcadcfac150d695eb756246eb840196d305c14c8952cec2a59e70c3d15"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-checks-woven8-monitor.png",
+      "sha256": "929170191225896adc52a3773592d957a00a766f1351d1b9deb99ae802501473"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-agreed-monitor.png",
+      "sha256": "5fc8b7c3854574c366af0108a2b875f871b7963cfd012d00c8353abc059ea41c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-atReport-monitor.png",
+      "sha256": "9ae81d18545b752a66c5ea812a0c3b0b0cccb724da144e3dda2fa0ead4bfe2f2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-drying-monitor.png",
+      "sha256": "b9157b8906de412c5d3da900ecd5431adaef4f8f6454c248a6c4d132f0e14398"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-dyer-monitor.png",
+      "sha256": "cc1f38a360352afe81aee59e489f3d92d348f08263b54fe30a813dbff35f177f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-inspection-monitor.png",
+      "sha256": "b9157b8906de412c5d3da900ecd5431adaef4f8f6454c248a6c4d132f0e14398"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-loom-monitor.png",
+      "sha256": "4802c247ee07920a7752649f06532a2e3aba52230bab72549e0937b8bbab7109"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-order-monitor.png",
+      "sha256": "46d00fec999f13ab6954b39e8495b9c61bdf320bffb8ac775b13d03484eeecc3"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-pattern-monitor.png",
+      "sha256": "35aa32ad09341fc1fd22cd0d05705923b26512b3c4040d770f0615aa6b3d4912"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-remembered-monitor.png",
+      "sha256": "1addaf24d027c51718d0e5dd61b48433efc37098b910a476095c585447c59075"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-report-monitor.png",
+      "sha256": "9ae81d18545b752a66c5ea812a0c3b0b0cccb724da144e3dda2fa0ead4bfe2f2"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-supplies-monitor.png",
+      "sha256": "52e4d60b04889588d17b06c970776b345a8009c090e5c6bb359ced0416157c97"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-thread-monitor.png",
+      "sha256": "404be022ce075f10058cdd4d5682b5dda0f6e39b3bbb74eafeaed1578693cd41"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-demo-weaver-monitor.png",
+      "sha256": "74d4d07f3c3c6c221d44ef79140faeb7c4fc72c8a28aa8482b9059b9d8658b0f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-dry-monitor.png",
+      "sha256": "b9157b8906de412c5d3da900ecd5431adaef4f8f6454c248a6c4d132f0e14398"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-drying-monitor.png",
+      "sha256": "b9157b8906de412c5d3da900ecd5431adaef4f8f6454c248a6c4d132f0e14398"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-finished-monitor.png",
+      "sha256": "599182fb7ca0a10b43072c3e13ace15c6ad5ba548c4ea02c4b5dfa4c9ae004e7"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-partialWeave-monitor.png",
+      "sha256": "a381927f915c10c96c79dfaeee0753abc635b2d981ef9793a40dd9020b08b3af"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-weaving-monitor.png",
+      "sha256": "8d8edcb297f7fe5efdb20de25516c63a49d84e36fcfb90d2689e01b99959e0e9"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-woven12-monitor.png",
+      "sha256": "e3a80acc634772b5b0f0f489866af2ffca4656cc97a15b30ba0c1f13839f798c"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/camp-weavers-stripes-woven8-monitor.png",
+      "sha256": "665aa74f4b41a0a687e38859d914de7098e3b9469a9403228b724d3a9385212a"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/clothshelter-monitor.png",
+      "sha256": "3a0ee2b5089549ea8ad6682e57c2ab33e7125ea54b640dd25a13633f25b99c2f"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyerslane-monitor.png",
+      "sha256": "5692fc6f65625b4394e2e520a99e528a14f08488ec0b0d8f232ee54094888cb0"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyestore-monitor.png",
+      "sha256": "0f6ae049a89bf0dd48d2cd08c0d79ab757c1029c4de759e009b1c96a37b759da"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weaverscourt-monitor.png",
+      "sha256": "7b76d0857075201215e2489a1f1005060c1e4932667c666aee91a37b09fdb22d"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavertent-monitor.png",
+      "sha256": "72ae4b22d2b7cdf30e4f34178de8fa0bb257f85408b8b3f2527136a5acb9e4a7"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavingtent-monitor.png",
+      "sha256": "78d54376b0b4e7b6e83fc07e8f02aa38a9cd92d4f197c079dab3c96b59d0c7e7"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/clothshelter-full.png",
+      "sha256": "7222a7defbe2a8d272de23802894c1e065d513a67598f02cf8b4096b64577022"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyerslane-full.png",
+      "sha256": "74b45d87ff3fbafbd6d1af8cc73fceadab8339a1cf4bf007308f60b6827c7ab8"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/dyestore-full.png",
+      "sha256": "3f3cd80ee3f638ee349ad499bcd4e0eb05df1d9f83c7f3415bf4746b013cb188"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weaverscourt-full.png",
+      "sha256": "b8fff58656471c26c3a6766adc4f33bd67db52b1edc3a7a296c555a17ebadec0"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavertent-full.png",
+      "sha256": "17f0295d94f57c5a5887c518b0e770b9a70d9ca5ebcf721048d8df898bae0d79"
+    },
+    {
+      "file": "docs/stills-complete-opening/png/weavingtent-full.png",
+      "sha256": "6e6d5d30a7719760252feff9cb567894f5bfb58585f0e83fde7a6b4b3846f18a"
+    }
+  ],
+  "boards": [
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-0.png",
+      "sha256": "a5768a260c0377229b0f7c84aed241dfce213568a55770cc295fe7afcd2c0591"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-1.png",
+      "sha256": "8d21d9def58ef2db497ee55891256bfc3ab5a4084938b05849f8079c81380d12"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-2.png",
+      "sha256": "0577f792207c5e4fa8626200aa44a6f217da4f5030d4d1a6cb40173287194c70"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-3.png",
+      "sha256": "464150b40ae801f348dcf7b611b0bd9af1eb80003b607b5b3c87313b2fb14c6f"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-4.png",
+      "sha256": "d23928cc9a1b8316e79b3d75976962f35d653fa4291fd6b3a592bb592ee8fb9c"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-5.png",
+      "sha256": "c4358a3be0740ad9266eef56b6aeea08a9e4e1442a49ae0974b79e393614feae"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-6.png",
+      "sha256": "b76298fe5235d33c3c5440d769788f58de558ef95a4f80f867ca5660daf49eb1"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/phone-7.png",
+      "sha256": "327f9e7b0f5854bf22ef18cc0215e04cfb165d692826864e4da154b8d462ed04"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/laptop-0.png",
+      "sha256": "30f9050b866081475f859dc5c3b8c327a7b2aee3d0af1d0f2ef74d90d77dba9a"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/laptop-1.png",
+      "sha256": "52e01cdcb23ec0ee7d9c9d38a53a46d24650d9860b695110b013d414f765994c"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/laptop-2.png",
+      "sha256": "d3addf3ba9c5186e480d5031d1e4ded01e2b4fbac2faa3422a99f394a8e7a824"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/monitor-0.png",
+      "sha256": "84c737c91e298d0558e1b1a66807d0467750ca582cfa1e7a086961bd614d78db"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/monitor-1.png",
+      "sha256": "c992c5ac95d0f3ed83b00ce813f9477d5f5155dbdb564e00da69c7613bc8e052"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/monitor-2.png",
+      "sha256": "b5ae359089bde9d946f6dce12af169f10231719d70f4d474c9f8465b7803ce5d"
+    },
+    {
+      "path": "/tmp/gogo-weavers-current-contact/full-0.png",
+      "sha256": "728d3142c444ae8c52551169f51f2287a62e531bac40f8e7a566b2d8365e18e0"
+    }
+  ],
+  "preservation": {
+    "baselineFiles": 3665,
+    "identical": 3662,
+    "changed": [
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "public/assets/opening/placements.json"
+    ],
+    "allEarlier967MainViewsAndVoicesAndOwnerRecordsAndThreeWeaversStudiesUnchanged": true
+  },
+  "releaseReady": false
+}

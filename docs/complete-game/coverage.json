@@ -269,10 +269,19 @@
         "nativeTrial": "campWeavers",
         "publicChapterPresets": 22,
         "publicFirstReplies": 2,
-        "publicFullJourneys": 0,
+        "publicFullJourneys": 2,
         "normalLearnerJourneys": 0,
         "humanReview": "pending",
-        "releaseReady": false
+        "releaseReady": false,
+        "publicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+        "publicComparisonsPerJourney": 5,
+        "publicReturnsPerJourney": 6,
+        "currentMainViewsInspected": 144,
+        "normalProfiles": {
+          "reader": "pending",
+          "letters": "pending",
+          "beginner": "pending"
+        }
       }
     },
     {
@@ -1894,7 +1903,7 @@
     "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:weavers"
     ],
-    "runtime": "170 registered native places. Weavers has connected lessons, work, saves, trial and Herds road; all 22 public demo presets and both first replies/reloads pass. Complete public work/route and all three normal Weavers continuations remain pending. Earlier Welcome/Herds/Farmland proofs remain historical snapshots. The full game and human review remain unfinished.",
+    "runtime": "170 registered native places. Both complete Weavers public demo stories pass actual models, finite work, partial reloads, comparisons, all six returns, trials, scoped reset and Herds road walking. All three same-profile normal Weavers continuations remain pending. Earlier public chapter/audio and Camp/Farmland proofs remain historical snapshots; the full game and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7658,15 +7667,24 @@
       "nativeTrial": "campWeavers",
       "publicChapterPresets": 22,
       "publicFirstReplies": 2,
-      "publicFullJourneys": 0,
+      "publicFullJourneys": 2,
       "normalLearnerJourneys": 0,
       "humanReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "publicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+      "publicComparisonsPerJourney": 5,
+      "publicReturnsPerJourney": 6,
+      "currentMainViewsInspected": 144,
+      "normalProfiles": {
+        "reader": "pending",
+        "letters": "pending",
+        "beginner": "pending"
+      }
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "170 registered native places. Weavers has connected lessons, work, saves, trial and Herds road; all 22 public demo presets and both first replies/reloads pass. Complete public work/route and all three normal Weavers continuations remain pending. Earlier Welcome/Herds/Farmland proofs remain historical snapshots. The full game and human review remain unfinished.",
+    "campaignIntegration": "170 registered native places. Both complete Weavers public demo stories pass actual models, finite work, partial reloads, comparisons, all six returns, trials, scoped reset and Herds road walking. All three same-profile normal Weavers continuations remain pending. Earlier public chapter/audio and Camp/Farmland proofs remain historical snapshots; the full game and human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

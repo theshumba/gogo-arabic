@@ -16,6 +16,7 @@ import styles from './OpeningWorld.module.css';
 const names=Object.fromEntries(BEDOUIN_WEAVERS_CAST.map(([id,name])=>[id,name]));
 export default function BedouinWeaversMoment({moment,audio,onClose}){
  const dispatch=useDispatch(),opening=useSelector(s=>s.opening),s=useSelector(s=>s.oasisJourney.campWeavers||freshBedouinWeavers());
+ const facts=useSelector(s=>IS_DEMO?s.demo.opening.facts:s.opening.facts);
  const [word,setWord]=useState(null),[speech,setSpeech]=useState(null),[trial,setTrial]=useState(Boolean(moment.trial)),[note,setNote]=useState(''),[busy,setBusy]=useState(false);
  const alive=useRef(true),locked=useRef(false),c=bedouinWeaversConversation(s),spec=bedouinWeaversTurn(s);
  useEffect(()=>{alive.current=true;return()=>{alive.current=false;audio.stop();};},[audio]);
@@ -29,7 +30,7 @@ export default function BedouinWeaversMoment({moment,audio,onClose}){
  const skip=(id,answer)=><div data-weavers-check={id}><DemoCheckActions checkId={`campWeavers:${id}`} answer={answer} onContinue={()=>call('skip',{id})} onSkip={()=>call('skip',{id})} /></div>;
  const back=<><p role="status">{note}</p><button disabled={busy} onClick={onClose}>Back to the cloth route</button></>;
  const local=BEDOUIN_WEAVERS_STUDY[moment.study||moment.map],role=Object.keys(WEAVERS_RETURNS).find(id=>WEAVERS_RETURNS[id]===moment.id);
- const objective=<p>{bedouinWeaversObjective(moment.map,s)}</p>;
+ const objective=<p>{bedouinWeaversObjective(moment.map,s,facts)}</p>;
  const request=s.variant&&<p data-weavers-request>{bedouinWeaversRequest(s).brief}</p>;
  const change=s.variant&&s.work.phase==='idle'&&moment.id==='munimcoordinator'&&<button data-weavers-change disabled={busy} onClick={()=>call('change-order',{variant:s.variant==='stripes'?'checks':'stripes',revision:s.revision})}>Ask for the other cloth request</button>;
  if(word)return <NativeWord key={word} id={word} scope="campWeavers" map={moment.map} audio={audio} onClose={()=>setWord(null)} />;
