@@ -9491,11 +9491,16 @@
       "arabicTask": "seasons",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-controls-connected; public-demo-passed; normal-profiles-and-human-review-pending",
+      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/orchard.js",
       "save": "oasisJourney.orchard",
       "evidence": "docs/complete-game/orchard-build-evidence.json",
-      "storyPlayable": true
+      "storyPlayable": true,
+      "normalProfileEvidence": [
+        "docs/complete-game/orchard-reader-evidence.json",
+        "docs/complete-game/orchard-letters-evidence.json",
+        "docs/complete-game/orchard-beginner-evidence.json"
+      ]
     },
     {
       "id": "farmland:animals:trial",
@@ -9525,7 +9530,12 @@
       "arabicTask": "roots and word families",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "story-and-lexical-groundwork; scenes-controls-audio-review-pending",
+      "nativeSource": "src/data/oasis/animalCare.js",
+      "curriculumSource": "src/data/oasis/animalCareCurriculum.js",
+      "save": "oasisJourney.animalCare",
+      "evidence": "docs/complete-game/animal-care-groundwork-evidence.json",
+      "storyPlayable": false
     },
     {
       "id": "farmland:workshops:trial",

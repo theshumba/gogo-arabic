@@ -1,0 +1,65 @@
+{
+  "scope": "Story/lexical groundwork and additive save validation only; no playable district claim",
+  "parentCheckpoint": "fac6696557c80b1624f6036f0797e5cd0652d705",
+  "recordedAt": "2026-10-08T08:10:56.303600+00:00",
+  "sourceHashes": {
+    "src/data/oasis/animalCare.js": "4adf107a0dd5383ce9dadb09896bb95a95ddab9f8ea665ea08ae4f5a9f534805",
+    "src/data/oasis/animalCareCurriculum.js": "ffcfe05c59666cda557d21539e20df05855207c8fade958e14b9742a9d8636e3",
+    "src/data/oasis/journey.js": "4b3aefe14d703aee38289b11ee7e1e3ebd06b69be7e847d166b83f20f128339b",
+    "src/data/__tests__/animalCare.test.js": "c42c999db232645e5130d0a252d97887b0f3a0085251513d0e09bb3060eb5458",
+    "docs/complete-game/animal-care-content-draft.json": "a80d70ca36e19e726f485f136762266578e82e676572a6dd4f9b2ff0e00060ac"
+  },
+  "candidateWords": 10,
+  "unchangedReusedWords": 10,
+  "draftBank": 20,
+  "originalDialogueModels": 28,
+  "candidateWordsRegistered": false,
+  "newVoiceGenerated": false,
+  "newPlacesConnected": false,
+  "playerControlsConnected": false,
+  "normalForwardGateConnected": false,
+  "newArtOrCastGenerated": false,
+  "sharedStillsRendered": false,
+  "normalOrDemoBrowserJourneyRecorded": false,
+  "runtimeWordCountUnchanged": 309,
+  "developmentModelCountUnchanged": 691,
+  "nativeDistrictTrialCountUnchanged": 21,
+  "existingConnectedPlacesUnchanged": 134,
+  "validatedAdditiveSave": "oasisJourney.animalCare; omitted older leaf defaults without replacing prior work",
+  "checks": {
+    "animalCare": 20,
+    "total": 117,
+    "files": 7,
+    "exitCode": 0,
+    "testLogSha256": "1d74eee58e31cf2c9b602b98de51403a81801f67402cbde44a3337ca711b2d30"
+  },
+  "rootBuild": {
+    "id": "35a434dcefcc",
+    "precacheFiles": 3713,
+    "exitCode": 0,
+    "logSha256": "0e10faa5d9ee7de9f96a7f1daabca92c6309a7dafa4fd12a0ee114f686dd6bac",
+    "pagesBuildOrBrowserProof": false,
+    "knownWarnings": "large legacy chunks and existing mixed audioConfig imports"
+  },
+  "resources": {
+    "lexicalSource": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "rawLexicalRecords": "private; not bundled",
+    "privateLexicalInspectionSha256": "2aa3c06e452d0a1e87e4b310627cb1071825575da06937b135a3074d4ccee5c8",
+    "kenmiSheetsInspected": [
+      "public/assets/kenmi/base/animals/sheep/sheep-01.png",
+      "public/assets/kenmi/base/animals/cow/cow-01.png"
+    ],
+    "nativeFrameCutsAndFootprintsReady": false,
+    "licenceCaveat": "existing Kenmi record retains web-game-use confirmation; no new clearance inferred",
+    "ownerTasteOrFixRecordModified": false,
+    "newDownloadPurchasePaidVoice": false
+  },
+  "stock": "one of two fictional water jars and one repair kit consumed once by canonical keeper collection; wrong source/site/supply preserves cargo",
+  "review": {
+    "language": "pending",
+    "audio": "unbuilt",
+    "ownerScenes": "unbuilt",
+    "learnerDurationTransfer": "pending",
+    "releaseReady": false
+  }
+}

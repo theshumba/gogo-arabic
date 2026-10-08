@@ -1,0 +1,377 @@
+{
+  "status": "inspected lexical draft; unregistered, unvoiced and not playable",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "words": {
+    "raai": {
+      "ar": "رَاعٍ",
+      "tr": "rāʿin",
+      "en": "herder",
+      "icon": "animal-care-raai",
+      "source": "inspected local Kaikki selected form/sense, lemma راع; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "راع",
+        "partOfSpeech": "noun",
+        "inspectedForm": "رَاعٍ",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "herder",
+        "teachingEnding": "authored fully vowelled nominative teaching form"
+      }
+    },
+    "maraa": {
+      "ar": "مَرْعًى",
+      "tr": "marʿā",
+      "en": "pasture",
+      "icon": "animal-care-maraa",
+      "source": "inspected local Kaikki selected form/sense, lemma مرعى; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مرعى",
+        "partOfSpeech": "noun",
+        "inspectedForm": "مَرْعًى",
+        "tags": [
+          "canonical",
+          "masculine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "pasture",
+        "teachingEnding": "authored fully vowelled nominative teaching form"
+      }
+    },
+    "riaya": {
+      "ar": "رِعَايَةٌ",
+      "tr": "riʿāya",
+      "en": "care",
+      "icon": "animal-care-riaya",
+      "source": "inspected local Kaikki selected form/sense, lemma رعاية; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "رعاية",
+        "partOfSpeech": "noun",
+        "inspectedForm": "رِعايَة",
+        "tags": [
+          "canonical",
+          "feminine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "care",
+        "teachingEnding": "authored fully vowelled nominative teaching form"
+      }
+    },
+    "araa": {
+      "ar": "أَرْعَى",
+      "tr": "arʿā",
+      "en": "I tend",
+      "icon": "animal-care-araa",
+      "source": "inspected local Kaikki selected form/sense, lemma رعى; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "رعى",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أَرْعَى",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "I tend",
+        "teachingEnding": "inspected conjugation"
+      }
+    },
+    "ghanam": {
+      "ar": "غَنَمٌ",
+      "tr": "ghanam",
+      "en": "sheep (collective)",
+      "icon": "animal-care-ghanam",
+      "source": "inspected local Kaikki selected form/sense, lemma غنم; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "غنم",
+        "partOfSpeech": "noun",
+        "inspectedForm": "غَنَم",
+        "tags": [
+          "canonical",
+          "feminine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "sheep (collective)",
+        "teachingEnding": "authored fully vowelled nominative teaching form"
+      }
+    },
+    "baqara": {
+      "ar": "بَقَرَةٌ",
+      "tr": "baqara",
+      "en": "cow",
+      "icon": "animal-care-baqara",
+      "source": "inspected local Kaikki selected form/sense, lemma بقرة; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "بقرة",
+        "partOfSpeech": "noun",
+        "inspectedForm": "بَقَرَة",
+        "tags": [
+          "canonical",
+          "feminine"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "cow",
+        "teachingEnding": "authored fully vowelled nominative teaching form"
+      }
+    },
+    "uslih": {
+      "ar": "أُصْلِحُ",
+      "tr": "uṣliḥu",
+      "en": "I repair",
+      "icon": "animal-care-uslih",
+      "source": "inspected local Kaikki selected form/sense, lemma أصلح; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "أصلح",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أُصْلِحُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "I repair",
+        "teachingEnding": "inspected conjugation"
+      }
+    },
+    "ulahiz": {
+      "ar": "أُلَاحِظُ",
+      "tr": "ulāḥiẓu",
+      "en": "I observe",
+      "icon": "animal-care-ulahiz",
+      "source": "inspected local Kaikki selected form/sense, lemma لاحظ; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "لاحظ",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أُلَاحِظُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 1,
+        "senseSelection": "I observe",
+        "teachingEnding": "inspected conjugation"
+      }
+    },
+    "uballigh": {
+      "ar": "أُبَلِّغُ",
+      "tr": "uballighu",
+      "en": "I report",
+      "icon": "animal-care-uballigh",
+      "source": "inspected local Kaikki selected form/sense, lemma بلغ; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "بلغ",
+        "partOfSpeech": "verb",
+        "inspectedForm": "أُبَلِّغُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "selectedSenseIndex": 1,
+        "senseSelection": "I report",
+        "teachingEnding": "inspected conjugation"
+      }
+    },
+    "muslah": {
+      "ar": "مُصْلَحٌ",
+      "tr": "muṣlaḥ",
+      "en": "repaired",
+      "icon": "animal-care-muslah",
+      "source": "inspected local Kaikki selected form/sense, lemma أصلح; docs/complete-game/animal-care-content-draft.json",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "أصلح",
+        "partOfSpeech": "verb",
+        "inspectedForm": "مُصْلَح",
+        "tags": [
+          "participle",
+          "passive"
+        ],
+        "selectedSenseIndex": 0,
+        "senseSelection": "repaired",
+        "teachingEnding": "inspected conjugation"
+      }
+    }
+  },
+  "reusedWords": {
+    "maa": {
+      "ar": "مَاءٌ",
+      "tr": "māʾ",
+      "en": "water",
+      "icon": "waterjar",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "bab": {
+      "ar": "بَابٌ",
+      "tr": "bāb",
+      "en": "door",
+      "icon": "door",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "jamal": {
+      "ar": "جَمَلٌ",
+      "tr": "jamal",
+      "en": "camel",
+      "icon": "camel",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "tibn": {
+      "ar": "تِبْنٌ",
+      "tr": "tibn",
+      "en": "straw",
+      "icon": "straw",
+      "source": "docs/learning-journey/letter-path.json:steps[6]",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "hisan": {
+      "ar": "حِصَانٌ",
+      "tr": "ḥiṣān",
+      "en": "horse",
+      "icon": "caravan-horse",
+      "source": "src/data/vocabulary.json#horse_1; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "habl": {
+      "ar": "حَبْلٌ",
+      "tr": "ḥabl",
+      "en": "rope",
+      "icon": "caravan-rope",
+      "source": "src/data/vocabulary.json#weak_1.exampleSentence; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "hawd": {
+      "ar": "حَوْضٌ",
+      "tr": "ḥawḍ",
+      "en": "basin",
+      "icon": "canal-hawd",
+      "source": "inspected local Kaikki form or noun sense, lemma حوض; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "maksur": {
+      "ar": "مَكْسُورٌ",
+      "tr": "maksūr",
+      "en": "broken",
+      "icon": "makers-maksur",
+      "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "islah": {
+      "ar": "إِصْلَاحٌ",
+      "tr": "iṣlāḥ",
+      "en": "repair",
+      "icon": "makers-islah",
+      "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/craft-streets.md",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    },
+    "naqis": {
+      "ar": "نَاقِصٌ",
+      "tr": "nāqiṣ",
+      "en": "incomplete",
+      "icon": "archives-incomplete",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma ناقص; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review",
+      "reuseRule": "unchanged definition, icon, voice and actual lesson evidence"
+    }
+  },
+  "wordBank": [
+    "raai",
+    "maraa",
+    "riaya",
+    "araa",
+    "ghanam",
+    "baqara",
+    "uslih",
+    "ulahiz",
+    "uballigh",
+    "muslah",
+    "maa",
+    "bab",
+    "jamal",
+    "tibn",
+    "hisan",
+    "habl",
+    "hawd",
+    "maksur",
+    "islah",
+    "naqis"
+  ],
+  "wordFamilies": [
+    {
+      "root": [
+        "ر",
+        "ع",
+        "ي"
+      ],
+      "words": [
+        "raai",
+        "maraa",
+        "riaya",
+        "araa"
+      ],
+      "evidence": "local selected noun derivations explicitly refer to رَعَى; selected tending sense, not the unrelated راع verb",
+      "lesson": "Compare person, place, care and action through supported complete words. This does not teach a universal root-to-meaning rule."
+    },
+    {
+      "root": [
+        "ص",
+        "ل",
+        "ح"
+      ],
+      "words": [
+        "islah",
+        "uslih",
+        "muslah"
+      ],
+      "evidence": "existing repair noun and selected form-IV active first-person indicative/passive participle",
+      "lesson": "Compare repair as a noun, I repair as an action and repaired as a result in complete supported examples."
+    }
+  ],
+  "semanticConstraints": [
+    "Sheep is collective and never counts individual sheep. Cow is singular feminine; adjective agreement remains explicitly modelled.",
+    "Herder selects رَاعٍ noun; exclude unrelated راع verb.",
+    "I report selects form II أُبَلِّغُ, not form-I I reach.",
+    "I repair selects form IV أُصْلِحُ, not first-person forms of صلح or form II.",
+    "Repaired selects passive مُصْلَح, not active مُصْلِح.",
+    "Problems concern visible fictional trough/gate conditions; no veterinary diagnosis, treatment, feeding amounts or safety procedure.",
+    "All root-family lessons and original dialogue await qualified/native review."
+  ],
+  "privateInspectionSha256": "2aa3c06e452d0a1e87e4b310627cb1071825575da06937b135a3074d4ccee5c8",
+  "currentNativeDefinitionsUnchanged": 309,
+  "nativeReviewedWords": 0
+}

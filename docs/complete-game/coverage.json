@@ -4908,6 +4908,25 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "animalCareGroundwork": {
+      "story": "src/data/oasis/animalCare.js",
+      "curriculum": "src/data/oasis/animalCareCurriculum.js",
+      "save": "validated additive oasisJourney.animalCare; older backups default it",
+      "storyStateTests": 20,
+      "draftDistrictWords": 20,
+      "candidateNewDefinitions": 10,
+      "unchangedReusedDefinitions": 10,
+      "originalDialogueModels": 28,
+      "nativeWordsRegistered": false,
+      "voiceClipsGenerated": false,
+      "controlsConnected": false,
+      "normalRouteConnected": false,
+      "newSceneDefinitions": false,
+      "browserJourneyRecorded": false,
+      "evidence": "docs/complete-game/animal-care-groundwork-evidence.json",
+      "reviewedWords": 0,
+      "releaseReady": false
+    },
     "orchardConstruction": {
       "source": "src/data/oasis/orchardPlaces.js",
       "artBuilder": "scripts/build-orchard-assets.py",
