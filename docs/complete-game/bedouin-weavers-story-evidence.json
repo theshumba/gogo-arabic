@@ -1,0 +1,324 @@
+{
+  "status": "isolated bounded story and actual worker source exercise; not registered or playable",
+  "sourceScenesIncludingConstruction": 170,
+  "runtimeRegisteredScenes": 164,
+  "registeredWeaversScenes": 0,
+  "registeredDefinitionsAdded": 0,
+  "registeredModelsAdded": 0,
+  "registeredAudioAdded": 0,
+  "registeredTrialsAdded": 0,
+  "parentSaveFieldsAdded": 0,
+  "lexicalDeclarations": 12,
+  "knownReuses": 8,
+  "originalAuthoredModels": 47,
+  "languageReviewBundle": "docs/complete-game/bedouin-weavers-language-review.json",
+  "exactRetainedLexicalRecordsRechecked": 12,
+  "dictionarySha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "story": {
+    "conversations": 6,
+    "correctRepliesPerNormalBranch": 25,
+    "requiredReplays": 5,
+    "familiarWrites": {
+      "reader": 6,
+      "letters": 6,
+      "beginner": 0
+    },
+    "comparisons": 5,
+    "rememberedReturns": 6,
+    "changeUnstartedOrder": true,
+    "attemptBound": 64,
+    "oldDesignRevisionRetained": true,
+    "staleCallbacksRejected": true,
+    "rawInputOrSpeakingScoresSaved": false,
+    "workerTripUsesActualCanonicalStoryAgreement": true,
+    "finalReportRequiresConversationAndActualReturn": true
+  },
+  "branches": {
+    "reader-stripes": {
+      "ticks": 2865,
+      "correctReplies": 25,
+      "writtenReplies": 6,
+      "wrongReplies": 6,
+      "repetitions": 5,
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "coordinator",
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host"
+      ],
+      "revision": 2,
+      "earlierRevisionAttempts": 2,
+      "restoreCount": 15
+    },
+    "reader-checks": {
+      "ticks": 2241,
+      "correctReplies": 25,
+      "writtenReplies": 6,
+      "wrongReplies": 6,
+      "repetitions": 5,
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "coordinator",
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host"
+      ],
+      "revision": 2,
+      "earlierRevisionAttempts": 2,
+      "restoreCount": 15
+    },
+    "letters-stripes": {
+      "ticks": 2865,
+      "correctReplies": 25,
+      "writtenReplies": 6,
+      "wrongReplies": 6,
+      "repetitions": 5,
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "coordinator",
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host"
+      ],
+      "revision": 2,
+      "earlierRevisionAttempts": 2,
+      "restoreCount": 15
+    },
+    "letters-checks": {
+      "ticks": 2241,
+      "correctReplies": 25,
+      "writtenReplies": 6,
+      "wrongReplies": 6,
+      "repetitions": 5,
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "coordinator",
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host"
+      ],
+      "revision": 2,
+      "earlierRevisionAttempts": 2,
+      "restoreCount": 15
+    },
+    "beginner-stripes": {
+      "ticks": 2865,
+      "correctReplies": 25,
+      "writtenReplies": 0,
+      "wrongReplies": 6,
+      "repetitions": 5,
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "coordinator",
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host"
+      ],
+      "revision": 2,
+      "earlierRevisionAttempts": 2,
+      "restoreCount": 15
+    },
+    "beginner-checks": {
+      "ticks": 2241,
+      "correctReplies": 25,
+      "writtenReplies": 0,
+      "wrongReplies": 6,
+      "repetitions": 5,
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "coordinator",
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host"
+      ],
+      "revision": 2,
+      "earlierRevisionAttempts": 2,
+      "restoreCount": 15
+    },
+    "demo-stripes": {
+      "ticks": 2865,
+      "normalAttempts": 0,
+      "normalPractised": 0,
+      "restoreCount": 14
+    },
+    "demo-checks": {
+      "ticks": 2241,
+      "normalAttempts": 0,
+      "normalPractised": 0,
+      "restoreCount": 14
+    }
+  },
+  "fixtures": [
+    "earlier gates/page",
+    "all twenty words taught in selected modality",
+    "canonical model-end acknowledgments, no audio played",
+    "explicit player approach/camera positions",
+    "controlled local clock",
+    "leaf JSON reloads, no parent saving"
+  ],
+  "learnerSpeakingDurationOrRetentionOutcome": false,
+  "normalWordsOrStrengthProduced": false,
+  "normalTrialPerformed": false,
+  "parentSaveOrBackupPerformed": false,
+  "art": {
+    "studyEntries": 52,
+    "newOrderEntries": 10,
+    "olderStudyEntriesPreserved": 42,
+    "earlierCastPixelsUnchanged": true,
+    "orderDifference": "narrow cotton checks, wider coarse wool stripes; fixed native working footprints",
+    "sceneStates": 12,
+    "sceneViews": 36,
+    "nativeBoards": 3,
+    "inspectedImages": 39,
+    "inspection": "all phone views and laptop/monitor contact views, plus native atlas and two sixteen-grip boards; agent inspection only"
+  },
+  "render": {
+    "ownedHandle": "6267",
+    "terminalExitCode": 0,
+    "sharedCompilerAndRenderer": true
+  },
+  "tests": {
+    "ownedHandle": "14932",
+    "terminalExitCode": 0,
+    "passed": 55,
+    "filesPassed": 4,
+    "newStoryChecks": 18,
+    "constructionChecks": 11,
+    "workChecks": 13,
+    "existingHerdsCommandChecks": 13,
+    "fullRegressionRerun": false
+  },
+  "preservation": {
+    "comparedFiles": 3553,
+    "changed": [],
+    "baselineSha256": "8e9303fe0d3deb415eabb0d5e1ef6e345686d7f7988c8ea7567b5bad68264031",
+    "scope": "production opening media, 967 main views, 25 original stills, owner records and both earlier Weavers studies",
+    "productionBuildRerun": false,
+    "mainRenderRerun": false,
+    "browserRerun": false,
+    "ownerRecordsUntouched": true
+  },
+  "correctedFailures": [
+    "Initial test expected only the prior correct reply; the intentionally wrong reply is also retained, so old revision correctly contains two attempts"
+  ],
+  "sourceHashes": {
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "src/data/oasis/bedouinWeavers.js": "099a3d707708d42913818d6403483dd77ecb4305b0b69a4a76aacf452025c7ad",
+    "src/data/oasis/bedouinWeaversCommands.js": "4fc3ee629e9413798a7bcb05ed255327ce10554a7c2ac9d87273877604c4fdcf",
+    "src/data/oasis/bedouinWeaversCurriculum.js": "4c58810e476250dcadd252c584ca8f2acdbdea30e746435232a143b85770feaf",
+    "src/data/oasis/bedouinWeaversPlaces.js": "7387f6dfadf8dfaaad422bd12e09b1bdaba14ddb00bfb27150aaa8de0957e94b",
+    "src/data/oasis/bedouinWeaversProjection.js": "9ab2fcf0b8fbbe0097b0f47bc0438031be0744cab5cabd397a28e25e31006937",
+    "src/data/oasis/bedouinWeaversWork.js": "2dd269e16f4c548c167e72e53e78eaf475e7cede2b441c3760e99db383b209cc",
+    "src/data/oasis/bedouinWeaversWorkCommands.js": "ba773d0be029f37cdf332266731cf93ab1407fb12ac4bab3dccae268e657bcda",
+    "src/game/systems/BedouinWeaversWorkers.js": "6ca0d91ee48fb935d053e2e755a6828dfd3ec9d8842838a66f8439adefd73c11",
+    "src/data/__tests__/bedouinWeaversStory.test.js": "a1360f15dde0992af71da957b0493b790a47beb2a190735e28e4c00b319c01b4",
+    "src/data/__tests__/bedouinWeaversConstruction.test.js": "fc2fd37bdc1d0731d6dd0333db3ed9aad17d409036d93a0ad2393a1e3b32e7e4",
+    "scripts/build-bedouin-weavers-assets.py": "c65a684a00866ba50ee893febbd73353d02bf7716c53d9661725954d46cb099d",
+    "scripts/exercise-bedouin-weavers-story.mjs": "811a5f99e75cad6e1d0c34356809bebd120a70887f95ad3c1ff99f7fdf78b693",
+    "scripts/study-bedouin-weavers-story.py": "59adc76e566598494f98790b33a4dfe22e288d569f9135e70b4440187d15fc0b",
+    "scripts/record-bedouin-weavers-story.py": "e7909b0c76995d4fa5605f7a550b40be84787cdd788b1b33f271d462936fb413",
+    "docs/complete-game/bedouin-weavers-story-groundwork.md": "3a1e3b1211495d09f1153440954eb2941638c6542b22d905951ef98c1f78433c",
+    "docs/complete-game/bedouin-weavers-content-draft.json": "eaee6d1b20d9df1270538b34d0962f7c4d4dab85b692738d66ddfd9fc771888b",
+    "docs/complete-game/bedouin-weavers-language-review.json": "6d1d7969ad4f0572d9f97eaee8f2213c494e3dc34696bbf0f38f9186b65aa185",
+    "src/data/oasis/roadCurriculum.js": "f78dea50fd3be97bc94eb19bdec26e7f959f9662aabeca383dfd2b92f8833e2a",
+    "src/data/oasis/districtTrials.js": "e57881928737d48ae0fc74246779c2314ab7ab68ad4af6f1c1ad5a13b96067af",
+    "src/data/opening/audioModels.json": "c8b91974ecacd21ce10ebc4a7e0b852f7098a94da1c846c869eb8a7553b994b3",
+    "src/data/opening/placements.js": "4bd3e7c8c710fc11b76b28bb2f42b59380b51a7080823ad97c0a93f46b3802c9",
+    "docs/stills/opening.py": "93c7b90615231bee85a6b25ae513b9989d20b16510c90c3948e17f1a6335966f"
+  },
+  "inspectedImageHashes": {
+    "docs/stills-bedouin-weavers-story-study/checks-order-grips.png": "1baf0c19baf86889c7e7f33526ff499bf62bca4f064022fce066ba17d02d6dca",
+    "docs/stills-bedouin-weavers-story-study/order-cloth-atlas.png": "8b930201edd9c9a0ce9ae0cacc6dc9ad77186a288a53e97f9d0fb914721cc24b",
+    "docs/stills-bedouin-weavers-story-study/png/checks-atReport-laptop.png": "0de54cfc2c997b47ab2fa05a6dc45a6ab349b1ff7df0301ecbde75d19d0a3012",
+    "docs/stills-bedouin-weavers-story-study/png/checks-atReport-monitor.png": "3fe870431ba0fbe5ade725abcecd66ca0ab5223bfca8db33e0edaab291b6ad36",
+    "docs/stills-bedouin-weavers-story-study/png/checks-atReport-phone.png": "15ccf0aef5dc3cf992eedd684fda1247edf51f753d78e0b3e8a6b27b34806a95",
+    "docs/stills-bedouin-weavers-story-study/png/checks-dry-laptop.png": "e6c1087fe95b392bbdfd6444b3977af720571691a1caf23b72e440b7d91eac06",
+    "docs/stills-bedouin-weavers-story-study/png/checks-dry-monitor.png": "4e2b57e38994f056684d031732aaa7bda2820a9d33a42eba875496fa195f29f3",
+    "docs/stills-bedouin-weavers-story-study/png/checks-dry-phone.png": "f4a689de9ac16fd4a64d21400fd391bba78d6783c7eeded605df5822ce97f461",
+    "docs/stills-bedouin-weavers-story-study/png/checks-finished-laptop.png": "df624f013207370555dbe3c7556499a120a2984a56b58600a4d6dc5c84388ca8",
+    "docs/stills-bedouin-weavers-story-study/png/checks-finished-monitor.png": "f4c9a9b8111d53f5f8d8e48370e4130f6f33db614730148dde2bcbb7fd6c7a7b",
+    "docs/stills-bedouin-weavers-story-study/png/checks-finished-phone.png": "e711651cfaee912d7db53e125818af105657ad2e376a9f7d4e83e03d6ddaaedd",
+    "docs/stills-bedouin-weavers-story-study/png/checks-partialWeave-laptop.png": "72f7cbcc1e804ac8f55b230ca9ac25b28916dabfea2d9db11da7f47818001db3",
+    "docs/stills-bedouin-weavers-story-study/png/checks-partialWeave-monitor.png": "ffe466b0c88e7aba66fedfce946f68a1337bc7fcb6acac7af4d014fc19c693e8",
+    "docs/stills-bedouin-weavers-story-study/png/checks-partialWeave-phone.png": "dfef27731d089fc24afc7881d12ec4a00cd361035b939309f672c9e7e87bec41",
+    "docs/stills-bedouin-weavers-story-study/png/checks-woven12-laptop.png": "fb2cfd62d45f9f14dea1bfe34a6289e9821b13f17c39d6725a29e209808ffc7b",
+    "docs/stills-bedouin-weavers-story-study/png/checks-woven12-monitor.png": "6fa8620d79dfbbab0e5f54cacc75ddc217b16a87df6aef8275d9e6d42616e168",
+    "docs/stills-bedouin-weavers-story-study/png/checks-woven12-phone.png": "b87cd341f9b7bb9fa03d7cb968c368c024950d80431261ac2f1addecd73cf2f9",
+    "docs/stills-bedouin-weavers-story-study/png/checks-woven8-laptop.png": "46bb3c814c235a3b75603432a995885edb6a9501b402116465b92b964be5559b",
+    "docs/stills-bedouin-weavers-story-study/png/checks-woven8-monitor.png": "edf1f87b5e66b130a475d4fdd67472c536b0271d4831d4ad60ffee716c5c833e",
+    "docs/stills-bedouin-weavers-story-study/png/checks-woven8-phone.png": "f7f7ff2448c8bbfb5dd3140c030cf5a39a33cb46b388dd18807201cc41252a47",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-atReport-laptop.png": "0de54cfc2c997b47ab2fa05a6dc45a6ab349b1ff7df0301ecbde75d19d0a3012",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-atReport-monitor.png": "f48650bbba8ec334e6a0dc7c0e6e7e1293e837de75f4b092e210c5894967c4d6",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-atReport-phone.png": "15ccf0aef5dc3cf992eedd684fda1247edf51f753d78e0b3e8a6b27b34806a95",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-dry-laptop.png": "f00cb78b9bb5b4a3c162ba8d81751d4f9360224d9c0a47b47db5bf10f6405b05",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-dry-monitor.png": "a3dbf3cb52975440cb6da601ad439de5375826480d45706c71c303d9791c1418",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-dry-phone.png": "27f6306398d497571431c9c0d99132eb3a15847e149aa84150ac8e257219f854",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-finished-laptop.png": "df624f013207370555dbe3c7556499a120a2984a56b58600a4d6dc5c84388ca8",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-finished-monitor.png": "a0c8040edce5b3cacedfe19de2ea3d6ea4ebd49d194330ec575bfc2cc7cf5f4d",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-finished-phone.png": "e711651cfaee912d7db53e125818af105657ad2e376a9f7d4e83e03d6ddaaedd",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-partialWeave-laptop.png": "28c5310c0f4b777854da8926a7a0d1a9203c45ece818802a775ac2e130705339",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-partialWeave-monitor.png": "c3477e05521f0adbb537bbb67fb1b48bd94792b6e1bc5500bd9667561b4ecf90",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-partialWeave-phone.png": "d5d4e5f69fa334071e9fce0c38d5071123954c6d50e59930aed36965016387b1",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-woven12-laptop.png": "44be5069ec35aa8991243aff263826cfb1378f007d2799e25393aecd88e39d18",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-woven12-monitor.png": "b739b2d8cd22a714dc5bd69c8ae6364ac1d0afa4a2e7e194f5c072215d8e0a31",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-woven12-phone.png": "9b5b134c47bc5938938369cf7ab2950154eccaa84534bb0c1242a5b820465d84",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-woven8-laptop.png": "46b4acab0e7f374f647ca92e03b54274561b19c8f6ea934618d8dafce8b96ce9",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-woven8-monitor.png": "11fbe002f00f22c3ec5af6db882ac06564b065ce6936063d97a52d2d838b7efc",
+    "docs/stills-bedouin-weavers-story-study/png/stripes-woven8-phone.png": "2bcb579afcc9e5387042f0e2532d2c20578d447e8103efc2579d8b942c6c61be",
+    "docs/stills-bedouin-weavers-story-study/stripes-order-grips.png": "01c9f9d20075d827c791350d001380564ecc24a8c17cf90f881660c925728160"
+  },
+  "resolvedHash": "e867586c379fe4713418dd8ead0c1c9c4e4f0128d770bf6af6fd0b4c25226878",
+  "thingsHash": "b3b2f35689eab766b941b81c19092f03f12118f086abe87ffe2fbabbe83ee662",
+  "ownerSceneReview": "not inferred",
+  "qualifiedLanguageVoiceReview": "pending",
+  "releaseReady": false
+}

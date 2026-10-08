@@ -55,7 +55,7 @@ describe('unregistered shared Weavers construction',()=>{
   }
  });
  it('uses fixed native loom and frame dimensions for all stages, with sixteen authored grip entries',()=>{
-  expect(Object.keys(assets)).toHaveLength(42);
+  expect(Object.keys(assets)).toHaveLength(52);
   for(const[id,a]of Object.entries(assets)){
    expect(a.original).toBe('scripts/build-bedouin-weavers-assets.py');
    if(id.includes('loom-')&&!id.endsWith('pull-cord')||id.includes('cloth-frame-'))expect([a.w,a.h]).toEqual([96,80]);

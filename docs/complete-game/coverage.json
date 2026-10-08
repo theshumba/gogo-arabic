@@ -231,6 +231,31 @@
         "languageReview": "pending",
         "ownerReview": "not inferred",
         "releaseReady": false
+      },
+      "nativeWeaversStory": {
+        "source": "src/data/oasis/bedouinWeavers.js",
+        "evidence": "docs/complete-game/bedouin-weavers-story-evidence.json",
+        "runtimeConnected": false,
+        "sourceConversations": 6,
+        "sourceCorrectReplies": 25,
+        "comparisons": 5,
+        "rememberedReturns": 6,
+        "lexicalDeclarations": 12,
+        "knownReuses": 8,
+        "originalModels": 47,
+        "studyArtEntries": 52,
+        "sceneViews": 36,
+        "nativeBoards": 3,
+        "sourceProfiles": [
+          "reader",
+          "letters",
+          "beginner",
+          "demo"
+        ],
+        "normalBrowserJourneys": 0,
+        "demoBrowserJourneys": 0,
+        "qualifiedReview": "pending",
+        "releaseReady": false
       }
     },
     {
@@ -7468,6 +7493,31 @@
       "demoBrowserJourneys": 0,
       "languageReview": "pending",
       "ownerReview": "not inferred",
+      "releaseReady": false
+    },
+    "bedouinWeaversStory": {
+      "source": "src/data/oasis/bedouinWeavers.js",
+      "evidence": "docs/complete-game/bedouin-weavers-story-evidence.json",
+      "runtimeConnected": false,
+      "sourceConversations": 6,
+      "sourceCorrectReplies": 25,
+      "comparisons": 5,
+      "rememberedReturns": 6,
+      "lexicalDeclarations": 12,
+      "knownReuses": 8,
+      "originalModels": 47,
+      "studyArtEntries": 52,
+      "sceneViews": 36,
+      "nativeBoards": 3,
+      "sourceProfiles": [
+        "reader",
+        "letters",
+        "beginner",
+        "demo"
+      ],
+      "normalBrowserJourneys": 0,
+      "demoBrowserJourneys": 0,
+      "qualifiedReview": "pending",
       "releaseReady": false
     }
   },

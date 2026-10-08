@@ -18,6 +18,10 @@ export const BEDOUIN_WEAVERS_ART=Object.fromEntries([
  ...['blue','red'].map(colour=>['held-dye-'+colour,{w:14,h:14}]),
  ['held-thread-wool',{w:13,h:17,derive:'thread-rack-full',nativeCrop:[17,2,13,17]}],['held-thread-cotton',{w:13,h:17,derive:'thread-rack-full',nativeCrop:[2,2,13,17]}],
  ['working-haniya-right',{w:64,h:24,frames:4}],['loom-pull-cord',{w:24,h:16}],
+ ...['stripes','checks'].flatMap(pattern=>{
+  const order=pattern==='stripes'?'wool':'cotton';
+  return [...[1,2,3].map(stage=>['loom-'+pattern+'-order-'+stage,{w:96,h:80,pattern,order}]),['cloth-frame-'+pattern+'-order',{w:96,h:80,pattern,order}],['held-cloth-'+pattern+'-order',{w:15,h:18,pattern,order}]];
+ }),
 ].map(([id,meta])=>['camp-weavers-'+id,{...meta,original:builder}]));
 export const BEDOUIN_WEAVERS_GRIPS=Object.fromEntries(['down','left','right','up'].map(dir=>[dir,[0,1,2,3].map(frame=>({x:dir==='left'?-8:dir==='right'?9:dir==='up'?-7:9,y:5,layer:dir==='up'?'behind':'front',frame}))]));
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(row=>row.replaceAll('p','='));

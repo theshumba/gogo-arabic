@@ -2563,7 +2563,8 @@
       "sceneReview": "inspected-construction-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
-      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json"
+      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:dyers-lane",
@@ -2574,7 +2575,8 @@
       "sceneReview": "inspected-construction-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
-      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json"
+      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:weaving-tent",
@@ -2585,7 +2587,8 @@
       "sceneReview": "inspected-construction-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
-      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json"
+      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:dye-store",
@@ -2596,7 +2599,8 @@
       "sceneReview": "inspected-construction-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
-      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json"
+      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:cloth-shelter",
@@ -2607,7 +2611,8 @@
       "sceneReview": "inspected-construction-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
-      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json"
+      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:weaver-tent",
@@ -2618,7 +2623,8 @@
       "sceneReview": "inspected-construction-pending-owner",
       "languageReview": "pending",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
-      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json"
+      "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json"
     },
     {
       "id": "bedouin_camp:stories:story-circle",
@@ -11687,7 +11693,7 @@
       "arabicTask": "comparisons",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "native-unregistered-construction-physical-work-and-lexical-groundwork",
+      "status": "native-unregistered-story-work-curriculum",
       "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
       "nativeScenes": 6,
       "lexicalCandidates": 12,
@@ -11695,7 +11701,11 @@
       "runtimeConnected": false,
       "releaseReady": false,
       "workEvidence": "docs/complete-game/bedouin-weavers-work-evidence.json",
-      "physicalControllerPresent": true
+      "physicalControllerPresent": true,
+      "storyEvidence": "docs/complete-game/bedouin-weavers-story-evidence.json",
+      "sourceConversations": 6,
+      "originalModels": 47,
+      "sourceCorrectReplies": 25
     },
     {
       "id": "bedouin_camp:stories:trial",

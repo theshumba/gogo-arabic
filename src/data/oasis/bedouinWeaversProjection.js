@@ -4,7 +4,7 @@ const directions={down:0,left:1,right:2,up:3},person=stations.weaver.person;
 const template=spaces.weaverscourt.people.find(p=>p.id===person);
 export function bedouinWeaversCarry(s,dir,frame=0){
  const order=WEAVERS_ORDERS[s.design];
- const asset=s.cargo==='thread'?'held-thread-'+order.material:s.cargo==='dye'?'held-dye-'+order.colour:s.cargo==='cloth'?'held-cloth-'+s.design:null;
+ const asset=s.cargo==='thread'?'held-thread-'+order.material:s.cargo==='dye'?'held-dye-'+order.colour:s.cargo==='cloth'?'held-cloth-'+s.design+'-order':null;
  return asset?{carryAsset:'camp-weavers-'+asset,carryGrip:{...grips[dir][frame]}}:{};
 }
 export function bedouinWeaversPose(s,frame=0){
@@ -12,11 +12,11 @@ export function bedouinWeaversPose(s,frame=0){
 }
 export function bedouinWeaversArt(s){
  const rack=s.stock.wool===0?'wool-zero':s.stock.wool===1?'wool-one':s.stock.cotton===1?'cotton-one':'full';
- const loom=['weave','cloth-ready'].includes(s.phase)&&s.progress?'loom-'+s.design+'-'+Math.min(3,Math.ceil(s.progress/4)):'loom-empty';
+ const loom=['weave','cloth-ready'].includes(s.phase)&&s.progress?'loom-'+s.design+'-order-'+Math.min(3,Math.ceil(s.progress/4)):'loom-empty';
  const dye=s.taken.dye?'dye-bench-'+WEAVERS_ORDERS[s.design].colour+'-used':'dye-bench-full';
  return {'weavers-thread-rack':'camp-weavers-thread-rack-'+rack,'weavers-store-dyes':'camp-weavers-'+dye,
-  'weavers-court-loom':'camp-weavers-'+loom,'weavers-drying-frame':'camp-weavers-cloth-frame-'+(['drying','dry'].includes(s.output)?s.design:'open'),
-  'weavers-court-display':'camp-weavers-cloth-frame-'+(s.output==='displayed'?s.design:'open'),
+  'weavers-court-loom':'camp-weavers-'+loom,'weavers-drying-frame':'camp-weavers-cloth-frame-'+(['drying','dry'].includes(s.output)?s.design+'-order':'open'),
+  'weavers-court-display':'camp-weavers-cloth-frame-'+(s.output==='displayed'?s.design+'-order':'open'),
   'weavers-request-record':'camp-weavers-work-record-'+(s.reported?'done':'open')};
 }
 const cord=s=>s.phase==='weave'?[{id:'weavers-loom-working-cord',kind:'native-art',asset:'camp-weavers-loom-pull-cord',x:28,y:22,w:1,h:1,solid:false,look:'Haniya pulls the cord attached to the loom’s left upright.'}]:[];

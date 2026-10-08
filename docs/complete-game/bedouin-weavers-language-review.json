@@ -1,0 +1,1186 @@
+{
+  "status": "unregistered authored language declarations; qualified review and audio pending",
+  "source": "docs/complete-game/bedouin-weavers-content-draft.json",
+  "sentenceProvenance": "original fictional fusha; not a quotation or native approval",
+  "audio": "not-authored",
+  "normalTeaching": "not-integrated",
+  "words": {
+    "suf": {
+      "ar": "صُوفٌ",
+      "tr": "ṣūfun",
+      "en": "wool",
+      "icon": "camp-weavers-sample-wool",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "qutn": {
+      "ar": "قُطْنٌ",
+      "tr": "quṭnun",
+      "en": "cotton",
+      "icon": "camp-weavers-sample-cotton",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "nawl": {
+      "ar": "نَوْلٌ",
+      "tr": "nawlun",
+      "en": "loom",
+      "icon": "camp-weavers-loom-empty",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "tasmeem": {
+      "ar": "تَصْمِيمٌ",
+      "tr": "taṣmīmun",
+      "en": "design",
+      "icon": "camp-weavers-pattern-card",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "sameek": {
+      "ar": "سَمِيكٌ",
+      "tr": "samīkun",
+      "en": "thick",
+      "icon": "camp-weavers-sample-thick",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "raqeeq": {
+      "ar": "رَقِيقٌ",
+      "tr": "raqīqun",
+      "en": "thin",
+      "icon": "camp-weavers-sample-thin",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "naaim": {
+      "ar": "نَاعِمٌ",
+      "tr": "nāʕimun",
+      "en": "smooth",
+      "icon": "camp-weavers-sample-smooth",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "khashin": {
+      "ar": "خَشِنٌ",
+      "tr": "ḵašinun",
+      "en": "rough",
+      "icon": "camp-weavers-sample-rough",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "arid": {
+      "ar": "عَرِيضٌ",
+      "tr": "ʕarīḍun",
+      "en": "wide",
+      "icon": "camp-weavers-sample-wide",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "aqall": {
+      "ar": "أَقَلُّ",
+      "tr": "ʔaqallu",
+      "en": "less",
+      "icon": "camp-weavers-sample-less",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "akthar": {
+      "ar": "أَكْثَرُ",
+      "tr": "ʔakṯaru",
+      "en": "more",
+      "icon": "camp-weavers-sample-more",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "sibgh": {
+      "ar": "صِبْغٌ",
+      "tr": "ṣibḡun",
+      "en": "dye",
+      "icon": "camp-weavers-dye-bench-full",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-weavers-content-draft.json",
+      "review": "pending-native-review"
+    }
+  },
+  "district": {
+    "id": "bedouin_camp:weavers",
+    "words": [
+      "suf",
+      "qutn",
+      "nawl",
+      "tasmeem",
+      "sameek",
+      "raqeeq",
+      "naaim",
+      "khashin",
+      "arid",
+      "aqall",
+      "akthar",
+      "sibgh",
+      "qumash",
+      "khayt",
+      "color_red",
+      "color_blue",
+      "tawil",
+      "dayyiq",
+      "murabba",
+      "khatt"
+    ],
+    "strong": 0.97
+  },
+  "study": {
+    "weaverscourt": {
+      "words": [
+        "nawl",
+        "tasmeem",
+        "qumash"
+      ],
+      "why": "Begin with the real loom, requested design and supported display."
+    },
+    "weavingtent": {
+      "words": [
+        "sameek",
+        "raqeeq",
+        "murabba",
+        "khatt"
+      ],
+      "why": "Compare thick and thin samples and confirm lines or squares."
+    },
+    "clothshelter": {
+      "words": [
+        "suf",
+        "qutn",
+        "khayt"
+      ],
+      "why": "Compare wool and cotton beside the actual thread rack."
+    },
+    "dyestore": {
+      "words": [
+        "aqall",
+        "akthar",
+        "sibgh",
+        "color_red",
+        "color_blue"
+      ],
+      "why": "Clarify the dye colour and compare supported thread quantities."
+    },
+    "dyerslane": {
+      "words": [
+        "arid",
+        "dayyiq",
+        "tawil"
+      ],
+      "why": "Compare widths beside the supported drying frame."
+    },
+    "weavertent": {
+      "words": [
+        "naaim",
+        "khashin"
+      ],
+      "why": "Compare texture samples and remember the completed request."
+    }
+  },
+  "models": {
+    "cwWhichDesign": {
+      "ar": "أَيَّ تَصْمِيمٍ تُرِيدِينَ؟",
+      "en": "Which design do you want?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWantLines": {
+      "ar": "أُرِيدُ خُطُوطًا.",
+      "en": "I want lines.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWantSquares": {
+      "ar": "أُرِيدُ مُرَبَّعَاتٍ.",
+      "en": "I want squares.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwRequestLines": {
+      "ar": "نَحْتَاجُ إِلَى قُمَاشٍ أَزْرَقَ مِنَ الصُّوفِ بِخُطُوطٍ.",
+      "en": "We need blue wool cloth with lines.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwRequestSquares": {
+      "ar": "نَحْتَاجُ إِلَى قُمَاشٍ أَحْمَرَ مِنَ الْقُطْنِ بِمُرَبَّعَاتٍ.",
+      "en": "We need red cotton cloth with squares.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWhichMaterial": {
+      "ar": "أَيَّ مَادَّةٍ تُرِيدِينَ؟",
+      "en": "Which material do you want?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWantWool": {
+      "ar": "أُرِيدُ صُوفًا.",
+      "en": "I want wool.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWantCotton": {
+      "ar": "أُرِيدُ قُطْنًا.",
+      "en": "I want cotton.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWhichColour": {
+      "ar": "أَيَّ لَوْنٍ تُرِيدِينَ؟",
+      "en": "Which colour do you want?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWantBlue": {
+      "ar": "أُرِيدُ اللَّوْنَ الْأَزْرَقَ.",
+      "en": "I want blue.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWantRed": {
+      "ar": "أُرِيدُ اللَّوْنَ الْأَحْمَرَ.",
+      "en": "I want red.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwBlueDye": {
+      "ar": "هَذَا صِبْغٌ أَزْرَقُ.",
+      "en": "This is blue dye.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwRedDye": {
+      "ar": "هَذَا صِبْغٌ أَحْمَرُ.",
+      "en": "This is red dye.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwDescribeCloth": {
+      "ar": "كَيْفَ الْقُمَاشُ؟",
+      "en": "What is the cloth like?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwThick": {
+      "ar": "الْقُمَاشُ سَمِيكٌ.",
+      "en": "The cloth is thick.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwThin": {
+      "ar": "الْقُمَاشُ رَقِيقٌ.",
+      "en": "The cloth is thin.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWidth": {
+      "ar": "كَيْفَ عَرْضُ الْقُمَاشِ؟",
+      "en": "What is the width of the cloth like?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWide": {
+      "ar": "الْقُمَاشُ عَرِيضٌ.",
+      "en": "The cloth is wide.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwNarrow": {
+      "ar": "الْقُمَاشُ ضَيِّقٌ.",
+      "en": "The cloth is narrow.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwTexture": {
+      "ar": "كَيْفَ مَلْمَسُ الْقُمَاشِ؟",
+      "en": "What does the cloth feel like?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwSmooth": {
+      "ar": "الْقُمَاشُ نَاعِمٌ.",
+      "en": "The cloth is smooth.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwRough": {
+      "ar": "الْقُمَاشُ خَشِنٌ.",
+      "en": "The cloth is rough.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwHowMuchThread": {
+      "ar": "كَمْ تَحْتَاجِينَ مِنَ الْخَيْطِ؟",
+      "en": "How much thread do you need?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwMoreThread": {
+      "ar": "أَحْتَاجُ إِلَى خَيْطٍ أَكْثَرَ.",
+      "en": "I need more thread.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwLessThread": {
+      "ar": "أَحْتَاجُ إِلَى خَيْطٍ أَقَلَّ.",
+      "en": "I need less thread.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWhatNeed": {
+      "ar": "مَاذَا تَحْتَاجِينَ؟",
+      "en": "What do you need?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwNeedDye": {
+      "ar": "أَحْتَاجُ إِلَى صِبْغٍ.",
+      "en": "I need dye.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwNeedThread": {
+      "ar": "أَحْتَاجُ إِلَى خَيْطٍ.",
+      "en": "I need thread.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWhereWork": {
+      "ar": "أَيْنَ نَعْمَلُ؟",
+      "en": "Where do we work?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwAtLoom": {
+      "ar": "نَعْمَلُ عِنْدَ النَّوْلِ.",
+      "en": "We work at the loom.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwAtTent": {
+      "ar": "نَعْمَلُ عِنْدَ الْخَيْمَةِ.",
+      "en": "We work at the tent.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwReadyQuestion": {
+      "ar": "هَلِ الطَّلَبُ جَاهِزٌ؟",
+      "en": "Is the order ready?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwReady": {
+      "ar": "الطَّلَبُ جَاهِزٌ.",
+      "en": "The order is ready.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwNotReady": {
+      "ar": "الطَّلَبُ لَيْسَ جَاهِزًا.",
+      "en": "The order is not ready.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwCanMake": {
+      "ar": "أَسْتَطِيعُ أَنْ أَصْنَعَ هَذَا الْقُمَاشَ.",
+      "en": "I can make this cloth.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwRepeatFemale": {
+      "ar": "أَعِيدِي، مِنْ فَضْلِكِ.",
+      "en": "Please repeat.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWhatFinished": {
+      "ar": "مَاذَا صَنَعْنَا؟",
+      "en": "What did we make?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwBlueCloth": {
+      "ar": "صَنَعْنَا قُمَاشًا أَزْرَقَ.",
+      "en": "We made blue cloth.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwRedCloth": {
+      "ar": "صَنَعْنَا قُمَاشًا أَحْمَرَ.",
+      "en": "We made red cloth.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwClothDry": {
+      "ar": "الْقُمَاشُ جَافٌّ.",
+      "en": "The cloth is dry.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwClothWet": {
+      "ar": "الْقُمَاشُ مُبْتَلٌّ.",
+      "en": "The cloth is wet.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwWhatState": {
+      "ar": "كَيْفَ الْقُمَاشُ الْآنَ؟",
+      "en": "What is the cloth like now?",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwThisWool": {
+      "ar": "هَذَا صُوفٌ.",
+      "en": "This is wool.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwThisCotton": {
+      "ar": "هَذَا قُطْنٌ.",
+      "en": "This is cotton.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwThreadMore": {
+      "ar": "هُنَا خَيْطٌ أَكْثَرُ.",
+      "en": "There is more thread here.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwThreadLess": {
+      "ar": "هُنَا خَيْطٌ أَقَلُّ.",
+      "en": "There is less thread here.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    },
+    "cwLong": {
+      "ar": "الْقُمَاشُ طَوِيلٌ.",
+      "en": "The cloth is long.",
+      "source": "original fictional Camp cloth agreement",
+      "review": "pending-native-review"
+    }
+  },
+  "variants": {
+    "stripes": {
+      "request": {
+        "model": "cwRequestLines",
+        "material": "wool",
+        "colour": "blue",
+        "bundles": 2,
+        "brief": "Munim needs blue wool cloth with lines: thick, wide and rough, using two thread bundles."
+      },
+      "conversations": [
+        {
+          "id": "order",
+          "map": "weaverscourt",
+          "person": "munimcoordinator",
+          "brief": "Munim needs blue wool cloth with lines: thick, wide and rough, using two thread bundles.",
+          "stage": "requested",
+          "after": "find-pattern",
+          "turns": [
+            {
+              "prompt": "cwRequestLines",
+              "answer": "cwWantLines",
+              "choices": [
+                "cwWantLines",
+                "cwWantSquares"
+              ]
+            },
+            {
+              "prompt": "cwWhichMaterial",
+              "answer": "cwWantWool",
+              "choices": [
+                "cwWantWool",
+                "cwWantCotton"
+              ]
+            },
+            {
+              "prompt": "cwBlueDye",
+              "answer": "dpRepeat",
+              "choices": [
+                "dpRepeat",
+                "shukran"
+              ],
+              "repeat": "cwBlueDye"
+            },
+            {
+              "prompt": "cwWhichColour",
+              "answer": "cwWantBlue",
+              "choices": [
+                "cwWantBlue",
+                "cwWantRed"
+              ]
+            },
+            {
+              "prompt": "cwWhichDesign",
+              "answer": "cwWantLines",
+              "choices": [
+                "cwWantLines",
+                "cwWantSquares"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "pattern",
+          "map": "weavingtent",
+          "person": "rabiapatternkeeper",
+          "stage": "compared",
+          "after": "find-thread",
+          "turns": [
+            {
+              "prompt": "cwDescribeCloth",
+              "answer": "cwThick",
+              "choices": [
+                "cwThick",
+                "cwThin"
+              ]
+            },
+            {
+              "prompt": "cwWidth",
+              "answer": "cwWide",
+              "choices": [
+                "cwWide",
+                "cwNarrow"
+              ]
+            },
+            {
+              "prompt": "cwThick",
+              "answer": "cwRepeatFemale",
+              "choices": [
+                "cwRepeatFemale",
+                "shukran"
+              ],
+              "repeat": "cwThick"
+            },
+            {
+              "prompt": "cwDescribeCloth",
+              "answer": "cwThick",
+              "choices": [
+                "cwThick",
+                "cwThin"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "thread",
+          "map": "clothshelter",
+          "person": "jalalthreadkeeper",
+          "stage": "supplied",
+          "after": "find-dyer",
+          "turns": [
+            {
+              "prompt": "cwWhichMaterial",
+              "answer": "cwWantWool",
+              "choices": [
+                "cwWantWool",
+                "cwWantCotton"
+              ]
+            },
+            {
+              "prompt": "cwHowMuchThread",
+              "answer": "cwMoreThread",
+              "choices": [
+                "cwMoreThread",
+                "cwLessThread"
+              ]
+            },
+            {
+              "prompt": "cwWhatNeed",
+              "answer": "cwNeedThread",
+              "choices": [
+                "cwNeedThread",
+                "cwNeedDye"
+              ]
+            },
+            {
+              "prompt": "cwWhichMaterial",
+              "answer": "cwWantWool",
+              "choices": [
+                "cwWantWool",
+                "cwWantCotton"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "dyer",
+          "map": "dyerslane",
+          "person": "sundusdyer",
+          "stage": "clarified",
+          "after": "find-weaver",
+          "turns": [
+            {
+              "prompt": "cwWhichColour",
+              "answer": "cwWantBlue",
+              "choices": [
+                "cwWantBlue",
+                "cwWantRed"
+              ]
+            },
+            {
+              "prompt": "cwBlueDye",
+              "answer": "cwRepeatFemale",
+              "choices": [
+                "cwRepeatFemale",
+                "shukran"
+              ],
+              "repeat": "cwBlueDye"
+            },
+            {
+              "prompt": "cwWhatNeed",
+              "answer": "cwNeedDye",
+              "choices": [
+                "cwNeedDye",
+                "cwNeedThread"
+              ]
+            },
+            {
+              "prompt": "cwWhichColour",
+              "answer": "cwWantBlue",
+              "choices": [
+                "cwWantBlue",
+                "cwWantRed"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "weaver",
+          "map": "weaverscourt",
+          "person": "haniyaweaver",
+          "stage": "agreed",
+          "after": "work-ready",
+          "turns": [
+            {
+              "prompt": "cwWhereWork",
+              "answer": "cwAtLoom",
+              "choices": [
+                "cwAtLoom",
+                "cwAtTent"
+              ]
+            },
+            {
+              "prompt": "cwReadyQuestion",
+              "answer": "cwReady",
+              "choices": [
+                "cwReady",
+                "cwNotReady"
+              ]
+            },
+            {
+              "prompt": "cwCanMake",
+              "answer": "cwRepeatFemale",
+              "choices": [
+                "cwRepeatFemale",
+                "shukran"
+              ],
+              "repeat": "cwCanMake"
+            },
+            {
+              "prompt": "cwWhichDesign",
+              "answer": "cwWantLines",
+              "choices": [
+                "cwWantLines",
+                "cwWantSquares"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "report",
+          "map": "weaverscourt",
+          "person": "munimcoordinator",
+          "stage": "reported",
+          "after": "reported",
+          "turns": [
+            {
+              "prompt": "cwWhatFinished",
+              "answer": "cwBlueCloth",
+              "choices": [
+                "cwBlueCloth",
+                "cwRedCloth"
+              ]
+            },
+            {
+              "prompt": "cwBlueCloth",
+              "answer": "dpRepeat",
+              "choices": [
+                "dpRepeat",
+                "shukran"
+              ],
+              "repeat": "cwBlueCloth"
+            },
+            {
+              "prompt": "cwWhatState",
+              "answer": "cwClothDry",
+              "choices": [
+                "cwClothDry",
+                "cwClothWet"
+              ]
+            },
+            {
+              "prompt": "cwWhichDesign",
+              "answer": "cwWantLines",
+              "choices": [
+                "cwWantLines",
+                "cwWantSquares"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "material",
+          "map": "clothshelter",
+          "object": "weavers-material-left-sample",
+          "models": [
+            "cwThisWool",
+            "cwThisCotton"
+          ],
+          "answer": "cwThisWool",
+          "words": [
+            "suf",
+            "qutn"
+          ],
+          "hint": "Name the material selected for the finished request."
+        },
+        {
+          "id": "thickness",
+          "map": "weavingtent",
+          "object": "weavers-thickness-left-sample",
+          "models": [
+            "cwThick",
+            "cwThin"
+          ],
+          "answer": "cwThick",
+          "words": [
+            "qumash",
+            "sameek",
+            "raqeeq"
+          ],
+          "hint": "Describe the supported sample with the agreed thickness."
+        },
+        {
+          "id": "quantity",
+          "map": "dyestore",
+          "object": "weavers-quantity-right-sample",
+          "models": [
+            "cwThreadMore",
+            "cwThreadLess"
+          ],
+          "answer": "cwThreadMore",
+          "words": [
+            "khayt",
+            "aqall",
+            "akthar"
+          ],
+          "hint": "Describe the larger or smaller thread quantity used by the agreed request."
+        },
+        {
+          "id": "width",
+          "map": "dyerslane",
+          "object": "weavers-width-left-sample",
+          "models": [
+            "cwWide",
+            "cwNarrow"
+          ],
+          "answer": "cwWide",
+          "words": [
+            "qumash",
+            "arid",
+            "dayyiq"
+          ],
+          "hint": "Find and describe the sample with the agreed width."
+        },
+        {
+          "id": "texture",
+          "map": "weavertent",
+          "object": "weavers-texture-right-sample",
+          "models": [
+            "cwSmooth",
+            "cwRough"
+          ],
+          "answer": "cwRough",
+          "words": [
+            "qumash",
+            "naaim",
+            "khashin"
+          ],
+          "hint": "Compare the supported textures associated with the request’s material."
+        }
+      ]
+    },
+    "checks": {
+      "request": {
+        "model": "cwRequestSquares",
+        "material": "cotton",
+        "colour": "red",
+        "bundles": 1,
+        "brief": "Munim needs red cotton cloth with squares: thin, narrow and smooth, using one thread bundle."
+      },
+      "conversations": [
+        {
+          "id": "order",
+          "map": "weaverscourt",
+          "person": "munimcoordinator",
+          "brief": "Munim needs red cotton cloth with squares: thin, narrow and smooth, using one thread bundle.",
+          "stage": "requested",
+          "after": "find-pattern",
+          "turns": [
+            {
+              "prompt": "cwRequestSquares",
+              "answer": "cwWantSquares",
+              "choices": [
+                "cwWantSquares",
+                "cwWantLines"
+              ]
+            },
+            {
+              "prompt": "cwWhichMaterial",
+              "answer": "cwWantCotton",
+              "choices": [
+                "cwWantCotton",
+                "cwWantWool"
+              ]
+            },
+            {
+              "prompt": "cwRedDye",
+              "answer": "dpRepeat",
+              "choices": [
+                "dpRepeat",
+                "shukran"
+              ],
+              "repeat": "cwRedDye"
+            },
+            {
+              "prompt": "cwWhichColour",
+              "answer": "cwWantRed",
+              "choices": [
+                "cwWantRed",
+                "cwWantBlue"
+              ]
+            },
+            {
+              "prompt": "cwWhichDesign",
+              "answer": "cwWantSquares",
+              "choices": [
+                "cwWantSquares",
+                "cwWantLines"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "pattern",
+          "map": "weavingtent",
+          "person": "rabiapatternkeeper",
+          "stage": "compared",
+          "after": "find-thread",
+          "turns": [
+            {
+              "prompt": "cwDescribeCloth",
+              "answer": "cwThin",
+              "choices": [
+                "cwThin",
+                "cwThick"
+              ]
+            },
+            {
+              "prompt": "cwWidth",
+              "answer": "cwNarrow",
+              "choices": [
+                "cwNarrow",
+                "cwWide"
+              ]
+            },
+            {
+              "prompt": "cwThin",
+              "answer": "cwRepeatFemale",
+              "choices": [
+                "cwRepeatFemale",
+                "shukran"
+              ],
+              "repeat": "cwThin"
+            },
+            {
+              "prompt": "cwDescribeCloth",
+              "answer": "cwThin",
+              "choices": [
+                "cwThin",
+                "cwThick"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "thread",
+          "map": "clothshelter",
+          "person": "jalalthreadkeeper",
+          "stage": "supplied",
+          "after": "find-dyer",
+          "turns": [
+            {
+              "prompt": "cwWhichMaterial",
+              "answer": "cwWantCotton",
+              "choices": [
+                "cwWantCotton",
+                "cwWantWool"
+              ]
+            },
+            {
+              "prompt": "cwHowMuchThread",
+              "answer": "cwLessThread",
+              "choices": [
+                "cwLessThread",
+                "cwMoreThread"
+              ]
+            },
+            {
+              "prompt": "cwWhatNeed",
+              "answer": "cwNeedThread",
+              "choices": [
+                "cwNeedThread",
+                "cwNeedDye"
+              ]
+            },
+            {
+              "prompt": "cwWhichMaterial",
+              "answer": "cwWantCotton",
+              "choices": [
+                "cwWantCotton",
+                "cwWantWool"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "dyer",
+          "map": "dyerslane",
+          "person": "sundusdyer",
+          "stage": "clarified",
+          "after": "find-weaver",
+          "turns": [
+            {
+              "prompt": "cwWhichColour",
+              "answer": "cwWantRed",
+              "choices": [
+                "cwWantRed",
+                "cwWantBlue"
+              ]
+            },
+            {
+              "prompt": "cwRedDye",
+              "answer": "cwRepeatFemale",
+              "choices": [
+                "cwRepeatFemale",
+                "shukran"
+              ],
+              "repeat": "cwRedDye"
+            },
+            {
+              "prompt": "cwWhatNeed",
+              "answer": "cwNeedDye",
+              "choices": [
+                "cwNeedDye",
+                "cwNeedThread"
+              ]
+            },
+            {
+              "prompt": "cwWhichColour",
+              "answer": "cwWantRed",
+              "choices": [
+                "cwWantRed",
+                "cwWantBlue"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "weaver",
+          "map": "weaverscourt",
+          "person": "haniyaweaver",
+          "stage": "agreed",
+          "after": "work-ready",
+          "turns": [
+            {
+              "prompt": "cwWhereWork",
+              "answer": "cwAtLoom",
+              "choices": [
+                "cwAtLoom",
+                "cwAtTent"
+              ]
+            },
+            {
+              "prompt": "cwReadyQuestion",
+              "answer": "cwReady",
+              "choices": [
+                "cwReady",
+                "cwNotReady"
+              ]
+            },
+            {
+              "prompt": "cwCanMake",
+              "answer": "cwRepeatFemale",
+              "choices": [
+                "cwRepeatFemale",
+                "shukran"
+              ],
+              "repeat": "cwCanMake"
+            },
+            {
+              "prompt": "cwWhichDesign",
+              "answer": "cwWantSquares",
+              "choices": [
+                "cwWantSquares",
+                "cwWantLines"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        },
+        {
+          "id": "report",
+          "map": "weaverscourt",
+          "person": "munimcoordinator",
+          "stage": "reported",
+          "after": "reported",
+          "turns": [
+            {
+              "prompt": "cwWhatFinished",
+              "answer": "cwRedCloth",
+              "choices": [
+                "cwRedCloth",
+                "cwBlueCloth"
+              ]
+            },
+            {
+              "prompt": "cwRedCloth",
+              "answer": "dpRepeat",
+              "choices": [
+                "dpRepeat",
+                "shukran"
+              ],
+              "repeat": "cwRedCloth"
+            },
+            {
+              "prompt": "cwWhatState",
+              "answer": "cwClothDry",
+              "choices": [
+                "cwClothDry",
+                "cwClothWet"
+              ]
+            },
+            {
+              "prompt": "cwWhichDesign",
+              "answer": "cwWantSquares",
+              "choices": [
+                "cwWantSquares",
+                "cwWantLines"
+              ],
+              "familiarWrite": true
+            }
+          ]
+        }
+      ],
+      "comparisons": [
+        {
+          "id": "material",
+          "map": "clothshelter",
+          "object": "weavers-material-right-sample",
+          "models": [
+            "cwThisWool",
+            "cwThisCotton"
+          ],
+          "answer": "cwThisCotton",
+          "words": [
+            "suf",
+            "qutn"
+          ],
+          "hint": "Name the material selected for the finished request."
+        },
+        {
+          "id": "thickness",
+          "map": "weavingtent",
+          "object": "weavers-thickness-right-sample",
+          "models": [
+            "cwThick",
+            "cwThin"
+          ],
+          "answer": "cwThin",
+          "words": [
+            "qumash",
+            "sameek",
+            "raqeeq"
+          ],
+          "hint": "Describe the supported sample with the agreed thickness."
+        },
+        {
+          "id": "quantity",
+          "map": "dyestore",
+          "object": "weavers-quantity-left-sample",
+          "models": [
+            "cwThreadMore",
+            "cwThreadLess"
+          ],
+          "answer": "cwThreadLess",
+          "words": [
+            "khayt",
+            "aqall",
+            "akthar"
+          ],
+          "hint": "Describe the larger or smaller thread quantity used by the agreed request."
+        },
+        {
+          "id": "width",
+          "map": "dyerslane",
+          "object": "weavers-width-right-sample",
+          "models": [
+            "cwWide",
+            "cwNarrow"
+          ],
+          "answer": "cwNarrow",
+          "words": [
+            "qumash",
+            "arid",
+            "dayyiq"
+          ],
+          "hint": "Find and describe the sample with the agreed width."
+        },
+        {
+          "id": "texture",
+          "map": "weavertent",
+          "object": "weavers-texture-left-sample",
+          "models": [
+            "cwSmooth",
+            "cwRough"
+          ],
+          "answer": "cwSmooth",
+          "words": [
+            "qumash",
+            "naaim",
+            "khashin"
+          ],
+          "hint": "Compare the supported textures associated with the request’s material."
+        }
+      ]
+    }
+  },
+  "releaseReady": false
+}

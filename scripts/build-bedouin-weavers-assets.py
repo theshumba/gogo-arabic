@@ -28,7 +28,10 @@ def generate(data, art_root):
                 line((x+1,top+1,x+1,bottom-4),'woodLight')
                 box((x-2,bottom-2,x+7,bottom),'woodSide','woodInk')
         def cloth(bounds,pattern='stripes'):
-            x,y,x2,y2=bounds;box(bounds,'clothRed' if pattern=='checks' else 'clothBlue','woodInk')
+            x,y,x2,y2=bounds
+            if meta.get('order')=='cotton':
+                inset=max(2,int((x2-x)*.18));x+=inset;x2-=inset
+            box((x,y,x2,y2),'clothRed' if pattern=='checks' else 'clothBlue','woodInk')
             if pattern=='checks':
                 for yy in range(y+2,y2-1,6):
                     for xx in range(x+2,x2-1,6):
@@ -36,6 +39,10 @@ def generate(data, art_root):
             else:
                 for yy in range(y+3,y2-1,7):line((x+2,yy,x2-2,yy),'clothWhite',2)
             line((x+2,y+1,x2-2,y+1),'woodLight')
+            if meta.get('order')=='wool':
+                for yy in range(y+5,y2-2,7):
+                    for xx in range(x+4,x2-2,9):line((xx,yy,xx+1,yy),'woodLight')
+            return x,y,x2,y2
         def thread(bounds,tone='clothWhite'):
             x,y,x2,y2=bounds;box(bounds,tone,'woodInk')
             for yy in range(y+3,y2-1,3):line((x+2,yy,x2-2,yy),'woodLight' if tone=='clothWhite' else 'clothWhite')
@@ -52,7 +59,7 @@ def generate(data, art_root):
             # Warp is held by both beams, not a sheet floating between posts.
             for x in range(17,81,3):line((x,12,x,56),'clothWhite')
             if name!='loom-empty':
-                pattern,stage=name.rsplit('-',2)[1:];stage=int(stage)
+                pattern=meta.get('pattern',name.split('-')[1]);stage=int(name.rsplit('-',1)[1])
                 cloth((16,57-stage*13,80,57),pattern)
             box((10,61,86,65),'woodSide','woodInk');line((14,62,81,62),'woodLight')
             for x in (24,64):box((x,68,x+8,73),'woodTop','woodInk')
@@ -64,9 +71,9 @@ def generate(data, art_root):
             feet((4,86),5,79);box((2,5,93,11),'woodTop','woodInk');line((6,6,89,6),'woodLight')
             box((9,65,88,69),'woodSide','woodInk')
             if not name.endswith('open'):
-                cloth((19,10,76,61),name.split('-')[-1])
-                for x in range(22,76,4):line((x,62,x,65),'clothWhite')
-                for x in (25,68):line((x,7,x,12),'woodGrain',2)
+                left,_,right,_=cloth((19,10,76,61),meta.get('pattern',name.split('-')[-1]))
+                for x in range(left+3,right,4):line((x,62,x,65),'clothWhite')
+                for x in (left+6,right-8):line((x,7,x,12),'woodGrain',2)
         elif name.startswith('thread-rack-'):
             feet((4,55),18,46);box((0,18,63,26),'woodTop','woodInk');line((3,19,60,19),'woodLight');box((8,37,57,40),'woodSide','woodInk')
             slots={'wool-one':[0,2,3],'wool-zero':[0,2],'cotton-one':[1,2,3]}
@@ -83,7 +90,7 @@ def generate(data, art_root):
             if name=='held-thread':thread((0,0,12,15))
             elif name.startswith('held-dye'):
                 box((1,4,12,12),'woodSide','woodInk');box((2,2,11,5),'woodTop','woodInk');box((4,0,9,2),'clothRed' if name.endswith('red') else 'clothBlue','woodInk');line((3,8,10,8),'clothWhite')
-            else:cloth((0,0,14,17),name.split('-')[-1])
+            else:cloth((0,0,14,17),meta.get('pattern',name.split('-')[-1]))
         elif name=='loom-pull-cord':
             line((1,6,8,6,10,4),'woodInk',2);line((1,5,8,5,10,3),'clothYellow')
         else:
