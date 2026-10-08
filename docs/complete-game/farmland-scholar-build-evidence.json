@@ -35,10 +35,14 @@
     "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
     "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
   },
-  "normalProfiles": "pending",
+  "normalProfiles": {
+    "reader": "recorded",
+    "letters": "recorded",
+    "beginner": "recorded"
+  },
   "humanLanguageSceneVoiceLearnerDurationTransfer": "pending",
   "releaseReady": false,
-  "sourceCheckpoint": "333f4ac155fa088cb507b8b026723bf54cf296c2",
+  "sourceCheckpoint": "0ee56b6c50dce54c7b58b03d7181c8fabe7ad38f",
   "driver": {
     "terminalHandle": 23881,
     "exitCode": 0
@@ -48,7 +52,7 @@
     "sha256": "03029e92a3396d21293e292e0776aae7623564cf09196eef7b995d143fbe4024"
   },
   "rawEvidenceSha256": "87e16ccf4ed79333853cc05b42c0c0bd54a969521a3a0c189ef2da7a434e9d66",
-  "recorderSha256": "f6b2fbff6791832e3bf059483a6f6a39c04c1f7152b164f4b729566fd9d54cfe",
+  "recorderSha256": "0f9d62c5a5e0e286070f7a137acd80f8818e701e9036d74d7ef91ab934386b26",
   "sourceScope": {
     "places": 152,
     "registeredDevelopmentDefinitions": 343,

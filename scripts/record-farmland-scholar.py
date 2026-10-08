@@ -33,6 +33,7 @@ if kind=='public':
  image=Path('/tmp/gogo-farmland-scholar-public-phone.png')
  target=root/'docs/complete-game/farmland-scholar-public-phone.png';target.write_bytes(image.read_bytes())
  v['phoneImage']={'path':str(target.relative_to(root)),'sha256':sha(target),'inspected':True,'ownerApproval':False}
+ v['normalProfiles']={profile:('recorded' if (root/'docs/complete-game'/('farmland-scholar-'+profile+'-evidence.json')).exists() else 'pending') for profile in ('reader','letters','beginner')}
  output='farmland-scholar-build-evidence.json'
 else:
  assert v['profile']==kind and v['currentDelayedIndependentRecalls']==v['perfectTrialAnswers']==120

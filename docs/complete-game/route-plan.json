@@ -85,7 +85,21 @@
         "farmland:harvest"
       ],
       "masterScholarId": "farmland:master-scholar",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativePlaces": 36,
+      "nativeDistinctPeople": 37,
+      "nativeMasterScholar": "Akram",
+      "nativeMasterWords": 120,
+      "nativeManuscriptPage": 4,
+      "normalProfiles": {
+        "reader": "recorded",
+        "letters": "recorded",
+        "beginner": "recorded"
+      },
+      "regionalStoryComplete": false,
+      "nextWorldNativeConnected": false,
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp",
@@ -1505,7 +1519,10 @@
       "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmVillagePlaces.js",
       "languageReview": "pending",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "releaseReady": false
     },
     {
       "id": "farmland:village:field-lane",
@@ -1515,7 +1532,10 @@
       "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmVillagePlaces.js",
       "languageReview": "pending",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "releaseReady": false
     },
     {
       "id": "farmland:village:farmhouse",
@@ -1525,7 +1545,10 @@
       "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmVillagePlaces.js",
       "languageReview": "pending",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "releaseReady": false
     },
     {
       "id": "farmland:village:shared-kitchen",
@@ -1535,7 +1558,10 @@
       "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmVillagePlaces.js",
       "languageReview": "pending",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "releaseReady": false
     },
     {
       "id": "farmland:village:tool-shed",
@@ -1545,7 +1571,10 @@
       "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmVillagePlaces.js",
       "languageReview": "pending",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "releaseReady": false
     },
     {
       "id": "farmland:village:neighbour-home",
@@ -1555,14 +1584,17 @@
       "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmVillagePlaces.js",
       "languageReview": "pending",
-      "regionalStoryComplete": false
+      "regionalStoryComplete": false,
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "releaseReady": false
     },
     {
       "id": "farmland:water:canal-junction",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Give instructions that put irrigation in the correct order",
-      "status": "native-playable-normal-and-demo; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
@@ -1571,14 +1603,18 @@
         "docs/complete-game/canal-junction-reader-evidence.json",
         "docs/complete-game/canal-junction-letters-evidence.json",
         "docs/complete-game/canal-junction-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:water:channel-route",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at channel route",
-      "status": "native-playable-normal-and-demo; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
@@ -1587,14 +1623,18 @@
         "docs/complete-game/canal-junction-reader-evidence.json",
         "docs/complete-game/canal-junction-letters-evidence.json",
         "docs/complete-game/canal-junction-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:water:sluice-house",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at sluice house",
-      "status": "native-playable-normal-and-demo; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
@@ -1603,14 +1643,18 @@
         "docs/complete-game/canal-junction-reader-evidence.json",
         "docs/complete-game/canal-junction-letters-evidence.json",
         "docs/complete-game/canal-junction-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:water:pump-store",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at pump store",
-      "status": "native-playable-normal-and-demo; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
@@ -1619,14 +1663,18 @@
         "docs/complete-game/canal-junction-reader-evidence.json",
         "docs/complete-game/canal-junction-letters-evidence.json",
         "docs/complete-game/canal-junction-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:water:water-garden",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at water garden",
-      "status": "native-playable-normal-and-demo; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
@@ -1635,14 +1683,18 @@
         "docs/complete-game/canal-junction-reader-evidence.json",
         "docs/complete-game/canal-junction-letters-evidence.json",
         "docs/complete-game/canal-junction-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:water:caretaker-home",
       "zoneId": "farmland",
       "districtId": "farmland:water",
       "purpose": "Support give instructions that put irrigation in the correct order at caretaker home",
-      "status": "native-playable-normal-and-demo; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/canalJunctionPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/canal-junction-build-evidence.json",
@@ -1651,14 +1703,18 @@
         "docs/complete-game/canal-junction-reader-evidence.json",
         "docs/complete-game/canal-junction-letters-evidence.json",
         "docs/complete-game/canal-junction-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:orchard:orchard-gate",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Choose suitable produce and explain the differences",
-      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
@@ -1668,14 +1724,18 @@
         "docs/complete-game/orchard-reader-evidence.json",
         "docs/complete-game/orchard-letters-evidence.json",
         "docs/complete-game/orchard-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:orchard:fruit-path",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at fruit path",
-      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
@@ -1685,14 +1745,18 @@
         "docs/complete-game/orchard-reader-evidence.json",
         "docs/complete-game/orchard-letters-evidence.json",
         "docs/complete-game/orchard-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:orchard:sorting-yard",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at sorting yard",
-      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
@@ -1702,14 +1766,18 @@
         "docs/complete-game/orchard-reader-evidence.json",
         "docs/complete-game/orchard-letters-evidence.json",
         "docs/complete-game/orchard-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:orchard:fruit-store",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at fruit store",
-      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
@@ -1719,14 +1787,18 @@
         "docs/complete-game/orchard-reader-evidence.json",
         "docs/complete-game/orchard-letters-evidence.json",
         "docs/complete-game/orchard-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:orchard:preserving-kitchen",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at preserving kitchen",
-      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
@@ -1736,14 +1808,18 @@
         "docs/complete-game/orchard-reader-evidence.json",
         "docs/complete-game/orchard-letters-evidence.json",
         "docs/complete-game/orchard-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:orchard:orchard-home",
       "zoneId": "farmland",
       "districtId": "farmland:orchard",
       "purpose": "Support choose suitable produce and explain the differences at orchard home",
-      "status": "native-controls-connected; public-demo-and-three-normal-profiles-passed; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/orchardPlaces.js",
       "storyPlayable": true,
       "evidence": "docs/complete-game/orchard-build-evidence.json",
@@ -1753,14 +1829,18 @@
         "docs/complete-game/orchard-reader-evidence.json",
         "docs/complete-game/orchard-letters-evidence.json",
         "docs/complete-game/orchard-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:animals:keepers-yard",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Report a simple animal-care problem and follow a response",
-      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
@@ -1772,14 +1852,18 @@
         "docs/complete-game/animal-care-reader-evidence.json",
         "docs/complete-game/animal-care-letters-evidence.json",
         "docs/complete-game/animal-care-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:animals:pasture-route",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at pasture route",
-      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
@@ -1791,14 +1875,18 @@
         "docs/complete-game/animal-care-reader-evidence.json",
         "docs/complete-game/animal-care-letters-evidence.json",
         "docs/complete-game/animal-care-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:animals:feed-store",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at feed store",
-      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
@@ -1810,14 +1898,18 @@
         "docs/complete-game/animal-care-reader-evidence.json",
         "docs/complete-game/animal-care-letters-evidence.json",
         "docs/complete-game/animal-care-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:animals:stable",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at stable",
-      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
@@ -1829,14 +1921,18 @@
         "docs/complete-game/animal-care-reader-evidence.json",
         "docs/complete-game/animal-care-letters-evidence.json",
         "docs/complete-game/animal-care-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:animals:care-room",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at care room",
-      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
@@ -1848,14 +1944,18 @@
         "docs/complete-game/animal-care-reader-evidence.json",
         "docs/complete-game/animal-care-letters-evidence.json",
         "docs/complete-game/animal-care-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:animals:keeper-home",
       "zoneId": "farmland",
       "districtId": "farmland:animals",
       "purpose": "Support report a simple animal-care problem and follow a response at keeper home",
-      "status": "native-connected-public-demo-and-three-normal-profiles; review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/animalCarePlaces.js",
       "constructionEvidence": "docs/complete-game/animal-care-construction-evidence.json",
       "playable": true,
@@ -1867,14 +1967,18 @@
         "docs/complete-game/animal-care-reader-evidence.json",
         "docs/complete-game/animal-care-letters-evidence.json",
         "docs/complete-game/animal-care-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:workshops:workshop-court",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Coordinate tools and ingredients through an instruction exchange",
-      "status": "native-connected-public-demo-and-three-normal-profiles; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1898,14 +2002,18 @@
         "docs/complete-game/farm-workshops-reader-evidence.json",
         "docs/complete-game/farm-workshops-letters-evidence.json",
         "docs/complete-game/farm-workshops-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:workshops:mill-route",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at mill route",
-      "status": "native-connected-public-demo-and-three-normal-profiles; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1929,14 +2037,18 @@
         "docs/complete-game/farm-workshops-reader-evidence.json",
         "docs/complete-game/farm-workshops-letters-evidence.json",
         "docs/complete-game/farm-workshops-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:workshops:mill",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at mill",
-      "status": "native-connected-public-demo-and-three-normal-profiles; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1960,14 +2072,18 @@
         "docs/complete-game/farm-workshops-reader-evidence.json",
         "docs/complete-game/farm-workshops-letters-evidence.json",
         "docs/complete-game/farm-workshops-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:workshops:joinery",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at joinery",
-      "status": "native-connected-public-demo-and-three-normal-profiles; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -1991,14 +2107,18 @@
         "docs/complete-game/farm-workshops-reader-evidence.json",
         "docs/complete-game/farm-workshops-letters-evidence.json",
         "docs/complete-game/farm-workshops-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:workshops:seed-store",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at seed store",
-      "status": "native-connected-public-demo-and-three-normal-profiles; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -2022,14 +2142,18 @@
         "docs/complete-game/farm-workshops-reader-evidence.json",
         "docs/complete-game/farm-workshops-letters-evidence.json",
         "docs/complete-game/farm-workshops-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:workshops:apprentice-home",
       "zoneId": "farmland",
       "districtId": "farmland:workshops",
       "purpose": "Support coordinate tools and ingredients through an instruction exchange at apprentice home",
-      "status": "native-connected-public-demo-and-three-normal-profiles; human-review-pending",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/farmWorkshopsPlaces.js",
       "constructionEvidence": "docs/complete-game/farm-workshops-construction-evidence.json",
       "controlsConnected": true,
@@ -2053,14 +2177,18 @@
         "docs/complete-game/farm-workshops-reader-evidence.json",
         "docs/complete-game/farm-workshops-letters-evidence.json",
         "docs/complete-game/farm-workshops-beginner-evidence.json"
-      ]
+      ],
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:harvest:harvest-green",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Explain the harvest plan and share work without missing a step",
-      "status": "source-connected; public-demo-and-three-fresh-normal-profiles-recorded",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2079,14 +2207,18 @@
         "reader": "docs/complete-game/harvest-reader-evidence.json",
         "letters": "docs/complete-game/harvest-letters-evidence.json",
         "beginner": "docs/complete-game/harvest-beginner-evidence.json"
-      }
+      },
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:harvest:field-route",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at field route",
-      "status": "source-connected; public-demo-and-three-fresh-normal-profiles-recorded",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2105,14 +2237,18 @@
         "reader": "docs/complete-game/harvest-reader-evidence.json",
         "letters": "docs/complete-game/harvest-letters-evidence.json",
         "beginner": "docs/complete-game/harvest-beginner-evidence.json"
-      }
+      },
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:harvest:assembly-barn",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at assembly barn",
-      "status": "source-connected; public-demo-and-three-fresh-normal-profiles-recorded",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2131,14 +2267,18 @@
         "reader": "docs/complete-game/harvest-reader-evidence.json",
         "letters": "docs/complete-game/harvest-letters-evidence.json",
         "beginner": "docs/complete-game/harvest-beginner-evidence.json"
-      }
+      },
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:harvest:communal-kitchen",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at communal kitchen",
-      "status": "source-connected; public-demo-and-three-fresh-normal-profiles-recorded",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2157,14 +2297,18 @@
         "reader": "docs/complete-game/harvest-reader-evidence.json",
         "letters": "docs/complete-game/harvest-letters-evidence.json",
         "beginner": "docs/complete-game/harvest-beginner-evidence.json"
-      }
+      },
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:harvest:seed-library",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at seed library",
-      "status": "source-connected; public-demo-and-three-fresh-normal-profiles-recorded",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2183,14 +2327,18 @@
         "reader": "docs/complete-game/harvest-reader-evidence.json",
         "letters": "docs/complete-game/harvest-letters-evidence.json",
         "beginner": "docs/complete-game/harvest-beginner-evidence.json"
-      }
+      },
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "farmland:harvest:camp-road",
       "zoneId": "farmland",
       "districtId": "farmland:harvest",
       "purpose": "Support explain the harvest plan and share work without missing a step at camp road",
-      "status": "source-connected; public-demo-and-three-fresh-normal-profiles-recorded",
+      "status": "native-connected-intermediate",
       "nativeSource": "src/data/oasis/harvestPlaces.js",
       "constructionEvidence": "docs/complete-game/harvest-construction-evidence.json",
       "controlsConnected": true,
@@ -2209,7 +2357,11 @@
         "reader": "docs/complete-game/harvest-reader-evidence.json",
         "letters": "docs/complete-game/harvest-letters-evidence.json",
         "beginner": "docs/complete-game/harvest-beginner-evidence.json"
-      }
+      },
+      "source": "src/data/opening/placements.js",
+      "sceneReview": "pending-owner-review",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:welcome-circle",
@@ -3719,42 +3871,7 @@
     },
     {
       "from": "farmland:water:canal-junction",
-      "to": "farmland:water:channel-route",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:water:canal-junction",
-      "to": "farmland:water:sluice-house",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:water:canal-junction",
       "to": "farmland:water:pump-store",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:water:canal-junction",
-      "to": "farmland:water:water-garden",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:water:canal-junction",
-      "to": "farmland:water:caretaker-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:orchard:orchard-gate",
-      "to": "farmland:orchard:fruit-path",
       "return": true,
       "kind": "local-door-or-path",
       "safeEntry": "required-before-playable"
@@ -3795,86 +3912,9 @@
       "return": true
     },
     {
-      "from": "farmland:animals:keepers-yard",
-      "to": "farmland:animals:pasture-route",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:animals:keepers-yard",
-      "to": "farmland:animals:feed-store",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:animals:keepers-yard",
-      "to": "farmland:animals:stable",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:animals:keepers-yard",
-      "to": "farmland:animals:care-room",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:animals:keepers-yard",
-      "to": "farmland:animals:keeper-home",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
       "from": "farmland:orchard:orchard-gate",
       "to": "farmland:animals:keepers-yard",
       "normalRequires": "farmland:orchard:trial",
-      "demoRequires": "built-and-safe",
-      "return": true
-    },
-    {
-      "from": "farmland:harvest:harvest-green",
-      "to": "farmland:harvest:field-route",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:harvest:harvest-green",
-      "to": "farmland:harvest:assembly-barn",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:harvest:harvest-green",
-      "to": "farmland:harvest:communal-kitchen",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:harvest:harvest-green",
-      "to": "farmland:harvest:seed-library",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:harvest:harvest-green",
-      "to": "farmland:harvest:camp-road",
-      "return": true,
-      "kind": "local-door-or-path",
-      "safeEntry": "required-before-playable"
-    },
-    {
-      "from": "farmland:workshops:workshop-court",
-      "to": "farmland:harvest:harvest-green",
-      "normalRequires": "farmland:workshops:trial",
       "demoRequires": "built-and-safe",
       "return": true
     },
@@ -4137,7 +4177,9 @@
       "normalRequires": "farmland:master-scholar",
       "demoRequires": "built-and-safe",
       "return": true,
-      "kind": "world-connection"
+      "kind": "world-connection",
+      "nativeConnected": false,
+      "status": "planned-native-destination-unbuilt"
     },
     {
       "from": "mountain_village:arrival:step-square",
@@ -8825,176 +8867,169 @@
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:farmhouse",
+      "from": "farmland:harvest:harvest-green",
+      "to": "farmland:harvest:assembly-barn",
       "kind": "native-door-or-path",
-      "portal": "farm-village-farmhouse-front:door:14",
+      "portal": "harvest-barn-front:door:16",
       "arrival": {
-        "x": 14,
-        "y": 13,
+        "x": 16,
+        "y": 18,
         "dir": "up"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:shared-kitchen",
+      "from": "farmland:harvest:harvest-green",
+      "to": "farmland:harvest:communal-kitchen",
       "kind": "native-door-or-path",
-      "portal": "farm-village-kitchen-front:door:52",
+      "portal": "harvest-kitchen-front:door:60",
       "arrival": {
-        "x": 14,
-        "y": 13,
+        "x": 16,
+        "y": 18,
         "dir": "up"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:tool-shed",
+      "from": "farmland:harvest:harvest-green",
+      "to": "farmland:harvest:seed-library",
       "kind": "native-door-or-path",
-      "portal": "farm-village-shed-front:door:14",
+      "portal": "harvest-library-front:door:60",
       "arrival": {
-        "x": 14,
-        "y": 13,
+        "x": 16,
+        "y": 18,
         "dir": "up"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:neighbour-home",
+      "from": "farmland:harvest:harvest-green",
+      "to": "farmland:workshops:workshop-court",
       "kind": "native-door-or-path",
-      "portal": "farm-village-neighbour-front:door:52",
+      "portal": "harvest-workshop-return",
       "arrival": {
-        "x": 14,
-        "y": 13,
-        "dir": "up"
+        "x": 39,
+        "y": 41,
+        "dir": "left"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:farm-square",
-      "to": "desert_marketplace:agreement:farmland-road",
+      "from": "farmland:harvest:harvest-green",
+      "to": "farmland:harvest:field-route",
       "kind": "native-door-or-path",
-      "portal": "farm-village-market-return",
+      "portal": "harvest-field-path",
+      "arrival": {
+        "x": 7,
+        "y": 31,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:harvest:harvest-green",
+      "to": "farmland:harvest:camp-road",
+      "kind": "native-door-or-path",
+      "portal": "harvest-camp-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:harvest:field-route",
+      "to": "farmland:harvest:harvest-green",
+      "kind": "native-door-or-path",
+      "portal": "harvest-green-return",
+      "arrival": {
+        "x": 77,
+        "y": 31,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:harvest:assembly-barn",
+      "to": "farmland:harvest:harvest-green",
+      "kind": "native-door-or-path",
+      "portal": "harvest-barn-return",
+      "arrival": {
+        "x": 16,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:harvest:communal-kitchen",
+      "to": "farmland:harvest:harvest-green",
+      "kind": "native-door-or-path",
+      "portal": "harvest-kitchen-return",
       "arrival": {
         "x": 60,
-        "y": 29,
-        "dir": "left"
-      },
-      "safeEntry": "actual shared collision and affected reachability checks",
-      "source": "src/data/opening/placements.js",
-      "demoRequires": "built-and-safe"
-    },
-    {
-      "from": "farmland:village:farm-square",
-      "to": "farmland:village:field-lane",
-      "kind": "native-door-or-path",
-      "portal": "farm-village-fields-path",
-      "arrival": {
-        "x": 7,
-        "y": 29,
-        "dir": "right"
-      },
-      "safeEntry": "actual shared collision and affected reachability checks",
-      "source": "src/data/opening/placements.js",
-      "demoRequires": "built-and-safe"
-    },
-    {
-      "from": "farmland:village:field-lane",
-      "to": "farmland:village:farm-square",
-      "kind": "native-door-or-path",
-      "portal": "farm-village-square-return",
-      "arrival": {
-        "x": 65,
-        "y": 30,
-        "dir": "left"
-      },
-      "safeEntry": "actual shared collision and affected reachability checks",
-      "source": "src/data/opening/placements.js",
-      "demoRequires": "built-and-safe"
-    },
-    {
-      "from": "farmland:village:farmhouse",
-      "to": "farmland:village:farm-square",
-      "kind": "native-door-or-path",
-      "portal": "farm-village-farmhouse-return",
-      "arrival": {
-        "x": 14,
         "y": 15,
         "dir": "down"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:shared-kitchen",
-      "to": "farmland:village:farm-square",
+      "from": "farmland:harvest:seed-library",
+      "to": "farmland:harvest:harvest-green",
       "kind": "native-door-or-path",
-      "portal": "farm-village-kitchen-return",
+      "portal": "harvest-library-return",
       "arrival": {
-        "x": 52,
-        "y": 15,
+        "x": 60,
+        "y": 41,
         "dir": "down"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
     {
-      "from": "farmland:village:tool-shed",
-      "to": "farmland:village:farm-square",
+      "from": "farmland:harvest:camp-road",
+      "to": "farmland:harvest:harvest-green",
       "kind": "native-door-or-path",
-      "portal": "farm-village-shed-return",
+      "portal": "harvest-road-return",
       "arrival": {
-        "x": 14,
-        "y": 40,
-        "dir": "down"
+        "x": 77,
+        "y": 43,
+        "dir": "left"
       },
-      "safeEntry": "actual shared collision and affected reachability checks",
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
-    },
-    {
-      "from": "farmland:village:neighbour-home",
-      "to": "farmland:village:farm-square",
-      "kind": "native-door-or-path",
-      "portal": "farm-village-neighbour-return",
-      "arrival": {
-        "x": 52,
-        "y": 40,
-        "dir": "down"
-      },
-      "safeEntry": "actual shared collision and affected reachability checks",
-      "source": "src/data/opening/placements.js",
-      "demoRequires": "built-and-safe"
-    },
-    {
-      "from": "desert_marketplace:agreement:farmland-road",
-      "to": "farmland:village:farm-square",
-      "kind": "native-door-or-path",
-      "portal": "farm-village-arrival-path",
-      "arrival": {
-        "x": 7,
-        "y": 30,
-        "dir": "right"
-      },
-      "safeEntry": "actual shared collision and affected reachability checks",
-      "source": "src/data/opening/placements.js",
-      "demoRequires": "built-and-safe",
-      "normalRequires": [
-        "marketMasterPassed"
-      ],
-      "normalRequiresPage": "desert_marketplace"
     },
     {
       "from": "farmland:workshops:workshop-court",
@@ -9007,6 +9042,7 @@
         "dir": "up"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9021,6 +9057,7 @@
         "dir": "up"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9035,8 +9072,28 @@
         "dir": "up"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:workshops:workshop-court",
+      "to": "farmland:harvest:harvest-green",
+      "kind": "native-door-or-path",
+      "portal": "harvest-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 31,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "desert_marketplace",
+      "nativeFactsRequired": [
+        "farmWorkshopsPassed"
+      ]
     },
     {
       "from": "farmland:workshops:workshop-court",
@@ -9049,6 +9106,7 @@
         "dir": "left"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9063,6 +9121,7 @@
         "dir": "right"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9077,6 +9136,7 @@
         "dir": "up"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9091,6 +9151,7 @@
         "dir": "left"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9105,6 +9166,7 @@
         "dir": "down"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9119,6 +9181,7 @@
         "dir": "down"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9133,6 +9196,7 @@
         "dir": "down"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9147,6 +9211,112 @@
         "dir": "down"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keepers-yard",
+      "to": "farmland:animals:feed-store",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-feed-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keepers-yard",
+      "to": "farmland:animals:care-room",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-care-front:door:51",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keepers-yard",
+      "to": "farmland:animals:stable",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-stable-front:door:51",
+      "arrival": {
+        "x": 16,
+        "y": 20,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keepers-yard",
+      "to": "farmland:animals:keeper-home",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-home-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keepers-yard",
+      "to": "farmland:orchard:fruit-path",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-orchard-return",
+      "arrival": {
+        "x": 68,
+        "y": 36,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keepers-yard",
+      "to": "farmland:animals:pasture-route",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-pasture-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:pasture-route",
+      "to": "farmland:animals:keepers-yard",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-yard-return",
+      "arrival": {
+        "x": 64,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
@@ -9161,11 +9331,643 @@
         "dir": "right"
       },
       "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe",
       "nativePageRequired": "desert_marketplace",
       "nativeFactsRequired": [
         "animalCarePassed"
+      ]
+    },
+    {
+      "from": "farmland:animals:feed-store",
+      "to": "farmland:animals:keepers-yard",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-feed-return",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:stable",
+      "to": "farmland:animals:keepers-yard",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-stable-return",
+      "arrival": {
+        "x": 51,
+        "y": 31,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:care-room",
+      "to": "farmland:animals:keepers-yard",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-care-return",
+      "arrival": {
+        "x": 51,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:animals:keeper-home",
+      "to": "farmland:animals:keepers-yard",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-home-return",
+      "arrival": {
+        "x": 14,
+        "y": 41,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:orchard-gate",
+      "to": "farmland:water:channel-route",
+      "kind": "native-door-or-path",
+      "portal": "orchard-canal-return",
+      "arrival": {
+        "x": 61,
+        "y": 27,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:orchard-gate",
+      "to": "farmland:orchard:fruit-path",
+      "kind": "native-door-or-path",
+      "portal": "orchard-fruit-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:fruit-path",
+      "to": "farmland:orchard:orchard-gate",
+      "kind": "native-door-or-path",
+      "portal": "orchard-gate-return",
+      "arrival": {
+        "x": 60,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:fruit-path",
+      "to": "farmland:orchard:sorting-yard",
+      "kind": "native-door-or-path",
+      "portal": "orchard-yard-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:fruit-path",
+      "to": "farmland:animals:keepers-yard",
+      "kind": "native-door-or-path",
+      "portal": "animal-care-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "desert_marketplace",
+      "nativeFactsRequired": [
+        "orchardPassed"
+      ]
+    },
+    {
+      "from": "farmland:orchard:sorting-yard",
+      "to": "farmland:orchard:fruit-store",
+      "kind": "native-door-or-path",
+      "portal": "orchard-store-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:sorting-yard",
+      "to": "farmland:orchard:preserving-kitchen",
+      "kind": "native-door-or-path",
+      "portal": "orchard-kitchen-front:door:52",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:sorting-yard",
+      "to": "farmland:orchard:orchard-home",
+      "kind": "native-door-or-path",
+      "portal": "orchard-home-front:door:52",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:sorting-yard",
+      "to": "farmland:orchard:fruit-path",
+      "kind": "native-door-or-path",
+      "portal": "orchard-path-return",
+      "arrival": {
+        "x": 68,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:fruit-store",
+      "to": "farmland:orchard:sorting-yard",
+      "kind": "native-door-or-path",
+      "portal": "orchard-store-return",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:preserving-kitchen",
+      "to": "farmland:orchard:sorting-yard",
+      "kind": "native-door-or-path",
+      "portal": "orchard-kitchen-return",
+      "arrival": {
+        "x": 52,
+        "y": 13,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:orchard:orchard-home",
+      "to": "farmland:orchard:sorting-yard",
+      "kind": "native-door-or-path",
+      "portal": "orchard-home-return",
+      "arrival": {
+        "x": 52,
+        "y": 39,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:canal-junction",
+      "to": "farmland:water:sluice-house",
+      "kind": "native-door-or-path",
+      "portal": "canal-sluice-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:canal-junction",
+      "to": "farmland:water:caretaker-home",
+      "kind": "native-door-or-path",
+      "portal": "canal-caretaker-front:door:53",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:canal-junction",
+      "to": "farmland:village:field-lane",
+      "kind": "native-door-or-path",
+      "portal": "canal-village-return",
+      "arrival": {
+        "x": 61,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:canal-junction",
+      "to": "farmland:water:water-garden",
+      "kind": "native-door-or-path",
+      "portal": "canal-garden-path",
+      "arrival": {
+        "x": 59,
+        "y": 27,
+        "dir": "left"
+      },
+      "safeEntry": "collision-clear; off-portal-correction-required",
+      "arrivalOnReturnPortal": true,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:canal-junction",
+      "to": "farmland:water:channel-route",
+      "kind": "native-door-or-path",
+      "portal": "canal-route-path",
+      "arrival": {
+        "x": 6,
+        "y": 27,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:channel-route",
+      "to": "farmland:water:pump-store",
+      "kind": "native-door-or-path",
+      "portal": "canal-pump-front:door:32",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:channel-route",
+      "to": "farmland:water:canal-junction",
+      "kind": "native-door-or-path",
+      "portal": "canal-junction-return",
+      "arrival": {
+        "x": 64,
+        "y": 27,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:channel-route",
+      "to": "farmland:orchard:orchard-gate",
+      "kind": "native-door-or-path",
+      "portal": "orchard-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "desert_marketplace",
+      "nativeFactsRequired": [
+        "canalPassed"
+      ]
+    },
+    {
+      "from": "farmland:water:water-garden",
+      "to": "farmland:water:canal-junction",
+      "kind": "native-door-or-path",
+      "portal": "canal-garden-return",
+      "arrival": {
+        "x": 7,
+        "y": 26,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:sluice-house",
+      "to": "farmland:water:canal-junction",
+      "kind": "native-door-or-path",
+      "portal": "canal-sluice-return",
+      "arrival": {
+        "x": 14,
+        "y": 14,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:pump-store",
+      "to": "farmland:water:channel-route",
+      "kind": "native-door-or-path",
+      "portal": "canal-pump-return",
+      "arrival": {
+        "x": 32,
+        "y": 14,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:water:caretaker-home",
+      "to": "farmland:water:canal-junction",
+      "kind": "native-door-or-path",
+      "portal": "canal-home-return",
+      "arrival": {
+        "x": 53,
+        "y": 14,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:farmhouse",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-farmhouse-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:shared-kitchen",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-kitchen-front:door:52",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:tool-shed",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-shed-front:door:14",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:neighbour-home",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-neighbour-front:door:52",
+      "arrival": {
+        "x": 14,
+        "y": 13,
+        "dir": "up"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "desert_marketplace:agreement:farmland-road",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-market-return",
+      "arrival": {
+        "x": 60,
+        "y": 29,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:farm-square",
+      "to": "farmland:village:field-lane",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-fields-path",
+      "arrival": {
+        "x": 7,
+        "y": 29,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:field-lane",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-square-return",
+      "arrival": {
+        "x": 65,
+        "y": 30,
+        "dir": "left"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:field-lane",
+      "to": "farmland:water:canal-junction",
+      "kind": "native-door-or-path",
+      "portal": "canal-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 34,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "desert_marketplace",
+      "nativeFactsRequired": [
+        "farmVillagePassed"
+      ]
+    },
+    {
+      "from": "farmland:village:farmhouse",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-farmhouse-return",
+      "arrival": {
+        "x": 14,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:shared-kitchen",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-kitchen-return",
+      "arrival": {
+        "x": 52,
+        "y": 15,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:tool-shed",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-shed-return",
+      "arrival": {
+        "x": 14,
+        "y": 40,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "farmland:village:neighbour-home",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-neighbour-return",
+      "arrival": {
+        "x": 52,
+        "y": 40,
+        "dir": "down"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe"
+    },
+    {
+      "from": "desert_marketplace:agreement:farmland-road",
+      "to": "farmland:village:farm-square",
+      "kind": "native-door-or-path",
+      "portal": "farm-village-arrival-path",
+      "arrival": {
+        "x": 7,
+        "y": 30,
+        "dir": "right"
+      },
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
+      "source": "src/data/opening/placements.js",
+      "demoRequires": "built-and-safe",
+      "nativePageRequired": "desert_marketplace",
+      "nativeFactsRequired": [
+        "marketMasterPassed"
       ]
     }
   ],
@@ -9865,7 +10667,7 @@
         "marketMasterPassed",
         "farmVillageReady"
       ],
-      "nextDistrictNativeConnected": false
+      "nextDistrictNativeConnected": true
     },
     {
       "id": "farmland:village:story",
@@ -9902,7 +10704,7 @@
       "status": "native-strict-twenty-word-trial; three-normal-profiles-passed; human-review-pending",
       "nativeSource": "src/data/oasis/districtTrials.js",
       "fact": "canalPassed",
-      "nextDistrictConnected": false
+      "nextDistrictConnected": true
     },
     {
       "id": "farmland:water:story",
@@ -10189,7 +10991,40 @@
         "ending": false
       },
       "demoCompletionDistinct": true,
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeScholar": "Akram",
+      "nativeTrial": "farmlandMaster",
+      "nativeFact": "farmlandMasterPassed",
+      "currentConnectedWords": 120,
+      "nativeSource": "src/data/oasis/districtTrials.js",
+      "nativeCommands": "src/data/oasis/farmlandScholar.js",
+      "nativeLocation": "farmland:harvest:seed-library",
+      "nativePage": "farmland",
+      "pageRequires": {
+        "districtFacts": [
+          "farmVillagePassed",
+          "canalPassed",
+          "orchardPassed",
+          "animalCarePassed",
+          "farmWorkshopsPassed",
+          "harvestPassed"
+        ],
+        "earlierPage": "desert_marketplace",
+        "nearbyTargets": [
+          "akramfarmscholar",
+          "harvest-scholar-folio"
+        ]
+      },
+      "publicEvidence": "docs/complete-game/farmland-scholar-build-evidence.json",
+      "normalProfileEvidence": [
+        "docs/complete-game/farmland-scholar-reader-evidence.json",
+        "docs/complete-game/farmland-scholar-letters-evidence.json",
+        "docs/complete-game/farmland-scholar-beginner-evidence.json"
+      ],
+      "regionalStoryComplete": false,
+      "nextWorldNativeConnected": false,
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:welcome:trial",
