@@ -36,7 +36,7 @@ export const CANAL_SPACES={
   art('canal-right-control','canal-gate-closed',44,24,2,2,{activity:'canal-control',control:'right',inspection:'right-control'}),
   art('canal-plan-board','canal-plan-open',29,30,5,3,{activity:'canal-plan'}),...study('canaljunction',42,30),
   ...palms('canal-junction-shade',[[7,9],[21,9],[44,8],[63,9],[9,39],[58,39]]),...tufts('canal-junction-green',[[20,17],[45,17],[20,39],[44,39]]),
-  exit('canal-village-return',4,34,'fieldlane',61,29,'left'),exit('canal-garden-path',4,26,'watergarden',59,27,'left'),exit('canal-route-path',67,27,'channelroute',6,27,'right'),
+  exit('canal-village-return',4,34,'fieldlane',61,29,'left'),exit('canal-garden-path',4,26,'watergarden',57,27,'left'),exit('canal-route-path',67,27,'channelroute',6,27,'right'),
  ],people:[{id:'hamidcaretaker',x:39,y:27,dir:'left',activity:'canal-plan'}]},
  channelroute:{name:CANAL_NAMES.channelroute,districtId:district,w:68,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',boundaryOpenings:[{x:0,y:24,w:9,h:8}],start:{x:29,y:27,dir:'up'},ground:ground(68,44,[[0,24,57,9],[29,13,9,22],[38,9,13,19]],routeSegments),objects:[
   front('canal-pump-front',30,6,'pumpstore'),...channels('canal-route-flow',routeSegments),

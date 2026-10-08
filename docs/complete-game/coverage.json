@@ -5319,6 +5319,36 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "canalGardenArrival": {
+      "source": "src/data/oasis/canalJunctionPlaces.js",
+      "evidence": "docs/complete-game/canal-garden-arrival-evidence.json",
+      "portal": "canal-garden-path",
+      "oldArrival": [
+        59,
+        27
+      ],
+      "clearArrival": [
+        57,
+        27
+      ],
+      "publicDemoAndNormalReaderActualPointerRoutes": true,
+      "reloadAndHalfSecondIdle": true,
+      "normalFourPagesAndEarlierJourneysWordsLettersTrialHistoryFactsPreserved": true,
+      "normalInitialPositionAndRecallClockFixtures": true,
+      "all72FarmlandDirectedPortalArrivalsCollisionClearAndOutsideReturnPortals": true,
+      "affectedChecks": 58,
+      "testFiles": 4,
+      "build": {
+        "version": "d13468dc6ea3",
+        "precacheFiles": 4024
+      },
+      "stills": 856,
+      "unchangedMediaAndStills": 2976,
+      "masterProfileProofsAreEarlierSeparateSnapshots": true,
+      "humanReview": "pending",
+      "fullRegression": "pending",
+      "releaseReady": false
+    },
     "farmlandScholar": {
       "source": "src/components/Opening/FarmlandScholarMoment.jsx",
       "curriculum": "src/data/oasis/farmlandWorldCurriculum.js",

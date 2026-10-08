@@ -1,0 +1,97 @@
+{
+  "browser": "Firefox",
+  "buildVersion": "d13468dc6ea3",
+  "publicDemo": {
+    "publicControlsOnly": true,
+    "developmentHooks": false,
+    "arrival": {
+      "x": 57,
+      "y": 27,
+      "dir": "left"
+    },
+    "return": {
+      "x": 7,
+      "y": 26,
+      "dir": "right"
+    },
+    "reloadAndIdleRetainGarden": true,
+    "noNormalSave": true,
+    "journeyUnchanged": true
+  },
+  "normalReader": {
+    "actualCheckpointSha256": "739f4a3985e3e142be527870e6ece5b3c05083fcb167572264d3028a84541374",
+    "explicitInitialCanalPositionFixture": true,
+    "developmentHooksForReadyAndSuppressingAutomaticReviews": true,
+    "controlledRecallClockAndUnansweredAutomaticReviewClose": true,
+    "actualPointerArrival": {
+      "x": 57,
+      "y": 27,
+      "dir": "left"
+    },
+    "actualPointerReturn": {
+      "x": 7,
+      "y": 26,
+      "dir": "right"
+    },
+    "reloadAndIdleRetainGarden": true,
+    "allFourPagesAndEarlierJourneysWordsLettersTrialHistoryFactsUnchanged": true
+  },
+  "idleObservationMilliseconds": 500,
+  "sourceHashes": {
+    "src/data/oasis/canalJunctionPlaces.js": "55f684c9535ffe1e3070a1940d69e87fd3279ba64df2d3449fca42e7a79e5211",
+    "src/data/opening/placements.js": "d1cea66fc4ef6d8756c2d2cd20e1b9be17c17b080c4e54e1b62ce9ed99712274",
+    "src/game/scenes/OpeningScene.js": "c8e48cbeb42eb39429589370ebb6cfb08e99f7a34c1c09322e3575e0c79672d8",
+    "scripts/verify-canal-garden-arrival.mjs": "a35cdb015d575213ea9d9dac6f9d70bbda8c1f97a8d2c89dedec5f36aa4e42a0",
+    "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+  },
+  "errors": [],
+  "humanReview": "pending",
+  "fullRegression": "pending",
+  "releaseReady": false,
+  "sourceCheckpoint": "87137c1da1a6b9d4ab3f5be8295328c2b680a647",
+  "driver": {
+    "terminalHandle": 47408,
+    "exitCode": 0,
+    "logSha256": "e36967179db143147fa271ef119fd3554130dfa462147682951f1eda4124e908"
+  },
+  "checks": {
+    "count": 58,
+    "files": 4,
+    "terminalHandle": 35878,
+    "exitCode": 0,
+    "logSha256": "7d17c859a401b371812bc1459bdd226ff231ee56a6468da1c657a016feba672b"
+  },
+  "build": {
+    "version": "d13468dc6ea3",
+    "precacheFiles": 4024,
+    "terminalHandle": 93431,
+    "exitCode": 0,
+    "logSha256": "93e2ed4530c40f6359b3c904da4c89f6a704131ef893b6e9c5f0ac6d32eb0657"
+  },
+  "render": {
+    "stills": 856,
+    "terminalHandle": 12721,
+    "exitCode": 0,
+    "logSha256": "2e94a5ecf95efc9e08ee9ecf8a363356b591eeaa333b517f616a26d705e9f2c9"
+  },
+  "unchangedMediaAndStills": {
+    "files": 2976,
+    "byteIdentical": true,
+    "baselineManifestSha256": "0d8f573655969afe46cc76e4e5db6732d90e857d097153751be4631dce4f7690"
+  },
+  "nativeRouteAudit": {
+    "directedFarmlandPortals": 72,
+    "allCollisionClearAndOutsideReturnPortals": true,
+    "logSha256": "939ac7c9c6224b023400d89399c142418a71441e517dd903a6389ea9182eb2de"
+  },
+  "phoneImage": {
+    "path": "docs/complete-game/canal-garden-arrival-public-phone.png",
+    "sha256": "677cf60c33d72b1436a2107e74ecc4e4324998f539e480842de00c519c04b850",
+    "inspected": true,
+    "ownerApproval": false
+  },
+  "scope": "One older Canal garden arrival moves from the return-portal square to a clear square two cells inside the same path. Public demo uses ordinary controls without hooks; normal reader imports its actual four-page checkpoint with an explicit initial Canal position and controlled recall clock, closes any automatic review without answering, then uses actual pointer movement. Reload and half-second idle checks preserve the garden, physical return works, and all earlier journey, word, letter, trial and page records remain intact. No new scene art, recording, lesson, scholar trial or human review is claimed.",
+  "masterProofsSeparate": "docs/complete-game/farmland-scholar-build-evidence.json and the three normal profile evidence files, recorded before this coordinate-only correction",
+  "recorderSha256": "d3c956c20afeaa476cee66b697d1cd2a2bf6f8c5b32875d80b11eb4abebd8e83"
+}

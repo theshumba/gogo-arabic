@@ -9634,12 +9634,12 @@
       "kind": "native-door-or-path",
       "portal": "canal-garden-path",
       "arrival": {
-        "x": 59,
+        "x": 57,
         "y": 27,
         "dir": "left"
       },
-      "safeEntry": "collision-clear; off-portal-correction-required",
-      "arrivalOnReturnPortal": true,
+      "safeEntry": "shared-native-placement-validated",
+      "arrivalOnReturnPortal": false,
       "source": "src/data/opening/placements.js",
       "demoRequires": "built-and-safe"
     },
