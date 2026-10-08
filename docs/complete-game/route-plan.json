@@ -9304,7 +9304,7 @@
       "nativeSource": "src/data/oasis/farmVillage.js",
       "save": "oasisJourney.farmVillage",
       "evidence": "docs/complete-game/farm-village-build-evidence.json",
-      "normalJourney": "reader in progress; other profiles pending"
+      "normalJourney": "combined reader passed across three actual-save runs; other profiles pending"
     },
     {
       "id": "farmland:water:trial",

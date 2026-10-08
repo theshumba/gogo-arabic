@@ -4876,7 +4876,7 @@
       "curriculum": "src/data/oasis/farmVillageCurriculum.js",
       "sourcePresent": true,
       "ownerDemoPlayable": true,
-      "normalJourney": "fresh reader in progress; beginner and letter-aware pending",
+      "normalJourney": "combined fresh reader passed across three actual-save runs; beginner and letter-aware pending",
       "places": 6,
       "districtWords": 20,
       "newDefinitions": 13,
@@ -4897,9 +4897,10 @@
       "buildEvidence": "docs/complete-game/farm-village-build-evidence.json",
       "audioEvidence": "docs/complete-game/farm-village-audio-evidence.json",
       "artEvidence": "docs/complete-game/farm-village-art-evidence.json",
+      "readerEvidence": "docs/complete-game/farm-village-reader-evidence.json",
       "reviewedWords": 0,
       "remaining": [
-        "fresh normal journeys and complete-place regression",
+        "beginner/letter-aware normal journeys and complete-place regression",
         "other five Farmland districts, 120-word bank, scholar/page and regional life",
         "qualified/native, owner and learner/device/controller/duration/transfer review"
       ],

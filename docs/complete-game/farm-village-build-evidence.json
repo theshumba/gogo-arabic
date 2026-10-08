@@ -1,6 +1,6 @@
 {
   "browser": "Firefox",
-  "buildVersion": "5ce7359a7d7d",
+  "buildVersion": "5ef50c8d5b0e",
   "basePath": "/gogo-arabic/",
   "publicControlsOnly": true,
   "developmentHooks": false,
@@ -186,10 +186,12 @@
       "ended": true
     }
   ],
-  "openingRequests": 2640,
+  "openingRequests": 2639,
   "allOpeningRequestsSuccessful": true,
   "errors": [],
   "humanReview": "pending",
-  "normalJourney": "pending",
-  "scope": "Six Farm Village places and routine controls, not the complete Farmland world or a learning outcome."
+  "normalJourney": "combined reader passed across three actual-save runs; fresh beginner/letter-aware pending",
+  "scope": "Six Farm Village places and routine controls, not the complete Farmland world or a learning outcome.",
+  "readerEvidence": "docs/complete-game/farm-village-reader-evidence.json",
+  "previousPublicBuild": "5ce7359a7d7d passed before four phone-covered interior exits moved higher"
 }

@@ -20,14 +20,16 @@
     "all six revised laptop compositions",
     "square and field phone compositions",
     "first harvest and prepared kitchen",
-    "four held-produce directions"
+    "four held-produce directions",
+    "corrected shed phone doorway"
   ],
   "corrections": [
     "main interior and square work moved into the first view",
     "field task beds narrowed at native pixel scale around the walk strip",
     "separate held-produce grips expose the upward-held basket edge",
-    "basket, seed and crop projection conserves finite supplies"
+    "basket, seed and crop projection conserves finite supplies",
+    "four interior exits moved higher after the normal inspection instruction covered the phone doorway"
   ],
   "ownerSceneReview": "pending",
-  "publicBuildVersion": "5ce7359a7d7d"
+  "publicBuildVersion": "5ef50c8d5b0e"
 }

@@ -1,0 +1,103 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "earlierCampaignExplicitFixture": true,
+  "actualLessonInspectionCheckpointResumed": true,
+  "actualReportedStoryCheckpointResumed": true,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+  "positions": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyWashSowHarvestLoadAndDeliveryRecovery": true,
+  "partialGrowerConfirmationAndHeldBasketsReloadAndPublicBackupRestore": true,
+  "actualMasterAndPageRoadGatesNormalDoorsAndReturn": true,
+  "separateNewAndMatureBedsFiniteSuppliesConserved": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "scope": "Combined actual fresh reader lessons, physical routine and reported-save continuation across three disposable runs. Explicit earlier-campaign pass/page/teaching fixture and controlled media ends/review clock. No human learner, duration or unfamiliar transfer claim.",
+  "runs": [
+    {
+      "run": "fresh-reader",
+      "exitCode": 1,
+      "completed": "twenty actual reading lessons, pass/page road refusals, arrival and two shed inspections",
+      "stopped": "phone instruction panel covered the shed exit; four Farm Village exits moved higher"
+    },
+    {
+      "run": "actual-lessons-and-inspections-resumed",
+      "exitCode": 1,
+      "completed": "four inspections, both seven-turn exchanges, washing/sowing/harvest/delivery/meal/report, four returns/studies, discovery and changeable card, actual partial confirmation/held-basket reload and public backup",
+      "stopped": "driver tried to close a dialog already closed by the routine helper; redundant close removed with no further runtime change"
+    },
+    {
+      "run": "actual-reported-story-resumed",
+      "exitCode": 0,
+      "completed": "twenty delayed recalls, perfect calm trial with reload after eight answers, physical return, exact normal-byte isolation and failed-art Canvas recovery"
+    }
+  ],
+  "canonicalStorySummary": {
+    "phase": "reported",
+    "attempts": 15,
+    "correct": 14,
+    "selectedCorrect": 12,
+    "writtenCorrect": 2,
+    "repetitions": 2,
+    "sown": [
+      "north",
+      "south"
+    ],
+    "harvested": [
+      "north",
+      "south"
+    ],
+    "carried": false,
+    "stocked": true,
+    "prepared": true,
+    "returns": [
+      "kitchen",
+      "grower",
+      "shed",
+      "field"
+    ],
+    "readings": [
+      "washing",
+      "sowing",
+      "carrying",
+      "evening"
+    ],
+    "personal": "evening",
+    "discovery": true
+  },
+  "privateCheckpointHashes": {
+    "twentyLessons": "fb43a73dcde3af83dc794193826e4a9288bae6b26921a49d2e3b9bbb837dc4ae",
+    "actualReportedStory": "f2a363a96de1e30acfba2aec4718b21c755e80c9bd7005e48e539fea015282ca",
+    "actualPassedTrial": "fb6973e61b9367b80611b70379070aa0e602e77621c1df6cff39774e51d4852c",
+    "finalResult": "91a9d36eb81e29466a69b025b9436a0e954edccbd070fd66cdec5ac7ee5137d6"
+  },
+  "normalEvidenceUsesDevelopmentHooks": true,
+  "optionalMicrophoneDenialExercised": false,
+  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json"
+}
