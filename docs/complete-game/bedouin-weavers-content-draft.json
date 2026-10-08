@@ -1,0 +1,319 @@
+{
+  "status": "Twelve locally inspected lexical candidates and eight known reuses for unregistered Weavers construction. Not taught, voiced or qualified native reviewed.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; credit Wiktionary contributors via Kaikki; SOURCE.txt retained locally",
+  "words": {
+    "suf": {
+      "ar": "صُوفٌ",
+      "tr": "ṣūfun",
+      "en": "wool",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "صوف",
+        "partOfSpeech": "noun",
+        "sourceLine": 10038,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "wool"
+        ],
+        "inspectedForm": "صُوفٌ",
+        "tags": [
+          "collective",
+          "indefinite",
+          "nominative",
+          "triptote"
+        ],
+        "recordSha256": "3f389edc02426e9b735cf42b53908b2873aabdc241b5bbaf573b1cfe79cea5e3",
+        "selectedRecordIndex": 0
+      }
+    },
+    "qutn": {
+      "ar": "قُطْنٌ",
+      "tr": "quṭnun",
+      "en": "cotton",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قطن",
+        "partOfSpeech": "noun",
+        "sourceLine": 13751,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "cotton"
+        ],
+        "inspectedForm": "قُطْنٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "d8cfe69ce34558b00bff85977a5058eb2fad9826ab463d4ea01de7e7eb806069",
+        "selectedRecordIndex": 0
+      }
+    },
+    "nawl": {
+      "ar": "نَوْلٌ",
+      "tr": "nawlun",
+      "en": "loom",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "نول",
+        "partOfSpeech": "noun",
+        "sourceLine": 7024,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "loom"
+        ],
+        "inspectedForm": "نَوْلٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "bf1f3f76bf5281c8b400278974ee71ce85821d5ba5827ec2deecd586b64e4f10",
+        "selectedRecordIndex": 2
+      }
+    },
+    "tasmeem": {
+      "ar": "تَصْمِيمٌ",
+      "tr": "taṣmīmun",
+      "en": "design",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تصميم",
+        "partOfSpeech": "noun",
+        "sourceLine": 60578,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "design, layout, model, outline, pattern, plan, schema, sketch"
+        ],
+        "inspectedForm": "تَصْمِيمٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "6219b669703de4cebaef81234642d0e74330a8a52c69caf61834a432ca2e2b7d",
+        "selectedRecordIndex": 0
+      }
+    },
+    "sameek": {
+      "ar": "سَمِيكٌ",
+      "tr": "samīkun",
+      "en": "thick",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "سميك",
+        "partOfSpeech": "adj",
+        "sourceLine": 8781,
+        "selectedSenseIndex": 2,
+        "glosses": [
+          "thick"
+        ],
+        "inspectedForm": "سَمِيكٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "6babf33c58b4e6361da8c5d1eab711b738721a8fe6477812030b2b0dc54ab4ac",
+        "selectedRecordIndex": 0
+      }
+    },
+    "raqeeq": {
+      "ar": "رَقِيقٌ",
+      "tr": "raqīqun",
+      "en": "thin",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "رقيق",
+        "partOfSpeech": "adj",
+        "sourceLine": 8803,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "thin, fine, subtle"
+        ],
+        "inspectedForm": "رَقِيقٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "e04eb86e813f2d80171609a35ce47c5e618d660880ba453de188ec5ffb0f8307",
+        "selectedRecordIndex": 0
+      }
+    },
+    "naaim": {
+      "ar": "نَاعِمٌ",
+      "tr": "nāʕimun",
+      "en": "smooth",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ناعم",
+        "partOfSpeech": "adj",
+        "sourceLine": 14185,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "smooth"
+        ],
+        "inspectedForm": "نَاعِمٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "576e2c9fc340d4d213fd15773d04a1baf259eaeda0a6554dc806b61adde73fb5",
+        "selectedRecordIndex": 0
+      }
+    },
+    "khashin": {
+      "ar": "خَشِنٌ",
+      "tr": "ḵašinun",
+      "en": "rough",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "خشن",
+        "partOfSpeech": "adj",
+        "sourceLine": 8369,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "rough (not smooth), hard to the touch; coarse (not fine)"
+        ],
+        "inspectedForm": "خَشِنٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "f89b150a32fb75774611c19a76abe09b5f3c9af068c39d41bf8e35ea2b31485d",
+        "selectedRecordIndex": 2
+      }
+    },
+    "arid": {
+      "ar": "عَرِيضٌ",
+      "tr": "ʕarīḍun",
+      "en": "wide",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "عريض",
+        "partOfSpeech": "adj",
+        "sourceLine": 59705,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "wide; broad"
+        ],
+        "inspectedForm": "عَرِيضٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "25c19bc4f024ad205cf6d9de2b902dbb2e6fc2532ec19a52d9c0c059a9a90962",
+        "selectedRecordIndex": 0
+      }
+    },
+    "aqall": {
+      "ar": "أَقَلُّ",
+      "tr": "ʔaqallu",
+      "en": "less",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "أقل",
+        "partOfSpeech": "adj",
+        "sourceLine": 18375,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "elative degree of قَلِيل (qalīl):",
+          "fewer, less; fewest, least"
+        ],
+        "inspectedForm": "أَقَلُّ",
+        "tags": [
+          "diptote",
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular"
+        ],
+        "recordSha256": "7cb6cd572e99cfae4de7406698fd758c50ffdabbb902e2438d3a253244568eaa",
+        "selectedRecordIndex": 0
+      }
+    },
+    "akthar": {
+      "ar": "أَكْثَرُ",
+      "tr": "ʔakṯaru",
+      "en": "more",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "أكثر",
+        "partOfSpeech": "adj",
+        "sourceLine": 8738,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "elative degree of كَثِير (kaṯīr):",
+          "more; most"
+        ],
+        "inspectedForm": "أَكْثَرُ",
+        "tags": [
+          "diptote",
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular"
+        ],
+        "recordSha256": "72743ed5cbc135f5ca351791bd2cb95ba1d7fc6413506b982acb431097c95704",
+        "selectedRecordIndex": 0
+      }
+    },
+    "sibgh": {
+      "ar": "صِبْغٌ",
+      "tr": "ṣibḡun",
+      "en": "dye",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "صبغ",
+        "partOfSpeech": "noun",
+        "sourceLine": 61341,
+        "selectedRecordIndex": 2,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "dye, pigment, paint, tincture"
+        ],
+        "inspectedForm": "صِبْغٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "297846248a1b2ad1cf858dd10877806b0fad1271d8619832918b7a03f41403a4"
+      }
+    }
+  },
+  "reuse": [
+    "qumash",
+    "khayt",
+    "color_red",
+    "color_blue",
+    "tawil",
+    "dayyiq",
+    "murabba",
+    "khatt"
+  ],
+  "humanReview": "pending",
+  "models": "not-authored",
+  "audio": "not-authored",
+  "releaseReady": false
+}

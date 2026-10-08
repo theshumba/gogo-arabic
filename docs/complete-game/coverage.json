@@ -196,6 +196,24 @@
         "allRecordedRuntimeDriverHashSetsIdentical": true,
         "sixReturnButtonsNormalEvidence": true,
         "normalMediaAndRecallClock": "controlled; no human outcome assessment"
+      },
+      "nativeWeaversGroundwork": {
+        "source": "src/data/oasis/bedouinWeaversPlaces.js",
+        "artBuilder": "scripts/build-bedouin-weavers-assets.py",
+        "evidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
+        "sourceScenes": 6,
+        "runtimeRegisteredScenes": 0,
+        "sceneViews": 48,
+        "nativeAtlasViews": 1,
+        "newStudyPeople": 6,
+        "studyArtEntries": 31,
+        "lexicalCandidates": 12,
+        "knownReuses": 8,
+        "languageReview": "pending",
+        "ownerReview": "not inferred",
+        "physicalControllerPresent": false,
+        "browserJourneys": 0,
+        "releaseReady": false
       }
     },
     {
@@ -1812,8 +1830,10 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 164,
-    "constructionOnlyDistricts": [],
+    "sourceSceneCount": 170,
+    "constructionOnlyDistricts": [
+      "bedouin_camp:weavers"
+    ],
     "playerConnectionPendingBrowserDistricts": [],
     "runtime": "164 registered native places. Both Herds groups have current public demo proof; 3 of three actual same-profile normal Herds continuations are recorded. Earlier Welcome/Farmland proofs remain separate historical source snapshots. Full regional life, later content and human review remain unfinished.",
     "connectedDemoMaps": [
@@ -7397,6 +7417,24 @@
       "allRecordedRuntimeDriverHashSetsIdentical": true,
       "sixReturnButtonsNormalEvidence": true,
       "normalMediaAndRecallClock": "controlled; no human outcome assessment"
+    },
+    "bedouinWeaversConstruction": {
+      "source": "src/data/oasis/bedouinWeaversPlaces.js",
+      "artBuilder": "scripts/build-bedouin-weavers-assets.py",
+      "evidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
+      "sourceScenes": 6,
+      "runtimeRegisteredScenes": 0,
+      "sceneViews": 48,
+      "nativeAtlasViews": 1,
+      "newStudyPeople": 6,
+      "studyArtEntries": 31,
+      "lexicalCandidates": 12,
+      "knownReuses": 8,
+      "languageReview": "pending",
+      "ownerReview": "not inferred",
+      "physicalControllerPresent": false,
+      "browserJourneys": 0,
+      "releaseReady": false
     }
   },
   "learning": {

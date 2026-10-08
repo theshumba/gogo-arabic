@@ -2559,42 +2559,60 @@
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:weavers",
       "purpose": "Agree a pattern by comparing materials and describing it",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:dyers-lane",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:weavers",
       "purpose": "Support agree a pattern by comparing materials and describing it at dyers lane",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:weaving-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:weavers",
       "purpose": "Support agree a pattern by comparing materials and describing it at weaving tent",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:dye-store",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:weavers",
       "purpose": "Support agree a pattern by comparing materials and describing it at dye store",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:cloth-shelter",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:weavers",
       "purpose": "Support agree a pattern by comparing materials and describing it at cloth shelter",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:weaver-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:weavers",
       "purpose": "Support agree a pattern by comparing materials and describing it at weaver tent",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:stories:story-circle",
@@ -11663,7 +11681,13 @@
       "arabicTask": "comparisons",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-unregistered-construction-and-lexical-groundwork",
+      "constructionEvidence": "docs/complete-game/bedouin-weavers-construction-evidence.json",
+      "nativeScenes": 6,
+      "lexicalCandidates": 12,
+      "knownReuses": 8,
+      "runtimeConnected": false,
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:trial",

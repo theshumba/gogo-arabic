@@ -1031,3 +1031,14 @@ for _new,_old,_skin,_head,_herds_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('herds_madiha','camp_firyal','tan','wrap',['pattern','pin'],(155,119,140),(99,66,88),(117,145,106),(66,94,58)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_herds_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+# Weavers costumes append, preserving all 150 registered cast rows.
+for _new,_old,_skin,_head,_weavers_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('weavers_haniya','camp_rania','medium','khimar',['khimar','pin'],(123,139,102),(72,88,57),(205,167,100),(142,106,54)),
+    ('weavers_munim','camp_sahm','dark','kufi',['front','belt'],(117,118,151),(67,67,104),(184,170,138),(125,108,76)),
+    ('weavers_sundus','camp_munira','tan','wrap',['pattern','pin'],(179,119,105),(119,70,60),(136,151,111),(82,96,62)),
+    ('weavers_jalal','camp_suhayr','deep','ghutra',['front','belt'],(137,112,148),(85,63,97),(228,214,178),(159,141,105)),
+    ('weavers_rabia','camp_firyal','light','shayla',['tail','pattern'],(167,136,99),(108,83,50),(109,151,148),(61,98,95)),
+    ('weavers_humayd','camp_qudama','medium','turban',['imamah_tail','belt'],(142,118,94),(90,72,50),(196,174,130),(131,110,71)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_weavers_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)

@@ -1,0 +1,199 @@
+{
+  "status": "inspected unregistered native construction and lexical groundwork; not playable",
+  "sceneDefinitions": [
+    {
+      "id": "bedouin_camp:weavers:weavers-court",
+      "nativeId": "weaverscourt",
+      "dimensions": [
+        70,
+        46
+      ],
+      "people": [
+        "haniyaweaver",
+        "munimcoordinator"
+      ]
+    },
+    {
+      "id": "bedouin_camp:weavers:dyers-lane",
+      "nativeId": "dyerslane",
+      "dimensions": [
+        68,
+        44
+      ],
+      "people": [
+        "sundusdyer"
+      ]
+    },
+    {
+      "id": "bedouin_camp:weavers:weaving-tent",
+      "nativeId": "weavingtent",
+      "dimensions": [
+        28,
+        22
+      ],
+      "people": [
+        "rabiapatternkeeper"
+      ]
+    },
+    {
+      "id": "bedouin_camp:weavers:dye-store",
+      "nativeId": "dyestore",
+      "dimensions": [
+        28,
+        22
+      ],
+      "people": []
+    },
+    {
+      "id": "bedouin_camp:weavers:cloth-shelter",
+      "nativeId": "clothshelter",
+      "dimensions": [
+        28,
+        22
+      ],
+      "people": [
+        "jalalthreadkeeper"
+      ]
+    },
+    {
+      "id": "bedouin_camp:weavers:weaver-tent",
+      "nativeId": "weavertent",
+      "dimensions": [
+        28,
+        22
+      ],
+      "people": [
+        "humaydhost"
+      ]
+    }
+  ],
+  "nativeSquarePx": 16,
+  "castPx": [
+    16,
+    24
+  ],
+  "sourceScenesIncludingConstruction": 170,
+  "runtimeRegisteredScenes": 164,
+  "constructionStates": 14,
+  "sceneViews": 48,
+  "nativeAtlasViews": 1,
+  "originalArtEntries": 31,
+  "registeredCastRows": 150,
+  "studyCastRows": 156,
+  "earlierCastPixelsUnchanged": true,
+  "makerConservedInEightStaticVariants": true,
+  "lexicalCandidates": 12,
+  "knownReuses": 8,
+  "lexicalRecordsRechecked": 12,
+  "dictionarySha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "existingNarrowDefinitionRetained": true,
+  "render": {
+    "ownedHandle": "70336",
+    "terminalExitCode": 0,
+    "sharedCompilerAndRenderer": true,
+    "fixture": "Static construction only; no walking, resource consumption, work clock, saving or learning evidence"
+  },
+  "tests": {
+    "ownedHandle": "25433",
+    "terminalExitCode": 0,
+    "passed": 22,
+    "filesPassed": 2,
+    "newWeaversChecks": 11,
+    "fullRegressionRerun": false
+  },
+  "productionPreservation": {
+    "comparedFiles": 2334,
+    "scope": "public/assets/opening recursively and 25 original docs/stills/png pictures; excludes the 967-view main collection",
+    "changed": [],
+    "registeredScenesDeepEqual": true,
+    "buildRerun": false,
+    "mainRenderRerun": false,
+    "browserRerun": false
+  },
+  "sourceHashes": {
+    "src/data/oasis/bedouinWeaversPlaces.js": "0d0264eadf5c4b94848b55e83d3df020ecbf8951acca4b090b70de65b431b6da",
+    "scripts/build-bedouin-weavers-assets.py": "c97090de213ecc47b00929fce1ec225821ac4f1433d7ada4c385204993043b7f",
+    "scripts/study-bedouin-weavers.py": "b07bf78459c856997cdc821c74e9e27331f98c0cd6a20fac33f1d8e677d82471",
+    "scripts/record-bedouin-weavers-construction.py": "c96d5148e294322d06494fc50740b1e5007f74ebb9486547f78cbd9e44dafbfc",
+    "src/data/__tests__/bedouinWeaversConstruction.test.js": "42c1e67ae555d7b42d62532628a508cf2ff14fd06f6d43838f2d78fa08926bf7",
+    "docs/stills/sprites.py": "5929c1a52f4a1dcb8b7800b33d3e09bf842cc308ab0dd8060fb13de278dd9e7f",
+    "docs/stills/opening.py": "93c7b90615231bee85a6b25ae513b9989d20b16510c90c3948e17f1a6335966f",
+    "src/data/opening/placements.js": "4bd3e7c8c710fc11b76b28bb2f42b59380b51a7080823ad97c0a93f46b3802c9",
+    "src/data/oasis/roadCurriculum.js": "f78dea50fd3be97bc94eb19bdec26e7f959f9662aabeca383dfd2b92f8833e2a",
+    "src/data/oasis/districtTrials.js": "e57881928737d48ae0fc74246779c2314ab7ab68ad4af6f1c1ad5a13b96067af",
+    "src/data/opening/audioModels.json": "c8b91974ecacd21ce10ebc4a7e0b852f7098a94da1c846c869eb8a7553b994b3",
+    "docs/complete-game/bedouin-weavers-content-draft.json": "eaee6d1b20d9df1270538b34d0962f7c4d4dab85b692738d66ddfd9fc771888b",
+    "docs/complete-game/bedouin-weavers-next-addition.md": "d5510cf079d5ebe8519eec439657257a77c205f317b0e95ae1cc29c01c35cb60"
+  },
+  "inspectedImageHashes": {
+    "docs/stills-bedouin-weavers-study/full/png/clothshelter-full.png": "c1190ef0158ce3294ebb64a41007f15786e56c5225990e1a603ec7943770feca",
+    "docs/stills-bedouin-weavers-study/full/png/dyerslane-full.png": "4ac88d7e4f2a3391e10b13832b8cab6ce212a1cecee5f14325fa88a3829979cc",
+    "docs/stills-bedouin-weavers-study/full/png/dyestore-full.png": "d13a4db95c04853a532a2f226522ad3d83c009cc87aacc14f0c37ba3a0a4862b",
+    "docs/stills-bedouin-weavers-study/full/png/weaverscourt-full.png": "7b6bf7a01ee0b715a059dc4230aab5edf2bd2493c2325bf76c4059b31e8e199f",
+    "docs/stills-bedouin-weavers-study/full/png/weavertent-full.png": "4e567e5276ae65f9b5b8cbf5f2457539a2cafdff6a0fd87a96679ad2fc476fd2",
+    "docs/stills-bedouin-weavers-study/full/png/weavingtent-full.png": "35c9c491fb3925632654c06e086d4ccdac21dbaf096cb6d2717af355c6a39084",
+    "docs/stills-bedouin-weavers-study/native-atlas.png": "e1deffa9f29127f3b7a5152468618cfc0c6d19be02e22c06ff71aae228927538",
+    "docs/stills-bedouin-weavers-study/png/checks-1-laptop.png": "63075b049786c7961a152b31c7df12a23ffb33b3dc904aa67cb241ac097bf878",
+    "docs/stills-bedouin-weavers-study/png/checks-1-monitor.png": "90b14471605b8cf0892dd71ebb0f864f4989bef4f2d692b69f25e3c3bc079d0e",
+    "docs/stills-bedouin-weavers-study/png/checks-1-phone.png": "7806720e70df68694aac497390504ebaeb913debfc00d561134453a64744d818",
+    "docs/stills-bedouin-weavers-study/png/checks-2-laptop.png": "158465e0662008e5f130d00716d06f67d5a2790e96af7b1741de66f5b7592c2b",
+    "docs/stills-bedouin-weavers-study/png/checks-2-monitor.png": "1ed97ae04fa3cc55861c3b204e70ce19972e288ea37dfe73b3b3fdac12c6a86d",
+    "docs/stills-bedouin-weavers-study/png/checks-2-phone.png": "0fdc0679dd44ea7185d59b7c5e4a737f29120f6924bf0e1d9061bad278c2f56a",
+    "docs/stills-bedouin-weavers-study/png/checks-3-laptop.png": "287264662a2e66fecae2f04823e838f07c1f3b27d5fad6a65f5268a9798747b7",
+    "docs/stills-bedouin-weavers-study/png/checks-3-monitor.png": "7c3bf5fb2e6710a3f237d2c8a0eb16e59f416e5ef4adab9e83655a10ac7fe179",
+    "docs/stills-bedouin-weavers-study/png/checks-3-phone.png": "4ff183b7355deebd5c6970d81e8bb9cbe488d4c68df4eb674b42e78aa6e93155",
+    "docs/stills-bedouin-weavers-study/png/checks-drying-laptop.png": "2de4c8c00a3670b3097d9c15e3278c6228e691d80ee7b695f57682c8d3f67bc7",
+    "docs/stills-bedouin-weavers-study/png/checks-drying-monitor.png": "0a7c874931a2be1b52099ddefa7319d8cc232a39d2a09d4da410b50377467b20",
+    "docs/stills-bedouin-weavers-study/png/checks-drying-phone.png": "99a7580f7c650bd5e60671015d8a7400e2e29e85f3207d1714085a99e1f25d45",
+    "docs/stills-bedouin-weavers-study/png/clothshelter-laptop.png": "3112f9d61e5bd161af2308321390c7fabb6858806f5ad9ad38bc595a38e81131",
+    "docs/stills-bedouin-weavers-study/png/clothshelter-monitor.png": "9270ae3bcde64b9a7974d6340b8c0fdb32718428cb47cfe6ad750951d8d56c9d",
+    "docs/stills-bedouin-weavers-study/png/clothshelter-phone.png": "9596ffa01035b470db53f31163a87a7913dc7c163c023e06ff8c938a919a3f93",
+    "docs/stills-bedouin-weavers-study/png/dyerslane-laptop.png": "23fb3cc93e304c438fb7ca1d63000d37ecbdb1dd6656c7cc25b928c43e775fbb",
+    "docs/stills-bedouin-weavers-study/png/dyerslane-monitor.png": "6bcaf35dc803e143ff1bef97a1d0f698bb3f88b5b283f65a258ce7f05f3da8b2",
+    "docs/stills-bedouin-weavers-study/png/dyerslane-phone.png": "ecde211ebfc068c3042600befb430ad7a97cb412dcb9b04ec4c1599e3dfce31b",
+    "docs/stills-bedouin-weavers-study/png/dyestore-laptop.png": "9eac31b4fc5bd291828509e26999fa1cd874e5fbcf63d4835797b0f3fac9751d",
+    "docs/stills-bedouin-weavers-study/png/dyestore-monitor.png": "72715a775fad50d0c126d0a1b72332c3b9ebab120192a9744ff820d9adfedc14",
+    "docs/stills-bedouin-weavers-study/png/dyestore-phone.png": "f4b07146cd8d0acb11c5cd9cb83bae65fbaeab1145fadd4a2697143990eb637e",
+    "docs/stills-bedouin-weavers-study/png/stripes-1-laptop.png": "61c71eb5154f4cfed6c32856ac220271b7b21c2805d9c25cf7e5f93efd259150",
+    "docs/stills-bedouin-weavers-study/png/stripes-1-monitor.png": "3cca10f9262afc929663fe1f2c454f5aa53d1f4082d7399223919913c4d667f7",
+    "docs/stills-bedouin-weavers-study/png/stripes-1-phone.png": "52cbd0aa908999c5f7e26761d25429f7e11da01d7affde285c836818ea333228",
+    "docs/stills-bedouin-weavers-study/png/stripes-2-laptop.png": "1362af231f72595d72fc38744d56cb0b47d67f993f67b191d56e1605d1e133f2",
+    "docs/stills-bedouin-weavers-study/png/stripes-2-monitor.png": "987cb12efc43bfc839da678e2a5a19e116484817f5524d017c6e6a26bdf01bc5",
+    "docs/stills-bedouin-weavers-study/png/stripes-2-phone.png": "42e5ae3bfdb9f1c8d70bacec063218bdaf6a24a2a741f4baacfee7fcf1f6a64d",
+    "docs/stills-bedouin-weavers-study/png/stripes-3-laptop.png": "c8432bc6e5074b40932e692cb1cf3adb269cbb4ac1dfb5c058c1ff2d369a5f65",
+    "docs/stills-bedouin-weavers-study/png/stripes-3-monitor.png": "2f40c513f92da266aa218716e27dc0efcaa07726815d1bbfc771d2eab52a08fe",
+    "docs/stills-bedouin-weavers-study/png/stripes-3-phone.png": "908f9339f56de086b95c1ef7310efacc26d10863e1ccb9244f3d75b8200aadf4",
+    "docs/stills-bedouin-weavers-study/png/stripes-drying-laptop.png": "b4fd26be2453e7cd3264cbdfa8a76ae5cfdb58de71971be37262a2fa6236564e",
+    "docs/stills-bedouin-weavers-study/png/stripes-drying-monitor.png": "d7a1dc72898cc67907f66902829489c0efed89c81ebdcbc1d1cd056e162361c3",
+    "docs/stills-bedouin-weavers-study/png/stripes-drying-phone.png": "388188c336a0625ef7fa60d3c54ad2bd9cd855831a4beceedcd0bc1348f3b5f0",
+    "docs/stills-bedouin-weavers-study/png/weaverscourt-laptop.png": "25b40711447fd75954508947a786f36d3a0db46fc0b54eaf13dd62a10a66d43f",
+    "docs/stills-bedouin-weavers-study/png/weaverscourt-monitor.png": "86f6e14efbfcacae939c9261baa7403f3dd08a5bc56553f0a398d2f246f45871",
+    "docs/stills-bedouin-weavers-study/png/weaverscourt-phone.png": "fe3b9c7d99ff515ce7b28bb8db41d3e8a8d6af19b6723c486e0fd876139f4679",
+    "docs/stills-bedouin-weavers-study/png/weavertent-laptop.png": "c684336fb6d2bf36ce244322c47bae528d0c61f9948c0c3b84781e9f3902bc03",
+    "docs/stills-bedouin-weavers-study/png/weavertent-monitor.png": "9cc9686f398df1bccbff7e655e91f307ea065836a405ba1b41743f0ae91a5968",
+    "docs/stills-bedouin-weavers-study/png/weavertent-phone.png": "95c86d793595d383cd183805c0f7ed8e2f1143e674bc3f1cde5d19a8d90fda7a",
+    "docs/stills-bedouin-weavers-study/png/weavingtent-laptop.png": "92cf5b9956dd46b636556e5b8d76229007b37e893c952fe553596c5ab472169f",
+    "docs/stills-bedouin-weavers-study/png/weavingtent-monitor.png": "e1c52c8ad2988c7031ac154e7871f71360364549dcf6014c68fa4cf832b5e7c8",
+    "docs/stills-bedouin-weavers-study/png/weavingtent-phone.png": "0e31a6ca8370db67c8aba6547f9c7ea965678ce2b95d014a01acc4596d7e4075"
+  },
+  "inspectedReferenceHashes": {
+    "docs/reference-library/media/1139980-006.jpg": "fe0836a46300efefb9cfa0d168ae6089e4246f4cec6ae2a58865cd779a5837b2",
+    "docs/reference-library/media/1139980-012.jpg": "64f99513fa9e57f1fc93c613a48f84c3fde59c6d9b4893ab402e47d00ea7bf77",
+    "docs/reference-library/media/1882500-002.jpg": "ff10dcbf757c8440bf992db21a10c885ad94f35b9c45c1c049de3829d0991971"
+  },
+  "placementHash": "e41ff548f0d1755dc8fb1b789cbd467fb17ceb0d15c7713d597259c90e46bdc0",
+  "variantHash": "ef0020a8e9e0e8f6fe3d820e9c756d486db1adc81d8c3450b0b13495cdd4e325",
+  "thingsHash": "7f807f46953c30ae43fe7e12ae96547cea81117b1caf317fc3c0f0f03db6504c",
+  "correctedFailures": [
+    "Initial syntax error in dye-store room call",
+    "Initial missing shade-fixed identifier, replaced with existing shade-ready and native support posts",
+    "Initial candidate narrow already existed, retained as a reuse and added inspected dye lemma"
+  ],
+  "ownerSceneReview": "not inferred; owner records untouched",
+  "nativeLanguageReview": "pending",
+  "audio": "not-authored",
+  "physicalRoutine": "not-implemented",
+  "savesAndDemo": "not-integrated",
+  "learnerOrSpeakingOutcome": false,
+  "releaseReady": false
+}
