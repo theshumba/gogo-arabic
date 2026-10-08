@@ -1,0 +1,59 @@
+{
+  "browser": "Firefox",
+  "profile": "letters",
+  "earlierCampaignExplicitFixture": true,
+  "lessonEvidence": "actual-twenty-Council-lessons-story-recalls-perfect-trial-and-partial-scholar-recalls-from-interrupted-letter-aware-run",
+  "optionalMicrophoneDenialExercised": false,
+  "reportedDeliveryCheckpointResumed": false,
+  "perfectTrialCheckpointResumed": false,
+  "partialScholarCheckpointResumed": true,
+  "twentyActualLessonsAndDelayedRecalls": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "fourteenHeardTurnsTwoActualRepeatsEightFamiliarWrittenOffersConfirmationsAndRecords": true,
+  "positions": [],
+  "storyLearningRecordsUnchanged": true,
+  "controlledModelEndsAndRecallClock": true,
+  "wrongReplyProposalAndLoadRecovery": true,
+  "partialConfirmationAndLoadedCartReloadAndPublicBackupRestore": true,
+  "actualNormalDoorsAndReturn": true,
+  "perfectTwentyWordTrialWithPartialReload": true,
+  "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
+  "scope": "Combined Council letter-aware and Marketplace scholar across two disposable Firefox runs. Runtime checkpoint 9191aaa8cbfb11742e8acc97345e57d3c4f5223d; driver-only exact word locator and actual-checkpoint resume correction. Earlier campaign is an explicit fixture; media ends and recall clock controlled. No full-world, full-suite, root-production or human assessment.",
+  "runs": [
+    {
+      "result": "interrupted, terminal exit 1",
+      "completed": "Twenty actual reading lessons, model-failure recovery, full Council story, two repeats, eight familiar written offers/confirmations/records, loaded-cart public backup, three dispatches, four returns/studies, discovery/marker, twenty delayed recalls and perfect calm Council trial/reload, physical inn-court return. Tahir refused before Council pass, then refused 120 taught with only 20 strong. Six actual scholar recalls followed.",
+      "reason": "Driver partial Arabic text match selected num_16 while requesting num_6. The num_16 recall itself answered correctly. No runtime rule changed.",
+      "resume": "Actual partial scholar recall save, preserving actual Council pass and six completed scholar recalls."
+    },
+    {
+      "result": "passed, terminal exit 0",
+      "completed": "Corrected exact Arabic locator; all 120 actual delayed recall controls, perfect 120-word scholar trial, reload at 30, actual public backup at 47, third-page collection once, preserved learning/history, opened folio reload/viewer, physical inn-court return, independent Council demo skips/reset, exact normal localStorage/IndexedDB bytes and required-art Canvas recovery.",
+      "errors": []
+    }
+  ],
+  "checkpointHashes": {
+    "taught-state.json": "84ef868b4223849b999e7b64a64b161d6b88813a2fa7b3edaf84cf56ee223399",
+    "story-state.json": "58b3c7ed75924dc423e313d94ebdf6544ef79a399db2d4d3757618eb91a6d4fc",
+    "failure-state.json": "29eed1de1de526de618d15ab1ddd835625c5209b717de159638fee8ec61c4ee8",
+    "passedScholarState": "319be8f44abebc2f20e66d8f86a1b83329170da2c1d57540d12ebd37da986fb7"
+  },
+  "canonicalAttemptSummary": {
+    "selectedAccepted": 12,
+    "familiarWrittenAccepted": 8,
+    "actualRepetitions": 2,
+    "sent": {
+      "kitchen": 4,
+      "court": 2
+    }
+  }
+}

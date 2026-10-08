@@ -4726,7 +4726,10 @@
       "publicDemo": "page reveal independent of six district passes and master; separate master completion/page collection; scoped reset preserves Council and both earlier pages",
       "buildEvidence": "docs/complete-game/market-scholar-build-evidence.json",
       "artEvidence": "docs/complete-game/market-scholar-art-evidence.json",
-      "normalEvidence": "pending: letter-aware Council plus actual 120-word recall/trial driver live",
+      "normalEvidence": "docs/complete-game/market-scholar-letters-evidence.json",
+      "beginnerNormalEvidence": "docs/complete-game/market-scholar-beginner-evidence.json",
+      "readerNormalEvidence": "docs/complete-game/market-scholar-reader-evidence.json",
+      "normalProfiles": "beginner listening, combined letter-aware reading and reader continuations passed; earlier five-district progress/teaching explicit fixture; controlled models/clock",
       "nativeFarmlandRoute": false,
       "regionalLifeComplete": false,
       "humanReview": "pending",
@@ -4739,7 +4742,7 @@
       "regionalCurriculum": "src/data/oasis/marketWorldCurriculum.js",
       "sourcePresent": true,
       "ownerDemoPlayable": true,
-      "normalJourney": "combined actual reader checkpoints and fresh beginner passed; fresh letter-aware with Marketplace scholar live",
+      "normalJourney": "combined actual reader, fresh beginner and combined letter-aware passed; letter-aware includes normal 120-word Marketplace scholar",
       "places": 6,
       "districtWords": 20,
       "newDefinitions": 14,
@@ -4762,10 +4765,10 @@
       "castEvidence": "docs/complete-game/council-cast-evidence.json",
       "readerEvidence": "docs/complete-game/council-reader-evidence.json",
       "beginnerEvidence": "docs/complete-game/council-beginner-evidence.json",
+      "letterAwareEvidence": "docs/complete-game/council-letters-evidence.json",
       "constructionEvidence": "docs/complete-game/council-source-evidence.json",
       "remaining": [
-        "fresh normal letter-aware journey",
-        "normal Marketplace scholar profiles and native Farmland route",
+        "native Farmland route and full regional life",
         "qualified/native, owner and real learner review"
       ],
       "releaseReady": false

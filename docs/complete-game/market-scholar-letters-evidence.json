@@ -1,0 +1,50 @@
+{
+  "bankWords": 120,
+  "earlierFiveDistrictsAndTheirTeaching": "explicit fixture; current Council pass follows actual lessons/story/recalls/trial",
+  "actual120DelayedRecallControls": true,
+  "perfect120WordCalmTrial": true,
+  "partialReloadAfter30": true,
+  "publicBackupRestores47Answers": true,
+  "oneMasterPassAndThirdPage": true,
+  "pagePreservesWordsLettersAndTrialHistory": true,
+  "openedSupportedFolioPersistedAndCollectionViewer": true,
+  "physicalReturnToInnCourt": true,
+  "controlledModelEndsAndRecallClock": true,
+  "normalThreeProfileScholarCoverage": "this letters run only",
+  "actualPartialScholarCheckpointResumed": true,
+  "nativeFarmlandRoute": "not yet built",
+  "humanLanguageSceneDurationSpeechTransfer": "pending",
+  "browser": "Firefox",
+  "profile": "letters",
+  "modality": "read",
+  "scope": "Normal scholar after actual Council lessons/story/recalls/pass from the retained interrupted fresh letter-aware run. Earlier five district passes and teaching are explicit fixtures, not newly played here. The resumed run executes all 120 scholar recall controls and all 120 trial answers. No human learning-duration, pronunciation, transfer or review claim.",
+  "runtimeCheckpoint": "9191aaa8cbfb11742e8acc97345e57d3c4f5223d",
+  "demoCouncilResetAndArtFailurePreserveEveryNormalStorageByte": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "errors": [],
+  "runs": [
+    {
+      "result": "interrupted, terminal exit 1",
+      "completed": "Twenty actual reading lessons, model-failure recovery, full Council story, two repeats, eight familiar written offers/confirmations/records, loaded-cart public backup, three dispatches, four returns/studies, discovery/marker, twenty delayed recalls and perfect calm Council trial/reload, physical inn-court return. Tahir refused before Council pass, then refused 120 taught with only 20 strong. Six actual scholar recalls followed.",
+      "reason": "Driver partial Arabic text match selected num_16 while requesting num_6. The num_16 recall itself answered correctly. No runtime rule changed.",
+      "resume": "Actual partial scholar recall save, preserving actual Council pass and six completed scholar recalls."
+    },
+    {
+      "result": "passed, terminal exit 0",
+      "completed": "Corrected exact Arabic locator; all 120 actual delayed recall controls, perfect 120-word scholar trial, reload at 30, actual public backup at 47, third-page collection once, preserved learning/history, opened folio reload/viewer, physical inn-court return, independent Council demo skips/reset, exact normal localStorage/IndexedDB bytes and required-art Canvas recovery.",
+      "errors": []
+    }
+  ],
+  "checkpointHashes": {
+    "taught-state.json": "84ef868b4223849b999e7b64a64b161d6b88813a2fa7b3edaf84cf56ee223399",
+    "story-state.json": "58b3c7ed75924dc423e313d94ebdf6544ef79a399db2d4d3757618eb91a6d4fc",
+    "failure-state.json": "29eed1de1de526de618d15ab1ddd835625c5209b717de159638fee8ec61c4ee8",
+    "passedScholarState": "319be8f44abebc2f20e66d8f86a1b83329170da2c1d57540d12ebd37da986fb7"
+  }
+}
