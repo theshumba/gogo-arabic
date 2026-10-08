@@ -135,7 +135,7 @@ describe('Animal care observation and checked keeper response groundwork',()=>{
 describe('Animal care shared native scene construction',()=>{
  it('preserves six stable IDs, appends six distinct faceless cast rows and distinguishes original art from native cuts',()=>{
   expect(Object.values(ANIMAL_CARE_IDS)).toEqual(['keepers-yard','pasture-route','feed-store','stable','care-room','keeper-home'].map(id=>'farmland:animals:'+id));
-  expect(OPENING_PLACEMENTS.peopleRows.slice(118).map(id=>OPENING_PLACEMENTS.castKeys[id])).toEqual(ANIMAL_CARE_CAST.map(p=>p[2]));
+  expect(OPENING_PLACEMENTS.peopleRows.slice(118,124).map(id=>OPENING_PLACEMENTS.castKeys[id])).toEqual(ANIMAL_CARE_CAST.map(p=>p[2]));
   expect(Object.keys(ANIMAL_CARE_ART)).toHaveLength(35);expect(Object.values(ANIMAL_CARE_ART).filter(a=>a.original)).toHaveLength(31);
   expect(Object.values(ANIMAL_CARE_ART).filter(a=>a.existing)).toHaveLength(4);
   expect(ANIMAL_CARE_ART['animal-care-sheep-idle'].nativeCells).toEqual([[0,0,32,32],[32,0,32,32]]);

@@ -1716,8 +1716,143 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "runtime": "140 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard and Animal care, are connected in normal/demo. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
+    "sourceSceneCount": 146,
+    "constructionOnlyDistricts": [
+      "farmland:workshops"
+    ],
+    "runtime": "140 native places across six intermediate Oasis districts, Library entrance, Binders’ Lane, Catalogue, Script School, Observatory, Archives and the Caravan Market and Provision Lanes, plus Craft Streets, the Exchange, Evening Market, Trade Council, Farm Village, Canal Junction, Orchard and Animal care, are connected in normal/demo. Six additional Workshop construction scenes share placements but await the normal road, actual maker routine and player controls. The current 85-word Oasis master, first three page controls and guarded northern Library route are connected; the planned 120-word Oasis budget and full regional stories remain unfinished. Shared production clock, native work-station walking, full requests, a pond listening walk, neighbour stock and water visits, household delivery and previewed original-save reconciliation. These remain intermediate parts of Palm Village, Palm Groves, Spring, Souk, Scholars’ Quarter and Caravan Road, not complete districts.",
     "connectedDemoMaps": [
+      {
+        "id": "farmland:workshops:workshop-court",
+        "districtId": "farmland:workshops",
+        "people": [
+          "sadiqcoordinator"
+        ],
+        "portals": [
+          {
+            "id": "farm-workshops-joinery-front:door:13",
+            "to": "farmland:workshops:joinery"
+          },
+          {
+            "id": "farm-workshops-store-front:door:58",
+            "to": "farmland:workshops:seed-store"
+          },
+          {
+            "id": "farm-workshops-home-front:door:58",
+            "to": "farmland:workshops:apprentice-home"
+          },
+          {
+            "id": "farm-workshops-animal-return",
+            "to": "farmland:animals:keepers-yard"
+          },
+          {
+            "id": "farm-workshops-mill-path",
+            "to": "farmland:workshops:mill-route"
+          }
+        ],
+        "supports": [
+          "farm-workshops-study-table:workshopcourt"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:workshops:mill-route",
+        "districtId": "farmland:workshops",
+        "people": [
+          "bushraroutekeeper"
+        ],
+        "portals": [
+          {
+            "id": "farm-workshops-mill-front:door:56",
+            "to": "farmland:workshops:mill"
+          },
+          {
+            "id": "farm-workshops-court-return",
+            "to": "farmland:workshops:workshop-court"
+          }
+        ],
+        "supports": [
+          "farm-workshops-discovery-table",
+          "farm-workshops-study-table:millroute"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:workshops:mill",
+        "districtId": "farmland:workshops",
+        "people": [
+          "marwanmiller"
+        ],
+        "portals": [
+          {
+            "id": "farm-workshops-mill-return",
+            "to": "farmland:workshops:mill-route"
+          }
+        ],
+        "supports": [
+          "farm-workshops-study-table:farmmill"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:workshops:joinery",
+        "districtId": "farmland:workshops",
+        "people": [
+          "imranjoiner"
+        ],
+        "portals": [
+          {
+            "id": "farm-workshops-joinery-return",
+            "to": "farmland:workshops:workshop-court"
+          }
+        ],
+        "supports": [
+          "farm-workshops-study-table:farmjoinery"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:workshops:seed-store",
+        "districtId": "farmland:workshops",
+        "people": [
+          "samiraseedkeeper"
+        ],
+        "portals": [
+          {
+            "id": "farm-workshops-store-return",
+            "to": "farmland:workshops:workshop-court"
+          }
+        ],
+        "supports": [
+          "farm-workshops-study-table:workshopseedstore"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "farmland:workshops:apprentice-home",
+        "districtId": "farmland:workshops",
+        "people": [
+          "nuhapprentice"
+        ],
+        "portals": [
+          {
+            "id": "farm-workshops-home-return",
+            "to": "farmland:workshops:workshop-court"
+          }
+        ],
+        "supports": [
+          "farm-workshops-reading-table",
+          "farm-workshops-personal-table",
+          "farm-workshops-study-table:apprenticehome"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
       {
         "id": "farmland:animals:keepers-yard",
         "districtId": "farmland:animals",
@@ -5044,7 +5179,84 @@
       "reviewedWords": 0,
       "releaseReady": false
     },
+    "farmWorkshopsConstruction": {
+      "source": "src/data/oasis/farmWorkshopsPlaces.js",
+      "artBuilder": "scripts/build-farm-workshops-assets.py",
+      "story": "src/data/oasis/farmWorkshops.js",
+      "curriculum": "src/data/oasis/farmWorkshopsCurriculum.js",
+      "sceneDefinitions": [
+        {
+          "id": "farmland:workshops:workshop-court",
+          "activityCount": 3,
+          "people": [
+            "sadiqcoordinator"
+          ]
+        },
+        {
+          "id": "farmland:workshops:mill-route",
+          "activityCount": 3,
+          "people": [
+            "bushraroutekeeper"
+          ]
+        },
+        {
+          "id": "farmland:workshops:mill",
+          "activityCount": 2,
+          "people": [
+            "marwanmiller"
+          ]
+        },
+        {
+          "id": "farmland:workshops:joinery",
+          "activityCount": 3,
+          "people": [
+            "imranjoiner"
+          ]
+        },
+        {
+          "id": "farmland:workshops:seed-store",
+          "activityCount": 3,
+          "people": [
+            "samiraseedkeeper"
+          ]
+        },
+        {
+          "id": "farmland:workshops:apprentice-home",
+          "activityCount": 3,
+          "people": [
+            "nuhapprentice"
+          ]
+        }
+      ],
+      "sourcePlaces": 146,
+      "priorConnectedPlaces": 140,
+      "newConstructionPlaces": 6,
+      "newOriginalArtEntries": 47,
+      "appendedCast": 6,
+      "newSharedStills": 56,
+      "stageRecipes": 32,
+      "affectedChecks": 135,
+      "affectedTestFiles": 8,
+      "workshopStoryChecks": 20,
+      "newSceneChecks": 7,
+      "castRows": 130,
+      "artEntries": 726,
+      "stills": 799,
+      "nativeWordsRegistered": false,
+      "newVoicesGenerated": false,
+      "nativeMakerWalking": false,
+      "playerPanelsConnected": false,
+      "normalForwardGateConnected": false,
+      "newTrialConnected": false,
+      "browserJourneyRecorded": false,
+      "evidence": "docs/complete-game/farm-workshops-construction-evidence.json",
+      "nativeReview": "pending",
+      "sceneReview": "pending-owner-review",
+      "fullRegression": "pending",
+      "releaseReady": false
+    },
     "farmWorkshopsGroundwork": {
+      "historicalSnapshot": true,
       "story": "src/data/oasis/farmWorkshops.js",
       "curriculum": "src/data/oasis/farmWorkshopsCurriculum.js",
       "save": "validated additive oasisJourney.farmWorkshops; earlier backups default only missing leaf",

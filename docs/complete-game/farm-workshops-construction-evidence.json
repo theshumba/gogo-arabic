@@ -1,0 +1,548 @@
+{
+  "scope": "Six native construction scenes and shared-state art/stills only, not a played Workshop district",
+  "sourcePlaces": 146,
+  "priorConnectedPlaces": 140,
+  "newConstructionPlaces": 6,
+  "castRows": 130,
+  "artEntries": 726,
+  "stills": 799,
+  "newOriginalArtEntries": 47,
+  "assetEntriesAreNotDistinctApprovedDesignCount": true,
+  "newStills": 56,
+  "newStageRecipes": 32,
+  "stableMapIds": {
+    "workshopcourt": "farmland:workshops:workshop-court",
+    "millroute": "farmland:workshops:mill-route",
+    "farmmill": "farmland:workshops:mill",
+    "farmjoinery": "farmland:workshops:joinery",
+    "workshopseedstore": "farmland:workshops:seed-store",
+    "apprenticehome": "farmland:workshops:apprentice-home"
+  },
+  "checks": {
+    "passed": 135,
+    "files": 8,
+    "newSceneChecks": 7,
+    "workshopStoryChecks": 20,
+    "terminalHandle": 53474,
+    "exitCode": 0
+  },
+  "build": {
+    "base": "GitHub Pages",
+    "version": "5fa9af64bf95",
+    "precacheFiles": 3856,
+    "terminalHandle": 8620,
+    "exitCode": 0
+  },
+  "render": {
+    "terminalHandle": 5574,
+    "exitCode": 0,
+    "startedAfterBuildTerminal": true
+  },
+  "prior124CastRowsPixelAndPngPreserved": true,
+  "allPrior743StillsByteIdentical": true,
+  "allPriorOtherAssetAndAudioBytesIdentical": true,
+  "changedPriorFilesOnly": [
+    "public/assets/opening/placements.json",
+    "public/assets/opening/CREDITS.txt",
+    "public/assets/opening/people.png"
+  ],
+  "nativeMillSails": {
+    "frameSize": [
+      128,
+      128
+    ],
+    "frames": 4,
+    "supportedAxle": true,
+    "collision": "mill body only, sails nonsolid"
+  },
+  "dedicatedNativeGrips": [
+    "wheat",
+    "flour",
+    "planks",
+    "tray"
+  ],
+  "inputAndOutputSupportsSeparate": true,
+  "sceneViewsInspected": [
+    "six-place full/phone/laptop/monitor contact sheet",
+    "32-stage contact sheet",
+    "corrected mill phone/laptop views",
+    "corrected mill phone workbench",
+    "final mill output and reduced plank stack"
+  ],
+  "normalRoadAndTrialConnected": false,
+  "guardedPlayerCommands": false,
+  "playerPanelsConnected": false,
+  "nativeMakerWalkingAndArrivalEvidence": false,
+  "newWordsRegistered": false,
+  "newVoicesGenerated": false,
+  "newBrowserJourney": false,
+  "registeredWordsUnchanged": 319,
+  "developmentModelsUnchanged": 729,
+  "districtTrialsUnchanged": 22,
+  "scholarsPagesUnchanged": 3,
+  "historicalGroundworkEvidence": "docs/complete-game/farm-workshops-groundwork-evidence.json",
+  "humanSceneNativeVoiceLearnerDurationTransferReview": "pending",
+  "fullRegression": "pending",
+  "releaseReady": false,
+  "sourceSha256": {
+    "src/data/oasis/farmWorkshopsPlaces.js": "36b7c9efb85c35ce00ec53a59afc2debf5438702ee1c1ea7778cf8f8b04342f3",
+    "src/data/oasis/farmWorkshops.js": "304c5272cd0efa31d833abbe1de8a29664c6ba1c7fbf0f35917e6734258be93f",
+    "src/data/oasis/farmWorkshopsCurriculum.js": "b389a059b85b0a1e6216dd8af27dc47f193268f875a468f205d43488802f295d",
+    "src/data/opening/placements.js": "b122df752f9ae408f9a053da840c437e54a4bcc647ab6ee6030916879eda0f47",
+    "scripts/build-farm-workshops-assets.py": "fc331734116308bef4d80afcd8e8a39ccdbde2a6e1ab7c4e6d5fb60cd96db684",
+    "scripts/build-opening.mjs": "84f873a3614d50367ac6c23cd2b623ddda28753b1bf84a2aacebf45fcb1633d5",
+    "scripts/build-opening-assets.py": "068a56b7e02f9e664e40ab33f8deb527d501a5fca5f010c21daef822686fc7cd",
+    "docs/stills/sprites.py": "0c68f508ac715f692026f6d0877d7ec068d45ed242f7da248da155702cc787fd",
+    "docs/stills/opening.py": "acf7ec14780e7c9ff274cc5db9b5d5401b7f85ca46b75a33f2887f1b00e0919b",
+    "src/data/__tests__/farmWorkshopsPlaces.test.js": "1f8543f7f4e6f4cf54a7c7f4b815f18523bb89d90b7c13521f79400e72f6529b"
+  },
+  "originalAssetEvidence": {
+    "public/assets/opening/farm-workshops-after-flour.png": {
+      "sha256": "d1f59e1e6ca1dfc45c9200fa2567b84e2908f35b13f6e2c8ac2bc40d4dc6db71",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-after-tray.png": {
+      "sha256": "dbed8061e2ed49c4ce5c8f104bbe754998c75cd5ef3b31be24fe0e5c68c89823",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-akhiran.png": {
+      "sha256": "e2cf7348036f0d06c4b091e8b791e4ea14deb1011ed6de342a5ecde3cfbb48df",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-athhan.png": {
+      "sha256": "dcf02bd04200ae21fc4b74bb8c73b2f57c73e59dd014083a4b75e5d848b4162e",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-before-boards.png": {
+      "sha256": "dbed848646dd044829fd0e3ac35d2764ac1eacd8b6efe94361ba52e57fb2adad",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-before-wheat.png": {
+      "sha256": "f10c904f05ee6df45e1561e6bdc7b244612bc76c7bf6fca3a99cf806648dc44e",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-card-joinery.png": {
+      "sha256": "d520caf0b8030a9c9c4309e363a42dd0563ebd884c6210517f92f77e1607dfc8",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-card-mill.png": {
+      "sha256": "fddc607652568a1cd74dd325d9eaf5dd9989738dc08a53dabc5614ca9bb95353",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-discovery-note.png": {
+      "sha256": "2004054fb381495a66077bf7539063b8968e3864a477ae9af9d8f3aef1ab2a92",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-flour-delivery-0.png": {
+      "sha256": "1ce80ae5fdcd257370db4ba1393ed3839892922903083d277179da9ded04a3c2",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-flour-delivery-1.png": {
+      "sha256": "c5b512e6e8d830e3e8c21cb9bc6fc933440dae287360f1506b4788ec2ef50a2c",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-held-flour.png": {
+      "sha256": "baa10ed113dd88647126d8e42451185a0d14e170df1c71ca7b47bb0ed0a857ed",
+      "size": [
+        10,
+        12
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-held-planks.png": {
+      "sha256": "935f0e2a225d8263d549e60a06f49309141f2f6562a8a8ddecb340997d0cfec7",
+      "size": [
+        20,
+        7
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-held-tray.png": {
+      "sha256": "08cab4515ba3715112cd2c9f9338c694c4763ce5b14a7e844f330b17ea78db9d",
+      "size": [
+        18,
+        10
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-held-wheat.png": {
+      "sha256": "9148eca14a9b743bce761201127a73b8224c525af0c1842f4bd8599c7604c22d",
+      "size": [
+        10,
+        12
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-jahiz.png": {
+      "sha256": "98083fcaf7d55547d5612608599d313a095c42d884ac8a76a6077539b41d3ac6",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-joinery-station-collected.png": {
+      "sha256": "b80be594028eb1ba82591a6e711ece8d378499fb98aae05f28bca3cca5fcdf7f",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-joinery-station-empty.png": {
+      "sha256": "ba4d144cf9fc4534f7ea3f8b8efc4df4b610f111a5650ca4c18f211562078a36",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-joinery-station-input.png": {
+      "sha256": "6b4eaa30917a542430454f9a19cb91deb22dcf755df5d5e903f63d82c020f4d0",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-joinery-station-output.png": {
+      "sha256": "392bf0acfd397466d4edf93e32dc03f19ba246d5f11fd89d24e8f949c0c439ee",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-joinery-station-working-1.png": {
+      "sha256": "6825a0d8f0ee6fa6cdb8d117c901ccf7cb619df514e61e1bb67b6228e74b5001",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-joinery-station-working-2.png": {
+      "sha256": "0000cad47ed095b89daca615fe167633d6839643131086d44db0579a2c1233ad",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-lawh.png": {
+      "sha256": "783afc7aee5d45739adb47ca4594744b66b7364fb9096eee1965a08638ecdd58",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mathana.png": {
+      "sha256": "fddc607652568a1cd74dd325d9eaf5dd9989738dc08a53dabc5614ca9bb95353",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-front.png": {
+      "sha256": "93f6d0426695c505ac21ab4d4ae38599b2a8c32c2cc87fd1c3bf880d03528254",
+      "size": [
+        64,
+        128
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-sails.png": {
+      "sha256": "2e075a3cbe57ec3b9c682ce5a5456cb28d82251c3731c8bc568eb7d10ecd7d37",
+      "size": [
+        512,
+        128
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-station-collected.png": {
+      "sha256": "5a0f93b80c41621b874e5485561324ae42546b98677e8f2658ec9090175e080b",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-station-empty.png": {
+      "sha256": "a4d89ce7ce7e1cbdb562182c7fb742cc90fbe21ea73e553b19ee4c1698be5e62",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-station-input.png": {
+      "sha256": "82fe6b1bb23b423fdd2d436128fb4bd59c7b220f0aee577ee3566c77cbb98a59",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-station-output.png": {
+      "sha256": "01c4e48edb40007f3bd383d080c8d14bf3144c9964bfbdd04d06d8d6bb87bfe0",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-station-working-1.png": {
+      "sha256": "4c6d0b57c5074ce5ba30e4fabd2f5ee2deb9fe7f5e49c363b04a0c0ef33a4fd4",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-mill-station-working-2.png": {
+      "sha256": "64b1e25ee8fe5bbeeecf13a6fe5c12ec909288b118ad1be3b0a72a3e3baf5e34",
+      "size": [
+        96,
+        64
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-najjar.png": {
+      "sha256": "a8ce39b181699556f4d6d0bd869c2e2b1c4d67ee77ec9527e78b1bafef466d7a",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-plan-done.png": {
+      "sha256": "422d38f528535dc9ecb40e786b27dd77f93544bf9e0088187b2e86618c149c62",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-plan-mill.png": {
+      "sha256": "a5bf4eed5ebf272a3b4d016ddcc3baeb6468c41709a5ad49cbc868596d981655",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-plan-open.png": {
+      "sha256": "fa993dfb3c3b5537bf0cbe718687104bab086ab7d7e568e7ce3144f6bba2fdce",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-plank-rack-2.png": {
+      "sha256": "4d1495675b4040687ae770dedeab2876743f7063587b0bd6cb87bd64c471f6b0",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-plank-rack-4.png": {
+      "sha256": "a00187d18677e9ba65e61bce4f44d03c4c43d4aeddd10704360626935c0aa570",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-qamh.png": {
+      "sha256": "d26cfde73665e48399be669838d0dcba654e108c065822b1fed5ee1ac5c6b581",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-route-sign.png": {
+      "sha256": "02d6acb78c8658d9b93be7def071197ed00feb78378875702de40b7693b5c919",
+      "size": [
+        32,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-siniyya.png": {
+      "sha256": "d520caf0b8030a9c9c4309e363a42dd0563ebd884c6210517f92f77e1607dfc8",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-tahhan.png": {
+      "sha256": "a8ce39b181699556f4d6d0bd869c2e2b1c4d67ee77ec9527e78b1bafef466d7a",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-tray-delivery-0.png": {
+      "sha256": "1ce80ae5fdcd257370db4ba1393ed3839892922903083d277179da9ded04a3c2",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-tray-delivery-1.png": {
+      "sha256": "0c71e9f32344b2ebd1ef0034822bf6b94746ecd076feae50d6e011568c05f582",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-ujahhiz.png": {
+      "sha256": "5977cb391c3c118aed780e2eead6a49fdefa384e2e931a657721bc5de6c648db",
+      "size": [
+        32,
+        24
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-wheat-stock-1.png": {
+      "sha256": "4c10d9e1095c1d6e5b26b29b557f43a8e704ef04452d8f80e657988559e93966",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    },
+    "public/assets/opening/farm-workshops-wheat-stock-2.png": {
+      "sha256": "e6fdb282a14b97bdded21441e408fa636cc8cf6e2ddf1c3fc86f0604c65f4fe9",
+      "size": [
+        80,
+        48
+      ],
+      "original": "scripts/build-farm-workshops-assets.py"
+    }
+  },
+  "newGroundSha256": {
+    "public/assets/opening/ground-workshopcourt.png": "bab49bb5bc119a72358cfa0a91bc7bec66d99b65c1c4fcb97436a154f07a0fc6",
+    "public/assets/opening/ground-millroute.png": "1800040370a1902dc7738e54988186d154f09a85292535465b9a8e7d6cf730ab",
+    "public/assets/opening/ground-farmmill.png": "e70d8f346f11c2bc7f65d3ed762371ba1e508feae4671e6090d601748fc9597f",
+    "public/assets/opening/ground-farmjoinery.png": "e70d8f346f11c2bc7f65d3ed762371ba1e508feae4671e6090d601748fc9597f",
+    "public/assets/opening/ground-workshopseedstore.png": "e70d8f346f11c2bc7f65d3ed762371ba1e508feae4671e6090d601748fc9597f",
+    "public/assets/opening/ground-apprenticehome.png": "e70d8f346f11c2bc7f65d3ed762371ba1e508feae4671e6090d601748fc9597f"
+  },
+  "newStillSha256": {
+    "docs/stills-complete-opening/png/apprenticehome-full.png": "86ddaa8fbbdba91f64c57f754262b4c1021dfc19ced18ea532a4060ab23469b5",
+    "docs/stills-complete-opening/png/apprenticehome-laptop.png": "ddac027308679094de01256b7b36ffe80cd822113ef22ebfb09f206466bbf822",
+    "docs/stills-complete-opening/png/apprenticehome-monitor.png": "896959f3baea1378de5477ffd2fe8a6d191ff63b95e6f3b88e4c41b1f8e05187",
+    "docs/stills-complete-opening/png/apprenticehome-phone.png": "9050daf0385d6d5217659c9a0bb6a775becc820332e0bcbcd471fac5f03579ee",
+    "docs/stills-complete-opening/png/farm-workshops-carry-flour-down-laptop.png": "e4bfe49d34356dea423406e3af34e00596f14741393dc107826728333a0c795f",
+    "docs/stills-complete-opening/png/farm-workshops-carry-flour-left-laptop.png": "336faaea2b9a90c122f51dbff9f970d45368cee96f06a3a481a5810c253a9154",
+    "docs/stills-complete-opening/png/farm-workshops-carry-flour-right-laptop.png": "efb2e1a8f4927612ee11dade9263a2e73afd5696483c4aa4532928c9ebf229e2",
+    "docs/stills-complete-opening/png/farm-workshops-carry-flour-up-laptop.png": "a9b81eb4daa904056ece323cd99ca69b297a2054e5459ae870ab05f21b2c27df",
+    "docs/stills-complete-opening/png/farm-workshops-carry-planks-down-laptop.png": "c710eedfac6e55e4c1d043a3b5ec00756f81efb5ddfbab4308aff6078f597fc5",
+    "docs/stills-complete-opening/png/farm-workshops-carry-planks-left-laptop.png": "e512a0f9d298426415d29e4c0ad104e617990d596c92f4145cbbedbf91ead3d8",
+    "docs/stills-complete-opening/png/farm-workshops-carry-planks-right-laptop.png": "46f252d808f5dc30030066dcbfc7606cbbdf75b43431eab340e8b859b0027787",
+    "docs/stills-complete-opening/png/farm-workshops-carry-planks-up-laptop.png": "f4dd1d4bcb3a7f2e3d7cc64d636840eda51c74381a79d6720e9df58eb1a3db71",
+    "docs/stills-complete-opening/png/farm-workshops-carry-tray-down-laptop.png": "c474774b467fcec5567da21c8d8e9714ad780daa08294dc1612b415ca8c59ce0",
+    "docs/stills-complete-opening/png/farm-workshops-carry-tray-left-laptop.png": "aa202b046b1f88062584809a5fa2f88a5706385fbde0afe4abd16041ef8755e6",
+    "docs/stills-complete-opening/png/farm-workshops-carry-tray-right-laptop.png": "bb39ababdebe60540235d7285fc90ef517a3d52395ab4f1675791bf6bb3b83e3",
+    "docs/stills-complete-opening/png/farm-workshops-carry-tray-up-laptop.png": "4859687d6a597c28c824ee06ca00a8400268dda57f83c90b062d3ba1cca01af1",
+    "docs/stills-complete-opening/png/farm-workshops-carry-wheat-down-laptop.png": "e1cecf6eeb7e3b44df0431f12f48157877bccfc0a7bdc9896b61ead31e9a6609",
+    "docs/stills-complete-opening/png/farm-workshops-carry-wheat-left-laptop.png": "edae2abe2f0b5323d917440cc81eed980000f49b2bff6fe554637758105fc035",
+    "docs/stills-complete-opening/png/farm-workshops-carry-wheat-right-laptop.png": "391ce765aa3949aaaa2a5783caadbae66574fc9466577bcd0c6dcd86d9fb0c26",
+    "docs/stills-complete-opening/png/farm-workshops-carry-wheat-up-laptop.png": "9c1da3b19994ef7a77521c07bd1061fd5ecf555954089ad0b2db49083fb9da63",
+    "docs/stills-complete-opening/png/farm-workshops-flour-delivered-laptop.png": "3d596eec51319430c82ed0e15a6a91b81cf72df37b8c870624b41e5937f7f2ca",
+    "docs/stills-complete-opening/png/farm-workshops-joinery-input-laptop.png": "9b79326aaf2f807d97e31ad2dc97f4b193459b402c497936adba5c5730dd1a57",
+    "docs/stills-complete-opening/png/farm-workshops-joinery-output-laptop.png": "38fa91194d259918c97d9f45399dbd9cd22d26c812a228b2474b2a430f49fc09",
+    "docs/stills-complete-opening/png/farm-workshops-joinery-working-1-laptop.png": "706c2ce98ab64eb24514c9ceec4d53364c24d0acee746ad50941e2964f50603a",
+    "docs/stills-complete-opening/png/farm-workshops-joinery-working-2-laptop.png": "83ba21b30604b7abfb3b3a09ed467cc8689162fd5088573f0e9521e28589acfa",
+    "docs/stills-complete-opening/png/farm-workshops-mill-input-laptop.png": "0ed69b786eb22ae6045d7751a7928eb21cc28eb11dafab4f63d17681a566a301",
+    "docs/stills-complete-opening/png/farm-workshops-mill-output-laptop.png": "2f68c6b481f02d690c9187dd0b6ce676a545bbfb3a240ba323478d57285c9918",
+    "docs/stills-complete-opening/png/farm-workshops-mill-working-1-laptop.png": "80a4fa66b6490ba3d98e205018704da6a1d49f11147d15666f5ae5ceec403b25",
+    "docs/stills-complete-opening/png/farm-workshops-mill-working-2-laptop.png": "ecc18b300d9b80a90474aa9f5217e4b0dc8b4de23bac5243b42e33550f5b84bb",
+    "docs/stills-complete-opening/png/farm-workshops-personal-joinery-laptop.png": "ddac027308679094de01256b7b36ffe80cd822113ef22ebfb09f206466bbf822",
+    "docs/stills-complete-opening/png/farm-workshops-planks-reserved-laptop.png": "a1e2cf2c79043693df12941129c0705dd6fd5ef7dc6a2246b73d9faf0c336d5b",
+    "docs/stills-complete-opening/png/farm-workshops-planks-stock-left-laptop.png": "ddd6e7f626f9abd80d6609dc0716d68286b61b07f4005a6d5e034aa2e1346546",
+    "docs/stills-complete-opening/png/farm-workshops-reported-laptop.png": "6639235bea565db0bbcb9ff028260a718ff91e2b39e6174dcdfb09825c692ef4",
+    "docs/stills-complete-opening/png/farm-workshops-tray-delivered-laptop.png": "ceb7852dde6ae796a01e8b5833c422c7b5a5b597b853cc5ee88367b527286c48",
+    "docs/stills-complete-opening/png/farm-workshops-wheat-reserved-laptop.png": "34a860c4592207c180b41780f9fe975bbbbb79d70d236a18a66cf9483007b826",
+    "docs/stills-complete-opening/png/farm-workshops-wheat-stock-left-laptop.png": "34a860c4592207c180b41780f9fe975bbbbb79d70d236a18a66cf9483007b826",
+    "docs/stills-complete-opening/png/farmjoinery-full.png": "a0df74763a22b104c88681fb996b7d2c07d5eed481f343c0b3cd50775f94216e",
+    "docs/stills-complete-opening/png/farmjoinery-laptop.png": "03d969c74d322d5f92b151bc8bcc65e69ada406f0f59fcb7d4984577e6a5fbdd",
+    "docs/stills-complete-opening/png/farmjoinery-monitor.png": "596570e221300d83c1fe1ca2ac463e1284528758f32ddaa4e1930265a16c8a7f",
+    "docs/stills-complete-opening/png/farmjoinery-phone.png": "42467ca4c4488fd1510f3bf3feda902cbab39a1e4c441f0ada60fd43f0370212",
+    "docs/stills-complete-opening/png/farmmill-full.png": "f1728f10ad8c8f5b8ab2e5e086132e17aa03999b4c2e691af180c2f310fcffeb",
+    "docs/stills-complete-opening/png/farmmill-laptop.png": "5c81cfc144bb7fa18c900cdd1f57ddd9880dd5fb484e106979e213baaea048dc",
+    "docs/stills-complete-opening/png/farmmill-monitor.png": "9f3ed4c2dc056c45c2747b0ae474d1b42908d5bbf07fab59d368c0b1ab7f3b4a",
+    "docs/stills-complete-opening/png/farmmill-phone.png": "a47699c6a12f28ee9de78c881cb2b703d398fa871c1d44c32b11f70af1f7314d",
+    "docs/stills-complete-opening/png/millroute-full.png": "67841d4cf630ad573d694f15c2727d1b60ae2dcd3e6c3e106f1a76a1d50c0721",
+    "docs/stills-complete-opening/png/millroute-laptop.png": "b5fb0a371dbc8c4dc4572d986565c9f1d4d0ee79a4ca7d7824ad7ab7ebf2cb44",
+    "docs/stills-complete-opening/png/millroute-monitor.png": "788929b05ded3c8e130c62e9a3d665a3fe3a631b46883d5b0d681d2498a9c69a",
+    "docs/stills-complete-opening/png/millroute-phone.png": "423252dd6e893de3230c582166be4535331a47b979408978c682e01d28b6c1b0",
+    "docs/stills-complete-opening/png/workshopcourt-full.png": "a783a6615eadab2974205e89c5d534be9985c2b555c6c7812f70dc80004a5f38",
+    "docs/stills-complete-opening/png/workshopcourt-laptop.png": "2fac818bcc76b420a0661f421c5e45c191a6e1894d276f9aa152b63be6755681",
+    "docs/stills-complete-opening/png/workshopcourt-monitor.png": "31bc81086abef1ac68bd8a6b1b08be3d9c0a7c289c2b4350306c3cafd5beb4ed",
+    "docs/stills-complete-opening/png/workshopcourt-phone.png": "d0624e9360e3f23101bbc515b94105df7b300bbe5e88775078e8d4800aae11c4",
+    "docs/stills-complete-opening/png/workshopseedstore-full.png": "f7862967612da9dc6c067e794d4b90b00fabbc6f627106ca26e1ebf288d54366",
+    "docs/stills-complete-opening/png/workshopseedstore-laptop.png": "34a860c4592207c180b41780f9fe975bbbbb79d70d236a18a66cf9483007b826",
+    "docs/stills-complete-opening/png/workshopseedstore-monitor.png": "66be829766cca7cd9188397b3810e8b6d2554310b024f2907dee182071ce498e",
+    "docs/stills-complete-opening/png/workshopseedstore-phone.png": "09f9b800f3bd52b757844bcbeddee0e3f499abacb83b41d528b4994ee3191faf"
+  },
+  "privateLogSha256": {
+    "tests": "81c606c63e2553a38797944c3aa06a9ad3e277ef2fae53e601687621e52d2406",
+    "build": "c30bf72377ac4458d6700760021d51f2ae332e2793ee673a15fadaafaca9ea88",
+    "stills": "facea6ba39d69b2c0c91fc01eb0609ae65e96938a61d9382a44448181ca6dc99"
+  }
+}

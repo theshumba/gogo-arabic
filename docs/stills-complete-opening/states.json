@@ -7145,5 +7145,2008 @@
         "attempts": []
       }
     }
+  },
+  "farm-workshops-wheat-reserved": {
+    "map": "workshopseedstore",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-ready",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-wheat-stock-left": {
+    "map": "workshopseedstore",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-mill-input": {
+    "map": "farmmill",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "producing",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-mill-working-1": {
+    "map": "farmmill",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "producing",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 1,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-mill-working-2": {
+    "map": "farmmill",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "producing",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 2,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-mill-output": {
+    "map": "farmmill",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-ready",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-flour-delivered": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 40,
+      "y": 25,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "returning",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-planks-reserved": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 12,
+      "y": 7,
+      "dir": "left"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-ready",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-planks-stock-left": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 12,
+      "y": 7,
+      "dir": "left"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-joinery-input": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "producing",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-joinery-working-1": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "producing",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 1
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-joinery-working-2": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "producing",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 2
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-joinery-output": {
+    "map": "farmjoinery",
+    "player": {
+      "x": 10,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-ready",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-tray-delivered": {
+    "map": "workshopseedstore",
+    "player": {
+      "x": 21,
+      "y": 12,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "returning",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill",
+          "joinery"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-reported": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 35,
+      "y": 25,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "reported",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill",
+          "joinery"
+        ],
+        "reports": [
+          "mill",
+          "joinery"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-personal-joinery": {
+    "map": "apprenticehome",
+    "player": {
+      "x": 12,
+      "y": 15,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "reported",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill",
+          "joinery"
+        ],
+        "reports": [
+          "mill",
+          "joinery"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": true,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": "joinery",
+        "discovery": false,
+        "attempts": []
+      }
+    }
+  },
+  "farm-workshops-carry-wheat-up": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "wheat"
+  },
+  "farm-workshops-carry-flour-up": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "flour"
+  },
+  "farm-workshops-carry-planks-up": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "planks"
+  },
+  "farm-workshops-carry-tray-up": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "up"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "tray"
+  },
+  "farm-workshops-carry-wheat-down": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "wheat"
+  },
+  "farm-workshops-carry-flour-down": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "flour"
+  },
+  "farm-workshops-carry-planks-down": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "planks"
+  },
+  "farm-workshops-carry-tray-down": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "down"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "tray"
+  },
+  "farm-workshops-carry-wheat-left": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "wheat"
+  },
+  "farm-workshops-carry-flour-left": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "flour"
+  },
+  "farm-workshops-carry-planks-left": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "planks"
+  },
+  "farm-workshops-carry-tray-left": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "left"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "tray"
+  },
+  "farm-workshops-carry-wheat-right": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [],
+        "produced": [],
+        "outputCollected": [],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 0,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "wheat"
+  },
+  "farm-workshops-carry-flour-right": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill"
+        ],
+        "reserved": [
+          "mill"
+        ],
+        "collected": [
+          "mill"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [],
+        "reports": [],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "flour"
+  },
+  "farm-workshops-carry-planks-right": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "input-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill"
+        ],
+        "produced": [
+          "mill"
+        ],
+        "outputCollected": [
+          "mill"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 0
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "planks"
+  },
+  "farm-workshops-carry-tray-right": {
+    "map": "workshopcourt",
+    "player": {
+      "x": 36,
+      "y": 29,
+      "dir": "right"
+    },
+    "journey": {
+      "farmWorkshops": {
+        "phase": "output-carrying",
+        "inspected": [
+          "wheat-stock",
+          "plank-rack",
+          "mill-table",
+          "joinery-bench",
+          "flour-receiving-table",
+          "tray-receiving-table"
+        ],
+        "confirmed": [
+          "mill",
+          "joinery"
+        ],
+        "reserved": [
+          "mill",
+          "joinery"
+        ],
+        "collected": [
+          "mill",
+          "joinery"
+        ],
+        "placed": [
+          "mill",
+          "joinery"
+        ],
+        "produced": [
+          "mill",
+          "joinery"
+        ],
+        "outputCollected": [
+          "mill",
+          "joinery"
+        ],
+        "delivered": [
+          "mill"
+        ],
+        "reports": [
+          "mill"
+        ],
+        "progress": {
+          "mill": 3,
+          "joinery": 3
+        },
+        "turn": 0,
+        "heard": false,
+        "models": [],
+        "supported": false,
+        "replayed": false,
+        "repetitions": 0,
+        "practised": [],
+        "reported": false,
+        "readings": [],
+        "readingModels": {},
+        "returns": [],
+        "personal": null,
+        "discovery": false,
+        "attempts": []
+      }
+    },
+    "carryingWorkshops": "tray"
   }
 }

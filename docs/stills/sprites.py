@@ -905,3 +905,14 @@ for _new,_old,_skin,_head,_animal_extras,_cloth,_shade in [
     ('animal_lubna','orchard_najat','dark','hijab',['pattern','pin'],(132,124,168),(78,70,115)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_animal_extras,g=_cloth,G=_shade,child=False)
+
+# Six appended native Workshop costumes, keeping every earlier row intact.
+for _new,_old,_skin,_head,_workshop_extras,_cloth,_shade in [
+    ('workshop_sadiq','animal_yahya','medium','ghutra',['front','belt'],(112,137,149),(68,89,100)),
+    ('workshop_marwan','animal_dawud','dark','kufi',['pattern','belt'],(166,142,106),(105,83,56)),
+    ('workshop_imran','animal_ayman','tan','turban',['imamah_tail','belt'],(115,140,102),(66,89,55)),
+    ('workshop_samira','animal_sumayya','deep','khimar',['khimar','pin'],(172,128,148),(112,74,93)),
+    ('workshop_bushra','animal_ruqayya','light','hijab',['pattern','pin'],(137,127,166),(84,75,112)),
+    ('workshop_nuh','orchard_husam','medium','kufi',['belt'],(150,107,92),(98,62,51)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_workshop_extras,g=_cloth,G=_shade,child=False)
