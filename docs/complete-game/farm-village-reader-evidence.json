@@ -2,8 +2,8 @@
   "browser": "Firefox",
   "profile": "reader",
   "earlierCampaignExplicitFixture": true,
-  "actualLessonInspectionCheckpointResumed": true,
-  "actualReportedStoryCheckpointResumed": true,
+  "actualLessonInspectionCheckpointResumed": false,
+  "actualReportedStoryCheckpointResumed": false,
   "twentyActualLessonsAndDelayedRecalls": true,
   "taughtOnlyChoicesInPractisedModality": true,
   "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
@@ -38,31 +38,26 @@
   },
   "errors": [],
   "nativeLanguageAudioSceneHumanDurationTransferReview": "pending",
-  "scope": "Combined actual fresh reader lessons, physical routine and reported-save continuation across three disposable runs. Explicit earlier-campaign pass/page/teaching fixture and controlled media ends/review clock. No human learner, duration or unfamiliar transfer claim.",
-  "runs": [
-    {
-      "run": "fresh-reader",
-      "exitCode": 1,
-      "completed": "twenty actual reading lessons, pass/page road refusals, arrival and two shed inspections",
-      "stopped": "phone instruction panel covered the shed exit; four Farm Village exits moved higher"
-    },
-    {
-      "run": "actual-lessons-and-inspections-resumed",
-      "exitCode": 1,
-      "completed": "four inspections, both seven-turn exchanges, washing/sowing/harvest/delivery/meal/report, four returns/studies, discovery and changeable card, actual partial confirmation/held-basket reload and public backup",
-      "stopped": "driver tried to close a dialog already closed by the routine helper; redundant close removed with no further runtime change"
-    },
-    {
-      "run": "actual-reported-story-resumed",
-      "exitCode": 0,
-      "completed": "twenty delayed recalls, perfect calm trial with reload after eight answers, physical return, exact normal-byte isolation and failed-art Canvas recovery"
-    }
-  ],
+  "sourceCheckpoint": "48c521a8d0fae844821838b15bd9f281053bfc00",
+  "wordBank": {
+    "newDefinitions": 12,
+    "reusedWords": 8,
+    "toolId": "adah",
+    "distinctNativeDefinitions": 286
+  },
+  "currentSharedToolBankJourney": "fresh reader passed",
+  "driverExitCode": 0,
+  "scope": "One fresh disposable normal Firefox journey through twenty actual lessons, the physical routine, delayed recalls and perfect trial, backup/reload and storage/art recovery. Earlier campaign passes/pages/teaching are explicit fixtures; letter-aware/beginner use thirty earlier letter-recognition fixtures, reader uses none. Media ends and recall time are controlled. No human duration, speech or transfer outcome.",
+  "privateCheckpointHashes": {
+    "taught-state": "bc159cc532d529c67ec44b2ee509006861624e0705af1a05a6549f2ae025ea9f",
+    "story-state": "af47725ec9bcc026c844541c63b7e171adc2a6d88ea908707058f32cc091acd1",
+    "trial-state": "a8ea701ce36fbe218ddf2382e18504bc6a96c523664d563db5e9cd328d5d775d",
+    "result": "7d547a5378b52a75c7a05e1e2fe1ccf416f51922415dfda4be683553414cb601"
+  },
   "canonicalStorySummary": {
     "phase": "reported",
     "attempts": 15,
     "correct": 14,
-    "selectedCorrect": 12,
     "writtenCorrect": 2,
     "repetitions": 2,
     "sown": [
@@ -73,7 +68,6 @@
       "north",
       "south"
     ],
-    "carried": false,
     "stocked": true,
     "prepared": true,
     "returns": [
@@ -91,15 +85,7 @@
     "personal": "evening",
     "discovery": true
   },
-  "privateCheckpointHashes": {
-    "twentyLessons": "fb43a73dcde3af83dc794193826e4a9288bae6b26921a49d2e3b9bbb837dc4ae",
-    "actualReportedStory": "f2a363a96de1e30acfba2aec4718b21c755e80c9bd7005e48e539fea015282ca",
-    "actualPassedTrial": "fb6973e61b9367b80611b70379070aa0e602e77621c1df6cff39774e51d4852c",
-    "finalResult": "91a9d36eb81e29466a69b025b9436a0e954edccbd070fd66cdec5ac7ee5137d6"
-  },
   "normalEvidenceUsesDevelopmentHooks": true,
   "optionalMicrophoneDenialExercised": false,
-  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json",
-  "wordBankScope": "Earlier local bank, before duplicate adaa was replaced by canonical Craft Streets adah.",
-  "currentSharedToolBankJourney": "pending"
+  "publicBuildEvidenceSeparate": "docs/complete-game/farm-village-build-evidence.json"
 }
