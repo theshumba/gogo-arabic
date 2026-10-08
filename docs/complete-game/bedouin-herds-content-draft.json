@@ -1,0 +1,305 @@
+{
+  "status": "Twelve locally inspected lexical candidates and eight unchanged reuses for unregistered Herds construction. Not taught, voiced or qualified native reviewed.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; credit Wiktionary contributors via Kaikki; SOURCE.txt retained locally",
+  "words": {
+    "qati": {
+      "ar": "قَطِيعٌ",
+      "tr": "qaṭīʕun",
+      "en": "herd",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قطيع",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "herd"
+        ],
+        "inspectedForm": "قَطِيعٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "3404773928f9a4d59cf95c969927c5aedac5dc3612c65a34f546777d91a45c21"
+      }
+    },
+    "majmua": {
+      "ar": "مَجْمُوعَةٌ",
+      "tr": "majmūʕatun",
+      "en": "group",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مجموعة",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 2,
+        "glosses": [
+          "group"
+        ],
+        "inspectedForm": "مَجْمُوعَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "d5c7b65489b16d0355f8ddb5629ba622788a5eafdab14e3b47f5ae6901bcc990"
+      }
+    },
+    "alama": {
+      "ar": "عَلَامَةٌ",
+      "tr": "ʕalāmatun",
+      "en": "mark",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "علامة",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "sign, mark"
+        ],
+        "inspectedForm": "عَلَامَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "3890b3d49fffb16ce2e29af6cf232b34915ea7fa69e587c30623b29b4584145b"
+      }
+    },
+    "khatt": {
+      "ar": "خَطٌّ",
+      "tr": "ḵaṭṭun",
+      "en": "line",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "خط",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 1,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "line"
+        ],
+        "inspectedForm": "خَطٌّ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "4e31ac26883bb7c6b91b0cf94cbae61a29ee8dba8976dedeb78d66e794b688ed"
+      }
+    },
+    "muthallath": {
+      "ar": "مُثَلَّثٌ",
+      "tr": "muṯallaṯun",
+      "en": "triangle",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مثلث",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 1,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "triangle"
+        ],
+        "inspectedForm": "مُثَلَّثٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "1b79f4cc204cbc1d9124548cf9f515cfb04e4a75f6385f29b17be24766e88c7b"
+      }
+    },
+    "murabba": {
+      "ar": "مُرَبَّعٌ",
+      "tr": "murabbaʕun",
+      "en": "square",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مربع",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "square, quadrangular piece"
+        ],
+        "inspectedForm": "مُرَبَّعٌ",
+        "tags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "19bf0f16b63f346309ea90e2be1f5369ee6d5413847619dd59ab33537f477556"
+      }
+    },
+    "shajara": {
+      "ar": "شَجَرَةٌ",
+      "tr": "šajaratun",
+      "en": "tree",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "شجرة",
+        "partOfSpeech": "noun",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "tree"
+        ],
+        "inspectedForm": "شَجَرَةٌ",
+        "tags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singulative",
+          "triptote"
+        ],
+        "recordSha256": "6077f5422f92789d0bf8d478bad4a64921cfff425c6a804f7690c033939664f7"
+      }
+    },
+    "qareeb": {
+      "ar": "قَرِيبٌ",
+      "tr": "qarībun",
+      "en": "near",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قريب",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "near, close, adjacent"
+        ],
+        "inspectedForm": "قَرِيبٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "7561939c79dad05ad032a419000f745d727aa287dfc837c87dbd947041fa9f69"
+      }
+    },
+    "baeed": {
+      "ar": "بَعِيدٌ",
+      "tr": "baʕīdun",
+      "en": "far",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "بعيد",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "far, remote, distant"
+        ],
+        "inspectedForm": "بَعِيدٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "a526237b4b29f6d4383a11c6a9e9e5a1a9c8ac86fac94ae75efde50b37f57e23"
+      }
+    },
+    "mutashabih": {
+      "ar": "مُتَشَابِهٌ",
+      "tr": "mutašābihun",
+      "en": "similar",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "متشابه",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "similar, resembling"
+        ],
+        "inspectedForm": "مُتَشَابِهٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "3067ce8acba6bf41195023fb4f234ebc69824ebf14d4f57b624ce3cf280a4a4a"
+      }
+    },
+    "mukhtalif": {
+      "ar": "مُخْتَلِفٌ",
+      "tr": "muḵtalifun",
+      "en": "different",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مختلف",
+        "partOfSpeech": "adj",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 0,
+        "glosses": [
+          "different"
+        ],
+        "inspectedForm": "مُخْتَلِفٌ",
+        "tags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "recordSha256": "c41756ea159169637570bc4dd2b77bd21ce6763e8e872a6ccb4bf7e195ba9261"
+      }
+    },
+    "atbau": {
+      "ar": "أَتْبَعُ",
+      "tr": "ʔatbaʕu",
+      "en": "I follow",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تبع",
+        "partOfSpeech": "verb",
+        "selectedRecordIndex": 0,
+        "selectedSenseIndex": 1,
+        "glosses": [
+          "to follow physically, to pursue, to move behind in the same path"
+        ],
+        "inspectedForm": "أَتْبَعُ",
+        "tags": [
+          "active",
+          "first-person",
+          "imperfective",
+          "indicative",
+          "masculine",
+          "non-past",
+          "singular"
+        ],
+        "recordSha256": "e473b12d7b0bd0607b061e7b24323ce2dda1b2d2465a5c1145ded56f17694bcf"
+      }
+    }
+  },
+  "reuse": [
+    "jamal",
+    "raai",
+    "sakhra",
+    "zill",
+    "maa",
+    "khalf",
+    "jiha",
+    "color_green"
+  ],
+  "releaseReady": false
+}

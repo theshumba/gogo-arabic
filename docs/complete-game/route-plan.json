@@ -2453,42 +2453,60 @@
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Locate a group by describing marks and position",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:herds:grazing-route",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at grazing route",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:herds:keepers-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at keepers tent",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:herds:feed-shelter",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at feed shelter",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:herds:water-stop",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at water stop",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:herds:rest-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:herds",
       "purpose": "Support locate a group by describing marks and position at rest tent",
-      "status": "planned"
+      "status": "native-unregistered-construction",
+      "sceneReview": "inspected-construction-pending-owner",
+      "languageReview": "pending",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json"
     },
     {
       "id": "bedouin_camp:weavers:weavers-court",
@@ -11363,7 +11381,13 @@
       "arabicTask": "describing places",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-unregistered-construction-and-lexical-groundwork",
+      "constructionEvidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
+      "nativeScenes": 6,
+      "lexicalCandidates": 12,
+      "knownReuses": 8,
+      "runtimeConnected": false,
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:weavers:trial",

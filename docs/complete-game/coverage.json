@@ -126,6 +126,24 @@
           "docs/complete-game/bedouin-welcome-beginner-evidence.json"
         ],
         "poseEvidence": "docs/complete-game/bedouin-welcome-poses-evidence.json"
+      },
+      "nativeHerdsGroundwork": {
+        "source": "src/data/oasis/bedouinHerdsPlaces.js",
+        "artBuilder": "scripts/build-bedouin-herds-assets.py",
+        "evidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
+        "sourceScenes": 6,
+        "runtimeRegisteredScenes": 0,
+        "sceneViews": 42,
+        "nativeAtlasViews": 1,
+        "newStudyPeople": 6,
+        "studyArtEntries": 17,
+        "lexicalCandidates": 12,
+        "knownReuses": 8,
+        "languageReview": "pending",
+        "ownerReview": "not inferred",
+        "physicalControllerPresent": false,
+        "browserJourneys": 0,
+        "releaseReady": false
       }
     },
     {
@@ -1742,8 +1760,10 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 158,
-    "constructionOnlyDistricts": [],
+    "sourceSceneCount": 164,
+    "constructionOnlyDistricts": [
+      "bedouin_camp:herds"
+    ],
     "playerConnectionPendingBrowserDistricts": [],
     "runtime": "158 native places source-connected, including six Camp welcome places. Public Camp demo completes either selected guest; all three normal Camp profiles are recorded. Full regional life, review and later content remain unfinished. Native Camp sitting and work poses derive from actual saved reserved stations; the four-frame work gesture holds under panels and time pause.",
     "connectedDemoMaps": [
@@ -7117,6 +7137,24 @@
       "poseEvidence": "docs/complete-game/bedouin-welcome-poses-evidence.json",
       "posePreservation": "docs/complete-game/bedouin-welcome-poses-preservation.json",
       "publicAndNormalFullJourneyScope": "Full public camera and three normal learning proofs are pre-pose source snapshots. Current pose build restores/reloads all three actual normal checkpoints without learning or earlier-journey changes, and exercises public seated pixels, actual maker walk/work and panel hold separately."
+    },
+    "bedouinHerdsConstruction": {
+      "source": "src/data/oasis/bedouinHerdsPlaces.js",
+      "artBuilder": "scripts/build-bedouin-herds-assets.py",
+      "evidence": "docs/complete-game/bedouin-herds-construction-evidence.json",
+      "sourceScenes": 6,
+      "runtimeRegisteredScenes": 0,
+      "sceneViews": 42,
+      "nativeAtlasViews": 1,
+      "newStudyPeople": 6,
+      "studyArtEntries": 17,
+      "lexicalCandidates": 12,
+      "knownReuses": 8,
+      "languageReview": "pending",
+      "ownerReview": "not inferred",
+      "physicalControllerPresent": false,
+      "browserJourneys": 0,
+      "releaseReady": false
     }
   },
   "learning": {

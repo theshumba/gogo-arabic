@@ -1,0 +1,232 @@
+{
+  "status": "inspected unregistered native construction and lexical groundwork; not playable",
+  "sceneDefinitions": [
+    {
+      "id": "bedouin_camp:herds:herd-gate",
+      "nativeId": "herdgate",
+      "people": [
+        "rafiherdkeeper"
+      ],
+      "dimensions": [
+        60,
+        42
+      ]
+    },
+    {
+      "id": "bedouin_camp:herds:grazing-route",
+      "nativeId": "grazingroute",
+      "people": [
+        "sahlaherder"
+      ],
+      "dimensions": [
+        80,
+        44
+      ]
+    },
+    {
+      "id": "bedouin_camp:herds:keepers-tent",
+      "nativeId": "keeperstent",
+      "people": [
+        "burhanroutescribe"
+      ],
+      "dimensions": [
+        28,
+        22
+      ]
+    },
+    {
+      "id": "bedouin_camp:herds:feed-shelter",
+      "nativeId": "feedshelter",
+      "people": [
+        "anisfeedkeeper"
+      ],
+      "dimensions": [
+        28,
+        22
+      ]
+    },
+    {
+      "id": "bedouin_camp:herds:water-stop",
+      "nativeId": "waterstop",
+      "people": [
+        "suadwaterkeeper"
+      ],
+      "dimensions": [
+        56,
+        44
+      ]
+    },
+    {
+      "id": "bedouin_camp:herds:rest-tent",
+      "nativeId": "resttent",
+      "people": [
+        "madihahost"
+      ],
+      "dimensions": [
+        28,
+        22
+      ]
+    }
+  ],
+  "nativeSquarePx": 16,
+  "castPx": [
+    16,
+    24
+  ],
+  "constructionStates": 12,
+  "sceneViews": 42,
+  "nativeAtlasViews": 1,
+  "studyCastRows": 150,
+  "registeredCastRows": 144,
+  "earlierCastPixelsUnchanged": true,
+  "studyArtEntries": 17,
+  "originalSupportAndRecordEntriesIncludingVariants": 13,
+  "existingKenmiCellStrips": 4,
+  "camelCellProof": {
+    "camp-herds-camel-idle-left": {
+      "nativeCellPx": [
+        48,
+        32
+      ],
+      "frames": 2,
+      "sourceRow": 0,
+      "wholeCellFlip": false,
+      "exactPixels": true,
+      "sha256": "8a335094fcb315293b0994ba367ae8e011f66258050a604b8b5bf3176e1e630a"
+    },
+    "camp-herds-camel-walk-left": {
+      "nativeCellPx": [
+        48,
+        32
+      ],
+      "frames": 6,
+      "sourceRow": 1,
+      "wholeCellFlip": false,
+      "exactPixels": true,
+      "sha256": "c26c4befd9e32fec2539a71974aeab3897b18d55b37e08b67954706ee803c19b"
+    },
+    "camp-herds-camel-idle-right": {
+      "nativeCellPx": [
+        48,
+        32
+      ],
+      "frames": 2,
+      "sourceRow": 0,
+      "wholeCellFlip": true,
+      "exactPixels": true,
+      "sha256": "5e68925926f38633776a86e3359ae9121f769f3dd98f9a65a5459985dd070144"
+    },
+    "camp-herds-camel-walk-right": {
+      "nativeCellPx": [
+        48,
+        32
+      ],
+      "frames": 6,
+      "sourceRow": 1,
+      "wholeCellFlip": true,
+      "exactPixels": true,
+      "sha256": "56fcc43dd5f514e6c70e45d31d782f7cde04b5d8bcc3301a3850c9ae0423a612"
+    }
+  },
+  "fourAnimalsConservedInEveryStaticBranch": true,
+  "lexicalCandidates": 12,
+  "unchangedKnownReuses": 8,
+  "sourceSceneDefinitionsIncludingConstruction": 164,
+  "registeredSourceScenes": 158,
+  "registeredDevelopmentWords": 349,
+  "developmentModels": 861,
+  "registeredTrials": 25,
+  "regionalScholarsAndPages": 4,
+  "pagesBuild": {
+    "version": "c86297c099da",
+    "precacheFiles": 4116,
+    "ownedHandle": "67475",
+    "terminalExitCode": 0
+  },
+  "mainStills": {
+    "views": 901,
+    "ownedHandle": "12326",
+    "terminalExitCode": 0,
+    "comparedPreviousFiles": 2224,
+    "scope": "pre-existing direct public/assets/opening files and all 901 main opening PNGs",
+    "changed": []
+  },
+  "tests": {
+    "passed": 64,
+    "filesPassed": 8,
+    "newConstructionChecks": 11,
+    "ownedHandle": "68151",
+    "terminalExitCode": 0,
+    "fullRegressionRerun": false
+  },
+  "sourceHashes": {
+    "src/data/oasis/bedouinHerdsPlaces.js": "805c92a0e26c72509cbd8b041148413f586efd84bd7b136c874d88079f54afac",
+    "scripts/build-bedouin-herds-assets.py": "b00c3e4a9a6c61496cd306e414c6121aed890787a2e0350bdb45c8c9e82a511a",
+    "scripts/study-bedouin-herds.py": "4fe800b36b0c1d0cd13f8a550147485496b7630b319186f05485ef36d936950c",
+    "scripts/record-bedouin-herds-construction.py": "0611de479aa79107dee4bbb81106895b4340b096f65a53cfd1887a0c8ec74c2e",
+    "src/data/__tests__/bedouinHerdsConstruction.test.js": "d734f14a6d4703f2396fd30de99c99f2743c91a89d3c3c8f4caff7d77673939e",
+    "docs/stills/sprites.py": "91d1bd724630ff3220fc91f5544f9c1b869677f1e49e6b4681cfbd7f30f6a80b",
+    "docs/stills/opening.py": "8eb4c7bb17742c6479e2840e52e3b09db8f90c367862d31f50eb6f431a90835e",
+    "src/data/opening/placements.js": "4ee254214ee2cac124da1fffc1888101256b5ab00bf35e77afe55ab01e7062ef",
+    "src/data/oasis/roadCurriculum.js": "efe0dff0ab3b5cb9747f51dbcb5606972659369bff9b612053363827216f4d84",
+    "src/data/oasis/districtTrials.js": "a5eb06318ff4ba77847dd137863d1af77279b141643801d86b72f623f4da85dc",
+    "src/data/opening/audioModels.json": "8680fa5eb931f6724457548c9e75bc7a7328a06c862b76717b8589ed75da6df2",
+    "docs/complete-game/bedouin-herds-content-draft.json": "e2ffc91e68bf87bb5a676d0b43ea15ce01a5cd3f2e0052d1d370fccd74d8d1a6",
+    "docs/complete-game/bedouin-herds-next-addition.md": "595176fcb583ef4ca59529b3a5ac297f4ebbee1dfb7e01d1239504da24723248"
+  },
+  "inspectedImageHashes": {
+    "docs/stills-bedouin-herds-study/png/feedshelter-laptop.png": "3a259fcc5f253ed7bfc56cdb6351939969e63d2f156a976662f602cc65b4fe3e",
+    "docs/stills-bedouin-herds-study/png/feedshelter-monitor.png": "2bcb57105aae596a26e4a57223e68c708e72eb48fc130c7a37086919bbfb81a9",
+    "docs/stills-bedouin-herds-study/png/feedshelter-phone.png": "78f7f25fcea6720bac0eeba88b7440b807df785032e08df51cb235a2f0374df2",
+    "docs/stills-bedouin-herds-study/png/grazingroute-laptop.png": "81f5d18f7104b15a1c1f12f901b56ab68b9a39ebedc08a3187876bf7a242cbce",
+    "docs/stills-bedouin-herds-study/png/grazingroute-monitor.png": "6e2691643a349621f48059232467e2caebaf1541e40ebe1644086a895f8893fc",
+    "docs/stills-bedouin-herds-study/png/grazingroute-phone.png": "7c558207fc9335ae74433da6ade0de71a8d7e960232ef75fc58c5ff0877ffa4f",
+    "docs/stills-bedouin-herds-study/png/herdgate-laptop.png": "aa4f406a05c23dd4a23482dcea4da0991278d8114aeb161bd3c8f00a80d79e11",
+    "docs/stills-bedouin-herds-study/png/herdgate-monitor.png": "b092628dfe9b57aa34b12bc33ddc34a703752cb14f9cae74af11565875e7309f",
+    "docs/stills-bedouin-herds-study/png/herdgate-phone.png": "e38bf4b5e01530f6cfd2f6a335efe57eb9477eba77250e1cb2783b63cc857fdc",
+    "docs/stills-bedouin-herds-study/png/keeperstent-laptop.png": "e19c8dd38e089174888e4f0fc786624d1eb40a238c700aedf9f44ae075edf4fa",
+    "docs/stills-bedouin-herds-study/png/keeperstent-monitor.png": "f959ae3818045b624680c0270dfee265fd03e14dc449641d9c2c84d679b27356",
+    "docs/stills-bedouin-herds-study/png/keeperstent-phone.png": "ddfa1377b00fe188d39b0895c1576c2911ee6349491209c3db0f72226f730687",
+    "docs/stills-bedouin-herds-study/png/resttent-laptop.png": "2de2217b012e55df0a798e410df40bb7dbff8eee454e97aee88516fe31d9d76c",
+    "docs/stills-bedouin-herds-study/png/resttent-monitor.png": "ace5262d163c1497c5532626d1884e00b0d48870a4196443747c265e62a2ed81",
+    "docs/stills-bedouin-herds-study/png/resttent-phone.png": "5d3d39c6e9a5236fd13af2d32d1fdc369a37c62ea206f8689f1e6cec8c00fddf",
+    "docs/stills-bedouin-herds-study/png/rock-comparison-laptop.png": "2a76f1735fe58d2334a8036ca24eae64fe740f75c0c0f2e0a5baa8b1a4d0da2c",
+    "docs/stills-bedouin-herds-study/png/rock-comparison-monitor.png": "ff78ee547121946e4dfbbacb02ebe5015995c706f32497029c21db84ead2e37d",
+    "docs/stills-bedouin-herds-study/png/rock-comparison-phone.png": "24a5a18916e11fc823133f569cefb5ba06541e1717595f717963ab0d33da3307",
+    "docs/stills-bedouin-herds-study/png/rock-moving-laptop.png": "f82aa2d00b3f5551c3a87cb2b8ab63f936d6d17e2e7b516390c7454726d415f1",
+    "docs/stills-bedouin-herds-study/png/rock-moving-monitor.png": "abe25c751ab2a5c1d3d118222ba4ab8806a9feeed26bf95bcb6a5e4538afa00b",
+    "docs/stills-bedouin-herds-study/png/rock-moving-phone.png": "f41ef1e4ca01cecd22ab5cb74739d8eb2000e41d9aa28bdd9c62c3f9c9703e15",
+    "docs/stills-bedouin-herds-study/png/rock-water-laptop.png": "5344775046de3c127fd1bfcd2db089a569339d74ab8bf75483b17862f4b58105",
+    "docs/stills-bedouin-herds-study/png/rock-water-monitor.png": "a5be0eb3b33e1d0d0cc1b3f93c4c2c3c21550195dd42a19e0b05d8f13520a37a",
+    "docs/stills-bedouin-herds-study/png/rock-water-phone.png": "d0ba00fed04f14b18118a40a1d6b3519b180b310878ecc542fc843e52362a6aa",
+    "docs/stills-bedouin-herds-study/png/tree-comparison-laptop.png": "1aa793a843e7afe5c32465faacbc9b94080c213af9f449d778de652ca2daea0d",
+    "docs/stills-bedouin-herds-study/png/tree-comparison-monitor.png": "187894a66822c41eb32c09baff8ab84920fe1ad2ed6785338401a67757fc47dc",
+    "docs/stills-bedouin-herds-study/png/tree-comparison-phone.png": "7adedf9f18045f7fd83a8b0fa4b0c25bfc3eb8677fe6d2588a89a18bbaaf25d4",
+    "docs/stills-bedouin-herds-study/png/tree-moving-laptop.png": "7e32719480db839ddd44842f74d9e845b0df7621c936bfe65130d75fcb024726",
+    "docs/stills-bedouin-herds-study/png/tree-moving-monitor.png": "09a2eea62fc75b94d652abf915555f8c3880c29548077d566396e748f2774337",
+    "docs/stills-bedouin-herds-study/png/tree-moving-phone.png": "5bde9f83af9ad2586c9922b4e0a05a4fdf0991399aba52af719b257446039bc2",
+    "docs/stills-bedouin-herds-study/png/tree-water-laptop.png": "1baf09c257214f60413a277c775a5f43e29089bc51d9d1a85317cee544143685",
+    "docs/stills-bedouin-herds-study/png/tree-water-monitor.png": "a8f2cc34f460c11134a79c59fa93183a56086a7389deb3d105e5ac3f082e4a70",
+    "docs/stills-bedouin-herds-study/png/tree-water-phone.png": "e648c2400d323eaabed0c627ef610b6c60e997c8a42a88c89ba2f525580327f8",
+    "docs/stills-bedouin-herds-study/png/waterstop-laptop.png": "35fc183d8364f8026995dfb15c5a48108dc1c322b05065cd3815e241471f7d8a",
+    "docs/stills-bedouin-herds-study/png/waterstop-monitor.png": "841389b2a4327da4e60a24b53b2d4daef371252eaaa0fea5a12d2fd8202ce333",
+    "docs/stills-bedouin-herds-study/png/waterstop-phone.png": "988655a75630b61e4c09cff21fcae46fbbb842d38801add7787f9ef2817b6381",
+    "docs/stills-bedouin-herds-study/full/png/feedshelter-full.png": "913574e9f14e7798d6541120183f0b9df37c5fe580d45f44e9aac003665b1650",
+    "docs/stills-bedouin-herds-study/full/png/grazingroute-full.png": "cb05f9a8f1200c5322ce20aad2898e295c54a35dc595719e7b1ff8264cf191b8",
+    "docs/stills-bedouin-herds-study/full/png/herdgate-full.png": "3d05525a3564fb499d5d1f38b8f73675d1626f7bf029e9c07f0d8c52f10f30f1",
+    "docs/stills-bedouin-herds-study/full/png/keeperstent-full.png": "1821325ba2d27d3a386067ce862731d1aeea0eba7a41b1fa71f99e38a511f505",
+    "docs/stills-bedouin-herds-study/full/png/resttent-full.png": "b4653abc34abe94af8810dcadbac3e7820baf13bea430f448f3b54344f701a5e",
+    "docs/stills-bedouin-herds-study/full/png/waterstop-full.png": "22a3bc09c6f325b8105c967df4074db4443f4208e14121c61e2e5990acbffbe8",
+    "docs/stills-bedouin-herds-study/native-atlas.png": "2b256fd7a601638df12d2670f92174991548e3068bb46d8f35a97a7d43a44b56"
+  },
+  "placementHash": "afe00e3fb646602247e32224c899e3e85e2fb4e9b1cb8662fc14169aea37f4e6",
+  "variantHash": "c16eae22535c5ed1a2ff1e1db7312f26b9e8ef5236897e734e284aa2e907b239",
+  "thingsHash": "49d03727611a61ea201392ff9637deba22ad720208853f420dcc714646d66325",
+  "humanSceneReview": "not inferred; owner records untouched",
+  "nativeLanguageReview": "pending",
+  "audio": "not authored",
+  "walking": "not implemented; snapshots use native poses only",
+  "savesAndDemo": "not integrated or exercised for Herds",
+  "learnerOrSpeakingOutcome": false,
+  "releaseReady": false
+}

@@ -1020,3 +1020,14 @@ def camp_action_sprite(key, action, frame=0):
         out=flip(out)
     else:raise ValueError('Unknown Camp action')
     return out
+
+# Six new Herds costumes append without changing any registered walking row.
+for _new,_old,_skin,_head,_herds_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('herds_rafi','camp_sahm','tan','turban',['imamah_tail','belt'],(155,128,91),(98,75,45),(220,195,151),(153,124,85)),
+    ('herds_sahla','camp_rania','deep','khimar',['khimar','pin'],(110,143,143),(59,92,92),(177,130,111),(118,77,63)),
+    ('herds_anis','camp_qudama','light','kufi',['pattern','belt'],(170,128,110),(110,75,60),(107,132,114),(60,83,64)),
+    ('herds_suad','camp_munira','medium','shayla',['tail','pin'],(138,123,169),(83,69,117),(213,181,112),(147,115,58)),
+    ('herds_burhan','camp_suhayr','dark','ghutra',['front','belt'],(110,132,162),(61,81,110),(224,212,182),(161,141,109)),
+    ('herds_madiha','camp_firyal','tan','wrap',['pattern','pin'],(155,119,140),(99,66,88),(117,145,106),(66,94,58)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_herds_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
