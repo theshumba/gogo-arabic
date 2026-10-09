@@ -53,5 +53,8 @@ def main(result_path=None,output=None):
     if result.get('workEvidence'):
         proof.update(sourceWorkOnly=True,sourceBranches=len(result['workEvidence']['branches']),evidence='Guarded source player and companion loading, from six actual Stars predecessor/order pairs. Arrival and conversation flags are explicit fixtures. No runtime registration, normal/demo browser play, new learning or human review.')
         (out/'work-evidence.json').write_text(json.dumps(result['workEvidence'],ensure_ascii=False,indent=2)+'\n')
+    if result.get('sourceEvidence'):
+        proof.update(sourceStoryOnly=True,sourceBranches=len(result['sourceEvidence']['branches']),evidence='Canonical source exchanges and shared loading across six actual Stars predecessor/order pairs. New word teaching, model ends and conversation approaches are explicit fixtures. No runtime registration, played audio, browser learning, trial, fifth page or human outcome.')
+        (out/'source-evidence.json').write_text(json.dumps(result['sourceEvidence'],ensure_ascii=False,indent=2)+'\n')
     (out/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(out/'protected-hashes.json').write_text(json.dumps(baseline,indent=2)+'\n');(out/'reachability.json').write_text(json.dumps(result['reachability'],indent=2)+'\n');print(json.dumps(proof))
 if __name__=='__main__':main()

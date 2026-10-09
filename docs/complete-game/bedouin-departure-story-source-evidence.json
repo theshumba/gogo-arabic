@@ -1,0 +1,3607 @@
+{
+  "date": "2026-10-10",
+  "status": "Unregistered canonical Departure source story, not normal/demo browser learning.",
+  "releaseReady": false,
+  "sourceCommand": {
+    "script": "scripts/verify-bedouin-departure-story.mjs",
+    "exitCode": 0,
+    "rawResult": ".local/complete-game-evidence/departure-story-source-final.json",
+    "sha256": "be07b0a8d4b84f22980817f93deb146575331b08df0cd8607113938692868b8b"
+  },
+  "sourceHashes": {
+    "src/data/oasis/bedouinDeparture.js": "5c0c0d7e6295f9665409b360fffecf001adbfa2b7971f37af9f024040c539305",
+    "src/data/oasis/bedouinDepartureLines.js": "916f52c8816f22e1ba7291e94d36954f691debd7462a92329c2aed3284d1de0f",
+    "src/data/oasis/bedouinDepartureCurriculum.js": "7c48c5348e1de42d95d0dc17616f80d88e12c8b31280bb6495b41efc57d4c8f8",
+    "src/data/oasis/bedouinDepartureCommands.js": "5aee9b2018bcb9cb67e627682af85d780dbf68795b5ba703d131a1ddf97d704c",
+    "src/data/oasis/bedouinDepartureProjection.js": "4f9934a35735e18841042d140e18d3349713c180ad1490305c05c445e2e712ea",
+    "src/data/oasis/bedouinDeparturePlaces.js": "0f5ee7679378c0471b0ef65c6727361847f14400ab2187078c9d7a833ee63b86",
+    "src/data/oasis/bedouinDepartureWork.js": "f154dec6c26b1dd9cb30c76774daf36683976dc322cc6e038159bac68ccc728d",
+    "src/data/oasis/bedouinDepartureWorkCommands.js": "1f61cba24eb145b2ba5f878c310e703074c3a8ddf3d20593f1df485af208a3fb",
+    "src/game/systems/BedouinDepartureCompanion.js": "2e7b6a2b2bc305e30a48820557274dd0064802c3c745237d7922a66d0bf8f3a5",
+    "scripts/bedouin-departure-story-exercise.mjs": "3fa2d2618bbc4a7de823e7894d07f969da792b3a90f17795bb13c98817c3c3a5",
+    "scripts/verify-bedouin-departure-story.mjs": "e4c4ba1b2b73bd1b89f7d1e8ad6375029ed57edfd998eee548e9e8f379a0ca47",
+    "scripts/build-bedouin-departure-assets.py": "2187b573238dd87ecb1e0cf9d7aab1cbdd657373f98822ecd7ace889d2f208b9",
+    "scripts/study-bedouin-departure.py": "2f66c36bdc0c4a482a31105f6a8dfcb215e2814b14f9f202dc5e6226dfbacd2d",
+    "scripts/study-bedouin-departure-story.py": "726af167946626d2dac2dda44c785e9988a515eaad3693b26f8fffbfea3057fa",
+    "src/data/__tests__/bedouinDepartureStory.test.js": "f855be563c1d21d0b1f179d331afad942d3d09e3fc425f84a70ee77becc66789"
+  },
+  "branches": [
+    {
+      "profile": "reader",
+      "order": "blue",
+      "actualPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+      "lastLandmarkFromActualStars": "valley",
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": [
+        "tied-load",
+        "new-time",
+        "destination",
+        "sequence",
+        "plan-page"
+      ],
+      "returns": [
+        "coordinator",
+        "companion",
+        "scholar",
+        "planner",
+        "storekeeper",
+        "traveller"
+      ],
+      "rested": true,
+      "discovery": true,
+      "personal": "rest",
+      "restores": [
+        "plan-talk/1",
+        "find-companion/0",
+        "brief-talk/1",
+        "ready-packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "loading-report-talk/1",
+        "find-store/0",
+        "store-talk/1",
+        "find-planner/0",
+        "route-talk/1",
+        "find-council/0",
+        "council-talk/1",
+        "find-listener/0",
+        "road-talk/1",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0"
+      ],
+      "previousWordsTrialsFactsJourneyLeavesAndFourPagesUnchanged": true,
+      "fixtures": "New word teaching/modality records, all model-end/heard events, conversation approach positions and pictured Camp-day timeline are explicit source fixtures. Player/companion packing paths and canonical exchanges are actual source execution. No Departure audio playback, browser journey, normal teaching, trial, fifth page, human speech or duration is inferred.",
+      "eventsByType": {
+        "start": 1,
+        "hear": 26,
+        "model": 48,
+        "answer": 28,
+        "meet": 6,
+        "replay": 3,
+        "start-packing": 1,
+        "companion-step": 38,
+        "take-bundle": 1,
+        "companion-arrived": 3,
+        "load-bundle": 1,
+        "inspect-loading": 1,
+        "reading-model": 10,
+        "reading": 5,
+        "return": 6,
+        "rest": 1,
+        "discover": 1,
+        "personal": 1
+      },
+      "eventsSha256CanonicalJson": "1d44026ea5df8abaeb0be30da6010e9417d4d076ae56bf594c1284073546efcd",
+      "snapshotReceipts": [
+        {
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0b1f577ea11961fc95d6c6d0e67f38a7f0850f426dc9a48462778b85f71d9c1c"
+        },
+        {
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "60cf6176d61b60110ed621cb3d4df824745973f0f020b8404594e2a510219970"
+        },
+        {
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "7ac67cff8a631c2fa1bc5952a1ee632179f60ab16eb042f32fe8875ec564faad"
+        },
+        {
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "dc9f62af58639d5985a2685861acf051d3bef5448a1e80b671d480ab75685da8"
+        },
+        {
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "player",
+            "green": "companion"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "083ed68f55f9562c9570cb8cfa0d19d8e14e50d6ea9a17e73d43822e32aeadc7"
+        },
+        {
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "player",
+            "green": "companion"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "99937d7d68aaab63dea377914fc8c3ec52b36d7b0b949b16ddef0f71c4238d91"
+        },
+        {
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 34,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "6ecb5e182bd1f5d958afc96e59fc2f4a7cf25c4cff5b2b3be286730e4fc09ece"
+        },
+        {
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 28,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ed7a742edfa198e882991fc1f8bc6755268a0843265056bfa560453ab35ae004"
+        },
+        {
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0ac3a2a90aa560bc36a8638c14317764998c5f09c12d0bfac7e7a6db1626b0ec"
+        },
+        {
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "d937f352c185733bd650ab9eb1acb7e8755addbabe160f3a3efd607ed54b4308"
+        },
+        {
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "19c09b98c9de62959688d6d168d07c0c2b10465ee620edf6476b13e7904d5f70"
+        },
+        {
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "40a7ed7456964d69e7f80c671560d96005e758c7685db985284e2385486acc22"
+        },
+        {
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "f747f499ca31ffee7b594da37685dfd1ee70ee24eadfb5cb18b489d0ea8df30e"
+        },
+        {
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "4906488e9effb294f375223c31222c63ef00d98dd5fe9e0da1fba62c9657e734"
+        },
+        {
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "3bf4a42b3d2f2a8769c51420fd92ef0155eafcfdb35379598adab8e7bd75516d"
+        },
+        {
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "4799c2538e0ff8e71d4e50b820664bd97bcb805284e329628dcda7dbb184a57c"
+        },
+        {
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "c14d7f8cb2ba7a6705e424da6df215f2cceeb2702426093aced4a3f482647649"
+        },
+        {
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ba7b070c37db0a242f96592bb0fbc6e8ea8c8b46a626e49b973cf0e8a6e30d94"
+        },
+        {
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 24,
+              "y": 17,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "1629beaffcc565d843831deafcf24604579f34b6325adb92b9debd38a7aa7c44"
+        },
+        {
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 9,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "13d2ad90e79903e3725e9673fe0915afafba8314152fa4e093b518c3b09fd83d"
+        },
+        {
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 8,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "b005959f1ae54bd0f15b47d44e62486d70e823100e137cec9c7bda5bb1b182fa"
+        },
+        {
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 34,
+              "y": 31,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "a1a9f46d3a0e43c67d13f164d9c8104505a196214592d507a1a26fa01e217197"
+        },
+        {
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 16,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "958b5a6f429555b5380d5247ff1ae3bb1c6c8b3cc27fbbee5330fa751a62e599"
+        },
+        {
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "65becf86fb710bb063816f7b56d5b05a510f5c8f761917f18ea52a989c1848cc"
+        }
+      ]
+    },
+    {
+      "profile": "reader",
+      "order": "green",
+      "actualPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+      "lastLandmarkFromActualStars": "valley",
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": [
+        "tied-load",
+        "new-time",
+        "destination",
+        "sequence",
+        "plan-page"
+      ],
+      "returns": [
+        "coordinator",
+        "companion",
+        "scholar",
+        "planner",
+        "storekeeper",
+        "traveller"
+      ],
+      "rested": true,
+      "discovery": true,
+      "personal": "companionship",
+      "restores": [
+        "plan-talk/1",
+        "find-companion/0",
+        "brief-talk/1",
+        "ready-packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "loading-report-talk/1",
+        "find-store/0",
+        "store-talk/1",
+        "find-planner/0",
+        "route-talk/1",
+        "find-council/0",
+        "council-talk/1",
+        "find-listener/0",
+        "road-talk/1",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0"
+      ],
+      "previousWordsTrialsFactsJourneyLeavesAndFourPagesUnchanged": true,
+      "fixtures": "New word teaching/modality records, all model-end/heard events, conversation approach positions and pictured Camp-day timeline are explicit source fixtures. Player/companion packing paths and canonical exchanges are actual source execution. No Departure audio playback, browser journey, normal teaching, trial, fifth page, human speech or duration is inferred.",
+      "eventsByType": {
+        "start": 1,
+        "hear": 26,
+        "model": 48,
+        "answer": 28,
+        "meet": 6,
+        "replay": 3,
+        "start-packing": 1,
+        "companion-step": 34,
+        "companion-arrived": 3,
+        "take-bundle": 1,
+        "load-bundle": 1,
+        "inspect-loading": 1,
+        "reading-model": 10,
+        "reading": 5,
+        "return": 6,
+        "rest": 1,
+        "discover": 1,
+        "personal": 1
+      },
+      "eventsSha256CanonicalJson": "0b2a7d8e62c7f71b754ac6e46a004b1f3b91044671d53a5208cc04981810bcbd",
+      "snapshotReceipts": [
+        {
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ace7cf2017431731dff696f90dc1f76f91f8e2073cdc8f30a7489c17741e8e26"
+        },
+        {
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "f4d205c684dae844f7f08662f79fa08b32170b0ebcb874e0d69ffea5338337a8"
+        },
+        {
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "97adb41b5dbacc4c67044f87dd4b43f9b2ef56a6c073a5134f7f6812c28c782d"
+        },
+        {
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "43921089876eb525673f7291fe0d27c99c47bb101464ac1f654e75d532aa76cb"
+        },
+        {
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "companion",
+            "green": "player"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "247d0cab11aed4e284abb77ee7a838ee4e61ff3390dc63f85637356f11cdb5db"
+        },
+        {
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "companion",
+            "green": "player"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "46ad6c5e992b7eccd08184422906990daea87e21fa3b3c983ca7f4d2cc2ffb97"
+        },
+        {
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 34,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "a53a8964dad191172879ecba4bb610d82ea61aa0fada0f8b1eb183fa4debec69"
+        },
+        {
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 28,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "406ec0929dd198d9166268a9d14583b5b5aad59da5cc59e2f3a24e0a5a6d12b1"
+        },
+        {
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "c7873a0bb17a53820553744657ffde9449d7d1d12201ffb78bd46f8e43e785ba"
+        },
+        {
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "856185e613b75cef2756a3b32511134997d60fc27cba88d61ee5c1796b26a7cb"
+        },
+        {
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8b16e574a7477265c00b1d7ceb24ce85b9400148c0552e24f36ef507ec574b81"
+        },
+        {
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "459811ae3dcedfab65c2782c159f9bb00532daea9f26779cbdf9a52cdae2ceb9"
+        },
+        {
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "d2e81c48c9615e2f2abcd9db3b65a2019ad0d03bdff6b93d1bb2ea8b6b452f63"
+        },
+        {
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ce633ac22028c8d2cf8be87e205620b63db4d73f75470172b968ea54abfa579d"
+        },
+        {
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "062f7104f98083d19b3fbdcd0a77a15cde5c573b8abbdbe2cd8ec04a6dfa4503"
+        },
+        {
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ed609b6c15ccef0034a09c9ef5340f82c01c1c680bdf34c25561ec891339dc88"
+        },
+        {
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "3f14bf7b11bdfc54fe707c85cd0af9f30e0aaca416baeb9fb76c9a88b836fb00"
+        },
+        {
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "000a6cb7e36854d24d881febcbfbbbec253e39e8d28b52d5782160ac11282d2f"
+        },
+        {
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 24,
+              "y": 17,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "196e931c33853e0c9d94145297b7b71223c3ca5ef3d71a0c8fc69ddefabd45fd"
+        },
+        {
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 9,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8cdbfd9fa7cf6a43640fa190f8c882b7ff9741b1e339e299937a2fbaa79a1b4a"
+        },
+        {
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 8,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0b7af92555aae71bd0fc931c063eb9425fbc051c484f9c83ded2aa7c53cc429d"
+        },
+        {
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 34,
+              "y": 31,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "720ee186f42bec804eaf362db54e32ae80b992f5e83e5a2eb7b9a3f35e3c1f88"
+        },
+        {
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 16,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "bf14dcb8f9b5e6b46ea5418df2b4d93e4999d05aab721b8bf8798aaa698a9a16"
+        },
+        {
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "534b2ccb146130fc844694076e02209623fb54cfef7b7999d873f8fcc720c004"
+        }
+      ]
+    },
+    {
+      "profile": "letters",
+      "order": "blue",
+      "actualPredecessorSha256": "b7357f6c09fca57284366d8428975d166e470dcbf223048d5bcf7f79292e7b11",
+      "lastLandmarkFromActualStars": "valley",
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": [
+        "tied-load",
+        "new-time",
+        "destination",
+        "sequence",
+        "plan-page"
+      ],
+      "returns": [
+        "coordinator",
+        "companion",
+        "scholar",
+        "planner",
+        "storekeeper",
+        "traveller"
+      ],
+      "rested": true,
+      "discovery": true,
+      "personal": "rest",
+      "restores": [
+        "plan-talk/1",
+        "find-companion/0",
+        "brief-talk/1",
+        "ready-packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "loading-report-talk/1",
+        "find-store/0",
+        "store-talk/1",
+        "find-planner/0",
+        "route-talk/1",
+        "find-council/0",
+        "council-talk/1",
+        "find-listener/0",
+        "road-talk/1",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0"
+      ],
+      "previousWordsTrialsFactsJourneyLeavesAndFourPagesUnchanged": true,
+      "fixtures": "New word teaching/modality records, all model-end/heard events, conversation approach positions and pictured Camp-day timeline are explicit source fixtures. Player/companion packing paths and canonical exchanges are actual source execution. No Departure audio playback, browser journey, normal teaching, trial, fifth page, human speech or duration is inferred.",
+      "eventsByType": {
+        "start": 1,
+        "hear": 26,
+        "model": 48,
+        "answer": 28,
+        "meet": 6,
+        "replay": 3,
+        "start-packing": 1,
+        "companion-step": 38,
+        "take-bundle": 1,
+        "companion-arrived": 3,
+        "load-bundle": 1,
+        "inspect-loading": 1,
+        "reading-model": 10,
+        "reading": 5,
+        "return": 6,
+        "rest": 1,
+        "discover": 1,
+        "personal": 1
+      },
+      "eventsSha256CanonicalJson": "1d44026ea5df8abaeb0be30da6010e9417d4d076ae56bf594c1284073546efcd",
+      "snapshotReceipts": [
+        {
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0b1f577ea11961fc95d6c6d0e67f38a7f0850f426dc9a48462778b85f71d9c1c"
+        },
+        {
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "60cf6176d61b60110ed621cb3d4df824745973f0f020b8404594e2a510219970"
+        },
+        {
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "7ac67cff8a631c2fa1bc5952a1ee632179f60ab16eb042f32fe8875ec564faad"
+        },
+        {
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "dc9f62af58639d5985a2685861acf051d3bef5448a1e80b671d480ab75685da8"
+        },
+        {
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "player",
+            "green": "companion"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "083ed68f55f9562c9570cb8cfa0d19d8e14e50d6ea9a17e73d43822e32aeadc7"
+        },
+        {
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "player",
+            "green": "companion"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "99937d7d68aaab63dea377914fc8c3ec52b36d7b0b949b16ddef0f71c4238d91"
+        },
+        {
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 34,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "6ecb5e182bd1f5d958afc96e59fc2f4a7cf25c4cff5b2b3be286730e4fc09ece"
+        },
+        {
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 28,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ed7a742edfa198e882991fc1f8bc6755268a0843265056bfa560453ab35ae004"
+        },
+        {
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0ac3a2a90aa560bc36a8638c14317764998c5f09c12d0bfac7e7a6db1626b0ec"
+        },
+        {
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "d937f352c185733bd650ab9eb1acb7e8755addbabe160f3a3efd607ed54b4308"
+        },
+        {
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "19c09b98c9de62959688d6d168d07c0c2b10465ee620edf6476b13e7904d5f70"
+        },
+        {
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "40a7ed7456964d69e7f80c671560d96005e758c7685db985284e2385486acc22"
+        },
+        {
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "f747f499ca31ffee7b594da37685dfd1ee70ee24eadfb5cb18b489d0ea8df30e"
+        },
+        {
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "4906488e9effb294f375223c31222c63ef00d98dd5fe9e0da1fba62c9657e734"
+        },
+        {
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "3bf4a42b3d2f2a8769c51420fd92ef0155eafcfdb35379598adab8e7bd75516d"
+        },
+        {
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "4799c2538e0ff8e71d4e50b820664bd97bcb805284e329628dcda7dbb184a57c"
+        },
+        {
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "c14d7f8cb2ba7a6705e424da6df215f2cceeb2702426093aced4a3f482647649"
+        },
+        {
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ba7b070c37db0a242f96592bb0fbc6e8ea8c8b46a626e49b973cf0e8a6e30d94"
+        },
+        {
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 24,
+              "y": 17,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "1629beaffcc565d843831deafcf24604579f34b6325adb92b9debd38a7aa7c44"
+        },
+        {
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 9,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "13d2ad90e79903e3725e9673fe0915afafba8314152fa4e093b518c3b09fd83d"
+        },
+        {
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 8,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "b005959f1ae54bd0f15b47d44e62486d70e823100e137cec9c7bda5bb1b182fa"
+        },
+        {
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 34,
+              "y": 31,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "a1a9f46d3a0e43c67d13f164d9c8104505a196214592d507a1a26fa01e217197"
+        },
+        {
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 16,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "958b5a6f429555b5380d5247ff1ae3bb1c6c8b3cc27fbbee5330fa751a62e599"
+        },
+        {
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "65becf86fb710bb063816f7b56d5b05a510f5c8f761917f18ea52a989c1848cc"
+        }
+      ]
+    },
+    {
+      "profile": "letters",
+      "order": "green",
+      "actualPredecessorSha256": "b7357f6c09fca57284366d8428975d166e470dcbf223048d5bcf7f79292e7b11",
+      "lastLandmarkFromActualStars": "valley",
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": [
+        "tied-load",
+        "new-time",
+        "destination",
+        "sequence",
+        "plan-page"
+      ],
+      "returns": [
+        "coordinator",
+        "companion",
+        "scholar",
+        "planner",
+        "storekeeper",
+        "traveller"
+      ],
+      "rested": true,
+      "discovery": true,
+      "personal": "companionship",
+      "restores": [
+        "plan-talk/1",
+        "find-companion/0",
+        "brief-talk/1",
+        "ready-packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "loading-report-talk/1",
+        "find-store/0",
+        "store-talk/1",
+        "find-planner/0",
+        "route-talk/1",
+        "find-council/0",
+        "council-talk/1",
+        "find-listener/0",
+        "road-talk/1",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0"
+      ],
+      "previousWordsTrialsFactsJourneyLeavesAndFourPagesUnchanged": true,
+      "fixtures": "New word teaching/modality records, all model-end/heard events, conversation approach positions and pictured Camp-day timeline are explicit source fixtures. Player/companion packing paths and canonical exchanges are actual source execution. No Departure audio playback, browser journey, normal teaching, trial, fifth page, human speech or duration is inferred.",
+      "eventsByType": {
+        "start": 1,
+        "hear": 26,
+        "model": 48,
+        "answer": 28,
+        "meet": 6,
+        "replay": 3,
+        "start-packing": 1,
+        "companion-step": 34,
+        "companion-arrived": 3,
+        "take-bundle": 1,
+        "load-bundle": 1,
+        "inspect-loading": 1,
+        "reading-model": 10,
+        "reading": 5,
+        "return": 6,
+        "rest": 1,
+        "discover": 1,
+        "personal": 1
+      },
+      "eventsSha256CanonicalJson": "0b2a7d8e62c7f71b754ac6e46a004b1f3b91044671d53a5208cc04981810bcbd",
+      "snapshotReceipts": [
+        {
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ace7cf2017431731dff696f90dc1f76f91f8e2073cdc8f30a7489c17741e8e26"
+        },
+        {
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "f4d205c684dae844f7f08662f79fa08b32170b0ebcb874e0d69ffea5338337a8"
+        },
+        {
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "97adb41b5dbacc4c67044f87dd4b43f9b2ef56a6c073a5134f7f6812c28c782d"
+        },
+        {
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "43921089876eb525673f7291fe0d27c99c47bb101464ac1f654e75d532aa76cb"
+        },
+        {
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "companion",
+            "green": "player"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "247d0cab11aed4e284abb77ee7a838ee4e61ff3390dc63f85637356f11cdb5db"
+        },
+        {
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "companion",
+            "green": "player"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "46ad6c5e992b7eccd08184422906990daea87e21fa3b3c983ca7f4d2cc2ffb97"
+        },
+        {
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 34,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "a53a8964dad191172879ecba4bb610d82ea61aa0fada0f8b1eb183fa4debec69"
+        },
+        {
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 28,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "406ec0929dd198d9166268a9d14583b5b5aad59da5cc59e2f3a24e0a5a6d12b1"
+        },
+        {
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "c7873a0bb17a53820553744657ffde9449d7d1d12201ffb78bd46f8e43e785ba"
+        },
+        {
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "856185e613b75cef2756a3b32511134997d60fc27cba88d61ee5c1796b26a7cb"
+        },
+        {
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8b16e574a7477265c00b1d7ceb24ce85b9400148c0552e24f36ef507ec574b81"
+        },
+        {
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "459811ae3dcedfab65c2782c159f9bb00532daea9f26779cbdf9a52cdae2ceb9"
+        },
+        {
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "d2e81c48c9615e2f2abcd9db3b65a2019ad0d03bdff6b93d1bb2ea8b6b452f63"
+        },
+        {
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ce633ac22028c8d2cf8be87e205620b63db4d73f75470172b968ea54abfa579d"
+        },
+        {
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "062f7104f98083d19b3fbdcd0a77a15cde5c573b8abbdbe2cd8ec04a6dfa4503"
+        },
+        {
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ed609b6c15ccef0034a09c9ef5340f82c01c1c680bdf34c25561ec891339dc88"
+        },
+        {
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "3f14bf7b11bdfc54fe707c85cd0af9f30e0aaca416baeb9fb76c9a88b836fb00"
+        },
+        {
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "000a6cb7e36854d24d881febcbfbbbec253e39e8d28b52d5782160ac11282d2f"
+        },
+        {
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 24,
+              "y": 17,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "196e931c33853e0c9d94145297b7b71223c3ca5ef3d71a0c8fc69ddefabd45fd"
+        },
+        {
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 9,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8cdbfd9fa7cf6a43640fa190f8c882b7ff9741b1e339e299937a2fbaa79a1b4a"
+        },
+        {
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 8,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0b7af92555aae71bd0fc931c063eb9425fbc051c484f9c83ded2aa7c53cc429d"
+        },
+        {
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 34,
+              "y": 31,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "720ee186f42bec804eaf362db54e32ae80b992f5e83e5a2eb7b9a3f35e3c1f88"
+        },
+        {
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 16,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "bf14dcb8f9b5e6b46ea5418df2b4d93e4999d05aab721b8bf8798aaa698a9a16"
+        },
+        {
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "534b2ccb146130fc844694076e02209623fb54cfef7b7999d873f8fcc720c004"
+        }
+      ]
+    },
+    {
+      "profile": "beginner",
+      "order": "blue",
+      "actualPredecessorSha256": "f975ad86982175ca67b6507c07f596588d06320de6ba9941389a206bea6f3a36",
+      "lastLandmarkFromActualStars": "valley",
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "familiarWrites": 0,
+      "repetitions": 3,
+      "readings": [
+        "tied-load",
+        "new-time",
+        "destination",
+        "sequence",
+        "plan-page"
+      ],
+      "returns": [
+        "coordinator",
+        "companion",
+        "scholar",
+        "planner",
+        "storekeeper",
+        "traveller"
+      ],
+      "rested": true,
+      "discovery": true,
+      "personal": "rest",
+      "restores": [
+        "plan-talk/1",
+        "find-companion/0",
+        "brief-talk/1",
+        "ready-packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "loading-report-talk/1",
+        "find-store/0",
+        "store-talk/1",
+        "find-planner/0",
+        "route-talk/1",
+        "find-council/0",
+        "council-talk/1",
+        "find-listener/0",
+        "road-talk/1",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0"
+      ],
+      "previousWordsTrialsFactsJourneyLeavesAndFourPagesUnchanged": true,
+      "fixtures": "New word teaching/modality records, all model-end/heard events, conversation approach positions and pictured Camp-day timeline are explicit source fixtures. Player/companion packing paths and canonical exchanges are actual source execution. No Departure audio playback, browser journey, normal teaching, trial, fifth page, human speech or duration is inferred.",
+      "eventsByType": {
+        "start": 1,
+        "hear": 26,
+        "model": 52,
+        "answer": 28,
+        "meet": 6,
+        "replay": 3,
+        "start-packing": 1,
+        "companion-step": 38,
+        "take-bundle": 1,
+        "companion-arrived": 3,
+        "load-bundle": 1,
+        "inspect-loading": 1,
+        "reading-model": 10,
+        "reading": 5,
+        "return": 6,
+        "rest": 1,
+        "discover": 1,
+        "personal": 1
+      },
+      "eventsSha256CanonicalJson": "8216f8646a08df76a32f8910d7273220405302ac3b508ea6e4154b4bd8634217",
+      "snapshotReceipts": [
+        {
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0b1f577ea11961fc95d6c6d0e67f38a7f0850f426dc9a48462778b85f71d9c1c"
+        },
+        {
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "60cf6176d61b60110ed621cb3d4df824745973f0f020b8404594e2a510219970"
+        },
+        {
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "7ac67cff8a631c2fa1bc5952a1ee632179f60ab16eb042f32fe8875ec564faad"
+        },
+        {
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8f3cae316ede1c2957d97d77c786e0a452edf8634a7bd0c88d0ae5855fc7d25b"
+        },
+        {
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "player",
+            "green": "companion"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "2bf8d1b8e84ed28c9cb7294120a46a90d2be5d5058b18a4ea52d55021b60237d"
+        },
+        {
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "player",
+            "green": "companion"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "b5c21985fea67eb3089569a3f16c4b165d6d83cf5591ae0d3f2543e81c704fb8"
+        },
+        {
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 34,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "4272d57b9291b97510e8e42cd47f0dffcd1dbea7d84e73687a4fce759ba18f7f"
+        },
+        {
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 28,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "cca72f6820230a2699ca27ab9160941fd3104a0f0e2812e94c186c726ef7ca40"
+        },
+        {
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "0bbea19d68d5d606e18b7b9d5e6def12d2e7c4a1aab6bd8f85b4dd817346f408"
+        },
+        {
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "dfc5601226b75b97cbf28ca7ac9803d341cddfcafd921e691dde96171ac2c89f"
+        },
+        {
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "1c108fa43781bfee92a015655737fcfc7711405162ae1abea46324a336f8fbb8"
+        },
+        {
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "1a18082c62460ab1037d467020ac6d51433b333ab2ab6b160f6e69982b36bc8d"
+        },
+        {
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "fced9f78bd13739b9a56b6763860bb7e8fedf18a45cc35be545aa59e400d349b"
+        },
+        {
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "de5853b3c93e1b0adfad070c61ecc67048273803d5324736aedbba5d23e673a8"
+        },
+        {
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "3b7c67ddee39b6d2d95ac2bb8f7ee03b0638cc81a4b8a1e71f73a06dc1a8ad67"
+        },
+        {
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "7b420811a7c95f565a1c41e5a2240f30638e4f3f0617cd74829b17b4e70a93a0"
+        },
+        {
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "d77f1bb79e61eca1da5c1657a91622e327dc42ad6bfa7113215abeea12990058"
+        },
+        {
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "963fb85bb13d23f2f52b820d119d6fd147cb425bc1baa7efe942befc7f372246"
+        },
+        {
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 24,
+              "y": 17,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "bec458f4300d38ce58f5d10414541fb83d5d4bc3f8d78c62d9cf1104d49fcb74"
+        },
+        {
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 9,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "794e6113c93c5e0be586e3f88622a144a4f74f5722446bb0abe6841544d3cdcd"
+        },
+        {
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 8,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "768308ca68f19f597ba381a4f01c20b392eed6835db3afef757a46a4cab44058"
+        },
+        {
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 34,
+              "y": 31,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "470fa2c523341c94b1f9d30e1ae1719f60a7ac20baf8fb38dc72058ff76c2571"
+        },
+        {
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 16,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "815eff838ac6d300ab3a322dfefe8298ff00ab74d54979f98eee65cb1b41c829"
+        },
+        {
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "7736acacb01dea2677f89ea5aa1605f4b70565a4c38ecdc83d4b0e37904a660d"
+        }
+      ]
+    },
+    {
+      "profile": "beginner",
+      "order": "green",
+      "actualPredecessorSha256": "f975ad86982175ca67b6507c07f596588d06320de6ba9941389a206bea6f3a36",
+      "lastLandmarkFromActualStars": "valley",
+      "correctReplies": 26,
+      "wrongReplies": 2,
+      "familiarWrites": 0,
+      "repetitions": 3,
+      "readings": [
+        "tied-load",
+        "new-time",
+        "destination",
+        "sequence",
+        "plan-page"
+      ],
+      "returns": [
+        "coordinator",
+        "companion",
+        "scholar",
+        "planner",
+        "storekeeper",
+        "traveller"
+      ],
+      "rested": true,
+      "discovery": true,
+      "personal": "companionship",
+      "restores": [
+        "plan-talk/1",
+        "find-companion/0",
+        "brief-talk/1",
+        "ready-packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "packing/0",
+        "loading-report-talk/1",
+        "find-store/0",
+        "store-talk/1",
+        "find-planner/0",
+        "route-talk/1",
+        "find-council/0",
+        "council-talk/1",
+        "find-listener/0",
+        "road-talk/1",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0",
+        "reported/0"
+      ],
+      "previousWordsTrialsFactsJourneyLeavesAndFourPagesUnchanged": true,
+      "fixtures": "New word teaching/modality records, all model-end/heard events, conversation approach positions and pictured Camp-day timeline are explicit source fixtures. Player/companion packing paths and canonical exchanges are actual source execution. No Departure audio playback, browser journey, normal teaching, trial, fifth page, human speech or duration is inferred.",
+      "eventsByType": {
+        "start": 1,
+        "hear": 26,
+        "model": 52,
+        "answer": 28,
+        "meet": 6,
+        "replay": 3,
+        "start-packing": 1,
+        "companion-step": 34,
+        "companion-arrived": 3,
+        "take-bundle": 1,
+        "load-bundle": 1,
+        "inspect-loading": 1,
+        "reading-model": 10,
+        "reading": 5,
+        "return": 6,
+        "rest": 1,
+        "discover": 1,
+        "personal": 1
+      },
+      "eventsSha256CanonicalJson": "e5e8a0bf35cbc7967cdcc933bde4e3223dfb6862d02b9a5212b488aa8ce4a3e3",
+      "snapshotReceipts": [
+        {
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "ace7cf2017431731dff696f90dc1f76f91f8e2073cdc8f30a7489c17741e8e26"
+        },
+        {
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "departurecircle",
+            "position": {
+              "x": 33,
+              "y": 28,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "f4d205c684dae844f7f08662f79fa08b32170b0ebcb874e0d69ffea5338337a8"
+        },
+        {
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "97adb41b5dbacc4c67044f87dd4b43f9b2ef56a6c073a5134f7f6812c28c782d"
+        },
+        {
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "idle",
+          "loads": {
+            "blue": "source",
+            "green": "source"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 17,
+              "y": 22,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "7400aa8a2eda2ce07ca3fe132b8f6d672975b913b16b24f77d07132bdea96863"
+        },
+        {
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "companion",
+            "green": "player"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8ed24705905eea217c34dabb5e980b4bf8ade14f00a24e85ffc8cc5efbba83ad"
+        },
+        {
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "companion",
+            "green": "player"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 14,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "822902da81c44b0941098ab92a868f15967b5a89ec0cdee886bcb11e4185b6c4"
+        },
+        {
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "working",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 34,
+              "y": 26,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "b21f98deb6f2292a2a1ebe60b3968a177e8248f20e12e462a8f416ee1de36c61"
+        },
+        {
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 28,
+              "y": 21,
+              "dir": "up"
+            }
+          },
+          "snapshotSha256CanonicalJson": "e658e06bc57613a8132290a173a530147755eb5a88e7b5cf0c39904a4fd2644e"
+        },
+        {
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "await-report",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "85aebca20c73f7a0f9259a74f73d666d6dba76e63b9616d8e36761800299f8db"
+        },
+        {
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 29,
+              "y": 23,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "01720125559eb0affd7bc54ca3bc7212d48f045e3dd16f81697190491035c04c"
+        },
+        {
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "departureTime": "morning",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "21a89b4918e335e78f0bf73b6ed90e0c0af18682ef087f22b527688cdacb1842"
+        },
+        {
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "caravanstore",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "00bbe3868923c788492beda16e5b5963ff8838cd3c6df279f6548894d6dd147e"
+        },
+        {
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "731b5ff55558638ff9c63f310a7b19b38aee82ecaf742681661cfc62341cb7a0"
+        },
+        {
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 12,
+              "y": 11,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "264c98e9ac72906586051d9afbaba5d562cf9be8f06f66a74ca72fb0e228bd18"
+        },
+        {
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "af2559db2a1138cc87448610f9e62b16a484a4f8d0efe00efcddc0bb42c3aaa6"
+        },
+        {
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "f7050a428a437b198cabb68c3a267f539cec52c0a9ab903ea5dcdc978bd10c95"
+        },
+        {
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "136d98d30f3ded114dbfda9db6912b8ae98f77fe36b796607adf9bb8bd4c90f1"
+        },
+        {
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 30,
+              "y": 27,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "8f3f90005f1ada115a1a42a4542ec87deedf71d0de271a8759f980b8fb113560"
+        },
+        {
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "packingroute",
+            "position": {
+              "x": 24,
+              "y": 17,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "1b6c3079af136588e8cc059e83d81a5a20de06a0373f77af71b1efe7a9838a5b"
+        },
+        {
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 9,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "e91cce212ced8eb4aed5ef6f5cc3b526687d5a37ad716c08593ed90869f3fd89"
+        },
+        {
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "maptent",
+            "position": {
+              "x": 8,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "e875703d265c9d9f9fcb3cbd280feef1576565e6ac9f08104b563041e64f52fb"
+        },
+        {
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "mountainroad",
+            "position": {
+              "x": 34,
+              "y": 31,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "05ffc52eabd2d64cdf226d07e9302b0bc5817f1285c3e25c59278d59a652cced"
+        },
+        {
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 16,
+              "y": 9,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "b0d3cc53cfef0752da8104ca2acf4bee3746f28acf09c81ab1ac0673010505e5"
+        },
+        {
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "departureTime": "evening",
+          "workPhase": "reported",
+          "loads": {
+            "blue": "loaded",
+            "green": "loaded"
+          },
+          "opening": {
+            "map": "counciltent",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "dir": "right"
+            }
+          },
+          "snapshotSha256CanonicalJson": "6c23cda74a3e503bcde93977ad335c993293636f9a4af348d6d723175f1ae1fc"
+        }
+      ]
+    }
+  ],
+  "receiptEncoding": "Snapshot/event receipt hashes use sorted-key UTF-8 JSON, compact separators and no trailing newline, from the retained decoded raw result.",
+  "modelCandidates": 67,
+  "wordCandidates": 10,
+  "coreWords": 20,
+  "regionalStudyWords": 36,
+  "previousCampWords": 84,
+  "combinedCampCandidateBank": 120,
+  "runtimeCountsUnchanged": {
+    "maps": 182,
+    "developmentDefinitions": 393,
+    "modelEntries": 1074,
+    "castRows": 168,
+    "districtTrials": 29,
+    "masterTrials": 4,
+    "manuscriptPages": 4
+  },
+  "render": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 60,
+    "renderedViews": 186,
+    "castRows": 174,
+    "preservedCastRows": 168,
+    "registeredMapsUnchanged": 182,
+    "newArtEntries": 32,
+    "protectedFiles": 8369,
+    "protectedChanged": [],
+    "output": "docs/stills-bedouin-departure-story-study",
+    "releaseReady": false,
+    "evidence": "Canonical source exchanges and shared loading across six actual Stars predecessor/order pairs. New word teaching, model ends and conversation approaches are explicit fixtures. No runtime registration, played audio, browser learning, trial, fifth page or human outcome.",
+    "sourceStoryOnly": true,
+    "sourceBranches": 6
+  },
+  "renderTerminal": {
+    "sessionId": 18750,
+    "exitCode": 0,
+    "rawLog": ".local/complete-game-evidence/departure-story-render-book.log",
+    "sha256": "7c6d28cda23cf4446c1de30e1ef353490eecd7505912ff444930a415167dc9f1"
+  },
+  "tests": {
+    "sessionId": 97606,
+    "exitCode": 0,
+    "passed": 33,
+    "failed": 0,
+    "skipped": 0,
+    "files": 4,
+    "rawResult": ".local/complete-game-evidence/departure-story-tests-fixed.json",
+    "sha256": "a7b78e103437c0cb3e115e15279063bb8dd869b28e089c6aa57994b653b2fd16",
+    "earlierRejectedSuite": {
+      "sessionId": 37342,
+      "exitCode": 1,
+      "passedAssertions": 21,
+      "failedAssertions": 0,
+      "failedSuiteImports": 1,
+      "rawResult": ".local/complete-game-evidence/departure-story-tests.json",
+      "sha256": "3aa67bd2e188f31abee0c5ebcab131068fd17028c979ef3b3cab861da2f0e2cb",
+      "cause": "New test imported a nonexistent opening/words.js. It now uses the actual base WORDS and NATIVE_WORDS catalogues."
+    }
+  },
+  "inspectedImages": {
+    "docs/stills-bedouin-departure-story-study/native-atlas.png": "47ca881d397a827fff22436af3f372d86d5de06e42b83718eb008ff2140e23bc",
+    "docs/stills-bedouin-departure-story-study/png/blue-plan-complete-phone.png": "fa34ebbaead844a84bcc3b1da488eb1dbe9e7f2a1087f975e701170e39c60311",
+    "docs/stills-bedouin-departure-story-study/png/blue-store-complete-phone.png": "4a3bfccdd4496c63a97e815340d248286354b17be61dc6ec8ba7dcccfd516b18",
+    "docs/stills-bedouin-departure-story-study/png/blue-route-complete-phone.png": "72049a72fabea199be06e41cb41fd62a4a3c7c185cb641f34166b21d46df6c3e",
+    "docs/stills-bedouin-departure-story-study/png/blue-council-complete-phone.png": "b56fb269a50488720c98c82bd09afd71a9552ae0a12babbda3c2cb130eac2b65",
+    "docs/stills-bedouin-departure-story-study/png/green-road-complete-phone.png": "222ef58c4eff852ee3c2d29260fe451b91fbedeaefc97ff689dc850a77758a37",
+    "docs/stills-bedouin-departure-story-study/png/blue-read-plan-page-phone.png": "6c8508b062c62f2c56a0be027314601d98be49540b67f364309bcd637aec94d7",
+    "docs/stills-bedouin-departure-story-study/png/blue-remembered-return-phone.png": "b56fb269a50488720c98c82bd09afd71a9552ae0a12babbda3c2cb130eac2b65"
+  },
+  "visualCorrection": "The plan-book painter initially matched the generic plan-card branch. It now draws the actual supported open book, whose final phone and native atlas were inspected.",
+  "limits": [
+    "All 67 original sentences and ten noun definitions remain pending qualified/native review.",
+    "New word/modality records, heard/model ends and conversation approaches are explicit source fixtures. Actual packing uses measured grid walking.",
+    "The day timeline is a pictured fictional account, not an assertion that actual Stars play occurred on the previous wall-clock day.",
+    "No Departure voice clip, normal teaching/recall, actual browser journey, trial pass, fifth scholar/page or human outcome has been added.",
+    "Source validation is strict for the new standalone leaf. Parent normal/demo save migration and trial cross-validation remain required.",
+    "Owner scene approval is not inferred; not every emitted view was individually inspected.",
+    "Earlier construction/work proofs remain historical snapshots of their prior source/art."
+  ]
+}

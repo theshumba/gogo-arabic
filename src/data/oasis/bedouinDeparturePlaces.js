@@ -6,6 +6,7 @@ export const BEDOUIN_DEPARTURE_IDS=Object.fromEntries(['departure-circle','packi
 export const BEDOUIN_DEPARTURE_CAST=[['azizacoordinator','Aziza','departure_aziza'],['muradcompanion','Murad','departure_murad'],['sufyanscholar','Sufyan','departure_sufyan'],['nuhaplanner','Nuha','departure_nuha'],['tamimstorekeeper','Tamim','departure_tamim'],['hafsatraveller','Hafsa','departure_hafsa']];
 export const BEDOUIN_DEPARTURE_ART=Object.fromEntries([
  ['cliff',48,48],['council-frame',96,64],['destination-frame',96,64],['bundle-blue',24,16],['bundle-green',24,16],['held-blue',14,10],['held-green',14,10],['bread-reserve',28,16],
+ ...['agreed','delayed','reported'].map(stage=>['council-frame-'+stage,96,64]),['bread-covered',28,16],['morning',32,24],['evening',32,24],['timeline',32,24],['plan-book',32,24],
  ...['plan-open','plan-agreed','plan-delayed','plan-reported','manifest-open','manifest-blue','manifest-green','manifest-loaded','manifest-reported','sequence-before','sequence-after','promise','yesterday','tomorrow','rest','personal'].map(id=>[id,32,24]),
 ].map(([id,w,h])=>['camp-departure-'+id,{w,h,original:'scripts/build-bedouin-departure-assets.py'}]));
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(row=>row.replaceAll('p','='));
@@ -44,7 +45,7 @@ export const BEDOUIN_DEPARTURE_SPACES={
  ],people:[person('muradcompanion',18,22,'camp-departure-companion')]},
  counciltent:room('counciltent','woven-red',[
   ...card('departure-council-account',9,8,'plan-open','camp-departure-report'),...card('departure-council-personal',8,13,'personal','camp-departure-personal'),
-  ...card('departure-master-folio',16,8,'promise','camp-scholar'),...study('counciltent',20,15),door('departure-council-return',13,20,'departurecircle',33,14),
+  ...card('departure-master-folio',16,8,'plan-book','camp-scholar'),...study('counciltent',20,15),door('departure-council-return',13,20,'departurecircle',33,14),
  ],[person('sufyanscholar',13,10,'camp-departure-report')]),
  maptent:room('maptent','woven-blue',[
   art('departure-destination-picture','camp-departure-destination-frame',8,8,6,1,{activity:'camp-departure-destination',look:'A supported fictional picture separates the remembered ridge landmarks from the onward destination. It gives no real navigation advice.'}),
@@ -52,7 +53,7 @@ export const BEDOUIN_DEPARTURE_SPACES={
   ...study('maptent',20,15),door('departure-map-return',13,20,'departurecircle',13,14),
  ],[person('nuhaplanner',13,11,'camp-departure-compare')]),
  caravanstore:room('caravanstore','woven-green',[
-  ...card('departure-store-manifest',9,8,'manifest-open','camp-departure-store'),...card('departure-bread-reserve',16,8,'bread-reserve','camp-departure-reserve'),
+  ...card('departure-store-manifest',9,8,'manifest-open','camp-departure-store'),...card('departure-bread-reserve',16,8,'bread-covered','camp-departure-reserve'),
   ...card('departure-store-rest',8,13,'rest','camp-departure-return'),...study('caravanstore',20,15),door('departure-store-return',13,20,'departurecircle',50,14),
  ],[person('tamimstorekeeper',13,10,'camp-departure-store')]),
  mountainroad:{name:BEDOUIN_DEPARTURE_NAMES.mountainroad,districtId:district,w:72,h:48,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:24,w:11,h:10}],start:{x:30,y:29,dir:'up'},ground:paths(72,48,[[0,26,37,6],[28,20,8,12],[32,23,30,5]]),objects:[

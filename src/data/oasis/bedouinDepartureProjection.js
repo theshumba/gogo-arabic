@@ -1,6 +1,18 @@
 import {BEDOUIN_DEPARTURE_SPACES as spaces,BEDOUIN_DEPARTURE_LOADS as loads,BEDOUIN_DEPARTURE_COMPANION as companion,BEDOUIN_DEPARTURE_GRIPS as grips} from './bedouinDeparturePlaces.js';
 import {departureManifestAsset,departureWorkerLoad} from './bedouinDepartureWork.js';
 const directions={down:0,left:4,right:8,up:12};
+export function projectBedouinDepartureSpace(id,s){
+ const source=spaces[id];if(!source||!s)return source;
+ const objects=source.objects.flatMap(o=>{
+  const key=Object.keys(loads).find(key=>loads[key].id===o.id);
+  if(!key)return [o];
+  if(['player','companion'].includes(s.loads[key]))return [];
+  return [{...o,...(s.loads[key]==='loaded'?loads[key].destination:loads[key].source)}];
+ });
+ const template=spaces.packingroute.people.find(p=>p.id===companion.person),people=source.people.filter(p=>p.id!==companion.person);
+ if(s.companion.map===id)people.push({...template,...s.companion});
+ return {...source,objects,people};
+}
 export function departureCarry(s,holder,dir,frame=0){
  const key=holder==='player'?s.order:departureWorkerLoad(s),carried=key&&s.loads[key]===holder;
  return carried?{carryAsset:'camp-departure-held-'+key,carryGrip:{...grips[dir][frame]},carryName:'the '+key+' bundle'}:{};
@@ -23,4 +35,10 @@ export function projectBedouinDepartureMap(source,s,compiledMaps){
  });
  map.interactions=map.interactions.filter(o=>!removed.has(o.id)).map(o=>moved[o.id]?{...o,...moved[o.id],bounds:{x:moved[o.id].x,y:moved[o.id].y,width:1,height:1}}:['departure-load-manifest-card','departure-store-manifest-card'].includes(o.id)?{...o,asset:departureManifestAsset(s)}:o);
  return map;
+}
+export function projectBedouinDepartureStoryMap(source,story,compiledMaps){
+ const map=projectBedouinDepartureMap(source,story.work,compiledMaps);if(!spaces[map?.id])return map;
+ const stage=story.councilReported?'reported':story.delayed?'delayed':story.agreed?'agreed':'open';
+ const replacements={'departure-decision-card':'camp-departure-plan-'+stage,'departure-council-account-card':'camp-departure-plan-'+stage,'departure-road-time-card':story.delayed?'camp-departure-evening':'camp-departure-morning','departure-road-memory-card':'camp-departure-timeline','departure-shared-council':stage==='open'?'camp-departure-council-frame':'camp-departure-council-frame-'+stage};
+ return {...map,sprites:map.sprites.map(s=>replacements[s.objectId]?{...s,asset:replacements[s.objectId]}:s),interactions:map.interactions.map(o=>replacements[o.id]?{...o,asset:replacements[o.id]}:o)};
 }
