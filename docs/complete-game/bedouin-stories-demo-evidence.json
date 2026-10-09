@@ -1,0 +1,109 @@
+{
+  "demoSourceReplacementOnly": true,
+  "chapterVariants": 22,
+  "renderedViews": 66,
+  "normalAttempts": 0,
+  "practisedReplies": 0,
+  "protectedFiles": 3922,
+  "protectedChanged": [],
+  "fixtureLimits": "Eleven chapter replacements for each cloth design, each validated and projected with one of each moving actor. Not earned movement/minutes/learning or normal/demo Firefox UI proof.",
+  "releaseReady": false,
+  "sourceFiles": [
+    {
+      "path": "src/data/oasis/bedouinStoriesDemo.js",
+      "bytes": 2643,
+      "sha256": "6890740004f75e4e1f250717216620088e3dca506fcc5324e1d758c90f258ddb"
+    },
+    {
+      "path": "src/data/oasis/bedouinStories.js",
+      "bytes": 19088,
+      "sha256": "afae72eccd77ed61000cf56009f987e1f1beaee679503762aa5c648792e469f5"
+    },
+    {
+      "path": "src/data/oasis/bedouinStoriesCommands.js",
+      "bytes": 6020,
+      "sha256": "9dfcf710b38783380a89e1024347f0c8d967fcbac00a97977e9133f2d4988748"
+    },
+    {
+      "path": "src/data/__tests__/bedouinStoriesDemo.test.js",
+      "bytes": 6098,
+      "sha256": "fd6777383421da71912e32783508a31ae07a975a191ba319fa5dcf24f897bf0a"
+    },
+    {
+      "path": "scripts/study-bedouin-stories-demo.py",
+      "bytes": 4005,
+      "sha256": "a1c756fd41b37979459eff8433a7de701bee060c4fca96ba5d399974d9035262"
+    }
+  ],
+  "actualTests": {
+    "ownedHandle": 25321,
+    "observedTerminalExit": 0,
+    "passed": 73,
+    "failed": 0,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/demo-confirmed-pass.json",
+      "bytes": 30879,
+      "sha256": "654880ee7ce061c469253822c63873b16d996d54b08006855c764adda2181fd0"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/demo-confirmed-pass-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "firstRed": {
+    "observedTerminalExit": 1,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/demo-red.json",
+      "bytes": 824,
+      "sha256": "3318f14b1d84436e1f91eb0e20304aa4c4d1c36588119570e1ed4c4f31b4c1a6"
+    },
+    "cause": "bedouinStoriesDemo.js did not exist before implementation"
+  },
+  "actualRender": {
+    "ownedHandle": 87940,
+    "observedTerminalExit": 0,
+    "log": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/demo-render-first.log",
+      "bytes": 447,
+      "sha256": "39d5529116fcaf0540e0c37e4eadea02c4fad18dd5c044995f9cb57ad2c768c4"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/demo-render-first-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "resolved": {
+      "path": "docs/stills-bedouin-stories-demo/resolved.json",
+      "bytes": 1172830,
+      "sha256": "9c2ebebdfb493e6337391362bae7cd228246189c9fb62b0c6beeb45cc6f4422c"
+    }
+  },
+  "protectedHashes": {
+    "path": "docs/stills-bedouin-stories-demo/protected-hashes.json",
+    "bytes": 484290,
+    "sha256": "daa047a07deec039d45ccfbf881ad2c42e8981f20749d57b465b92ffb83014e6"
+  },
+  "inspectedPictures": [
+    {
+      "path": "docs/stills-bedouin-stories-demo/png/checks-comparison-phone.png",
+      "bytes": 6647,
+      "sha256": "14ed850366ea5596d9d18fc7b8a4cf5614e5017ca127f18cad544298c858677f"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-demo/png/stripes-inspection-phone.png",
+      "bytes": 6505,
+      "sha256": "2f0b55c70dfc1395795f84ba89632bcd31cd870846787ea06cdeb7df53cab8a9"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-demo/png/checks-personal-phone.png",
+      "bytes": 4878,
+      "sha256": "66e326207dbc46187a7054e668445d4c64e3216dcd334032c5c23e9d10a3dd2d"
+    }
+  ],
+  "inspection": "Agent viewed paired-account comparison beside the recorder with both witnesses, revised striped card awaiting player check, and changed personal material card. The witness home account on the right edge of comparison is cropped. Supported cards and player are visible. No other frame, owner approval or actual browser UI is claimed.",
+  "sourceDemoGuards": "Nine forward skip consequences are monotonic, repeated/backward skips keep state identical, no fifth page or normal opening/word record is written. Eleven moments per design enter actual unanswered questions or coherent work phases. A gathering preset resumes measured reserved walks after a partial JSON restore. Imported normal attempts/practised replies refuse demo skips.",
+  "normalStoreProof": "Only isolated source state copies tested here. Actual Firefox localStorage/IndexedDB demo/reset/media-failure isolation remains required.",
+  "wholeGame": "Active, local, unpublished and incomplete. Stories controls/scenes/words/clips/trial/road are not registered playable content.",
+  "next": "Connect scene workers and guarded player screens, root demo chapter/reset actions, prior-cloth consistency, new word/voice/trial/entry, build/stills and all three normal plus public demo Firefox journeys."
+}

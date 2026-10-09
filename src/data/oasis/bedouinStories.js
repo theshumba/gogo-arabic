@@ -56,6 +56,16 @@ const stages=['requested','listened','clarified','agreed','corrected','reported'
 const counts={idle:0,'plan-talk':0,'find-storyteller':1,'storyteller-talk':1,'find-witness':2,'witness-talk':2,'find-recorder':3,'recorder-talk':3,'ready-to-gather':4,gathering:4,'comparison-talk':4,recording:5,'report-talk':5,reported:6};
 const phase=(s,id)=>{s.phase=id;s.turn=0;clearNativeDialogue(s);};
 export const freshBedouinStories=()=>({phase:'idle',variant:null,revision:0,work:freshBedouinStoriesWork(),...Object.fromEntries(stages.map(k=>[k,false])),...freshNativeDialogue(),readingModels:{},readings:[],returns:[],rested:false,discovery:false,personal:null});
+// Explicit demo replacement, never evidence of walks, minutes, inspection or learning.
+export function bedouinStoriesDemoWork(variant,minute,target){
+ const work=freshBedouinStoriesWork();work.variant=variant;work.phase=target;
+ work.actors=Object.fromEntries(Object.keys(stations).map(id=>[id,{...(stations[id].meeting||stations[id].work)}]));
+ if(['recording','await-check','return-report','reported'].includes(target))work.workMinute=minute;
+ if(['await-check','return-report','reported'].includes(target))work.progress=2;
+ if(['return-report','reported'].includes(target))work.inspected=true;
+ if(target==='reported'){work.reported=true;work.actors.recorder={...stations.recorder.report};}
+ return work;
+}
 export function applyBedouinStoriesEvent(s,e,{demo=false}={}){
  if(!e)return false;
  if(e.type==='start'&&s.phase==='idle'&&STORIES_VARIANTS.includes(e.variant)){s.variant=e.variant;s.revision=1;phase(s,'plan-talk');return true;}
@@ -76,6 +86,21 @@ export function applyBedouinStoriesEvent(s,e,{demo=false}={}){
  if(e.type==='rest'){s.rested=true;return true;}
  if(e.type==='discover'&&s.reported){s.discovery=true;return true;}
  if(e.type==='personal'&&s.reported&&['colour','material'].includes(e.id)){s.personal=e.id;return true;}
+ if(e.type==='skip'&&demo){
+  const target={plan:'find-storyteller',storyteller:'find-witness',witness:'find-recorder',recorder:'ready-to-gather',gather:'gathering',comparison:'recording',work:'recording',report:'reported',reading:'reported'}[e.id];
+  if(!target||!Number.isSafeInteger(e.minute)||e.minute<0||s.practised.length||s.attempts.length)return false;
+  if(s.variant===null){s.variant=STORIES_VARIANTS.includes(e.variant)?e.variant:'stripes';s.revision=1;}
+  const order=Object.keys(counts),current=order.indexOf(s.phase),next=order.indexOf(target);
+  if(current>next)return true;
+  if(current<next){stages.forEach((key,i)=>{s[key]=i<counts[target];});phase(s,target);}
+  const workTarget={gather:'await-comparison',comparison:'recording',work:'await-check',report:'reported',reading:'reported'}[e.id];
+  const workOrder=['idle','gathering','await-comparison','recording','await-check','return-report','reported'];
+  if(workTarget&&workOrder.indexOf(s.work.phase)<workOrder.indexOf(workTarget))s.work=bedouinStoriesDemoWork(s.variant,e.minute,workTarget);
+  if(e.id==='reading'){
+   const readings=bedouinStoriesReadings(s);s.readings=readings.map(r=>r.id);s.readingModels=Object.fromEntries(readings.map(r=>[r.id,[...r.models]]));
+  }
+  return true;
+ }
  return false;
 }
 export function validateBedouinStories(v,{demo=false}={}){

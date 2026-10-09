@@ -14,6 +14,8 @@ export function bedouinStoriesCanWrite(o,s,demo=false){
 export function canonicalBedouinStoriesCommand(state,e,demo=false,physical={}){
  const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.campStories||freshBedouinStories();
  if(!e||!o?.position||!bedouinStoriesAvailable(state,demo))return null;
+ const minute=state.time?.totalGameMinutes;
+ if(e.type==='skip')return demo&&Number.isSafeInteger(minute)&&minute>=0&&!s.practised.length&&!s.attempts.length&&['plan','storyteller','witness','recorder','gather','comparison','work','report','reading'].includes(e.id)?{type:'skip',id:e.id,variant:s.variant||(STORIES_VARIANTS.includes(e.variant)?e.variant:state.oasisJourney?.campWeavers?.work?.design||'stripes'),minute}:null;
  const workTypes=['worker-step','worker-warp','gather-accounts','begin-record','record-step','inspect-record'];
  if(e.type==='start-accounts')return s.phase==='ready-to-gather'?canonicalBedouinStoriesWorkCommand(state,e,demo,physical):null;
  if(workTypes.includes(e.type))return ['gathering','recording'].includes(s.phase)?canonicalBedouinStoriesWorkCommand(state,e,demo,physical):null;
