@@ -552,8 +552,9 @@
     "precacheFiles": 4511,
     "raw": ".local/complete-game-evidence/bedouin-stars-player-final-build.log",
     "sha256": "5cf96fe7a9da842f81973401b8db5a76cdde0741146912565f6954671a6ef7d1",
-    "browserAcceptanceOnThisVersion": false,
-    "earlierPublicChapterVersion": "c6ab36236255"
+    "browserAcceptanceOnThisVersion": true,
+    "earlierPublicChapterVersion": "c6ab36236255",
+    "browserAcceptanceKind": "Two full public route orders; earlier 28 chapter/55-clip acceptance retained separately on c6ab36236255"
   },
   "preservation": {
     "baselineFiles": 5272,
@@ -597,8 +598,8 @@
     "scripts/opening-audio-manifest.mjs": "f8894124f362b6871ef2298ea87c52cb71ef0c1a87d04b12e7b43c0193f951c1",
     "scripts/bedouin-stars-still-recipes.mjs": "ca3781893bdc1027b5804d38029d1406307087ba6b549f9083f64037137efec0"
   },
-  "normalBrowserJourneys": 0,
-  "publicBrowserJourneys": 0,
+  "normalBrowserJourneys": 3,
+  "publicBrowserJourneys": 2,
   "humanReview": "pending",
   "releaseReady": false,
   "pushes": 0,
@@ -680,5 +681,11 @@
     "scripts/build-road-audio.mjs": "7d92c9bbf8d3df19f0804ae6a89ea8020e29b25346d4ce83dc9e78254fdb5dc8",
     "scripts/opening-audio-manifest.mjs": "f8894124f362b6871ef2298ea87c52cb71ef0c1a87d04b12e7b43c0193f951c1",
     "scripts/bedouin-stars-still-recipes.mjs": "ca3781893bdc1027b5804d38029d1406307087ba6b549f9083f64037137efec0"
-  }
+  },
+  "normalEvidence": [
+    "docs/complete-game/bedouin-stars-reader-evidence.json",
+    "docs/complete-game/bedouin-stars-letters-evidence.json",
+    "docs/complete-game/bedouin-stars-beginner-evidence.json"
+  ],
+  "publicJourneyEvidence": "docs/complete-game/bedouin-stars-public-journeys-evidence.json"
 }

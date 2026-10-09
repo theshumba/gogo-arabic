@@ -1,0 +1,157 @@
+{
+  "browser": "Firefox",
+  "build": "0b91a7caa36b",
+  "precacheFiles": 4511,
+  "developmentHooksAbsent": true,
+  "backgroundServiceWorkerDisabled": true,
+  "sourceHashes": {
+    "scripts/verify-bedouin-stars-public-journeys.mjs": "40de99ac2a50f896b7b055f8e43830e4e09bce2161c5f55bb067e11b43d570f7",
+    "scripts/bedouin-stories-public-helpers.mjs": "f6be3656063857af6b0bd778e3af605fc605eb1e518e317bba46015a0428b3f4",
+    "scripts/bedouin-welcome-camera-public-portals.mjs": "dac9eb6413fe3d1633585ce3d9818beeb1c70b5a83cf9b6abb0d9df55411557b",
+    "src/components/Opening/BedouinStarsMoment.jsx": "3e8a7eb0a2c30299ed990fbeb18cb92662628f52251ed4808870497768624691",
+    "src/components/Opening/ModelledExchange.jsx": "9990e224c50cd5c2a427285208b67116430af365b138fbf59ea31a36c95f4220",
+    "src/game/scenes/OpeningScene.js": "d67eaecb517e636a3b2c10b093897673885ecde6f51d85d60bd7f8aa650bfaeb",
+    "src/game/systems/BedouinStarsGuide.js": "8a47b0dad0f364e42b4111ab6bd87461941d251d5b0e8c997e170dd1ce4b0317",
+    "src/data/oasis/bedouinStars.js": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201",
+    "src/data/opening/placements.js": "a0b798036748736dda9967f04300258c1b6640062b7c141c8d0dd2b339f9ff4e",
+    "src/store/slices/oasisJourneySlice.js": "116293a40032500991346a0c480435a5178e3dbbe120322e16b2ad18ef49cb08",
+    "src/store/slices/demoSlice.js": "cf22c34b099fd7507d626deb15c824e9f3ab2a1c5037413e2cf137251b5e64d0"
+  },
+  "actualCompletedNormalStarsPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+  "physicalStarsEntryReturnReload": true,
+  "scopedResetPreservesEarlierLeaves": true,
+  "normalLocalStorageAndIndexedDbExact": true,
+  "actualMutedMediaAtFourTimesSpeed": true,
+  "microphone": "explicit disposable denial fixture; no captured speech or assessment",
+  "clock": "Unmodified real clock",
+  "responses": 7490,
+  "errors": [],
+  "failed": [],
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "ownedHandle": 50697,
+  "terminalExit": 0,
+  "raw": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/result.json",
+  "rawSha256": "0007f992369abdfb44317c286d2943297c7f4e60955678a1306cc1d0aadfb7e0",
+  "responsesByStatus": {
+    "200": 1050,
+    "304": 6399,
+    "206": 41
+  },
+  "responseFile": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/responses.json",
+  "responseFileSha256": "60417fc44f28a9abe117a6502023dbd3f51e6392a3dbc5524864a8e92921782f",
+  "journeys": [
+    {
+      "route": "outward",
+      "guideReload": {
+        "version": 1,
+        "phase": "meeting",
+        "route": "outward",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 14,
+          "dir": "down"
+        },
+        "index": 0,
+        "observations": [],
+        "compared": false,
+        "corrected": false,
+        "relayed": false,
+        "reported": false
+      },
+      "correctionTurnTwoReload": true,
+      "panelHoldsGuide": true,
+      "actualWalkingNotChapterCompletion": true,
+      "readings": [
+        "landmark",
+        "direction",
+        "horizon",
+        "route"
+      ],
+      "returns": [
+        "surveyor",
+        "guide",
+        "chartkeeper",
+        "traveller",
+        "observer",
+        "host"
+      ],
+      "optionalMicrophoneDenialPreservesTurnAndAttempts": true,
+      "normalStoresExact": true,
+      "elapsedMs": 256095,
+      "correctReplies": 31,
+      "repetitions": 3
+    },
+    {
+      "route": "return",
+      "guideReload": {
+        "version": 1,
+        "phase": "meeting",
+        "route": "return",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 14,
+          "dir": "down"
+        },
+        "index": 0,
+        "observations": [],
+        "compared": false,
+        "corrected": false,
+        "relayed": false,
+        "reported": false
+      },
+      "correctionTurnTwoReload": true,
+      "panelHoldsGuide": true,
+      "actualWalkingNotChapterCompletion": true,
+      "readings": [
+        "landmark",
+        "direction",
+        "horizon",
+        "route"
+      ],
+      "returns": [
+        "surveyor",
+        "guide",
+        "chartkeeper",
+        "traveller",
+        "observer",
+        "host"
+      ],
+      "optionalMicrophoneDenialPreservesTurnAndAttempts": true,
+      "normalStoresExact": true,
+      "elapsedMs": 253882,
+      "correctReplies": 31,
+      "repetitions": 3
+    }
+  ],
+  "inspectedPhones": [
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/outward-hill.png",
+      "sha256": "9fc8e13a2d75a2bb9c67f8b88b0b3258280c6860ba7ec518b7929d44897c33c9"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/outward-slope.png",
+      "sha256": "1eec9bcf17b8212877f7762bb774e087592ebeb074065b93d54464fbcd26e38f"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/outward-valley.png",
+      "sha256": "86973d66935967f11918e45daf72ff5e6b1f278892e0bd34599fb5ef9a723b64"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/return-valley.png",
+      "sha256": "e297c833bf86579aeeaddaf1af49330b3e3124231cf214995c63a83ab74dc5ae"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/return-slope.png",
+      "sha256": "b5cda2eee048f5faba3de901c9c07411d87dc59184906b46d7ace95f751bd339"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-public-journeys/return-hill.png",
+      "sha256": "b2052e337934a42112bb2e694fb4249d9d7f12040aec1d2f7b10469638399975"
+    }
+  ],
+  "visualObservation": "Landmark, player and guide visible in all six phone captures, with eight native pixels of vertical sprite overlap. The return-slope capture lacks bottom guidance; this is retained as observed rather than described as a settled approved composition. Owner review remains pending.",
+  "limits": "Two complete owner-demo route orders through public Pages controls, real decoded/ended muted media at four-times playback, unmodified real clock and explicit microphone denial. No development scene/store hooks, normal learning attempts, captured speech, offline, human language/voice/scene approval, physical device/controller, retention, duration or transfer outcome is inferred."
+}

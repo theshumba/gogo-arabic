@@ -1,5 +1,8 @@
 # Complete game progress
 
+Current Stars browser checkpoint: three actual normal profile continuations and two complete public route orders are accepted. Public 50697 ends zero on Pages build 0b91a7caa36b with 4,511 precache files, 7,490 successful opening responses, no page errors and exact normal localStorage/IndexedDB. Both route orders complete 31 replies, three repetitions, actual guide walking/panel pause/partial reload, four readings/six returns, discovery/rest/both personal choices and demo trial; physical Stories entry/return/reload and scoped reset preserve earlier leaves. Six phone captures inspected; sprite overlap and one absent guidance capture remain documented, not owner approval. All human and offline/device/controller/duration/retention/transfer outcomes remain pending. Next playable work is Departure and the fifth Camp scholar/page, followed by the entire remaining game.
+
+
 Current accepted Stars normal continuations: reader 33854, letter-aware 72248 and beginner 50857. All retain 393 taught development records, twelve original trials and four manuscript pages. Game source hashes match; the beginner verifier adds exact byte snapshots and pauses the normal screen through its public Word book before capturing them. All three final beginner snapshots are byte-identical. Two rejected beginner runs remain retained, with the one-minute normal-clock navigation difference diagnosed. Both public full-route journeys remain pending on the unchanged local Pages build 0b91a7caa36b. Departure’s source-checked bank is prepared but unregistered; its playable district, fifth Camp scholar/page and the entire remaining game are still required. All human reviews remain pending.
 
 

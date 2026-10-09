@@ -425,7 +425,7 @@
         "normalEntry": "Stories pass and fourth manuscript page",
         "ownerChapterPresets": 28,
         "normalBrowserJourneys": 3,
-        "publicBrowserJourneys": 0,
+        "publicBrowserJourneys": 2,
         "humanReview": "pending",
         "releaseReady": false,
         "publicChapterPresetsChecked": 28,
@@ -447,7 +447,10 @@
         },
         "recordedRuntimeAndDriverHashSetsIdentical": false,
         "recordedRuntimeHashSetsIdentical": true,
-        "normalDriverDifference": "Beginner verifier now captures full storage bytes and holds the normal clock through its actual Word book. Game code is identical."
+        "normalDriverDifference": "Beginner verifier now captures full storage bytes and holds the normal clock through its actual Word book. Game code is identical.",
+        "publicFullRouteJourneys": 2,
+        "publicEvidence": "docs/complete-game/bedouin-stars-public-journeys-evidence.json",
+        "publicBuildVersion": "0b91a7caa36b"
       }
     },
     {
@@ -2066,10 +2069,8 @@
     "sharedPlacements": "src/data/opening/placements.js",
     "sourceSceneCount": 182,
     "constructionOnlyDistricts": [],
-    "playerConnectionPendingBrowserDistricts": [
-      "bedouin_camp:stars"
-    ],
-    "runtime": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars 28 public chapters and 55 real development clips have accepted browser evidence on the retained c6ab36236255 build. Full normal/public route journeys and all human reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
+    "playerConnectionPendingBrowserDistricts": [],
+    "runtime": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars has three accepted normal profile continuations and two public route orders on 0b91a7caa36b; its 28 public chapters and 55 real development clips retain earlier c6ab36236255 evidence. All human/offline/device/controller/duration/transfer reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -8142,17 +8143,17 @@
       "normalEntry": "Stories pass and fourth manuscript page",
       "ownerChapterPresets": 28,
       "normalBrowserJourneys": 3,
-      "publicBrowserJourneys": 0,
+      "publicBrowserJourneys": 2,
       "humanReview": "pending",
       "releaseReady": false,
       "buildVersion": "0b91a7caa36b",
       "precacheFiles": 4511,
       "affectedChecks": 50,
-      "normalJourneys": "Reader 33854, letters 72248 and beginner 50857 accepted from actual same-profile Stories predecessors. Public full route journeys remain pending.",
+      "normalJourneys": "Three actual same-profile normal continuations accepted; two full public route orders accepted on 0b91a7caa36b. All human and offline/device/duration outcomes remain pending.",
       "publicChapters": "Accepted 17808, terminal exit zero, 28 public chapter choices and scoped skips/reset/travel/reload",
       "registeredSceneViews": 108,
       "offlineDeviceControllerDurationTransfer": "pending",
-      "publicFullRouteJourneys": 0,
+      "publicFullRouteJourneys": 2,
       "publicChapterEvidence": "docs/complete-game/bedouin-stars-public-chapters-evidence.json",
       "normalReaderCoreEvidence": "docs/complete-game/bedouin-stars-reader-partial-evidence.json",
       "normalReaderPassedTrialBeforeRejectedFinalFixture": true,
@@ -8165,18 +8166,19 @@
       "fullRegressionPassed": 6796,
       "fullRegressionSkipped": 11,
       "registeredSceneEvidence": "docs/complete-game/bedouin-stars-registered-scenes-evidence.json",
-      "browserAcceptanceVersion": "c6ab36236255",
+      "browserAcceptanceVersion": "0b91a7caa36b",
       "normalReaderEvidence": "docs/complete-game/bedouin-stars-reader-evidence.json",
       "normalLettersEvidence": "docs/complete-game/bedouin-stars-letters-evidence.json",
       "normalBeginnerAccepted": true,
       "normalBeginnerPartialEvidence": "docs/complete-game/bedouin-stars-beginner-partial-evidence.json",
       "normalBeginnerEvidence": "docs/complete-game/bedouin-stars-beginner-evidence.json",
-      "normalClockDiagnostic": "docs/complete-game/bedouin-stars-normal-clock-diagnostic.json"
+      "normalClockDiagnostic": "docs/complete-game/bedouin-stars-normal-clock-diagnostic.json",
+      "publicJourneyEvidence": "docs/complete-game/bedouin-stars-public-journeys-evidence.json"
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars 28 public chapters and 55 real development clips have accepted browser evidence on the retained c6ab36236255 build. Full normal/public route journeys and all human reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
+    "campaignIntegration": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars has three accepted normal profile continuations and two public route orders on 0b91a7caa36b; its 28 public chapters and 55 real development clips retain earlier c6ab36236255 evidence. All human/offline/device/controller/duration/transfer reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
