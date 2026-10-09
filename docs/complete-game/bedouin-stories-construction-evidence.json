@@ -1,0 +1,143 @@
+{
+  "constructionOnly": true,
+  "maps": 6,
+  "states": 14,
+  "renderedViews": 48,
+  "castRows": 162,
+  "preservedCastRows": 156,
+  "registeredMapsUnchanged": 170,
+  "newArtEntries": 14,
+  "protectedFiles": 3562,
+  "protectedChanged": [],
+  "output": "docs/stills-bedouin-stories-study",
+  "releaseReady": false,
+  "evidence": "Static isolated construction, no runtime registration or earned story. Human language, art, voice and learner review pending.",
+  "sourceFiles": [
+    {
+      "path": "src/data/oasis/bedouinStoriesPlaces.js",
+      "bytes": 7026,
+      "sha256": "51087940ff3f46a9adca3fef68527fb7b2183d641e6fc3d4f11f9bc85d4025a3"
+    },
+    {
+      "path": "src/data/__tests__/bedouinStoriesConstruction.test.js",
+      "bytes": 3666,
+      "sha256": "f1acb06ab6b90980cecbd2c672aaab488068a22536d9fe0e8b85ea2376ff8e66"
+    },
+    {
+      "path": "scripts/build-bedouin-stories-assets.py",
+      "bytes": 3569,
+      "sha256": "1bf2d20d9a3044b24dcd39447859e94b4e815a69d717a5a2c2be5c4e291854d2"
+    },
+    {
+      "path": "scripts/study-bedouin-stories.py",
+      "bytes": 7838,
+      "sha256": "c873a38be2b51bd8fb25db138772b336e2eb2a107d382e419d279622fb099c02"
+    },
+    {
+      "path": "docs/stills/sprites.py",
+      "bytes": 48195,
+      "sha256": "0214bbc7a7fd3ceaf6aab1ccaaeef9f89708d7b4a5d4d67157f2973f20a02bed"
+    },
+    {
+      "path": "docs/complete-game/bedouin-stories-content-draft.json",
+      "bytes": 8444,
+      "sha256": "a2fbe4dff7c3931bf206b6a8e25d0a5f1a5abd3d46e6ac2facb8444c8360b9c3"
+    },
+    {
+      "path": "docs/complete-game/bedouin-stories-reference-study.json",
+      "bytes": 2253,
+      "sha256": "3f15f4f1ee3914d3bb720da1b37585454a955b7ece6c3800f78d072f7ccc7c19"
+    }
+  ],
+  "actualTestRun": {
+    "exit": 0,
+    "passed": 20,
+    "failed": 0,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/construction-art-pass.json",
+      "bytes": 8075,
+      "sha256": "73e48913c0eefa6681b87e1fa7ee0288a0c9648e7722bee7861f9eef3809de1a"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/construction-art-pass-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "actualRenderRun": {
+    "ownedHandle": 46565,
+    "observedTerminalExit": 0,
+    "log": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/native-render-refined.log",
+      "bytes": 779,
+      "sha256": "8803a93b1c548524b648e491bd38582112484cd11ce5053be4f0f76fd120aaa5"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/native-render-refined-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "earlierFailedRender": {
+    "observedTerminalExit": 1,
+    "log": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/native-render.log",
+      "bytes": 553,
+      "sha256": "6059fcefa8b7a569506853d26924c15e31eb23a59d399585ddc69b7d139ac535"
+    },
+    "cause": "New costume loop shadowed the existing _extras drawing function; corrected to _stories_extras."
+  },
+  "protectedHashes": {
+    "path": "docs/stills-bedouin-stories-study/protected-hashes.json",
+    "bytes": 432889,
+    "sha256": "ce6afe9edec4bc35bff8f156782c24eb2701e5f2082259e27ba3eec794243493"
+  },
+  "inspectedPictures": [
+    {
+      "path": "docs/stills-bedouin-stories-study/native-atlas.png",
+      "bytes": 18977,
+      "sha256": "aa6716172fbcf80dfab0971e86a9fdc6e351f646b7b58c1f2f9502038ebc1d63"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/full/storycircle/png/storycircle-full.png",
+      "bytes": 64532,
+      "sha256": "3526bbcd28dc52f95849413af262cc0058b28c0b63b45dd54e15e12e8b328cec"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/png/stripes-reported-phone.png",
+      "bytes": 6494,
+      "sha256": "87469041f3bc5938cc0d5d27177971f03d3049cafd1a7c14dce5dd3c2066f5f4"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/png/storytellertent-phone.png",
+      "bytes": 5319,
+      "sha256": "cc1ed7a5d2fd141d4e9a9046330cac1e6e231be1f7cd59836b32f674f10acbc0"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/png/recordtent-phone.png",
+      "bytes": 5174,
+      "sha256": "41ddc3cb1006f09d164065c257d9f0d66d7ffdc4712b16bd936951865c1f37f2"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/png/storyguestshelter-phone.png",
+      "bytes": 5204,
+      "sha256": "88f412c38df4de59532a788ee1dafe1b71519f2cab755a4a099a79ccc65c12df"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/png/quietstorytent-phone.png",
+      "bytes": 4770,
+      "sha256": "85f1c30b8147a47a32df27accca5df82688aa444147b610ad41cbbee3a440611"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-study/png/memorypath-phone.png",
+      "bytes": 5995,
+      "sha256": "6e18852a75ba166ed47cb82e5e0fce2e8e82e35fb2491ea9adec822c9a86bb79"
+    }
+  ],
+  "inspection": "Agent viewed full court, phone supported shared record with two witnesses/recorder/player, six home views and native atlas. Updated mats/bench and atlas labels re-inspected. Phone home benches can be cropped; no complete-scene visibility claim. Cards have supports, not floor jars. Static poses only, no walks, player UI or earned event proof. Owner review remains pending.",
+  "newDistinctWordCandidates": 10,
+  "reusedDefinitions": 10,
+  "nativeOrHumanApproval": false,
+  "registeredGameplay": false,
+  "next": "Actual guarded witness/recorder walks, bounded account dialogue, additive save, source/runtime learning, normal trials, demo and all Firefox journeys."
+}

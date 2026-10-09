@@ -1,0 +1,38 @@
+{
+  "status": "Preparation from two actual full-size local references, before Stories placements or still rendering.",
+  "stillroomTasteRead": "docs/review-tool/data/taste.md",
+  "stillroomOpenFixRead": "docs/review-tool/data/fix-list.md",
+  "existingOpenCirclePreserved": "Random floor jars in the downstairs still remain an owner-open correction; place account cards on defined supported surfaces.",
+  "referenceRoomTastePath": "docs/reference-library/data/taste.md",
+  "referenceRoomTasteAvailable": false,
+  "referenceDataEnvironment": "GOGO_REFERENCE_DATA not configured in this session",
+  "referenceOriginalsPresent": 500,
+  "references": [
+    {
+      "id": "1805320-003",
+      "game": "Romestead",
+      "path": "docs/reference-library/media/1805320-003.jpg",
+      "sha256": "d7a54e2b3218687593dbe0e6a99e2a217dc65d7aee2809ae49e5c44e5e994401",
+      "sourcePage": "https://store.steampowered.com/app/1805320/",
+      "inspectedAt": "2026-10-09T06:32:30.881621+00:00",
+      "appliedRelationship": "A clear central route connects distinct working parcels and entrances. Give the story circle one central supported account display, with clear routes to the six different purposes.",
+      "scope": "Composition suggestion only. Gogo retains its native scale, faceless cast and cleared existing art; reference artwork is not reused.",
+      "ownerApproval": false
+    },
+    {
+      "id": "977880-009",
+      "game": "Eastward",
+      "path": "docs/reference-library/media/977880-009.jpg",
+      "sha256": "1cdaa00c7bfd08cbbcf09ac51f026d52ab21989a85fd056c8eab6e72b3dadbe3",
+      "sourcePage": "https://store.steampowered.com/app/977880/",
+      "inspectedAt": "2026-10-09T06:32:30.881912+00:00",
+      "appliedRelationship": "People meet beside a legible doorway approach, while supported lamps frame the threshold. Keep the witness meeting positions clear of doors and give each account table a usable approach.",
+      "scope": "Composition suggestion only. Gogo retains its native scale, faceless cast and cleared existing art; reference artwork is not reused.",
+      "ownerApproval": false
+    }
+  ],
+  "nativeStoriesStills": "not-rendered",
+  "nativeStoriesRuntime": "not-registered",
+  "humanReview": "pending",
+  "releaseReady": false
+}

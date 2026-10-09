@@ -1050,3 +1050,14 @@ def weavers_action_sprite(frame=0):
     _paint(out,CAMP_WORK_BODY[frame],pal,oy=13)
     out.alpha_composite(cast_sprite(key,'side').crop((0,0,16,13)),(int(frame in (1,2)),0))
     return out
+
+# Source-only Stories costumes append after every existing native walking row.
+for _new,_old,_skin,_head,_stories_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('stories_yusra','weavers_haniya','deep','khimar',['khimar','pin'],(116,142,122),(65,91,70),(208,185,139),(141,117,77)),
+    ('stories_burhan','weavers_munim','medium','kufi',['pattern','belt'],(116,137,166),(65,84,114),(184,170,138),(125,108,76)),
+    ('stories_arwa','weavers_sundus','tan','shayla',['tail','pin'],(176,117,114),(115,65,67),(224,197,153),(157,128,89)),
+    ('stories_husam','weavers_humayd','dark','turban',['imamah_tail','belt'],(151,135,109),(96,81,60),(202,176,119),(137,113,59)),
+    ('stories_nabila','weavers_rabia','light','hijab',['pattern','pin'],(141,125,168),(87,73,115),(110,148,137),(61,95,85)),
+    ('stories_safwan','weavers_jalal','tan','ghutra',['front','belt'],(174,144,102),(113,87,53),(218,207,179),(151,137,105)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_stories_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)

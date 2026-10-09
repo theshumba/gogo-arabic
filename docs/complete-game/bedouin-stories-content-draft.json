@@ -1,0 +1,263 @@
+{
+  "status": "Ten inspected local lexical candidates and ten actually taught reuses for planned Camp Stories. No word, model, scene or trial registered.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; credit Wiktionary contributors via Kaikki; SOURCE.txt retained locally; adapted data retains the source licence.",
+  "words": {
+    "hikaya": {
+      "ar": "حِكَايَةٌ",
+      "tr": "ḥikāyatun",
+      "en": "story",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حكاية",
+        "partOfSpeech": "noun",
+        "sourceLine": 3852,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "story",
+        "inspectedForm": "حِكَايَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "66ae23b0e1896895dc787ac605a1d6857af654374345a87adc11776517af0658",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "rawi": {
+      "ar": "رَاوٍ",
+      "tr": "rāwin",
+      "en": "narrator",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "راو",
+        "partOfSpeech": "noun",
+        "sourceLine": 75500,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "narrator",
+        "inspectedForm": "رَاوٍ",
+        "formTags": [
+          "ar-infl-in",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "ab9e9de213c48ef360cacb1a3521115a7eafeb2bef6a77d475fd97f76e160bcc",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "shahid": {
+      "ar": "شَاهِدٌ",
+      "tr": "šāhidun",
+      "en": "witness",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "شاهد",
+        "partOfSpeech": "noun",
+        "sourceLine": 801,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "witness",
+        "inspectedForm": "شَاهِدٌ",
+        "formTags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "4ab6f2379725ef536f85596082dd39aed193deb0d317c60dffbd2b2d22353f62",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "dhikra": {
+      "ar": "ذِكْرَى",
+      "tr": "ḏikrā",
+      "en": "memory",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ذكرى",
+        "partOfSpeech": "noun",
+        "sourceLine": 12960,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "memory",
+        "inspectedForm": "ذِكْرَى",
+        "formTags": [
+          "indefinite",
+          "invariable",
+          "nominative",
+          "singular"
+        ],
+        "rawLineSha256": "b36aee558ac523be811e47e0c687f54cca6295d52e7eb99c1ae86b2158686a55",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "sahib": {
+      "ar": "صَاحِبٌ",
+      "tr": "ṣāḥibun",
+      "en": "owner",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "صاحب",
+        "partOfSpeech": "noun",
+        "sourceLine": 1461,
+        "selectedSenseIndex": 2,
+        "selectedGlossFragment": "owner",
+        "inspectedForm": "صَاحِبٌ",
+        "formTags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "6362bf0d174063fb80b203d65ab129e5669d69cab91f07ec5d5ef32da5a46256",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "tafsil": {
+      "ar": "تَفْصِيلٌ",
+      "tr": "tafṣīlun",
+      "en": "detail",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تفصيل",
+        "partOfSpeech": "noun",
+        "sourceLine": 4530,
+        "selectedSenseIndex": 5,
+        "selectedGlossFragment": "detail",
+        "inspectedForm": "تَفْصِيلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "42c3e166955362e8ab5978adda12600827a45ef7ff72cf0caf6b30b936723069",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "tasheeh": {
+      "ar": "تَصْحِيحٌ",
+      "tr": "taṣḥīḥun",
+      "en": "correction",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تصحيح",
+        "partOfSpeech": "noun",
+        "sourceLine": 11321,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "correction",
+        "inspectedForm": "تَصْحِيحٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "461de7ad941a87c4c078575ba2b23805ff8a41881093260ad55bd97e8caf92d0",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "qawl": {
+      "ar": "قَوْلٌ",
+      "tr": "qawlun",
+      "en": "statement",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قول",
+        "partOfSpeech": "noun",
+        "sourceLine": 1597,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "statement",
+        "inspectedForm": "قَوْلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "42cecbcb232c38b787dd92e3d46c83cfbca4ec6d3b42ab10dd89f0beec80e77c",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "maana": {
+      "ar": "مَعْنًى",
+      "tr": "maʕnan",
+      "en": "meaning",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "معنى",
+        "partOfSpeech": "noun",
+        "sourceLine": 936,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "meaning",
+        "inspectedForm": "مَعْنًى",
+        "formTags": [
+          "ar-infl-an-maksura",
+          "indefinite",
+          "nominative",
+          "singular"
+        ],
+        "rawLineSha256": "3a4dc15d6605c50ad4c3cea1a250f7d945cec7ea0841009eaede33bb95308a4c",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    },
+    "hadath": {
+      "ar": "حَدَثٌ",
+      "tr": "ḥadaṯun",
+      "en": "event",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حدث",
+        "partOfSpeech": "noun",
+        "sourceLine": 13123,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "event",
+        "inspectedForm": "حَدَثٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "f1ce3a0ffb7c2042e40a7f88d902ba830da7c7754554338190850f2f5ab52d3b",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline"
+      }
+    }
+  },
+  "reuse": [
+    "wasf",
+    "sahih",
+    "qumash",
+    "suf",
+    "qutn",
+    "color_red",
+    "color_blue",
+    "tasmeem",
+    "murabba",
+    "khatt"
+  ],
+  "reuseScope": "Each reuse is taught in the actual reader, letter-aware and beginner Weavers checkpoints. They add no new definition to the campaign total.",
+  "actualPredecessorEvidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
+  "grammarPurpose": "Possessive constructions, description and following an original fictional account aloud. Frame inflections/dialogue need separate authoring and qualified review; lexical inspection does not approve them.",
+  "newDefinitionCandidateCount": 10,
+  "totalDistrictWordCandidates": 20,
+  "humanReview": "pending",
+  "models": "not-authored",
+  "audio": "not-authored",
+  "releaseReady": false,
+  "lexicalExtraction": {
+    "ownedHandle": 61994,
+    "observedTerminalExit": 0,
+    "retainedCandidates": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/lexical-candidates.json",
+      "bytes": 1763083,
+      "sha256": "7df24c2c8a08ed11cee9aeba2bb76eed74987f49a847c9afc9378e1cebcd5b5b",
+      "records": 54
+    }
+  }
+}
