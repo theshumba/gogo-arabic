@@ -1,4 +1,4 @@
-// Isolated native construction. Registration follows inspected source scenes and work.
+// Shared native Stars definitions, following inspected source scenes and work.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='bedouin_camp:stars';
 export const BEDOUIN_STARS_NAMES={watchground:'The watch ground',ridgeroute:'The ridge route',observationshelter:'The observation shelter',charttent:'The chart tent',travellerstop:'The traveller stop',guidetent:'The guide tent'};

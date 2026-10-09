@@ -1,0 +1,29 @@
+{
+  "browser": "Firefox",
+  "ownedPassedReaderCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-reader/trial-state.json",
+  "checkpointSha256": "16cb965ca4f3bbb639124e5be0739c23cc1dbbb46dfea7e7d523776d714393dc",
+  "sourceNormalAttempt": 47751,
+  "sourceNormalAttemptExit": 1,
+  "doesNotConvertFailedFullRunToAccepted": true,
+  "actualHttp404ImageRequests": [
+    "/assets/opening/camp-stars-route-empty.png"
+  ],
+  "actualMissingArtScreen": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "seededNormalLocalStorageAndIndexedDbExact": true,
+  "errors": [],
+  "limits": "Final missing-art recovery checked separately through a local HTTP fault after the actual passed reader checkpoint. Full normal same-profile replays remain pending. No offline or human review claim.",
+  "releaseReady": false,
+  "ownedHandle": 98423,
+  "terminalExit": 0,
+  "raw": ".local/complete-game-evidence/stars-art-http-recovery/result.json",
+  "rawSha256": "1d9e3e3f34107b8f4d28da7e293667b424d46b78c60448256e4f95a417fbbc40",
+  "retainedPassedCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-reader-first-rejected/trial-state.json",
+  "retainedPassedCheckpointSha256": "16cb965ca4f3bbb639124e5be0739c23cc1dbbb46dfea7e7d523776d714393dc"
+}

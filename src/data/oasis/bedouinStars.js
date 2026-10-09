@@ -1,8 +1,9 @@
 import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
 import {freshBedouinStarsWork,validateBedouinStarsWork,applyBedouinStarsWorkEvent,starsCurrentStop,starsSame} from './bedouinStarsWork.js';
-import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide,BEDOUIN_STARS_STOPS as stops} from './bedouinStarsPlaces.js';
+import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide,BEDOUIN_STARS_STOPS as stops,BEDOUIN_STARS_NAMES as names} from './bedouinStarsPlaces.js';
 import {BEDOUIN_STARS_LINES} from './bedouinStarsLines.js';
 export {BEDOUIN_STARS_LINES};
+export const bedouinStarsLine=(id,words={})=>BEDOUIN_STARS_LINES[id]||words[id];
 const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
 const models={hill:{see:'stSeeHill',where:'stWhereHill',correct:'stHillNorth',wrong:'stHillSouth',to:'stToHill'},slope:{see:'stSeeSlope',where:'stWhereSlope',correct:'stSlopeEast',wrong:'stSlopeWest',to:'stToSlope'},valley:{see:'stSeeValley',where:'stWhereValley',correct:'stValleyEast',wrong:'stValleyWest',to:'stToValley'}};
 const phase=(s,p)=>{s.phase=p;s.turn=0;clearNativeDialogue(s);};
@@ -103,6 +104,19 @@ export function applyBedouinStarsEvent(s,e,{demo=false}={}){
  return false;
 }
 export const BEDOUIN_STARS_DEMO_SKIPS=['plan','brief','stop-hill','stop-slope','stop-valley','comparison','correction','relay','return','report','reading'];
+export function bedouinStarsObjective(map,s,facts={}){
+ if(!Object.hasOwn(names,map))return null;
+ if(s.phase==='idle')return 'Speak to Nafisa at the watch ground and agree which end of the ridge route to visit first.';
+ if(bedouinStarsConversation(s))return bedouinStarsConversation(s).brief;
+ if(s.phase==='ready-guide')return 'Return to Nafisa and invite Mahdi from his guide tent.';
+ if(s.phase==='meeting')return s.work.phase==='await-plan'?'Mahdi has arrived beside the horizon picture. Speak to him about the first landmark.':'Close this view and let Mahdi walk from his tent to the watch ground. Keep the meeting square clear.';
+ if(s.phase==='walking')return s.work.phase==='await-observation'?'Look at the '+starsCurrentStop(s.work)+' from Mahdi’s stopping bay, then speak to him.':'Follow Mahdi along the ridge. Close this view and keep his stopping bay clear so he can arrive.';
+ if(s.phase==='observed')return 'Return to Lamis in the observation shelter and compare the final saved landmark.';
+ if(s.phase==='find-chart')return 'Speak to Siham in the chart tent and correct the final landmark’s direction.';
+ if(s.phase==='find-traveller')return 'Meet Nawfal at the traveller stop and describe the route to this new listener.';
+ if(s.phase==='returning')return s.work.phase==='await-report'?'Mahdi has returned. Report the checked route to Nafisa.':'Mahdi is walking back to Nafisa. Close this view and keep the watch ground clear for his return.';
+ return s.readings.length<4?'Revisit the supported landmark card, direction card, horizon picture and corrected route card.':facts.campStarsPassed?'Your route and trial are remembered. Revisit the guide, traveller and chart table, or return to Stories.':'Practise the twenty Stars words, then return to Nafisa for the district trial.';
+}
 const demoProgress=s=>({idle:0,'plan-talk':1,'ready-guide':2,meeting:3,'brief-talk':4,walking:5+s.work.index*2,'stop-talk':6+s.work.index*2,observed:11,'compare-talk':12,'find-chart':13,'correct-talk':14,'find-traveller':15,'relay-talk':16,returning:s.work.phase==='await-report'?18:17,'report-talk':19,reported:20})[s.phase];
 function applyBedouinStarsDemoSkip(s,e){
  if(!BEDOUIN_STARS_DEMO_SKIPS.includes(e.id)||!Number.isSafeInteger(e.minute)||e.minute<0||s.practised.length||s.attempts.length)return false;

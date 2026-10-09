@@ -408,7 +408,33 @@
         "renderedSourceDemoViews": 108,
         "sourceDemoPhoneViewsInspected": 6,
         "sourceDemoProtectedFilesUnchanged": 7686,
-        "sourceDemoSkipThenContinueBranches": 2
+        "sourceDemoSkipThenContinueBranches": 2,
+        "historicalSourceCheckpoint": true
+      },
+      "nativeStarsPlayer": {
+        "evidence": "docs/complete-game/bedouin-stars-integration-evidence.json",
+        "registeredPlaces": 6,
+        "newDevelopmentDefinitions": 10,
+        "unchangedReuses": 10,
+        "districtWords": 20,
+        "newOriginalModels": 45,
+        "newDevelopmentClips": 55,
+        "castRowsAdded": 6,
+        "originalAssets": 18,
+        "playerScreensGuideAndStrictTrialConnected": true,
+        "normalEntry": "Stories pass and fourth manuscript page",
+        "ownerChapterPresets": 28,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "humanReview": "pending",
+        "releaseReady": false,
+        "publicChapterPresetsChecked": 28,
+        "publicDecodedEndedClips": 55,
+        "publicNormalLocalStorageAndIndexedDbExact": true,
+        "publicChapterEvidence": "docs/complete-game/bedouin-stars-public-chapters-evidence.json",
+        "buildVersion": "0b91a7caa36b",
+        "fullRegressionPassed": 6796,
+        "registeredSceneViews": 108
       }
     },
     {
@@ -2025,12 +2051,12 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 176,
+    "sourceSceneCount": 182,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [
-      "bedouin_camp:stories"
+      "bedouin_camp:stars"
     ],
-    "runtime": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; both public real-media journeys and 22 presets now complete on d46e255d7772, with exact normal localStorage/IndexedDB isolation. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
+    "runtime": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars 28 public chapters and 55 real development clips have accepted browser evidence on the retained c6ab36236255 build. Full normal/public route journeys and all human reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -5957,6 +5983,198 @@
         ],
         "languageReview": "pending",
         "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:stars:watch-ground",
+        "districtId": "bedouin_camp:stars",
+        "people": [
+          "nafisasurveyor"
+        ],
+        "portals": [
+          {
+            "id": "stars-observation-front:door:11",
+            "to": "observationshelter",
+            "arrival": {
+              "x": 13,
+              "y": 18,
+              "dir": "up"
+            }
+          },
+          {
+            "id": "stars-chart-front:door:49",
+            "to": "charttent",
+            "arrival": {
+              "x": 13,
+              "y": 18,
+              "dir": "up"
+            }
+          },
+          {
+            "id": "stars-guide-front:door:12",
+            "to": "guidetent",
+            "arrival": {
+              "x": 13,
+              "y": 18,
+              "dir": "up"
+            }
+          },
+          {
+            "id": "stars-stories-return",
+            "to": "storycircle",
+            "arrival": {
+              "x": 62,
+              "y": 27,
+              "dir": "left"
+            }
+          },
+          {
+            "id": "stars-ridge-road",
+            "to": "ridgeroute",
+            "arrival": {
+              "x": 7,
+              "y": 40,
+              "dir": "right"
+            }
+          },
+          {
+            "id": "stars-traveller-path",
+            "to": "travellerstop",
+            "arrival": {
+              "x": 26,
+              "y": 7,
+              "dir": "down"
+            }
+          }
+        ],
+        "supports": [
+          "stars-route-record-table",
+          "stars-watch-pattern-table",
+          "stars-study-table:watchground"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:stars:ridge-route",
+        "districtId": "bedouin_camp:stars",
+        "people": [],
+        "portals": [
+          {
+            "id": "stars-ridge-return",
+            "to": "watchground",
+            "arrival": {
+              "x": 64,
+              "y": 28,
+              "dir": "left"
+            }
+          }
+        ],
+        "supports": [
+          "stars-ridge-observation-table",
+          "stars-study-table:ridgeroute"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:stars:observation-shelter",
+        "districtId": "bedouin_camp:stars",
+        "people": [
+          "lamisobserver"
+        ],
+        "portals": [
+          {
+            "id": "stars-observation-return",
+            "to": "watchground",
+            "arrival": {
+              "x": 11,
+              "y": 14,
+              "dir": "down"
+            }
+          }
+        ],
+        "supports": [
+          "stars-observed-position-table",
+          "stars-shelter-pattern-table",
+          "stars-study-table:observationshelter"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:stars:chart-tent",
+        "districtId": "bedouin_camp:stars",
+        "people": [
+          "sihamchartkeeper"
+        ],
+        "portals": [
+          {
+            "id": "stars-chart-return",
+            "to": "watchground",
+            "arrival": {
+              "x": 49,
+              "y": 14,
+              "dir": "down"
+            }
+          }
+        ],
+        "supports": [
+          "stars-corrected-route-table",
+          "stars-chart-personal-table",
+          "stars-study-table:charttent"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:stars:traveller-stop",
+        "districtId": "bedouin_camp:stars",
+        "people": [
+          "nawfaltraveller",
+          "khalidaresthost"
+        ],
+        "portals": [
+          {
+            "id": "stars-traveller-return",
+            "to": "watchground",
+            "arrival": {
+              "x": 51,
+              "y": 37,
+              "dir": "up"
+            }
+          }
+        ],
+        "supports": [
+          "stars-traveller-route-table",
+          "stars-traveller-discovery-table",
+          "stars-study-table:travellerstop"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
+      },
+      {
+        "id": "bedouin_camp:stars:guide-tent",
+        "districtId": "bedouin_camp:stars",
+        "people": [
+          "mahdiguide"
+        ],
+        "portals": [
+          {
+            "id": "stars-guide-return",
+            "to": "watchground",
+            "arrival": {
+              "x": 12,
+              "y": 38,
+              "dir": "down"
+            }
+          }
+        ],
+        "supports": [
+          "stars-guide-account-table",
+          "stars-study-table:guidetent"
+        ],
+        "languageReview": "pending-native-review",
+        "releaseReady": false
       }
     ],
     "canalJunctionConstruction": {
@@ -7896,11 +8114,50 @@
       "registeredMainViewsInspected": 12,
       "precacheFiles": 4421,
       "campaignPagesAssetRecoveryEvidence": "docs/complete-game/campaign-pages-asset-recovery-evidence.json"
+    },
+    "bedouinStars": {
+      "evidence": "docs/complete-game/bedouin-stars-integration-evidence.json",
+      "registeredPlaces": 6,
+      "newDevelopmentDefinitions": 10,
+      "unchangedReuses": 10,
+      "districtWords": 20,
+      "newOriginalModels": 45,
+      "newDevelopmentClips": 55,
+      "castRowsAdded": 6,
+      "originalAssets": 18,
+      "playerScreensGuideAndStrictTrialConnected": true,
+      "normalEntry": "Stories pass and fourth manuscript page",
+      "ownerChapterPresets": 28,
+      "normalBrowserJourneys": 0,
+      "publicBrowserJourneys": 0,
+      "humanReview": "pending",
+      "releaseReady": false,
+      "buildVersion": "0b91a7caa36b",
+      "precacheFiles": 4511,
+      "affectedChecks": 50,
+      "normalJourneys": "pending reader, letters and beginner from actual retained Stories predecessors",
+      "publicChapters": "Accepted 17808, terminal exit zero, 28 public chapter choices and scoped skips/reset/travel/reload",
+      "registeredSceneViews": 108,
+      "offlineDeviceControllerDurationTransfer": "pending",
+      "publicFullRouteJourneys": 0,
+      "publicChapterEvidence": "docs/complete-game/bedouin-stars-public-chapters-evidence.json",
+      "normalReaderCoreEvidence": "docs/complete-game/bedouin-stars-reader-partial-evidence.json",
+      "normalReaderPassedTrialBeforeRejectedFinalFixture": true,
+      "normalReaderFullAccepted": false,
+      "normalReaderTaughtRecords": 393,
+      "normalReaderRetainedTrials": 12,
+      "normalReaderPages": 4,
+      "actualHttp404RecoveryEvidence": "docs/complete-game/bedouin-stars-art-recovery-evidence.json",
+      "actualHttp404RecoveryNormalStoresExact": true,
+      "fullRegressionPassed": 6796,
+      "fullRegressionSkipped": 11,
+      "registeredSceneEvidence": "docs/complete-game/bedouin-stars-registered-scenes-evidence.json",
+      "browserAcceptanceVersion": "c6ab36236255"
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; both public real-media journeys and 22 presets now complete on d46e255d7772, with exact normal localStorage/IndexedDB isolation. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
+    "campaignIntegration": "182 registered native places, 393 development definitions, 1074 model entries, 168 cast rows, 29 district trials, four master trials and four manuscript pages. Stars now has registered player screens, guarded guide walking, lessons, supported readings, returns, two personal cards, strict trial and isolated demo chapter/travel/reset controls. Local Pages build 0b91a7caa36b contains 4511 precache files. Stars 28 public chapters and 55 real development clips have accepted browser evidence on the retained c6ab36236255 build. Full normal/public route journeys and all human reviews remain pending; earlier accepted Stories evidence remains historical and intact. Departure and the fifth Camp scholar/page are still required, followed by the complete remaining game.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

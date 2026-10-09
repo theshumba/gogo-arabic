@@ -1,4 +1,4 @@
-// Original fictional route models, unregistered and pending qualified/native review.
+// Original fictional route models, pending qualified/native review.
 export const BEDOUIN_STARS_LINES={
   "stWhichFirst": {
     "ar": "بِمَاذَا نَبْدَأُ؟",

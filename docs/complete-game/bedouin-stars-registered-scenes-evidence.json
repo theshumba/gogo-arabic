@@ -1,0 +1,54 @@
+{
+  "scope": "Actual registered static scenes, not full browser play or earned learning.",
+  "render": {
+    "handle": 92774,
+    "exit": 0,
+    "registeredMaps": 182,
+    "states": 34,
+    "renderedViews": 108,
+    "chapterPresets": 28,
+    "protectedFiles": 7929,
+    "protectedChanged": [],
+    "limits": "Registered map projection using explicit authored demo chapters and current generated production pixels. Static fixtures, not earned play, human approval or new normal/browser learning evidence.",
+    "releaseReady": false,
+    "raw": "docs/stills-bedouin-stars-registered/evidence.json",
+    "sha256": "c00de527b9326c372bcbea3d2bef85ecfb8899dcee78d94032beef5fd0edab98"
+  },
+  "inspectedPhones": [
+    {
+      "path": "docs/stills-bedouin-stars-registered/png/camp-stars-outward-hill-phone.png",
+      "sha256": "72b69240c299c0c9a14464b452ce278166ea7f30f4423607e01faf967cbfe3ac"
+    },
+    {
+      "path": "docs/stills-bedouin-stars-registered/png/camp-stars-outward-slope-phone.png",
+      "sha256": "071d862b2efe0af5a6b7b57de8ffabb0d6c42a0dd4edbc7dcc4ef0abb9d49c78"
+    },
+    {
+      "path": "docs/stills-bedouin-stars-registered/png/camp-stars-return-valley-phone.png",
+      "sha256": "7709e7c257da837628ab1b3d69bca9e3c9811220d417fdc8710d68a9dd7a63a2"
+    },
+    {
+      "path": "docs/stills-bedouin-stars-registered/png/camp-stars-outward-comparison-phone.png",
+      "sha256": "fffd320e29a3a75a870fc99c3a32c8a5632950e7052e1f891e41df2f5f183c0b"
+    },
+    {
+      "path": "docs/stills-bedouin-stars-registered/png/camp-stars-return-correction-phone.png",
+      "sha256": "b66231f35d3e43bbab63ad8ce5705cd176ac7f74cc0630c72400d08fbfb2fcaf"
+    },
+    {
+      "path": "docs/stills-bedouin-stars-registered/png/camp-stars-return-report-phone.png",
+      "sha256": "5989e11635abb608760fb17173b907eb5c4a717d758773b92112c1b4e7dd8871"
+    }
+  ],
+  "observation": "Player and guide visible at three landmark bays; valley appears as a bounded basin behind its left approach. Interior supported cards and report frame visible. Vertically adjacent figures overlap by eight native pixels in comparison, correction and report fixtures. Owner composition review remains pending.",
+  "sourceHashes": {
+    "scripts/render-bedouin-stars-registered.py": "1691b96fdba03be6e2a64e720a98f95b5a2d2c393fdc8a7ccc7ffb968c57ac4e",
+    "scripts/bedouin-stars-still-recipes.mjs": "ca3781893bdc1027b5804d38029d1406307087ba6b549f9083f64037137efec0",
+    "src/data/opening/placements.js": "a0b798036748736dda9967f04300258c1b6640062b7c141c8d0dd2b339f9ff4e",
+    "src/data/oasis/bedouinStars.js": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201",
+    "src/data/oasis/bedouinStarsPlaces.js": "51d5ede997b94869cd756e328c3c157d71e0dc322334a0f5e4ec85184e51cb36",
+    "docs/stills/opening.py": "93c7b90615231bee85a6b25ae513b9989d20b16510c90c3948e17f1a6335966f"
+  },
+  "releaseReady": false,
+  "humanReview": "pending"
+}

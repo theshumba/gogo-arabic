@@ -1,3 +1,7 @@
+import {freshBedouinStars,applyBedouinStarsEvent} from '../../data/oasis/bedouinStars.js';
+import {bedouinStarsDemoMoment} from '../../data/oasis/bedouinStarsDemo.js';
+import {canonicalBedouinStarsCommand} from '../../data/oasis/bedouinStarsCommands.js';
+import {rememberBedouinStars} from './openingSlice.js';
 import {freshBedouinStories,applyBedouinStoriesEvent} from '../../data/oasis/bedouinStories.js';
 import {bedouinStoriesDemoMoment} from '../../data/oasis/bedouinStoriesDemo.js';
 import {canonicalBedouinStoriesCommand} from '../../data/oasis/bedouinStoriesCommands.js';
@@ -74,6 +78,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  bedouinStarsEvent(state,{payload}) {applyBedouinStarsEvent(state.campStars??=freshBedouinStars(),payload,{demo:IS_DEMO});},
+  resetDemoBedouinStars(state) {if(IS_DEMO)state.campStars=freshBedouinStars();},
+  setDemoBedouinStarsMoment(state,{payload}) {if(IS_DEMO){const s=bedouinStarsDemoMoment(payload?.id,payload?.route,payload?.minute);if(s)state.campStars=s;}},
   bedouinStoriesEvent(state,{payload}) {
     const s=state.campStories??=freshBedouinStories();
     if(applyBedouinStoriesEvent(s,payload,{demo:IS_DEMO})&&IS_DEMO&&s.variant&&(!state.campWeavers?.reported||!state.campWeavers.work?.reported||state.campWeavers.work.output!=='displayed'))state.campWeavers=bedouinWeaversDemoMoment('remembered',s.variant,payload.minute);
@@ -820,4 +827,10 @@ export const {resetDemoBedouinStories,setDemoBedouinStoriesMoment}=slice.actions
 export const bedouinStoriesCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinStoriesCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinStoriesEvent(canonical));const s=getState().oasisJourney.campStories;if(!IS_DEMO&&s.reported&&s.readings.length===4)dispatch(rememberBedouinStories());}
+};
+
+export const {resetDemoBedouinStars,setDemoBedouinStarsMoment}=slice.actions;
+export const bedouinStarsCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalBedouinStarsCommand(getState(),event,IS_DEMO,physical);
+ if(canonical){dispatch(slice.actions.bedouinStarsEvent(canonical));const s=getState().oasisJourney.campStars;if(!IS_DEMO&&s.reported&&s.readings.length===4)dispatch(rememberBedouinStars());}
 };

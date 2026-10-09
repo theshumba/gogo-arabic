@@ -19,6 +19,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('weavers_assets', ROOT / 'scripts/build-bedouin-weavers-assets.py')
     weavers_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(weavers_assets)
     weavers_assets.generate(DATA, ART)
+    spec = importlib.util.spec_from_file_location('stars_assets', ROOT / 'scripts/build-bedouin-stars-assets.py')
+    stars_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(stars_assets)
+    stars_assets.generate(DATA, ART)
     spec = importlib.util.spec_from_file_location('stories_assets', ROOT / 'scripts/build-bedouin-stories-assets.py')
     stories_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(stories_assets)
     stories_assets.generate(DATA, ART)
@@ -281,6 +284,7 @@ def generate():
     weavers_assets.finish_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:weavers'}}, ART)
     herds_assets.finish_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:herds'}}, ART)
     stories_assets.finish_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:stories'}}, ART)
+    stars_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:stars'}}, ART)
     print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

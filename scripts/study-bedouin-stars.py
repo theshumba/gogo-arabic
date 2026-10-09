@@ -19,7 +19,7 @@ def main(result_script='scripts/bedouin-stars-construction.mjs',result_path=None
     old=Image.open(ROOT/'public/assets/opening/people.png').convert('RGBA');base_rows=old.height//24
     assert base_rows==result['registeredCastRows']
     people=Image.new('RGBA',(256,len(data['peopleRows'])*24));people.alpha_composite(old)
-    new_rows=data['peopleRows'][base_rows:];assert len(new_rows)==6
+    new_rows=data['peopleRows'][base_rows:];assert len(new_rows) in (0,6)
     for index,id in enumerate(new_rows,base_rows):
         key=data['castKeys'][id];assert key.startswith('stars_')
         for di,direction in enumerate(('down','left','right','up')):

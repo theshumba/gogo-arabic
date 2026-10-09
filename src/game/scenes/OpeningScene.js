@@ -1,3 +1,6 @@
+import {bedouinStarsCommand} from '../../store/slices/oasisJourneySlice.js';
+import {BedouinStarsGuide} from '../systems/BedouinStarsGuide.js';
+import {BEDOUIN_STARS_IDS} from '../../data/oasis/bedouinStarsPlaces.js';
 import {bedouinStoriesCommand} from '../../store/slices/oasisJourneySlice.js';
 import {BedouinStoriesWorkers} from '../systems/BedouinStoriesWorkers.js';
 import {BEDOUIN_STORIES_IDS} from '../../data/oasis/bedouinStoriesPlaces.js';
@@ -54,7 +57,7 @@ export class OpeningScene extends Phaser.Scene {
     const framed = {...Object.fromEntries(Object.entries(OPENING_PLACEMENTS.assets).filter(([,a])=>a.frames>1).map(([id,a])=>[id,{width:a.w/a.frames,height:a.h}])),...Object.fromEntries(Object.values(OPENING_PLACEMENTS.maps).flatMap((map) => map.sprites.filter((p) => p.frames > 1).map((p) => [p.asset, p])))};
     for (const id of Object.keys(OPENING_PLACEMENTS.assets)) {
       const used = Object.values(OPENING_PLACEMENTS.maps).some((map) => map.sprites.some((sprite) => sprite.asset === id));
-      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !id.startsWith('orchard-') && !id.startsWith('animal-care-') && !id.startsWith('farm-workshops-') && !id.startsWith('farm-harvest-') && !id.startsWith('camp-welcome-') && !id.startsWith('camp-herds-') && !id.startsWith('camp-weavers-') && !id.startsWith('camp-stories-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
+      if (!used && !id.startsWith('catalogue-') && !id.startsWith('script-') && !id.startsWith('observatory-') && !id.startsWith('archives-') && !id.startsWith('market-') && !id.startsWith('provision-') && !id.startsWith('makers-') && !id.startsWith('exchange-') && !id.startsWith('evening-') && !id.startsWith('council-') && !id.startsWith('farm-village-') && !id.startsWith('canal-') && !id.startsWith('orchard-') && !id.startsWith('animal-care-') && !id.startsWith('farm-workshops-') && !id.startsWith('farm-harvest-') && !id.startsWith('camp-welcome-') && !id.startsWith('camp-herds-') && !id.startsWith('camp-weavers-') && !id.startsWith('camp-stories-') && !id.startsWith('camp-stars-') && !['binder-dry','binder-page','binder-cover','binder-ink','binder-rack-dry','binder-ordered-book','binder-bound-book','binder-reported-book','library-visitor-board-ready','library-visitor-board-done','scholars-folio-page','scholars-folio-empty','scholars-folio-registered','people', 'bread', 'bread-order', 'carried-water', 'dough', 'sluice-open', 'spring-outlet-blue-open', 'souk-honey-order', 'souk-price-4', 'souk-price-5', 'souk-price-8', 'scholars-label-book', 'scholars-label-pen', 'scholars-label-gold','scholars-record-well','scholars-record-market','scholars-record-school','caravan-marker-checked','caravan-route-ready','caravan-plan-water','caravan-plan-rope','caravan-plan-tent','caravan-plan-complete'].includes(id)) continue;
       const path = `${assetRoot}${id}.png`;
       if (id === 'people' || framed[id]) this.load.spritesheet(`opening:${id}`, path, { frameWidth: id === 'people' ? 16 : framed[id].width, frameHeight: id === 'people' ? 24 : framed[id].height });
       else this.load.image(`opening:${id}`, path);
@@ -87,6 +90,7 @@ export class OpeningScene extends Phaser.Scene {
     this.campWorkers=Object.keys(BEDOUIN_WELCOME_IDS).every(id=>OPENING_PLACEMENTS.maps[id])?new BedouinWelcomeWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,(event,physical)=>store.dispatch(bedouinWelcomeCommand(event,physical)),()=>this.frozen||document.hidden,IS_DEMO):null;
     this.herdsWorkers=new BedouinHerdsWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,(event,physical)=>store.dispatch(bedouinHerdsCommand(event,physical)),()=>this.frozen||document.hidden,IS_DEMO);
     this.weaversWorkers=new BedouinWeaversWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,(event,physical)=>store.dispatch(bedouinWeaversCommand(event,physical)),()=>this.frozen||document.hidden,IS_DEMO);
+    this.starsGuide=new BedouinStarsGuide(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,(event,physical)=>store.dispatch(bedouinStarsCommand(event,physical)),()=>this.frozen||document.hidden,IS_DEMO);
     this.storiesWorkers=new BedouinStoriesWorkers(()=>store.getState(),()=>this.map&&this.walker?{map:this.map.id,walker:this.walker}:null,(event,physical)=>store.dispatch(bedouinStoriesCommand(event,physical)),()=>this.frozen||document.hidden,IS_DEMO);
     const saved = this.openingSave;
     this.enter(OPENING_PLACEMENTS.maps[saved.map] ? saved.map : 'bedroom', saved.position);
@@ -100,7 +104,7 @@ export class OpeningScene extends Phaser.Scene {
     const facts = this.openingSave.facts || {};
     const map = getOpeningMap(id, facts, store.getState().oasisLife, store.getState().villageLife, store.getState().oasisJourney);
     let point = { ...position, dir: directionRows[position?.dir] === undefined ? 'down' : position.dir };
-    const spawnBlocked=(x,y)=>openingBlocked(map,x,y)||Boolean(BEDOUIN_HERDS_IDS[id]&&this.herdsWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_WEAVERS_IDS[id]&&this.weaversWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_STORIES_IDS[id]&&this.storiesWorkers?.occupied(id,x,y));
+    const spawnBlocked=(x,y)=>openingBlocked(map,x,y)||Boolean(BEDOUIN_HERDS_IDS[id]&&this.herdsWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_WEAVERS_IDS[id]&&this.weaversWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_STORIES_IDS[id]&&this.storiesWorkers?.occupied(id,x,y))||Boolean(BEDOUIN_STARS_IDS[id]&&this.starsGuide?.occupied(id,x,y));
     if (spawnBlocked(point.x, point.y)) {
       const queue = [map.start], seen = new Set();
       point = null;
@@ -118,7 +122,7 @@ export class OpeningScene extends Phaser.Scene {
     this.factStamp = JSON.stringify(facts);
     this.groundArt = this.add.image(0, 0, `opening:ground:${id}${map.groundState === 'wet' ? ':wet' : ''}`).setOrigin(0).setDepth(-100);
     this.displays.push(this.groundArt); this.objectArts = new Map(); this.peopleArts = new Map();
-    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers&&!ANIMAL_CARE_IDS[this.map.id]&&!FARM_WORKSHOPS_IDS[this.map.id]&&!HARVEST_IDS[this.map.id]&&!BEDOUIN_WELCOME_IDS[this.map.id]) || Boolean(this.workers?.occupied(x, y)) || Boolean(ANIMAL_CARE_IDS[this.map.id]&&this.animalWorkers?.occupied(this.map.id,x,y)) || Boolean(FARM_WORKSHOPS_IDS[this.map.id]&&this.workshopWorkers?.occupied(this.map.id,x,y)) || Boolean(HARVEST_IDS[this.map.id]&&this.harvestWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_WELCOME_IDS[this.map.id]&&this.campWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_HERDS_IDS[this.map.id]&&this.herdsWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_WEAVERS_IDS[this.map.id]&&this.weaversWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_STORIES_IDS[this.map.id]&&this.storiesWorkers?.occupied(this.map.id,x,y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
+    this.walker = new NativeGridWalker(point, (x, y) => openingBlocked(this.map, x, y, !this.workers&&!ANIMAL_CARE_IDS[this.map.id]&&!FARM_WORKSHOPS_IDS[this.map.id]&&!HARVEST_IDS[this.map.id]&&!BEDOUIN_WELCOME_IDS[this.map.id]) || Boolean(this.workers?.occupied(x, y)) || Boolean(ANIMAL_CARE_IDS[this.map.id]&&this.animalWorkers?.occupied(this.map.id,x,y)) || Boolean(FARM_WORKSHOPS_IDS[this.map.id]&&this.workshopWorkers?.occupied(this.map.id,x,y)) || Boolean(HARVEST_IDS[this.map.id]&&this.harvestWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_WELCOME_IDS[this.map.id]&&this.campWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_HERDS_IDS[this.map.id]&&this.herdsWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_WEAVERS_IDS[this.map.id]&&this.weaversWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_STORIES_IDS[this.map.id]&&this.storiesWorkers?.occupied(this.map.id,x,y)) || Boolean(BEDOUIN_STARS_IDS[this.map.id]&&this.starsGuide?.occupied(this.map.id,x,y)), (arrived, movement) => this.arrived(arrived, movement), (from, direction) => roadTransition(this.map, from, direction));
     this.createPeople(map);
     this.drawMapObjects(map);
     this.playerArt = this.add.image(point.x * 16, point.y * 16 - 8, 'opening:people', directionRows[point.dir] * 4).setOrigin(0);
@@ -134,7 +138,7 @@ export class OpeningScene extends Phaser.Scene {
     if(this.herdsFeedArt)this.displays.push(this.herdsFeedArt);
     this.weaversCargoArt=BEDOUIN_WEAVERS_IDS[id]?this.add.image(0,0,'opening:camp-weavers-held-thread-wool').setOrigin(0).setVisible(false):null;
     if(this.weaversCargoArt)this.displays.push(this.weaversCargoArt);
-    this.drawStoriesPeople(); this.drawWeaversWork();
+    this.drawStarsPeople(); this.drawStoriesPeople(); this.drawWeaversWork();
     this.drawHerdsWork();
     this.fitCamera(); this.drawPlayer();
     this.savePosition(id, point);
@@ -164,6 +168,16 @@ export class OpeningScene extends Phaser.Scene {
       const x=Math.round(d.x*16),y=Math.round(d.y*16)-8,pose=person.poseAsset;
       const frame=pose?(OPENING_PLACEMENTS.assets[pose].frames>1?(reduced?0:d.poseFrame||0):undefined):OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+d.frame;
       art.setTexture(pose?`opening:${pose}`:'opening:people',frame).setPosition(x,y).setDepth(y+24);
+    }
+  }
+  drawStarsPeople() {
+    if(!BEDOUIN_STARS_IDS[this.map?.id])return;
+    const reduced=store.getState().settings.reducedMotion||window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    for(const person of this.map.people){
+      const d=person.id==='mahdiguide'?this.starsGuide?.displayGuide(this.map.id)||{...person,frame:0}:{...person,frame:0};
+      const x=Math.round(d.x*16),y=Math.round(d.y*16)-8;
+      const frame=OPENING_PLACEMENTS.peopleRows.indexOf(person.look)*16+directionRows[d.dir]*4+(reduced?0:d.frame);
+      this.peopleArts.get(person.id)?.setTexture('opening:people',frame).setPosition(x,y).setDepth(y+24);
     }
   }
   drawStoriesPeople() {
@@ -233,7 +247,7 @@ export class OpeningScene extends Phaser.Scene {
     this.map.collision = updated.collision;
     this.map.groundState = updated.groundState;
     this.drawCampPeople();
-    this.drawStoriesPeople(); this.drawWeaversWork();
+    this.drawStarsPeople(); this.drawStoriesPeople(); this.drawWeaversWork();
     this.drawHerdsWork();
   }
   fitCamera() {
@@ -272,7 +286,7 @@ export class OpeningScene extends Phaser.Scene {
     this.harvestArt.setPosition(x + harvestGrip.x, y + harvestGrip.y).setDepth(this.playerArt.depth + (harvestGrip.layer === 'front' ? 1 : -1)).setVisible(Boolean(!hasWorkshop && !hasOrchard && !hasFarm && !hasBread && !town?.bag.water && store.getState().oasisJourney.spring?.supply !== 'carrying' && store.getState().oasisJourney.groves?.harvest.carried));
     const honeyGrip=OPENING_PLACEMENTS.honeyGrips[direction][display.frame];
     this.honeyArt.setPosition(x+honeyGrip.x,y+honeyGrip.y).setDepth(this.playerArt.depth+(honeyGrip.layer==='front'?1:-1)).setVisible(Boolean(!hasWorkshop && !hasOrchard&&!hasFarm&&!hasBread&&!this.waterArt.visible&&!this.harvestArt.visible&&store.getState().oasisJourney.souk?.phase==='carrying'));
-    const camera=this.cameras.main,inset=BEDOUIN_WELCOME_IDS[this.map.id]||BEDOUIN_HERDS_IDS[this.map.id]||BEDOUIN_WEAVERS_IDS[this.map.id]||BEDOUIN_STORIES_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
+    const camera=this.cameras.main,inset=BEDOUIN_WELCOME_IDS[this.map.id]||BEDOUIN_HERDS_IDS[this.map.id]||BEDOUIN_WEAVERS_IDS[this.map.id]||BEDOUIN_STORIES_IDS[this.map.id]||BEDOUIN_STARS_IDS[this.map.id]?this.guidanceInsetBottom||0:0;
     const focus=openingCameraFocus(this.map,display,this.scale.width,this.scale.height,camera.zoom,inset);
     camera.centerOn(focus.x,focus.y);
   }
@@ -360,7 +374,7 @@ export class OpeningScene extends Phaser.Scene {
   update(_time, delta) {
     if (!this.walker || this.loadFailed) return;
     for (const item of this.map.sprites.filter((p) => p.animated)) this.objectArts.get(item.id)?.setFrame(store.getState().settings.reducedMotion || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : Math.floor(_time / (item.frameMs || 240)) % item.frames);
-    if (this.frozen) { this.refreshLife(); this.drawStoriesPeople(); this.drawWeaversWork(); this.drawHerdsWork(); this.drawPlayer(); return; }
+    if (this.frozen) { this.refreshLife(); this.drawStarsPeople(); this.drawStoriesPeople(); this.drawWeaversWork(); this.drawHerdsWork(); this.drawPlayer(); return; }
     if (!document.hidden) this.timeSystem.update(_time, Math.min(delta, 50));
     const state=store.getState();
     if(state.oasisJourney.makers&&makerWorkDue(state.oasisJourney.makers,state.time.totalGameMinutes))store.dispatch(makerCommand({type:'tick'}));
@@ -371,6 +385,7 @@ export class OpeningScene extends Phaser.Scene {
     if(!document.hidden)this.herdsWorkers?.tick(delta);
     if(!document.hidden)this.weaversWorkers?.tick(delta);
     if(!document.hidden)this.storiesWorkers?.tick(delta);
+    if(!document.hidden)this.starsGuide?.tick(delta);
     this.refreshLife();
     let direction = null;
     if (this.keys.UP.isDown || this.keys.W.isDown) direction = 'up';
@@ -410,7 +425,7 @@ export class OpeningScene extends Phaser.Scene {
       }
     }
     this.drawCampPeople();
-    this.drawStoriesPeople(); this.drawWeaversWork();
+    this.drawStarsPeople(); this.drawStoriesPeople(); this.drawWeaversWork();
     this.drawHerdsWork();
     for (const sprite of this.map.sprites) if (sprite.animate) this.objectArts.get(sprite.id)?.setFrame(Math.floor(_time / 100) % sprite.frames);
     if (Phaser.Input.Keyboard.JustDown(this.keys.SPACE)) this.talk();

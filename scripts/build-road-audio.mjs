@@ -1,3 +1,5 @@
+import {BEDOUIN_STARS_WORDS} from '../src/data/oasis/bedouinStarsCurriculum.js';
+import {BEDOUIN_STARS_LINES} from '../src/data/oasis/bedouinStarsLines.js';
 import {BEDOUIN_STORIES_WORDS} from '../src/data/oasis/bedouinStoriesCurriculum.js';
 import {BEDOUIN_STORIES_LINES} from '../src/data/oasis/bedouinStories.js';
 import {BEDOUIN_WEAVERS_WORDS} from '../src/data/oasis/bedouinWeaversCurriculum.js';
@@ -85,7 +87,9 @@ const earlierLines = { ...herdsLines, ...campLines, ...harvestLines, ...farmWork
 for(const id of Object.keys(weaversLines))if(earlierLines[id])throw new Error('Weavers clip ID overlaps earlier media: '+id);
 const storiesLines={...BEDOUIN_STORIES_WORDS,...BEDOUIN_STORIES_LINES};
 for(const id of Object.keys(storiesLines))if(earlierLines[id]||weaversLines[id])throw new Error('Stories clip ID overlaps earlier media: '+id);
-const lines={...earlierLines,...weaversLines,...storiesLines};
+const starsLines=Object.fromEntries(Object.entries({...BEDOUIN_STARS_WORDS,...BEDOUIN_STARS_LINES}).map(([id,line])=>[id,{...line,source:line.source||'Original fictional Stars ridge-route models; qualified/native review pending.'}]));
+for(const id of Object.keys(starsLines))if(earlierLines[id]||weaversLines[id]||storiesLines[id])throw new Error('Stars clip ID overlaps earlier media: '+id);
+const lines={...earlierLines,...weaversLines,...storiesLines,...starsLines};
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -153,4 +157,5 @@ writeFileSync(new URL('bedouin-herds-manifest.json',root),JSON.stringify(Object.
 writeFileSync(new URL('bedouin-welcome-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(campLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('bedouin-weavers-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(weaversLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('bedouin-stories-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(storiesLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('bedouin-stars-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(starsLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 await writeOpeningAudioManifest();

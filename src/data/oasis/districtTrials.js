@@ -1,3 +1,4 @@
+import {BEDOUIN_STARS_DISTRICT} from './bedouinStarsCurriculum.js';
 import {BEDOUIN_STORIES_DISTRICT} from './bedouinStoriesCurriculum.js';
 import {BEDOUIN_WEAVERS_DISTRICT} from './bedouinWeaversCurriculum.js';
 import {BEDOUIN_HERDS_DISTRICT} from './bedouinHerdsCurriculum.js';
@@ -31,6 +32,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  campStars:{...BEDOUIN_STARS_DISTRICT,fact:'campStarsPassed',requires:['campStoriesPassed','campStarsReady'],gate:'campStoriesPassed',title:'Nafisa’s Stars trial',label:'Stars',storyMessage:'Follow the three ridge stops, compare the observations, correct the chart, relay the route, report it and remember the four supported examples first.',after:'The checked route and your word work are remembered. Revisit the guide, traveller and chart table, or return to the Stories road.'},
   campStories:{...BEDOUIN_STORIES_DISTRICT,fact:'campStoriesPassed',requires:['campWeaversPassed','campStoriesReady'],gate:'campWeaversPassed',title:'Husam’s Stories trial',label:'Stories',storyMessage:'Hear both accounts of the completed cloth work, clarify their owners, correct the shared record, report it and remember the four familiar comparisons first.',after:'The checked account and your word work are remembered. Visit the witnesses again or return to the cloth route.'},
   campWeavers:{...BEDOUIN_WEAVERS_DISTRICT,fact:'campWeaversPassed',requires:['campHerdsPassed','campWeaversReady'],gate:'campHerdsPassed',title:'Munim’s Weavers trial',label:'Weavers',storyMessage:'Clarify the material, design and supplies, agree with the dyer and weaver, inspect and report the finished cloth, then remember the five familiar sample comparisons first.',after:'The finished cloth and your word work are remembered. Follow the eastern road to the story circle, or return to the makers, supported samples and Herds.'},
   campHerds:{...BEDOUIN_HERDS_DISTRICT,fact:'campHerdsPassed',requires:['campWelcomePassed','campHerdsReady'],gate:'campWelcomePassed',title:'Rafi’s Herds trial',label:'Herds',storyMessage:'Clarify the chosen group’s shape and position, agree the supplies and guide, follow its actual arrival, inspect and report it, then compare the four familiar examples first.',after:'The chosen group and your word work are remembered. From the herd gate, follow the lower eastern path to the Weavers court, or revisit the guide, marked bays and group still waiting at home.'},
@@ -67,6 +69,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  campStars:{id:'nafisasurveyor',activity:'camp-stars-plan',map:'watchground',trial:true},
   campStories:{id:'husamcirclehost',activity:'camp-stories-plan',map:'storycircle',trial:true},
   campWeavers:{id:'munimcoordinator',activity:'camp-weavers-plan',map:'weaverscourt',trial:true},
   campHerds:{id:'rafiherdkeeper',activity:'camp-herds-plan',map:'herdgate',trial:true},

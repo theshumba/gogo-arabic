@@ -1,0 +1,684 @@
+{
+  "scope": "Stars source/root/player integration and actual local Pages build, not a full Stars browser journey or whole-game completion.",
+  "registered": {
+    "places": 182,
+    "developmentDefinitions": 393,
+    "modelEntries": 1074,
+    "castRows": 168,
+    "totalTrials": 33,
+    "districtTrials": 29,
+    "masterTrials": 4,
+    "manuscriptPages": 4,
+    "newStarsPlaces": 6,
+    "newDefinitions": 10,
+    "unchangedReuses": 10,
+    "newOriginalModels": 45,
+    "newLocalDevelopmentClips": 55,
+    "chapterPresets": 28
+  },
+  "affectedTests": {
+    "handle": 20995,
+    "exit": 0,
+    "passed": 50,
+    "failed": 0,
+    "files": 8,
+    "raw": ".local/complete-game-evidence/bedouin-stars-integration-final-tests.json",
+    "sha256": "8e43c9534c6ac6b591a10c03d9d80fac5e191c93989a3947f702688b9c3f6f4a"
+  },
+  "rejectedTests": [
+    {
+      "handle": 38778,
+      "passed": 44,
+      "failed": 3,
+      "reason": "New test mistakenly used the Stars pass as its own predecessor and seeded an already passed Stars trial."
+    },
+    {
+      "handle": 36756,
+      "passed": 48,
+      "failed": 2,
+      "reason": "New scene test assumed asset.file and a guide already at the end of its meeting walk."
+    }
+  ],
+  "audio": {
+    "handle": 36524,
+    "exit": 0,
+    "firstSandboxFailure": "manzhar: generated voice contains zero audio samples; existing file preserved",
+    "voice": "macOS Majed local development voice",
+    "humanNativeRecording": false,
+    "review": "pending",
+    "pcmNonSilentClips": 55,
+    "pcmChecks": [
+      {
+        "id": "manzhar",
+        "frames": 19093,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.8658956916099774,
+        "rms": 4978.14,
+        "peak": 23193
+      },
+      {
+        "id": "mawqi",
+        "frames": 21646,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.9816780045351474,
+        "rms": 4760.159,
+        "peak": 23932
+      },
+      {
+        "id": "ufuq",
+        "frames": 16621,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.7537868480725624,
+        "rms": 3446.634,
+        "peak": 19208
+      },
+      {
+        "id": "tall",
+        "frames": 10903,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.4944671201814059,
+        "rms": 5165.983,
+        "peak": 23584
+      },
+      {
+        "id": "wadi",
+        "frames": 10647,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.4828571428571429,
+        "rms": 3825.366,
+        "peak": 20636
+      },
+      {
+        "id": "qimma",
+        "frames": 9521,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.43179138321995464,
+        "rms": 4792.271,
+        "peak": 15939
+      },
+      {
+        "id": "masar",
+        "frames": 19861,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.9007256235827664,
+        "rms": 4783.105,
+        "peak": 21100
+      },
+      {
+        "id": "murshid",
+        "frames": 20623,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.9352834467120181,
+        "rms": 4257.744,
+        "peak": 18957
+      },
+      {
+        "id": "munhadar",
+        "frames": 18063,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.8191836734693878,
+        "rms": 4241.49,
+        "peak": 23049
+      },
+      {
+        "id": "rasd",
+        "frames": 16404,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.7439455782312925,
+        "rms": 3706.199,
+        "peak": 18612
+      },
+      {
+        "id": "stWhichFirst",
+        "frames": 30594,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.387482993197279,
+        "rms": 4853.821,
+        "peak": 22496
+      },
+      {
+        "id": "stHillFirst",
+        "frames": 33804,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.5330612244897959,
+        "rms": 4548.418,
+        "peak": 22724
+      },
+      {
+        "id": "stValleyFirst",
+        "frames": 34572,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.567891156462585,
+        "rms": 4939.726,
+        "peak": 22400
+      },
+      {
+        "id": "stWhoGuides",
+        "frames": 28302,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.2835374149659864,
+        "rms": 5074.983,
+        "peak": 19200
+      },
+      {
+        "id": "stGuideHelps",
+        "frames": 38803,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.7597732426303856,
+        "rms": 4836.931,
+        "peak": 22061
+      },
+      {
+        "id": "stTravellerGuides",
+        "frames": 42643,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.933922902494331,
+        "rms": 5043.014,
+        "peak": 21669
+      },
+      {
+        "id": "stWhereGo",
+        "frames": 35084,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.5911111111111111,
+        "rms": 5174.45,
+        "peak": 20545
+      },
+      {
+        "id": "stToHill",
+        "frames": 36876,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.6723809523809523,
+        "rms": 4584.203,
+        "peak": 24290
+      },
+      {
+        "id": "stToSlope",
+        "frames": 41488,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.8815419501133788,
+        "rms": 4645.348,
+        "peak": 22570
+      },
+      {
+        "id": "stToValley",
+        "frames": 37388,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.6956009070294784,
+        "rms": 4875.855,
+        "peak": 22448
+      },
+      {
+        "id": "stWhatSee",
+        "frames": 22664,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.027845804988662,
+        "rms": 5264.948,
+        "peak": 22439
+      },
+      {
+        "id": "stSeeHill",
+        "frames": 25381,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.1510657596371883,
+        "rms": 4940.508,
+        "peak": 23633
+      },
+      {
+        "id": "stSeeSlope",
+        "frames": 27429,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.2439455782312925,
+        "rms": 4937.284,
+        "peak": 23919
+      },
+      {
+        "id": "stSeeValley",
+        "frames": 24604,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.115827664399093,
+        "rms": 5415.615,
+        "peak": 23660
+      },
+      {
+        "id": "stWhereHill",
+        "frames": 22555,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.0229024943310658,
+        "rms": 5320.801,
+        "peak": 24233
+      },
+      {
+        "id": "stHillNorth",
+        "frames": 55199,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.503356009070295,
+        "rms": 5064.352,
+        "peak": 22473
+      },
+      {
+        "id": "stHillSouth",
+        "frames": 54175,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.4569160997732427,
+        "rms": 5174.769,
+        "peak": 22872
+      },
+      {
+        "id": "stWhereSlope",
+        "frames": 27936,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.2669387755102042,
+        "rms": 5001.018,
+        "peak": 22512
+      },
+      {
+        "id": "stSlopeEast",
+        "frames": 57742,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.6186848072562356,
+        "rms": 4804.786,
+        "peak": 22226
+      },
+      {
+        "id": "stSlopeWest",
+        "frames": 57230,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.5954648526077095,
+        "rms": 4991.13,
+        "peak": 22400
+      },
+      {
+        "id": "stWhereValley",
+        "frames": 23835,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.0809523809523809,
+        "rms": 5423.797,
+        "peak": 23108
+      },
+      {
+        "id": "stValleyEast",
+        "frames": 54414,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.467755102040816,
+        "rms": 5061.019,
+        "peak": 22416
+      },
+      {
+        "id": "stValleyWest",
+        "frames": 53902,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.44453514739229,
+        "rms": 5260.226,
+        "peak": 23043
+      },
+      {
+        "id": "stWhereNext",
+        "frames": 54545,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.4736961451247166,
+        "rms": 4973.18,
+        "peak": 24620
+      },
+      {
+        "id": "stComparePositions",
+        "frames": 57611,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.6127437641723357,
+        "rms": 5058.306,
+        "peak": 24215
+      },
+      {
+        "id": "stContinueRoute",
+        "frames": 35597,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.6143764172335602,
+        "rms": 5006.796,
+        "peak": 21605
+      },
+      {
+        "id": "stRepeatMale",
+        "frames": 36129,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.6385034013605442,
+        "rms": 4012.706,
+        "peak": 25221
+      },
+      {
+        "id": "stRepeatFemale",
+        "frames": 42521,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.928390022675737,
+        "rms": 4223.96,
+        "peak": 24349
+      },
+      {
+        "id": "stUnderstood",
+        "frames": 15746,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.7141043083900227,
+        "rms": 4390.576,
+        "peak": 19235
+      },
+      {
+        "id": "stAskDirection",
+        "frames": 17039,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 0.7727437641723356,
+        "rms": 5291.711,
+        "peak": 19038
+      },
+      {
+        "id": "stDirectionEast",
+        "frames": 41241,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.8703401360544218,
+        "rms": 4903.242,
+        "peak": 23730
+      },
+      {
+        "id": "stDirectionWest",
+        "frames": 40729,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.8471201814058957,
+        "rms": 5092.179,
+        "peak": 23346
+      },
+      {
+        "id": "stWhichObservation",
+        "frames": 32392,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.4690249433106577,
+        "rms": 4841.679,
+        "peak": 25982
+      },
+      {
+        "id": "stObservationView",
+        "frames": 42228,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.9151020408163266,
+        "rms": 5037.523,
+        "peak": 25307
+      },
+      {
+        "id": "stObservationSky",
+        "frames": 42709,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.9369160997732426,
+        "rms": 4611.167,
+        "peak": 22688
+      },
+      {
+        "id": "stWhatHorizon",
+        "frames": 29848,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.3536507936507935,
+        "rms": 4770.781,
+        "peak": 21468
+      },
+      {
+        "id": "stHorizonView",
+        "frames": 40436,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.8338321995464852,
+        "rms": 4145.554,
+        "peak": 21100
+      },
+      {
+        "id": "stPeakView",
+        "frames": 47348,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.1473015873015875,
+        "rms": 4627.873,
+        "peak": 17607
+      },
+      {
+        "id": "stRouteCorrect",
+        "frames": 44276,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.007981859410431,
+        "rms": 4606.595,
+        "peak": 22888
+      },
+      {
+        "id": "stRouteIncorrect",
+        "frames": 53492,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.4259410430839004,
+        "rms": 4685.951,
+        "peak": 20400
+      },
+      {
+        "id": "stAllPositions",
+        "frames": 52263,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.3702040816326533,
+        "rms": 4924.704,
+        "peak": 23072
+      },
+      {
+        "id": "stOnePosition",
+        "frames": 52007,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.35859410430839,
+        "rms": 4704.538,
+        "peak": 25631
+      },
+      {
+        "id": "stRelayDone",
+        "frames": 56993,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.584716553287982,
+        "rms": 4851.94,
+        "peak": 25443
+      },
+      {
+        "id": "stRelayNotDone",
+        "frames": 62621,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 2.839954648526077,
+        "rms": 4852.615,
+        "peak": 25560
+      },
+      {
+        "id": "stWhatCompleted",
+        "frames": 30344,
+        "rate": 22050,
+        "channels": 1,
+        "duration": 1.3761451247165533,
+        "rms": 4879.591,
+        "peak": 23081
+      }
+    ]
+  },
+  "build": {
+    "handle": 68565,
+    "exit": 0,
+    "version": "0b91a7caa36b",
+    "precacheFiles": 4511,
+    "raw": ".local/complete-game-evidence/bedouin-stars-player-final-build.log",
+    "sha256": "5cf96fe7a9da842f81973401b8db5a76cdde0741146912565f6954671a6ef7d1",
+    "browserAcceptanceOnThisVersion": false,
+    "earlierPublicChapterVersion": "c6ab36236255"
+  },
+  "preservation": {
+    "baselineFiles": 5272,
+    "exactFiles": 5268,
+    "intentionalGeneratedChanges": [
+      "public/assets/opening/placements.json",
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "docs/stills-complete-opening/states.json"
+    ],
+    "olderAudioGroundArtMainPicturesOwnerReviewRecordsExact": true,
+    "peopleFirst162Rows": {
+      "exactPixels": true,
+      "comparison": "First 162 rows from the retained pre-integration Stars demo study, whose original registered prefix was verified before source demo work.",
+      "reference": "docs/stills-bedouin-stars-demo-study/assets/people.png",
+      "sourceStudySha256": "01608b8d62eff9a80d6f8839ae951a0645b8a3db5d8ee17632ce1276e7750bd4"
+    },
+    "finalBuildExactFiles": 5268,
+    "finalBuildChanged": [
+      "public/assets/opening/placements.json",
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "docs/stills-complete-opening/states.json"
+    ]
+  },
+  "sourceHashes": {
+    "src/components/Opening/BedouinStarsMoment.jsx": "3e8a7eb0a2c30299ed990fbeb18cb92662628f52251ed4808870497768624691",
+    "src/components/Opening/OpeningWorld.jsx": "4dbf6cf22a38fffb2a4419a28c44f6a41acd304e57f8015351081fc93fd16110",
+    "src/components/Opening/NativeWord.jsx": "eabbe4a3264c59a1b9046bbf1ce854c8b9b781d96eee50ca59f269d0d0d70398",
+    "src/data/oasis/bedouinStars.js": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201",
+    "src/data/oasis/districtTrials.js": "e75167781fac2692a9eafe0cbb61fe3403deab34c68742830b2f47f16026acf4",
+    "src/data/oasis/roadCurriculum.js": "2285017860ade66bf88f7a5bfd55c98c39468dd8634526236e27e05d607ecc13",
+    "src/data/opening/placements.js": "a0b798036748736dda9967f04300258c1b6640062b7c141c8d0dd2b339f9ff4e",
+    "src/game/scenes/OpeningScene.js": "d67eaecb517e636a3b2c10b093897673885ecde6f51d85d60bd7f8aa650bfaeb",
+    "src/store/slices/openingSlice.js": "0ba3e11e6872d87b1e2ecba4cfc83cfede57a56fd347e27dbdbb9b0fa95d69bc",
+    "src/store/slices/oasisJourneySlice.js": "116293a40032500991346a0c480435a5178e3dbbe120322e16b2ad18ef49cb08",
+    "src/store/slices/demoSlice.js": "cf22c34b099fd7507d626deb15c824e9f3ab2a1c5037413e2cf137251b5e64d0",
+    "scripts/build-opening.mjs": "711afb2956f6276c427cb858f01e56e35a6cde056aaa17e64c505bfc3807fa30",
+    "scripts/build-opening-assets.py": "3df32247e03449cb269eea99b07150a22137af06101bf4b8fc39ee291c695ad6",
+    "scripts/build-road-audio.mjs": "7d92c9bbf8d3df19f0804ae6a89ea8020e29b25346d4ce83dc9e78254fdb5dc8",
+    "scripts/opening-audio-manifest.mjs": "f8894124f362b6871ef2298ea87c52cb71ef0c1a87d04b12e7b43c0193f951c1",
+    "scripts/bedouin-stars-still-recipes.mjs": "ca3781893bdc1027b5804d38029d1406307087ba6b549f9083f64037137efec0"
+  },
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "humanReview": "pending",
+  "releaseReady": false,
+  "pushes": 0,
+  "deploys": 0,
+  "spending": 0,
+  "rejectedFullRegression": {
+    "handle": 8607,
+    "terminalExit": 1,
+    "passed": 6768,
+    "failed": 27,
+    "skipped": 11,
+    "files": 423,
+    "raw": ".local/complete-game-evidence/bedouin-stars-player-full-tests.json",
+    "reason": "Global word/place/cast totals still held the pre-Stars values. Updated totals and kept earlier regional/preservation assertions, including the six Stories cast rows at their original indices 156 through 161."
+  },
+  "reviewMetadataCorrection": {
+    "pendingOwnerAndNativeRecordingExplicit": true,
+    "changedMaps": [
+      "charttent",
+      "guidetent",
+      "observationshelter",
+      "ridgeroute",
+      "travellerstop",
+      "watchground"
+    ],
+    "all182MapGeometryPeopleObjectsPortalsExactToAcceptedC6Build": true,
+    "castRowsExact": true,
+    "optionalStoriesCompilerAlsoPreservesStarsRoad": true,
+    "focusedRoadCompilerTests": {
+      "handle": 91434,
+      "exit": 0,
+      "passed": 23,
+      "files": 3
+    }
+  },
+  "secondRejectedFullRegression": {
+    "handle": 39644,
+    "exit": 1,
+    "passed": 6795,
+    "failed": 1,
+    "skipped": 11,
+    "files": 423,
+    "raw": ".local/complete-game-evidence/bedouin-stars-player-full-corrected-tests.json",
+    "reason": "The optional Stories compilation replaced its original spaces over the new gated Stars road. The campaign road is now applied after optional definitions, preserving idempotence and the actual default geometry."
+  },
+  "initialBuild": {
+    "handle": 97244,
+    "exit": 0,
+    "version": "c6ab36236255",
+    "precacheFiles": 4511,
+    "raw": ".local/complete-game-evidence/bedouin-stars-integration-build.log",
+    "sha256": "41b223ea0d400e6520a3e79040c41eb57a8002d032bc4c57d75c1b248057f28a"
+  },
+  "fullRegression": {
+    "handle": 2857,
+    "exit": 0,
+    "passed": 6796,
+    "failed": 0,
+    "skipped": 11,
+    "files": 423,
+    "raw": ".local/complete-game-evidence/bedouin-stars-player-full-final-tests.json",
+    "sha256": "645596503fbeca8494d4d786db94a4c890b994a6d11b309e51816c7e628dd699",
+    "existingSkippedChecksNotExecuted": true
+  },
+  "initialSourceHashes": {
+    "src/components/Opening/BedouinStarsMoment.jsx": "3e8a7eb0a2c30299ed990fbeb18cb92662628f52251ed4808870497768624691",
+    "src/components/Opening/OpeningWorld.jsx": "4dbf6cf22a38fffb2a4419a28c44f6a41acd304e57f8015351081fc93fd16110",
+    "src/components/Opening/NativeWord.jsx": "eabbe4a3264c59a1b9046bbf1ce854c8b9b781d96eee50ca59f269d0d0d70398",
+    "src/data/oasis/bedouinStars.js": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201",
+    "src/data/oasis/districtTrials.js": "e75167781fac2692a9eafe0cbb61fe3403deab34c68742830b2f47f16026acf4",
+    "src/data/oasis/roadCurriculum.js": "2285017860ade66bf88f7a5bfd55c98c39468dd8634526236e27e05d607ecc13",
+    "src/data/opening/placements.js": "a67b26f19c8a0bf1312501e1837f2c3194c7260fbcdccf92a3002609f7b4230b",
+    "src/game/scenes/OpeningScene.js": "d67eaecb517e636a3b2c10b093897673885ecde6f51d85d60bd7f8aa650bfaeb",
+    "src/store/slices/openingSlice.js": "0ba3e11e6872d87b1e2ecba4cfc83cfede57a56fd347e27dbdbb9b0fa95d69bc",
+    "src/store/slices/oasisJourneySlice.js": "116293a40032500991346a0c480435a5178e3dbbe120322e16b2ad18ef49cb08",
+    "src/store/slices/demoSlice.js": "cf22c34b099fd7507d626deb15c824e9f3ab2a1c5037413e2cf137251b5e64d0",
+    "scripts/build-opening.mjs": "711afb2956f6276c427cb858f01e56e35a6cde056aaa17e64c505bfc3807fa30",
+    "scripts/build-opening-assets.py": "3df32247e03449cb269eea99b07150a22137af06101bf4b8fc39ee291c695ad6",
+    "scripts/build-road-audio.mjs": "7d92c9bbf8d3df19f0804ae6a89ea8020e29b25346d4ce83dc9e78254fdb5dc8",
+    "scripts/opening-audio-manifest.mjs": "f8894124f362b6871ef2298ea87c52cb71ef0c1a87d04b12e7b43c0193f951c1",
+    "scripts/bedouin-stars-still-recipes.mjs": "ca3781893bdc1027b5804d38029d1406307087ba6b549f9083f64037137efec0"
+  }
+}

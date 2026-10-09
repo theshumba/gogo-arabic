@@ -1,0 +1,50 @@
+{
+  "browser": "Firefox",
+  "profile": "reader",
+  "ownedHandle": 47751,
+  "terminalExit": 1,
+  "acceptedFullJourney": false,
+  "reason": "Final missing-art assertion timed out after Stars pass, actual road return and demo reset/isolation; no full accepted outcome inferred.",
+  "rawLog": ".local/complete-game-evidence/bedouin-stars-reader-first.log",
+  "trialCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-reader-first-rejected/trial-state.json",
+  "trialCheckpointSha256": "16cb965ca4f3bbb639124e5be0739c23cc1dbbb46dfea7e7d523776d714393dc",
+  "actualStoriesPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+  "completedStory": {
+    "correctReplies": 31,
+    "wrongReplies": 2,
+    "familiarWrites": 5,
+    "repetitions": 3,
+    "readings": [
+      "landmark",
+      "direction",
+      "horizon",
+      "route"
+    ],
+    "returns": [
+      "surveyor",
+      "guide",
+      "chartkeeper",
+      "traveller",
+      "observer",
+      "host"
+    ],
+    "personal": "peak",
+    "discovery": true,
+    "rested": true
+  },
+  "newTaughtRecords": 10,
+  "totalTaughtRecords": 393,
+  "retainedOriginalTrials": 12,
+  "pages": 4,
+  "allEarlierJourneysLettersAndFirstElevenTrialsExact": true,
+  "trialPassed": true,
+  "trial": null,
+  "sourceHashes": {
+    "scripts/verify-bedouin-stars.mjs": "e859b734753f432dce6763364aed30a8e12d09a309b313cc75aa4fffe86ad997",
+    "scripts/bedouin-stars-normal-journey.mjs": "cbfbb0c1b8352f0797670f953db2790632e5b6bd3197d04171044051a4019a24"
+  },
+  "limits": "Actual normal controls, guide walker, lesson visits, public backup/reload and trial questions; media endings and memory-review clock are controlled fixtures. Inherited earlier-world/page/letter fixtures remain explicit. Final art recovery incomplete, all human review and speech unassessed.",
+  "releaseReady": false,
+  "retainedPassedCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-reader-first-rejected/trial-state.json",
+  "retainedPassedCheckpointSha256": "16cb965ca4f3bbb639124e5be0739c23cc1dbbb46dfea7e7d523776d714393dc"
+}

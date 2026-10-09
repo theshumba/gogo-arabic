@@ -3,7 +3,7 @@ import {buildOpeningPlacements,OPENING_PLACE_IDS,openingBlocked} from '../src/da
 import {BEDOUIN_STARS_SPACES as spaces,BEDOUIN_STARS_IDS as ids,BEDOUIN_STARS_ART as assets,BEDOUIN_STARS_CAST as cast,BEDOUIN_STARS_STOPS as stops,BEDOUIN_STARS_GUIDE as guide} from '../src/data/oasis/bedouinStarsPlaces.js';
 export function starsConstruction(){
  const base=buildOpeningPlacements(),compile=s=>buildOpeningPlacements({spaces:s,ids,assets,cast}),full=compile(spaces);
- assert(!Object.keys(ids).some(id=>OPENING_PLACE_IDS.includes(id)),'Construction stays outside public runtime');
+ const registeredStars=Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id));
  for(const[id,map]of Object.entries(base.maps))assert.deepEqual(full.maps[id],map);
  assert.deepEqual(full.peopleRows.slice(0,base.peopleRows.length),base.peopleRows);
  const data={...full,maps:Object.fromEntries(Object.keys(ids).map(id=>[id,full.maps[id]]))};
@@ -20,6 +20,6 @@ export function starsConstruction(){
   states[route+'-corrected']={map:compile(s).maps.charttent,player:{x:10,y:10,dir:'up'},constructionOnly:true,evidence};
  }
  for(const[id,s]of Object.entries(states))assert(!openingBlocked(s.map,s.player.x,s.player.y),id+' camera square');
- return {data,states,registeredMaps:Object.keys(base.maps).length,registeredCastRows:base.peopleRows.length};
+ return {data,states,registeredStars,registeredMaps:Object.keys(base.maps).length,registeredCastRows:base.peopleRows.length};
 }
 if(process.argv[1]?.endsWith('/bedouin-stars-construction.mjs'))console.log(JSON.stringify(starsConstruction()));

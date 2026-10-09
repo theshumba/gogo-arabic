@@ -1,4 +1,4 @@
-// Unregistered Stars development bank; qualified/native review remains pending.
+// Stars development bank; qualified/native review remains pending.
 export const BEDOUIN_STARS_WORDS={
   "manzhar": {
     "ar": "مَنْظَرٌ",

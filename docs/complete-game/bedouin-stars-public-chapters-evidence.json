@@ -1,0 +1,611 @@
+{
+  "browser": "Firefox",
+  "build": "c6ab36236255",
+  "precacheFiles": 4511,
+  "backgroundServiceWorkerDisabled": true,
+  "sourceHashes": {
+    "scripts/verify-bedouin-stars-build.mjs": "0381557fe2b3d6faae683118311122920e2d8de7bdcaf655b04b58d88450dce8",
+    "scripts/bedouin-stories-public-helpers.mjs": "f6be3656063857af6b0bd778e3af605fc605eb1e518e317bba46015a0428b3f4",
+    "src/components/Opening/BedouinStarsMoment.jsx": "3e8a7eb0a2c30299ed990fbeb18cb92662628f52251ed4808870497768624691",
+    "src/components/Opening/OpeningWorld.jsx": "4dbf6cf22a38fffb2a4419a28c44f6a41acd304e57f8015351081fc93fd16110",
+    "src/game/scenes/OpeningScene.js": "d67eaecb517e636a3b2c10b093897673885ecde6f51d85d60bd7f8aa650bfaeb",
+    "src/data/opening/placements.js": "a67b26f19c8a0bf1312501e1837f2c3194c7260fbcdccf92a3002609f7b4230b",
+    "src/store/slices/oasisJourneySlice.js": "116293a40032500991346a0c480435a5178e3dbbe120322e16b2ad18ef49cb08",
+    "src/store/slices/demoSlice.js": "cf22c34b099fd7507d626deb15c824e9f3ab2a1c5037413e2cf137251b5e64d0"
+  },
+  "actualStoriesPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+  "normalLocalStorageAndIndexedDbExact": true,
+  "chapters": [
+    {
+      "route": "outward",
+      "id": "plan",
+      "map": "watchground",
+      "phase": "plan-talk",
+      "workPhase": "idle",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "guide",
+      "map": "watchground",
+      "phase": "ready-guide",
+      "workPhase": "idle",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "meeting",
+      "map": "watchground",
+      "phase": "meeting",
+      "workPhase": "meeting",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "brief",
+      "map": "watchground",
+      "phase": "brief-talk",
+      "workPhase": "await-plan",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "hill",
+      "map": "ridgeroute",
+      "phase": "stop-talk",
+      "workPhase": "await-observation",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "slope",
+      "map": "ridgeroute",
+      "phase": "stop-talk",
+      "workPhase": "await-observation",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "valley",
+      "map": "ridgeroute",
+      "phase": "stop-talk",
+      "workPhase": "await-observation",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "comparison",
+      "map": "observationshelter",
+      "phase": "compare-talk",
+      "workPhase": "await-comparison",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "correction",
+      "map": "charttent",
+      "phase": "correct-talk",
+      "workPhase": "await-correction",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "relay",
+      "map": "travellerstop",
+      "phase": "relay-talk",
+      "workPhase": "await-relay",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "return",
+      "map": "watchground",
+      "phase": "returning",
+      "workPhase": "returning",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "report",
+      "map": "watchground",
+      "phase": "report-talk",
+      "workPhase": "await-report",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "remembered",
+      "map": "ridgeroute",
+      "phase": "reported",
+      "workPhase": "reported",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "outward",
+      "id": "personal",
+      "map": "observationshelter",
+      "phase": "reported",
+      "workPhase": "reported",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "plan",
+      "map": "watchground",
+      "phase": "plan-talk",
+      "workPhase": "idle",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "guide",
+      "map": "watchground",
+      "phase": "ready-guide",
+      "workPhase": "idle",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "meeting",
+      "map": "watchground",
+      "phase": "meeting",
+      "workPhase": "meeting",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "brief",
+      "map": "watchground",
+      "phase": "brief-talk",
+      "workPhase": "await-plan",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "hill",
+      "map": "ridgeroute",
+      "phase": "stop-talk",
+      "workPhase": "await-observation",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "slope",
+      "map": "ridgeroute",
+      "phase": "stop-talk",
+      "workPhase": "await-observation",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "valley",
+      "map": "ridgeroute",
+      "phase": "stop-talk",
+      "workPhase": "await-observation",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "comparison",
+      "map": "observationshelter",
+      "phase": "compare-talk",
+      "workPhase": "await-comparison",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "correction",
+      "map": "charttent",
+      "phase": "correct-talk",
+      "workPhase": "await-correction",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "relay",
+      "map": "travellerstop",
+      "phase": "relay-talk",
+      "workPhase": "await-relay",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "return",
+      "map": "watchground",
+      "phase": "returning",
+      "workPhase": "returning",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "report",
+      "map": "watchground",
+      "phase": "report-talk",
+      "workPhase": "await-report",
+      "skipChecked": true,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "remembered",
+      "map": "ridgeroute",
+      "phase": "reported",
+      "workPhase": "reported",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    },
+    {
+      "route": "return",
+      "id": "personal",
+      "map": "observationshelter",
+      "phase": "reported",
+      "workPhase": "reported",
+      "skipChecked": false,
+      "parserRoundTrip": true,
+      "earlierLeavesExact": true
+    }
+  ],
+  "clipEnds": [
+    {
+      "id": "manzhar",
+      "duration": 0.865896,
+      "ended": true
+    },
+    {
+      "id": "mawqi",
+      "duration": 0.981678,
+      "ended": true
+    },
+    {
+      "id": "ufuq",
+      "duration": 0.753787,
+      "ended": true
+    },
+    {
+      "id": "tall",
+      "duration": 0.494467,
+      "ended": true
+    },
+    {
+      "id": "wadi",
+      "duration": 0.482857,
+      "ended": true
+    },
+    {
+      "id": "qimma",
+      "duration": 0.431791,
+      "ended": true
+    },
+    {
+      "id": "masar",
+      "duration": 0.900726,
+      "ended": true
+    },
+    {
+      "id": "murshid",
+      "duration": 0.935283,
+      "ended": true
+    },
+    {
+      "id": "munhadar",
+      "duration": 0.819184,
+      "ended": true
+    },
+    {
+      "id": "rasd",
+      "duration": 0.743946,
+      "ended": true
+    },
+    {
+      "id": "stWhichFirst",
+      "duration": 1.387483,
+      "ended": true
+    },
+    {
+      "id": "stHillFirst",
+      "duration": 1.533061,
+      "ended": true
+    },
+    {
+      "id": "stValleyFirst",
+      "duration": 1.567891,
+      "ended": true
+    },
+    {
+      "id": "stWhoGuides",
+      "duration": 1.283537,
+      "ended": true
+    },
+    {
+      "id": "stGuideHelps",
+      "duration": 1.759773,
+      "ended": true
+    },
+    {
+      "id": "stTravellerGuides",
+      "duration": 1.933923,
+      "ended": true
+    },
+    {
+      "id": "stWhereGo",
+      "duration": 1.591111,
+      "ended": true
+    },
+    {
+      "id": "stToHill",
+      "duration": 1.672381,
+      "ended": true
+    },
+    {
+      "id": "stToSlope",
+      "duration": 1.881542,
+      "ended": true
+    },
+    {
+      "id": "stToValley",
+      "duration": 1.695601,
+      "ended": true
+    },
+    {
+      "id": "stWhatSee",
+      "duration": 1.027846,
+      "ended": true
+    },
+    {
+      "id": "stSeeHill",
+      "duration": 1.151066,
+      "ended": true
+    },
+    {
+      "id": "stSeeSlope",
+      "duration": 1.243946,
+      "ended": true
+    },
+    {
+      "id": "stSeeValley",
+      "duration": 1.115828,
+      "ended": true
+    },
+    {
+      "id": "stWhereHill",
+      "duration": 1.022902,
+      "ended": true
+    },
+    {
+      "id": "stHillNorth",
+      "duration": 2.503356,
+      "ended": true
+    },
+    {
+      "id": "stHillSouth",
+      "duration": 2.456916,
+      "ended": true
+    },
+    {
+      "id": "stWhereSlope",
+      "duration": 1.266939,
+      "ended": true
+    },
+    {
+      "id": "stSlopeEast",
+      "duration": 2.618685,
+      "ended": true
+    },
+    {
+      "id": "stSlopeWest",
+      "duration": 2.595465,
+      "ended": true
+    },
+    {
+      "id": "stWhereValley",
+      "duration": 1.080952,
+      "ended": true
+    },
+    {
+      "id": "stValleyEast",
+      "duration": 2.467755,
+      "ended": true
+    },
+    {
+      "id": "stValleyWest",
+      "duration": 2.444535,
+      "ended": true
+    },
+    {
+      "id": "stWhereNext",
+      "duration": 2.473696,
+      "ended": true
+    },
+    {
+      "id": "stComparePositions",
+      "duration": 2.612744,
+      "ended": true
+    },
+    {
+      "id": "stContinueRoute",
+      "duration": 1.614376,
+      "ended": true
+    },
+    {
+      "id": "stRepeatMale",
+      "duration": 1.638503,
+      "ended": true
+    },
+    {
+      "id": "stRepeatFemale",
+      "duration": 1.92839,
+      "ended": true
+    },
+    {
+      "id": "stUnderstood",
+      "duration": 0.714104,
+      "ended": true
+    },
+    {
+      "id": "stAskDirection",
+      "duration": 0.772744,
+      "ended": true
+    },
+    {
+      "id": "stDirectionEast",
+      "duration": 1.87034,
+      "ended": true
+    },
+    {
+      "id": "stDirectionWest",
+      "duration": 1.84712,
+      "ended": true
+    },
+    {
+      "id": "stWhichObservation",
+      "duration": 1.469025,
+      "ended": true
+    },
+    {
+      "id": "stObservationView",
+      "duration": 1.915102,
+      "ended": true
+    },
+    {
+      "id": "stObservationSky",
+      "duration": 1.936916,
+      "ended": true
+    },
+    {
+      "id": "stWhatHorizon",
+      "duration": 1.353651,
+      "ended": true
+    },
+    {
+      "id": "stHorizonView",
+      "duration": 1.833832,
+      "ended": true
+    },
+    {
+      "id": "stPeakView",
+      "duration": 2.147302,
+      "ended": true
+    },
+    {
+      "id": "stRouteCorrect",
+      "duration": 2.007982,
+      "ended": true
+    },
+    {
+      "id": "stRouteIncorrect",
+      "duration": 2.425941,
+      "ended": true
+    },
+    {
+      "id": "stAllPositions",
+      "duration": 2.370204,
+      "ended": true
+    },
+    {
+      "id": "stOnePosition",
+      "duration": 2.358594,
+      "ended": true
+    },
+    {
+      "id": "stRelayDone",
+      "duration": 2.584717,
+      "ended": true
+    },
+    {
+      "id": "stRelayNotDone",
+      "duration": 2.839955,
+      "ended": true
+    },
+    {
+      "id": "stWhatCompleted",
+      "duration": 1.376145,
+      "ended": true
+    }
+  ],
+  "responses": 3205,
+  "failed": [],
+  "errors": [],
+  "limits": "Authored demo chapters and skips, actual public controls and media decoding. No full normal Stars journey, human learning, speech, duration, native or owner approval claim.",
+  "releaseReady": false,
+  "ownedHandle": 17808,
+  "terminalExit": 0,
+  "raw": ".local/complete-game-evidence/gogo-bedouin-stars-public-accepted/result.json",
+  "rawSha256": "a6032cbc0933a05d01e6ffb70e30a07e9f9b8108e1a0b61f55e46dd499e52c9d",
+  "phoneViewsInspected": [
+    "outward-valley",
+    "outward-slope",
+    "outward-hill",
+    "return-report",
+    "return-correction",
+    "outward-comparison"
+  ],
+  "earlierAttempts": [
+    {
+      "handle": 27650,
+      "exit": 1,
+      "raw": ".local/complete-game-evidence/bedouin-stars-public-browser.log",
+      "reason": "Seven chapter checks then ENOSPC while writing the failure receipt; disposable browser shutdown recovered space."
+    },
+    {
+      "handle": 34474,
+      "exit": 1,
+      "raw": ".local/complete-game-evidence/bedouin-stars-public-retry.log",
+      "reason": "All 28 chapters checked, but the verifier rejected valid HTTP 206 ranged WAV responses; no accepted outcome inferred."
+    }
+  ],
+  "normalStarsBrowserJourneys": 0,
+  "publicFullStarsRouteJourneys": 0,
+  "phoneInspectionLimits": "Player and guide visible together at three native landmark bays. Interior side cards and distant horizon frame are readable as supported pictures. Vertically adjacent people/player sprites overlap by their native eight-pixel overhang in report/comparison/correction views. No owner approval is inferred."
+}
