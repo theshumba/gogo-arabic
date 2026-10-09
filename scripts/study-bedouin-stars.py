@@ -6,11 +6,11 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'docs/stills-bedouin-stars-stu
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def module(name,path):
     spec=importlib.util.spec_from_file_location(name,ROOT/path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
-def main():
+def main(result_script='scripts/bedouin-stars-construction.mjs'):
     protected=[ROOT/'public/assets/opening',ROOT/'docs/review-tool/data',ROOT/'docs/reference-library/media']+[p for p in (ROOT/'docs').glob('stills*') if p.is_dir() and p!=OUT]
     baseline={str(p.relative_to(ROOT)):sha(p) for folder in protected for p in folder.rglob('*') if p.is_file()}
     ART.mkdir(parents=True,exist_ok=True)
-    result=json.loads(subprocess.check_output(['node','scripts/bedouin-stars-construction.mjs'],cwd=ROOT,text=True));data=result['data'];states=result['states']
+    result=json.loads(subprocess.check_output(['node',result_script],cwd=ROOT,text=True));data=result['data'];states=result['states']
     builder=module('stars_art','scripts/build-bedouin-stars-assets.py');builder.generate(data,ART);builder.build_ground(data,ART)
     for name in {s['asset'] for state in states.values() for s in state['map']['sprites']}:
         path=ART/(name+'.png')
@@ -49,5 +49,8 @@ def main():
     board.resize((board.width*3,board.height*3),Image.Resampling.NEAREST).save(OUT/'native-atlas.png')
     changed=[p for p,h in baseline.items() if not (ROOT/p).is_file() or sha(ROOT/p)!=h];assert not changed,changed
     proof={'constructionOnly':True,'maps':len(data['maps']),'states':len(states),'renderedViews':len(screens),'castRows':len(data['peopleRows']),'preservedCastRows':base_rows,'registeredMapsUnchanged':result['registeredMaps'],'newArtEntries':len(keys),'protectedFiles':len(baseline),'protectedChanged':changed,'output':str(OUT.relative_to(ROOT)),'releaseReady':False,'evidence':'Static isolated construction, no runtime registration, guide movement, earned story or reviewed learning. Human language, art, voice and learner review pending.'}
+    if result.get('workEvidence'):
+        proof.update(sourceWorkOnly=True,evidence='Guarded source guide walking over six actual Stories predecessors/route pairs. Conversation/audio/teaching flags are explicit fixtures. No runtime registration, browser learning or human review.')
+        (OUT/'work-evidence.json').write_text(json.dumps(result['workEvidence'],ensure_ascii=False,indent=2)+'\n')
     (OUT/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(OUT/'protected-hashes.json').write_text(json.dumps(baseline,indent=2)+'\n');print(json.dumps(proof))
 if __name__=='__main__':main()

@@ -1,0 +1,281 @@
+{
+  "status": "Guarded Stars source work exercised and rendered; root runtime, dialogue, audio and normal/demo browser play remain unconnected",
+  "terminalHandle": 26010,
+  "terminalExit": 0,
+  "render": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 18,
+    "renderedViews": 60,
+    "castRows": 168,
+    "preservedCastRows": 162,
+    "registeredMapsUnchanged": 176,
+    "newArtEntries": 16,
+    "protectedFiles": 7472,
+    "protectedChanged": [],
+    "output": "docs/stills-bedouin-stars-work-study",
+    "releaseReady": false,
+    "evidence": "Guarded source guide walking over six actual Stories predecessors/route pairs. Conversation/audio/teaching flags are explicit fixtures. No runtime registration, browser learning or human review.",
+    "sourceWorkOnly": true
+  },
+  "rawWork": "docs/stills-bedouin-stars-work-study/work-evidence.json",
+  "rawWorkSha256": "2f74636e7e4feb7b891f6cfde9b21ea7476a5c05913f7526813ec08f21ae1a14",
+  "sourceHashes": {
+    "src/data/oasis/bedouinStarsWork.js": "30e261490e25bcee3af6f17bf5d5920f785047d4c0beeec80b0bfbc87e188b0c",
+    "src/data/oasis/bedouinStarsWorkCommands.js": "e214320a25e594bf499971f3d6ed091ce33a644121d5258ee74104bae5a21b6d",
+    "src/data/oasis/bedouinStarsProjection.js": "ad4893280e4bcd53e80a8e0e6bd7fe766634d4e2d256091be643e275c5297eaf",
+    "src/game/systems/BedouinStarsGuide.js": "8a47b0dad0f364e42b4111ab6bd87461941d251d5b0e8c997e170dd1ce4b0317",
+    "src/data/oasis/bedouinStarsPlaces.js": "641696cc5a576031cc71ea689b6b78ddc2bc16429477c6b1a54f5d8edbb6b277",
+    "scripts/bedouin-stars-work-exercise.mjs": "54e1309cc9edd2114678c9bef2334724ed1bb62024d688fcb7221ac9448eb9e5",
+    "scripts/verify-bedouin-stars-work.mjs": "38fb9dca8233a5d307efc0bb1e314d249939d1a60ded866f117c8520b2b1bae6"
+  },
+  "branches": [
+    {
+      "profile": "reader",
+      "route": "outward",
+      "actualPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+      "priorTaught": 383,
+      "priorTrials": 11,
+      "pages": 4,
+      "restores": [
+        "meeting",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-comparison",
+        "await-correction",
+        "await-relay",
+        "returning",
+        "returning",
+        "reported"
+      ],
+      "priorLeavesWordsTrialsAndFactsUnchanged": true,
+      "fixtures": "Agreement, brief, landmark reply, comparison, correction, relay and report flags are explicit authored fixtures. No audio, teaching, independent recall, trial, runtime registration or browser journey is inferred.",
+      "events": 279,
+      "observedOrder": [
+        "hill",
+        "slope",
+        "valley"
+      ],
+      "finalWorkPhase": "reported"
+    },
+    {
+      "profile": "reader",
+      "route": "return",
+      "actualPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+      "priorTaught": 383,
+      "priorTrials": 11,
+      "pages": 4,
+      "restores": [
+        "meeting",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-comparison",
+        "await-correction",
+        "await-relay",
+        "returning",
+        "returning",
+        "reported"
+      ],
+      "priorLeavesWordsTrialsAndFactsUnchanged": true,
+      "fixtures": "Agreement, brief, landmark reply, comparison, correction, relay and report flags are explicit authored fixtures. No audio, teaching, independent recall, trial, runtime registration or browser journey is inferred.",
+      "events": 280,
+      "observedOrder": [
+        "valley",
+        "slope",
+        "hill"
+      ],
+      "finalWorkPhase": "reported"
+    },
+    {
+      "profile": "letters",
+      "route": "outward",
+      "actualPredecessorSha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+      "priorTaught": 383,
+      "priorTrials": 11,
+      "pages": 4,
+      "restores": [
+        "meeting",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-comparison",
+        "await-correction",
+        "await-relay",
+        "returning",
+        "returning",
+        "reported"
+      ],
+      "priorLeavesWordsTrialsAndFactsUnchanged": true,
+      "fixtures": "Agreement, brief, landmark reply, comparison, correction, relay and report flags are explicit authored fixtures. No audio, teaching, independent recall, trial, runtime registration or browser journey is inferred.",
+      "events": 279,
+      "observedOrder": [
+        "hill",
+        "slope",
+        "valley"
+      ],
+      "finalWorkPhase": "reported"
+    },
+    {
+      "profile": "letters",
+      "route": "return",
+      "actualPredecessorSha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+      "priorTaught": 383,
+      "priorTrials": 11,
+      "pages": 4,
+      "restores": [
+        "meeting",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-comparison",
+        "await-correction",
+        "await-relay",
+        "returning",
+        "returning",
+        "reported"
+      ],
+      "priorLeavesWordsTrialsAndFactsUnchanged": true,
+      "fixtures": "Agreement, brief, landmark reply, comparison, correction, relay and report flags are explicit authored fixtures. No audio, teaching, independent recall, trial, runtime registration or browser journey is inferred.",
+      "events": 280,
+      "observedOrder": [
+        "valley",
+        "slope",
+        "hill"
+      ],
+      "finalWorkPhase": "reported"
+    },
+    {
+      "profile": "beginner",
+      "route": "outward",
+      "actualPredecessorSha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+      "priorTaught": 383,
+      "priorTrials": 11,
+      "pages": 4,
+      "restores": [
+        "meeting",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-comparison",
+        "await-correction",
+        "await-relay",
+        "returning",
+        "returning",
+        "reported"
+      ],
+      "priorLeavesWordsTrialsAndFactsUnchanged": true,
+      "fixtures": "Agreement, brief, landmark reply, comparison, correction, relay and report flags are explicit authored fixtures. No audio, teaching, independent recall, trial, runtime registration or browser journey is inferred.",
+      "events": 279,
+      "observedOrder": [
+        "hill",
+        "slope",
+        "valley"
+      ],
+      "finalWorkPhase": "reported"
+    },
+    {
+      "profile": "beginner",
+      "route": "return",
+      "actualPredecessorSha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+      "priorTaught": 383,
+      "priorTrials": 11,
+      "pages": 4,
+      "restores": [
+        "meeting",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "walking",
+        "await-comparison",
+        "await-correction",
+        "await-relay",
+        "returning",
+        "returning",
+        "reported"
+      ],
+      "priorLeavesWordsTrialsAndFactsUnchanged": true,
+      "fixtures": "Agreement, brief, landmark reply, comparison, correction, relay and report flags are explicit authored fixtures. No audio, teaching, independent recall, trial, runtime registration or browser journey is inferred.",
+      "events": 280,
+      "observedOrder": [
+        "valley",
+        "slope",
+        "hill"
+      ],
+      "finalWorkPhase": "reported"
+    }
+  ],
+  "tests": {
+    "handle": 85980,
+    "exit": 0,
+    "passed": 15,
+    "failed": 0,
+    "files": 2,
+    "raw": ".local/complete-game-evidence/bedouin-stars-work-tests.json",
+    "sha256": "f060f7b9298f4f4f6890d87d4186eb7c4f34ecc68cf5d2d03016793cd2c32001"
+  },
+  "viewsInspected": [
+    {
+      "file": "docs/stills-bedouin-stars-work-study/png/outward-hill-confirmed-phone.png",
+      "sha256": "72ee9b050c564a23fbb51dc969af056eae4510c55b6762a78c597ea9f402381b",
+      "inspection": "Actual source-projected phone frame inspected: actual saved player and guide positions, native faceless cast and named supports. Slope visible east of the bay; valley and distant furniture clipped at the phone edge. Nearby vertical approaches partially overlap player/person art. No owner verdict or runtime browser claim."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-work-study/png/outward-slope-confirmed-phone.png",
+      "sha256": "cb17ac7932b0f688a519bdf3e1a9f8e6c131e7616500ed371e0c53d43eab06b9",
+      "inspection": "Actual source-projected phone frame inspected: actual saved player and guide positions, native faceless cast and named supports. Slope visible east of the bay; valley and distant furniture clipped at the phone edge. Nearby vertical approaches partially overlap player/person art. No owner verdict or runtime browser claim."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-work-study/png/outward-valley-confirmed-phone.png",
+      "sha256": "506a44a623b1889c6c2179e452c50929a7289bb5b1958f2c67700c58e6bfec89",
+      "inspection": "Actual source-projected phone frame inspected: actual saved player and guide positions, native faceless cast and named supports. Slope visible east of the bay; valley and distant furniture clipped at the phone edge. Nearby vertical approaches partially overlap player/person art. No owner verdict or runtime browser claim."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-work-study/png/return-corrected-phone.png",
+      "sha256": "abc558493666122dda07e2cfb37c1b6860271bf69708c463e4054f81b4ede38f",
+      "inspection": "Actual source-projected phone frame inspected: actual saved player and guide positions, native faceless cast and named supports. Slope visible east of the bay; valley and distant furniture clipped at the phone edge. Nearby vertical approaches partially overlap player/person art. No owner verdict or runtime browser claim."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-work-study/png/outward-relayed-phone.png",
+      "sha256": "a20964b19a0ab974aa3165fac52b4a8fb435ea1af79679aaef7e6c0c6665bf67",
+      "inspection": "Actual source-projected phone frame inspected: actual saved player and guide positions, native faceless cast and named supports. Slope visible east of the bay; valley and distant furniture clipped at the phone edge. Nearby vertical approaches partially overlap player/person art. No owner verdict or runtime browser claim."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-work-study/png/return-reported-phone.png",
+      "sha256": "9f2c3f310e0751a9f5d8ea85c5d5093a9e781ca4a258c284d1c8f057eaf5546f",
+      "inspection": "Actual source-projected phone frame inspected: actual saved player and guide positions, native faceless cast and named supports. Slope visible east of the bay; valley and distant furniture clipped at the phone edge. Nearby vertical approaches partially overlap player/person art. No owner verdict or runtime browser claim."
+    }
+  ],
+  "releaseReady": false,
+  "limits": "Three retained Stories checkpoints each carry 383 earlier taught development records, 11 original trials and four pages. Those records are preserved, not earned by this source exercise. Six branches use explicit conversation/audio/word flags; selected or spoken competence is not inferred. Registered runtime remains 176 places and 383 definitions. No audio, new word registration, normal/demo browser learning, public build or human review.",
+  "fullRegression": {
+    "handle": 36930,
+    "exit": 0,
+    "passed": 6747,
+    "failed": 0,
+    "skipped": 11,
+    "files": 414,
+    "workers": 2,
+    "raw": ".local/complete-game-evidence/bedouin-stars-work-full-tests.json",
+    "sha256": "603d37e420c0bdc79ef1bf01a5d0b2081005af7b4b23404527d2eab4cec5f0a2"
+  },
+  "dialogueDraft": {
+    "file": "docs/complete-game/bedouin-stars-dialogue-draft.json",
+    "lines": 44,
+    "registered": false,
+    "voiced": false,
+    "review": "pending-qualified-native-review"
+  }
+}

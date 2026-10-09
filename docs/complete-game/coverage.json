@@ -357,6 +357,23 @@
         "publicEvidence": "docs/complete-game/bedouin-stories-public-evidence.json",
         "publicNormalLocalStorageAndIndexedDbExact": true,
         "publicSettledPhoneViewsInspected": 2
+      },
+      "nativeStarsSourceWork": {
+        "evidence": "docs/complete-game/bedouin-stars-work-evidence.json",
+        "sourcePlaces": 6,
+        "registeredPlacesAdded": 0,
+        "originalAssets": 16,
+        "sourceOnlyCastRowsAdded": 6,
+        "sourcePredecessorRouteBranches": 6,
+        "registeredDefinitionsAdded": 0,
+        "renderedSourceWorkViews": 60,
+        "sourceWorkPhoneViewsInspected": 6,
+        "protectedFilesUnchanged": 7472,
+        "affectedChecksPassed": 15,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "humanReview": "pending",
+        "releaseReady": false
       }
     },
     {
