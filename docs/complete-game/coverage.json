@@ -451,6 +451,28 @@
         "publicFullRouteJourneys": 2,
         "publicEvidence": "docs/complete-game/bedouin-stars-public-journeys-evidence.json",
         "publicBuildVersion": "0b91a7caa36b"
+      },
+      "nativeDepartureConstruction": {
+        "sourceScenes": 6,
+        "runtimeRegisteredScenes": 0,
+        "newSourcePeople": 6,
+        "originalArtEntries": 24,
+        "staticConstructionViews": 42,
+        "sourceWorkViews": 174,
+        "sourceWorkBranches": 6,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "definitionsAdded": 0,
+        "modelClipsAdded": 0,
+        "districtTrialsAdded": 0,
+        "masterPagesAdded": 0,
+        "evidence": "docs/complete-game/bedouin-departure-construction-evidence.json",
+        "workEvidence": "docs/complete-game/bedouin-departure-work-evidence.json",
+        "sourceWordDraft": "docs/complete-game/bedouin-departure-content-draft.json",
+        "sourceOnly": true,
+        "releaseReady": false,
+        "languageReview": "pending",
+        "ownerSceneReview": "pending"
       }
     },
     {
@@ -8174,6 +8196,28 @@
       "normalBeginnerEvidence": "docs/complete-game/bedouin-stars-beginner-evidence.json",
       "normalClockDiagnostic": "docs/complete-game/bedouin-stars-normal-clock-diagnostic.json",
       "publicJourneyEvidence": "docs/complete-game/bedouin-stars-public-journeys-evidence.json"
+    },
+    "bedouinDepartureConstruction": {
+      "sourceScenes": 6,
+      "runtimeRegisteredScenes": 0,
+      "newSourcePeople": 6,
+      "originalArtEntries": 24,
+      "staticConstructionViews": 42,
+      "sourceWorkViews": 174,
+      "sourceWorkBranches": 6,
+      "normalBrowserJourneys": 0,
+      "publicBrowserJourneys": 0,
+      "definitionsAdded": 0,
+      "modelClipsAdded": 0,
+      "districtTrialsAdded": 0,
+      "masterPagesAdded": 0,
+      "evidence": "docs/complete-game/bedouin-departure-construction-evidence.json",
+      "workEvidence": "docs/complete-game/bedouin-departure-work-evidence.json",
+      "sourceWordDraft": "docs/complete-game/bedouin-departure-content-draft.json",
+      "sourceOnly": true,
+      "releaseReady": false,
+      "languageReview": "pending",
+      "ownerSceneReview": "pending"
     }
   },
   "learning": {

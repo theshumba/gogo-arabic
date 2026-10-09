@@ -1,0 +1,2948 @@
+{
+  "date": "2026-10-10",
+  "sourceOnly": true,
+  "releaseReady": false,
+  "ownedSourceCommand": {
+    "script": "scripts/verify-bedouin-departure-work.mjs",
+    "exitCode": 0,
+    "rawResult": ".local/complete-game-evidence/departure-work-final-visible.json",
+    "sha256": "68e020136212a2a4f3b6e0da64d84422bf9a95e61559197299081e039283885e"
+  },
+  "sourceResults": {
+    "branches": [
+      {
+        "profile": "reader",
+        "order": "blue",
+        "actualPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+        "priorTaught": 393,
+        "priorTrials": 12,
+        "pages": 4,
+        "elapsedSourceSimulationMs": 20150,
+        "events": [
+          {
+            "type": "start-packing",
+            "order": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 23,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 24,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 25,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 26,
+            "dir": "down"
+          },
+          {
+            "type": "take-bundle",
+            "load": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 26,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 19,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 20,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 21,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 22,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 23,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 24,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 25,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 26,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 27,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 28,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 29,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 26,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "load-bundle",
+            "load": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 25,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 24,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "right"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "inspect-loading"
+          },
+          {
+            "type": "report-loading"
+          }
+        ],
+        "restores": [
+          "carrying/working",
+          "carrying/working",
+          "returning/working",
+          "ready/await-inspection",
+          "ready/await-report",
+          "ready/reported"
+        ],
+        "snapshots": [
+          {
+            "label": "both-carrying",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "player",
+                "green": "companion"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "companion-partial-route",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 15,
+                "y": 26,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "player",
+                "green": "companion"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "player-loaded",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              },
+              "workerStage": "returning",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "both-loaded",
+            "work": {
+              "version": 1,
+              "phase": "await-inspection",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "inspected",
+            "work": {
+              "version": 1,
+              "phase": "await-report",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 28,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "reported",
+            "work": {
+              "version": 1,
+              "phase": "reported",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": true
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 29,
+                "y": 23,
+                "dir": "right"
+              }
+            }
+          }
+        ],
+        "priorLeavesWordsTrialsAndFactsUnchanged": true,
+        "fixtures": "Normal Stars predecessor is actual. Departure road arrival, conversation agreement/brief/report and facing changes are explicit source fixtures. Player and companion walk through NativeGridWalker. No new teaching, dialogue/audio, trial, page, runtime registration, browser play or human learning is inferred."
+      },
+      {
+        "profile": "reader",
+        "order": "green",
+        "actualPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+        "priorTaught": 393,
+        "priorTrials": 12,
+        "pages": 4,
+        "elapsedSourceSimulationMs": 20700,
+        "events": [
+          {
+            "type": "start-packing",
+            "order": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "take-bundle",
+            "load": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 19,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 20,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 21,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 22,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 23,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 24,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 25,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 26,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 27,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 28,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 29,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 22,
+            "dir": "down"
+          },
+          {
+            "type": "load-bundle",
+            "load": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 23,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "right"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "inspect-loading"
+          },
+          {
+            "type": "report-loading"
+          }
+        ],
+        "restores": [
+          "carrying/working",
+          "carrying/working",
+          "returning/working",
+          "ready/await-inspection",
+          "ready/await-report",
+          "ready/reported"
+        ],
+        "snapshots": [
+          {
+            "label": "both-carrying",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 15,
+                "y": 21,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "companion",
+                "green": "player"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "companion-partial-route",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 16,
+                "y": 21,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "companion",
+                "green": "player"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "player-loaded",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 34,
+                "y": 22,
+                "dir": "down"
+              },
+              "workerStage": "returning",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "both-loaded",
+            "work": {
+              "version": 1,
+              "phase": "await-inspection",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "inspected",
+            "work": {
+              "version": 1,
+              "phase": "await-report",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 28,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "reported",
+            "work": {
+              "version": 1,
+              "phase": "reported",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": true
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 29,
+                "y": 23,
+                "dir": "right"
+              }
+            }
+          }
+        ],
+        "priorLeavesWordsTrialsAndFactsUnchanged": true,
+        "fixtures": "Normal Stars predecessor is actual. Departure road arrival, conversation agreement/brief/report and facing changes are explicit source fixtures. Player and companion walk through NativeGridWalker. No new teaching, dialogue/audio, trial, page, runtime registration, browser play or human learning is inferred."
+      },
+      {
+        "profile": "letters",
+        "order": "blue",
+        "actualPredecessorSha256": "b7357f6c09fca57284366d8428975d166e470dcbf223048d5bcf7f79292e7b11",
+        "priorTaught": 393,
+        "priorTrials": 12,
+        "pages": 4,
+        "elapsedSourceSimulationMs": 20150,
+        "events": [
+          {
+            "type": "start-packing",
+            "order": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 23,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 24,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 25,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 26,
+            "dir": "down"
+          },
+          {
+            "type": "take-bundle",
+            "load": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 26,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 19,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 20,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 21,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 22,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 23,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 24,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 25,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 26,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 27,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 28,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 29,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 26,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "load-bundle",
+            "load": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 25,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 24,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "right"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "inspect-loading"
+          },
+          {
+            "type": "report-loading"
+          }
+        ],
+        "restores": [
+          "carrying/working",
+          "carrying/working",
+          "returning/working",
+          "ready/await-inspection",
+          "ready/await-report",
+          "ready/reported"
+        ],
+        "snapshots": [
+          {
+            "label": "both-carrying",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "player",
+                "green": "companion"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "companion-partial-route",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 15,
+                "y": 26,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "player",
+                "green": "companion"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "player-loaded",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              },
+              "workerStage": "returning",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "both-loaded",
+            "work": {
+              "version": 1,
+              "phase": "await-inspection",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "inspected",
+            "work": {
+              "version": 1,
+              "phase": "await-report",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 28,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "reported",
+            "work": {
+              "version": 1,
+              "phase": "reported",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": true
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 29,
+                "y": 23,
+                "dir": "right"
+              }
+            }
+          }
+        ],
+        "priorLeavesWordsTrialsAndFactsUnchanged": true,
+        "fixtures": "Normal Stars predecessor is actual. Departure road arrival, conversation agreement/brief/report and facing changes are explicit source fixtures. Player and companion walk through NativeGridWalker. No new teaching, dialogue/audio, trial, page, runtime registration, browser play or human learning is inferred."
+      },
+      {
+        "profile": "letters",
+        "order": "green",
+        "actualPredecessorSha256": "b7357f6c09fca57284366d8428975d166e470dcbf223048d5bcf7f79292e7b11",
+        "priorTaught": 393,
+        "priorTrials": 12,
+        "pages": 4,
+        "elapsedSourceSimulationMs": 20700,
+        "events": [
+          {
+            "type": "start-packing",
+            "order": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "take-bundle",
+            "load": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 19,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 20,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 21,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 22,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 23,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 24,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 25,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 26,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 27,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 28,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 29,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 22,
+            "dir": "down"
+          },
+          {
+            "type": "load-bundle",
+            "load": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 23,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "right"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "inspect-loading"
+          },
+          {
+            "type": "report-loading"
+          }
+        ],
+        "restores": [
+          "carrying/working",
+          "carrying/working",
+          "returning/working",
+          "ready/await-inspection",
+          "ready/await-report",
+          "ready/reported"
+        ],
+        "snapshots": [
+          {
+            "label": "both-carrying",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 15,
+                "y": 21,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "companion",
+                "green": "player"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "companion-partial-route",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 16,
+                "y": 21,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "companion",
+                "green": "player"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "player-loaded",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 34,
+                "y": 22,
+                "dir": "down"
+              },
+              "workerStage": "returning",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "both-loaded",
+            "work": {
+              "version": 1,
+              "phase": "await-inspection",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "inspected",
+            "work": {
+              "version": 1,
+              "phase": "await-report",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 28,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "reported",
+            "work": {
+              "version": 1,
+              "phase": "reported",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": true
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 29,
+                "y": 23,
+                "dir": "right"
+              }
+            }
+          }
+        ],
+        "priorLeavesWordsTrialsAndFactsUnchanged": true,
+        "fixtures": "Normal Stars predecessor is actual. Departure road arrival, conversation agreement/brief/report and facing changes are explicit source fixtures. Player and companion walk through NativeGridWalker. No new teaching, dialogue/audio, trial, page, runtime registration, browser play or human learning is inferred."
+      },
+      {
+        "profile": "beginner",
+        "order": "blue",
+        "actualPredecessorSha256": "f975ad86982175ca67b6507c07f596588d06320de6ba9941389a206bea6f3a36",
+        "priorTaught": 393,
+        "priorTrials": 12,
+        "pages": 4,
+        "elapsedSourceSimulationMs": 20150,
+        "events": [
+          {
+            "type": "start-packing",
+            "order": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 23,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 24,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 25,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 26,
+            "dir": "down"
+          },
+          {
+            "type": "take-bundle",
+            "load": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 26,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 19,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 20,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 21,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 22,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 23,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 24,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 25,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 26,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 27,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 28,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 29,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 26,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 26,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "load-bundle",
+            "load": "blue"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 26,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 25,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 24,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "right"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "inspect-loading"
+          },
+          {
+            "type": "report-loading"
+          }
+        ],
+        "restores": [
+          "carrying/working",
+          "carrying/working",
+          "returning/working",
+          "ready/await-inspection",
+          "ready/await-report",
+          "ready/reported"
+        ],
+        "snapshots": [
+          {
+            "label": "both-carrying",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "player",
+                "green": "companion"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "companion-partial-route",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 15,
+                "y": 26,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "player",
+                "green": "companion"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "player-loaded",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              },
+              "workerStage": "returning",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "both-loaded",
+            "work": {
+              "version": 1,
+              "phase": "await-inspection",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "inspected",
+            "work": {
+              "version": 1,
+              "phase": "await-report",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 28,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "reported",
+            "work": {
+              "version": 1,
+              "phase": "reported",
+              "order": "blue",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": true
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 29,
+                "y": 23,
+                "dir": "right"
+              }
+            }
+          }
+        ],
+        "priorLeavesWordsTrialsAndFactsUnchanged": true,
+        "fixtures": "Normal Stars predecessor is actual. Departure road arrival, conversation agreement/brief/report and facing changes are explicit source fixtures. Player and companion walk through NativeGridWalker. No new teaching, dialogue/audio, trial, page, runtime registration, browser play or human learning is inferred."
+      },
+      {
+        "profile": "beginner",
+        "order": "green",
+        "actualPredecessorSha256": "f975ad86982175ca67b6507c07f596588d06320de6ba9941389a206bea6f3a36",
+        "priorTaught": 393,
+        "priorTrials": 12,
+        "pages": 4,
+        "elapsedSourceSimulationMs": 20700,
+        "events": [
+          {
+            "type": "start-packing",
+            "order": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 21,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 14,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 15,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "take-bundle",
+            "load": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 16,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 17,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 18,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 19,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 20,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 21,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 22,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 23,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 24,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 25,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 26,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 27,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 28,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 29,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 21,
+            "dir": "right"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 21,
+            "dir": "up"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 22,
+            "dir": "down"
+          },
+          {
+            "type": "load-bundle",
+            "load": "green"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 34,
+            "y": 23,
+            "dir": "down"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 33,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 32,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 31,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "left"
+          },
+          {
+            "type": "companion-step",
+            "map": "packingroute",
+            "x": 30,
+            "y": 23,
+            "dir": "right"
+          },
+          {
+            "type": "companion-arrived"
+          },
+          {
+            "type": "inspect-loading"
+          },
+          {
+            "type": "report-loading"
+          }
+        ],
+        "restores": [
+          "carrying/working",
+          "carrying/working",
+          "returning/working",
+          "ready/await-inspection",
+          "ready/await-report",
+          "ready/reported"
+        ],
+        "snapshots": [
+          {
+            "label": "both-carrying",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 15,
+                "y": 21,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "companion",
+                "green": "player"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "companion-partial-route",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 16,
+                "y": 21,
+                "dir": "right"
+              },
+              "workerStage": "carrying",
+              "loads": {
+                "blue": "companion",
+                "green": "player"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 14,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "player-loaded",
+            "work": {
+              "version": 1,
+              "phase": "working",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 34,
+                "y": 22,
+                "dir": "down"
+              },
+              "workerStage": "returning",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "both-loaded",
+            "work": {
+              "version": 1,
+              "phase": "await-inspection",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": false,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 34,
+                "y": 26,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "inspected",
+            "work": {
+              "version": 1,
+              "phase": "await-report",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": false
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 28,
+                "y": 21,
+                "dir": "up"
+              }
+            }
+          },
+          {
+            "label": "reported",
+            "work": {
+              "version": 1,
+              "phase": "reported",
+              "order": "green",
+              "companion": {
+                "map": "packingroute",
+                "x": 30,
+                "y": 23,
+                "dir": "right"
+              },
+              "workerStage": "ready",
+              "loads": {
+                "blue": "loaded",
+                "green": "loaded"
+              },
+              "inspected": true,
+              "reported": true
+            },
+            "opening": {
+              "map": "packingroute",
+              "position": {
+                "x": 29,
+                "y": 23,
+                "dir": "right"
+              }
+            }
+          }
+        ],
+        "priorLeavesWordsTrialsAndFactsUnchanged": true,
+        "fixtures": "Normal Stars predecessor is actual. Departure road arrival, conversation agreement/brief/report and facing changes are explicit source fixtures. Player and companion walk through NativeGridWalker. No new teaching, dialogue/audio, trial, page, runtime registration, browser play or human learning is inferred."
+      }
+    ],
+    "sourceHashes": {
+      "src/data/oasis/bedouinDeparturePlaces.js": "003be7d37ed4b8b2c877f3eee72360c5d7a018c449c68b22b65996032964aaac",
+      "src/data/oasis/bedouinDepartureWork.js": "f154dec6c26b1dd9cb30c76774daf36683976dc322cc6e038159bac68ccc728d",
+      "src/data/oasis/bedouinDepartureWorkCommands.js": "1f61cba24eb145b2ba5f878c310e703074c3a8ddf3d20593f1df485af208a3fb",
+      "src/data/oasis/bedouinDepartureProjection.js": "c208e3489bbbde5ffcaf41bcf35deee4ae9caebd356ccbdd5bf0f7e3e46a901e",
+      "src/game/systems/BedouinDepartureCompanion.js": "2e7b6a2b2bc305e30a48820557274dd0064802c3c745237d7922a66d0bf8f3a5",
+      "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+      "scripts/bedouin-departure-work-exercise.mjs": "95cddf483f848f30b7bbca5b75a8bb6bd7e869cde9897dfe00e597c5ad389d77",
+      "scripts/verify-bedouin-departure-work.mjs": "a402a7e2c5f657de73f613e6eb2d0c323695fea6b630a0439740be1fe5b40001"
+    },
+    "registeredMaps": 182,
+    "registeredDefinitions": 393,
+    "normalBrowserJourneys": 0,
+    "publicBrowserJourneys": 0,
+    "releaseReady": false
+  },
+  "render": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 56,
+    "renderedViews": 174,
+    "castRows": 174,
+    "preservedCastRows": 168,
+    "registeredMapsUnchanged": 182,
+    "newArtEntries": 24,
+    "protectedFiles": 8141,
+    "protectedChanged": [],
+    "output": "docs/stills-bedouin-departure-work-study",
+    "releaseReady": false,
+    "evidence": "Guarded source player and companion loading, from six actual Stars predecessor/order pairs. Arrival and conversation flags are explicit fixtures. No runtime registration, normal/demo browser play, new learning or human review.",
+    "sourceWorkOnly": true,
+    "sourceBranches": 6
+  },
+  "renderTerminal": {
+    "sessionId": 15453,
+    "exitCode": 0,
+    "rawLog": ".local/complete-game-evidence/departure-work-render-visible.log",
+    "sha256": "b2357c1a40d28f21842539eb02792e51f8e9ae379d13d8854fd81f3833d004d2"
+  },
+  "tests": {
+    "sessionId": 94019,
+    "exitCode": 0,
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0,
+    "files": 3,
+    "rawResult": ".local/complete-game-evidence/departure-work-tests-final.json",
+    "sha256": "1650e55f6eaa6eebc0b425e1727b0845d871021b1c98bcbadfcff3645ffd8ad5",
+    "earlierRejectedRun": {
+      "sessionId": 57844,
+      "exitCode": 1,
+      "passed": 23,
+      "failed": 3,
+      "rawResult": ".local/complete-game-evidence/departure-work-tests.json",
+      "sha256": "3f35ec840ebb0c364d3f5aa0eafaa61918f9ed8b4797af5ae6d036714844a69f",
+      "cause": "Unit predecessor fixture incorrectly already contained the current Departure leaf. The prior-leaf preservation assertion correctly refused its overwrite. Only the test predecessor fixture changed."
+    }
+  },
+  "inspectedImages": {
+    "docs/stills-bedouin-departure-work-study/png/blue-both-carrying-phone.png": "28e2a3c5ef314e37408dae8c669f3a4d9622a68f0175df51955256b9256b5b18",
+    "docs/stills-bedouin-departure-work-study/png/green-both-carrying-phone.png": "ba110c20174a8f7169242febe3ce8ae5555f16acfb073e8ea14f414c0cf45e97",
+    "docs/stills-bedouin-departure-work-study/png/blue-grip-down-2-phone.png": "43bbebe50400b3d7d331c2c8aaac5bc6f8077f52e39612ae62a8732d162d5b97",
+    "docs/stills-bedouin-departure-work-study/png/green-grip-right-3-phone.png": "a1e92145e41170b4950569f54284623c1bd65832f5af025001ee1195ce6e70a0",
+    "docs/stills-bedouin-departure-work-study/png/blue-grip-up-3-phone.png": "a6c4c3d15b6feee5d207128bf6243658030a5ab973a298aa6b4faff11cd6c313",
+    "docs/stills-bedouin-departure-work-study/png/green-reported-phone.png": "6751e9a1bbfa99b4f0b0c5bfbe78f8138c4fd086844f534a6dc0fdf6710cd6b7"
+  },
+  "changesAfterVisualInspection": "Compact receiving benches, separate report standing squares, visible behind-layer upward grips, and distinct blue-first/green-first manifest art. Static grip studies include all four facing directions and all four walk frames.",
+  "noBrowserAcceptance": true,
+  "sourceSimulationDurationIsNotHumanDuration": true,
+  "remaining": [
+    "Changing council and companion conversations, changed destination/delay retelling and meaningful sixteen-word follow-up studies.",
+    "Supported comparisons, remembered visits, discovery, rest and personal choices.",
+    "Strict normal/demo save migration and teaching/trial guards.",
+    "Independent public chapter controls and coherent demo skips/reset.",
+    "Actual player integration and all three normal profile continuations plus public demo routes.",
+    "Fifth Camp master and page after all six Camp district passes and the 120-word regional bank.",
+    "Mountain Village and the full remaining game, including post-story content and all human review."
+  ]
+}

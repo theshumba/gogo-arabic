@@ -1072,3 +1072,14 @@ for _new,_old,_skin,_head,_stars_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('stars_khalida','stories_nabila','deep','wrap',['pattern','pin'],(143,133,101),(89,81,54),(201,164,118),(134,106,65)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_stars_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+# Isolated Departure costumes. Existing cast rows and their pixels remain unchanged.
+for _new,_old,_skin,_head,_departure_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('departure_aziza','stars_nafisa','medium','khimar',['khimar','pin'],(151,117,104),(97,69,59),(208,187,142),(137,115,76)),
+    ('departure_murad','stars_mahdi','tan','turban',['imamah_tail','belt'],(110,143,132),(64,95,84),(209,194,157),(139,122,87)),
+    ('departure_sufyan','stars_nawfal','deep','kufi',['front','belt'],(149,133,166),(93,77,112),(186,164,112),(120,97,57)),
+    ('departure_nuha','stars_siham','light','hijab',['pattern','pin'],(115,138,165),(66,86,113),(185,141,111),(124,85,61)),
+    ('departure_tamim','stars_mahdi','dark','ghutra',['front','belt'],(164,147,104),(108,91,53),(162,185,178),(98,122,114)),
+    ('departure_hafsa','stars_lamis','tan','shayla',['tail','pin'],(166,130,141),(109,78,90),(142,167,118),(83,107,65)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_departure_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)

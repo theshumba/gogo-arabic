@@ -1,10 +1,22 @@
 # Complete game progress
 
+Departure source checkpoint: six unregistered places, six original people and 24 native art entries. Both choices of shared loading pass from each actual reader, letter-aware and beginner Stars checkpoint. Player and companion each move one finite bundle through collision-valid walks; six restores per branch retain carrying, partial movement, loading, inspection and a separate report. All earlier words, trials, facts, journey leaves and four pages remain exact in these source clones. The source prototype adds no learning or browser acceptance.
+
+Source render 15453 ends zero with 174 views across 56 states and 8,141 protected files unchanged; base render 26687 ends zero with 42 views and 8,272 protected files unchanged. Current narrow run 94019 ends zero with 26 passing checks across three files. Selected phones, full packing view and native atlas were inspected, without owner approval. Runtime remains 182 places, 393 development definitions, 1,074 models, 168 people, 29 district trials and four master/page pairs. The playable Pages build stays 0b91a7caa36b. No runtime build or Departure browser journey was run because the new source is unregistered.
+
+Next: Departure’s changing council/packing conversations, changed plan retelling, meaningful follow-up studies, strict normal/demo saves, chapter choices, actual player integration and normal/public browser journeys; then the fifth Camp master/page and the entire remaining game. Reviewed language/audio, owner scenes, learners, offline/devices/controllers, duration, retention and unscripted transfer remain pending. Work is local, unpublished and unpurchased; the whole-game goal remains active. This turn is progress, not completion.
+
+## Previous Stars browser checkpoint
+
 Current Stars browser checkpoint: three actual normal profile continuations and two complete public route orders are accepted. Public 50697 ends zero on Pages build 0b91a7caa36b with 4,511 precache files, 7,490 successful opening responses, no page errors and exact normal localStorage/IndexedDB. Both route orders complete 31 replies, three repetitions, actual guide walking/panel pause/partial reload, four readings/six returns, discovery/rest/both personal choices and demo trial; physical Stories entry/return/reload and scoped reset preserve earlier leaves. Six phone captures inspected; sprite overlap and one absent guidance capture remain documented, not owner approval. All human and offline/device/controller/duration/retention/transfer outcomes remain pending. Next playable work is Departure and the fifth Camp scholar/page, followed by the entire remaining game.
 
 
+## Previous Stars normal checkpoint
+
 Current accepted Stars normal continuations: reader 33854, letter-aware 72248 and beginner 50857. All retain 393 taught development records, twelve original trials and four manuscript pages. Game source hashes match; the beginner verifier adds exact byte snapshots and pauses the normal screen through its public Word book before capturing them. All three final beginner snapshots are byte-identical. Two rejected beginner runs remain retained, with the one-minute normal-clock navigation difference diagnosed. Both public full-route journeys remain pending on the unchanged local Pages build 0b91a7caa36b. Departure’s source-checked bank is prepared but unregistered; its playable district, fifth Camp scholar/page and the entire remaining game are still required. All human reviews remain pending.
 
+
+## Previous Stars player checkpoint
 
 Current Stars player checkpoint: six registered places, twenty-word trial, walking guide and 28 public chapter choices. Full regression 2857 ended zero with 6,796 passing checks, zero failures and eleven existing skips across 423 files. Final local Pages build 68565 is 0b91a7caa36b with 4,511 precache files; browser chapter acceptance remains explicitly on c6ab36236255. Registered render 92774 ended zero with 108 views and all 7,929 protected files unchanged. The first reader route passed its core trial but remains rejected for its final faulty interception fixture; a separate real HTTP 404 recovery passed. Full reader, letters, beginner and two public route journeys still require accepted replays. Departure, fifth Camp scholar/page and the entire remaining scope remain active.
 

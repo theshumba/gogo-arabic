@@ -56,12 +56,19 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
                 hx, hy = npc['xPx']+held_grip['x'], npc['yPx']+held_grip['y']
                 assert held_grip['layer'] in ('front', 'behind')
                 items.append((npc['depth']+(1 if held_grip['layer']=='front' else -1),hx,hy,held))
-                saved_carries.append({'name': npc['name']+' carries feed', 'kind': npc['carryAsset'], 'x': hx/16, 'y': hy/16, 'w': held.width/16, 'h': held.height/16, 'note': 'saved native cargo; '+npc['dir']+'; '+held_grip['layer']})
+                saved_carries.append({'name': npc['name']+' carries '+npc.get('carryName','feed'), 'kind': npc['carryAsset'], 'x': hx/16, 'y': hy/16, 'w': held.width/16, 'h': held.height/16, 'note': 'saved native cargo; '+npc['dir']+'; '+held_grip['layer']})
             items.append((npc['depth'], npc['xPx'], npc['yPx'], npc_art))
         start = state['player']; direction = start.get('dir', 'down')
-        frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]
+        walk_frame=state.get('playerWalkFrame',0)
+        assert isinstance(walk_frame,int) and 0 <= walk_frame < 4
+        frame = {'down': 0, 'left': 4, 'right': 8, 'up': 12}[direction]+walk_frame
         player_x, player_y, player_depth = start['x'] * 16, start['y'] * 16 - 8, (start['y'] + 1) * 16
         items.append((player_depth, player_x, player_y, person(frame)))
+        if state.get('playerCarry'):
+            held = state['playerCarry']; grip = held['carryGrip']
+            assert grip['layer'] in ('front','behind')
+            art = Image.open(ART / (held['carryAsset']+'.png')).convert('RGBA')
+            items.append((player_depth+(1 if grip['layer']=='front' else -1),player_x+grip['x'],player_y+grip['y'],art))
         if state.get('carryingWorkshops') or state.get('carryingOrchard') or state.get('carryingFarm') or state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
             asset = 'farm-workshops-held-'+state['carryingWorkshops'] if state.get('carryingWorkshops') else 'orchard-carried-'+state['carryingOrchard'] if state.get('carryingOrchard') else 'farm-village-carried-produce' if state.get('carryingFarm') else 'souk-honey-order' if state.get('carryingHoney') else 'date-basket' if state.get('carryingHarvest') else 'carried-water' if state.get('carryingWater') else 'bread-order' if state.get('carryingOrder') else 'bread'
             grip = data['farmWorkshopsGrips'][state['carryingWorkshops']][direction][0] if state.get('carryingWorkshops') else data['orchardBasketGrips' if state.get('carryingOrchard') else 'farmProduceGrips' if state.get('carryingFarm') else 'honeyGrips' if state.get('carryingHoney') else 'harvestGrips' if state.get('carryingHarvest') else 'waterGrips' if state.get('carryingWater') else 'orderGrips' if state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney') else 'breadGrips'][direction][0]
@@ -83,6 +90,9 @@ def render(resolved_states=None, out_dir=OUT, views_override=None, *, art_dir=AR
             if worker_carry: things.append(worker_carry)
             things += saved_carries
             things.append({'name': 'Amal', 'kind': 'player', 'x': start['x'], 'y': start['y'] - .5, 'w': 1, 'h': 1.5, 'note': 'original faceless cast'})
+            if state.get('playerCarry'):
+                held=state['playerCarry']; grip=held['carryGrip']; meta=data['assets'][held['carryAsset']]
+                things.append({'name': 'Amal carries '+held['carryName'], 'kind':held['carryAsset'], 'x':(player_x+grip['x'])/16, 'y':(player_y+grip['y'])/16, 'w':meta['w']/16, 'h':meta['h']/16, 'note': 'saved native cargo; '+direction+'; '+grip['layer']})
             if state.get('carryingWorkshops') or state.get('carryingOrchard') or state.get('carryingFarm') or state.get('carrying') or state.get('carryingWater') or state.get('carryingOrder') or state.get('carryingHarvest') or state.get('carryingHoney'):
                 things.append({'name': f'carried {asset}', 'kind': asset, 'x': (player_x + grip['x']) / 16, 'y': (player_y + grip['y']) / 16, 'w': data['assets'][asset]['w'] / 16, 'h': data['assets'][asset]['h'] / 16, 'note': f"Amal's {direction} grip; {grip['layer']}"})
             screens[filename] = {'label': f"{definition['name']}, {label}", 'squarePx': 16, 'zoom': zoom, 'camera': [camera_x, camera_y], 'things': things}

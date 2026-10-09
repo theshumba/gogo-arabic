@@ -1,0 +1,133 @@
+{
+  "date": "2026-10-10",
+  "status": "Unregistered native Departure construction and source shared-work prototype; full-game goal remains active.",
+  "releaseReady": false,
+  "construction": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 12,
+    "renderedViews": 42,
+    "castRows": 174,
+    "preservedCastRows": 168,
+    "registeredMapsUnchanged": 182,
+    "newArtEntries": 24,
+    "protectedFiles": 8272,
+    "protectedChanged": [],
+    "output": "docs/stills-bedouin-departure-study",
+    "releaseReady": false,
+    "evidence": "Static isolated construction. Bundle and plan stages are explicit poses, without runtime registration, work, browser learning, master/page or human review."
+  },
+  "constructionTerminal": {
+    "sessionId": 26687,
+    "exitCode": 0
+  },
+  "sourceHashes": {
+    "src/data/oasis/bedouinDeparturePlaces.js": "003be7d37ed4b8b2c877f3eee72360c5d7a018c449c68b22b65996032964aaac",
+    "src/data/oasis/bedouinDepartureWork.js": "f154dec6c26b1dd9cb30c76774daf36683976dc322cc6e038159bac68ccc728d",
+    "src/data/oasis/bedouinDepartureWorkCommands.js": "1f61cba24eb145b2ba5f878c310e703074c3a8ddf3d20593f1df485af208a3fb",
+    "src/data/oasis/bedouinDepartureProjection.js": "c208e3489bbbde5ffcaf41bcf35deee4ae9caebd356ccbdd5bf0f7e3e46a901e",
+    "src/game/systems/BedouinDepartureCompanion.js": "2e7b6a2b2bc305e30a48820557274dd0064802c3c745237d7922a66d0bf8f3a5",
+    "src/data/__tests__/bedouinDepartureWork.test.js": "238cdc6cca48c298fb241c77f14ea2b180e9c1fa9032789b6b1997c4d7729b11",
+    "scripts/bedouin-departure-construction.mjs": "675bda23e335705bf8decd3b016403b0c1384249887b38899e190f49bf4c872b",
+    "scripts/build-bedouin-departure-assets.py": "b8fa08c24729120174e2c3171763aef6a5bc59978a6700c949f82a4d3802af67",
+    "scripts/study-bedouin-departure.py": "c869dc8014ef1c1a4636d0a3e409b1edb8fb01d163bc47ca8f5512a2f0885f78",
+    "scripts/study-bedouin-departure-work.py": "5f06c704b5ad245b892b8e358d007ddfca046a1ff35290e93add784f64f870d4",
+    "scripts/bedouin-departure-work-exercise.mjs": "95cddf483f848f30b7bbca5b75a8bb6bd7e869cde9897dfe00e597c5ad389d77",
+    "scripts/verify-bedouin-departure-work.mjs": "a402a7e2c5f657de73f613e6eb2d0c323695fea6b630a0439740be1fe5b40001",
+    "docs/stills/opening.py": "5eafc7e4f326fe032339c0a3aa105eb6be2a7d609df12b14c9fa4ab44cc940f5",
+    "docs/stills/sprites.py": "bef8dff58429e4b5a41c2645e2aace50e2ed4343f89c643e744371f7ce329953"
+  },
+  "sourceScenes": [
+    {
+      "key": "departurecircle",
+      "id": "bedouin_camp:departure:departure-circle",
+      "width": 72,
+      "height": 48
+    },
+    {
+      "key": "packingroute",
+      "id": "bedouin_camp:departure:packing-route",
+      "width": 56,
+      "height": 40
+    },
+    {
+      "key": "counciltent",
+      "id": "bedouin_camp:departure:council-tent",
+      "width": 28,
+      "height": 22
+    },
+    {
+      "key": "maptent",
+      "id": "bedouin_camp:departure:map-tent",
+      "width": 28,
+      "height": 22
+    },
+    {
+      "key": "caravanstore",
+      "id": "bedouin_camp:departure:caravan-store",
+      "width": 28,
+      "height": 22
+    },
+    {
+      "key": "mountainroad",
+      "id": "bedouin_camp:departure:mountain-road",
+      "width": 72,
+      "height": 48
+    }
+  ],
+  "runtimeCountsUnchanged": {
+    "maps": 182,
+    "developmentDefinitions": 393,
+    "modelEntries": 1074,
+    "castRows": 168,
+    "districtTrials": 29,
+    "masterTrials": 4,
+    "manuscriptPages": 4
+  },
+  "newSourceCastRows": 6,
+  "newSourceArtEntries": 24,
+  "priorCompiledMapsExactlyPreserved": 182,
+  "oldSheetRowsExactlyPreserved": 168,
+  "inspectedImages": {
+    "docs/stills-bedouin-departure-study/native-atlas.png": "0c806ed0b9483ccf426d25f198fd36dace0594c303b9afcd2bab40184eb0ccd5",
+    "docs/stills-bedouin-departure-study/png/departurecircle-phone.png": "fa312ba759aa070dddcc6dd733d313a5baf4f157f080b839c7b563edfbe403ef",
+    "docs/stills-bedouin-departure-study/png/packingroute-phone.png": "6e880ee81c8f355be8f45848b1b1a20d32f41b3e444a33a843e97220c1e7f685",
+    "docs/stills-bedouin-departure-study/png/counciltent-phone.png": "0e0531d78db942394c5359584a4040c2ebd1df52cc9d020def20a4308442ac39",
+    "docs/stills-bedouin-departure-study/png/maptent-phone.png": "8696c2b4e5acce92a987c4fd4c081e0a290d84ca0b9c4c62a501ca5a9e426b1b",
+    "docs/stills-bedouin-departure-study/png/caravanstore-phone.png": "a775b21b76ec1c22b65ca44158c23b6ffeefecec7879f01c04695f05f7c65fe5",
+    "docs/stills-bedouin-departure-study/png/mountainroad-phone.png": "b443c9f482290193240c47e5cc56fb76406a43ecbe4ebb0b473179ad60ac4f91",
+    "docs/stills-bedouin-departure-study/png/loaded-blue-green-phone.png": "49f47cb4e65828fd5244fdddaaa6d15535b321ff1c9fc8e1c93a8d4f47cf11dd",
+    "docs/stills-bedouin-departure-study/full/packingroute/png/packingroute-full.png": "cdce82ccb373dfe66c5ddff4f4e077b563f89dc6f95ebbcb09c813c87636a3f9"
+  },
+  "references": [
+    {
+      "id": "1218210-011",
+      "path": "docs/reference-library/media/1218210-011.jpg",
+      "sha256": "d9e370c7c1ff95701d4487062e9c5325da1d5ecb7cb7a831a3d0cd4e6cfd7348",
+      "ownerChoice": "unreviewed",
+      "applied": "A distinct sheltered camp work centre alongside a clear route, with collision following visible supports. Original Gogo cloth, ground and faceless people retained."
+    },
+    {
+      "id": "368340-006",
+      "path": "docs/reference-library/media/368340-006.jpg",
+      "sha256": "ce927531d7814d78dc0bcf3184bb6f32f2e502833643c1bf96e6d0efe878fe88",
+      "ownerChoice": "unreviewed",
+      "applied": "A road framed by visible height and a separate onward destination. No external pixels copied or real navigation advice."
+    },
+    {
+      "id": "1218210-014",
+      "path": "docs/reference-library/media/1218210-014.jpg",
+      "sha256": "f40071760083dc880858428d6eaa945b74f649898605c5aaeb15e401112914a6",
+      "ownerChoice": "unreviewed",
+      "applied": "Inspected storage-path reference. Its pit puzzle and floor jars are not introduced into this Camp construction."
+    }
+  ],
+  "ownerRecords": "Stillroom taste has no recorded positive choices. The open floor-jar circle remains untouched. Reference taste file is absent; inspected commercial references are suggestions only.",
+  "limits": [
+    "Static poses do not earn progress.",
+    "Departure is absent from the runtime registry, demo travel and normal save schema.",
+    "The mountain road has a visible closed source boundary and no invented Mountain Village portal.",
+    "Primary phones were inspected, not every emitted view; owner composition approval remains pending.",
+    "No new utterances, audio, teaching, trial, scholar, fifth page or human outcome added."
+  ]
+}
