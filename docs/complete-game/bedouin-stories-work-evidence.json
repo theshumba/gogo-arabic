@@ -1,0 +1,339 @@
+{
+  "sourceExerciseOnly": true,
+  "branches": {
+    "stripes": {
+      "ticks": 401,
+      "steps": 130,
+      "warps": 3,
+      "restores": [
+        {
+          "tick": 70,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 150,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 230,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 377,
+          "phase": "recording",
+          "progress": 1,
+          "reason": "one of two record steps"
+        },
+        {
+          "tick": 378,
+          "phase": "return-report",
+          "progress": 2,
+          "reason": "checked before recorder return"
+        }
+      ],
+      "earlierLeavesAndLearningUnchanged": true,
+      "predecessor": null
+    },
+    "checks": {
+      "ticks": 401,
+      "steps": 130,
+      "warps": 3,
+      "restores": [
+        {
+          "tick": 70,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 150,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 230,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 377,
+          "phase": "recording",
+          "progress": 1,
+          "reason": "one of two record steps"
+        },
+        {
+          "tick": 378,
+          "phase": "return-report",
+          "progress": 2,
+          "reason": "checked before recorder return"
+        }
+      ],
+      "earlierLeavesAndLearningUnchanged": true,
+      "predecessor": null
+    },
+    "actual-predecessor-reader": {
+      "ticks": 401,
+      "steps": 130,
+      "warps": 3,
+      "restores": [
+        {
+          "tick": 70,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 150,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 230,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 377,
+          "phase": "recording",
+          "progress": 1,
+          "reason": "one of two record steps"
+        },
+        {
+          "tick": 378,
+          "phase": "return-report",
+          "progress": 2,
+          "reason": "checked before recorder return"
+        }
+      ],
+      "earlierLeavesAndLearningUnchanged": true,
+      "predecessor": {
+        "path": ".local/complete-game-evidence/gogo-bedouin-weavers-reader/trial-state.json",
+        "bytes": 234039,
+        "sha256": "2886f663cd35c0443161b1b1d353dacc45a463c14790d67c90b64d45fbbade6a"
+      }
+    },
+    "actual-predecessor-letters": {
+      "ticks": 401,
+      "steps": 130,
+      "warps": 3,
+      "restores": [
+        {
+          "tick": 70,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 150,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 230,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 377,
+          "phase": "recording",
+          "progress": 1,
+          "reason": "one of two record steps"
+        },
+        {
+          "tick": 378,
+          "phase": "return-report",
+          "progress": 2,
+          "reason": "checked before recorder return"
+        }
+      ],
+      "earlierLeavesAndLearningUnchanged": true,
+      "predecessor": {
+        "path": ".local/complete-game-evidence/gogo-bedouin-weavers-letters/trial-state.json",
+        "bytes": 236201,
+        "sha256": "11ddf63ad31c34dc0cd49f00a49179d4efb80975d915b4a67282c21a1dd61586"
+      }
+    },
+    "actual-predecessor-beginner": {
+      "ticks": 401,
+      "steps": 130,
+      "warps": 3,
+      "restores": [
+        {
+          "tick": 70,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 150,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 230,
+          "phase": "gathering",
+          "progress": 0,
+          "reason": "witness/recorder commute"
+        },
+        {
+          "tick": 377,
+          "phase": "recording",
+          "progress": 1,
+          "reason": "one of two record steps"
+        },
+        {
+          "tick": 378,
+          "phase": "return-report",
+          "progress": 2,
+          "reason": "checked before recorder return"
+        }
+      ],
+      "earlierLeavesAndLearningUnchanged": true,
+      "predecessor": {
+        "path": ".local/complete-game-evidence/gogo-bedouin-weavers-beginner/trial-state.json",
+        "bytes": 237692,
+        "sha256": "d19f34b568a31295aa2006f898faf7cd6815eb88b4007d2fdb1cb6fbf623a258"
+      }
+    }
+  },
+  "renderedViews": 48,
+  "protectedFiles": 3653,
+  "protectedChanged": [],
+  "fixtureLimits": "Prior pass/page/display for synthetic variants, agreed/corrected dialogue flags, approaches/camera squares and two new clock minutes are source inputs. Actual three Weavers checkpoint hashes verified; their earlier leaves/learning/trial/page evidence is preserved. No normal Stories browser, audio, dialogue or save migration proof.",
+  "releaseReady": false,
+  "sourceFiles": [
+    {
+      "path": "src/data/oasis/bedouinStoriesWork.js",
+      "bytes": 7032,
+      "sha256": "aeb8566a5607a41c6bfd189f5873e6e339fbf1066a97aeef8472816a3cb4dbaa"
+    },
+    {
+      "path": "src/data/oasis/bedouinStoriesWorkCommands.js",
+      "bytes": 3597,
+      "sha256": "8c6a3fcadc713a147a3cd15a00633ca51b736a2b585123ba34df98c6d4602c4d"
+    },
+    {
+      "path": "src/data/oasis/bedouinStoriesProjection.js",
+      "bytes": 1969,
+      "sha256": "b9b77216929d13df50dd35ba62411962bfffa065377236dacd32ff29fe4c6c92"
+    },
+    {
+      "path": "src/game/systems/BedouinStoriesWorkers.js",
+      "bytes": 4106,
+      "sha256": "8cf410476eaedbd42240c0332055b86c1f3e471f5c38dcda1461857c382025dc"
+    },
+    {
+      "path": "scripts/exercise-bedouin-stories-work.mjs",
+      "bytes": 5990,
+      "sha256": "75a6ab93a225df7483180f750b317f1753949acea8d249390ff498980a7225af"
+    },
+    {
+      "path": "scripts/study-bedouin-stories-work.py",
+      "bytes": 4941,
+      "sha256": "0104240679d9147fc8235e4309c8d53140ed942ae6749f1ea8bd8f9ca8c8d776"
+    },
+    {
+      "path": "src/data/__tests__/bedouinStoriesWork.test.js",
+      "bytes": 6154,
+      "sha256": "ed13c78df0632d06f42e125fdb5192862d1afbe26c7e6f2fa4a5498c49835f48"
+    },
+    {
+      "path": "src/data/__tests__/bedouinStoriesWorkers.test.js",
+      "bytes": 7057,
+      "sha256": "d7fd1e848a7be447ac35e0990e041d26fda3b9a9b40595e675560066214de6b0"
+    }
+  ],
+  "testRun": {
+    "observedTerminalExit": 0,
+    "passed": 49,
+    "failed": 0,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-final-pass.json",
+      "bytes": 20271,
+      "sha256": "e5682ed62eadfcc6d9950c1f5bc95bb6211aee9ef9db4778767850d3e9bf3ef4"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-final-pass-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "renderRun": {
+    "ownedHandle": 40610,
+    "observedTerminalExit": 0,
+    "log": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-render-first.log",
+      "bytes": 922,
+      "sha256": "cb5d4b27535bbef93790abaaf86db9003e34e4683b99e9460768ec7d9d39d18c"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-render-first-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "firstRed": {
+    "observedTerminalExit": 1,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-red.json",
+      "bytes": 824,
+      "sha256": "b3876c74c16d41f73fc39dab5ade5c61b275cc5f0a5c06dfc844366a469a2c80"
+    },
+    "cause": "Missing bedouinStoriesWork.js module before implementation"
+  },
+  "retainedFailedIterations": [
+    {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-controller-first.log",
+      "bytes": 3187,
+      "sha256": "b754e9d93a09130b53abe2d538797726072e4ddca0f8661a94de650387baf305"
+    },
+    {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/work-controller-pass.json",
+      "bytes": 14572,
+      "sha256": "d9dcb2eb2c5ee7e7992e90312de69396191cb383aa715f239548be7fc882849d"
+    }
+  ],
+  "sourceTrace": {
+    "path": "docs/stills-bedouin-stories-work/resolved.json",
+    "bytes": 1685870,
+    "sha256": "013782048e95a7189e8266f5880c13215908274970a73563ee8eb289db0200c0"
+  },
+  "protectedHashes": {
+    "path": "docs/stills-bedouin-stories-work/protected-hashes.json",
+    "bytes": 445527,
+    "sha256": "d4e9744a6c6a16f8f61e94ed7ca38369dba500c8a2c05938ccc7ab366201e4db"
+  },
+  "inspectedPictures": [
+    {
+      "path": "docs/stills-bedouin-stories-work/png/stripes-partial-record-phone.png",
+      "bytes": 6486,
+      "sha256": "7ad0322ad572903bf14a6d8e9becdd1083b82e9ed362370854483af962c0f8d7"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-work/png/checks-checked-phone.png",
+      "bytes": 6505,
+      "sha256": "16f392f948ab81f082cb646a3396d02c3709c7d41c72543a99aa2f1fbd3d1334"
+    },
+    {
+      "path": "docs/stills-bedouin-stories-work/png/checks-reported-phone.png",
+      "bytes": 6494,
+      "sha256": "f1d3200d2c7303b49690adc1af6f0540c8041f0391c3de44c351b20d1b7482c9"
+    }
+  ],
+  "inspection": "Agent viewed actual source-projected partial striped draft, checked red checks record beside player, and final green-marked reported account with recorder at a separate square. Witnesses and supports are visible. These are source cameras, without player UI, earned dialogue or owner approval.",
+  "currentRuntimeRegistered": false,
+  "next": "Bounded ownership/description/clarification/correction exchanges, additive save migration, learning/models/voices, normal and demo player screens, trial, route and all Firefox journeys."
+}
