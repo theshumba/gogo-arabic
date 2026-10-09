@@ -19,6 +19,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('weavers_assets', ROOT / 'scripts/build-bedouin-weavers-assets.py')
     weavers_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(weavers_assets)
     weavers_assets.generate(DATA, ART)
+    spec = importlib.util.spec_from_file_location('stories_assets', ROOT / 'scripts/build-bedouin-stories-assets.py')
+    stories_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(stories_assets)
+    stories_assets.generate(DATA, ART)
     spec = importlib.util.spec_from_file_location('herds_assets', ROOT / 'scripts/build-bedouin-herds-assets.py')
     herds_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(herds_assets)
     herds_assets.generate(DATA, ART)
@@ -274,9 +277,10 @@ def generate():
                 if target == 'reed-route-bed':
                     for y in range(Y + 8, Y + H - 3, 12): draw.line((X + 3, y, X + W - 4, y), fill=P['furrow'])
         ground.save(ART / f'ground-{map_id}.png')
-    camp_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId'] in ('bedouin_camp:welcome','bedouin_camp:herds','bedouin_camp:weavers')}}, ART)
+    camp_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId'] in ('bedouin_camp:welcome','bedouin_camp:herds','bedouin_camp:weavers','bedouin_camp:stories')}}, ART)
     weavers_assets.finish_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:weavers'}}, ART)
     herds_assets.finish_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:herds'}}, ART)
+    stories_assets.finish_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='bedouin_camp:stories'}}, ART)
     print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

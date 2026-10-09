@@ -1,3 +1,7 @@
+import {freshBedouinStories,applyBedouinStoriesEvent} from '../../data/oasis/bedouinStories.js';
+import {bedouinStoriesDemoMoment} from '../../data/oasis/bedouinStoriesDemo.js';
+import {canonicalBedouinStoriesCommand} from '../../data/oasis/bedouinStoriesCommands.js';
+import {rememberBedouinStories} from './openingSlice.js';
 import {freshBedouinWeavers,applyBedouinWeaversEvent} from '../../data/oasis/bedouinWeavers.js';
 import {bedouinWeaversDemoMoment} from '../../data/oasis/bedouinWeaversDemo.js';
 import {canonicalBedouinWeaversCommand} from '../../data/oasis/bedouinWeaversCommands.js';
@@ -70,6 +74,18 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  bedouinStoriesEvent(state,{payload}) {
+    const s=state.campStories??=freshBedouinStories();
+    if(applyBedouinStoriesEvent(s,payload,{demo:IS_DEMO})&&IS_DEMO&&s.variant&&(!state.campWeavers?.reported||!state.campWeavers.work?.reported||state.campWeavers.work.output!=='displayed'))state.campWeavers=bedouinWeaversDemoMoment('remembered',s.variant,payload.minute);
+  },
+  resetDemoBedouinStories(state) {if(IS_DEMO)state.campStories=freshBedouinStories();},
+  setDemoBedouinStoriesMoment(state,{payload}) {
+    if(!IS_DEMO)return;
+    const prior=state.campWeavers,variant=prior?.reported&&prior.work?.reported&&prior.work.output==='displayed'?prior.work.design:payload?.variant;
+    const s=bedouinStoriesDemoMoment(payload?.id,variant,payload?.minute);if(!s)return;
+    if(!prior?.reported||!prior.work?.reported||prior.work.output!=='displayed')state.campWeavers=bedouinWeaversDemoMoment('remembered',variant,payload.minute);
+    state.campStories=s;
+  },
   bedouinWeaversEvent(state,{payload}) {applyBedouinWeaversEvent(state.campWeavers??=freshBedouinWeavers(),payload,IS_DEMO);},
   resetDemoBedouinWeavers(state) {if(IS_DEMO)state.campWeavers=freshBedouinWeavers();},
   setDemoBedouinWeaversMoment(state,{payload}) {if(IS_DEMO){const s=bedouinWeaversDemoMoment(payload?.id,payload?.variant,payload?.minute);if(s)state.campWeavers=s;}},
@@ -798,4 +814,10 @@ export const {resetDemoBedouinWeavers,setDemoBedouinWeaversMoment}=slice.actions
 export const bedouinWeaversCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinWeaversCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinWeaversEvent(canonical));const s=getState().oasisJourney.campWeavers;if(!IS_DEMO&&s.reported&&s.readings.length===5)dispatch(rememberBedouinWeavers());}
+};
+
+export const {resetDemoBedouinStories,setDemoBedouinStoriesMoment}=slice.actions;
+export const bedouinStoriesCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalBedouinStoriesCommand(getState(),event,IS_DEMO,physical);
+ if(canonical){dispatch(slice.actions.bedouinStoriesEvent(canonical));const s=getState().oasisJourney.campStories;if(!IS_DEMO&&s.reported&&s.readings.length===4)dispatch(rememberBedouinStories());}
 };

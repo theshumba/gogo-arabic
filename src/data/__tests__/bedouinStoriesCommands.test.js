@@ -15,7 +15,7 @@ describe('Stories source physical and teaching boundaries',()=>{
  it('declares ten new inspected definitions and ten reuses, without registering the source bank',()=>{
   expect(Object.keys(words)).toHaveLength(10);expect(district.words).toHaveLength(20);expect(new Set(district.words).size).toBe(20);expect(district.strong).toBe(.97);
   expect(new Set(Object.values(study).flatMap(s=>s.words))).toEqual(new Set(district.words));
-  for(const[id,w]of Object.entries(words)){expect(NATIVE_WORDS[id]).toBeUndefined();expect(w).toMatchObject({ar:lexicalDraft.words[id].ar,tr:lexicalDraft.words[id].tr,en:lexicalDraft.words[id].en});expect(w.review).toBe('pending-native-review');expect(w.source).toContain('bedouin-stories-content-draft.json');}
+  for(const[id,w]of Object.entries(words)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w).toMatchObject({ar:lexicalDraft.words[id].ar,tr:lexicalDraft.words[id].tr,en:lexicalDraft.words[id].en});expect(w.review).toBe('pending-native-review');expect(w.source).toContain('bedouin-stories-content-draft.json');}
  });
  it('uses the actual completed Weavers design, refusing a missing pass/page/display or remote host',()=>{
   const state=fixture();expect(send(state,{type:'start',variant:'stripes'})).toBe(true);expect(state.oasisJourney.campStories.variant).toBe('checks');

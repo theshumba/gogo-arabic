@@ -294,6 +294,41 @@
         "normalLearningSpeakingOrHumanDurationOutcome": "not inferred",
         "normalTaughtRecordsLetters": 373,
         "normalTaughtRecordsBeginner": 373
+      },
+      "nativeStoriesPlayerConnection": {
+        "evidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+        "sourcePlaces": 6,
+        "registeredPlaces": 6,
+        "registeredDistinctNewDefinitions": 10,
+        "unchangedReuses": 10,
+        "districtWords": 20,
+        "newDevelopmentClips": 47,
+        "newOriginalDialogueModels": 37,
+        "castRowsAdded": 6,
+        "originalCards": 14,
+        "rootCommandsScreensWorkersAndScopedDemoControls": true,
+        "strictTwentyWordTrialAndPhysicalWeaversEntry": true,
+        "priorCompletedClothWinsDemoDropdown": true,
+        "normalBrowserJourneys": 1,
+        "publicBrowserJourneys": 0,
+        "normalProfiles": {
+          "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+          "letters": "pending",
+          "beginner": "pending"
+        },
+        "fullRegression": {
+          "passed": 6728,
+          "failed": 0,
+          "skipped": 11,
+          "files": 410,
+          "handle": "78389"
+        },
+        "buildVersion": "96f138168505",
+        "humanReview": "pending",
+        "releaseReady": false,
+        "normalReaderTaughtRecords": 383,
+        "normalReaderRetainedOriginalTrials": 11,
+        "normalReaderPages": 4
       }
     },
     {
@@ -1910,12 +1945,12 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 170,
+    "sourceSceneCount": 176,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [
-      "bedouin_camp:weavers"
+      "bedouin_camp:stories"
     ],
-    "runtime": "170 registered native places. Both current Weavers public demo stories and reader/letter-aware/beginner continuations pass. Thirty replay checkpoints are retained, ten per profile through Weavers, each retaining ten original trials/four pages. Earlier-world/page/letter fixtures and controlled normal media ends/recall clocks stay explicit. These are Farmland/Camp continuations, not played earlier worlds or human learning outcomes. Historical proofs remain separate; the full game and human review remain unfinished.",
+    "runtime": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built; its normal/public Firefox journeys are pending. Thirty earlier same-profile replay checkpoints through Weavers retain ten original trials/four pages. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -6735,7 +6770,7 @@
     "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "972 registered local development models, including 59 new Weavers clips with actual muted Firefox decode/end evidence. All qualified/native voice and language review remains pending.",
+    "modelVoice": "1,019 registered local development models, including 47 new Stories clips with nonempty WAV sample evidence. Actual Stories muted Firefox ends and all qualified/native voice and language review are pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -7723,11 +7758,46 @@
       "recentAttempts": 8,
       "missingHistoricalRecordsReconstructed": false,
       "readinessAndPassRulesUnchanged": true
+    },
+    "bedouinStories": {
+      "evidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "sourcePlaces": 6,
+      "registeredPlaces": 6,
+      "registeredDistinctNewDefinitions": 10,
+      "unchangedReuses": 10,
+      "districtWords": 20,
+      "newDevelopmentClips": 47,
+      "newOriginalDialogueModels": 37,
+      "castRowsAdded": 6,
+      "originalCards": 14,
+      "rootCommandsScreensWorkersAndScopedDemoControls": true,
+      "strictTwentyWordTrialAndPhysicalWeaversEntry": true,
+      "priorCompletedClothWinsDemoDropdown": true,
+      "normalBrowserJourneys": 1,
+      "publicBrowserJourneys": 0,
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "fullRegression": {
+        "passed": 6728,
+        "failed": 0,
+        "skipped": 11,
+        "files": 410,
+        "handle": "78389"
+      },
+      "buildVersion": "96f138168505",
+      "humanReview": "pending",
+      "releaseReady": false,
+      "normalReaderTaughtRecords": 383,
+      "normalReaderRetainedOriginalTrials": 11,
+      "normalReaderPages": 4
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "170 registered native places. Both current Weavers public demo stories and reader/letter-aware/beginner continuations pass. Thirty replay checkpoints are retained, ten per profile through Weavers, each retaining ten original trials/four pages. Earlier-world/page/letter fixtures and controlled normal media ends/recall clocks stay explicit. These are Farmland/Camp continuations, not played earlier worlds or human learning outcomes. Historical proofs remain separate; the full game and human review remain unfinished.",
+    "campaignIntegration": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built; its normal/public Firefox journeys are pending. Thirty earlier same-profile replay checkpoints through Weavers retain ten original trials/four pages. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

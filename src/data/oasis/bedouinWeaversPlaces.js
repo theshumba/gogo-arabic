@@ -48,7 +48,7 @@ export const BEDOUIN_WEAVERS_SPACES={
   art('weavers-court-display','camp-weavers-cloth-frame-open',17,22,6,1,{activity:'camp-weavers-inspect',look:'Both posts have feet. The completed sample hangs from the top crossbar.'}),
   table('weavers-request-table',36,26),item('weavers-request-record','camp-weavers-work-record-open',36,26,'weavers-request-table','camp-weavers-plan'),
   ...study('weaverscourt',29,33),...edge('weavers-court',[[6,18],[43,10],[60,18],[15,36],[44,39]],[[7,6],[27,6],[39,6],[60,8],[8,39],[25,40],[62,39]]),
-  exit('weavers-court-herds-return',4,27,'herdgate',51,28,'left'),exit('weavers-court-dye-lane',65,25,'dyerslane',7,25,'right'),
+  exit('weavers-court-stories-road',66,29,'storycircle',7,27,'right',{requires:['campWeaversPassed'],requiresMasterPage:'farmland',gateMessage:'Pass Munim’s Weavers trial before following the eastern road to the story circle.',pageGateMessage:'Collect Akram’s fourth manuscript page before following this Camp road.'}),exit('weavers-court-herds-return',4,27,'herdgate',51,28,'left'),exit('weavers-court-dye-lane',65,25,'dyerslane',7,25,'right'),
  ],people:[person('haniyaweaver',38,23,'camp-weavers-worker'),person('munimcoordinator',37,27,'camp-weavers-plan','right')]},
  dyerslane:{name:BEDOUIN_WEAVERS_NAMES.dyerslane,districtId:district,w:68,h:44,interior:false,floor:'sand',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:21,w:9,h:12}],start:{x:26,y:22,dir:'up'},ground:paths(68,44,[[0,23,56,6],[23,15,8,17],[32,20,9,13],[11,31,39,5]]),objects:[
   art('weavers-dye-shade','camp-welcome-shade-ready',23,18,9,1,{look:'The tied canopy shades the contained dye bench.'}),

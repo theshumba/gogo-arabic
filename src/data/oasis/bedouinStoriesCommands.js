@@ -15,7 +15,9 @@ export function canonicalBedouinStoriesCommand(state,e,demo=false,physical={}){
  const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.campStories||freshBedouinStories();
  if(!e||!o?.position||!bedouinStoriesAvailable(state,demo))return null;
  const minute=state.time?.totalGameMinutes;
- if(e.type==='skip')return demo&&Number.isSafeInteger(minute)&&minute>=0&&!s.practised.length&&!s.attempts.length&&['plan','storyteller','witness','recorder','gather','comparison','work','report','reading'].includes(e.id)?{type:'skip',id:e.id,variant:s.variant||(STORIES_VARIANTS.includes(e.variant)?e.variant:state.oasisJourney?.campWeavers?.work?.design||'stripes'),minute}:null;
+ const prior=state.oasisJourney?.campWeavers,completedDesign=prior?.reported&&prior.work?.reported&&prior.work.output==='displayed'&&STORIES_VARIANTS.includes(prior.work.design)?prior.work.design:null;
+ const demoVariant=s.variant||completedDesign||(STORIES_VARIANTS.includes(e.variant)?e.variant:'stripes');
+ if(e.type==='skip')return demo&&Number.isSafeInteger(minute)&&minute>=0&&!s.practised.length&&!s.attempts.length&&['plan','storyteller','witness','recorder','gather','comparison','work','report','reading'].includes(e.id)?{type:'skip',id:e.id,variant:demoVariant,minute}:null;
  const workTypes=['worker-step','worker-warp','gather-accounts','begin-record','record-step','inspect-record'];
  if(e.type==='start-accounts')return s.phase==='ready-to-gather'?canonicalBedouinStoriesWorkCommand(state,e,demo,physical):null;
  if(workTypes.includes(e.type))return ['gathering','recording'].includes(s.phase)?canonicalBedouinStoriesWorkCommand(state,e,demo,physical):null;
@@ -30,8 +32,8 @@ export function canonicalBedouinStoriesCommand(state,e,demo=false,physical={}){
  const person=id=>map.people.some(p=>p.id===id&&near(p)),object=id=>map.objects.some(p=>p.id===id&&near(p));
  const taught=ids=>demo||ids.every(id=>o.words?.[id]?.taughtAt&&o.words[id].modalities?.[wordModality(o,id)]?.taughtAt);
  if(e.type==='start'){
-  const variant=demo?(STORIES_VARIANTS.includes(e.variant)?e.variant:state.oasisJourney?.campWeavers?.work?.design||'stripes'):state.oasisJourney.campWeavers.work.design;
-  return s.phase==='idle'&&person('husamcirclehost')&&STORIES_VARIANTS.includes(variant)?{type:'start',variant,map:o.map,person:'husamcirclehost'}:null;
+  const variant=demo?demoVariant:state.oasisJourney.campWeavers.work.design;
+  return s.phase==='idle'&&person('husamcirclehost')&&STORIES_VARIANTS.includes(variant)?{type:'start',variant,map:o.map,person:'husamcirclehost',...(demo?{minute}:{})}:null;
  }
  if(e.type==='meet'){
   const expected={'find-storyteller':'yusrastoryteller','find-witness':'arwawitness','find-recorder':'burhanrecorder',gathering:'burhanrecorder',recording:'husamcirclehost'}[s.phase];

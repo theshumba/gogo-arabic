@@ -1,4 +1,4 @@
-// Source construction only until the account, learning and save journey is integrated.
+// Shared native Stories places, supports and reserved account-keeper squares.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='bedouin_camp:stories';
 export const BEDOUIN_STORIES_NAMES={storycircle:'The story circle',memorypath:'The memory path',storytellertent:'The storyteller’s tent',recordtent:'The record tent',storyguestshelter:'The witnesses’ shelter',quietstorytent:'The quiet tent'};

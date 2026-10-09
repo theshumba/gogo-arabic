@@ -1,3 +1,5 @@
+import {BEDOUIN_STORIES_WORDS} from '../src/data/oasis/bedouinStoriesCurriculum.js';
+import {BEDOUIN_STORIES_LINES} from '../src/data/oasis/bedouinStories.js';
 import {BEDOUIN_WEAVERS_WORDS} from '../src/data/oasis/bedouinWeaversCurriculum.js';
 import {BEDOUIN_WEAVERS_LINES} from '../src/data/oasis/bedouinWeavers.js';
 import {BEDOUIN_HERDS_WORDS} from '../src/data/oasis/bedouinHerdsCurriculum.js';
@@ -81,7 +83,9 @@ const provisionLines={...PROVISIONS_WORDS,...PROVISIONS_LINES};
 const marketArrivalLines={...MARKET_ARRIVAL_WORDS,...MARKET_ARRIVAL_LINES};
 const earlierLines = { ...herdsLines, ...campLines, ...harvestLines, ...farmWorkshopsLines, ...animalCareLines, ...orchardLines, ...canalLines, ...farmVillageLines, ...councilLines, ...eveningLines, ...exchangeLines, ...makerLines, ...provisionLines, ...marketArrivalLines, ...archiveLines, ...observatoryLines, ...scriptLines, ...catalogueLines, ...binderLines, ...libraryLines, ...roadLines, ...groveLines, ...GROVE_READING_AUDIO, ...SPRING_AUDIO, ...SPRING_ROUTE_AUDIO, ...SOUK_AUDIO, ...SOUK_STORY_AUDIO, ...MARKET_LINES, ...SCHOLARS_AUDIO, ...CARAVAN_AUDIO };
 for(const id of Object.keys(weaversLines))if(earlierLines[id])throw new Error('Weavers clip ID overlaps earlier media: '+id);
-const lines={...earlierLines,...weaversLines};
+const storiesLines={...BEDOUIN_STORIES_WORDS,...BEDOUIN_STORIES_LINES};
+for(const id of Object.keys(storiesLines))if(earlierLines[id]||weaversLines[id])throw new Error('Stories clip ID overlaps earlier media: '+id);
+const lines={...earlierLines,...weaversLines,...storiesLines};
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -148,4 +152,5 @@ writeFileSync(new URL('harvest-manifest.json',root),JSON.stringify(Object.fromEn
 writeFileSync(new URL('bedouin-herds-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(herdsLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('bedouin-welcome-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(campLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('bedouin-weavers-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(weaversLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('bedouin-stories-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(storiesLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 await writeOpeningAudioManifest();

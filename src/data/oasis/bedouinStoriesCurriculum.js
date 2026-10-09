@@ -1,4 +1,4 @@
-// Inspected source-only Stories bank. Not registered until player learning/media are connected.
+// Inspected development Stories bank. Qualified/native review remains pending.
 export const BEDOUIN_STORIES_WORDS={
   "hikaya": {
     "ar": "حِكَايَةٌ",

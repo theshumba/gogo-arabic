@@ -17,8 +17,8 @@ const reach=map=>{
 describe('registered shared Weavers construction',()=>{
  it('registers the six inspected maps and appends six cast rows without duplicating optional compilation',()=>{
   expect(Object.values(ids)).toHaveLength(6);expect(Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id))).toBe(true);
-  expect(Object.keys(base.maps)).toHaveLength(170);expect(base.peopleRows).toHaveLength(156);
-  expect(data.peopleRows).toHaveLength(156);expect(data.peopleRows).toEqual(base.peopleRows);
+  expect(Object.keys(base.maps)).toHaveLength(176);expect(base.peopleRows).toHaveLength(162);
+  expect(data.peopleRows).toHaveLength(162);expect(data.peopleRows).toEqual(base.peopleRows);
   for(const[id,map]of Object.entries(base.maps))expect(data.maps[id],id).toEqual(map);
  });
  for(const id of Object.keys(ids))it(id+' reaches its conversations, comparisons and real returns',()=>{

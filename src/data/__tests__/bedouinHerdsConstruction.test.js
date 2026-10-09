@@ -18,9 +18,9 @@ describe('shared registered Herds construction',()=>{
  it('registers the six stable IDs and appends six people without duplicating construction inputs',()=>{
   expect(Object.values(ids)).toHaveLength(6);
   expect(Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id))).toBe(true);
-  expect(buildOpeningPlacements().peopleRows).toHaveLength(156);
+  expect(buildOpeningPlacements().peopleRows).toHaveLength(162);
   expect(data.peopleRows).toEqual(buildOpeningPlacements().peopleRows);
-  expect(data.peopleRows).toHaveLength(156);
+  expect(data.peopleRows).toHaveLength(162);
  });
  for(const id of Object.keys(ids))it(id+' reaches every doorway, person and useful inspection from a clear start',()=>{
   const map=data.maps[id],seen=reach(map);
