@@ -127,7 +127,7 @@
       "publicDemo": "Welcome/Herds earlier source snapshots; both Weavers orders complete on current bca9faee3872 Pages artifact",
       "normalProfiles": {
         "reader": "Historical Welcome/Herds proofs plus newly retained reader chain through Weavers, with explicit initial earlier-world fixtures",
-        "letters": "Welcome and Herds recorded",
+        "letters": "Historical Welcome/Herds proofs plus newly retained letter-aware chain through Weavers, with explicit initial earlier-world fixtures",
         "beginner": "Welcome and Herds recorded"
       },
       "regionalStoryComplete": false,
@@ -159,14 +159,14 @@
       "weaversFullPublicEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
       "weaversNormalProfiles": {
         "reader": "complete controlled Firefox continuation; human review pending",
-        "letters": "pending",
+        "letters": "complete controlled Firefox continuation; human review pending",
         "beginner": "pending"
       },
       "weaversCurrentViewsEvidence": "docs/complete-game/bedouin-weavers-current-views-evidence.json",
       "historicalWeaversFullPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
       "weaversNormalEvidence": {
         "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
-        "letters": "pending",
+        "letters": "docs/complete-game/bedouin-weavers-letters-evidence.json",
         "beginner": "pending"
       },
       "weaversEarlierNineTrialsAndFourPagesRetained": true,
@@ -2887,42 +2887,42 @@
       "id": "mountain_village:terraces:terrace-green",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Plan tomorrow\u2019s work around an observable weather change",
+      "purpose": "Plan tomorrow’s work around an observable weather change",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:terrace-route",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at terrace route",
+      "purpose": "Support plan tomorrow’s work around an observable weather change at terrace route",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:seed-room",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at seed room",
+      "purpose": "Support plan tomorrow’s work around an observable weather change at seed room",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:weather-shelter",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at weather shelter",
+      "purpose": "Support plan tomorrow’s work around an observable weather change at weather shelter",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:garden-house",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at garden house",
+      "purpose": "Support plan tomorrow’s work around an observable weather change at garden house",
       "status": "planned"
     },
     {
       "id": "mountain_village:terraces:grower-home",
       "zoneId": "mountain_village",
       "districtId": "mountain_village:terraces",
-      "purpose": "Support plan tomorrow\u2019s work around an observable weather change at grower home",
+      "purpose": "Support plan tomorrow’s work around an observable weather change at grower home",
       "status": "planned"
     },
     {
@@ -12118,7 +12118,7 @@
     {
       "id": "mountain_village:terraces:story",
       "zoneId": "mountain_village",
-      "purpose": "Plan tomorrow\u2019s work around an observable weather change",
+      "purpose": "Plan tomorrow’s work around an observable weather change",
       "arabicTask": "asking for help",
       "wordBudget": 20,
       "languageReview": "pending",

@@ -104,5 +104,20 @@
     "firstFarmVillageRecordUnchanged": true,
     "separateNormalEvidence": "docs/complete-game/bedouin-weavers-reader-evidence.json",
     "allEarlierJourneyLeavesAndLettersPreserved": true
+  },
+  "normalLetterAwareWeavers": {
+    "ownedHandle": 20237,
+    "terminalExit": 0,
+    "completedCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-weavers-letters/trial-state.json",
+      "bytes": 236201,
+      "sha256": "11ddf63ad31c34dc0cd49f00a49179d4efb80975d915b4a67282c21a1dd61586"
+    },
+    "earlierTrialRecords": 9,
+    "completedTrialRecords": 10,
+    "entireEarlierPrefixPreserved": true,
+    "firstFarmVillageRecordUnchanged": true,
+    "separateNormalEvidence": "docs/complete-game/bedouin-weavers-letters-evidence.json",
+    "allEarlierJourneyLeavesAndLettersPreserved": true
   }
 }
