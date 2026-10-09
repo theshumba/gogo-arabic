@@ -1,5 +1,5 @@
 {
-  "status": "Ten inspected local lexical candidates and ten actually taught reuses for planned Camp Stories. No word, model, scene or trial registered.",
+  "status": "Ten inspected local lexical candidates and ten actually taught reuses for Camp Stories. Bounded original dialogue and additive source save now exist; no word/model/scene/trial registered.",
   "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
   "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
   "licence": "CC BY-SA 4.0 and GFDL; credit Wiktionary contributors via Kaikki; SOURCE.txt retained locally; adapted data retains the source licence.",
@@ -247,7 +247,13 @@
   "newDefinitionCandidateCount": 10,
   "totalDistrictWordCandidates": 20,
   "humanReview": "pending",
-  "models": "not-authored",
+  "models": {
+    "status": "37 authored original fictional development models, unregistered and unvoiced",
+    "source": "src/data/oasis/bedouinStories.js",
+    "review": "pending-native-review",
+    "declaredModels": 37,
+    "correctRepliesPerAccountJourney": 24
+  },
   "audio": "not-authored",
   "releaseReady": false,
   "lexicalExtraction": {

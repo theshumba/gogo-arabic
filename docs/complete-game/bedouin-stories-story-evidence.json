@@ -1,0 +1,145 @@
+{
+  "status": "Bounded Stories source accounts and additive save foundation, without player runtime/voice/learning/trial/demo connection.",
+  "originalModels": 37,
+  "correctRepliesPerJourney": 24,
+  "actualRepetitionsPerJourney": 3,
+  "familiarWriteTurns": 5,
+  "readings": 4,
+  "returns": 6,
+  "accountPurpose": "Two original fictional recollections of the actual Weavers cloth carrying and display. Ownership is of accounts. Colour/material derive from the saved final design; no invented recipient or cloth-owner transfer.",
+  "wrongOwnerAndDescriptionRecovery": "Wrong-owner attempt preserved during comparison; corrected reply can continue. Wrong-description partial exchange survives the public backup API. Requested actual replay is held; previously practised familiar frame can be written before current reply help. No raw writing or speech score is stored.",
+  "sourceFiles": [
+    {
+      "path": "src/data/oasis/bedouinStories.js",
+      "bytes": 17114,
+      "sha256": "a4a9fb87c9538f35370f018c894f3aa5aba6d806a7bb869c077dfa1149792395"
+    },
+    {
+      "path": "src/data/oasis/journey.js",
+      "bytes": 9460,
+      "sha256": "5977514efbf5daba5e132a9412958ea6a507d666a3c525bc5a7108603a0e83cb"
+    },
+    {
+      "path": "src/data/__tests__/bedouinStories.test.js",
+      "bytes": 5773,
+      "sha256": "6bb6630049abcf3acb154a8436b5b740a8c8a67c9b27b62d28e11c715f452923"
+    },
+    {
+      "path": "src/data/__tests__/bedouinStoriesSave.test.js",
+      "bytes": 2714,
+      "sha256": "dc9970b60680e9a2201fd9463bfb0ca9d5455c428ba6e36991f359a0137aa3b6"
+    },
+    {
+      "path": "docs/complete-game/bedouin-stories-content-draft.json",
+      "bytes": 8735,
+      "sha256": "3d6990c842cae28fc55b9827f4b9bea66147a03bd5987ac37aee4c12319403c2"
+    }
+  ],
+  "firstDialogueRed": {
+    "observedTerminalExit": 1,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/story-red.json",
+      "bytes": 812,
+      "sha256": "48ccbec45660b7e9c581aeea9df78943b50876bd5a6d1cb29ba9e9225782d0b7"
+    },
+    "cause": "bedouinStories.js did not exist before authoring"
+  },
+  "firstMigrationRed": {
+    "observedTerminalExit": 1,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/story-save-red.json",
+      "bytes": 6829,
+      "sha256": "b0a9e6d77d64788f030b75a00adf9ed7f27d48ee51c27523e09e299ae94e83dd"
+    },
+    "cause": "Parent save reader discarded Stories and accepted its malformed work before the additive leaf validator."
+  },
+  "fullRegression": {
+    "ownedHandle": 26027,
+    "observedTerminalExit": 0,
+    "passed": 6693,
+    "failed": 0,
+    "existingSkips": 11,
+    "files": 404,
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/story-full-regression.json",
+      "bytes": 1985095,
+      "sha256": "986f4c47a86533f0678a8464885103d74444cce40d9303890f01967209139cec"
+    },
+    "exitReceipt": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/story-full-regression-exit-code.txt",
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    }
+  },
+  "actualPublicBackupMigration": {
+    "observedTerminalExit": 0,
+    "api": "buildBackup/readBackup",
+    "result": {
+      "path": ".local/complete-game-evidence/bedouin-stories-preparation/actual-save-migration.json",
+      "bytes": 1997,
+      "sha256": "a909ec3c008fdd20503f6ea5e82f4675606ad8f8209fea23d742b29a6e7735e0"
+    },
+    "profiles": [
+      {
+        "profile": "reader",
+        "input": {
+          "path": ".local/complete-game-evidence/gogo-bedouin-weavers-reader/trial-state.json",
+          "bytes": 234039,
+          "sha256": "2886f663cd35c0443161b1b1d353dacc45a463c14790d67c90b64d45fbbade6a"
+        },
+        "onlyJourneyAddition": "campStories",
+        "openingUnchanged": true,
+        "earlierLeavesUnchanged": true,
+        "backup": {
+          "path": ".local/complete-game-evidence/bedouin-stories-preparation/reader-migrated-backup.json",
+          "bytes": 312104,
+          "sha256": "db25bd3bac76d3c7a4c8980ed5f2d351301e23e3ea50f41db4c7e14c5538c51d"
+        }
+      },
+      {
+        "profile": "letters",
+        "input": {
+          "path": ".local/complete-game-evidence/gogo-bedouin-weavers-letters/trial-state.json",
+          "bytes": 236201,
+          "sha256": "11ddf63ad31c34dc0cd49f00a49179d4efb80975d915b4a67282c21a1dd61586"
+        },
+        "onlyJourneyAddition": "campStories",
+        "openingUnchanged": true,
+        "earlierLeavesUnchanged": true,
+        "backup": {
+          "path": ".local/complete-game-evidence/bedouin-stories-preparation/letters-migrated-backup.json",
+          "bytes": 314988,
+          "sha256": "99387a190add598955607006873e130a10b4f9b7f65cd78769df45f2f8b595d0"
+        }
+      },
+      {
+        "profile": "beginner",
+        "input": {
+          "path": ".local/complete-game-evidence/gogo-bedouin-weavers-beginner/trial-state.json",
+          "bytes": 237692,
+          "sha256": "d19f34b568a31295aa2006f898faf7cd6815eb88b4007d2fdb1cb6fbf623a258"
+        },
+        "onlyJourneyAddition": "campStories",
+        "openingUnchanged": true,
+        "earlierLeavesUnchanged": true,
+        "backup": {
+          "path": ".local/complete-game-evidence/bedouin-stories-preparation/beginner-migrated-backup.json",
+          "bytes": 316976,
+          "sha256": "e38741c60f7da3fc7c101ef6fec1c47009f0855abb1d0388a1c97c17c12c5011"
+        }
+      }
+    ],
+    "meaning": "Adds only an empty Stories journey leaf to each exact actual predecessor. Every prior journey leaf and complete opening record matches. No normal Stories browser or player learning."
+  },
+  "protectedFilesUnchanged": 3653,
+  "build": "No new Pages build, full still render, registered media or browser journey on this source/save checkpoint. Existing public bca9faee3872 build predates Stories.",
+  "review": {
+    "language": "pending-native-review",
+    "voice": "not-recorded",
+    "owner": "pending",
+    "learner": "pending"
+  },
+  "runtimePlacesRegistered": false,
+  "releaseReady": false,
+  "next": "Canonical physical/spoken-model/teaching guards, normal/demo screens and events, voices, district trial, entry road, build and Firefox continuation/public journeys."
+}
