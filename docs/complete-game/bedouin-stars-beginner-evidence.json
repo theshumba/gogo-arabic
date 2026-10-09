@@ -1,0 +1,165 @@
+{
+  "backgroundServiceWorkerDisabled": true,
+  "browser": "Firefox",
+  "profile": "beginner",
+  "sourceHashes": {
+    "src/components/Opening/BedouinStarsMoment.jsx": "3e8a7eb0a2c30299ed990fbeb18cb92662628f52251ed4808870497768624691",
+    "src/components/Opening/OpeningWorld.jsx": "4dbf6cf22a38fffb2a4419a28c44f6a41acd304e57f8015351081fc93fd16110",
+    "src/data/oasis/bedouinStars.js": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201",
+    "src/data/oasis/bedouinStarsDemo.js": "22922b7624f2dd59a6495debcec9598f287da5db779bb21ac5e5e3c2167ed28b",
+    "src/data/oasis/bedouinStarsCommands.js": "b53dc0667b29ea346a935f31a73b31c30a2308bb14e00c843f8a7097b59a35f4",
+    "src/game/systems/BedouinStarsGuide.js": "8a47b0dad0f364e42b4111ab6bd87461941d251d5b0e8c997e170dd1ce4b0317",
+    "src/game/scenes/OpeningScene.js": "d67eaecb517e636a3b2c10b093897673885ecde6f51d85d60bd7f8aa650bfaeb",
+    "src/store/slices/oasisJourneySlice.js": "116293a40032500991346a0c480435a5178e3dbbe120322e16b2ad18ef49cb08",
+    "src/store/slices/openingSlice.js": "0ba3e11e6872d87b1e2ecba4cfc83cfede57a56fd347e27dbdbb9b0fa95d69bc",
+    "src/data/opening/placements.js": "a0b798036748736dda9967f04300258c1b6640062b7c141c8d0dd2b339f9ff4e",
+    "src/data/oasis/districtTrials.js": "e75167781fac2692a9eafe0cbb61fe3403deab34c68742830b2f47f16026acf4",
+    "scripts/verify-bedouin-stars.mjs": "4f6972cb7339ae0b31520eeed22a75fd0e135c2fc5891d5b760f2f5d7228fe71",
+    "scripts/bedouin-stars-normal-journey.mjs": "cbfbb0c1b8352f0797670f953db2790632e5b6bd3197d04171044051a4019a24",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+    "scripts/stars-art-fault-server.mjs": "09d7b1af453ac303333f51b2df3cc18090ddc7621883bae9778766ecc3eb539c",
+    "scripts/record-bedouin-stars-normal.mjs": "b8828a01c8a8b43dade6e35b52f83661dfc41baba3fff2db20d6a387e082190b"
+  },
+  "actualPublicBuildJourney": "pending",
+  "actualSameProfileStoriesAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-stories-beginner/trial-state.json",
+  "actualPredecessorSha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+  "earlierCampaignAndLetterFixturesInherited": true,
+  "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+  "tenNewLessonVisitsAndTenEarlierTaughtReuses": true,
+  "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "modality": "listen",
+  "panelHoldsGuide": true,
+  "actualReservedGuideWalking": true,
+  "storyLearningRecordsUnchanged": true,
+  "reportedPublicBackupRestored": true,
+  "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+  "onePassNoFifthPage": true,
+  "actualStarsRoadGatesAndStoriesReturn": true,
+  "allEarlierJourneysAndFourPagesRetained": true,
+  "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "controlledModelEndsAndRecallClock": true,
+  "normalClockHeldByPublicWordBookBeforeIsolationSnapshot": true,
+  "optionalMicrophone": "configured denial, not invoked",
+  "errors": [],
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "ownedHandle": 50857,
+  "terminalExit": 0,
+  "raw": ".local/complete-game-evidence/gogo-bedouin-stars-beginner/result.json",
+  "rawSha256": "467a35ea52143065c87bf5a5f938354538c1ed181746cd9a72b27056d77e8cc1",
+  "correctReplies": 31,
+  "selectedReplies": 31,
+  "familiarWrittenReplies": 0,
+  "wrongReplies": 2,
+  "repetitions": 3,
+  "storyRestores": [
+    {
+      "role": "plan",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "phase": "meeting",
+      "publicBackup": true
+    },
+    {
+      "role": "brief",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "stop-hill",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "stop-slope",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "stop-valley",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "comparison",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "correction",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "correction",
+      "turn": 2,
+      "publicBackup": true
+    },
+    {
+      "role": "relay",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "report",
+      "turn": 2,
+      "reload": true
+    }
+  ],
+  "supportedReadings": [
+    "landmark",
+    "direction",
+    "horizon",
+    "route"
+  ],
+  "rememberedReturns": [
+    "surveyor",
+    "guide",
+    "chartkeeper",
+    "traveller",
+    "observer",
+    "host"
+  ],
+  "taughtRecords": 393,
+  "originalTrialRecords": 12,
+  "manuscriptPages": 4,
+  "earlierElevenTrialRecordsAndAllLettersExact": true,
+  "runtimeHashesMatchReaderAndLetters": true,
+  "driverDifferences": [
+    "scripts/verify-bedouin-stars.mjs"
+  ],
+  "driverDifferenceReason": "Verifier writes exact storage snapshots and holds the normal scene through its actual Word book before capturing bytes. Equality still includes time and all normal storage.",
+  "actualHttpFault": {
+    "actualHttp404ImageRequests": [
+      "/assets/opening/camp-stars-route-empty.png"
+    ]
+  },
+  "retainedCheckpointHashes": {
+    "taught-state.json": "497b6311c8a8b032beda583e7dfbf5ae363378776da5886c04a8791c5771d990",
+    "story-state.json": "84b4530663b763b02d38ef0459053eb8c717efb8b682ecb8c079496fef58b3b5",
+    "trial-state.json": "f975ad86982175ca67b6507c07f596588d06320de6ba9941389a206bea6f3a36"
+  },
+  "exactNormalSnapshotHashes": {
+    "normal-before-demo.json": "61382a1ca033a0d337b1375c6e5c0bde66129186d367de01a650e469690dbc84",
+    "normal-after-demo.json": "61382a1ca033a0d337b1375c6e5c0bde66129186d367de01a650e469690dbc84",
+    "normal-after-recovery.json": "61382a1ca033a0d337b1375c6e5c0bde66129186d367de01a650e469690dbc84"
+  },
+  "phoneInspection": "Three phone captures retained, not individually inspected for this profile.",
+  "rejectedFullRuns": [
+    17301,
+    31084
+  ],
+  "clockDiagnostic": "docs/complete-game/bedouin-stars-normal-clock-diagnostic.json",
+  "limits": "Actual source normal UI and measured guide walking, with controlled model-end events and recall clock. Earlier campaign/letter fixtures remain inherited. No real-media public route, human speech, retention, device, offline or approval claim."
+}

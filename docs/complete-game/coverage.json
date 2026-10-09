@@ -424,7 +424,7 @@
         "playerScreensGuideAndStrictTrialConnected": true,
         "normalEntry": "Stories pass and fourth manuscript page",
         "ownerChapterPresets": 28,
-        "normalBrowserJourneys": 2,
+        "normalBrowserJourneys": 3,
         "publicBrowserJourneys": 0,
         "humanReview": "pending",
         "releaseReady": false,
@@ -437,14 +437,17 @@
         "registeredSceneViews": 108,
         "normalEvidence": [
           "docs/complete-game/bedouin-stars-reader-evidence.json",
-          "docs/complete-game/bedouin-stars-letters-evidence.json"
+          "docs/complete-game/bedouin-stars-letters-evidence.json",
+          "docs/complete-game/bedouin-stars-beginner-evidence.json"
         ],
         "normalProfiles": {
           "reader": "accepted",
           "letters": "accepted",
-          "beginner": "pending"
+          "beginner": "accepted"
         },
-        "recordedRuntimeAndDriverHashSetsIdentical": true
+        "recordedRuntimeAndDriverHashSetsIdentical": false,
+        "recordedRuntimeHashSetsIdentical": true,
+        "normalDriverDifference": "Beginner verifier now captures full storage bytes and holds the normal clock through its actual Word book. Game code is identical."
       }
     },
     {
@@ -8138,14 +8141,14 @@
       "playerScreensGuideAndStrictTrialConnected": true,
       "normalEntry": "Stories pass and fourth manuscript page",
       "ownerChapterPresets": 28,
-      "normalBrowserJourneys": 2,
+      "normalBrowserJourneys": 3,
       "publicBrowserJourneys": 0,
       "humanReview": "pending",
       "releaseReady": false,
       "buildVersion": "0b91a7caa36b",
       "precacheFiles": 4511,
       "affectedChecks": 50,
-      "normalJourneys": "Reader 33854 and letters 72248 accepted. Beginner 17301 rejected at final exact-storage assertion; full replay with byte snapshots pending. Public full routes prepared, not accepted.",
+      "normalJourneys": "Reader 33854, letters 72248 and beginner 50857 accepted from actual same-profile Stories predecessors. Public full route journeys remain pending.",
       "publicChapters": "Accepted 17808, terminal exit zero, 28 public chapter choices and scoped skips/reset/travel/reload",
       "registeredSceneViews": 108,
       "offlineDeviceControllerDurationTransfer": "pending",
@@ -8165,8 +8168,10 @@
       "browserAcceptanceVersion": "c6ab36236255",
       "normalReaderEvidence": "docs/complete-game/bedouin-stars-reader-evidence.json",
       "normalLettersEvidence": "docs/complete-game/bedouin-stars-letters-evidence.json",
-      "normalBeginnerAccepted": false,
-      "normalBeginnerPartialEvidence": "docs/complete-game/bedouin-stars-beginner-partial-evidence.json"
+      "normalBeginnerAccepted": true,
+      "normalBeginnerPartialEvidence": "docs/complete-game/bedouin-stars-beginner-partial-evidence.json",
+      "normalBeginnerEvidence": "docs/complete-game/bedouin-stars-beginner-evidence.json",
+      "normalClockDiagnostic": "docs/complete-game/bedouin-stars-normal-clock-diagnostic.json"
     }
   },
   "learning": {

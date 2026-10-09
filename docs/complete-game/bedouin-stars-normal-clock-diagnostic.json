@@ -1,0 +1,34 @@
+{
+  "ownedHandle": 31084,
+  "terminalExit": 1,
+  "acceptedFullJourney": false,
+  "retainedDirectory": ".local/complete-game-evidence/gogo-bedouin-stars-beginner-second-rejected",
+  "rawLog": ".local/complete-game-evidence/bedouin-stars-beginner-storage-replay.log",
+  "normalSnapshotHashes": {
+    "normal-before-demo.json": "6427cb571c929a70d688568b5bcb2a30febacf0c29d7ac2045fd613de02e89b4",
+    "normal-after-demo.json": "13b8c225977750f5bc9123535daa0cf4c958fc1c52172b2157b491d8f1cf6b23"
+  },
+  "indexedDbExact": true,
+  "changedRootSlices": [
+    "time"
+  ],
+  "normalTimeBefore": {
+    "totalGameMinutes": 4226,
+    "isPaused": false,
+    "speedMultiplier": 1
+  },
+  "normalTimeAfter": {
+    "totalGameMinutes": 4227,
+    "isPaused": false,
+    "speedMultiplier": 1
+  },
+  "otherNormalRootSlicesExact": true,
+  "cause": "The full driver sampled normal storage while the normal Opening screen\u2019s real TimeSystem could still tick during navigation. A one-minute tick changed the long normal root string.",
+  "correction": "Use the existing Word book to freeze the normal scene, wait for its real frozen flag and flush before capturing the exact-byte baseline. Do not weaken equality or remove time from comparison. Game code remains unchanged.",
+  "sourceEvidence": [
+    "src/components/Opening/OpeningWorld.jsx:246",
+    "src/game/scenes/OpeningScene.js:377",
+    "src/game/systems/TimeSystem.js"
+  ],
+  "releaseReady": false
+}
