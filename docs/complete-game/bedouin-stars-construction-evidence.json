@@ -1,0 +1,103 @@
+{
+  "constructionOnly": true,
+  "maps": 6,
+  "states": 14,
+  "renderedViews": 48,
+  "castRows": 168,
+  "preservedCastRows": 162,
+  "registeredMapsUnchanged": 176,
+  "newArtEntries": 16,
+  "protectedFiles": 7382,
+  "protectedChanged": [],
+  "output": "docs/stills-bedouin-stars-study",
+  "releaseReady": false,
+  "evidence": "Static isolated construction, no runtime registration, guide movement, earned story or reviewed learning. Human language, art, voice and learner review pending.",
+  "status": "Isolated native Stars construction inspected; not registered or playable",
+  "renderHandle": 11690,
+  "renderExit": 0,
+  "tests": {
+    "passed": 9,
+    "failed": 0,
+    "raw": ".local/complete-game-evidence/bedouin-stars-construction-tests.json",
+    "sha256": "1afbded4f891be38e7d46218d5125b5b2b891d3416da978771ce0cd37d71660c",
+    "initialFailure": "Handle 18346: 8 pass, 1 failed. The pose assertion confused the stop object identity with the guide identity; corrected to require guide ID and actual stop coordinates/direction. No terrain change required."
+  },
+  "referenceEvidence": "docs/complete-game/bedouin-stars-reference-study.json",
+  "viewsInspected": [
+    {
+      "file": "docs/stills-bedouin-stars-study/png/watchground-phone.png",
+      "sha256": "53de5e931cdf30534422cf53ecafd9ea8895974db1acb61244fc4a2f0882df93",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/ridgeroute-phone.png",
+      "sha256": "f1788723cf10b7594dcb7ca5c8f019d2351f820b487ba0249fee74341306acc5",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/observationshelter-phone.png",
+      "sha256": "542c7a4936d4aeba28a623490e28cb2a3e80f1f3a9472c88051a8581c2c05d0b",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/charttent-phone.png",
+      "sha256": "ce111cb9339d9e8f21542054e6aeab716cdf0f736cfbf65bac46038565c4d178",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/travellerstop-phone.png",
+      "sha256": "277537157642f950a1f6fed161fc622b39ed92565eda35ad9c65cb0bc8f5c14b",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/guidetent-phone.png",
+      "sha256": "2d201156236d4f8d1eea5b29710991fac8737e69dfa11f188e21f9687402476b",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/outward-hill-phone.png",
+      "sha256": "8735a0032cb177572a7b207d69655ed40b6289a7428d2d82a2b288a123f11cbf",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/outward-slope-phone.png",
+      "sha256": "6faf1364709afeeacd4de1381430ca27dc8521c725ca2da1210afe945edbec35",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/outward-valley-phone.png",
+      "sha256": "eba75eee9beb973b7b99fb49da408042c65dbb005210f2a95be59ca906520f80",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/outward-valley-laptop.png",
+      "sha256": "ff5ec65d2b067f974be7d749f4cd9dd2980169a0a82eda3875552451c0adc735",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/watchground-laptop.png",
+      "sha256": "2c9d7fb43e656bbde1c09f7cb0fffd2dfe3e610f3be3e062877ecf543ea3c947",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    },
+    {
+      "file": "docs/stills-bedouin-stars-study/png/outward-corrected-phone.png",
+      "sha256": "3f9f0139beba196b1c14005f5cde0abb0c04173cf7a5a70d75dd9a77d1fb0d11",
+      "inspection": "Actual native view inspected. Player and relevant nearby people remain native and faceless. Cards have named tables; horizon frame has its own complete support. Phone margins crop distant furnishings and ridge edges. Static pose only; no owner approval."
+    }
+  ],
+  "atlas": {
+    "file": "docs/stills-bedouin-stars-study/native-atlas.png",
+    "sha256": "0dbd43af96418bbe59ef51bd71d311cf1c5a5b42a552a2fa31d6b172c5cde2d3",
+    "inspection": "Six source-only 16x24 costumes and sixteen original native assets inspected. Cloth and skin blocks contain no facial features. Reference pixels are not copied. Long review labels touch neighbouring atlas columns; atlas is a local inspection aid, not game UI."
+  },
+  "correction": "Initial slope frame showed only a clipped vertical cliff. Replaced with an original visible inclined rock at east of the middle stopping bay; affected collision/reachability checks pass. Initial scene draft remains historical, current source and image hashes are retained.",
+  "sourceHashes": {
+    "src/data/oasis/bedouinStarsPlaces.js": "641696cc5a576031cc71ea689b6b78ddc2bc16429477c6b1a54f5d8edbb6b277",
+    "docs/stills/sprites.py": "2d0732f2e41442595dda89a72d64da820f1c0bcf44b7533d0d1f18ee1a8068d5",
+    "scripts/build-bedouin-stars-assets.py": "ab78d59e6a4eaa174d96397c81e1301aff8e539977cdaa8de5d95b9375b10d75",
+    "scripts/study-bedouin-stars.py": "41c7985e2f3d1637cfee0e1b1725b8480df40dd5ba6cef6d702eedbefda15daf",
+    "scripts/bedouin-stars-construction.mjs": "a61d46285cdcfd554a66c18c4c50439126ed687bc5735d5358430156120bc11c",
+    "src/data/__tests__/bedouinStarsConstruction.test.js": "264d6646392a07405480f6a3d21a6595916ede8c376ec8d241918003af4ee856"
+  },
+  "remaining": "Guide movement, guarded exchanges, normal/demo integration, clips, strict trial and public play remain unbuilt. All qualified/native/owner/learner/device/controller/duration/transfer review remains pending."
+}

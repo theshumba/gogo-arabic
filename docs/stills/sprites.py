@@ -1061,3 +1061,14 @@ for _new,_old,_skin,_head,_stories_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('stories_safwan','weavers_jalal','tan','ghutra',['front','belt'],(174,144,102),(113,87,53),(218,207,179),(151,137,105)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_stories_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+# Source-only Stars costumes preserve every existing registered walking row.
+for _new,_old,_skin,_head,_stars_extras,_cloth,_shade,_wrap,_wrap_shade in [
+    ('stars_nafisa','stories_yusra','tan','khimar',['khimar','pin'],(125,144,164),(73,90,112),(213,185,126),(146,119,68)),
+    ('stars_mahdi','stories_husam','deep','turban',['imamah_tail','belt'],(163,134,105),(105,79,55),(187,175,135),(122,110,75)),
+    ('stars_siham','stories_nabila','medium','hijab',['pattern','pin'],(119,145,113),(68,95,64),(180,128,116),(120,77,66)),
+    ('stars_nawfal','stories_burhan','light','kufi',['front','belt'],(141,120,161),(88,68,110),(216,193,153),(148,123,88)),
+    ('stars_lamis','stories_arwa','dark','shayla',['tail','pin'],(172,128,107),(112,77,59),(123,148,152),(71,98,102)),
+    ('stars_khalida','stories_nabila','deep','wrap',['pattern','pin'],(143,133,101),(89,81,54),(201,164,118),(134,106,65)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_stars_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
