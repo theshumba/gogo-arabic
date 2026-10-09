@@ -1,0 +1,108 @@
+{
+  "scope": "Original normal trial completions retained, with unchanged readiness/perfect-answer/calm/demo rules. Earlier records already lost by old saves are not reconstructed.",
+  "causeEvidence": "docs/complete-game/trial-history-before-fix-evidence.json",
+  "policy": "Each district first passed completion plus the last eight attempts, retaining original order.",
+  "sourceHashes": {
+    "src/data/opening/trialHistory.js": "8c0d9e9458192a1d3b339b53a11b5acd2418472a818c3de978dad9bfff0e20e0",
+    "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+    "src/data/__tests__/openingLearning.test.js": "f56aaa039451b9527008ae191c7473c9ae5ea3ba9afaa2c607746f15d182ebc0",
+    "scripts/record-normal-checkpoint-replay.mjs": "83d578938919dd5b8f4297b18bfe96ce35bf9e9f1c96ee2aad3e397ba48cc67c"
+  },
+  "regressions": {
+    "failingBeforeFix": {
+      "rawPath": ".local/complete-game-evidence/trial-history-fix/red-all.json",
+      "rawSha256": "38ca7e142331473954eb545cadcf9322db15ac63f77c629b9379e4ead1d79072",
+      "terminalExit": 1,
+      "passed": 11,
+      "failed": 3,
+      "existingSkipped": 0,
+      "files": 1
+    },
+    "affectedAfterFix": {
+      "rawPath": ".local/complete-game-evidence/trial-history-fix/green.json",
+      "rawSha256": "9f185d6bdc0150f4e133c7c05628cebe5a13444520f96db3594c1429cfd55722",
+      "terminalExit": 0,
+      "passed": 28,
+      "failed": 0,
+      "existingSkipped": 0,
+      "files": 4
+    },
+    "fullAfterFix": {
+      "rawPath": ".local/complete-game-evidence/trial-history-fix/full.json",
+      "rawSha256": "f78ac87772ce7c0d0838e51d8d16a4e44dc696787838d29923e290c7e292aa8a",
+      "terminalExit": 0,
+      "passed": 6665,
+      "failed": 0,
+      "existingSkipped": 11,
+      "files": 399,
+      "ownedHandle": 9832
+    }
+  },
+  "normalHerds": {
+    "ownedHandle": 24008,
+    "terminalExit": 0,
+    "predecessorCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-welcome-reader/trial-state.json",
+      "bytes": 202775,
+      "sha256": "093f25923aeb1d68ed35bb8781d3d7669a7bcd41d009c24fda02672dd8d412ad"
+    },
+    "completedCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-herds-reader/trial-state.json",
+      "bytes": 217405,
+      "sha256": "3f7bdf4fe0bf58fcf0c27618b1d508aa4ba3cb2997fc6eec1f7e173179d58f45"
+    },
+    "earlierTrialRecords": 8,
+    "completedTrialRecords": 9,
+    "entireEarlierPrefixPreserved": true,
+    "firstFarmVillageRecordUnchanged": true,
+    "allEarlierJourneyLeavesAndLettersPreserved": true,
+    "controlledModelEndsAndRecallClock": true,
+    "earlierCampaignPageLetterFixturesRemainExplicit": true,
+    "inspectedPhoneViews": [
+      {
+        "path": ".local/complete-game-evidence/gogo-bedouin-herds-reader/chosen-herd-at-water.png",
+        "sha256": "ff3a5d01e557f3dab4aa1b613c83b778d52345daec4ea5772f1670f3cf6b4023",
+        "inspection": "Waterstop arrival camera crops the chosen herd; this picture does not prove camel visibility."
+      },
+      {
+        "path": ".local/complete-game-evidence/gogo-bedouin-herds-reader/keeper-note-remembered.png",
+        "sha256": "fd8cea6d7ee17412b6bcdfb094110876176ff878f878a61e7707d7a6748e4185",
+        "inspection": "Supported keeper record and readable next-trial guidance visible; no owner approval."
+      }
+    ]
+  },
+  "currentPublicWeaversEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
+  "releaseReady": false,
+  "humanReview": "pending",
+  "build": {
+    "ownedHandle": 75696,
+    "terminalExit": 0,
+    "version": "bca9faee3872",
+    "precacheFiles": 4342,
+    "rawLogPath": ".local/complete-game-evidence/trial-history-fix/build.log",
+    "rawLogSha256": "d3dd9add248726b57ab94de056ef094e3344e1d3e960417a4625eac8f3ed211f",
+    "existingChunkWarnings": true
+  },
+  "unchangedCapturedFiles": {
+    "compared": 3562,
+    "unchanged": 3562,
+    "changedOrMissing": [],
+    "rawComparisonSha256": "20bad6e39ee7bf2147b5868c16860714e707e92e3f95d07068bc0ddf76939cb8",
+    "scope": "Captured opening media, main-still PNGs, review-tool data and reference-library data; not every owner record outside those roots."
+  },
+  "normalWeavers": {
+    "ownedHandle": 97564,
+    "terminalExit": 0,
+    "completedCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-weavers-reader/trial-state.json",
+      "bytes": 234039,
+      "sha256": "2886f663cd35c0443161b1b1d353dacc45a463c14790d67c90b64d45fbbade6a"
+    },
+    "earlierTrialRecords": 9,
+    "completedTrialRecords": 10,
+    "entireEarlierPrefixPreserved": true,
+    "firstFarmVillageRecordUnchanged": true,
+    "separateNormalEvidence": "docs/complete-game/bedouin-weavers-reader-evidence.json",
+    "allEarlierJourneyLeavesAndLettersPreserved": true
+  }
+}

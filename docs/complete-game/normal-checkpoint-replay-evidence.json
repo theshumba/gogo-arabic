@@ -714,6 +714,1525 @@
         "groves"
       ],
       "earlierLettersAndTrialHistoryPreserved": true
+    },
+    {
+      "district": "harvest",
+      "profile": "reader",
+      "recordedAt": "2026-10-09T02:37:50.858Z",
+      "terminal": {
+        "ownedHandle": 39982,
+        "exitCode": 0
+      },
+      "sourceRevision": "04244bbe46702b8cad4a5c8bb9985976c50de582",
+      "sourceHashes": {
+        "scripts/verify-harvest.mjs": "fbfa0ea6fcea039c847ee8809017b0302344a11b82aea83385094cb38b75617e",
+        "scripts/harvest-production-journey.mjs": "8260ff2c0b45b374f55f7e3cf70bd4d79793cea271cb95a05e7d821f51179677",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "farm-workshops",
+        "checkpointSha256": "efe06e7cd0dc5e595c628ea5531fe24d542ad22495120a3f167300e0415e2f7c"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-harvest-reader/trial-state.json",
+        "bytes": 182620,
+        "sha256": "05e60525b10854e2636868e3a7c8a0077e563f235d06c52839cdd1b4bb9ee138"
+      },
+      "resultSha256": "a4cd25ece69e4be8d013ba9e23aacd0a7a8ab4bdf48f18a2e5065ccfe8c6e583",
+      "result": {
+        "sourceHashes": {
+          "scripts/harvest-production-journey.mjs": "8260ff2c0b45b374f55f7e3cf70bd4d79793cea271cb95a05e7d821f51179677",
+          "scripts/verify-harvest-build.mjs": "1c050ec455937fa8652d00779b65ee4986ebf47652ca44dc50b55509a974e168",
+          "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
+          "src/components/Opening/HarvestMoment.jsx": "66d324c6acb7a028e14be8c138747cff662437a236f2940efd1358503fef6c3f",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/data/oasis/harvest.js": "877e85a7212215e1e905648cb3f168c4d5270f0a0cb9be9dc5b90b8549bdc93b",
+          "src/data/oasis/harvestCurriculum.js": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+          "src/data/oasis/harvestPlaces.js": "4b88c33da47d1789f7bf2e0b93f79aa1595a40dfce79fe0084e881c15099a589",
+          "src/data/oasis/harvestCommands.js": "b82cc1270e6b954ab003d49e0531e2cf83ece1d4faf40a9e282ac465d3a39d98",
+          "src/data/oasis/harvestWork.js": "87c9d60bbb7987a3f043ad23abaa7873f80a427a9e31a6e2b0203395e457eced",
+          "src/data/oasis/farmWorkshopsPlaces.js": "f4576a5faa403b6761d0fe0a157f6ac758010cafcde14a5548676371bf4c0555",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "src/game/systems/HarvestWorkers.js": "07dc27e75bd7802de7417957e23473a55569818d33c3bd4cd1be19ab0853bee6",
+          "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+          "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+          "src/store/slices/openingSlice.js": "59c3af12cefaa5d85772d5f375cca2307dd1f6a79b75b4c8d328cb6e3feb78a4",
+          "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+          "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+          "src/data/oasis/roadCurriculum.js": "0ce88895dfc11bb7005e030acd6e3558d8de596826d619208c1807ce09b90bb8",
+          "scripts/verify-harvest.mjs": "fbfa0ea6fcea039c847ee8809017b0302344a11b82aea83385094cb38b75617e",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+        },
+        "allEarlierJourneysRetained": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "initialPlayerSquareAndMissingPagePassAreExplicitGateFixtures": true,
+        "browser": "Firefox",
+        "profile": "reader",
+        "earlierCampaignExplicitFixture": true,
+        "actualEarlierWorkshopPassRetained": true,
+        "earlierWorkshopSource": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-farm-workshops-reader/trial-state.json",
+        "actualLessonInspectionCheckpointResumed": false,
+        "actualReportedStoryCheckpointResumed": false,
+        "twentyActualLessonsAndDelayedRecalls": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "turns": [
+          {
+            "id": "plan",
+            "turn": 0,
+            "answer": "hlHelpTeam",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 1,
+            "answer": "hlCollectFirst",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 2,
+            "answer": "hlToBarn",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 3,
+            "answer": "dpRepeat",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 4,
+            "answer": "hlCooperate",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 5,
+            "answer": "hlTwoAndOne",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 6,
+            "answer": "hlCollectFirst",
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "id": "carrier",
+            "turn": 0,
+            "answer": "hlCarryHarvest",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 1,
+            "answer": "hlToBarn",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 3,
+            "answer": "hlParticipate",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 4,
+            "answer": "hlToBarn",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 0,
+            "answer": "hlHelpTeam",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 1,
+            "answer": "hlPrepareMeeting",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 2,
+            "answer": "hlTwoAndOne",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 3,
+            "answer": "hlFinish",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 4,
+            "answer": "hlTwoAndOne",
+            "mode": "written",
+            "supportBeforeWritten": false
+          }
+        ],
+        "restores": [
+          {
+            "conversation": "plan",
+            "turn": 2
+          },
+          {
+            "conversation": "carrier",
+            "turn": 2
+          },
+          {
+            "cargo": 3,
+            "workerBeforeReload": {
+              "map": "harvestfieldroute",
+              "x": 21,
+              "y": 29,
+              "dir": "down"
+            }
+          },
+          {
+            "conversation": "kitchen",
+            "turn": 2
+          },
+          {
+            "cargo": 2,
+            "workerBeforeReload": {
+              "map": "harvestbarn",
+              "x": 21,
+              "y": 12,
+              "dir": "down"
+            }
+          }
+        ],
+        "production": [
+          {
+            "placedMinute": 2227,
+            "partialMinute": 2228,
+            "finishedMinute": 2229
+          }
+        ],
+        "shots": [
+          {
+            "id": "carrier-at-barn",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-reader/phone-carrier-at-barn.png"
+          },
+          {
+            "id": "carrier-at-kitchen",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-reader/phone-carrier-at-kitchen.png"
+          },
+          {
+            "id": "cook-at-serving",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-reader/phone-cook-at-serving.png"
+          }
+        ],
+        "twoActualRepetitions": true,
+        "twoFamiliarWritesBeforeCurrentHelp": true,
+        "nativeCarrierRoutesAndPartialCargoReloads": true,
+        "canonicalClockPreparationAndPartialReload": true,
+        "openPanelHoldsPreparation": true,
+        "wrongSplitRecovery": true,
+        "sixSupportedInspections": true,
+        "fourSupportedReadingsAndRememberedReturns": true,
+        "seasonCardsUseTheirOwnCompleteModels": true,
+        "discoveryAndChangeablePersonalCard": true,
+        "stock": {
+          "atField": 0,
+          "fieldCounter": 0,
+          "carriedToBarn": 0,
+          "barnCounter": 0,
+          "barnReserve": 1,
+          "mealCounter": 0,
+          "carriedToKitchen": 0,
+          "rawAtKitchen": 0,
+          "preparedAtKitchen": 0,
+          "sharedMeal": 2
+        },
+        "normalLearningOrSpokenOutcome": false,
+        "storyLearningRecordsUnchanged": true,
+        "controlledModelEndsAndRecallClock": true,
+        "wrongReplyAndAllocationRecovery": true,
+        "partialConversationCargoAndPreparationReloadAndPublicBackupRestore": true,
+        "actualWorkshopPassAndPageRoadGatesNormalDoorsAndReturn": true,
+        "twoSharedPortionsAndOneBarnReserveConserved": true,
+        "perfectTwentyWordTrialWithPartialReload": true,
+        "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "errors": [],
+        "nativeLanguageAudioSceneHumanDurationTransferReview": "pending"
+      }
+    },
+    {
+      "district": "farmland-scholar",
+      "profile": "reader",
+      "recordedAt": "2026-10-09T02:42:00.904Z",
+      "terminal": {
+        "ownedHandle": 87345,
+        "exitCode": 0
+      },
+      "sourceRevision": "04244bbe46702b8cad4a5c8bb9985976c50de582",
+      "sourceHashes": {
+        "scripts/verify-farmland-scholar.mjs": "dd67dab5c5547ba13e07f16214400dbee14a05258fb2fb681255aa9c8ac7c9f8",
+        "scripts/farmland-scholar-evidence.mjs": "8cf57936ffcf5a0b15b2efb55192f1575a631d75dcfc3a3c44d188231433b1a1",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "harvest",
+        "checkpointSha256": "05e60525b10854e2636868e3a7c8a0077e563f235d06c52839cdd1b4bb9ee138"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-farmland-scholar-reader/page-state.json",
+        "bytes": 189746,
+        "sha256": "1671d10823c62d37cfba65df3b5515d8ff08b731a7d3ba1380bb44453e668894"
+      },
+      "resultSha256": "445e9c538c92c96417778d3ffc04b47985c2fcce9fea28e9f7c99d9e466f70a8",
+      "result": {
+        "browser": "Firefox",
+        "profile": "reader",
+        "freshDisposableProfile": true,
+        "actualEarlierHarvestCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-reader/trial-state.json",
+        "actualEarlierHarvestCheckpointSha256": "05e60525b10854e2636868e3a7c8a0077e563f235d06c52839cdd1b4bb9ee138",
+        "all120ExistingTaughtRecordsRetained": true,
+        "noNewLessonsClaimed": true,
+        "inheritedEarlierCampaignAndLetterFixtures": true,
+        "eachMissingSixDistrictPassAndTaughtOnlyRefused": true,
+        "explicitRemovalGateFixtures": true,
+        "currentDelayedIndependentRecalls": 120,
+        "perfectTrialAnswers": 120,
+        "practisedModality": "read",
+        "partialReloadAfter48": true,
+        "publicBackupRestores73Answers": true,
+        "oneMasterPassAndFourthPage": true,
+        "supportedFolioReloadAndFourPageViewer": true,
+        "earnedFourthPagePublicBackupRestored": true,
+        "pagePreservesWordsLettersAndTrialHistory": true,
+        "allEarlierJourneysAndSixDistrictPassesRetained": true,
+        "physicalHarvestAndWorkshopReturn": true,
+        "demoSkipAndScopedResetPreserveExactNormalLocalAndIndexedDbBytes": true,
+        "failedArtCanvasRecoveryPreservesExactNormalBytes": true,
+        "canvasRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "controlledModelEndsAndRecallClock": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "errors": [],
+        "sourceHashes": {
+          "src/components/Opening/FarmlandScholarMoment.jsx": "05dc533dc8392196e373de2fd124f59c6d6cbffea8cd07bb4f3fa21edb8a18e2",
+          "src/components/Opening/CampaignMoment.jsx": "43fe6a30b272fb1e22f4facdf4c492f0989d7c1c79c737a226575d94d9d6a2b7",
+          "src/components/Opening/DistrictTrial.jsx": "2b924f16646790efc88393a603e6d9185c8de1bc433bda247f7071ea09218db2",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/data/oasis/farmlandWorldCurriculum.js": "6fb75495202c0fc39386b5821203409786f7a0e6bf1e91d999a3b71738618b87",
+          "src/data/oasis/farmlandScholar.js": "ea417f35dc26407b03703cf376fce6628437f1ad63840f45e4b7865ae162e5d5",
+          "src/data/oasis/campaignJourney.js": "adf9fb1eab034ffb114f5edf21ae8b45c44a7b53c68f4039e8d983aa32c60ec0",
+          "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+          "src/data/oasis/harvestPlaces.js": "4b88c33da47d1789f7bf2e0b93f79aa1595a40dfce79fe0084e881c15099a589",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "src/store/slices/openingSlice.js": "59c3af12cefaa5d85772d5f375cca2307dd1f6a79b75b4c8d328cb6e3feb78a4",
+          "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+          "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+          "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+          "scripts/verify-farmland-scholar-build.mjs": "e2cda0727535c0ef96b83edd0a288205edf69f5583add6e89b6eb74050233006",
+          "scripts/verify-farmland-scholar.mjs": "dd67dab5c5547ba13e07f16214400dbee14a05258fb2fb681255aa9c8ac7c9f8",
+          "scripts/farmland-scholar-evidence.mjs": "8cf57936ffcf5a0b15b2efb55192f1575a631d75dcfc3a3c44d188231433b1a1",
+          "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+        },
+        "humanLanguageSceneVoiceLearnerDurationTransfer": "pending",
+        "fullRegression": "pending",
+        "releaseReady": false
+      },
+      "taughtRecordCount": 343,
+      "retainedOutputHashes": {
+        "page-state.json": {
+          "bytes": 189746,
+          "sha256": "1671d10823c62d37cfba65df3b5515d8ff08b731a7d3ba1380bb44453e668894"
+        },
+        "result.json": {
+          "bytes": 3725,
+          "sha256": "445e9c538c92c96417778d3ffc04b47985c2fcce9fea28e9f7c99d9e466f70a8"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 4459,
+          "sha256": "32cb5f98ca7412b76aca8b5dc3fa6a496f05d8f0b227430b9ddbbad2a0c94eaf"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campHerds",
+        "campWelcome",
+        "harvest",
+        "farmWorkshops",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true
+    },
+    {
+      "district": "bedouin-welcome",
+      "profile": "reader",
+      "recordedAt": "2026-10-09T02:49:12.681Z",
+      "terminal": {
+        "ownedHandle": 74516,
+        "exitCode": 0
+      },
+      "sourceRevision": "04244bbe46702b8cad4a5c8bb9985976c50de582",
+      "sourceHashes": {
+        "scripts/verify-bedouin-welcome.mjs": "2a4b85efe6c0303f31f4c03fa6e159e4a7adbde5c41ae6db6ab75352bf72445a",
+        "scripts/bedouin-welcome-normal-journey.mjs": "fa883e750b1236b7cddab5c8b8f8f7d0232b9977e2e2127a65e2336ab9abf818",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "farmland-scholar",
+        "checkpointSha256": "1671d10823c62d37cfba65df3b5515d8ff08b731a7d3ba1380bb44453e668894"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-bedouin-welcome-reader/trial-state.json",
+        "bytes": 202775,
+        "sha256": "093f25923aeb1d68ed35bb8781d3d7669a7bcd41d009c24fda02672dd8d412ad"
+      },
+      "resultSha256": "863b4c3a0380db530eea96d5f6c505ec152855e27205217542f3499098a8948a",
+      "result": {
+        "browser": "Firefox",
+        "profile": "reader",
+        "sourceHashes": {
+          "src/components/Opening/BedouinWelcomeMoment.jsx": "7e9ba6393966272c4a15f826cad96aa12f39e3ed2090f05807fcb5431d3dbd12",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/components/Opening/ModelledExchange.jsx": "9990e224c50cd5c2a427285208b67116430af365b138fbf59ea31a36c95f4220",
+          "src/data/oasis/bedouinWelcome.js": "beabd6d7cf8349db62281365895243e7817877fdefeb3dd34b5c58a89e24724d",
+          "src/data/oasis/bedouinWelcomePlaces.js": "2a2c477b0df01c2229d329a7c9f0ef96d82daa0608137b808a449227e8333547",
+          "src/data/oasis/bedouinWelcomeDemo.js": "c8b2c3163a0804c138aeaf4623ef0b55b7b15abe41f230f67554773bfb989405",
+          "src/data/oasis/bedouinWelcomeCurriculum.js": "8e54786c28bacdc635f14937d4dff1a39fbb794b1c40d7c621d2a99fb731a30d",
+          "src/data/oasis/bedouinWelcomeCommands.js": "e97ab7c3ec2f1d79e23790e4535ad399ff0f5a7d2605f9f889fe69d9aed6ba25",
+          "src/data/oasis/bedouinWelcomeWork.js": "a444a4a85234759d6e9bd28fcaaf909300c7304843674913c8c690c53d4f55bd",
+          "src/data/oasis/bedouinWelcomeProjection.js": "190ec4dd04cf08c3015e78e3ad07be7c0d376097c47d9e0c46290d4caf37839e",
+          "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "src/data/opening/audioModels.json": "f27b20bd31e5a318a275be5dc85c7898d6d6ea3ce90cbd4c70bac3625f9a1bc4",
+          "src/game/systems/BedouinWelcomeWorkers.js": "9c6c1b913ebb729b01adb882af5331be0a527040c5eabced8dfe005b3b6fa966",
+          "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+          "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+          "src/store/slices/openingSlice.js": "59c3af12cefaa5d85772d5f375cca2307dd1f6a79b75b4c8d328cb6e3feb78a4",
+          "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+          "scripts/bedouin-welcome-production-journey.mjs": "0d3646c674424fdca61124eff33446763a8acfaa51d9bd63187ce8af797979f8",
+          "scripts/verify-bedouin-welcome-build.mjs": "cd294bdd40751bf5bee55e996de5613bf7e947d02440964343128cda84cee8e5",
+          "public/assets/opening/placements.json": "a45cff0564f89a6a858c97674a1d602c05cecb76422e3fd357bf6bbdf6a4093c",
+          "scripts/bedouin-welcome-public-portals.mjs": "4c93001fd77cded670467d65cfb192a7f576c852abd1e20d06c3f93505756809",
+          "scripts/verify-bedouin-welcome.mjs": "2a4b85efe6c0303f31f4c03fa6e159e4a7adbde5c41ae6db6ab75352bf72445a",
+          "scripts/bedouin-welcome-normal-journey.mjs": "fa883e750b1236b7cddab5c8b8f8f7d0232b9977e2e2127a65e2336ab9abf818",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+        },
+        "actualSameProfileFourPageFarmlandCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-farmland-scholar-reader/page-state.json",
+        "earlierCampaignAndLetterFixturesInherited": true,
+        "initialPlayerSquareAndMissingPagePassAreExplicitGateFixtures": true,
+        "sixNewLessonVisitsAndFourteenEarlierTaughtReuses": true,
+        "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "modality": "read",
+        "variant": "munira",
+        "turns": [
+          {
+            "role": "host",
+            "turn": 0,
+            "answer": "cwShortGreen",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "host",
+            "turn": 1,
+            "answer": "cwWhichVisitor",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "host",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "repeat": "cwShortGreen",
+            "mode": "selected"
+          },
+          {
+            "role": "host",
+            "turn": 3,
+            "answer": "cwToGuestTent",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "host",
+            "turn": 4,
+            "answer": "cwShortGreen",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "guest",
+            "turn": 0,
+            "answer": "cwCome",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "guest",
+            "turn": 1,
+            "answer": "cwRestFirst",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "guest",
+            "turn": 2,
+            "answer": "cwRepeatFemale",
+            "repeat": "cwReady",
+            "mode": "selected"
+          },
+          {
+            "role": "guest",
+            "turn": 3,
+            "answer": "cwMeetShade",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "guest",
+            "turn": 4,
+            "answer": "cwCome",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "custodian",
+            "turn": 0,
+            "answer": "cwWhoHelps",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "custodian",
+            "turn": 1,
+            "answer": "cwWhichMan",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "custodian",
+            "turn": 2,
+            "answer": "cwRepeatFemale",
+            "repeat": "cwByPoles",
+            "mode": "selected"
+          },
+          {
+            "role": "custodian",
+            "turn": 3,
+            "answer": "cwByPoles",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "maker",
+            "turn": 0,
+            "answer": "cwNeedShade",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "maker",
+            "turn": 1,
+            "answer": "cwAtMeeting",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "maker",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "repeat": "cwCanHelp",
+            "mode": "selected"
+          },
+          {
+            "role": "maker",
+            "turn": 3,
+            "answer": "shukran",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "maker",
+            "turn": 4,
+            "answer": "cwNeedShade",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          }
+        ],
+        "wrongChoiceRecoveredInEachConversation": true,
+        "fourRepeatModels": true,
+        "actualMakerRouteAndSharedClockShadeWork": true,
+        "partialConversationsReloadAndBackup": [
+          {
+            "role": "host",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "guest",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "guest",
+            "turn": 2,
+            "publicBackup": true
+          },
+          {
+            "role": "custodian",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "maker",
+            "turn": 2,
+            "reload": true
+          }
+        ],
+        "partialWorkReload": [
+          {
+            "heldMinute": 2469,
+            "partialMinute": 2470,
+            "finishedMinute": 2471
+          }
+        ],
+        "shots": [
+          {
+            "id": "maker-agreement",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-welcome-reader/maker-agreement.png"
+          },
+          {
+            "id": "selected-guest-at-mat",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-welcome-reader/selected-guest-at-mat.png"
+          }
+        ],
+        "failedPromptAndReplyAudioCreateNoProgress": true,
+        "threeFamiliarWritesBeforeCurrentHelp": true,
+        "beginnerSelectedRepliesThroughout": false,
+        "openPanelHoldsWork": true,
+        "onlySelectedGuestWalksThroughDoors": true,
+        "guestArrivalReloadAndSeparateReport": true,
+        "fourSupportedComparisons": true,
+        "fiveRememberedReturns": true,
+        "changeableIntroductionRestAndDiscovery": true,
+        "normalLearningOrSpokenOutcome": false,
+        "storyLearningRecordsUnchanged": true,
+        "reportedPublicBackupRestored": true,
+        "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+        "onePassNoFifthPage": true,
+        "actualFarmlandMasterAndPageRoadGatesAndWorkshopReturn": true,
+        "allEarlierJourneysAndFourPagesRetained": true,
+        "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "controlledModelEndsAndRecallClock": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "errors": [],
+        "humanLanguageAudioSceneLearnerDeviceDurationTransferReview": "pending",
+        "releaseReady": false
+      },
+      "taughtRecordCount": 349,
+      "retainedOutputHashes": {
+        "trial-state.json": {
+          "bytes": 202775,
+          "sha256": "093f25923aeb1d68ed35bb8781d3d7669a7bcd41d009c24fda02672dd8d412ad"
+        },
+        "result.json": {
+          "bytes": 8325,
+          "sha256": "863b4c3a0380db530eea96d5f6c505ec152855e27205217542f3499098a8948a"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 9438,
+          "sha256": "a116892ad7e107916529f8172ef8579270bae7f3baccf0a70485ef439d3257b0"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campHerds",
+        "harvest",
+        "farmWorkshops",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "campaign",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true
+    },
+    {
+      "district": "bedouin-herds",
+      "profile": "reader",
+      "recordedAt": "2026-10-09T03:32:36.813Z",
+      "terminal": {
+        "ownedHandle": 24008,
+        "exitCode": 0
+      },
+      "sourceRevision": "04244bbe46702b8cad4a5c8bb9985976c50de582",
+      "sourceHashes": {
+        "scripts/verify-bedouin-herds.mjs": "56489068bf2d5ae89063c2bf22255d1a0189b9d343701599882e7a3f48778baf",
+        "scripts/bedouin-herds-normal-journey.mjs": "d237ce87fcb04952f371030d6003fe76bf4c9acd54ae29562706ef5ab76e9520",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "bedouin-welcome",
+        "checkpointSha256": "093f25923aeb1d68ed35bb8781d3d7669a7bcd41d009c24fda02672dd8d412ad"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-bedouin-herds-reader/trial-state.json",
+        "bytes": 217405,
+        "sha256": "3f7bdf4fe0bf58fcf0c27618b1d508aa4ba3cb2997fc6eec1f7e173179d58f45"
+      },
+      "resultSha256": "ef6bcef3d6a6dd6e3d9cc06bd0964270564588465539aaf3adceabecea816baa",
+      "result": {
+        "browser": "Firefox",
+        "profile": "reader",
+        "sourceHashes": {
+          "src/components/Opening/BedouinHerdsMoment.jsx": "bd55a12eca5e188c505863aec2e94fc221ee0df37c15ca42c4dfc5fadf79e2a0",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/components/Opening/NativeWord.jsx": "1fadf143d6535e288e7a23230f1072e43ab8fdde227386e621ea5818e9132558",
+          "src/data/oasis/bedouinHerds.js": "d68c639b650e6e12f0bcbf0fbc1b60671494d13f5409c4f69b8e6eead7b54ef8",
+          "src/data/oasis/bedouinHerdsPlaces.js": "52e4a856f9bf3e62b4442f8c2bba754385be6a9c3902c3a13739a95a89f0a733",
+          "src/data/oasis/bedouinHerdsDemo.js": "d2147d661dc744392e788d287b169fc4cebab63f2cd07fdbbb69296faa2c6af7",
+          "src/data/oasis/bedouinHerdsCommands.js": "fcb42778a5bcbccca4d3ae4a33400d98131515378f861525fef2a9d129fd565e",
+          "src/data/oasis/bedouinHerdsWork.js": "06ab63231897f09a0124052cbe8eba5cd8e213f246bde1e647d699d609fe543f",
+          "src/data/oasis/bedouinHerdsProjection.js": "692581730d61504b753cfc3e20eaf4ec0fe42ae18440c7afbc8e176d32cb1f40",
+          "src/data/oasis/bedouinHerdsCurriculum.js": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+          "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+          "src/data/oasis/journey.js": "e2fb691d7a1059520da8e2487568629a5b8ddd36f468f276e3be6066957ec30f",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "src/data/opening/audioModels.json": "f27b20bd31e5a318a275be5dc85c7898d6d6ea3ce90cbd4c70bac3625f9a1bc4",
+          "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+          "src/game/systems/BedouinHerdsWorkers.js": "1d58764af57b085ed93c62919a71c8433fb250b36e7d8552183fd51461b0b981",
+          "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+          "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+          "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+          "scripts/verify-bedouin-herds-build.mjs": "e916f3b82f5108a9e44b81882d6a92c2530226c9ccee3df7c7a921637b728f12",
+          "scripts/bedouin-herds-public-helpers.mjs": "0c49a313bd0c23e33aea00cd8cb191865430d9376db5a1b591353921d900504f",
+          "public/assets/opening/placements.json": "a45cff0564f89a6a858c97674a1d602c05cecb76422e3fd357bf6bbdf6a4093c",
+          "src/data/opening/trialHistory.js": "8c0d9e9458192a1d3b339b53a11b5acd2418472a818c3de978dad9bfff0e20e0",
+          "scripts/verify-bedouin-herds.mjs": "56489068bf2d5ae89063c2bf22255d1a0189b9d343701599882e7a3f48778baf",
+          "scripts/bedouin-herds-normal-journey.mjs": "d237ce87fcb04952f371030d6003fe76bf4c9acd54ae29562706ef5ab76e9520",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+          "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+          "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+        },
+        "historicalPublicSourceDifferences": [
+          "src/components/Opening/OpeningWorld.jsx",
+          "src/components/Opening/NativeWord.jsx",
+          "src/data/oasis/bedouinHerds.js",
+          "src/data/oasis/bedouinHerdsPlaces.js",
+          "src/data/oasis/districtTrials.js",
+          "src/data/oasis/journey.js",
+          "src/data/opening/placements.js",
+          "src/data/opening/audioModels.json",
+          "src/game/scenes/OpeningScene.js",
+          "src/store/slices/oasisJourneySlice.js",
+          "src/store/slices/openingSlice.js",
+          "src/store/slices/demoSlice.js",
+          "public/assets/opening/placements.json"
+        ],
+        "currentSourceUnchangedDuringJourney": true,
+        "actualSameProfileWelcomeAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-welcome-reader/trial-state.json",
+        "earlierCampaignAndLetterFixturesInherited": true,
+        "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+        "twelveNewLessonVisitsAndEightEarlierTaughtReuses": true,
+        "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "modality": "read",
+        "variant": "rock",
+        "turns": [
+          {
+            "role": "gate",
+            "turn": 0,
+            "answer": "chBehindRock",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "gate",
+            "turn": 1,
+            "answer": "chWhichMark",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "gate",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "repeat": "chSquareLine",
+            "mode": "selected"
+          },
+          {
+            "role": "gate",
+            "turn": 3,
+            "answer": "chSquareMark",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "gate",
+            "turn": 4,
+            "answer": "chBehindRock",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "scribe",
+            "turn": 0,
+            "answer": "chSameColour",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "scribe",
+            "turn": 1,
+            "answer": "chDifferentMarks",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "scribe",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "repeat": "chBehindRock",
+            "mode": "selected"
+          },
+          {
+            "role": "scribe",
+            "turn": 3,
+            "answer": "chBehindRock",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "supply",
+            "turn": 0,
+            "answer": "chNeedWater",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "supply",
+            "turn": 1,
+            "answer": "chToWater",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "supply",
+            "turn": 2,
+            "answer": "chSquareMark",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "supply",
+            "turn": 3,
+            "answer": "chFollowHerder",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "herder",
+            "turn": 0,
+            "answer": "chHelpFemale",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "herder",
+            "turn": 1,
+            "answer": "chToWater",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "herder",
+            "turn": 2,
+            "answer": "chRepeatFemale",
+            "repeat": "chCanHelp",
+            "mode": "selected"
+          },
+          {
+            "role": "herder",
+            "turn": 3,
+            "answer": "chFollowHerder",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "report",
+            "turn": 0,
+            "answer": "chSquareGroup",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "report",
+            "turn": 1,
+            "answer": "chRepeatFemale",
+            "repeat": "chAtWater",
+            "mode": "selected"
+          },
+          {
+            "role": "report",
+            "turn": 2,
+            "answer": "chHereWater",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "report",
+            "turn": 3,
+            "answer": "chSquareGroup",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          }
+        ],
+        "partialConversationsAndEscortRestored": [
+          {
+            "role": "gate",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "scribe",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "scribe",
+            "turn": 2,
+            "publicBackup": true
+          },
+          {
+            "role": "supply",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "herder",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "phase": "escort",
+            "progress": 35,
+            "resumedProgress": 35,
+            "publicBackup": true
+          },
+          {
+            "phase": "escort",
+            "progress": 51,
+            "resumedProgress": 51,
+            "membersInTwoWorlds": [
+              {
+                "id": "herds-rock-front",
+                "group": "rock",
+                "width": 3,
+                "map": "waterstop",
+                "x": 4,
+                "y": 30,
+                "dir": "right"
+              },
+              {
+                "id": "herds-rock-back",
+                "group": "rock",
+                "width": 3,
+                "map": "grazingroute",
+                "x": 71,
+                "y": 30,
+                "dir": "right"
+              }
+            ],
+            "publicBackup": true
+          },
+          {
+            "role": "report",
+            "turn": 2,
+            "reload": true
+          }
+        ],
+        "work": [
+          {
+            "heldMinute": null,
+            "partialProgress": 35,
+            "splitProgress": 51,
+            "wateredMinute": 2856
+          }
+        ],
+        "shots": [
+          {
+            "id": "chosen-herd-at-water",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-herds-reader/chosen-herd-at-water.png"
+          },
+          {
+            "id": "keeper-note-remembered",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-herds-reader/keeper-note-remembered.png"
+          }
+        ],
+        "failedPromptAndReplyAudioCreateNoProgress": true,
+        "wrongChoicesRecovered": true,
+        "twentyOneCorrectRepliesAndFourRepetitions": true,
+        "fourFamiliarWritesBeforeCurrentHelp": true,
+        "beginnerSelectedRepliesThroughout": false,
+        "actualConservedEscortAndFiniteStock": true,
+        "openPanelHoldsWork": true,
+        "splitWorldBackupAndReload": true,
+        "actualArrivalInspectionAndSeparateReport": true,
+        "fourSupportedComparisons": true,
+        "sixRememberedReturns": true,
+        "changeablePersonalReplyRestAndDiscovery": true,
+        "normalLearningOrSpokenOutcome": false,
+        "storyLearningRecordsUnchanged": true,
+        "reportedPublicBackupRestored": true,
+        "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+        "onePassNoFifthPage": true,
+        "actualCampHerdsRoadGatesAndFarmlandWorkshopReturn": true,
+        "allEarlierJourneysAndFourPagesRetained": true,
+        "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "controlledModelEndsAndRecallClock": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "errors": [],
+        "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+        "releaseReady": false
+      },
+      "taughtRecordCount": 361,
+      "retainedOutputHashes": {
+        "trial-state.json": {
+          "bytes": 217405,
+          "sha256": "3f7bdf4fe0bf58fcf0c27618b1d508aa4ba3cb2997fc6eec1f7e173179d58f45"
+        },
+        "result.json": {
+          "bytes": 10326,
+          "sha256": "ef6bcef3d6a6dd6e3d9cc06bd0964270564588465539aaf3adceabecea816baa"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 3473,
+          "sha256": "692812a6c2c20922323bb29312e903e3beac7282c5e324e6f58d53f18bf07622"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campWelcome",
+        "harvest",
+        "farmWorkshops",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "campaign",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true
+    },
+    {
+      "district": "bedouin-weavers",
+      "profile": "reader",
+      "recordedAt": "2026-10-09T03:41:58.131Z",
+      "terminal": {
+        "ownedHandle": 97564,
+        "exitCode": 0
+      },
+      "sourceRevision": "04244bbe46702b8cad4a5c8bb9985976c50de582",
+      "sourceHashes": {
+        "scripts/verify-bedouin-weavers.mjs": "2931435141cb67e025751255c62bd2677e984236de5b57df27b520552f6451e6",
+        "scripts/bedouin-weavers-normal-journey.mjs": "b49df223f254ca9226cbe4ffd3393fe8554f5355115edb7e835764c646ea567e",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "bedouin-herds",
+        "checkpointSha256": "3f7bdf4fe0bf58fcf0c27618b1d508aa4ba3cb2997fc6eec1f7e173179d58f45"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-bedouin-weavers-reader/trial-state.json",
+        "bytes": 234039,
+        "sha256": "2886f663cd35c0443161b1b1d353dacc45a463c14790d67c90b64d45fbbade6a"
+      },
+      "resultSha256": "1ac6d8e40ea102671a93d5015a84558a3e3118c8f0ce50ba57258217ce016e2d",
+      "result": {
+        "browser": "Firefox",
+        "profile": "reader",
+        "sourceHashes": {
+          "scripts/verify-bedouin-weavers-build.mjs": "e864e3d81df333ae0dd07bdee370fb1d7d9b47c09a60055eeed80e11db5752b3",
+          "scripts/bedouin-weavers-public-helpers.mjs": "dac9abaccfe6ce78ee57d37074f2891bdb74a1be1194b59af90649d98d35f664",
+          "src/components/Opening/BedouinWeaversMoment.jsx": "ff345ebffbb4f845b5e86bb42e83e5159ddc01b6add65ebf37f95b23bc338c62",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/components/Opening/NativeWord.jsx": "1fadf143d6535e288e7a23230f1072e43ab8fdde227386e621ea5818e9132558",
+          "src/data/oasis/bedouinWeavers.js": "d1c9c6f41528bb01a95e44e786f7f374d432b342ff76991c3e70121cfc45670f",
+          "src/data/oasis/bedouinWeaversDemo.js": "053c7b45f8a8d13188e7b1e60a4579a947ad267b9b213643528b402fd6215136",
+          "src/data/oasis/bedouinWeaversWork.js": "2dd269e16f4c548c167e72e53e78eaf475e7cede2b441c3760e99db383b209cc",
+          "src/data/oasis/bedouinWeaversCommands.js": "4fc3ee629e9413798a7bcb05ed255327ce10554a7c2ac9d87273877604c4fdcf",
+          "src/data/oasis/bedouinHerdsPlaces.js": "52e4a856f9bf3e62b4442f8c2bba754385be6a9c3902c3a13739a95a89f0a733",
+          "src/game/systems/BedouinWeaversWorkers.js": "6ca0d91ee48fb935d053e2e755a6828dfd3ec9d8842838a66f8439adefd73c11",
+          "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+          "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+          "src/data/opening/trialHistory.js": "8c0d9e9458192a1d3b339b53a11b5acd2418472a818c3de978dad9bfff0e20e0",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "public/assets/opening/placements.json": "a45cff0564f89a6a858c97674a1d602c05cecb76422e3fd357bf6bbdf6a4093c",
+          "scripts/verify-bedouin-weavers.mjs": "2931435141cb67e025751255c62bd2677e984236de5b57df27b520552f6451e6",
+          "scripts/bedouin-weavers-normal-journey.mjs": "b49df223f254ca9226cbe4ffd3393fe8554f5355115edb7e835764c646ea567e",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+          "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+          "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+        },
+        "currentPublicRuntimeProof": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
+        "actualSameProfileHerdsAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-herds-reader/trial-state.json",
+        "earlierCampaignAndLetterFixturesInherited": true,
+        "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+        "twelveNewLessonVisitsAndEightEarlierTaughtReuses": true,
+        "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "modality": "read",
+        "variant": "checks",
+        "turns": [
+          {
+            "role": "order",
+            "turn": 0,
+            "answer": "cwWantSquares",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "order",
+            "turn": 1,
+            "answer": "cwWantCotton",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "order",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "repeat": "cwRedDye",
+            "mode": "selected"
+          },
+          {
+            "role": "order",
+            "turn": 3,
+            "answer": "cwWantRed",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "order",
+            "turn": 4,
+            "answer": "cwWantSquares",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "pattern",
+            "turn": 0,
+            "answer": "cwThin",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "pattern",
+            "turn": 1,
+            "answer": "cwNarrow",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "pattern",
+            "turn": 2,
+            "answer": "wvRepeatFemale",
+            "repeat": "cwThin",
+            "mode": "selected"
+          },
+          {
+            "role": "pattern",
+            "turn": 3,
+            "answer": "cwThin",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "thread",
+            "turn": 0,
+            "answer": "cwWantCotton",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "thread",
+            "turn": 1,
+            "answer": "cwLessThread",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "thread",
+            "turn": 2,
+            "answer": "cwNeedThread",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "thread",
+            "turn": 3,
+            "answer": "cwWantCotton",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "dyer",
+            "turn": 0,
+            "answer": "cwWantRed",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "dyer",
+            "turn": 1,
+            "answer": "wvRepeatFemale",
+            "repeat": "cwRedDye",
+            "mode": "selected"
+          },
+          {
+            "role": "dyer",
+            "turn": 2,
+            "answer": "cwNeedDye",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "dyer",
+            "turn": 3,
+            "answer": "cwWantRed",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "weaver",
+            "turn": 0,
+            "answer": "cwAtLoom",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "weaver",
+            "turn": 1,
+            "answer": "wvReady",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "weaver",
+            "turn": 2,
+            "answer": "wvRepeatFemale",
+            "repeat": "cwCanMake",
+            "mode": "selected"
+          },
+          {
+            "role": "weaver",
+            "turn": 3,
+            "answer": "cwWantSquares",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "role": "report",
+            "turn": 0,
+            "answer": "cwRedCloth",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "report",
+            "turn": 1,
+            "answer": "dpRepeat",
+            "repeat": "cwRedCloth",
+            "mode": "selected"
+          },
+          {
+            "role": "report",
+            "turn": 2,
+            "answer": "cwClothDry",
+            "repeat": null,
+            "mode": "selected"
+          },
+          {
+            "role": "report",
+            "turn": 3,
+            "answer": "cwWantSquares",
+            "repeat": null,
+            "mode": "written",
+            "supportBeforeWritten": false
+          }
+        ],
+        "restores": [
+          {
+            "role": "order",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "pattern",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "thread",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "thread",
+            "turn": 2,
+            "publicBackup": true
+          },
+          {
+            "role": "dyer",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "role": "weaver",
+            "turn": 2,
+            "reload": true
+          },
+          {
+            "phase": "weave",
+            "progress": 3,
+            "resumedProgress": 3,
+            "publicBackup": true
+          },
+          {
+            "role": "report",
+            "turn": 2,
+            "reload": true
+          }
+        ],
+        "stock": {
+          "wool": 2,
+          "cotton": 1,
+          "red": 1,
+          "blue": 2
+        },
+        "shots": [
+          {
+            "id": "actual-finished-court-display",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-weavers-reader/actual-finished-court-display.png"
+          },
+          {
+            "id": "finished-request-remembered",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-weavers-reader/finished-request-remembered.png"
+          }
+        ],
+        "changedRequestRetainsTwoOriginalAttempts": true,
+        "failedPromptAndReplyAudioCreateNoProgress": true,
+        "wrongChoicesRecovered": true,
+        "twentyFiveCurrentCorrectRepliesAndFiveRepetitions": true,
+        "sixFamiliarWritesBeforeCurrentHelp": true,
+        "beginnerSelectedRepliesThroughout": false,
+        "actualConservedProductionAndFiniteStock": true,
+        "openPanelHoldsWork": true,
+        "partialLoomPublicBackupAndReload": true,
+        "actualArrivalInspectionAndSeparateReport": true,
+        "fiveSupportedComparisons": true,
+        "sixRememberedReturns": true,
+        "changeablePersonalReplyRestAndDiscovery": true,
+        "normalLearningOrSpokenOutcome": false,
+        "storyLearningRecordsUnchanged": true,
+        "reportedPublicBackupRestored": true,
+        "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+        "onePassNoFifthPage": true,
+        "actualWeaversRoadGatesAndFarmlandWorkshopReturn": true,
+        "allEarlierJourneysAndFourPagesRetained": true,
+        "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "controlledModelEndsAndRecallClock": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "errors": [],
+        "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+        "releaseReady": false
+      },
+      "taughtRecordCount": 373,
+      "retainedOutputHashes": {
+        "trial-state.json": {
+          "bytes": 234039,
+          "sha256": "2886f663cd35c0443161b1b1d353dacc45a463c14790d67c90b64d45fbbade6a"
+        },
+        "result.json": {
+          "bytes": 9151,
+          "sha256": "1ac6d8e40ea102671a93d5015a84558a3e3118c8f0ce50ba57258217ce016e2d"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 3576,
+          "sha256": "6255b7082150bc5acc20f6b36233c7142a6d60319fce71dc75996872179d0a3c"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campHerds",
+        "campWelcome",
+        "harvest",
+        "farmWorkshops",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "campaign",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true
     }
   ],
   "currentRuntime": {

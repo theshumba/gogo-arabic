@@ -3,6 +3,8 @@ import { configureStore } from '@reduxjs/toolkit';
 import openingReducer, { hearOpeningWord, teachOpeningWord, answerOpeningWord, setOpeningFact, startOpeningTrial, answerOpeningTrial, recordOpeningExchange, recordOpeningVoice } from '../../store/slices/openingSlice.js';
 import { DISTRICT, openingProgress, openingDueWords, nextOpeningLetter } from '../opening/learning.js';
 import { createDemoGuard } from '../../store/demoGuard.js';
+import { NATIVE_TRIALS } from '../oasis/districtTrials.js';
+import { buildBackup, readBackup } from '../../services/saveManager.js';
 
 const origin = 1700000000000;
 function newStore(demo = false) { return configureStore({ reducer: { opening: openingReducer }, middleware: (defaults) => defaults().concat(createDemoGuard(demo)) }); }
@@ -69,6 +71,39 @@ describe('opening learning evidence', () => {
     store.dispatch(answerOpeningTrial({ id: DISTRICT.words[15], token: 'duplicate', correct: true, at: origin + 55000 }));
     expect(store.getState().opening.trialHistory).toHaveLength(1);
     expect(openingReducer(JSON.parse(JSON.stringify(store.getState().opening)), { type: 'rehydrated' }).trial.status).toBe('passed');
+  });
+  it('retains the first eight district passes when a ninth trial completes and the backup is restored', () => {
+    const state = structuredClone(prepared().getState().opening);
+    const previous = Object.keys(NATIVE_TRIALS).filter(id => id !== 'village').slice(0, 8).map((district, i) => ({ id: `earlier-pass-${i}`, district, status: 'passed', missed: [], completedAt: origin - 100 + i }));
+    state.trialHistory = previous;
+    let next = openingReducer(state, startOpeningTrial({ words: DISTRICT.words, token: 'ninth-pass', calm: true, at: origin + 51000 }));
+    for (const [i, id] of DISTRICT.words.entries()) next = openingReducer(next, answerOpeningTrial({ id, correct: true, token: `ninth:${id}`, at: origin + 52000 + i }));
+    expect(next.trialHistory).toHaveLength(9);
+    expect(next.trialHistory.slice(0, 8)).toEqual(previous);
+    expect(next.trialHistory.at(-1)).toMatchObject({ id: 'ninth-pass', district: 'village', status: 'passed' });
+    expect(readBackup(buildBackup({ opening: next })).data.opening.trialHistory).toEqual(next.trialHistory);
+  });
+  it('keeps successful district evidence while limiting recent failed attempts', () => {
+    const state = structuredClone(prepared().getState().opening);
+    const previous = [{ id: 'original-pass', district: 'souk', status: 'passed', missed: [], completedAt: origin - 100 }];
+    const failed = Array.from({ length: 12 }, (_, i) => ({ id: `old-failure-${i}`, district: 'village', status: 'not-yet', missed: [DISTRICT.words[0]], completedAt: origin - 90 + i }));
+    state.trialHistory = [...previous, ...failed];
+    let next = openingReducer(state, startOpeningTrial({ words: DISTRICT.words, token: 'new-failure', calm: true, at: origin + 51000 }));
+    for (const [i, id] of DISTRICT.words.entries()) next = openingReducer(next, answerOpeningTrial({ id, correct: i !== 0, token: `failed:${id}`, at: origin + 52000 + i }));
+    expect(next.trialHistory.filter(r => r.status === 'passed')).toEqual(previous);
+    expect(next.trialHistory.filter(r => r.status === 'not-yet').map(r => r.id)).toEqual(['old-failure-5', 'old-failure-6', 'old-failure-7', 'old-failure-8', 'old-failure-9', 'old-failure-10', 'old-failure-11', 'new-failure']);
+    expect(next.trialHistory).toHaveLength(9);
+  });
+  it('keeps each original district pass without accumulating unlimited successful retakes', () => {
+    const state = structuredClone(prepared().getState().opening);
+    const originals = Object.keys(NATIVE_TRIALS).map((district, i) => ({ id: `original-${district}`, district, status: 'passed', missed: [], completedAt: origin - 200 + i }));
+    const retakes = Array.from({ length: 12 }, (_, i) => ({ id: `retake-${i}`, district: 'village', status: 'passed', missed: [], completedAt: origin - 90 + i }));
+    state.trialHistory = [...originals, ...retakes];
+    let next = openingReducer(state, startOpeningTrial({ words: DISTRICT.words, token: 'latest-retake', calm: true, at: origin + 51000 }));
+    for (const [i, id] of DISTRICT.words.entries()) next = openingReducer(next, answerOpeningTrial({ id, correct: true, token: `retake:${id}`, at: origin + 52000 + i }));
+    expect(next.trialHistory.filter(r => r.id.startsWith('original-'))).toEqual(originals);
+    expect(next.trialHistory.filter(r => !r.id.startsWith('original-')).map(r => r.id)).toEqual(['retake-5', 'retake-6', 'retake-7', 'retake-8', 'retake-9', 'retake-10', 'retake-11', 'latest-retake']);
+    expect(next.trialHistory.length).toBe(originals.length + 8);
   });
   it('does not pass a revealed trial answer or change the perfect-answer rule', () => {
     const store = prepared(); store.dispatch(startOpeningTrial({ words: DISTRICT.words, token: 'assisted', calm: true, at: origin + 51000 }));

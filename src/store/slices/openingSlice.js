@@ -3,6 +3,7 @@ import { freshOpeningLearning, WORDS, LETTERS, openingProgress, applyOpeningAnsw
 import { importOpeningExperiment } from '../../data/opening/import.js';
 import { NATIVE_TRIALS } from '../../data/oasis/districtTrials.js';
 import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
+import { retainOpeningTrialHistory } from '../../data/opening/trialHistory.js';
 
 const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(), reducers: {
   startOpening(state) { state.started = true; },
@@ -110,7 +111,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
     if (trial.index === trial.words.length) {
       trial.status = trial.missed.length ? 'not-yet' : 'passed';
       if (trial.status === 'passed') state.facts[NATIVE_TRIALS[trial.district || 'village'].fact] = true;
-      state.trialHistory = [...state.trialHistory, { id: trial.id, district: trial.district || 'village', status: trial.status, missed: trial.missed, completedAt: payload.at }].slice(-8);
+      state.trialHistory = retainOpeningTrialHistory(state.trialHistory, { id: trial.id, district: trial.district || 'village', status: trial.status, missed: trial.missed, completedAt: payload.at });
     }
   },
   leaveOpeningTrial(state) { if (state.trial?.status !== 'active') state.trial = null; },

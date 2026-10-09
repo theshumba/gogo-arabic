@@ -2,12 +2,13 @@ import {firefox} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
 import {bedouinWeaversProduction} from './bedouin-weavers-public-helpers.mjs';
 import {publicCampCameraPortal} from './bedouin-welcome-camera-public-portals.mjs';
 import {bedouinWeaversConversation,bedouinWeaversTurn,bedouinWeaversReadings,validateBedouinWeavers} from '../src/data/oasis/bedouinWeavers.js';
 
 const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3166/gogo-arabic';
-const out='/tmp/gogo-bedouin-weavers-public';
+const out=process.env.GOGO_WEAVERS_PUBLIC_OUT||fileURLToPath(new URL('../.local/complete-game-evidence/gogo-bedouin-weavers-public-trial-history/',import.meta.url));
 await fs.mkdir(out,{recursive:true});
 const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true}});
 const page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],responses=[];
@@ -102,7 +103,7 @@ try{
  const previous=await world.journey();await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset Weavers',exact:true}).click();await ready();assert.equal((await entry()).phase,'idle');for(const [key,value]of Object.entries(previous))if(key!=='campWeavers')assert.deepEqual((await world.journey())[key],value);assert.equal((await world.opening()).facts.campWeaversPassed,undefined);
  await preset('remembered','checks');await world.travel('weaverscourt');await world.approach('munimcoordinator',true);const before=await entry();await dialog().locator('[data-weavers-check="work"]').getByRole('button',{name:'Skip practice',exact:true}).click();await back();const after=await entry();assert.equal(after.reported,true);assert.deepEqual(after.work.stock,before.work.stock);assert.deepEqual(after.readings,before.readings);
  assert.deepEqual(await page.evaluate(()=>Object.fromEntries(Object.keys(localStorage).filter(k=>!k.startsWith('gogo-demo:')).map(k=>[k,localStorage.getItem(k)]))),normal);assert.deepEqual(errors,[]);assert.deepEqual(failed,[]);assert(responses.every(s=>s===200||s===304));
- const paths=['scripts/verify-bedouin-weavers-build.mjs','scripts/bedouin-weavers-public-helpers.mjs','src/components/Opening/BedouinWeaversMoment.jsx','src/data/oasis/bedouinWeavers.js','src/data/oasis/bedouinWeaversDemo.js','src/data/oasis/bedouinWeaversWork.js','src/data/oasis/bedouinWeaversCommands.js','src/game/systems/BedouinWeaversWorkers.js','src/game/scenes/OpeningScene.js','src/data/opening/placements.js','public/assets/opening/placements.json'];
+ const paths=['scripts/verify-bedouin-weavers-build.mjs','scripts/bedouin-weavers-public-helpers.mjs','src/components/Opening/BedouinWeaversMoment.jsx','src/components/Opening/OpeningWorld.jsx','src/components/Opening/NativeWord.jsx','src/data/oasis/bedouinWeavers.js','src/data/oasis/bedouinWeaversDemo.js','src/data/oasis/bedouinWeaversWork.js','src/data/oasis/bedouinWeaversCommands.js','src/data/oasis/bedouinHerdsPlaces.js','src/game/systems/BedouinWeaversWorkers.js','src/game/scenes/OpeningScene.js','src/store/slices/openingSlice.js','src/data/opening/trialHistory.js','src/data/opening/placements.js','public/assets/opening/placements.json'];
  const sourceHashes=Object.fromEntries(await Promise.all(paths.map(async p=>[p,createHash('sha256').update(await fs.readFile(p)).digest('hex')])));
  const result={browser:'Firefox',canvas:true,publicBuild:true,buildVersion:build.version,precacheFiles:build.files.length,developmentHooksAbsent:true,journeys,scopedResetPreservesEarlierJourney:true,lateSkipDoesNotRegress:true,physicalHerdsRoadReturnAndReload:true,normalLocalStorageUnchanged:true,normalIndexedDBPreservation:'not exercised',actualMutedMediaAtFourTimesSpeed:true,clock:'Unmodified public world clock, one real second per local minute',requests:responses.length,errors,failed,sourceHashes,normalJourneys:0,humanLanguageAudioSceneLearnerDurationTransfer:'pending',releaseReady:false};
  await fs.writeFile(out+'/result.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({build:build.version,journeys:journeys.length,turns:journeys.map(j=>j.turns.length),requests:responses.length,errors,failed}));

@@ -1,0 +1,155 @@
+{
+  "ownedBrowserHandle": 67525,
+  "browserExit": 0,
+  "preservationCheck": "failed",
+  "rootCause": "openingSlice answerOpeningTrial truncated all completed records with slice(-8).",
+  "priorHistory": [
+    {
+      "id": "d5197f5e-97b2-47f4-a447-82f7be890078",
+      "district": "farmVillage",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700000120000
+    },
+    {
+      "id": "f63f68f1-a226-4c8e-bcf9-77acf205864c",
+      "district": "canal",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700000420000
+    },
+    {
+      "id": "9cbbe6e8-8b6a-48b1-8525-76a609968fae",
+      "district": "orchard",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700000720000
+    },
+    {
+      "id": "b0bee692-b6e5-411f-8543-59a6b7a1367a",
+      "district": "animalCare",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001020000
+    },
+    {
+      "id": "63932eef-085c-4847-ac6d-64e794c0db08",
+      "district": "farmWorkshops",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001220000
+    },
+    {
+      "id": "5190ef07-7be8-415f-8a25-508919f665c0",
+      "district": "harvest",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001420000
+    },
+    {
+      "id": "4a7a6edd-adf9-4a1e-bd22-31b444a3eae1",
+      "district": "farmlandMaster",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001540000
+    },
+    {
+      "id": "f9a27c08-be2c-4bb2-bf55-ae64a3655139",
+      "district": "campWelcome",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001720000
+    }
+  ],
+  "actualHistory": [
+    {
+      "id": "f63f68f1-a226-4c8e-bcf9-77acf205864c",
+      "district": "canal",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700000420000
+    },
+    {
+      "id": "9cbbe6e8-8b6a-48b1-8525-76a609968fae",
+      "district": "orchard",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700000720000
+    },
+    {
+      "id": "b0bee692-b6e5-411f-8543-59a6b7a1367a",
+      "district": "animalCare",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001020000
+    },
+    {
+      "id": "63932eef-085c-4847-ac6d-64e794c0db08",
+      "district": "farmWorkshops",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001220000
+    },
+    {
+      "id": "5190ef07-7be8-415f-8a25-508919f665c0",
+      "district": "harvest",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001420000
+    },
+    {
+      "id": "4a7a6edd-adf9-4a1e-bd22-31b444a3eae1",
+      "district": "farmlandMaster",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001540000
+    },
+    {
+      "id": "f9a27c08-be2c-4bb2-bf55-ae64a3655139",
+      "district": "campWelcome",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001720000
+    },
+    {
+      "id": "aad5788d-21ae-4eec-a095-8394201c1633",
+      "district": "campHerds",
+      "status": "passed",
+      "missed": [],
+      "completedAt": 1700001960000
+    }
+  ],
+  "oldFarmPassFactRetained": true,
+  "rawPreFixDirectory": ".local/complete-game-evidence/trial-history-fix/reader-herds-before-fix",
+  "publicSourceSnapshot": {
+    "src/components/Opening/BedouinHerdsMoment.jsx": "bd55a12eca5e188c505863aec2e94fc221ee0df37c15ca42c4dfc5fadf79e2a0",
+    "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+    "src/components/Opening/NativeWord.jsx": "1fadf143d6535e288e7a23230f1072e43ab8fdde227386e621ea5818e9132558",
+    "src/data/oasis/bedouinHerds.js": "d68c639b650e6e12f0bcbf0fbc1b60671494d13f5409c4f69b8e6eead7b54ef8",
+    "src/data/oasis/bedouinHerdsPlaces.js": "52e4a856f9bf3e62b4442f8c2bba754385be6a9c3902c3a13739a95a89f0a733",
+    "src/data/oasis/bedouinHerdsDemo.js": "d2147d661dc744392e788d287b169fc4cebab63f2cd07fdbbb69296faa2c6af7",
+    "src/data/oasis/bedouinHerdsCommands.js": "fcb42778a5bcbccca4d3ae4a33400d98131515378f861525fef2a9d129fd565e",
+    "src/data/oasis/bedouinHerdsWork.js": "06ab63231897f09a0124052cbe8eba5cd8e213f246bde1e647d699d609fe543f",
+    "src/data/oasis/bedouinHerdsProjection.js": "692581730d61504b753cfc3e20eaf4ec0fe42ae18440c7afbc8e176d32cb1f40",
+    "src/data/oasis/bedouinHerdsCurriculum.js": "5042da2347bd63feb715555cd223a0a0f26ce748798205f4ed4dda325885bda9",
+    "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+    "src/data/oasis/journey.js": "e2fb691d7a1059520da8e2487568629a5b8ddd36f468f276e3be6066957ec30f",
+    "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+    "src/data/opening/audioModels.json": "f27b20bd31e5a318a275be5dc85c7898d6d6ea3ce90cbd4c70bac3625f9a1bc4",
+    "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+    "src/game/systems/BedouinHerdsWorkers.js": "1d58764af57b085ed93c62919a71c8433fb250b36e7d8552183fd51461b0b981",
+    "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+    "src/store/slices/openingSlice.js": "59c3af12cefaa5d85772d5f375cca2307dd1f6a79b75b4c8d328cb6e3feb78a4",
+    "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+    "scripts/verify-bedouin-herds-build.mjs": "e916f3b82f5108a9e44b81882d6a92c2530226c9ccee3df7c7a921637b728f12",
+    "scripts/bedouin-herds-public-helpers.mjs": "0c49a313bd0c23e33aea00cd8cb191865430d9376db5a1b591353921d900504f",
+    "public/assets/opening/placements.json": "a45cff0564f89a6a858c97674a1d602c05cecb76422e3fd357bf6bbdf6a4093c",
+    "scripts/verify-bedouin-herds.mjs": "95fbd8c81501cf57773d2ace434412cb85c86a1572d5612daebe3f6767c9e48f",
+    "scripts/bedouin-herds-normal-journey.mjs": "d237ce87fcb04952f371030d6003fe76bf4c9acd54ae29562706ef5ab76e9520",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+    "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+  },
+  "humanReview": "pending",
+  "releaseReady": false
+}

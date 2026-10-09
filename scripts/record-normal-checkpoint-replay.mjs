@@ -45,6 +45,20 @@ const sourceHashes={};for(const file of sourcePaths)sourceHashes[file]=hash(awai
 const entry={district,profile,recordedAt:new Date().toISOString(),terminal:{ownedHandle:Number(handle),exitCode:0},sourceRevision:execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),sourceHashes,
  predecessor:prior?{district:prior.district,checkpointSha256:prior.checkpoint.sha256}:null,
  checkpoint:{path:path.relative(process.cwd(),statePath),bytes:stateBytes.length,sha256:hash(stateBytes)},resultSha256:hash(resultBytes),result};
+entry.taughtRecordCount=Object.values(state.opening.words).filter(w=>w.taughtAt).length;
+entry.retainedOutputHashes={};
+for(const file of [path.basename(statePath),'result.json','exit-code.txt','terminal.log']){
+ try{const bytes=await fs.readFile(path.join(out,file));entry.retainedOutputHashes[file]={bytes:bytes.length,sha256:hash(bytes)};}catch(e){if(e.code!=='ENOENT'||file!=='terminal.log')throw e;}
+}
+if(prior){
+ const earlier=JSON.parse(await fs.readFile(path.resolve(prior.checkpoint.path)));
+ const ownLeaf={'canal-junction':'water',orchard:'orchard','animal-care':'animalCare','farm-workshops':'farmWorkshops',harvest:'harvest','farmland-scholar':'campaign','bedouin-welcome':'campWelcome','bedouin-herds':'campHerds','bedouin-weavers':'campWeavers'}[district];
+ entry.earlierJourneyLeavesPreserved=[];
+ for(const[k,v]of Object.entries(earlier.oasisJourney))if(k!==ownLeaf){assert.deepEqual(state.oasisJourney[k],v,k);entry.earlierJourneyLeavesPreserved.push(k);}
+ assert.deepEqual(state.opening.letters,earlier.opening.letters);
+ assert.deepEqual(state.opening.trialHistory.slice(0,earlier.opening.trialHistory.length),earlier.opening.trialHistory);
+ entry.earlierLettersAndTrialHistoryPreserved=true;
+}
 const existing=proof.stages.findIndex(s=>s.district===district&&s.profile===profile);
 assert(existing<0,'Keep earlier replay evidence; do not silently replace a completed run.');
 proof.stages.push(entry);await fs.writeFile(proofPath,JSON.stringify(proof,null,2)+'\n');

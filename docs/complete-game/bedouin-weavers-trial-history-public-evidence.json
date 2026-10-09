@@ -1,0 +1,2397 @@
+{
+  "browser": "Firefox",
+  "canvas": true,
+  "publicBuild": true,
+  "buildVersion": "bca9faee3872",
+  "precacheFiles": 4342,
+  "developmentHooksAbsent": true,
+  "journeys": [
+    {
+      "variant": "stripes",
+      "turns": [
+        {
+          "role": "order",
+          "turn": 0,
+          "answer": "cwWantLines",
+          "repeat": null
+        },
+        {
+          "role": "order",
+          "turn": 1,
+          "answer": "cwWantWool",
+          "repeat": null
+        },
+        {
+          "role": "order",
+          "turn": 2,
+          "answer": "dpRepeat",
+          "repeat": "cwBlueDye"
+        },
+        {
+          "role": "order",
+          "turn": 3,
+          "answer": "cwWantBlue",
+          "repeat": null
+        },
+        {
+          "role": "order",
+          "turn": 4,
+          "answer": "cwWantLines",
+          "repeat": null
+        },
+        {
+          "role": "pattern",
+          "turn": 0,
+          "answer": "cwThick",
+          "repeat": null
+        },
+        {
+          "role": "pattern",
+          "turn": 1,
+          "answer": "cwWide",
+          "repeat": null
+        },
+        {
+          "role": "pattern",
+          "turn": 2,
+          "answer": "wvRepeatFemale",
+          "repeat": "cwThick"
+        },
+        {
+          "role": "pattern",
+          "turn": 3,
+          "answer": "cwThick",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 0,
+          "answer": "cwWantWool",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 1,
+          "answer": "cwMoreThread",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 2,
+          "answer": "cwNeedThread",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 3,
+          "answer": "cwWantWool",
+          "repeat": null
+        },
+        {
+          "role": "dyer",
+          "turn": 0,
+          "answer": "cwWantBlue",
+          "repeat": null
+        },
+        {
+          "role": "dyer",
+          "turn": 1,
+          "answer": "wvRepeatFemale",
+          "repeat": "cwBlueDye"
+        },
+        {
+          "role": "dyer",
+          "turn": 2,
+          "answer": "cwNeedDye",
+          "repeat": null
+        },
+        {
+          "role": "dyer",
+          "turn": 3,
+          "answer": "cwWantBlue",
+          "repeat": null
+        },
+        {
+          "role": "weaver",
+          "turn": 0,
+          "answer": "cwAtLoom",
+          "repeat": null
+        },
+        {
+          "role": "weaver",
+          "turn": 1,
+          "answer": "wvReady",
+          "repeat": null
+        },
+        {
+          "role": "weaver",
+          "turn": 2,
+          "answer": "wvRepeatFemale",
+          "repeat": "cwCanMake"
+        },
+        {
+          "role": "weaver",
+          "turn": 3,
+          "answer": "cwWantLines",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 0,
+          "answer": "cwBlueCloth",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 1,
+          "answer": "dpRepeat",
+          "repeat": "cwBlueCloth"
+        },
+        {
+          "role": "report",
+          "turn": 2,
+          "answer": "cwClothDry",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 3,
+          "answer": "cwWantLines",
+          "repeat": null
+        }
+      ],
+      "workSamples": [
+        {
+          "elapsedMs": 71855,
+          "version": 1,
+          "phase": "fetch-thread",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 49,
+            "y": 19,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 0,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 73901,
+          "version": 1,
+          "phase": "fetch-thread",
+          "design": "stripes",
+          "maker": {
+            "map": "clothshelter",
+            "x": 12,
+            "y": 18,
+            "dir": "left"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 0,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 76967,
+          "version": 1,
+          "phase": "thread-return",
+          "design": "stripes",
+          "maker": {
+            "map": "clothshelter",
+            "x": 10,
+            "y": 9,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 1,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": "thread",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 81048,
+          "version": 1,
+          "phase": "thread-return",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 49,
+            "y": 14,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 1,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": "thread",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 90238,
+          "version": 1,
+          "phase": "fetch-thread",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 20,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 1,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 99421,
+          "version": 1,
+          "phase": "fetch-thread",
+          "design": "stripes",
+          "maker": {
+            "map": "clothshelter",
+            "x": 11,
+            "y": 17,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 1,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 102484,
+          "version": 1,
+          "phase": "thread-return",
+          "design": "stripes",
+          "maker": {
+            "map": "clothshelter",
+            "x": 10,
+            "y": 11,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": "thread",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 106569,
+          "version": 1,
+          "phase": "thread-return",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 49,
+            "y": 16,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": "thread",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 114717,
+          "version": 1,
+          "phase": "fetch-dye",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 119816,
+          "version": 1,
+          "phase": "fetch-dye",
+          "design": "stripes",
+          "maker": {
+            "map": "dyestore",
+            "x": 11,
+            "y": 17,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 122877,
+          "version": 1,
+          "phase": "dye-return",
+          "design": "stripes",
+          "maker": {
+            "map": "dyestore",
+            "x": 11,
+            "y": 12,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 0
+          },
+          "cargo": "dye",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 125939,
+          "version": 1,
+          "phase": "dye-return",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 21,
+            "y": 14,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 0
+          },
+          "cargo": "dye",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 130028,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": 431,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 131051,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 1,
+          "dryProgress": 0,
+          "workMinute": 432,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 132074,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 2,
+          "dryProgress": 0,
+          "workMinute": 433,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 133096,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 3,
+          "dryProgress": 0,
+          "workMinute": 434,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 136589,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 4,
+          "dryProgress": 0,
+          "workMinute": 435,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 137611,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 5,
+          "dryProgress": 0,
+          "workMinute": 436,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 138633,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 6,
+          "dryProgress": 0,
+          "workMinute": 437,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 139651,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 7,
+          "dryProgress": 0,
+          "workMinute": 438,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 140673,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 8,
+          "dryProgress": 0,
+          "workMinute": 439,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 141696,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 9,
+          "dryProgress": 0,
+          "workMinute": 440,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 142718,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 10,
+          "dryProgress": 0,
+          "workMinute": 441,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 143731,
+          "version": 1,
+          "phase": "weave",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 11,
+          "dryProgress": 0,
+          "workMinute": 442,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 144751,
+          "version": 1,
+          "phase": "carry-cloth",
+          "design": "stripes",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 23,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": "cloth",
+          "progress": 12,
+          "dryProgress": 0,
+          "workMinute": 443,
+          "dryMinute": null,
+          "output": "carried",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 155976,
+          "version": 1,
+          "phase": "carry-cloth",
+          "design": "stripes",
+          "maker": {
+            "map": "dyerslane",
+            "x": 7,
+            "y": 25,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": "cloth",
+          "progress": 12,
+          "dryProgress": 0,
+          "workMinute": 443,
+          "dryMinute": null,
+          "output": "carried",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 163120,
+          "version": 1,
+          "phase": "drying",
+          "design": "stripes",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 0,
+          "workMinute": 443,
+          "dryMinute": 461,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 164143,
+          "version": 1,
+          "phase": "drying",
+          "design": "stripes",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 1,
+          "workMinute": 443,
+          "dryMinute": 462,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 165163,
+          "version": 1,
+          "phase": "drying",
+          "design": "stripes",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 2,
+          "workMinute": 443,
+          "dryMinute": 463,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 166183,
+          "version": 1,
+          "phase": "drying",
+          "design": "stripes",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 3,
+          "workMinute": 443,
+          "dryMinute": 464,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 167204,
+          "version": 1,
+          "phase": "await-inspection",
+          "design": "stripes",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 0,
+            "cotton": 2,
+            "red": 2,
+            "blue": 1
+          },
+          "taken": {
+            "thread": 2,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 2,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 4,
+          "workMinute": 443,
+          "dryMinute": 465,
+          "output": "dry",
+          "inspected": false,
+          "reported": false
+        }
+      ],
+      "midTaskReload": {
+        "phase": "weave",
+        "progress": 3,
+        "maker": {
+          "map": "weaverscourt",
+          "x": 27,
+          "y": 22,
+          "dir": "right"
+        },
+        "stock": {
+          "wool": 0,
+          "cotton": 2,
+          "red": 2,
+          "blue": 1
+        }
+      },
+      "panelHoldsWork": true,
+      "stock": {
+        "wool": 0,
+        "cotton": 2,
+        "red": 2,
+        "blue": 1
+      },
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host",
+        "coordinator"
+      ],
+      "elapsedMs": 254322,
+      "normalLearningOrSpeech": false
+    },
+    {
+      "variant": "checks",
+      "turns": [
+        {
+          "role": "order",
+          "turn": 0,
+          "answer": "cwWantSquares",
+          "repeat": null
+        },
+        {
+          "role": "order",
+          "turn": 1,
+          "answer": "cwWantCotton",
+          "repeat": null
+        },
+        {
+          "role": "order",
+          "turn": 2,
+          "answer": "dpRepeat",
+          "repeat": "cwRedDye"
+        },
+        {
+          "role": "order",
+          "turn": 3,
+          "answer": "cwWantRed",
+          "repeat": null
+        },
+        {
+          "role": "order",
+          "turn": 4,
+          "answer": "cwWantSquares",
+          "repeat": null
+        },
+        {
+          "role": "pattern",
+          "turn": 0,
+          "answer": "cwThin",
+          "repeat": null
+        },
+        {
+          "role": "pattern",
+          "turn": 1,
+          "answer": "cwNarrow",
+          "repeat": null
+        },
+        {
+          "role": "pattern",
+          "turn": 2,
+          "answer": "wvRepeatFemale",
+          "repeat": "cwThin"
+        },
+        {
+          "role": "pattern",
+          "turn": 3,
+          "answer": "cwThin",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 0,
+          "answer": "cwWantCotton",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 1,
+          "answer": "cwLessThread",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 2,
+          "answer": "cwNeedThread",
+          "repeat": null
+        },
+        {
+          "role": "thread",
+          "turn": 3,
+          "answer": "cwWantCotton",
+          "repeat": null
+        },
+        {
+          "role": "dyer",
+          "turn": 0,
+          "answer": "cwWantRed",
+          "repeat": null
+        },
+        {
+          "role": "dyer",
+          "turn": 1,
+          "answer": "wvRepeatFemale",
+          "repeat": "cwRedDye"
+        },
+        {
+          "role": "dyer",
+          "turn": 2,
+          "answer": "cwNeedDye",
+          "repeat": null
+        },
+        {
+          "role": "dyer",
+          "turn": 3,
+          "answer": "cwWantRed",
+          "repeat": null
+        },
+        {
+          "role": "weaver",
+          "turn": 0,
+          "answer": "cwAtLoom",
+          "repeat": null
+        },
+        {
+          "role": "weaver",
+          "turn": 1,
+          "answer": "wvReady",
+          "repeat": null
+        },
+        {
+          "role": "weaver",
+          "turn": 2,
+          "answer": "wvRepeatFemale",
+          "repeat": "cwCanMake"
+        },
+        {
+          "role": "weaver",
+          "turn": 3,
+          "answer": "cwWantSquares",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 0,
+          "answer": "cwRedCloth",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 1,
+          "answer": "dpRepeat",
+          "repeat": "cwRedCloth"
+        },
+        {
+          "role": "report",
+          "turn": 2,
+          "answer": "cwClothDry",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 3,
+          "answer": "cwWantSquares",
+          "repeat": null
+        }
+      ],
+      "workSamples": [
+        {
+          "elapsedMs": 71979,
+          "version": 1,
+          "phase": "fetch-thread",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 49,
+            "y": 19,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 0,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 74018,
+          "version": 1,
+          "phase": "fetch-thread",
+          "design": "checks",
+          "maker": {
+            "map": "clothshelter",
+            "x": 13,
+            "y": 18,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 2,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 0,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 78093,
+          "version": 1,
+          "phase": "thread-return",
+          "design": "checks",
+          "maker": {
+            "map": "clothshelter",
+            "x": 10,
+            "y": 12,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": "thread",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 81167,
+          "version": 1,
+          "phase": "thread-return",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 49,
+            "y": 14,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 0,
+            "dye": 0
+          },
+          "cargo": "thread",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 90337,
+          "version": 1,
+          "phase": "fetch-dye",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 25,
+            "y": 22,
+            "dir": "left"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 94418,
+          "version": 1,
+          "phase": "fetch-dye",
+          "design": "checks",
+          "maker": {
+            "map": "dyestore",
+            "x": 12,
+            "y": 18,
+            "dir": "left"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 2,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 0
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 97482,
+          "version": 1,
+          "phase": "dye-return",
+          "design": "checks",
+          "maker": {
+            "map": "dyestore",
+            "x": 11,
+            "y": 10,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": "dye",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 101563,
+          "version": 1,
+          "phase": "dye-return",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 21,
+            "y": 16,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 0
+          },
+          "cargo": "dye",
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": null,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 105642,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 0,
+          "dryProgress": 0,
+          "workMinute": 573,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 106663,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 1,
+          "dryProgress": 0,
+          "workMinute": 574,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 107685,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 3,
+          "dryProgress": 0,
+          "workMinute": 576,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 111183,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 4,
+          "dryProgress": 0,
+          "workMinute": 577,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 112192,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 5,
+          "dryProgress": 0,
+          "workMinute": 578,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 113217,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 6,
+          "dryProgress": 0,
+          "workMinute": 579,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 114238,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 7,
+          "dryProgress": 0,
+          "workMinute": 580,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 115260,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 8,
+          "dryProgress": 0,
+          "workMinute": 581,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 116274,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 9,
+          "dryProgress": 0,
+          "workMinute": 582,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 117295,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 10,
+          "dryProgress": 0,
+          "workMinute": 583,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 118311,
+          "version": 1,
+          "phase": "weave",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 22,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 11,
+          "dryProgress": 0,
+          "workMinute": 584,
+          "dryMinute": null,
+          "output": null,
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 119335,
+          "version": 1,
+          "phase": "carry-cloth",
+          "design": "checks",
+          "maker": {
+            "map": "weaverscourt",
+            "x": 27,
+            "y": 23,
+            "dir": "down"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": "cloth",
+          "progress": 12,
+          "dryProgress": 0,
+          "workMinute": 585,
+          "dryMinute": null,
+          "output": "carried",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 130568,
+          "version": 1,
+          "phase": "carry-cloth",
+          "design": "checks",
+          "maker": {
+            "map": "dyerslane",
+            "x": 7,
+            "y": 25,
+            "dir": "right"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": "cloth",
+          "progress": 12,
+          "dryProgress": 0,
+          "workMinute": 585,
+          "dryMinute": null,
+          "output": "carried",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 137696,
+          "version": 1,
+          "phase": "drying",
+          "design": "checks",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 0,
+          "workMinute": 585,
+          "dryMinute": 603,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 138715,
+          "version": 1,
+          "phase": "drying",
+          "design": "checks",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 1,
+          "workMinute": 585,
+          "dryMinute": 604,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 139732,
+          "version": 1,
+          "phase": "drying",
+          "design": "checks",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 2,
+          "workMinute": 585,
+          "dryMinute": 605,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 140751,
+          "version": 1,
+          "phase": "drying",
+          "design": "checks",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 3,
+          "workMinute": 585,
+          "dryMinute": 606,
+          "output": "drying",
+          "inspected": false,
+          "reported": false
+        },
+        {
+          "elapsedMs": 141772,
+          "version": 1,
+          "phase": "await-inspection",
+          "design": "checks",
+          "maker": {
+            "map": "dyerslane",
+            "x": 33,
+            "y": 25,
+            "dir": "up"
+          },
+          "stock": {
+            "wool": 2,
+            "cotton": 1,
+            "red": 1,
+            "blue": 2
+          },
+          "taken": {
+            "thread": 1,
+            "dye": 1
+          },
+          "delivered": {
+            "thread": 1,
+            "dye": 1
+          },
+          "cargo": null,
+          "progress": 12,
+          "dryProgress": 4,
+          "workMinute": 585,
+          "dryMinute": 607,
+          "output": "dry",
+          "inspected": false,
+          "reported": false
+        }
+      ],
+      "midTaskReload": {
+        "phase": "weave",
+        "progress": 3,
+        "maker": {
+          "map": "weaverscourt",
+          "x": 27,
+          "y": 22,
+          "dir": "right"
+        },
+        "stock": {
+          "wool": 2,
+          "cotton": 1,
+          "red": 1,
+          "blue": 2
+        }
+      },
+      "panelHoldsWork": true,
+      "stock": {
+        "wool": 2,
+        "cotton": 1,
+        "red": 1,
+        "blue": 2
+      },
+      "comparisons": [
+        "material",
+        "thickness",
+        "quantity",
+        "width",
+        "texture"
+      ],
+      "returns": [
+        "pattern",
+        "thread",
+        "dyer",
+        "weaver",
+        "host",
+        "coordinator"
+      ],
+      "elapsedMs": 227037,
+      "normalLearningOrSpeech": false
+    }
+  ],
+  "scopedResetPreservesEarlierJourney": true,
+  "lateSkipDoesNotRegress": true,
+  "physicalHerdsRoadReturnAndReload": true,
+  "normalLocalStorageUnchanged": true,
+  "normalIndexedDBPreservation": "not exercised",
+  "actualMutedMediaAtFourTimesSpeed": true,
+  "clock": "Unmodified public world clock, one real second per local minute",
+  "requests": 4164,
+  "errors": [],
+  "failed": [],
+  "sourceHashes": {
+    "scripts/verify-bedouin-weavers-build.mjs": "e864e3d81df333ae0dd07bdee370fb1d7d9b47c09a60055eeed80e11db5752b3",
+    "scripts/bedouin-weavers-public-helpers.mjs": "dac9abaccfe6ce78ee57d37074f2891bdb74a1be1194b59af90649d98d35f664",
+    "src/components/Opening/BedouinWeaversMoment.jsx": "ff345ebffbb4f845b5e86bb42e83e5159ddc01b6add65ebf37f95b23bc338c62",
+    "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+    "src/components/Opening/NativeWord.jsx": "1fadf143d6535e288e7a23230f1072e43ab8fdde227386e621ea5818e9132558",
+    "src/data/oasis/bedouinWeavers.js": "d1c9c6f41528bb01a95e44e786f7f374d432b342ff76991c3e70121cfc45670f",
+    "src/data/oasis/bedouinWeaversDemo.js": "053c7b45f8a8d13188e7b1e60a4579a947ad267b9b213643528b402fd6215136",
+    "src/data/oasis/bedouinWeaversWork.js": "2dd269e16f4c548c167e72e53e78eaf475e7cede2b441c3760e99db383b209cc",
+    "src/data/oasis/bedouinWeaversCommands.js": "4fc3ee629e9413798a7bcb05ed255327ce10554a7c2ac9d87273877604c4fdcf",
+    "src/data/oasis/bedouinHerdsPlaces.js": "52e4a856f9bf3e62b4442f8c2bba754385be6a9c3902c3a13739a95a89f0a733",
+    "src/game/systems/BedouinWeaversWorkers.js": "6ca0d91ee48fb935d053e2e755a6828dfd3ec9d8842838a66f8439adefd73c11",
+    "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+    "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+    "src/data/opening/trialHistory.js": "8c0d9e9458192a1d3b339b53a11b5acd2418472a818c3de978dad9bfff0e20e0",
+    "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+    "public/assets/opening/placements.json": "a45cff0564f89a6a858c97674a1d602c05cecb76422e3fd357bf6bbdf6a4093c"
+  },
+  "normalJourneys": 0,
+  "humanLanguageAudioSceneLearnerDurationTransfer": "pending",
+  "releaseReady": false,
+  "ownedTerminalHandle": 59939,
+  "terminalExit": 0,
+  "sourceScope": "Current Pages artifact after first-pass history preservation. Earlier public proofs remain historical and unchanged.",
+  "normalTrialHistoryChange": "Retains each district first pass plus the latest eight attempts; no learning, trial or demo rule changes.",
+  "retainedRawDirectory": ".local/complete-game-evidence/gogo-bedouin-weavers-public-trial-history",
+  "rawResultSha256": "e844aa4fe637af96981396370caf4fa91910f5b899b8c02e807bca3932b3c775",
+  "fullRegression": {
+    "ownedHandle": 9832,
+    "exit": 0,
+    "passed": 6665,
+    "failed": 0,
+    "existingSkipped": 11,
+    "files": 399
+  },
+  "build": {
+    "ownedHandle": 75696,
+    "exit": 0,
+    "version": "bca9faee3872",
+    "precacheFiles": 4342
+  },
+  "unchangedMediaScenesAndReview": {
+    "compared": 3562,
+    "changed": 0
+  }
+}
