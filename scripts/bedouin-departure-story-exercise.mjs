@@ -14,7 +14,7 @@ export function exerciseDepartureStory(predecessor,order='blue',{demo=false}={})
  if(demo)state.demo={...state.demo,opening:structuredClone(state.opening)};
  const opening=()=>demo?state.demo.opening:state.opening,story=()=>state.oasisJourney.campDeparture,work=()=>story().work;
  // New word modalities and model-end events are explicit source fixtures, never retained normal teaching.
- for(const id of Object.keys(BEDOUIN_DEPARTURE_WORDS))opening().words[id]={taughtAt:1,primary:opening().profile==='beginner'?'listen':'read',modalities:{read:{taughtAt:1},listen:{taughtAt:1}}};
+ for(const id of Object.keys(BEDOUIN_DEPARTURE_WORDS))if(!opening().words[id]?.taughtAt)opening().words[id]={taughtAt:1,primary:opening().profile==='beginner'?'listen':'read',modalities:{read:{taughtAt:1},listen:{taughtAt:1}}};
  const validate=()=>assert.deepEqual(validateBedouinDeparture(story(),{demo}),story());
  const dispatch=(event,physical={})=>{
   const e=canonicalBedouinDepartureCommand(state,event,demo,physical);if(!e)return null;

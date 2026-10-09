@@ -1,4 +1,4 @@
-// Source construction only. Registration follows guarded work and scene inspection.
+// Registered native places. Guarded shared loading and changed-plan story share these definitions.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='bedouin_camp:departure';
 export const BEDOUIN_DEPARTURE_NAMES={departurecircle:'The departure circle',packingroute:'The packing route',counciltent:'The council tent',maptent:'The map tent',caravanstore:'The caravan store',mountainroad:'The mountain road'};
@@ -24,7 +24,7 @@ export const BEDOUIN_DEPARTURE_COMPANION={person:'muradcompanion',home:{map:'pac
 export const BEDOUIN_DEPARTURE_GRIPS=Object.fromEntries(['down','left','right','up'].map(dir=>[dir,[0,1,2,3].map(frame=>({x:dir==='up'?-7:dir==='left'?-6:dir==='right'?8:1,y:5+(frame%2),layer:dir==='up'?'behind':'front',frame}))]));
 const benches=Object.entries(BEDOUIN_DEPARTURE_LOADS).flatMap(([load,b])=>[
  table(b.source.on,b.source.x,b.source.y,'A tied bundle rests on the packing bench.'),
- table(b.destination.on,b.destination.x,b.destination.y,'A separate receiving bench is empty until this bundle arrives.'),
+ {...table(b.destination.on,b.destination.x,b.destination.y,'A separate receiving bench is empty until this bundle arrives.'),activity:'camp-departure-receive',load},
  item(b.id,b.asset,b.source.x,b.source.y,b.source.on,'camp-departure-load',{load}),
 ]);
 const cliff=(id,x,y,width)=>Array.from({length:width/3},(_,i)=>art(id+':'+i,'camp-departure-cliff',x+i*3,y,3,1));
@@ -45,7 +45,7 @@ export const BEDOUIN_DEPARTURE_SPACES={
  ],people:[person('muradcompanion',18,22,'camp-departure-companion')]},
  counciltent:room('counciltent','woven-red',[
   ...card('departure-council-account',9,8,'plan-open','camp-departure-report'),...card('departure-council-personal',8,13,'personal','camp-departure-personal'),
-  ...card('departure-master-folio',16,8,'plan-book','camp-scholar'),...study('counciltent',20,15),door('departure-council-return',13,20,'departurecircle',33,14),
+  ...card('departure-master-folio',16,8,'plan-book','camp-departure-folio'),...study('counciltent',20,15),door('departure-council-return',13,20,'departurecircle',33,14),
  ],[person('sufyanscholar',13,10,'camp-departure-report')]),
  maptent:room('maptent','woven-blue',[
   art('departure-destination-picture','camp-departure-destination-frame',8,8,6,1,{activity:'camp-departure-destination',look:'A supported fictional picture separates the remembered ridge landmarks from the onward destination. It gives no real navigation advice.'}),

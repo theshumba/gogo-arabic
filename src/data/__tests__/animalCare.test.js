@@ -25,7 +25,7 @@ const full=()=>{const s=observed();agree(s);finish(s);agree(s);finish(s);return 
 const refused=(s,e)=>{const before=structuredClone(s);emit(s,e);expect(s).toEqual(before);};
 describe('Animal care observation and checked keeper response groundwork',()=>{
  it('registers ten inspected pending forms, ten unchanged reuses and a strict twenty-word bank',()=>{
-  expect(Object.keys(NATIVE_WORDS)).toHaveLength(393);expect(Object.keys(ANIMAL_CARE_WORDS)).toHaveLength(10);
+  expect(Object.keys(NATIVE_WORDS)).toHaveLength(403);expect(Object.keys(ANIMAL_CARE_WORDS)).toHaveLength(10);
   expect(ANIMAL_CARE_DISTRICT.strong).toBe(.97);expect(new Set(ANIMAL_CARE_DISTRICT.words).size).toBe(20);
   for(const [id,w]of Object.entries(ANIMAL_CARE_WORDS))expect(NATIVE_WORDS[id]).toEqual(w);
   expect(ANIMAL_CARE_DISTRICT.words.filter(id=>!ANIMAL_CARE_WORDS[id]).every(id=>NATIVE_WORDS[id])).toBe(true);

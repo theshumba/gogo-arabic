@@ -6,7 +6,7 @@ const {data,states}=starsConstruction();
 const key=p=>p.x+','+p.y;
 function reachable(map,start){const found=new Set([key(start)]),queue=[start];for(let i=0;i<queue.length;i++)for(const[dx,dy]of [[0,1],[1,0],[0,-1],[-1,0]]){const p={x:queue[i].x+dx,y:queue[i].y+dy};if(!found.has(key(p))&&!openingBlocked(map,p.x,p.y)){found.add(key(p));queue.push(p);}}return found;}
 describe('Stars shared native construction and registration',()=>{
- it('registers the six shared native places with unique appended cast rows',()=>{expect(Object.keys(data.maps)).toHaveLength(6);for(const[id]of cast){expect(OPENING_PLACEMENTS.peopleRows).toContain(id);expect(data.peopleRows.filter(row=>row===id)).toHaveLength(1);}expect(OPENING_PLACEMENTS.maps.watchground).toEqual(data.maps.watchground);expect(OPENING_PLACEMENTS.peopleRows.slice(-6)).toEqual(cast.map(([id])=>id));});
+ it('registers the six shared native places with unique appended cast rows',()=>{expect(Object.keys(data.maps)).toHaveLength(6);for(const[id]of cast){expect(OPENING_PLACEMENTS.peopleRows).toContain(id);expect(data.peopleRows.filter(row=>row===id)).toHaveLength(1);}expect(OPENING_PLACEMENTS.maps.watchground).toEqual(data.maps.watchground);expect(OPENING_PLACEMENTS.peopleRows.slice(162,168)).toEqual(cast.map(([id])=>id));});
  it('keeps all new scene and voice review explicitly pending',()=>{for(const map of Object.values(data.maps)){expect(map.review.composition).toContain('pending-owner-review');expect(map.review.language).toBe('pending-native-review');expect(map.review.audio).toContain('native-recordings-and-review-pending');}});
  for(const[id,map]of Object.entries(data.maps)){
   it(id+' has collision-valid starts, reachable people, supported cards and safe existing exits',()=>{

@@ -1,4 +1,4 @@
-// Unregistered Departure development bank. Qualified/native review remains pending.
+// Registered Departure development bank. Qualified/native review remains pending.
 export const BEDOUIN_DEPARTURE_WORDS={
   "majlis": {
     "ar": "مَجْلِسٌ",

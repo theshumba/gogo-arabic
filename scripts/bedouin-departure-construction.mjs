@@ -13,11 +13,12 @@ function reachable(map){
 export function departureConstruction(){
  const base=buildOpeningPlacements(),compile=s=>{
   const compiled=buildOpeningPlacements({spaces:s,ids,assets,cast});
-  for(const id of Object.keys(ids))compiled.maps[id].review={composition:'original-native-source-construction; pending-owner-review',language:'pending-native-review',audio:'no-Departure-clips; development-and-native-audio-pending'};
+  for(const id of Object.keys(ids))compiled.maps[id].review={composition:'original-native-source-construction; pending-owner-review',language:'pending-native-review',audio:'development-clips-and-native-review-require-separate-build-evidence'};
   return compiled;
  },full=compile(spaces);
- assert(Object.values(ids).every(id=>!OPENING_PLACE_IDS.includes(id)),'Departure must remain unregistered at construction');
- for(const[id,map]of Object.entries(base.maps))assert.deepEqual(full.maps[id],map,id+' unchanged');
+ const registered=Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id));
+ assert(registered||Object.keys(ids).every(id=>!OPENING_PLACE_IDS.includes(id)),'Departure registration must be all six places or none');
+ for(const[id,map]of Object.entries(base.maps))if(!ids[id])assert.deepEqual(full.maps[id],map,id+' unchanged');
  assert.deepEqual(full.peopleRows.slice(0,base.peopleRows.length),base.peopleRows);
  const data={...full,maps:Object.fromEntries(Object.keys(ids).map(id=>[id,full.maps[id]]))};
  const reachability={};
@@ -52,6 +53,6 @@ export function departureConstruction(){
  const routeMap=data.maps.packingroute;
  for(const b of Object.values(loads))for(const pos of [b.source,b.destination])assert(reachable(routeMap).has(pos.x+','+(pos.y+1)),'bundle working square');
  assert(!openingBlocked({...routeMap,people:routeMap.people.filter(p=>p.id!==companion.person)},companion.home.x,companion.home.y));
- return {data,states,reachability,registeredMaps:Object.keys(base.maps).length,registeredCastRows:base.peopleRows.length,registeredDeparture:false};
+ return {data,states,reachability,registeredMaps:Object.keys(base.maps).length,registeredCastRows:base.peopleRows.length,registeredDeparture:registered};
 }
 if(process.argv[1]?.endsWith('/bedouin-departure-construction.mjs'))console.log(JSON.stringify(departureConstruction()));

@@ -1,0 +1,618 @@
+{
+  "majlis": {
+    "file": "majlis.wav",
+    "ar": "مَجْلِسٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "istidad": {
+    "file": "istidad.wav",
+    "ar": "اِسْتِعْدَادٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "qarar": {
+    "file": "qarar.wav",
+    "ar": "قَرَارٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "rafiq": {
+    "file": "rafiq.wav",
+    "ar": "رَفِيقٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "waad": {
+    "file": "waad.wav",
+    "ar": "وَعْدٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "huzma": {
+    "file": "huzma.wav",
+    "ar": "حُزْمَةٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "tahmil": {
+    "file": "tahmil.wav",
+    "ar": "تَحْمِيلٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "takhir": {
+    "file": "takhir.wav",
+    "ar": "تَأْخِيرٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "wijha": {
+    "file": "wijha.wav",
+    "ar": "وِجْهَةٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "rahil": {
+    "file": "rahil.wav",
+    "ar": "رَحِيلٌ",
+    "source": "Inspected local Kaikki form/sense; docs/complete-game/bedouin-departure-content-draft.json",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatDecision": {
+    "file": "dpWhatDecision.wav",
+    "ar": "مَا قَرَارُ الْمَجْلِسِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpTomorrowMorning": {
+    "file": "dpTomorrowMorning.wav",
+    "ar": "نَرْحَلُ غَدًا صَبَاحًا.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpTomorrowEvening": {
+    "file": "dpTomorrowEvening.wav",
+    "ar": "نَرْحَلُ غَدًا مَسَاءً.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhoCompanion": {
+    "file": "dpWhoCompanion.wav",
+    "ar": "مَنْ رَفِيقُكَ فِي التَّحْمِيلِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpMuradCompanion": {
+    "file": "dpMuradCompanion.wav",
+    "ar": "مُرَادٌ رَفِيقِي فِي التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpAlone": {
+    "file": "dpAlone.wav",
+    "ar": "أَحْمِلُ الْحُزْمَتَيْنِ وَحْدِي.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatFirst": {
+    "file": "dpWhatFirst.wav",
+    "ar": "مَاذَا تَحْمِلُ أَوَّلًا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpCarryBlue": {
+    "file": "dpCarryBlue.wav",
+    "ar": "أَحْمِلُ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpCarryGreen": {
+    "file": "dpCarryGreen.wav",
+    "ar": "أَحْمِلُ الْحُزْمَةَ الْخَضْرَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatPromise": {
+    "file": "dpWhatPromise.wav",
+    "ar": "مَا وَعْدُكَ لِلْمَجْلِسِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpReportAfter": {
+    "file": "dpReportAfter.wav",
+    "ar": "أُخْبِرُ الْمَجْلِسَ بَعْدَ التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpReportBefore": {
+    "file": "dpReportBefore.wav",
+    "ar": "أُخْبِرُ الْمَجْلِسَ قَبْلَ التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhichForMe": {
+    "file": "dpWhichForMe.wav",
+    "ar": "أَيُّ حُزْمَةٍ أَحْمِلُ أَنَا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpYouBlue": {
+    "file": "dpYouBlue.wav",
+    "ar": "تَحْمِلُ أَنْتَ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpYouGreen": {
+    "file": "dpYouGreen.wav",
+    "ar": "تَحْمِلُ أَنْتَ الْحُزْمَةَ الْخَضْرَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpRepeatMale": {
+    "file": "dpRepeatMale.wav",
+    "ar": "هَلْ تُعِيدُ ذَلِكَ مِنْ فَضْلِكَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpRepeatFemale": {
+    "file": "dpRepeatFemale.wav",
+    "ar": "هَلْ تُعِيدِينَ ذَلِكَ مِنْ فَضْلِكِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpUnderstood": {
+    "file": "dpUnderstood.wav",
+    "ar": "فَهِمْتُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhenReport": {
+    "file": "dpWhenReport.wav",
+    "ar": "مَتَى نُخْبِرُ الْمَجْلِسَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpBothLoaded": {
+    "file": "dpBothLoaded.wav",
+    "ar": "حَمَّلْنَا الْحُزْمَتَيْنِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpOneLoaded": {
+    "file": "dpOneLoaded.wav",
+    "ar": "حَمَّلْنَا حُزْمَةً وَاحِدَةً.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatCompleted": {
+    "file": "dpWhatCompleted.wav",
+    "ar": "مَاذَا أَنْجَزْنَا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhoBlue": {
+    "file": "dpWhoBlue.wav",
+    "ar": "مَنْ حَمَلَ الْحُزْمَةَ الزَّرْقَاءَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpICarriedBlue": {
+    "file": "dpICarriedBlue.wav",
+    "ar": "أَنَا حَمَلْتُ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpMuradBlue": {
+    "file": "dpMuradBlue.wav",
+    "ar": "مُرَادٌ حَمَلَ الْحُزْمَةَ الزَّرْقَاءَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpIsReady": {
+    "file": "dpIsReady.wav",
+    "ar": "هَلِ الِاسْتِعْدَادُ كَامِلٌ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpBreadAfterRest": {
+    "file": "dpBreadAfterRest.wav",
+    "ar": "الْحُزْمَتَانِ جَاهِزَتَانِ، وَالْخُبْزُ بَعْدَ الرَّاحَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpEverythingReady": {
+    "file": "dpEverythingReady.wav",
+    "ar": "كُلُّ شَيْءٍ جَاهِزٌ الآنَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhyDelay": {
+    "file": "dpWhyDelay.wav",
+    "ar": "لِمَاذَا هَذَا التَّأْخِيرُ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWaitBread": {
+    "file": "dpWaitBread.wav",
+    "ar": "نَنْتَظِرُ الْخُبْزَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWaitBundle": {
+    "file": "dpWaitBundle.wav",
+    "ar": "نَنْتَظِرُ الْحُزْمَةَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpNewTime": {
+    "file": "dpNewTime.wav",
+    "ar": "مَا الْمَوْعِدُ الْجَدِيدُ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhereMessage": {
+    "file": "dpWhereMessage.wav",
+    "ar": "أَيْنَ الرِّسَالَةُ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpMessageNotebook": {
+    "file": "dpMessageNotebook.wav",
+    "ar": "الرِّسَالَةُ فِي الدَّفْتَرِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpMessageBundle": {
+    "file": "dpMessageBundle.wav",
+    "ar": "الرِّسَالَةُ فِي الْحُزْمَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatDestination": {
+    "file": "dpWhatDestination.wav",
+    "ar": "مَا وِجْهَةُ الرِّحْلَةِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpMountainDestination": {
+    "file": "dpMountainDestination.wav",
+    "ar": "الْوِجْهَةُ هِيَ الْقَرْيَةُ الْجَبَلِيَّةُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpRidgeDestination": {
+    "file": "dpRidgeDestination.wav",
+    "ar": "الْوِجْهَةُ هِيَ آخِرُ مَوْقِعٍ عِنْدَ الْمُرْشِدِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpLastPosition": {
+    "file": "dpLastPosition.wav",
+    "ar": "مَا آخِرُ مَوْقِعٍ زُرْنَاهُ مَعَ الْمُرْشِدِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpLastHill": {
+    "file": "dpLastHill.wav",
+    "ar": "كَانَ التَّلُّ آخِرَ مَوْقِعٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpLastValley": {
+    "file": "dpLastValley.wav",
+    "ar": "كَانَ الْوَادِي آخِرَ مَوْقِعٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpIsSame": {
+    "file": "dpIsSame.wav",
+    "ar": "هَلْ هَذَا الْمَوْقِعُ هُوَ وِجْهَتُنَا؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpDifferentDestination": {
+    "file": "dpDifferentDestination.wav",
+    "ar": "لَا، وِجْهَتُنَا هِيَ الْقَرْيَةُ الْجَبَلِيَّةُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpSameDestination": {
+    "file": "dpSameDestination.wav",
+    "ar": "نَعَمْ، هَذَا الْمَوْقِعُ هُوَ وِجْهَتُنَا.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatChanged": {
+    "file": "dpWhatChanged.wav",
+    "ar": "مَاذَا تَغَيَّرَ فِي الْخُطَّةِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpTimeChanged": {
+    "file": "dpTimeChanged.wav",
+    "ar": "تَغَيَّرَ الْمَوْعِدُ، وَلَمْ تَتَغَيَّرِ الْوِجْهَةُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpDestinationChanged": {
+    "file": "dpDestinationChanged.wav",
+    "ar": "تَغَيَّرَتِ الْوِجْهَةُ، وَلَمْ يَتَغَيَّرِ الْمَوْعِدُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpDidKeepPromise": {
+    "file": "dpDidKeepPromise.wav",
+    "ar": "هَلْ وَفَيْتَ بِوَعْدِكَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpKeepPromise": {
+    "file": "dpKeepPromise.wav",
+    "ar": "نَعَمْ، أُخْبِرُكُمْ بَعْدَ التَّحْمِيلِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpNotLoaded": {
+    "file": "dpNotLoaded.wav",
+    "ar": "لَمْ نُحَمِّلِ الْحُزْمَتَيْنِ بَعْدُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpWhatYesterday": {
+    "file": "dpWhatYesterday.wav",
+    "ar": "مَاذَا فَعَلْتَ أَمْسِ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpCheckedThenLoaded": {
+    "file": "dpCheckedThenLoaded.wav",
+    "ar": "رَاجَعْنَا الْمَسَارَ، ثُمَّ حَمَّلْنَا الْحُزْمَتَيْنِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpLoadedThenChecked": {
+    "file": "dpLoadedThenChecked.wav",
+    "ar": "حَمَّلْنَا الْحُزْمَتَيْنِ، ثُمَّ رَاجَعْنَا الْمَسَارَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpNextAction": {
+    "file": "dpNextAction.wav",
+    "ar": "مَاذَا تَفْعَلُ الآنَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpRestThenLeave": {
+    "file": "dpRestThenLeave.wav",
+    "ar": "أَرْتَاحُ، ثُمَّ أَرْحَلُ غَدًا مَسَاءً.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpLeaveNow": {
+    "file": "dpLeaveNow.wav",
+    "ar": "أَرْحَلُ الآنَ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpTellCouncil": {
+    "file": "dpTellCouncil.wav",
+    "ar": "مَنْ أَخْبَرْتَ؟",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpCouncilTold": {
+    "file": "dpCouncilTold.wav",
+    "ar": "أَخْبَرْتُ الْمَجْلِسَ بِالْمَوْعِدِ الْجَدِيدِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpCouncilNotTold": {
+    "file": "dpCouncilNotTold.wav",
+    "ar": "لَمْ أُخْبِرِ الْمَجْلِسَ بَعْدُ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpChooseRight": {
+    "file": "dpChooseRight.wav",
+    "ar": "أَخْتَارُ الْجِهَةَ الْيُمْنَى فِي الصُّورَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpChooseLeft": {
+    "file": "dpChooseLeft.wav",
+    "ar": "أَخْتَارُ الْجِهَةَ الْيُسْرَى فِي الصُّورَةِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpPlanPage": {
+    "file": "dpPlanPage.wav",
+    "ar": "هَذِهِ صَفْحَةُ الْخُطَّةِ فِي الْكِتَابِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpPlanBag": {
+    "file": "dpPlanBag.wav",
+    "ar": "هَذِهِ خُطَّةٌ فِي كِيسٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpBagCord": {
+    "file": "dpBagCord.wav",
+    "ar": "هَذَا كِيسٌ مَرْبُوطٌ بِحَبْلٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpLooseBag": {
+    "file": "dpLooseBag.wav",
+    "ar": "هَذَا كِيسٌ بِدُونِ حَبْلٍ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpDistanceRecorded": {
+    "file": "dpDistanceRecorded.wav",
+    "ar": "الْمَسَافَةُ مُسَجَّلَةٌ فِي الدَّفْتَرِ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  },
+  "dpNoDistance": {
+    "file": "dpNoDistance.wav",
+    "ar": "لَا تَوْجَدُ مَسَافَةٌ مُسَجَّلَةٌ.",
+    "source": "Original fictional Departure model; not a quotation or verified lexical-source sentence.",
+    "voice": "macOS Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "review": "pending-native-review"
+  }
+}

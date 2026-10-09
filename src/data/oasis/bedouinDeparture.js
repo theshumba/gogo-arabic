@@ -3,6 +3,7 @@ import {freshBedouinDepartureWork,validateBedouinDepartureWork,applyBedouinDepar
 import {BEDOUIN_DEPARTURE_COMPANION as companion} from './bedouinDeparturePlaces.js';
 import {BEDOUIN_DEPARTURE_LINES} from './bedouinDepartureLines.js';
 export {BEDOUIN_DEPARTURE_LINES};
+export const bedouinDepartureLine=(id,words={})=>BEDOUIN_DEPARTURE_LINES[id]||words[id];
 export const DEPARTURE_PHASES=['idle','plan-talk','find-companion','brief-talk','ready-packing','packing','loading-report-talk','find-store','store-talk','find-planner','route-talk','find-council','council-talk','find-listener','road-talk','reported'];
 const revisionFor=phase=>({idle:0,'plan-talk':1,'find-companion':1,'brief-talk':2,'ready-packing':2,packing:2,'loading-report-talk':3,'find-store':3,'store-talk':4,'find-planner':4,'route-talk':5,'find-council':5,'council-talk':6,'find-listener':6,'road-talk':7,reported:7})[phase];
 const task='shared-loading-changed-departure-plan-and-council-relay';

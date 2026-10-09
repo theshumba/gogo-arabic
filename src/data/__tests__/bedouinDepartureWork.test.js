@@ -10,7 +10,7 @@ import {OPENING_PLACEMENTS,OPENING_PLACE_IDS} from '../opening/placements.js';
 const fixture=()=>({opening:{facts:{campStarsPassed:true},map:'packingroute',position:{x:17,y:22,dir:'right'},words:{old:{taughtAt:1}},trialHistory:[{old:true}]},oasisJourney:{campaign:{pages:['farmland']},campStars:{reported:true,work:{reported:true}},campDeparture:{order:'blue',agreed:true,companionBriefed:true,loadingReported:false,work:freshBedouinDepartureWork()}},time:{isPaused:false},settings:{reducedMotion:false}});
 const predecessor=()=>{const s=fixture(),{campDeparture,...prior}=s.oasisJourney;return {...s,oasisJourney:prior};};
 const command=(state,e,p={})=>{const c=canonicalBedouinDepartureWorkCommand(state,e,false,p);return c&&applyBedouinDepartureWorkEvent(state.oasisJourney.campDeparture.work,c);};
-describe('Unregistered Departure finite shared loading',()=>{
+describe('Departure finite shared loading',()=>{
  for(const order of ['blue','green'])it(order+' player and companion load once, restore both carriers and separately inspect/report',()=>{
   const result=exerciseDepartureWork(predecessor(),order),s=result.state.oasisJourney.campDeparture.work;
   expect(s.phase).toBe('reported');expect(s.loads).toEqual({blue:'loaded',green:'loaded'});expect(result.restores).toContain('carrying/working');expect(result.events.filter(e=>e.type==='take-bundle')).toHaveLength(1);expect(result.events.filter(e=>e.type==='load-bundle')).toHaveLength(1);expect(result.events.filter(e=>e.type==='companion-arrived')).toHaveLength(3);
@@ -61,9 +61,9 @@ describe('Unregistered Departure finite shared loading',()=>{
  it('the manifest identifies whichever bundle is actually loaded first',()=>{
   const s=freshBedouinDepartureWork();s.loads.green='loaded';expect(departureManifestAsset(s)).toBe('camp-departure-manifest-green');s.loads.green='source';s.loads.blue='loaded';expect(departureManifestAsset(s)).toBe('camp-departure-manifest-blue');
  });
- it('source construction preserves every registered place and cast row, adding no playable destinations',()=>{
-  const c=departureConstruction();expect(c.registeredDeparture).toBe(false);expect(c.data.peopleRows.slice(0,168)).toEqual(OPENING_PLACEMENTS.peopleRows);expect(c.data.peopleRows).toHaveLength(174);
-  for(const map of Object.values(c.data.maps)){expect(OPENING_PLACE_IDS).not.toContain(map.mapId);expect(map.review.composition).toContain('pending-owner-review');expect(map.review.audio).toContain('no-Departure-clips');}
+ it('registered construction preserves earlier cast rows and exposes six source places with pending review',()=>{
+  const c=departureConstruction();expect(c.registeredDeparture).toBe(true);expect(c.data.peopleRows.slice(0,168)).toEqual(OPENING_PLACEMENTS.peopleRows.slice(0,168));expect(c.data.peopleRows).toHaveLength(174);
+  for(const map of Object.values(c.data.maps)){expect(OPENING_PLACE_IDS).toContain(map.id);expect(map.review.composition).toContain('pending-owner-review');expect(map.review.audio).toContain('native-review-require-separate-build-evidence');}
   expect(Object.keys(c.reachability)).toHaveLength(6);
  });
 });

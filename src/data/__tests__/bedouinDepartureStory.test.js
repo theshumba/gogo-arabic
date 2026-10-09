@@ -12,7 +12,7 @@ const OPENING_WORDS={...WORDS,...NATIVE_WORDS};
 const words=Object.fromEntries(Object.keys(OPENING_WORDS).map(id=>[id,{taughtAt:1,primary:'read',modalities:{read:{taughtAt:1},listen:{taughtAt:1}}}]));
 const prior=(profile='reader',last='valley')=>({opening:{profile,words:structuredClone(words),facts:{campStarsPassed:true},trialHistory:[{id:'earlier-trial'}],map:'watchground',position:{x:33,y:28,dir:'up'}},oasisJourney:{campaign:{pages:['oasis_village','ancient_library','desert_marketplace','farmland']},campStars:{reported:true,work:{reported:true,observations:last==='valley'?['hill','slope','valley']:['valley','slope','hill']}}},time:{isPaused:false},settings:{reducedMotion:false}});
 const dispatch=(state,e)=>{const c=canonicalBedouinDepartureCommand(state,e);return c&&applyBedouinDepartureEvent(state.oasisJourney.campDeparture,c);};
-describe('Unregistered Departure changed-plan conversation and remembered consequences',()=>{
+describe('Departure changed-plan conversation and remembered consequences',()=>{
  for(const profile of ['reader','letters','beginner'])for(const order of ['blue','green'])it(profile+' '+order+' executes shared loading and a revised council report without changing earlier learning',()=>{
   const result=exerciseDepartureStory(prior(profile),order),s=result.state.oasisJourney.campDeparture;
   expect(s.phase).toBe('reported');expect(s.departureTime).toBe('evening');expect(s.lastLandmark).toBe('valley');expect(s.attempts.filter(a=>a.correct)).toHaveLength(26);expect(s.attempts.filter(a=>!a.correct)).toHaveLength(2);expect(s.repetitions).toBe(3);expect(s.readings).toHaveLength(5);expect(s.returns).toHaveLength(6);expect(result.restores).toHaveLength(24);
