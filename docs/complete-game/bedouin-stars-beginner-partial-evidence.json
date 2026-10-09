@@ -1,0 +1,49 @@
+{
+  "browser": "Firefox",
+  "profile": "beginner",
+  "ownedHandle": 17301,
+  "terminalExit": 1,
+  "acceptedFullJourney": false,
+  "reason": "Final normal-store exact comparison failed after real HTTP missing-art recovery. The error display truncates the long persisted root, so equal-looking printed structure does not establish equal bytes.",
+  "rawLog": ".local/complete-game-evidence/bedouin-stars-beginner-http-replay.log",
+  "retainedPassedCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-beginner-first-rejected/trial-state.json",
+  "retainedPassedCheckpointSha256": "c137b15948b77e784d3a96c1f6de685823c0a5ce74a8092bf9714b074e009900",
+  "completedStory": {
+    "correctReplies": 31,
+    "wrongReplies": 2,
+    "writtenReplies": 0,
+    "readings": [
+      "landmark",
+      "direction",
+      "horizon",
+      "route"
+    ],
+    "returns": [
+      "surveyor",
+      "guide",
+      "chartkeeper",
+      "traveller",
+      "observer",
+      "host"
+    ],
+    "personal": "peak",
+    "reported": true
+  },
+  "taughtRecords": 393,
+  "trialPassed": true,
+  "originalTrialRecords": 12,
+  "pages": 4,
+  "earlierElevenTrialsAndLettersExact": true,
+  "retainedVerifier": ".local/complete-game-evidence/gogo-bedouin-stars-beginner-first-rejected/source-verify-bedouin-stars.mjs",
+  "retainedVerifierSha256": "d9cd333459dee9f700d49b8a28e965c73a8316d7c98c77a8ff6f8cc755a64f96",
+  "separateRecoveryDiagnostic": {
+    "handle": 50435,
+    "exit": 0,
+    "normalStoresExact": true,
+    "raw": ".local/complete-game-evidence/stars-beginner-stores-diagnostic/result.json",
+    "doesNotAcceptTheFailedFullJourney": true
+  },
+  "controlledNormalModelEndsAndRecallClock": true,
+  "humanReview": "pending",
+  "releaseReady": false
+}

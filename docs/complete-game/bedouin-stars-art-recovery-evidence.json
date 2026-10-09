@@ -1,6 +1,6 @@
 {
   "browser": "Firefox",
-  "ownedPassedReaderCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-reader/trial-state.json",
+  "ownedPassedReaderCheckpoint": ".local/complete-game-evidence/gogo-bedouin-stars-reader-first-rejected/trial-state.json",
   "checkpointSha256": "16cb965ca4f3bbb639124e5be0739c23cc1dbbb46dfea7e7d523776d714393dc",
   "sourceNormalAttempt": 47751,
   "sourceNormalAttemptExit": 1,

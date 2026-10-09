@@ -1,0 +1,164 @@
+{
+  "backgroundServiceWorkerDisabled": true,
+  "browser": "Firefox",
+  "profile": "reader",
+  "sourceHashes": {
+    "src/components/Opening/BedouinStarsMoment.jsx": "3e8a7eb0a2c30299ed990fbeb18cb92662628f52251ed4808870497768624691",
+    "src/components/Opening/OpeningWorld.jsx": "4dbf6cf22a38fffb2a4419a28c44f6a41acd304e57f8015351081fc93fd16110",
+    "src/data/oasis/bedouinStars.js": "8a045be98fa189cd647940902e8c71b580fc1b8b41f473ea37cb40ef71dbf201",
+    "src/data/oasis/bedouinStarsDemo.js": "22922b7624f2dd59a6495debcec9598f287da5db779bb21ac5e5e3c2167ed28b",
+    "src/data/oasis/bedouinStarsCommands.js": "b53dc0667b29ea346a935f31a73b31c30a2308bb14e00c843f8a7097b59a35f4",
+    "src/game/systems/BedouinStarsGuide.js": "8a47b0dad0f364e42b4111ab6bd87461941d251d5b0e8c997e170dd1ce4b0317",
+    "src/game/scenes/OpeningScene.js": "d67eaecb517e636a3b2c10b093897673885ecde6f51d85d60bd7f8aa650bfaeb",
+    "src/store/slices/oasisJourneySlice.js": "116293a40032500991346a0c480435a5178e3dbbe120322e16b2ad18ef49cb08",
+    "src/store/slices/openingSlice.js": "0ba3e11e6872d87b1e2ecba4cfc83cfede57a56fd347e27dbdbb9b0fa95d69bc",
+    "src/data/opening/placements.js": "a0b798036748736dda9967f04300258c1b6640062b7c141c8d0dd2b339f9ff4e",
+    "src/data/oasis/districtTrials.js": "e75167781fac2692a9eafe0cbb61fe3403deab34c68742830b2f47f16026acf4",
+    "scripts/verify-bedouin-stars.mjs": "d9cd333459dee9f700d49b8a28e965c73a8316d7c98c77a8ff6f8cc755a64f96",
+    "scripts/bedouin-stars-normal-journey.mjs": "cbfbb0c1b8352f0797670f953db2790632e5b6bd3197d04171044051a4019a24",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+    "scripts/stars-art-fault-server.mjs": "09d7b1af453ac303333f51b2df3cc18090ddc7621883bae9778766ecc3eb539c",
+    "scripts/record-bedouin-stars-normal.mjs": "b8828a01c8a8b43dade6e35b52f83661dfc41baba3fff2db20d6a387e082190b"
+  },
+  "actualPublicBuildJourney": "pending",
+  "actualSameProfileStoriesAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-stories-reader/trial-state.json",
+  "actualPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+  "earlierCampaignAndLetterFixturesInherited": true,
+  "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+  "tenNewLessonVisitsAndTenEarlierTaughtReuses": true,
+  "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "modality": "read",
+  "panelHoldsGuide": true,
+  "actualReservedGuideWalking": true,
+  "storyLearningRecordsUnchanged": true,
+  "reportedPublicBackupRestored": true,
+  "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+  "onePassNoFifthPage": true,
+  "actualStarsRoadGatesAndStoriesReturn": true,
+  "allEarlierJourneysAndFourPagesRetained": true,
+  "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "controlledModelEndsAndRecallClock": true,
+  "optionalMicrophone": "configured denial, not invoked",
+  "errors": [],
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "ownedHandle": 33854,
+  "terminalExit": 0,
+  "raw": ".local/complete-game-evidence/gogo-bedouin-stars-reader/result.json",
+  "rawSha256": "b11350ab77b1212bbf0c73446fc2192039767a9c6f7e2c994f437d00a23eaffd",
+  "correctReplies": 31,
+  "selectedReplies": 26,
+  "familiarWrittenReplies": 5,
+  "wrongReplies": 2,
+  "repetitions": 3,
+  "storyRestores": [
+    {
+      "role": "plan",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "phase": "meeting",
+      "publicBackup": true
+    },
+    {
+      "role": "brief",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "stop-hill",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "stop-slope",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "stop-valley",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "comparison",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "correction",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "correction",
+      "turn": 2,
+      "publicBackup": true
+    },
+    {
+      "role": "relay",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "report",
+      "turn": 2,
+      "reload": true
+    }
+  ],
+  "supportedReadings": [
+    "landmark",
+    "direction",
+    "horizon",
+    "route"
+  ],
+  "rememberedReturns": [
+    "surveyor",
+    "guide",
+    "chartkeeper",
+    "traveller",
+    "observer",
+    "host"
+  ],
+  "taughtRecords": 393,
+  "originalTrialRecords": 12,
+  "manuscriptPages": 4,
+  "earlierElevenTrialRecordsAndAllLettersExact": true,
+  "actualHttpFault": {
+    "actualHttp404ImageRequests": [
+      "/assets/opening/camp-stars-route-empty.png"
+    ]
+  },
+  "retainedCheckpointHashes": {
+    "taught-state.json": "54f4973e265ab2c7ff03d92b5dbe69b0d4851c584e70a2be54ca202c80b04de9",
+    "story-state.json": "bbb97a0ae9471cd0b7d4fcc32c3a7e54e620c9d02376a5e130f5dfca2d2033e2",
+    "trial-state.json": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f"
+  },
+  "inspectedStops": [
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-reader/actual-stop-0.png",
+      "sha256": "a5f81345e594dd0f9f60c3984dccf8befe43c4b72e6b2ed5a3b6d0da836bcaa0"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-reader/actual-stop-1.png",
+      "sha256": "6661a12d497f84dc039a88629c1fbe8b294aab37f9a5084564a94d81ef91ee86"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-stars-reader/actual-stop-2.png",
+      "sha256": "3a6f430fe7cdaa15f9e1be3cd7bf50293589a1a2f2922f123a997dc53363d529"
+    }
+  ],
+  "visualObservation": "Player and guide are visible together at the hill, slope and bounded valley. Their vertically adjacent sprites overlap by eight native pixels; owner composition review remains pending.",
+  "retainedRejectedFirstAttempt": ".local/complete-game-evidence/gogo-bedouin-stars-reader-first-rejected",
+  "limits": "Actual source normal UI and measured guide walking, with controlled model-end events and recall clock. Earlier campaign/letter fixtures remain inherited. No real-media public route, human speech, retention, device, offline or approval claim. Stale failure-named files in the original reader directory belong to the retained first rejected attempt, not this accepted replay."
+}

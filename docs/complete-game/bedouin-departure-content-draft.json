@@ -1,0 +1,573 @@
+{
+  "status": "Inspected lexical and purpose preparation only. No Departure runtime word, scene, model, audio, trial, page or learning count added.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki. SOURCE.txt retained locally; adapted data retains the source licence.",
+  "words": {
+    "majlis": {
+      "ar": "مَجْلِسٌ",
+      "tr": "majlisun",
+      "en": "council",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مجلس",
+        "partOfSpeech": "noun",
+        "sourceLine": 1472,
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "council, college, collegium, board, committee, commission"
+        ],
+        "inspectedForm": "مَجْلِسٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "9f05e9eeacf40997377bc673de20b26490aba548a8f400686ebdcca6a8b24537",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "istidad": {
+      "ar": "اِسْتِعْدَادٌ",
+      "tr": "istiʕdādun",
+      "en": "preparation",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "استعداد",
+        "partOfSpeech": "noun",
+        "sourceLine": 1754,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "preparation"
+        ],
+        "inspectedForm": "اِسْتِعْدَادٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "baeb9fd9c0c5829e932f11f948b0b9a33a147b3de7b5f0b7e7ee3a298dd28b28",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "qarar": {
+      "ar": "قَرَارٌ",
+      "tr": "qarārun",
+      "en": "decision",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قرار",
+        "partOfSpeech": "noun",
+        "sourceLine": 3223,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "decision"
+        ],
+        "inspectedForm": "قَرَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "846abee341dbc803fde58e82058aad6b3bcc13c2c170a205ec4a02290756ad88",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "rafiq": {
+      "ar": "رَفِيقٌ",
+      "tr": "rafīqun",
+      "en": "companion",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "رفيق",
+        "partOfSpeech": "noun",
+        "sourceLine": 6868,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "friend, comrade, associate, colleague, companion, fellow"
+        ],
+        "inspectedForm": "رَفِيقٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "3326806d9a3b83c1bbdf7be308fa2761a7f737e80ddbafabf29e488d078b673b",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "waad": {
+      "ar": "وَعْدٌ",
+      "tr": "waʕdun",
+      "en": "promise",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "وعد",
+        "partOfSpeech": "noun",
+        "sourceLine": 8476,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "promise"
+        ],
+        "inspectedForm": "وَعْدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "af3d946181bac694d67618bae5540d25d57ff6babccb4df833b7a113be1b7498",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "huzma": {
+      "ar": "حُزْمَةٌ",
+      "tr": "ḥuzmatun",
+      "en": "bundle",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حزمة",
+        "partOfSpeech": "noun",
+        "sourceLine": 14928,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "bundle"
+        ],
+        "inspectedForm": "حُزْمَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "a4eafd36e5d6592be4c109cd85809c0c765e7bfd2ff898fbf244dd0000f3d2d6",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "tahmil": {
+      "ar": "تَحْمِيلٌ",
+      "tr": "taḥmīlun",
+      "en": "loading",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تحميل",
+        "partOfSpeech": "noun",
+        "sourceLine": 17030,
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "loading (of ships or goods), shipping, shipment"
+        ],
+        "inspectedForm": "تَحْمِيلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "0ac504c99e358afb392e8ce3a67dfe3658cac62f76064efb8dae0a438d5d42cc",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "takhir": {
+      "ar": "تَأْخِيرٌ",
+      "tr": "taʔḵīrun",
+      "en": "delay",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تأخير",
+        "partOfSpeech": "noun",
+        "sourceLine": 60821,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "delay; deferment; postponement"
+        ],
+        "inspectedForm": "تَأْخِيرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "76c6526472f12c511c8a58be183cedea2531ffab430ad058a4c50bac241be1a6",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "wijha": {
+      "ar": "وِجْهَةٌ",
+      "tr": "wijhatun",
+      "en": "destination",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "وجهة",
+        "partOfSpeech": "noun",
+        "sourceLine": 67073,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "destination, endpoint of a journey or trip"
+        ],
+        "inspectedForm": "وِجْهَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "e88a16c2e8fd3b79ae60b84c73aa702d38c0c2ea2a265312d3ac19dbeb24a387",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "rahil": {
+      "ar": "رَحِيلٌ",
+      "tr": "raḥīlun",
+      "en": "departure",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "رحيل",
+        "partOfSpeech": "noun",
+        "sourceLine": 69690,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "leaving, departure"
+        ],
+        "inspectedForm": "رَحِيلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "9c852d781adca330b047bb9d7142c837a2f4ab98ddbf43e3ce3837c2bac83149",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    }
+  },
+  "coreReuses": {
+    "rihla": {
+      "ar": "رِحْلَةٌ",
+      "tr": "riḥla",
+      "en": "journey",
+      "icon": "caravan-journey",
+      "source": "src/data/vocabulary.json#bismillah.exampleSentence; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "ittifaq": {
+      "ar": "اِتِّفَاقٌ",
+      "tr": "ittifāq",
+      "en": "agreement",
+      "icon": "council-ittifaq",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma اتفاق; docs/complete-game/trade-council.md",
+      "review": "pending-native-review"
+    },
+    "ghadan": {
+      "ar": "غَدًا",
+      "tr": "ghadan",
+      "en": "tomorrow",
+      "icon": "council-ghadan",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma غدا; docs/complete-game/trade-council.md",
+      "review": "pending-native-review"
+    },
+    "masafa": {
+      "ar": "مَسَافَةٌ",
+      "tr": "masāfa",
+      "en": "distance",
+      "icon": "council-masafa",
+      "source": "inspected local Kaikki canonical noun/adverb and selected sense, lemma مسافة; docs/complete-game/trade-council.md",
+      "review": "pending-native-review"
+    },
+    "jahiz": {
+      "ar": "جَاهِزٌ",
+      "tr": "jāhiz",
+      "en": "ready",
+      "icon": "farm-workshops-jahiz",
+      "source": "inspected local Kaikki selected form/sense, lemma جاهز; docs/complete-game/farm-workshops-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "khutta": {
+      "ar": "خُطَّةٌ",
+      "tr": "ḵuṭṭatun",
+      "en": "plan",
+      "icon": "farm-harvest-khutta",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/harvest-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "kis": {
+      "ar": "كِيسٌ",
+      "tr": "kīs",
+      "en": "bag",
+      "icon": "provision-kis",
+      "source": "inspected local Kaikki Arabic canonical form and matching sense; docs/complete-game/provision-lanes.md",
+      "review": "pending-native-review"
+    },
+    "habl": {
+      "ar": "حَبْلٌ",
+      "tr": "ḥabl",
+      "en": "rope",
+      "icon": "caravan-rope",
+      "source": "src/data/vocabulary.json#weak_1.exampleSentence; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "mawid": {
+      "ar": "مَوْعِدٌ",
+      "tr": "mawʿid",
+      "en": "appointment",
+      "icon": "evening-mawid",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review"
+    },
+    "risala": {
+      "ar": "رِسَالَةٌ",
+      "tr": "risāla",
+      "en": "letter, message",
+      "icon": "library-letter",
+      "source": "src/data/vocabulary.json#write_1.exampleSentence; authored nominative",
+      "review": "pending-native-review"
+    }
+  },
+  "followupReuses": {
+    "sabahTime": {
+      "ar": "صَبَاحٌ",
+      "tr": "ṣabāḥ",
+      "en": "morning",
+      "icon": "observatory-morning",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma صباح; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "masa": {
+      "ar": "مَسَاءٌ",
+      "tr": "masāʾ",
+      "en": "evening",
+      "icon": "observatory-evening",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma مساء; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "ams": {
+      "ar": "أَمْسِ",
+      "tr": "amsi",
+      "en": "yesterday",
+      "icon": "archives-yesterday",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma أمس; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review"
+    },
+    "qabl": {
+      "ar": "قَبْلَ",
+      "tr": "qabla",
+      "en": "before",
+      "icon": "archives-before",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma قبل; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review"
+    },
+    "baad": {
+      "ar": "بَعْدَ",
+      "tr": "baʿda",
+      "en": "after",
+      "icon": "archives-after",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma بعد; original teaching form and gloss; docs/complete-game/library-archives.md",
+      "review": "pending-native-review"
+    },
+    "ahmil": {
+      "ar": "أَحْمِلُ",
+      "tr": "aḥmilu",
+      "en": "I carry",
+      "icon": "farm-village-ahmil",
+      "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma حمل; docs/complete-game/farm-village-next-addition.md",
+      "review": "pending-native-review"
+    },
+    "artah": {
+      "ar": "أَرْتَاحُ",
+      "tr": "artāḥu",
+      "en": "I rest",
+      "icon": "farm-village-artah",
+      "source": "inspected local Kaikki noun sense or active first-person non-past indicative form, lemma ارتاح; docs/complete-game/farm-village-next-addition.md",
+      "review": "pending-native-review"
+    },
+    "awwalan": {
+      "ar": "أَوَّلًا",
+      "tr": "awwalan",
+      "en": "firstly",
+      "icon": "canal-awwalan",
+      "source": "inspected local Kaikki form or noun sense, lemma أولا; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "yamin": {
+      "ar": "يَمِينٌ",
+      "tr": "yamīn",
+      "en": "right side",
+      "icon": "canal-yamin",
+      "source": "inspected local Kaikki form or noun sense, lemma يمين; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "yasar": {
+      "ar": "يَسَارٌ",
+      "tr": "yasār",
+      "en": "left side",
+      "icon": "canal-yasar",
+      "source": "inspected local Kaikki form or noun sense, lemma يسار; docs/complete-game/canal-junction-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "akhtar": {
+      "ar": "أَخْتَارُ",
+      "tr": "akhtāru",
+      "en": "I choose",
+      "icon": "orchard-akhtar",
+      "source": "inspected local Kaikki selected form/sense, lemma اختار; docs/complete-game/orchard-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "raqam": {
+      "ar": "رَقْمٌ",
+      "tr": "raqm",
+      "en": "number",
+      "icon": "catalogue-number",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma رقم; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "daftar": {
+      "ar": "دَفْتَرٌ",
+      "tr": "daftar",
+      "en": "notebook",
+      "icon": "script-notebook",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma دفتر; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "safha": {
+      "ar": "صَفْحَةٌ",
+      "tr": "ṣafḥa",
+      "en": "page",
+      "icon": "binder-page",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma صفحة; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "kitab": {
+      "ar": "كِتَابٌ",
+      "tr": "kitāb",
+      "en": "book",
+      "icon": "bookshelf"
+    },
+    "khubz": {
+      "ar": "خُبْزٌ",
+      "tr": "khubz",
+      "en": "bread",
+      "icon": "bread"
+    }
+  },
+  "purposeByStableMap": {
+    "departure-circle": {
+      "new": [
+        "majlis",
+        "qarar",
+        "waad"
+      ],
+      "coreReuses": [
+        "ittifaq",
+        "khutta"
+      ],
+      "followupReuses": [
+        "daftar",
+        "raqam"
+      ],
+      "purpose": "Agree a changing shared departure decision and remember each person’s contribution."
+    },
+    "packing-route": {
+      "new": [
+        "rafiq",
+        "huzma",
+        "tahmil"
+      ],
+      "coreReuses": [
+        "kis",
+        "habl"
+      ],
+      "followupReuses": [
+        "ahmil",
+        "awwalan"
+      ],
+      "purpose": "Work beside a companion while two visible bundles move from the supported packing bench to their assigned cargo bays; verify separate loading and report."
+    },
+    "council-tent": {
+      "new": [
+        "takhir"
+      ],
+      "coreReuses": [
+        "mawid",
+        "risala"
+      ],
+      "followupReuses": [
+        "kitab",
+        "safha"
+      ],
+      "purpose": "Retell the changed plan to a new listener and explain a delay; use the later scholar’s folio only after six Camp passes."
+    },
+    "map-tent": {
+      "new": [
+        "wijha"
+      ],
+      "coreReuses": [
+        "masafa",
+        "rihla"
+      ],
+      "followupReuses": [
+        "qabl",
+        "baad",
+        "yamin",
+        "yasar",
+        "akhtar"
+      ],
+      "purpose": "Compare the checked Stars route with the agreed onward plan, distinguish the destination from the last observed landmark and choose its corrected order."
+    },
+    "caravan-store": {
+      "new": [
+        "istidad"
+      ],
+      "coreReuses": [
+        "jahiz"
+      ],
+      "followupReuses": [
+        "khubz"
+      ],
+      "purpose": "Compare the packed manifest with the actual two bundles and bread reserve; report missing preparation rather than silently adding supplies."
+    },
+    "mountain-road": {
+      "new": [
+        "rahil"
+      ],
+      "coreReuses": [
+        "ghadan"
+      ],
+      "followupReuses": [
+        "sabahTime",
+        "masa",
+        "ams",
+        "artah"
+      ],
+      "purpose": "Retell yesterday’s Camp work, agree the pictured departure time without a real-time wait and remember a rest before the later Mountain journey."
+    }
+  },
+  "bankCounts": {
+    "existingCampUnion": 84,
+    "newCandidates": 10,
+    "distinctEarlierCoreReusesNotYetInCamp": 10,
+    "distinctEarlierFollowupReusesNotYetInCamp": 16,
+    "proposedDistrictTrialCore": 20,
+    "proposedCampRegionalBank": 120,
+    "registeredDefinitionsStill": 393
+  },
+  "review": "All new forms and inherited reuses remain pending qualified/native review. Ten nouns are exact-source selected forms/senses, not reviewed speech or full authored sentence evidence.",
+  "limits": "Stable planned map IDs and original proposed work purposes, not a built district or an accepted human learning outcome. Departure plus the Camp master scholar/page and the entire remaining game still require implementation.",
+  "releaseReady": false
+}

@@ -424,7 +424,7 @@
         "playerScreensGuideAndStrictTrialConnected": true,
         "normalEntry": "Stories pass and fourth manuscript page",
         "ownerChapterPresets": 28,
-        "normalBrowserJourneys": 0,
+        "normalBrowserJourneys": 2,
         "publicBrowserJourneys": 0,
         "humanReview": "pending",
         "releaseReady": false,
@@ -434,7 +434,17 @@
         "publicChapterEvidence": "docs/complete-game/bedouin-stars-public-chapters-evidence.json",
         "buildVersion": "0b91a7caa36b",
         "fullRegressionPassed": 6796,
-        "registeredSceneViews": 108
+        "registeredSceneViews": 108,
+        "normalEvidence": [
+          "docs/complete-game/bedouin-stars-reader-evidence.json",
+          "docs/complete-game/bedouin-stars-letters-evidence.json"
+        ],
+        "normalProfiles": {
+          "reader": "accepted",
+          "letters": "accepted",
+          "beginner": "pending"
+        },
+        "recordedRuntimeAndDriverHashSetsIdentical": true
       }
     },
     {
@@ -8128,14 +8138,14 @@
       "playerScreensGuideAndStrictTrialConnected": true,
       "normalEntry": "Stories pass and fourth manuscript page",
       "ownerChapterPresets": 28,
-      "normalBrowserJourneys": 0,
+      "normalBrowserJourneys": 2,
       "publicBrowserJourneys": 0,
       "humanReview": "pending",
       "releaseReady": false,
       "buildVersion": "0b91a7caa36b",
       "precacheFiles": 4511,
       "affectedChecks": 50,
-      "normalJourneys": "pending reader, letters and beginner from actual retained Stories predecessors",
+      "normalJourneys": "Reader 33854 and letters 72248 accepted. Beginner 17301 rejected at final exact-storage assertion; full replay with byte snapshots pending. Public full routes prepared, not accepted.",
       "publicChapters": "Accepted 17808, terminal exit zero, 28 public chapter choices and scoped skips/reset/travel/reload",
       "registeredSceneViews": 108,
       "offlineDeviceControllerDurationTransfer": "pending",
@@ -8143,7 +8153,7 @@
       "publicChapterEvidence": "docs/complete-game/bedouin-stars-public-chapters-evidence.json",
       "normalReaderCoreEvidence": "docs/complete-game/bedouin-stars-reader-partial-evidence.json",
       "normalReaderPassedTrialBeforeRejectedFinalFixture": true,
-      "normalReaderFullAccepted": false,
+      "normalReaderFullAccepted": true,
       "normalReaderTaughtRecords": 393,
       "normalReaderRetainedTrials": 12,
       "normalReaderPages": 4,
@@ -8152,7 +8162,11 @@
       "fullRegressionPassed": 6796,
       "fullRegressionSkipped": 11,
       "registeredSceneEvidence": "docs/complete-game/bedouin-stars-registered-scenes-evidence.json",
-      "browserAcceptanceVersion": "c6ab36236255"
+      "browserAcceptanceVersion": "c6ab36236255",
+      "normalReaderEvidence": "docs/complete-game/bedouin-stars-reader-evidence.json",
+      "normalLettersEvidence": "docs/complete-game/bedouin-stars-letters-evidence.json",
+      "normalBeginnerAccepted": false,
+      "normalBeginnerPartialEvidence": "docs/complete-game/bedouin-stars-beginner-partial-evidence.json"
     }
   },
   "learning": {
