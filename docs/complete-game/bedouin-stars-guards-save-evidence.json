@@ -1,0 +1,83 @@
+{
+  "sourceSaveOnly": true,
+  "profiles": [
+    {
+      "profile": "reader",
+      "actualPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+      "earlierLeavesExact": true,
+      "openingWordsLettersFactsTrialsExact": true,
+      "absentLeafOnlyAdded": true,
+      "sourcePartialWrongReplyRoundTrip": true,
+      "brokenWorkRejectedBeforeReplacement": true
+    },
+    {
+      "profile": "letters",
+      "actualPredecessorSha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+      "earlierLeavesExact": true,
+      "openingWordsLettersFactsTrialsExact": true,
+      "absentLeafOnlyAdded": true,
+      "sourcePartialWrongReplyRoundTrip": true,
+      "brokenWorkRejectedBeforeReplacement": true
+    },
+    {
+      "profile": "beginner",
+      "actualPredecessorSha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+      "earlierLeavesExact": true,
+      "openingWordsLettersFactsTrialsExact": true,
+      "absentLeafOnlyAdded": true,
+      "sourcePartialWrongReplyRoundTrip": true,
+      "brokenWorkRejectedBeforeReplacement": true
+    }
+  ],
+  "sourceHashes": {
+    "src/data/oasis/bedouinStars.js": "2de88b66b441b2ec5bdd5dfe48891237ef634b6f9bdc1f4639cd7b6d660f0c06",
+    "src/data/oasis/bedouinStarsCommands.js": "0457c02c5255618def186aca11ea6b05e8ddb0fbbf4de445db444ec10c857839",
+    "src/data/oasis/bedouinStarsCurriculum.js": "663288bd91fb861dc226f1652ba505cca2c232b98d4edcb0fb5167c29dd6a5de",
+    "src/data/oasis/journey.js": "bb4304a04f41fa075bc72a044bbdd32f92c8fb9cba6e24305879d53889f71ff5",
+    "src/data/__tests__/bedouinStarsCommands.test.js": "c8b221649ff588d3983b57d6dc1ce5fb2ac9b19750d7bde9d6b2a495a36fc434",
+    "src/data/__tests__/bedouinStarsSave.test.js": "fbaec46e7e1c2e1d61c8bc66a863118c2c59d11e2baf9ef0da3acc314e7f8428",
+    "src/data/__tests__/bedouinStarsValidation.test.js": "4ac2dc57398b04a6219e220266a2092412d4112b654c30f918ebce823f7083d1",
+    "scripts/verify-bedouin-stars-save.mjs": "0972b5feb395b9f49abf48d5871c496a36cade2fa27abfa5cb3933ba1f3d9d16"
+  },
+  "fixtures": "The new partial exchange supplies heard/model-ended/answer events as explicit source fixtures, without claiming audio playback, taught words or normal browser progress.",
+  "registeredPlacesAdded": 0,
+  "registeredWordsAdded": 0,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "releaseReady": false,
+  "status": "Strict Stars source leaf, public backup migration and canonical source teaching/approach guards; root scenes and browser journey remain unregistered",
+  "saveExerciseTerminalExit": 0,
+  "rawSaveResult": ".local/complete-game-evidence/bedouin-stars-save-result.json",
+  "rawSaveResultSha256": "cb5868f2e78c420ad7aecfe2f4aa4bc35d80565f3bf9f5614d3550279b67ab21",
+  "affectedTests": {
+    "handle": 39577,
+    "exit": 0,
+    "passed": 23,
+    "failed": 0,
+    "files": 4,
+    "raw": ".local/complete-game-evidence/bedouin-stars-commands-tests.json",
+    "sha256": "94f8ff45a82d5bc3aa2140166c41286697d241d2a036e21b1e8da3fef109be82"
+  },
+  "fullRegression": {
+    "handle": 94131,
+    "exit": 0,
+    "passed": 6770,
+    "failed": 0,
+    "skipped": 11,
+    "files": 418,
+    "workers": 2,
+    "raw": ".local/complete-game-evidence/bedouin-stars-guards-full-tests.json",
+    "sha256": "6a0a50c391f0ad5f21eba7e4ffa1762ca191da0014a0e6db8b880915f17a1802"
+  },
+  "initialAffectedFailures": [
+    "Three new validation tests fail before the validator exists.",
+    "Six route/profile cases initially fail because attempt reconstruction omits the work route; fixed without changing model replies or terrain.",
+    "Four new backup tests fail before root journey adds and validates the Stars leaf."
+  ],
+  "limits": "Three actual earlier Stories saves migrate and preserve their entire opening/earlier leaves. New partial Stars media/answer flags are explicit source fixtures. Ten definitions and twenty-word source bank stay outside NATIVE_WORDS/district trial registry; forty-five models remain unvoiced. Current source approach and modality guards are exercised, but public Stars player position backups require future scene registration. No native/qualified/owner/learner/device/controller/duration/transfer review.",
+  "protectedMediaOwnerAndEarlierStudies": {
+    "baseline": "docs/stills-bedouin-stars-work-study/protected-hashes.json",
+    "checkedFiles": 7472,
+    "changed": []
+  }
+}

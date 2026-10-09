@@ -1,5 +1,5 @@
-import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
-import {freshBedouinStarsWork,applyBedouinStarsWorkEvent,starsCurrentStop,starsSame} from './bedouinStarsWork.js';
+import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
+import {freshBedouinStarsWork,validateBedouinStarsWork,applyBedouinStarsWorkEvent,starsCurrentStop,starsSame} from './bedouinStarsWork.js';
 import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide} from './bedouinStarsPlaces.js';
 import {BEDOUIN_STARS_LINES} from './bedouinStarsLines.js';
 export {BEDOUIN_STARS_LINES};
@@ -36,6 +36,31 @@ export function bedouinStarsConversation(s){
 }
 export const bedouinStarsTurn=s=>bedouinStarsConversation(s)?.turns[s.turn]||null;
 export const STARS_RETURNS={surveyor:'nafisasurveyor',guide:'mahdiguide',chartkeeper:'sihamchartkeeper',traveller:'nawfaltraveller',observer:'lamisobserver',host:'khalidaresthost'};
+const STAR_PHASES=['idle','plan-talk','ready-guide','meeting','brief-talk','walking','stop-talk','observed','compare-talk','find-chart','correct-talk','find-traveller','relay-talk','returning','report-talk','reported'];
+const phaseRevision=(phase,index)=>({idle:0,'plan-talk':1,'ready-guide':1,meeting:1,'brief-talk':2,walking:2+index,'stop-talk':3+index,observed:5,'compare-talk':6,'find-chart':6,'correct-talk':7,'find-traveller':7,'relay-talk':8,returning:8,'report-talk':9,reported:9})[phase];
+const attemptSpec=(route,id)=>{const stop=id?.startsWith('stop-')?id.slice(5):null,index=stop?routes[route]?.indexOf(stop):0,phase=stop?'stop-talk':({plan:'plan-talk',brief:'brief-talk',comparison:'compare-talk',correction:'correct-talk',relay:'relay-talk',report:'report-talk'})[id];return phase&&index>=0?bedouinStarsConversation({route,phase,work:{index,route}}):null;};
+const attemptRevision=(route,id)=>id?.startsWith('stop-')?3+routes[route].indexOf(id.slice(5)):({plan:1,brief:2,comparison:6,correction:7,relay:8,report:9})[id];
+export function validateBedouinStars(v,{demo=false}={}){
+ if(v===undefined)return freshBedouinStars();
+ const fail=()=>{throw new Error('This ridge account is invalid. Your current game has not changed.');};
+ if(!v||typeof v!=='object'||Array.isArray(v)||Object.keys(v).sort().join(',')!==Object.keys(freshBedouinStars()).sort().join(',')||v.version!==1||!STAR_PHASES.includes(v.phase)||!Number.isSafeInteger(v.revision)||['agreed','briefed','compared','corrected','relayed','reported','rested','discovery'].some(k=>typeof v[k]!=='boolean')||![null,'horizon','peak'].includes(v.personal))fail();
+ const work=validateBedouinStarsWork(v.work),rank=STAR_PHASES.indexOf(v.phase);
+ if(v.phase==='idle'?v.route!==null||v.variant!==null:!Object.hasOwn(routes,v.route)||v.variant!==v.route)fail();
+ if(v.revision!==phaseRevision(v.phase,work.index))fail();
+ for(const[key,first]of [['agreed','ready-guide'],['briefed','walking'],['compared','find-chart'],['corrected','find-traveller'],['relayed','returning'],['reported','reported']])if(v[key]!==(rank>=STAR_PHASES.indexOf(first)))fail();
+ const allowedWork={idle:['idle'],'plan-talk':['idle'],'ready-guide':['idle'],meeting:['meeting','await-plan'],'brief-talk':['await-plan'],walking:['walking','await-observation'],'stop-talk':['await-observation'],observed:['await-comparison'],'compare-talk':['await-comparison'],'find-chart':['await-correction'],'correct-talk':['await-correction'],'find-traveller':['await-relay'],'relay-talk':['await-relay'],returning:['returning','await-report'],'report-talk':['await-report'],reported:['reported']}[v.phase];
+ if(!allowedWork.includes(work.phase)||work.phase!=='idle'&&work.route!==v.route||['compared','corrected','relayed','reported'].some(k=>work[k]!==v[k]))fail();
+ if(!Array.isArray(v.stopReplies)||v.stopReplies.length!==work.observations.length||v.stopReplies.some((id,i)=>id!==work.observations[i]))fail();
+ const allChoices=[...new Set(Object.keys(routes).flatMap(route=>['plan','brief','stop-hill','stop-slope','stop-valley','comparison','correction','relay','report'].flatMap(id=>attemptSpec(route,id)?.turns.flatMap(t=>t.choices)||[])))],c=bedouinStarsConversation(v);
+ const dialogue=validateNativeDialogue(v,c,{demo,fail,allChoices,task:'ridge-landmark-route-description-and-relay',specForAttempt:a=>attemptSpec(a?.variant,a?.id),attemptAllowed:a=>{
+  if(a.variant!==v.route||a.revision!==attemptRevision(v.route,a.id)||a.revision>v.revision)return false;
+  return a.revision<v.revision||!c||a.id===c.id&&(a.turn<v.turn||a.turn===v.turn&&!a.correct);
+ }});
+ if(v.phase==='idle'&&(dialogue.attempts.length||dialogue.practised.length||dialogue.repetitions))fail();
+ // Supported picture readings join this leaf when their guarded source definitions exist.
+ if(!v.readingModels||typeof v.readingModels!=='object'||Array.isArray(v.readingModels)||Object.keys(v.readingModels).length||!Array.isArray(v.readings)||v.readings.length||!Array.isArray(v.returns)||new Set(v.returns).size!==v.returns.length||v.returns.some(id=>!Object.hasOwn(STARS_RETURNS,id))||!v.reported&&(v.returns.length||v.discovery||v.personal!==null))fail();
+ return {...v,...dialogue,work,stopReplies:[...v.stopReplies],readingModels:{},readings:[],returns:[...v.returns]};
+}
 export function applyBedouinStarsEvent(s,e,{demo=false}={}){
  if(!e)return false;
  if(e.type==='start'&&s.phase==='idle'&&Object.hasOwn(routes,e.route)){s.route=e.route;s.variant=e.route;s.revision=1;phase(s,'plan-talk');return true;}

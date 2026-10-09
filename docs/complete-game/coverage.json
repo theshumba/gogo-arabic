@@ -373,7 +373,25 @@
         "normalBrowserJourneys": 0,
         "publicBrowserJourneys": 0,
         "humanReview": "pending",
-        "releaseReady": false
+        "releaseReady": false,
+        "guardsAndSaveEvidence": "docs/complete-game/bedouin-stars-guards-save-evidence.json",
+        "strictSourceLeafAndBackupMigration": true,
+        "actualEarlierProfileBackupsPreserved": 3,
+        "sourceBankWords": 20,
+        "newSourceDefinitions": 10,
+        "newRegisteredDefinitions": 0,
+        "originalUnregisteredModels": 45,
+        "currentFullRegression": {
+          "handle": 94131,
+          "exit": 0,
+          "passed": 6770,
+          "failed": 0,
+          "skipped": 11,
+          "files": 418,
+          "workers": 2,
+          "raw": ".local/complete-game-evidence/bedouin-stars-guards-full-tests.json",
+          "sha256": "6a0a50c391f0ad5f21eba7e4ffa1762ca191da0014a0e6db8b880915f17a1802"
+        }
       }
     },
     {

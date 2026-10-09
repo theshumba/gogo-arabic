@@ -1,12 +1,12 @@
 import {describe,it,expect} from 'vitest';
-import {freshBedouinStars,applyBedouinStarsEvent,bedouinStarsConversation,bedouinStarsTurn,BEDOUIN_STARS_LINES} from '../oasis/bedouinStars.js';
+import {freshBedouinStars,validateBedouinStars,applyBedouinStarsEvent,bedouinStarsConversation,bedouinStarsTurn,BEDOUIN_STARS_LINES} from '../oasis/bedouinStars.js';
 import {validateBedouinStarsWork,starsCurrentStop} from '../oasis/bedouinStarsWork.js';
 import {canonicalBedouinStarsWorkCommand} from '../oasis/bedouinStarsWorkCommands.js';
 import {BedouinStarsGuide} from '../../game/systems/BedouinStarsGuide.js';
 describe('Original Stars source story',()=>{
  for(const profile of ['reader','letters','beginner'])for(const route of ['outward','return'])it(profile+' '+route+' connects complete heard exchanges to the physical guide work without inventing speech',()=>{
   const story=freshBedouinStars(),state={opening:{profile,map:'watchground',position:{x:32,y:29,dir:'up'},facts:{campStoriesPassed:true}},oasisJourney:{campaign:{pages:['farmland']},campStories:{reported:true,work:{reported:true}},campStars:story},time:{isPaused:false,totalGameMinutes:400},settings:{reducedMotion:false}};
-  const command=(e,p)=>{const c=canonicalBedouinStarsWorkCommand(state,e,false,p);return c&&applyBedouinStarsEvent(story,c);};
+  const command=(e,p)=>{const c=canonicalBedouinStarsWorkCommand(state,e,false,p);const changed=c&&applyBedouinStarsEvent(story,c);expect(validateBedouinStars(story)).toEqual(story);return changed;};
   let controller=new BedouinStarsGuide(()=>state,()=>null,command),serial=0,correct=0,writes=0,wrong=0;
   const move=(map,x,y)=>{state.opening.map=map;state.opening.position={x,y,dir:'up'};};
   const wait=phase=>{for(let i=0;i<5000&&story.work.phase!==phase;i++)controller.tick(50);expect(story.work.phase).toBe(phase);expect(validateBedouinStarsWork(story.work)).toEqual(story.work);};
@@ -23,7 +23,7 @@ describe('Original Stars source story',()=>{
      for(const id of t.choices)applyBedouinStarsEvent(story,{...e,type:'model',line:id});
      expect(applyBedouinStarsEvent(story,{...e,type:'answer',selected:t.choices.find(id=>id!==t.answer),mode:'selected',token:'wrong-'+serial++,at:1})).toBe(true);expect(story.turn).toBe(0);wrong++;
     }
-    expect(applyBedouinStarsEvent(story,{...e,type:'answer',selected:t.answer,mode:written?'written':'selected',token:'correct-'+serial++,at:2})).toBe(true);correct++;if(written)writes++;
+    expect(applyBedouinStarsEvent(story,{...e,type:'answer',selected:t.answer,mode:written?'written':'selected',token:'correct-'+serial++,at:2})).toBe(true);expect(validateBedouinStars(story)).toEqual(story);correct++;if(written)writes++;
    }
   };
   expect(applyBedouinStarsEvent(story,{type:'start',route})).toBe(true);talk();expect(command({type:'start-guide'},{})).toBe(true);move('charttent',13,12);wait('await-plan');move('watchground',34,26);expect(applyBedouinStarsEvent(story,{type:'meet',person:'mahdiguide'})).toBe(true);talk();
