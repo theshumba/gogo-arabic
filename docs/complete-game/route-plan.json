@@ -124,9 +124,9 @@
       "nativeDistrictTrials": 3,
       "nativeMasterScholarPresent": false,
       "nativeManuscriptPagePresent": false,
-      "publicDemo": "Welcome both guests historical; Herds both groups current",
+      "publicDemo": "Welcome/Herds earlier source snapshots; both Weavers orders complete on current bca9faee3872 Pages artifact",
       "normalProfiles": {
-        "reader": "Welcome and Herds recorded",
+        "reader": "Historical Welcome/Herds proofs plus newly retained reader chain through Weavers, with explicit initial earlier-world fixtures",
         "letters": "Welcome and Herds recorded",
         "beginner": "Welcome and Herds recorded"
       },
@@ -156,13 +156,21 @@
       },
       "weaversIntegrationEvidence": "docs/complete-game/bedouin-weavers-integration-evidence.json",
       "weaversPublicPresets": "docs/complete-game/bedouin-weavers-presets-evidence.json",
-      "weaversFullPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+      "weaversFullPublicEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
       "weaversNormalProfiles": {
-        "reader": "pending",
+        "reader": "complete controlled Firefox continuation; human review pending",
         "letters": "pending",
         "beginner": "pending"
       },
-      "weaversCurrentViewsEvidence": "docs/complete-game/bedouin-weavers-current-views-evidence.json"
+      "weaversCurrentViewsEvidence": "docs/complete-game/bedouin-weavers-current-views-evidence.json",
+      "historicalWeaversFullPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+      "weaversNormalEvidence": {
+        "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "weaversEarlierNineTrialsAndFourPagesRetained": true,
+      "durableNormalReplayEvidence": "docs/complete-game/normal-checkpoint-replay-evidence.json"
     },
     {
       "id": "mountain_village",

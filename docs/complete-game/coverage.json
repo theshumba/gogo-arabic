@@ -7705,7 +7705,7 @@
       "evidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
       "storage": ".local/complete-game-evidence/",
       "completedReaderStages": 10,
-      "completedLettersStages": 1,
+      "completedLettersStages": 5,
       "completedBeginnerStages": 0,
       "historicalTemporarySavesUnavailable": true,
       "earlierWorldPageLetterFixturesExplicit": true,
