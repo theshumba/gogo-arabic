@@ -4955,6 +4955,413 @@
           "ownerApproval": false
         }
       ]
+    },
+    {
+      "district": "animal-care",
+      "profile": "beginner",
+      "recordedAt": "2026-10-09T05:29:38.336Z",
+      "terminal": {
+        "ownedHandle": 24752,
+        "exitCode": 0
+      },
+      "sourceRevision": "1a27a7c783e307095a8fa36fa5f77d6ae42aff8a",
+      "sourceHashes": {
+        "scripts/verify-animal-care.mjs": "732b9695d5f03c485e4f71a1d2ef07e472e9d2a6c9519c3f2031eb2d54e7e037",
+        "scripts/animal-care-production-journey.mjs": "5a48373a464c74d084572965793f55567d133f587c672a9f028ec60290b54a9c",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "orchard",
+        "checkpointSha256": "8bcd5f310b6494e5f5a76238e9a897b1c622eab430b6a184aa2ab5c724af2f42"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-animal-care-beginner/trial-state.json",
+        "bytes": 160994,
+        "sha256": "5f67e52a968544a63538d94b8ab8a3b7baaae4f3058a53a1050df9744283407f"
+      },
+      "resultSha256": "05527753e7ed2505b75de5cf9e26dc3fd6c6caca20fb27838c871ba539492a0c",
+      "result": {
+        "browser": "Firefox",
+        "profile": "beginner",
+        "earlierCampaignExplicitFixture": true,
+        "actualEarlierOrchardPassRetained": true,
+        "earlierOrchardSource": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-orchard-beginner/trial-state.json",
+        "actualLessonInspectionCheckpointResumed": false,
+        "actualReportedStoryCheckpointResumed": false,
+        "twentyActualLessonsAndDelayedRecalls": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "turns": [
+          {
+            "id": "water",
+            "turn": 0,
+            "reply": "acWaterLow"
+          },
+          {
+            "id": "water",
+            "turn": 1,
+            "reply": "acPasture"
+          },
+          {
+            "id": "water",
+            "turn": 2,
+            "reply": "dpRepeat"
+          },
+          {
+            "id": "water",
+            "turn": 3,
+            "reply": "acWaterNeed"
+          },
+          {
+            "id": "water",
+            "turn": 4,
+            "reply": "acKeeperWater"
+          },
+          {
+            "id": "water",
+            "turn": 5,
+            "reply": "acCheckWater"
+          },
+          {
+            "id": "water",
+            "turn": 6,
+            "reply": "acWaterLow"
+          },
+          {
+            "id": "gate",
+            "turn": 0,
+            "reply": "acDoorBroken"
+          },
+          {
+            "id": "gate",
+            "turn": 1,
+            "reply": "acStable"
+          },
+          {
+            "id": "gate",
+            "turn": 2,
+            "reply": "dpRepeat"
+          },
+          {
+            "id": "gate",
+            "turn": 3,
+            "reply": "acRepairNeed"
+          },
+          {
+            "id": "gate",
+            "turn": 4,
+            "reply": "acKeeperRepair"
+          },
+          {
+            "id": "gate",
+            "turn": 5,
+            "reply": "acCheckDoor"
+          },
+          {
+            "id": "gate",
+            "turn": 6,
+            "reply": "acDoorBroken"
+          }
+        ],
+        "twoActualRepetitions": true,
+        "twoFamiliarWrites": true,
+        "twoFiniteResponses": true,
+        "physicalConditionChecks": true,
+        "keeperArrivalGuards": true,
+        "storyLearningRecordsUnchanged": true,
+        "controlledModelEndsAndRecallClock": true,
+        "wrongReplySupplyAndConditionRecovery": true,
+        "partialConversationKeeperCargoReloadAndPublicBackupRestore": true,
+        "actualOrchardPassAndPageRoadGatesNormalDoorsAndReturn": true,
+        "oneJarAndOneKitConserved": true,
+        "perfectTwentyWordTrialWithPartialReload": true,
+        "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "errors": [],
+        "nativeLanguageAudioSceneHumanDurationTransferReview": "pending"
+      },
+      "taughtRecordCount": 319,
+      "retainedOutputHashes": {
+        "trial-state.json": {
+          "bytes": 160994,
+          "sha256": "5f67e52a968544a63538d94b8ab8a3b7baaae4f3058a53a1050df9744283407f"
+        },
+        "result.json": {
+          "bytes": 2452,
+          "sha256": "05527753e7ed2505b75de5cf9e26dc3fd6c6caca20fb27838c871ba539492a0c"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 6131,
+          "sha256": "7f620eb4ceb4b1ea5904da3462ff6ae9e1cc8cd4d3be01a9042bf41fee17efbf"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campHerds",
+        "campWelcome",
+        "harvest",
+        "farmWorkshops",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "campaign",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true,
+      "inspectedPhoneViews": [
+        {
+          "path": ".local/complete-game-evidence/gogo-animal-care-beginner/gogo-animal-care-water-cargo-public.png",
+          "sha256": "9ac6a306f825380745ea0954d9a18fe21e376861dac671e8b4f296e8db3f3c58",
+          "inspection": "The work panel has readable controls; it hides the keeper/player and cannot establish carried-supply visibility.",
+          "ownerApproval": false
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-animal-care-beginner/gogo-animal-care-gate-cargo-public.png",
+          "sha256": "6a88fc741c2a5497cf39cab1b56841fae36e7f956b4d1cc01a35cb2208985a50",
+          "inspection": "The work panel has readable controls; it hides the keeper/player and cannot establish carried-supply visibility.",
+          "ownerApproval": false
+        }
+      ]
+    },
+    {
+      "district": "farm-workshops",
+      "profile": "beginner",
+      "recordedAt": "2026-10-09T05:37:53.996Z",
+      "terminal": {
+        "ownedHandle": 25298,
+        "exitCode": 0
+      },
+      "sourceRevision": "1a27a7c783e307095a8fa36fa5f77d6ae42aff8a",
+      "sourceHashes": {
+        "scripts/verify-farm-workshops.mjs": "672394cbba016fc6359fe7f6a49734273b367b7fb1ca1e83740bdbc030f03be4",
+        "scripts/farm-workshops-production-journey.mjs": "64e87380ba04b3f2cd42641a0746f7ce2d007e8772be2e36d124e20daaf1b77a",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "animal-care",
+        "checkpointSha256": "5f67e52a968544a63538d94b8ab8a3b7baaae4f3058a53a1050df9744283407f"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-farm-workshops-beginner/trial-state.json",
+        "bytes": 173084,
+        "sha256": "834506806c0239e7da526724cc7fc3b8dff5c4317a90fc551e8b1bf25b49d0ec"
+      },
+      "resultSha256": "e671d6ef782d3e3f62615dcfbd07ef3b28e3f8dd32e673d1f8146684f38a4a1b",
+      "result": {
+        "browser": "Firefox",
+        "profile": "beginner",
+        "earlierCampaignExplicitFixture": true,
+        "actualEarlierAnimalCarePassRetained": true,
+        "earlierAnimalCareSource": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-animal-care-beginner/trial-state.json",
+        "actualLessonInspectionCheckpointResumed": false,
+        "actualReportedStoryCheckpointResumed": false,
+        "twentyActualLessonsAndDelayedRecalls": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "turns": [
+          {
+            "id": "mill",
+            "turn": 0,
+            "reply": "fwCarryWheat"
+          },
+          {
+            "id": "mill",
+            "turn": 1,
+            "reply": "fwFromStore"
+          },
+          {
+            "id": "mill",
+            "turn": 2,
+            "reply": "fwMillFirst"
+          },
+          {
+            "id": "mill",
+            "turn": 3,
+            "reply": "dpRepeat"
+          },
+          {
+            "id": "mill",
+            "turn": 4,
+            "reply": "fwMillWork"
+          },
+          {
+            "id": "mill",
+            "turn": 5,
+            "reply": "fwFlourDestination"
+          },
+          {
+            "id": "mill",
+            "turn": 6,
+            "reply": "fwMillFirst"
+          },
+          {
+            "id": "joinery",
+            "turn": 0,
+            "reply": "fwCarryBoards"
+          },
+          {
+            "id": "joinery",
+            "turn": 1,
+            "reply": "fwFromJoinery"
+          },
+          {
+            "id": "joinery",
+            "turn": 2,
+            "reply": "fwJoinFirst"
+          },
+          {
+            "id": "joinery",
+            "turn": 3,
+            "reply": "dpRepeat"
+          },
+          {
+            "id": "joinery",
+            "turn": 4,
+            "reply": "fwJoinWork"
+          },
+          {
+            "id": "joinery",
+            "turn": 5,
+            "reply": "fwTrayDestination"
+          },
+          {
+            "id": "joinery",
+            "turn": 6,
+            "reply": "fwJoinFirst"
+          }
+        ],
+        "production": [
+          {
+            "id": "mill",
+            "placedMinute": 1788,
+            "partialProgress": 1,
+            "finishedMinute": 1791
+          },
+          {
+            "id": "joinery",
+            "placedMinute": 1841,
+            "partialProgress": 1,
+            "finishedMinute": 1844
+          }
+        ],
+        "twoActualRepetitions": true,
+        "twoFamiliarWrites": true,
+        "twoFiniteInputsAndProducedOutputs": true,
+        "actualClockProductionAndPartialReload": true,
+        "wrongMaterialAndRecipientRecovery": true,
+        "sourceReservationAndCargoReload": true,
+        "fourSupportedReadingsReturnsDiscoveryAndChangeableCard": true,
+        "storyLearningRecordsUnchanged": true,
+        "controlledModelEndsAndRecallClock": true,
+        "partialConversationReservationInputProductionOutputReloadAndPublicBackupRestore": true,
+        "actualAnimalPassAndPageRoadGatesNormalDoorsAndReturn": true,
+        "oneWheatParcelTwoPlanksAndMatchingOutputsConserved": true,
+        "perfectTwentyWordTrialWithPartialReload": true,
+        "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "errors": [],
+        "nativeLanguageAudioSceneHumanDurationTransferReview": "pending"
+      },
+      "taughtRecordCount": 329,
+      "retainedOutputHashes": {
+        "trial-state.json": {
+          "bytes": 173084,
+          "sha256": "834506806c0239e7da526724cc7fc3b8dff5c4317a90fc551e8b1bf25b49d0ec"
+        },
+        "result.json": {
+          "bytes": 2901,
+          "sha256": "e671d6ef782d3e3f62615dcfbd07ef3b28e3f8dd32e673d1f8146684f38a4a1b"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 7523,
+          "sha256": "ecc7bf89204bb5fd8fa2abdcd38bf6459c06d0a5eb7db1fb2656ca81d6962fb0"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campHerds",
+        "campWelcome",
+        "harvest",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "campaign",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true,
+      "inspectedPhoneViews": [
+        {
+          "path": ".local/complete-game-evidence/gogo-farm-workshops-beginner/gogo-workshops-mill-input-public.png",
+          "sha256": "0b33f1867fdbd3f98f4d468e93c5f3821a8215258b423afa0678fca3ec3e0585",
+          "inspection": "The mill panel shows a supported work surface and readable placement or finished-flour collection guidance; the maker is hidden.",
+          "ownerApproval": false
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-farm-workshops-beginner/gogo-workshops-mill-output-public.png",
+          "sha256": "35d55bb923eac126531288fd4dc9248107d54dae62ea96ec84cb1dba72da540a",
+          "inspection": "The mill panel shows a supported work surface and readable placement or finished-flour collection guidance; the maker is hidden.",
+          "ownerApproval": false
+        }
+      ]
     }
   ],
   "currentRuntime": {
