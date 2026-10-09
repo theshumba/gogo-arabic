@@ -55,5 +55,8 @@ def main(result_script='scripts/bedouin-stars-construction.mjs',result_path=None
     if result.get('sourceEvidence'):
         proof.update(sourceJourneyOnly=True,evidence='Canonical source exchanges, guide walks, supported readings and physical personal cards across six actual Stories predecessor/route pairs. Player approaches, teaching and audio events are explicit fixtures. No normal or public browser Stars journey, reviewed language or audio.')
         (OUT/'source-evidence.json').write_text(json.dumps(result['sourceEvidence'],ensure_ascii=False,indent=2)+'\n')
+    if result.get('demoEvidence'):
+        proof.update(sourceDemoOnly=True,evidence='Twenty-eight authored source demo chapters from the shared placement and strict story definitions. Chapter arrivals and completed work are explicit fixtures. No browser travel, played audio, normal learning or human review.')
+        (OUT/'demo-evidence.json').write_text(json.dumps(result['demoEvidence'],ensure_ascii=False,indent=2)+'\n')
     (OUT/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(OUT/'protected-hashes.json').write_text(json.dumps(baseline,indent=2)+'\n');print(json.dumps(proof))
 if __name__=='__main__':main()

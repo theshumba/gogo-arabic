@@ -1,0 +1,701 @@
+{
+  "sourceDemoOnly": true,
+  "chapterExercise": {
+    "terminalExit": 0,
+    "chapterPresets": 28,
+    "chapters": [
+      {
+        "route": "outward",
+        "id": "plan",
+        "map": "watchground",
+        "position": {
+          "x": 32,
+          "y": 29,
+          "dir": "down"
+        },
+        "phase": "plan-talk",
+        "workPhase": "idle",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 10,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "guide",
+        "map": "watchground",
+        "position": {
+          "x": 32,
+          "y": 29,
+          "dir": "down"
+        },
+        "phase": "ready-guide",
+        "workPhase": "idle",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 10,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "meeting",
+        "map": "watchground",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "up"
+        },
+        "phase": "meeting",
+        "workPhase": "meeting",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 10,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "brief",
+        "map": "watchground",
+        "position": {
+          "x": 34,
+          "y": 26,
+          "dir": "right"
+        },
+        "phase": "brief-talk",
+        "workPhase": "await-plan",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 26,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "hill",
+        "map": "ridgeroute",
+        "position": {
+          "x": 17,
+          "y": 35,
+          "dir": "right"
+        },
+        "phase": "stop-talk",
+        "workPhase": "await-observation",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 18,
+          "y": 35,
+          "dir": "up"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "slope",
+        "map": "ridgeroute",
+        "position": {
+          "x": 37,
+          "y": 26,
+          "dir": "right"
+        },
+        "phase": "stop-talk",
+        "workPhase": "await-observation",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 38,
+          "y": 26,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "valley",
+        "map": "ridgeroute",
+        "position": {
+          "x": 60,
+          "y": 24,
+          "dir": "right"
+        },
+        "phase": "stop-talk",
+        "workPhase": "await-observation",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 61,
+          "y": 24,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "comparison",
+        "map": "observationshelter",
+        "position": {
+          "x": 13,
+          "y": 11,
+          "dir": "up"
+        },
+        "phase": "compare-talk",
+        "workPhase": "await-comparison",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 61,
+          "y": 24,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "correction",
+        "map": "charttent",
+        "position": {
+          "x": 13,
+          "y": 11,
+          "dir": "up"
+        },
+        "phase": "correct-talk",
+        "workPhase": "await-correction",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 61,
+          "y": 24,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "relay",
+        "map": "travellerstop",
+        "position": {
+          "x": 28,
+          "y": 23,
+          "dir": "down"
+        },
+        "phase": "relay-talk",
+        "workPhase": "await-relay",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 61,
+          "y": 24,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "return",
+        "map": "watchground",
+        "position": {
+          "x": 33,
+          "y": 28,
+          "dir": "up"
+        },
+        "phase": "returning",
+        "workPhase": "returning",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 61,
+          "y": 24,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "report",
+        "map": "watchground",
+        "position": {
+          "x": 32,
+          "y": 29,
+          "dir": "down"
+        },
+        "phase": "report-talk",
+        "workPhase": "await-report",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 28,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "remembered",
+        "map": "ridgeroute",
+        "position": {
+          "x": 25,
+          "y": 39,
+          "dir": "up"
+        },
+        "phase": "reported",
+        "workPhase": "reported",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 28,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "outward",
+        "id": "personal",
+        "map": "observationshelter",
+        "position": {
+          "x": 13,
+          "y": 11,
+          "dir": "up"
+        },
+        "phase": "reported",
+        "workPhase": "reported",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 28,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "plan",
+        "map": "watchground",
+        "position": {
+          "x": 32,
+          "y": 29,
+          "dir": "down"
+        },
+        "phase": "plan-talk",
+        "workPhase": "idle",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 10,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "guide",
+        "map": "watchground",
+        "position": {
+          "x": 32,
+          "y": 29,
+          "dir": "down"
+        },
+        "phase": "ready-guide",
+        "workPhase": "idle",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 10,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "meeting",
+        "map": "watchground",
+        "position": {
+          "x": 33,
+          "y": 27,
+          "dir": "up"
+        },
+        "phase": "meeting",
+        "workPhase": "meeting",
+        "guide": {
+          "map": "guidetent",
+          "x": 13,
+          "y": 10,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "brief",
+        "map": "watchground",
+        "position": {
+          "x": 34,
+          "y": 26,
+          "dir": "right"
+        },
+        "phase": "brief-talk",
+        "workPhase": "await-plan",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 26,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "hill",
+        "map": "ridgeroute",
+        "position": {
+          "x": 17,
+          "y": 35,
+          "dir": "right"
+        },
+        "phase": "stop-talk",
+        "workPhase": "await-observation",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 18,
+          "y": 35,
+          "dir": "up"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "slope",
+        "map": "ridgeroute",
+        "position": {
+          "x": 37,
+          "y": 26,
+          "dir": "right"
+        },
+        "phase": "stop-talk",
+        "workPhase": "await-observation",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 38,
+          "y": 26,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "valley",
+        "map": "ridgeroute",
+        "position": {
+          "x": 60,
+          "y": 24,
+          "dir": "right"
+        },
+        "phase": "stop-talk",
+        "workPhase": "await-observation",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 61,
+          "y": 24,
+          "dir": "right"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "comparison",
+        "map": "observationshelter",
+        "position": {
+          "x": 13,
+          "y": 11,
+          "dir": "up"
+        },
+        "phase": "compare-talk",
+        "workPhase": "await-comparison",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 18,
+          "y": 35,
+          "dir": "up"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "correction",
+        "map": "charttent",
+        "position": {
+          "x": 13,
+          "y": 11,
+          "dir": "up"
+        },
+        "phase": "correct-talk",
+        "workPhase": "await-correction",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 18,
+          "y": 35,
+          "dir": "up"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "relay",
+        "map": "travellerstop",
+        "position": {
+          "x": 28,
+          "y": 23,
+          "dir": "down"
+        },
+        "phase": "relay-talk",
+        "workPhase": "await-relay",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 18,
+          "y": 35,
+          "dir": "up"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "return",
+        "map": "watchground",
+        "position": {
+          "x": 33,
+          "y": 28,
+          "dir": "up"
+        },
+        "phase": "returning",
+        "workPhase": "returning",
+        "guide": {
+          "map": "ridgeroute",
+          "x": 18,
+          "y": 35,
+          "dir": "up"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "report",
+        "map": "watchground",
+        "position": {
+          "x": 32,
+          "y": 29,
+          "dir": "down"
+        },
+        "phase": "report-talk",
+        "workPhase": "await-report",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 28,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "remembered",
+        "map": "ridgeroute",
+        "position": {
+          "x": 25,
+          "y": 39,
+          "dir": "up"
+        },
+        "phase": "reported",
+        "workPhase": "reported",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 28,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      },
+      {
+        "route": "return",
+        "id": "personal",
+        "map": "observationshelter",
+        "position": {
+          "x": 13,
+          "y": 11,
+          "dir": "up"
+        },
+        "phase": "reported",
+        "workPhase": "reported",
+        "guide": {
+          "map": "watchground",
+          "x": 35,
+          "y": 28,
+          "dir": "left"
+        },
+        "sourceLeafRestoreExact": true,
+        "attempts": 0,
+        "practised": 0
+      }
+    ],
+    "raw": ".local/complete-game-evidence/bedouin-stars-demo-result.json",
+    "sha256": "3fa841014a424b20f5424c86575977999992ebcdc5a872cd9878f580bff2beb7"
+  },
+  "render": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 34,
+    "renderedViews": 108,
+    "castRows": 168,
+    "preservedCastRows": 162,
+    "registeredMapsUnchanged": 176,
+    "newArtEntries": 18,
+    "protectedFiles": 7686,
+    "protectedChanged": [],
+    "output": "docs/stills-bedouin-stars-demo-study",
+    "releaseReady": false,
+    "evidence": "Twenty-eight authored source demo chapters from the shared placement and strict story definitions. Chapter arrivals and completed work are explicit fixtures. No browser travel, played audio, normal learning or human review.",
+    "sourceDemoOnly": true,
+    "handle": 52455,
+    "exit": 0,
+    "inspectedPhoneViews": [
+      {
+        "path": "docs/stills-bedouin-stars-demo-study/png/outward-hill-phone.png",
+        "sha256": "72b69240c299c0c9a14464b452ce278166ea7f30f4423607e01faf967cbfe3ac"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-demo-study/png/return-valley-phone.png",
+        "sha256": "7709e7c257da837628ab1b3d69bca9e3c9811220d417fdc8710d68a9dd7a63a2"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-demo-study/png/outward-comparison-phone.png",
+        "sha256": "fffd320e29a3a75a870fc99c3a32c8a5632950e7052e1f891e41df2f5f183c0b"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-demo-study/png/return-correction-phone.png",
+        "sha256": "b66231f35d3e43bbab63ad8ce5705cd176ac7f74cc0630c72400d08fbfb2fcaf"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-demo-study/png/return-relay-phone.png",
+        "sha256": "a4e100e377dc7616dc3e8fa83d57aeec329b874ebf039fe3e69e5fc076a5f699"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-demo-study/png/outward-report-phone.png",
+        "sha256": "5989e11635abb608760fb17173b907eb5c4a717d758773b92112c1b4e7dd8871"
+      }
+    ]
+  },
+  "sourceHashes": {
+    "src/data/oasis/bedouinStars.js": "c9e14291e14d3909b30cf0aedabe17178ce9b3e22146f6f84c785da2506163ad",
+    "src/data/oasis/bedouinStarsCommands.js": "b53dc0667b29ea346a935f31a73b31c30a2308bb14e00c843f8a7097b59a35f4",
+    "src/data/oasis/bedouinStarsDemo.js": "22922b7624f2dd59a6495debcec9598f287da5db779bb21ac5e5e3c2167ed28b",
+    "src/data/__tests__/bedouinStarsDemo.test.js": "af7217dd1fc261b25ad38f9052ca2cc53afec8c1a8af18beeaaf92594757b6a1",
+    "scripts/verify-bedouin-stars-demo.mjs": "1788be38c3025e8bbd2d6a40cdf156230e1c0581485d74fbe0c619b9a9ea6109",
+    "scripts/study-bedouin-stars.py": "d54ecd915df3226b15264b02161b557713e5849e205dfc59653ef2edbeb2b755",
+    "scripts/study-bedouin-stars-demo.py": "2ae10292d11cfd658a939cdb0024722a99ec673909c90d6e287ab39e4ac55408"
+  },
+  "affectedTests": {
+    "handle": 51282,
+    "exit": 0,
+    "passed": 32,
+    "failed": 0,
+    "files": 5,
+    "raw": ".local/complete-game-evidence/bedouin-stars-demo-continuation-tests.json",
+    "sha256": "1c59da0315c0ce10275798214eac2bee0558602ccc13c21a9faba60423068947"
+  },
+  "retainedInitialFailures": [
+    {
+      "raw": ".local/complete-game-evidence/bedouin-stars-demo-before-tests.json",
+      "sha256": "cd15897ba576c757372fd792e8f781a8e62cd58c060b79257e4cbe7693402f0d",
+      "cause": "Demo module not yet implemented."
+    },
+    {
+      "raw": ".local/complete-game-evidence/bedouin-stars-demo-tests.json",
+      "sha256": "a4867e7bb0be7d3f947f39d950b2a4af4e446b1e656f43bba49aeb7d502470d9",
+      "passed": 25,
+      "failed": 5,
+      "cause": "Authored fixture spread landmark metadata into strict guide position; corrected to map/x/y/dir without weakening validation."
+    }
+  ],
+  "skipThenContinueSourceBranches": 2,
+  "normalOpeningPreservedInSourceFixtures": true,
+  "demoReplyAttempts": 0,
+  "demoPractisedModels": 0,
+  "backwardRepeatedSkipsInert": true,
+  "sourceLeafPartialRestoresExact": true,
+  "normalSkipsRefused": true,
+  "registeredMaps": 176,
+  "registeredDefinitions": 383,
+  "newRegisteredPlaces": 0,
+  "newRegisteredWords": 0,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "releaseReady": false,
+  "limits": "Authored chapter positions/work are explicit fixtures. Tests resume measured controller walks and canonical selected exchanges after early and late skips with explicit media callbacks/approaches, preserving separate normal opening data. Source JSON/leaf restores are not browser reloads or public demo imports. No root Stars player controls, registered destination/trial/voice, played audio, normal learning, speech or human review is claimed.",
+  "fullRegression": {
+    "handle": 46675,
+    "exit": 0,
+    "passed": 6779,
+    "failed": 0,
+    "skipped": 11,
+    "files": 419,
+    "workers": 2,
+    "raw": ".local/complete-game-evidence/bedouin-stars-demo-full-tests.json",
+    "sha256": "336865d2009dc75e633e625d9b05d0c401b888a160475b7cd282d6bf09128506"
+  }
+}

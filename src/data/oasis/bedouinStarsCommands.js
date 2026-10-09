@@ -2,7 +2,7 @@ import {wordModality} from '../opening/learning.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {nativeSpaceBlocked} from './nativePlaceTools.js';
 import {BEDOUIN_STARS_DISTRICT} from './bedouinStarsCurriculum.js';
-import {freshBedouinStars,bedouinStarsConversation,bedouinStarsTurn,bedouinStarsReadings,BEDOUIN_STARS_LINES,STARS_RETURNS} from './bedouinStars.js';
+import {freshBedouinStars,bedouinStarsConversation,bedouinStarsTurn,bedouinStarsReadings,BEDOUIN_STARS_LINES,STARS_RETURNS,BEDOUIN_STARS_DEMO_SKIPS} from './bedouinStars.js';
 import {projectBedouinStarsSpace} from './bedouinStarsProjection.js';
 import {canonicalBedouinStarsWorkCommand,bedouinStarsAvailable} from './bedouinStarsWorkCommands.js';
 import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide} from './bedouinStarsPlaces.js';
@@ -10,6 +10,10 @@ export function bedouinStarsCanWrite(o,s,demo=false){const t=bedouinStarsTurn(s)
 export const writtenBedouinStarsReply=(s,text)=>bedouinStarsTurn(s)?.choices.find(id=>normalizeModelReply(BEDOUIN_STARS_LINES[id]?.ar)===normalizeModelReply(text))||null;
 export function canonicalBedouinStarsCommand(state,e,demo=false,physical={}){
  const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.campStars||freshBedouinStars();if(!e||!o?.position||!bedouinStarsAvailable(state,demo))return null;
+ if(e.type==='skip'){
+  const minute=state.time?.totalGameMinutes,route=s.route||e.route||'outward';
+  return demo&&Number.isSafeInteger(minute)&&minute>=0&&Object.hasOwn(routes,route)&&BEDOUIN_STARS_DEMO_SKIPS.includes(e.id)&&!s.practised.length&&!s.attempts.length?{type:'skip',id:e.id,route,minute}:null;
+ }
  if(['guide-step','guide-warp','guide-arrived'].includes(e.type))return ['meeting','walking','returning'].includes(s.phase)?canonicalBedouinStarsWorkCommand(state,e,demo,physical):null;
  if(e.type==='start-guide')return s.phase==='ready-guide'?canonicalBedouinStarsWorkCommand(state,e,demo,physical):null;
  if(['leave-watch','observe-landmark','compare-observations','correct-route','relay-route','report-route'].includes(e.type))return null;

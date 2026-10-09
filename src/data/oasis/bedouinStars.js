@@ -1,6 +1,6 @@
 import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
 import {freshBedouinStarsWork,validateBedouinStarsWork,applyBedouinStarsWorkEvent,starsCurrentStop,starsSame} from './bedouinStarsWork.js';
-import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide} from './bedouinStarsPlaces.js';
+import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide,BEDOUIN_STARS_STOPS as stops} from './bedouinStarsPlaces.js';
 import {BEDOUIN_STARS_LINES} from './bedouinStarsLines.js';
 export {BEDOUIN_STARS_LINES};
 const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
@@ -74,6 +74,7 @@ export function validateBedouinStars(v,{demo=false}={}){
 }
 export function applyBedouinStarsEvent(s,e,{demo=false}={}){
  if(!e)return false;
+ if(e.type==='skip')return demo&&applyBedouinStarsDemoSkip(s,e);
  if(e.type==='start'&&s.phase==='idle'&&Object.hasOwn(routes,e.route)){s.route=e.route;s.variant=e.route;s.revision=1;phase(s,'plan-talk');return true;}
  const meet={meeting:['brief-talk',guide.person,s.work.phase==='await-plan'],walking:['stop-talk',guide.person,s.work.phase==='await-observation'],observed:['compare-talk','lamisobserver',true],'find-chart':['correct-talk','sihamchartkeeper',true],'find-traveller':['relay-talk','nawfaltraveller',true],returning:['report-talk','nafisasurveyor',s.work.phase==='await-report'&&starsSame(s.work.guide,guide.report)]}[s.phase];
  if(e.type==='meet'&&meet&&meet[2]&&e.person===meet[1]){s.revision++;phase(s,meet[0]);return true;}
@@ -100,4 +101,26 @@ export function applyBedouinStarsEvent(s,e,{demo=false}={}){
  if(e.type==='discover'&&s.reported){s.discovery=true;return true;}
  if(e.type==='personal'&&s.reported&&['horizon','peak'].includes(e.id)){s.personal=e.id;return true;}
  return false;
+}
+export const BEDOUIN_STARS_DEMO_SKIPS=['plan','brief','stop-hill','stop-slope','stop-valley','comparison','correction','relay','return','report','reading'];
+const demoProgress=s=>({idle:0,'plan-talk':1,'ready-guide':2,meeting:3,'brief-talk':4,walking:5+s.work.index*2,'stop-talk':6+s.work.index*2,observed:11,'compare-talk':12,'find-chart':13,'correct-talk':14,'find-traveller':15,'relay-talk':16,returning:s.work.phase==='await-report'?18:17,'report-talk':19,reported:20})[s.phase];
+function applyBedouinStarsDemoSkip(s,e){
+ if(!BEDOUIN_STARS_DEMO_SKIPS.includes(e.id)||!Number.isSafeInteger(e.minute)||e.minute<0||s.practised.length||s.attempts.length)return false;
+ const route=s.route||e.route||'outward';if(!Object.hasOwn(routes,route))return false;
+ const stop=e.id.startsWith('stop-')?e.id.slice(5):null,index=stop?routes[route].indexOf(stop)+1:['plan','brief'].includes(e.id)?0:3;
+ const target=stop?(index===3?'observed':'walking'):({plan:'ready-guide',brief:'walking',comparison:'find-chart',correction:'find-traveller',relay:'returning',return:'returning',report:'reported',reading:'reported'})[e.id];
+ const workPhase=stop?(index===3?'await-comparison':'walking'):({plan:'idle',brief:'walking',comparison:'await-correction',correction:'await-relay',relay:'returning',return:'await-report',report:'reported',reading:'reported'})[e.id];
+ const {map,x,y,dir}=workPhase==='idle'?guide.home:['await-report','reported'].includes(workPhase)?guide.report:index?stops[routes[route][index-1]]:guide.meeting;
+ const work={...freshBedouinStarsWork(),phase:workPhase,route:workPhase==='idle'?null:route,index,observations:routes[route].slice(0,index),guide:{map,x,y,dir}};
+ for(const[key,allowed]of [['compared',['await-correction','await-relay','returning','await-report','reported']],['corrected',['await-relay','returning','await-report','reported']],['relayed',['returning','await-report','reported']],['reported',['reported']]])work[key]=allowed.includes(workPhase);
+ const candidate={phase:target,work};
+ if(demoProgress(s)<demoProgress(candidate)){
+  s.route=route;s.variant=route;s.revision=phaseRevision(target,index);s.work=work;s.stopReplies=[...work.observations];
+  const rank=STAR_PHASES.indexOf(target);for(const[key,first]of [['agreed','ready-guide'],['briefed','walking'],['compared','find-chart'],['corrected','find-traveller'],['relayed','returning'],['reported','reported']])s[key]=rank>=STAR_PHASES.indexOf(first);
+  phase(s,target);
+ }
+ if(e.id==='reading'){
+  const readings=bedouinStarsReadings(s);s.readings=readings.map(r=>r.id);s.readingModels=Object.fromEntries(readings.map(r=>[r.id,[...r.models]]));
+ }
+ return true;
 }
