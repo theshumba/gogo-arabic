@@ -1,0 +1,42 @@
+{
+  "status": "Unregistered Stars source story prototype exercised with synthetic physical/dialogue fixtures; canonical player/teaching/media guards and save validation still missing",
+  "terminalHandle": 48378,
+  "terminalExit": 0,
+  "tests": {
+    "passed": 23,
+    "failed": 0,
+    "files": 3,
+    "raw": ".local/complete-game-evidence/bedouin-stars-story-tests.json",
+    "sha256": "5f59319f103f0819d6eeb6cacd91db01b615cf9df847f312d88275ec1050327d"
+  },
+  "prototypeProfiles": [
+    "reader",
+    "letters",
+    "beginner"
+  ],
+  "prototypeRoutes": [
+    "outward",
+    "return"
+  ],
+  "correctRepliesPerBranch": 31,
+  "incorrectRecoveriesPerBranch": 2,
+  "requiredReplaysPerBranch": 3,
+  "familiarWritesPerReaderOrLettersBranch": 5,
+  "familiarWritesPerBeginnerBranch": 0,
+  "originalUnregisteredModels": 45,
+  "sourceHashes": {
+    "src/data/oasis/bedouinStars.js": "538516979f4d72887cba5d9f1eabf55a55780132f73ca91f6b328c186a0afbdd",
+    "src/data/oasis/bedouinStarsLines.js": "afae5152fd105991cc5220cafe6de1dbc4f8fbd0dda86a04cb12a5d178f9f1df",
+    "src/data/__tests__/bedouinStarsStory.test.js": "b52c5d5478eee8ad2e7e779174e753c5f1015ab949e217083ad2740d1f07ab2f"
+  },
+  "syntheticFixtures": "Initial prior pass/page, route selection, position, media-ended model events and teaching/practice are source test fixtures. Those are not browser audio, real teaching, normal save migration or learner evidence. Source guide uses actual measured walker and terrain; earlier three actual predecessor work branches remain separately recorded.",
+  "arabicChecks": "Model presence, vowel-mark presence and pending-review metadata checked; full vocalisation, joining, translation, acceptable replies and naturalness still require qualified/native review. The 45th model is the original completion question added after the 44-line draft.",
+  "fullRegression": "Historical work checkpoint 82b637cb98188645cba115e1d5e840fe3ae5e9c6 has 6,747 pass/11 existing skips/414 files; not rerun for these three unregistered source prototype files. Current affected 23 checks pass.",
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "registeredWordsAdded": 0,
+  "registeredModelsAdded": 0,
+  "registeredMapsAdded": 0,
+  "releaseReady": false,
+  "remaining": "Finish strict leaf validation and backup migration, canonical actual-position/word/modality/model-ended commands, source evidence over actual predecessors, demo chapter/skip/reset, root screens, development audio, strict twenty-word trial and three-profile/public play. All human language/voice/owner/learner/device/controller/duration/transfer reviews remain pending."
+}

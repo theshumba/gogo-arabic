@@ -1,0 +1,64 @@
+import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
+import {freshBedouinStarsWork,applyBedouinStarsWorkEvent,starsCurrentStop,starsSame} from './bedouinStarsWork.js';
+import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide} from './bedouinStarsPlaces.js';
+import {BEDOUIN_STARS_LINES} from './bedouinStarsLines.js';
+export {BEDOUIN_STARS_LINES};
+const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
+const models={hill:{see:'stSeeHill',where:'stWhereHill',correct:'stHillNorth',wrong:'stHillSouth',to:'stToHill'},slope:{see:'stSeeSlope',where:'stWhereSlope',correct:'stSlopeEast',wrong:'stSlopeWest',to:'stToSlope'},valley:{see:'stSeeValley',where:'stWhereValley',correct:'stValleyEast',wrong:'stValleyWest',to:'stToValley'}};
+const phase=(s,p)=>{s.phase=p;s.turn=0;clearNativeDialogue(s);};
+export const freshBedouinStars=()=>({version:1,phase:'idle',variant:null,route:null,revision:0,...freshNativeDialogue(),agreed:false,briefed:false,stopReplies:[],compared:false,corrected:false,relayed:false,reported:false,readingModels:{},readings:[],returns:[],rested:false,discovery:false,personal:null,work:freshBedouinStarsWork()});
+export function bedouinStarsConversation(s){
+ const route=routes[s.route];if(!route)return null;
+ const first=route[0],last=route[2],other=first==='hill'?'valley':'hill',firstLine=first==='hill'?'stHillFirst':'stValleyFirst',otherLine=other==='hill'?'stHillFirst':'stValleyFirst',stop=starsCurrentStop(s.work),m=models[stop],lastModel=models[last];
+ const spec=(id,map,person,turns,brief)=>({id,map,person,turns,brief});
+ if(s.phase==='plan-talk')return spec('plan','watchground','nafisasurveyor',[
+  turn('stWhichFirst',firstLine,otherLine),turn('stWhoGuides','stGuideHelps','stTravellerGuides'),turn('stWhereGo',models[first].to,models[other].to),
+ ],'Agree which end of the three-place ridge route to begin with. Mahdi will come from his tent.');
+ if(s.phase==='brief-talk')return spec('brief','watchground',guide.person,[
+  turn('stWhereGo',models[first].to,models[other].to),turn(firstLine,'stRepeatMale','stUnderstood',{repeat:firstLine}),turn('stWhichFirst',firstLine,otherLine,{familiarWrite:true}),
+ ],'The guide has physically arrived. Confirm the first place and request repetition before leaving.');
+ if(s.phase==='stop-talk'&&m){const next=route[s.work.index+1],nextLine=next?models[next].to:'stComparePositions',wrongNext=next?models[next==='valley'?'hill':'valley'].to:'stContinueRoute';return spec('stop-'+stop,'ridgeroute',guide.person,[
+  turn('stWhatSee',m.see,models[stop==='hill'?'valley':'hill'].see),turn(m.where,m.correct,m.wrong),turn('stWhereNext',nextLine,wrongNext),
+ ],'Look from this actual stopping bay, describe its landmark and direction, then agree the next step.');}
+ if(s.phase==='compare-talk')return spec('comparison','observationshelter','lamisobserver',[
+  turn('stWhichObservation','stObservationView','stObservationSky'),turn(lastModel.where,lastModel.correct,lastModel.wrong),turn('stWhatSee',lastModel.see,models[other===last?first:other].see,{familiarWrite:true}),
+ ],'Compare the actual final landmark with its saved observation. This account concerns the ridge view.');
+ if(s.phase==='correct-talk')return spec('correction','charttent','sihamchartkeeper',[
+  turn(lastModel.wrong,'stRepeatFemale','stUnderstood',{repeat:lastModel.wrong}),turn(lastModel.where,lastModel.correct,lastModel.wrong),turn('stRouteIncorrect','stRouteCorrect','stRouteIncorrect'),turn(lastModel.where,lastModel.correct,lastModel.wrong,{familiarWrite:true}),
+ ],'The chart reverses the final landmark’s direction. Ask Siham to repeat, then correct that direction.');
+ if(s.phase==='relay-talk')return spec('relay','travellerstop','nawfaltraveller',[
+  turn('stWhichFirst',firstLine,otherLine),turn('stWhereNext','stToSlope',models[first].to),turn('stWhereNext',models[last].to,models[first].to),turn('stAllPositions','stRepeatMale','stUnderstood',{repeat:'stAllPositions'}),turn('stWhichFirst',firstLine,otherLine,{familiarWrite:true}),
+ ],'Nawfal is a new listener. Tell him the actual first, middle and final places, then clarify his follow-up.');
+ if(s.phase==='report-talk')return spec('report','watchground','nafisasurveyor',[
+  turn('stWhichFirst',firstLine,otherLine,{familiarWrite:true}),turn('stWhatCompleted','stAllPositions','stOnePosition'),turn('stWhatCompleted','stRelayDone','stRelayNotDone'),turn('stWhichObservation','stObservationView','stObservationSky'),
+ ],'Mahdi has separately returned. Report the three observations and completed relay to Nafisa.');
+ return null;
+}
+export const bedouinStarsTurn=s=>bedouinStarsConversation(s)?.turns[s.turn]||null;
+export const STARS_RETURNS={surveyor:'nafisasurveyor',guide:'mahdiguide',chartkeeper:'sihamchartkeeper',traveller:'nawfaltraveller',observer:'lamisobserver',host:'khalidaresthost'};
+export function applyBedouinStarsEvent(s,e,{demo=false}={}){
+ if(!e)return false;
+ if(e.type==='start'&&s.phase==='idle'&&Object.hasOwn(routes,e.route)){s.route=e.route;s.variant=e.route;s.revision=1;phase(s,'plan-talk');return true;}
+ const meet={meeting:['brief-talk',guide.person,s.work.phase==='await-plan'],walking:['stop-talk',guide.person,s.work.phase==='await-observation'],observed:['compare-talk','lamisobserver',true],'find-chart':['correct-talk','sihamchartkeeper',true],'find-traveller':['relay-talk','nawfaltraveller',true],returning:['report-talk','nafisasurveyor',s.work.phase==='await-report'&&starsSame(s.work.guide,guide.report)]}[s.phase];
+ if(e.type==='meet'&&meet&&meet[2]&&e.person===meet[1]){s.revision++;phase(s,meet[0]);return true;}
+ const c=bedouinStarsConversation(s),result=applyNativeDialogue(s,e,c,{demo,task:'ridge-landmark-route-description-and-relay'});
+ if(result.changed){
+  if(result.finished){
+   if(c.id==='plan'){s.agreed=true;phase(s,'ready-guide');}
+   else if(c.id==='brief'){s.briefed=true;applyBedouinStarsWorkEvent(s.work,{type:'leave-watch'});phase(s,'walking');}
+   else if(c.id.startsWith('stop-')){const stop=starsCurrentStop(s.work);add(s.stopReplies,stop);applyBedouinStarsWorkEvent(s.work,{type:'observe-landmark',stop});phase(s,s.work.index===3?'observed':'walking');}
+   else if(c.id==='comparison'){s.compared=true;applyBedouinStarsWorkEvent(s.work,{type:'compare-observations'});phase(s,'find-chart');}
+   else if(c.id==='correction'){s.corrected=true;applyBedouinStarsWorkEvent(s.work,{type:'correct-route'});phase(s,'find-traveller');}
+   else if(c.id==='relay'){s.relayed=true;applyBedouinStarsWorkEvent(s.work,{type:'relay-route'});phase(s,'returning');}
+   else if(c.id==='report'){s.reported=true;applyBedouinStarsWorkEvent(s.work,{type:'report-route'});phase(s,'reported');}
+  }
+  return true;
+ }
+ if(e.type==='start-guide'&&s.phase==='ready-guide'&&s.agreed&&e.route===s.route){if(!applyBedouinStarsWorkEvent(s.work,e))return false;phase(s,'meeting');return true;}
+ if(['meeting','walking','returning'].includes(s.phase)&&['guide-step','guide-warp','guide-arrived'].includes(e.type))return applyBedouinStarsWorkEvent(s.work,e);
+ if(e.type==='return'&&s.reported&&Object.hasOwn(STARS_RETURNS,e.id)){add(s.returns,e.id);return true;}
+ if(e.type==='rest'){s.rested=true;return true;}
+ if(e.type==='discover'&&s.reported){s.discovery=true;return true;}
+ if(e.type==='personal'&&s.reported&&['horizon','peak'].includes(e.id)){s.personal=e.id;return true;}
+ return false;
+}
