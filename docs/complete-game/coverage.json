@@ -270,18 +270,28 @@
         "publicChapterPresets": 22,
         "publicFirstReplies": 2,
         "publicFullJourneys": 2,
-        "normalLearnerJourneys": 0,
+        "normalLearnerJourneys": 1,
         "humanReview": "pending",
         "releaseReady": false,
-        "publicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+        "publicEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
         "publicComparisonsPerJourney": 5,
         "publicReturnsPerJourney": 6,
         "currentMainViewsInspected": 144,
         "normalProfiles": {
-          "reader": "pending",
+          "reader": "complete controlled Firefox journey; qualified/human review pending",
           "letters": "pending",
           "beginner": "pending"
-        }
+        },
+        "historicalPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+        "normalEvidence": {
+          "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
+          "letters": "pending",
+          "beginner": "pending"
+        },
+        "normalTaughtRecordsReader": 373,
+        "currentPublicBuild": "bca9faee3872",
+        "normalEarlierNineTrialsAndFourPagesRetained": true,
+        "normalLearningSpeakingOrHumanDurationOutcome": "not inferred"
       }
     },
     {
@@ -1903,7 +1913,7 @@
     "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:weavers"
     ],
-    "runtime": "170 registered native places. Both complete Weavers public demo stories pass actual models, finite work, partial reloads, comparisons, all six returns, trials, scoped reset and Herds road walking. All three same-profile normal Weavers continuations remain pending. Earlier public chapter/audio and Camp/Farmland proofs remain historical snapshots; the full game and human review remain unfinished.",
+    "runtime": "170 registered native places. Both complete current Weavers public demo stories and one actual normal reader continuation pass. The reader retains its real nine earlier replay checkpoints, ten trial records and four pages. Letter-aware and beginner Weavers continuations remain pending. Controlled normal media ends/recall clocks and initial earlier-world fixtures stay explicit. Historical public/profile proofs remain separate; the full game and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7668,18 +7678,47 @@
       "publicChapterPresets": 22,
       "publicFirstReplies": 2,
       "publicFullJourneys": 2,
-      "normalLearnerJourneys": 0,
+      "normalLearnerJourneys": 1,
       "humanReview": "pending",
       "releaseReady": false,
-      "publicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+      "publicEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
       "publicComparisonsPerJourney": 5,
       "publicReturnsPerJourney": 6,
       "currentMainViewsInspected": 144,
       "normalProfiles": {
-        "reader": "pending",
+        "reader": "complete controlled Firefox journey; qualified/human review pending",
         "letters": "pending",
         "beginner": "pending"
-      }
+      },
+      "historicalPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
+      "normalEvidence": {
+        "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
+        "letters": "pending",
+        "beginner": "pending"
+      },
+      "normalTaughtRecordsReader": 373,
+      "currentPublicBuild": "bca9faee3872",
+      "normalEarlierNineTrialsAndFourPagesRetained": true,
+      "normalLearningSpeakingOrHumanDurationOutcome": "not inferred"
+    },
+    "durableNormalReplay": {
+      "evidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
+      "storage": ".local/complete-game-evidence/",
+      "completedReaderStages": 10,
+      "completedLettersStages": 1,
+      "completedBeginnerStages": 0,
+      "historicalTemporarySavesUnavailable": true,
+      "earlierWorldPageLetterFixturesExplicit": true,
+      "controlledModelEndsAndRecallClock": true,
+      "releaseReady": false
+    },
+    "originalTrialRetention": {
+      "source": "src/data/opening/trialHistory.js",
+      "evidence": "docs/complete-game/trial-history-retention-evidence.json",
+      "firstSuccessfulCompletionPerDistrictRetained": true,
+      "recentAttempts": 8,
+      "missingHistoricalRecordsReconstructed": false,
+      "readinessAndPassRulesUnchanged": true
     }
   },
   "learning": {
