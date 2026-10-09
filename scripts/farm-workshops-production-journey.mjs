@@ -4,7 +4,7 @@ import {NATIVE_WORDS} from '../src/data/oasis/roadCurriculum.js';
 import {FARM_WORKSHOPS_MAKER_STATIONS} from '../src/data/oasis/farmWorkshopsPlaces.js';
 
 // Shared public-control journey. Normal callers supply physical travel, actual lessons and their own save.
-export async function runFarmWorkshopsProduction(page,world,{demo=true}={}){
+export async function runFarmWorkshopsProduction(page,world,{demo=true,out='/tmp'}={}){
  const moment=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>moment().getByRole('button',{name,exact:true}).click(),back=()=>click('Back to Farm Workshops'),entry=async()=>(await world.journey()).farmWorkshops;
  const ready=async()=>{await page.getByRole('button',{name:'Look or talk',exact:true}).waitFor();await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'});};
  const wait=async(condition,value)=>page.waitForFunction(({condition,value,demo})=>{const prefix=demo?'gogo-demo:':'';const s=JSON.parse(JSON.parse(localStorage.getItem(prefix+'persist:gogo-arabic')||'{}').oasisJourney||'{}').farmWorkshops;return condition==='turn'?s.turn===value:condition==='confirmed'?s.confirmed.includes(value):s[condition]===value;},{condition,value,demo});
@@ -29,12 +29,12 @@ export async function runFarmWorkshopsProduction(page,world,{demo=true}={}){
   await moment().locator(`[data-farm-workshops-input="${job.input}"]`).click();await wait('phase','input-ready');assert.equal(farmWorkshopsStock(await entry(),job.id).atSource,job.initial);
   await back();await page.reload();await ready();await world.approach(job.id==='mill'?'farm-workshops-wheat-stock':'farm-workshops-plank-rack');assert.equal((await entry()).phase,'input-ready');
   await moment().locator(`[data-farm-workshops-input="${job.input}"]`).click();await wait('phase','input-carrying');await back();await page.reload();await ready();assert.equal((await entry()).phase,'input-carrying');
-  await world.travel(job.site);await waitMaker(job.id);await world.approach(`farm-workshops-${job.id}-station`);await page.screenshot({path:`/tmp/gogo-workshops-${job.id}-input-public.png`});
+  await world.travel(job.site);await waitMaker(job.id);await world.approach(`farm-workshops-${job.id}-station`);await page.screenshot({path:`${out}/gogo-workshops-${job.id}-input-public.png`});
   await moment().locator(`[data-farm-workshops-place="${job.id}"]`).click();await wait('phase','producing');const placed=await entry();assert.equal(placed.progress[job.id],0);await back();
   // Actual world clock, no payload time or production dispatch. Reload after the first shared-clock beat.
   await page.waitForFunction(({id,demo})=>{const prefix=demo?'gogo-demo:':'';return JSON.parse(JSON.parse(localStorage.getItem(prefix+'persist:gogo-arabic')||'{}').oasisJourney||'{}').farmWorkshops.progress[id]>=1;},{id:job.id,demo});
   const partial=await entry();await page.reload();await ready();await wait('phase','output-ready');const produced=await entry();assert.equal(produced.progress[job.id],3);assert.equal(farmWorkshopsStock(produced,job.id).consumed,job.quantity);production.push({id:job.id,placedMinute:placed.productionMinute[job.id],partialProgress:partial.progress[job.id],finishedMinute:produced.productionMinute[job.id]});
-  await world.approach(`farm-workshops-${job.id}-station`);await page.screenshot({path:`/tmp/gogo-workshops-${job.id}-output-public.png`});await moment().locator(`[data-farm-workshops-output="${job.output}"]`).click();await wait('phase','output-carrying');await back();await page.reload();await ready();assert.equal((await entry()).phase,'output-carrying');
+  await world.approach(`farm-workshops-${job.id}-station`);await page.screenshot({path:`${out}/gogo-workshops-${job.id}-output-public.png`});await moment().locator(`[data-farm-workshops-output="${job.output}"]`).click();await wait('phase','output-carrying');await back();await page.reload();await ready();assert.equal((await entry()).phase,'output-carrying');
   const other=job.id==='mill'?{map:'workshopseedstore',id:'farm-workshops-tray-receiving-table',case:'joinery'}:{map:'workshopcourt',id:'farm-workshops-flour-receiving-table',case:'mill'};
   await world.travel(other.map);await world.approach(other.id);await moment().locator(`[data-farm-workshops-deliver="${other.case}"]`).click();await moment().getByRole('status').filter({hasText:'Keep carrying it there.'}).waitFor();assert.equal((await entry()).phase,'output-carrying');await back();
   await world.travel(job.destination);await world.approach(job.id==='mill'?'farm-workshops-flour-receiving-table':'farm-workshops-tray-receiving-table');await moment().locator(`[data-farm-workshops-deliver="${job.id}"]`).click();await wait('phase','returning');await back();

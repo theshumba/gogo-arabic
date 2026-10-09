@@ -3,7 +3,7 @@ import {animalCareTurn,animalCareLine,ANIMAL_CARE_READING,ANIMAL_CARE_CASES} fro
 import {NATIVE_WORDS} from '../src/data/oasis/roadCurriculum.js';
 
 // Public controls only; normal callers supply physical travel, actual teaching and their own save.
-export async function runAnimalCareProduction(page,world,{demo=true}={}){
+export async function runAnimalCareProduction(page,world,{demo=true,out='/tmp'}={}){
  const moment=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>moment().getByRole('button',{name,exact:true}).click(),back=()=>click('Back to Animal care'),entry=async()=>(await world.journey()).animalCare;
  const ready=async()=>{await page.getByRole('button',{name:'Look or talk',exact:true}).waitFor();await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'});};
  const waitKeeper=async(id,station)=>{const t=station==='source'?id==='water'?{map:'animalfeedstore',x:12,y:10,dir:'left'}:{map:'animalcareroom',x:12,y:10,dir:'left'}:id==='water'?{map:'pastureroute',x:37,y:23,dir:'left'}:{map:'animalstable',x:14,y:18,dir:'up'};
@@ -29,7 +29,7 @@ export async function runAnimalCareProduction(page,world,{demo=true}={}){
   const before=(await entry()).collected;const wrong=job.id==='water'?'repair-kit':'water-jar';await moment().locator(`[data-animal-care-collect="${wrong}"]`).click();await moment().getByRole('status').filter({hasText:'Stored stock is unchanged.'}).waitFor();assert.deepEqual((await entry()).collected,before);
   await moment().locator(`[data-animal-care-collect="${job.supply}"]`).click();await moment().getByRole('status').filter({hasText:'The keeper carries the supply'}).waitFor();await back();
   await world.travel(job.site);await page.reload();await ready();assert.equal((await entry()).phase,'working');await waitKeeper(job.id,'site');await world.approach(job.id==='water'?'animal-care-trough':'animal-care-stable-gate');
-  await page.screenshot({path:`/tmp/gogo-animal-care-${job.id}-cargo-public.png`});await moment().locator(`[data-animal-care-work="${job.id}"]`).click();await moment().locator(`[data-animal-care-verify="${job.observation}"]`).waitFor();await moment().locator(`[data-animal-care-verify="${job.observation}"]`).click();await moment().getByRole('status').filter({hasText:'Look at the changed place again'}).waitFor();assert.equal((await entry()).phase,'checking');
+  await page.screenshot({path:`${out}/gogo-animal-care-${job.id}-cargo-public.png`});await moment().locator(`[data-animal-care-work="${job.id}"]`).click();await moment().locator(`[data-animal-care-verify="${job.observation}"]`).waitFor();await moment().locator(`[data-animal-care-verify="${job.observation}"]`).click();await moment().getByRole('status').filter({hasText:'Look at the changed place again'}).waitFor();assert.equal((await entry()).phase,'checking');
   await moment().locator(`[data-animal-care-verify="${job.result}"]`).click();await moment().getByRole('status').filter({hasText:'The changed condition is checked.'}).waitFor();await back();await world.travel('keepersyard');await world.approach('yahyaheadkeeper',true);await moment().locator(`[data-animal-care-report="${job.id}"]`).click();await back();
  }
  assert.equal((await entry()).reported,true);assert.equal((await entry()).repetitions,2);assert.deepEqual((await entry()).collected,['water','gate']);

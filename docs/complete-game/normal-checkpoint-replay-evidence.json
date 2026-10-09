@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "reason": "Historical /tmp learner saves and raw outputs disappeared between sessions. Committed historical proofs remain unchanged. These are newly replayed disposable continuations, not recovered original save bytes.",
+  "storage": ".local/complete-game-evidence/",
+  "startingCampaignAndLetters": "Explicit earlier campaign/page/letter fixtures remain inherited, without played earlier-world or human learning claims.",
+  "startingWordFixture": {
+    "count": 274,
+    "sha256": "5be51b916c76734b619177ee423ae2645f856e2e198863906b216577a8bd3b5c",
+    "scope": "Only pre-Farmland banks; later district definitions are not pre-taught."
+  },
+  "controlledModelEndsAndRecallClock": true,
+  "humanReview": "pending",
+  "releaseReady": false,
+  "stages": [
+    {
+      "district": "farm-village",
+      "profile": "reader",
+      "recordedAt": "2026-10-09T01:56:49.032Z",
+      "terminal": {
+        "ownedHandle": 59374,
+        "exitCode": 0
+      },
+      "sourceRevision": "1f994ba561a9b81213b5b905282e3a2b80ae4f25",
+      "sourceHashes": {
+        "scripts/verify-farm-village.mjs": "eb1fd3bc80277f2670a24fa2f9e916dce228de5353a1f5be7764ac4b2e5f4435",
+        "scripts/farm-village-production-journey.mjs": "075672134f85de2f0c9e90c21e37e8408762d5ee45aba92c8bd1fdca7f38121b",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "ee3c7427c30854619b601d638e7c72df051489972df3c365e00ca85854d454cc",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": null,
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-farm-village-reader/trial-state.json",
+        "bytes": 112330,
+        "sha256": "fc59926164c7b871d7d2a49a5b1207af8f606ed062089c309565c9d73da7e876"
+      },
+      "resultSha256": "7d547a5378b52a75c7a05e1e2fe1ccf416f51922415dfda4be683553414cb601",
+      "result": {
+        "browser": "Firefox",
+        "profile": "reader",
+        "earlierCampaignExplicitFixture": true,
+        "actualLessonInspectionCheckpointResumed": false,
+        "actualReportedStoryCheckpointResumed": false,
+        "twentyActualLessonsAndDelayedRecalls": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "fourteenHeardTurnsTwoActualRepeatsTwoFamiliarWrittenConfirmations": true,
+        "positions": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "storyLearningRecordsUnchanged": true,
+        "controlledModelEndsAndRecallClock": true,
+        "wrongReplyWashSowHarvestLoadAndDeliveryRecovery": true,
+        "partialGrowerConfirmationAndHeldBasketsReloadAndPublicBackupRestore": true,
+        "actualMasterAndPageRoadGatesNormalDoorsAndReturn": true,
+        "separateNewAndMatureBedsFiniteSuppliesConserved": true,
+        "perfectTwentyWordTrialWithPartialReload": true,
+        "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "errors": [],
+        "nativeLanguageAudioSceneHumanDurationTransferReview": "pending"
+      }
+    }
+  ]
+}

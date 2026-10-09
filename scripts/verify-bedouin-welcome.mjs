@@ -1,3 +1,4 @@
+import {normalEvidenceDir,normalCheckpointPath,readCompletedNormalCheckpoint} from './normal-evidence-paths.mjs';
 import {firefox} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -9,7 +10,7 @@ import {runBedouinWelcomeNormal} from './bedouin-welcome-normal-journey.mjs';
 import {buildBackup} from '../src/services/saveManager.js';
 import {openingBrowser} from './opening-browser-helpers.mjs';
 import {OPENING_PLACEMENTS} from '../src/data/opening/placements.js';
-const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',profile=process.env.GOGO_PROFILE||'reader',out=`/tmp/gogo-bedouin-welcome-${profile}`;
+const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',profile=process.env.GOGO_PROFILE||'reader',out=normalEvidenceDir('bedouin-welcome',profile);
 assert(['reader','letters','beginner'].includes(profile));await fs.mkdir(out,{recursive:true});
 const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];
 page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));
@@ -33,7 +34,7 @@ async function finishTrial(){await host();await click('Try the Camp welcome word
  assert.equal((await state()).opening.facts.campWelcomePassed,true);assert.equal((await state()).opening.trialHistory.filter(t=>t.district==='campWelcome').length,1);await click('Continue');await back();await host();await click('Try the Camp welcome word trial');assert.equal(await dialog().getByRole('button',{name:'Start calm Camp welcome trial',exact:true}).count(),0);await click('Continue');await back();}
 try{
  await page.goto(`${base}/?mode=normal`);await page.getByRole('button',{name:'Play normally',exact:true}).click();await page.getByPlaceholder('Enter name').fill('Disposable Camp learner');await page.getByRole('button',{name:'Begin your Arabic learning journey',exact:true}).click();await ready('bedroom');
- const priorPath=`/tmp/gogo-farmland-scholar-${profile}/page-state.json`,prior=JSON.parse(await fs.readFile(priorPath,'utf8'));
+ const priorPath=normalCheckpointPath('farmland-scholar',profile,'page-state.json'),prior=JSON.parse(await readCompletedNormalCheckpoint('farmland-scholar',profile,'page-state.json'));
  assert.equal(prior.opening.facts.farmlandMasterPassed,true);assert.deepEqual(prior.oasisJourney.campaign.pages,['oasis_village','ancient_library','desert_marketplace','farmland']);
  const initial=structuredClone(prior);initial.oasisJourney.campWelcome=freshBedouinWelcome();initial.opening.map='camproad';initial.opening.position={x:77,y:31,dir:'right'};
  const withoutPage=structuredClone(initial);withoutPage.oasisJourney.campaign.pages=withoutPage.oasisJourney.campaign.pages.filter(id=>id!=='farmland');await restore(withoutPage,'actual-fourth-page-removed-gate-fixture.json');await approach('camp-welcome-road');await moment();await dialog().getByText(/Collect the Farmland page from Akram’s folio/).waitFor();await h.close();assert.equal((await h.sceneState()).map,'camproad');

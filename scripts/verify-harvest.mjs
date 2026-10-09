@@ -1,3 +1,4 @@
+import {normalEvidenceDir,normalCheckpointPath,readCompletedNormalCheckpoint} from './normal-evidence-paths.mjs';
 import {firefox} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -9,7 +10,7 @@ import {freshHarvest} from '../src/data/oasis/harvest.js';
 import {buildBackup} from '../src/services/saveManager.js';
 import {openingBrowser} from './opening-browser-helpers.mjs';
 import {OPENING_PLACEMENTS} from '../src/data/opening/placements.js';
-const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',profile=process.env.GOGO_PROFILE||'reader',out=`/tmp/gogo-harvest-${profile}`;
+const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',profile=process.env.GOGO_PROFILE||'reader',out=normalEvidenceDir('harvest',profile);
 await fs.mkdir(out,{recursive:true});const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));
 await page.addInitScript(()=>{Date.now=()=>Number(sessionStorage.getItem('harvest-clock')||1700001300000);if(window.AudioContext)window.AudioContext.prototype.resume=()=>Promise.resolve();Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getUserMedia:()=>Promise.reject(new DOMException('Disposable microphone denial','NotAllowedError'))}});HTMLMediaElement.prototype.play=function(){if(sessionStorage.getItem('harvest-audio-fail')&&this.src.includes(sessionStorage.getItem('harvest-audio-fail')))return Promise.reject(new Error('Disposable failed Harvest model'));setTimeout(()=>this.dispatchEvent(new Event('ended')),5);return Promise.resolve();};});
 const h=openingBrowser(page,{settleTimeout:60000,readyTimeout:60000}),{state,flush,approach,moment,close,travel}=h,dialog=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>dialog().getByRole('button',{name,exact:true}).click(),entry=async()=>(await state()).oasisJourney.harvest;
@@ -23,7 +24,7 @@ async function finishTrial(){await master();await click('Try the Harvest word tr
 try{
  await page.goto(`${base}/?mode=normal`);await page.getByRole('button',{name:'Play normally',exact:true}).click();await page.getByPlaceholder('Enter name').fill('Disposable Harvest learner');await page.getByRole('button',{name:'Begin your Arabic learning journey',exact:true}).click();await ready('bedroom');
  const resumed=false;
- const priorPath=`/tmp/gogo-farm-workshops-${profile}/trial-state.json`,prior=JSON.parse(await fs.readFile(priorPath,'utf8'));
+ const priorPath=normalCheckpointPath('farm-workshops',profile,'trial-state.json'),prior=JSON.parse(await readCompletedNormalCheckpoint('farm-workshops',profile,'trial-state.json'));
  assert.equal(prior.opening.facts.farmWorkshopsPassed,true);assert.equal(prior.oasisJourney.farmWorkshops.reported,true);
  const initial=structuredClone(prior);initial.oasisJourney.harvest=freshHarvest();initial.opening.map='workshopcourt';initial.opening.position={x:39,y:41,dir:'right'};
  const withoutPage=structuredClone(initial);withoutPage.oasisJourney.campaign.pages=withoutPage.oasisJourney.campaign.pages.filter(id=>id!=='desert_marketplace');await restore(withoutPage,'actual-workshop-pass-with-third-page-removed-disposable-gate-fixture.json');await approach('harvest-arrival-path');await moment();await dialog().getByText(/Collect the third manuscript page/).waitFor();await close();assert.equal((await h.sceneState()).map,'workshopcourt');

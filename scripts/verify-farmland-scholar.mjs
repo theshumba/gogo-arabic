@@ -1,3 +1,4 @@
+import {normalEvidenceDir,normalCheckpointPath,readCompletedNormalCheckpoint} from './normal-evidence-paths.mjs';
 import {firefox} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -9,8 +10,8 @@ import {NATIVE_WORDS as WORDS} from '../src/data/oasis/roadCurriculum.js';
 import {openingProgress,wordModality} from '../src/data/opening/learning.js';
 import {OPENING_PLACEMENTS} from '../src/data/opening/placements.js';
 import {buildBackup,readBackup} from '../src/services/saveManager.js';
-const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',profile=process.env.GOGO_PROFILE||'reader',out=`/tmp/gogo-farmland-scholar-${profile}`,priorPath=`/tmp/gogo-harvest-${profile}/trial-state.json`;
-await fs.mkdir(out,{recursive:true});const priorBytes=await fs.readFile(priorPath),prior=JSON.parse(priorBytes),sourceHashes=await farmlandScholarSourceHashes();assert.equal(prior.opening.profile,profile);assert.equal(prior.opening.facts.harvestPassed,true);assert(FARMLAND_WORLD_FACTS.every(f=>prior.opening.facts[f]));assert(FARMLAND_WORLD_WORDS.every(id=>prior.opening.words[id]?.taughtAt));const decoded=readBackup(buildBackup(prior)).data;for(const[k,v]of Object.entries(decoded))assert.deepEqual(v,prior[k],`persisted backup slice ${k}`);
+const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',profile=process.env.GOGO_PROFILE||'reader',out=normalEvidenceDir('farmland-scholar',profile),priorPath=normalCheckpointPath('harvest',profile,'trial-state.json');
+await fs.mkdir(out,{recursive:true});const priorBytes=await readCompletedNormalCheckpoint('harvest',profile,'trial-state.json'),prior=JSON.parse(priorBytes),sourceHashes=await farmlandScholarSourceHashes();assert.equal(prior.opening.profile,profile);assert.equal(prior.opening.facts.harvestPassed,true);assert(FARMLAND_WORLD_FACTS.every(f=>prior.opening.facts[f]));assert(FARMLAND_WORLD_WORDS.every(id=>prior.opening.words[id]?.taughtAt));const decoded=readBackup(buildBackup(prior)).data;for(const[k,v]of Object.entries(decoded))assert.deepEqual(v,prior[k],`persisted backup slice ${k}`);
 const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[];page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));
 await page.addInitScript(()=>{Date.now=()=>Number(sessionStorage.getItem('farmland-scholar-clock')||1700001420000);if(window.AudioContext)window.AudioContext.prototype.resume=()=>Promise.resolve();Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getUserMedia:()=>Promise.reject(new DOMException('Disposable microphone denial','NotAllowedError'))}});HTMLMediaElement.prototype.play=function(){setTimeout(()=>this.dispatchEvent(new Event('ended')),5);return Promise.resolve();};});
 const h=openingBrowser(page,{settleTimeout:60000,readyTimeout:60000}),{state,flush,approach,moment,close}=h,dialog=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>dialog().getByRole('button',{name,exact:true}).click();
