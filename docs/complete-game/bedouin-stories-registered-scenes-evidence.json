@@ -1,0 +1,70 @@
+{
+  "status": "Current registered scene build and shared stills; public journey running separately",
+  "build": {
+    "handle": 46740,
+    "exit": 0,
+    "version": "91c9b71121bf",
+    "precacheFiles": 4420,
+    "pagesPrefix": "/gogo-arabic/",
+    "swSha256": "a8e2d4549ef0fc856dafa8b16038852daa355a47ce399bf7d3bc8959ef9727ad",
+    "initialRootBuild": "96f138168505 served blank under the prefixed preview; superseded locally, not deployed"
+  },
+  "render": {
+    "handle": 37551,
+    "exit": 0,
+    "totalViews": 1255,
+    "newViews": 144,
+    "baseMapViews": 24,
+    "sourceAndDemoStateViews": 120,
+    "stateRecipes": 40,
+    "inspectedViews": 12,
+    "remainingNewViewsNotIndividuallyInspected": 132,
+    "limits": "Source command/controller states and explicit prior teaching, completion, media acknowledgements, approaches and clock fixtures. Shared-still cameras centre their authored player poses; no runtime phone overlay or learner claim."
+  },
+  "sceneChecks": {
+    "handle": 75632,
+    "exit": 0,
+    "passed": 2,
+    "failed": 0,
+    "initialFailure": "Expected a material-named asset, actual registered card uses camp-stories-personal-second; corrected assertion also checks saved material focus."
+  },
+  "preservation": {
+    "earlierFiles": 4100,
+    "changed": [
+      "docs/stills-complete-opening/states.json",
+      "docs/stills-complete-opening/things.json"
+    ],
+    "unchanged": 4098,
+    "missing": []
+  },
+  "earlier1111MainPicturesUnchanged": true,
+  "ownerRecordsAndEarlierStoriesStudiesUnchanged": true,
+  "priorVoiceBytesUnchanged": true,
+  "inspectedImages": {
+    "storycircle-phone.png": "6e710018fb3f753904856b800f4b3605b4f0393870ae86dfb21dafa2e8331c43",
+    "memorypath-phone.png": "6e18852a75ba166ed47cb82e5e0fce2e8e82e35fb2491ea9adec822c9a86bb79",
+    "storytellertent-phone.png": "cc1ed7a5d2fd141d4e9a9046330cac1e6e231be1f7cd59836b32f674f10acbc0",
+    "recordtent-phone.png": "41ddc3cb1006f09d164065c257d9f0d66d7ffdc4712b16bd936951865c1f37f2",
+    "storyguestshelter-phone.png": "88f412c38df4de59532a788ee1dafe1b71519f2cab755a4a099a79ccc65c12df",
+    "quietstorytent-phone.png": "85f1c30b8147a47a32df27accca5df82688aa444147b610ad41cbbee3a440611",
+    "camp-stories-stripes-corrected-phone.png": "270a0b7c986a3fad07b859dd11a172a278809c6bd82987f28d94938a6f9a7958",
+    "camp-stories-stripes-checked-phone.png": "ecd235c26a2b10fada3cc94c399021a3941a3165c84703723a60d41a1018891d",
+    "camp-stories-stripes-personal-phone.png": "a9ce4ec03614361780557c68093f8028c7f87d95798730300280b9b405c678f9",
+    "camp-stories-checks-corrected-phone.png": "270a0b7c986a3fad07b859dd11a172a278809c6bd82987f28d94938a6f9a7958",
+    "camp-stories-checks-checked-phone.png": "81b95ecab70ce915005dc47b249bc36ab6dda096858a47f6a3b56f8e6875822d",
+    "camp-stories-checks-personal-phone.png": "66e326207dbc46187a7054e668445d4c64e3216dcd334032c5c23e9d10a3dd2d"
+  },
+  "inspectionLimits": "Shared account and circle actors visible in source corrected/checked phones. Personal card is left of the player at the default recipe pose. Tent side furniture and parts of the bench or doorway are cropped; no all-objects-in-every-phone claim.",
+  "sourceHashes": {
+    "scripts/build-opening.mjs": "49ef360c0a9abe37a4e9b46aaddde932bb429fdc31a91f82ed0c5882d85b7b3b",
+    "scripts/bedouin-stories-still-recipes.mjs": "325844090a588e9dbe47bcdd6a51c50f361b4a9d12c195bcf5d918840b3f8098",
+    "scripts/resolve-opening-states.mjs": "686b3026ec21a89b0b8a6753421134aa799682ea747287de02067dab678c3a54",
+    "docs/stills/opening.py": "93c7b90615231bee85a6b25ae513b9989d20b16510c90c3948e17f1a6335966f",
+    "src/data/__tests__/bedouinStoriesStills.test.js": "ab0f40322fd2ad4fcf305e78c11d0d9277e88295c361e881fb2a0eb9eb5269c3",
+    "src/data/opening/placements.js": "c1ad0be4bd547acf269a5cd48562d2f0429f281c5871d0790ca83a5f70be3b38"
+  },
+  "humanLanguageVoiceSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "published": false,
+  "goalComplete": false
+}

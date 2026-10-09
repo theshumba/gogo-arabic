@@ -309,26 +309,49 @@
         "rootCommandsScreensWorkersAndScopedDemoControls": true,
         "strictTwentyWordTrialAndPhysicalWeaversEntry": true,
         "priorCompletedClothWinsDemoDropdown": true,
-        "normalBrowserJourneys": 1,
+        "normalBrowserJourneys": 3,
         "publicBrowserJourneys": 0,
         "normalProfiles": {
           "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
-          "letters": "pending",
-          "beginner": "pending"
+          "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+          "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
         },
         "fullRegression": {
-          "passed": 6728,
+          "handle": 45507,
+          "exit": 0,
+          "passed": 6732,
           "failed": 0,
           "skipped": 11,
-          "files": 410,
-          "handle": "78389"
+          "files": 412,
+          "workers": 2,
+          "raw": ".local/complete-game-evidence/bedouin-stories-integration/asset-url-full-pass.json",
+          "sha256": "16cdb84af5e9e6f6503a1ee88710fa6cbb677d4f5e5116b6fab4fec86b4a6e84",
+          "precedingFailure": {
+            "handle": 34449,
+            "passed": 6731,
+            "failed": 1,
+            "skipped": 11,
+            "case": "existing newest-interaction dialogue test, 24978 ms STACK_TRACE_ERROR",
+            "unchangedIsolatedRecheck": "four cases pass in 10 ms; no test or timeout changed"
+          }
         },
-        "buildVersion": "96f138168505",
+        "buildVersion": "d46e255d7772",
         "humanReview": "pending",
         "releaseReady": false,
         "normalReaderTaughtRecords": 383,
         "normalReaderRetainedOriginalTrials": 11,
-        "normalReaderPages": 4
+        "normalReaderPages": 4,
+        "normalLettersTaughtRecords": 383,
+        "normalLettersRetainedOriginalTrials": 11,
+        "normalLettersPages": 4,
+        "normalBeginnerTaughtRecords": 383,
+        "normalBeginnerRetainedOriginalTrials": 11,
+        "normalBeginnerPages": 4,
+        "registeredSceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+        "registeredMainViewsAdded": 144,
+        "registeredMainViewsInspected": 12,
+        "precacheFiles": 4421,
+        "campaignPagesAssetRecoveryEvidence": "docs/complete-game/campaign-pages-asset-recovery-evidence.json"
       }
     },
     {
@@ -1950,7 +1973,7 @@
     "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:stories"
     ],
-    "runtime": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built; its normal/public Firefox journeys are pending. Thirty earlier same-profile replay checkpoints through Weavers retain ten original trials/four pages. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
+    "runtime": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; current public real-media journeys remain pending. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7743,9 +7766,9 @@
     "durableNormalReplay": {
       "evidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
       "storage": ".local/complete-game-evidence/",
-      "completedReaderStages": 10,
-      "completedLettersStages": 10,
-      "completedBeginnerStages": 10,
+      "completedReaderStages": 11,
+      "completedLettersStages": 11,
+      "completedBeginnerStages": 11,
       "historicalTemporarySavesUnavailable": true,
       "earlierWorldPageLetterFixturesExplicit": true,
       "controlledModelEndsAndRecallClock": true,
@@ -7773,31 +7796,54 @@
       "rootCommandsScreensWorkersAndScopedDemoControls": true,
       "strictTwentyWordTrialAndPhysicalWeaversEntry": true,
       "priorCompletedClothWinsDemoDropdown": true,
-      "normalBrowserJourneys": 1,
+      "normalBrowserJourneys": 3,
       "publicBrowserJourneys": 0,
       "normalProfiles": {
         "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
-        "letters": "pending",
-        "beginner": "pending"
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
       "fullRegression": {
-        "passed": 6728,
+        "handle": 45507,
+        "exit": 0,
+        "passed": 6732,
         "failed": 0,
         "skipped": 11,
-        "files": 410,
-        "handle": "78389"
+        "files": 412,
+        "workers": 2,
+        "raw": ".local/complete-game-evidence/bedouin-stories-integration/asset-url-full-pass.json",
+        "sha256": "16cdb84af5e9e6f6503a1ee88710fa6cbb677d4f5e5116b6fab4fec86b4a6e84",
+        "precedingFailure": {
+          "handle": 34449,
+          "passed": 6731,
+          "failed": 1,
+          "skipped": 11,
+          "case": "existing newest-interaction dialogue test, 24978 ms STACK_TRACE_ERROR",
+          "unchangedIsolatedRecheck": "four cases pass in 10 ms; no test or timeout changed"
+        }
       },
-      "buildVersion": "96f138168505",
+      "buildVersion": "d46e255d7772",
       "humanReview": "pending",
       "releaseReady": false,
       "normalReaderTaughtRecords": 383,
       "normalReaderRetainedOriginalTrials": 11,
-      "normalReaderPages": 4
+      "normalReaderPages": 4,
+      "normalLettersTaughtRecords": 383,
+      "normalLettersRetainedOriginalTrials": 11,
+      "normalLettersPages": 4,
+      "normalBeginnerTaughtRecords": 383,
+      "normalBeginnerRetainedOriginalTrials": 11,
+      "normalBeginnerPages": 4,
+      "registeredSceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "registeredMainViewsAdded": 144,
+      "registeredMainViewsInspected": 12,
+      "precacheFiles": 4421,
+      "campaignPagesAssetRecoveryEvidence": "docs/complete-game/campaign-pages-asset-recovery-evidence.json"
     }
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built; its normal/public Firefox journeys are pending. Thirty earlier same-profile replay checkpoints through Weavers retain ten original trials/four pages. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
+    "campaignIntegration": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; current public real-media journeys remain pending. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

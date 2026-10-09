@@ -1,0 +1,78 @@
+{
+  "status": "Campaign Pages asset-address correction, full regression and build; corrected full public Stories run still pending",
+  "cause": "Earlier campaign BootScene requested root /assets character sheets under the prefixed local preview, then Player tried an empty idle animation. Exact public stack retained. Character-creation preview also requested a root image.",
+  "change": "Shared assetURL scopes local manifest paths to Vite BASE_URL for campaign Boot character/world/map/font loads, on-demand zone loads and character creation. Stable asset keys and disk paths stay unchanged. No animation error is swallowed.",
+  "installedDocs": [
+    "node_modules/phaser/src/animations/Animation.js#getFirstTick",
+    "node_modules/phaser/src/loader/GetURL.js",
+    "node_modules/phaser/src/loader/LoaderPlugin.js#setBaseURL"
+  ],
+  "failedPublicRuns": [
+    {
+      "handle": 14405,
+      "exit": 1,
+      "scope": "Root-base build blank before onboarding"
+    },
+    {
+      "handle": 59764,
+      "exit": 1,
+      "scope": "Both full Stories branches and 22 presets reached; normal-campaign page error means no accepted public success"
+    },
+    {
+      "handle": 4121,
+      "exit": 1,
+      "scope": "Seed diagnostic reproduces campaign idle-animation stack"
+    },
+    {
+      "handle": 48687,
+      "exit": 1,
+      "scope": "No page error but navigation load event timed out while opening was visibly ready"
+    },
+    {
+      "handle": 85089,
+      "exit": 1,
+      "scope": "Ready-control navigation exposes unprefixed character-creation preview request"
+    }
+  ],
+  "fullRegression": {
+    "handle": 45507,
+    "exit": 0,
+    "passed": 6732,
+    "failed": 0,
+    "skipped": 11,
+    "files": 412,
+    "workers": 2,
+    "raw": ".local/complete-game-evidence/bedouin-stories-integration/asset-url-full-pass.json",
+    "sha256": "16cdb84af5e9e6f6503a1ee88710fa6cbb677d4f5e5116b6fab4fec86b4a6e84",
+    "precedingFailure": {
+      "handle": 34449,
+      "passed": 6731,
+      "failed": 1,
+      "skipped": 11,
+      "case": "existing newest-interaction dialogue test, 24978 ms STACK_TRACE_ERROR",
+      "unchangedIsolatedRecheck": "four cases pass in 10 ms; no test or timeout changed"
+    }
+  },
+  "build": {
+    "handle": 4409,
+    "exit": 0,
+    "version": "d46e255d7772",
+    "precacheFiles": 4421,
+    "pagesPrefix": "/gogo-arabic/",
+    "swSha256": "4aec9f526fd0e4ef5602241c1367dfd2187e9afa888e360b2f9f1211d7c85016"
+  },
+  "sourceHashes": {
+    "src/services/assetURL.js": "314de79b254e798563eb5bd0482c871f46e904022644d95231bc6c75daa883cf",
+    "src/services/__tests__/assetURL.test.js": "14e769583f81e9dd151bc64b4c754e642b389f9879e097a7d40e22f88cd3b289",
+    "src/game/scenes/BootScene.js": "f9aabc3517ec0ac89440ab32bf41220815be6628d9d229245bf84f17e742ef99",
+    "src/data/zoneAssetManifests.js": "961201748778fc5e9a08412d394ebdd8a49e6064018e1de7a06a1d2b6fb0c514",
+    "src/components/Character/CharacterCreation.jsx": "bbf46f4f99b43773e81a1cea59fc670a4416fd453d3df4234dc33bdb25e024a4",
+    "scripts/verify-bedouin-stories-build.mjs": "5db1b0442c2d4306e91cda9b134f13a303f4d407a6e02c5fbb210c121dacd48f"
+  },
+  "normalStoriesProofs": "Earlier normal-source driver files and registered Stories runtime remain unchanged. No normal learner or whole-game claim is made by campaign asset correction.",
+  "publicJourneysAcceptedOnCorrectedBuild": 0,
+  "humanReviews": "pending",
+  "releaseReady": false,
+  "published": false,
+  "goalComplete": false
+}

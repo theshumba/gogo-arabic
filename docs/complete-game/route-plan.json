@@ -118,17 +118,17 @@
         "bedouin_camp:departure"
       ],
       "masterScholarId": "bedouin_camp:master-scholar",
-      "status": "native-welcome-herds-weavers-intermediate",
-      "nativePlaces": 18,
-      "nativeDistinctPeople": 19,
-      "nativeDistrictTrials": 3,
+      "status": "native-welcome-herds-weavers-stories-intermediate",
+      "nativePlaces": 24,
+      "nativeDistinctPeople": 25,
+      "nativeDistrictTrials": 4,
       "nativeMasterScholarPresent": false,
       "nativeManuscriptPagePresent": false,
-      "publicDemo": "Welcome/Herds earlier source snapshots; both Weavers orders complete on current bca9faee3872 Pages artifact",
+      "publicDemo": "Earlier Welcome/Herds/Weavers proofs retain historical builds; current Stories Pages journey running on 91c9b71121bf",
       "normalProfiles": {
-        "reader": "Historical Welcome/Herds proofs plus newly retained reader chain through Weavers, with explicit initial earlier-world fixtures",
-        "letters": "Historical Welcome/Herds proofs plus newly retained letter-aware chain through Weavers, with explicit initial earlier-world fixtures",
-        "beginner": "Historical Welcome/Herds proofs plus newly retained listening/selected-reply beginner chain through Weavers, with explicit initial earlier-world fixtures"
+        "reader": "Actual retained same-profile continuation through Stories; 383 taught development records, eleven original trial records and four pages; earlier initial campaign/letter fixtures and controlled normal media/recall explicit.",
+        "letters": "Actual retained same-profile continuation through Stories; 383 taught development records, eleven original trial records and four pages; earlier initial campaign/letter fixtures and controlled normal media/recall explicit.",
+        "beginner": "Actual retained same-profile continuation through Stories; 383 taught development records, eleven original trial records and four pages; earlier initial campaign/letter fixtures and controlled normal media/recall explicit."
       },
       "regionalStoryComplete": false,
       "humanReview": "pending",
@@ -170,7 +170,15 @@
         "beginner": "docs/complete-game/bedouin-weavers-beginner-evidence.json"
       },
       "weaversEarlierNineTrialsAndFourPagesRetained": true,
-      "durableNormalReplayEvidence": "docs/complete-game/normal-checkpoint-replay-evidence.json"
+      "durableNormalReplayEvidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
+      "storiesIntegrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "storiesScenesEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "storiesNormalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "storiesPublicJourney": "running, not yet accepted"
     },
     {
       "id": "mountain_village",
@@ -2678,42 +2686,114 @@
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:stories",
       "purpose": "Compare recollections without presenting an invented quotation as a source",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeMap": "storycircle",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:memory-path",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:stories",
       "purpose": "Support compare recollections without presenting an invented quotation as a source at memory path",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeMap": "memorypath",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:storyteller-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:stories",
       "purpose": "Support compare recollections without presenting an invented quotation as a source at storyteller tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeMap": "storytellertent",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:record-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:stories",
       "purpose": "Support compare recollections without presenting an invented quotation as a source at record tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeMap": "recordtent",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:guest-shelter",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:stories",
       "purpose": "Support compare recollections without presenting an invented quotation as a source at guest shelter",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeMap": "storyguestshelter",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:quiet-tent",
       "zoneId": "bedouin_camp",
       "districtId": "bedouin_camp:stories",
       "purpose": "Support compare recollections without presenting an invented quotation as a source at quiet tent",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeMap": "quietstorytent",
+      "source": "src/data/opening/placements.js",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
+      "languageReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stars:watch-ground",
@@ -11892,7 +11972,7 @@
         "campWeaversReady"
       ],
       "nativeWords": 20,
-      "nextDistrictNativeConnected": false,
+      "nextDistrictNativeConnected": true,
       "integrationEvidence": "docs/complete-game/bedouin-weavers-integration-evidence.json",
       "normalBrowserEvidence": "pending",
       "humanReview": "pending",
@@ -11945,7 +12025,24 @@
         "record": "bedouin_camp:stories:demo-trial",
         "open": "bedouin_camp:stars"
       },
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "nativeTrial": "campStories",
+      "nativeFact": "campStoriesPassed",
+      "nativeConditions": [
+        "campWeaversPassed",
+        "campStoriesReady"
+      ],
+      "nativeWords": 20,
+      "nextDistrictNativeConnected": false,
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stories:story",
@@ -11954,7 +12051,24 @@
       "arabicTask": "possessive constructions",
       "wordBudget": 20,
       "languageReview": "pending",
-      "status": "planned"
+      "status": "native-connected-intermediate",
+      "runtimeConnected": true,
+      "parentSaveIntegrated": true,
+      "nativeSave": "oasisJourney.campStories",
+      "integrationEvidence": "docs/complete-game/bedouin-stories-integration-evidence.json",
+      "nativeScenes": 6,
+      "newDistinctDefinitions": 10,
+      "knownReuses": 10,
+      "originalModels": 37,
+      "sourceCorrectReplies": 24,
+      "normalProfiles": {
+        "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
+        "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
+        "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
+      },
+      "publicJourney": "running, not yet accepted",
+      "humanReview": "pending",
+      "releaseReady": false
     },
     {
       "id": "bedouin_camp:stars:trial",

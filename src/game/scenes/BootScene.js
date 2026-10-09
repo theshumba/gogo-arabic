@@ -1,4 +1,5 @@
 import { IS_DEMO } from '../../services/playMode.js';
+import {assetURL} from '../../services/assetURL.js';
 import { store } from '../../store/store.js';
 import { loadZoneAssets } from '../../data/zoneAssetManifests.js';
 import Phaser from 'phaser';
@@ -16,11 +17,11 @@ export class BootScene extends Phaser.Scene {
     // --- Preload PixelAE Arabic font for Phaser Canvas text ---
     const pixelAERegular = new FontFace(
       'PixelAE',
-      "url('/assets/fonts/PixelAE-Regular.ttf')"
+      `url('${assetURL('/assets/fonts/PixelAE-Regular.ttf')}')`
     );
     const pixelAEBold = new FontFace(
       'PixelAE',
-      "url('/assets/fonts/PixelAE-Bold.ttf')",
+      `url('${assetURL('/assets/fonts/PixelAE-Bold.ttf')}')`,
       { weight: 'bold' }
     );
     Promise.all([pixelAERegular.load(), pixelAEBold.load()])
@@ -82,12 +83,12 @@ export class BootScene extends Phaser.Scene {
     // Audio is handled entirely by Howler.js (AudioManager singleton) -- no Phaser audio loading.
     for (const asset of SHARED_ASSETS) {
       if (asset.type === 'spritesheet') {
-        this.load.spritesheet(asset.key, asset.path, {
+        this.load.spritesheet(asset.key, assetURL(asset.path), {
           frameWidth: asset.frameWidth,
           frameHeight: asset.frameHeight,
         });
       } else {
-        this.load.image(asset.key, asset.path);
+        this.load.image(asset.key, assetURL(asset.path));
       }
     }
 
@@ -97,19 +98,19 @@ export class BootScene extends Phaser.Scene {
     // Add Tiled JSON maps here as zones are built in Tiled Map Editor.
     // Convention: key = "map-{zone-id-with-hyphens}", path = "/assets/maps/{zone}.json"
     // Example: this.load.tilemapTiledJSON('map-oasis-village', '/assets/maps/oasis-village.json');
-    this.load.tilemapTiledJSON('map-test-map', '/assets/maps/test-map.json');
+    this.load.tilemapTiledJSON('map-test-map', assetURL('/assets/maps/test-map.json'));
     // Authored Tiled maps (Phase: oasis-village rebuild). Tile images already
     // loaded from KENMI_CATALOG above (e.g. kenmi-desert-tiles-desert-beach-tiles-1,
     // kenmi-base-tiles-grass-grass-tiles-3, kenmi-base-tiles-water-water-tile-3).
     // The map file may not exist yet — Phaser falls back gracefully until Phase 4.
-    this.load.tilemapTiledJSON('map-oasis-village', '/assets/maps/oasis-village.json');
-    this.load.tilemapTiledJSON('map-ancient-library', '/assets/maps/ancient-library.json');
-    this.load.tilemapTiledJSON('map-desert-marketplace', '/assets/maps/desert-marketplace.json');
-    this.load.tilemapTiledJSON('map-farmland', '/assets/maps/farmland.json');
-    this.load.tilemapTiledJSON('map-mountain-village', '/assets/maps/mountain-village.json');
-    this.load.tilemapTiledJSON('map-coastal-port', '/assets/maps/coastal-port.json');
-    this.load.tilemapTiledJSON('map-royal-palace', '/assets/maps/royal-palace.json');
-    this.load.tilemapTiledJSON('map-bedouin-camp', '/assets/maps/bedouin-camp.json');
+    this.load.tilemapTiledJSON('map-oasis-village', assetURL('/assets/maps/oasis-village.json'));
+    this.load.tilemapTiledJSON('map-ancient-library', assetURL('/assets/maps/ancient-library.json'));
+    this.load.tilemapTiledJSON('map-desert-marketplace', assetURL('/assets/maps/desert-marketplace.json'));
+    this.load.tilemapTiledJSON('map-farmland', assetURL('/assets/maps/farmland.json'));
+    this.load.tilemapTiledJSON('map-mountain-village', assetURL('/assets/maps/mountain-village.json'));
+    this.load.tilemapTiledJSON('map-coastal-port', assetURL('/assets/maps/coastal-port.json'));
+    this.load.tilemapTiledJSON('map-royal-palace', assetURL('/assets/maps/royal-palace.json'));
+    this.load.tilemapTiledJSON('map-bedouin-camp', assetURL('/assets/maps/bedouin-camp.json'));
 
     // =========================================================
     // KENMI CUTE FANTASY ASSETS — loaded from catalog
@@ -121,12 +122,12 @@ export class BootScene extends Phaser.Scene {
 
     for (const entry of KENMI_CATALOG) {
       if (entry.type === 'spritesheet') {
-        this.load.spritesheet(entry.key, entry.path, {
+        this.load.spritesheet(entry.key, assetURL(entry.path), {
           frameWidth: entry.frameWidth,
           frameHeight: entry.frameHeight,
         });
       } else {
-        this.load.image(entry.key, entry.path);
+        this.load.image(entry.key, assetURL(entry.path));
       }
     }
   }

@@ -12,6 +12,8 @@
  * hold per-zone extensions only; currently empty for all 8 core zones.
  */
 
+import {assetURL} from '../services/assetURL.js';
+
 const BODY_OUTFITS = [
   'simple-thobe', 'simple-abaya', 'travellers-cloak',
   'desert-thobe', 'blue-thobe', 'green-abaya',
@@ -210,12 +212,12 @@ export async function loadZoneAssets(scene, zoneId) {
     scene.load.on('loaderror', onError);
     toLoad.forEach((asset) => {
       if (asset.type === 'spritesheet') {
-        scene.load.spritesheet(asset.key, asset.path, {
+        scene.load.spritesheet(asset.key, assetURL(asset.path), {
           frameWidth: asset.frameWidth,
           frameHeight: asset.frameHeight,
         });
       } else {
-        scene.load.image(asset.key, asset.path);
+        scene.load.image(asset.key, assetURL(asset.path));
       }
     });
     scene.load.once('complete', finish);

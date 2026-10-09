@@ -1,0 +1,354 @@
+{
+  "status": "Ten inspected lexical candidates and ten existing unchanged reuses for the next Stars district; unregistered, no dialogue, scene, voice, trial or normal journey yet",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki; SOURCE.txt retained locally; adapted data retains the source licence",
+  "words": {
+    "manzhar": {
+      "ar": "مَنْظَرٌ",
+      "tr": "manẓarun",
+      "en": "view",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "منظر",
+        "partOfSpeech": "noun",
+        "sourceLine": 1147,
+        "selectedSenseIndex": 2,
+        "selectedGlossFragment": "view",
+        "inspectedForm": "مَنْظَرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "ff9ba32bef05ebff45464f2618bd8473056103aa652a678465df8a438a52c55b",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "mawqi": {
+      "ar": "مَوْقِعٌ",
+      "tr": "mawqiʕun",
+      "en": "position",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "موقع",
+        "partOfSpeech": "noun",
+        "sourceLine": 1326,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "position",
+        "inspectedForm": "مَوْقِعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "38d514e834db497493fd411db46a991273811512f231530cda983e85bbdd1058",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "ufuq": {
+      "ar": "أُفُقٌ",
+      "tr": "ʔufuqun",
+      "en": "horizon",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "أفق",
+        "partOfSpeech": "noun",
+        "sourceLine": 4505,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "horizon",
+        "inspectedForm": "أُفُقٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "52d6dfe348f1bbac63c5442619c95589c6ebb9100971e5b76a4cb2ff78b06d3d",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "tall": {
+      "ar": "تَلٌّ",
+      "tr": "tallun",
+      "en": "hill",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تل",
+        "partOfSpeech": "noun",
+        "sourceLine": 4571,
+        "selectedSenseIndex": 2,
+        "selectedGlossFragment": "hill",
+        "inspectedForm": "تَلٌّ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "2bddd3d184ac944974906ef85cbd2daefd3831c57df5e0ab343e639a0eeae242",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "wadi": {
+      "ar": "وَادٍ",
+      "tr": "wādin",
+      "en": "valley",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "واد",
+        "partOfSpeech": "noun",
+        "sourceLine": 6792,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "valley",
+        "inspectedForm": "وَادٍ",
+        "formTags": [
+          "ar-infl-in",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "aeceebb4f8cde8ad15534adcbde8accc09f24dfb8a5137d4d6f5b4e670249b38",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "qimma": {
+      "ar": "قِمَّةٌ",
+      "tr": "qimmatun",
+      "en": "peak",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قمة",
+        "partOfSpeech": "noun",
+        "sourceLine": 14924,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "peak",
+        "inspectedForm": "قِمَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "9962ea56d0e5f721026a37055173585cd395c002be37eef0982498b11fb8984e",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "masar": {
+      "ar": "مَسَارٌ",
+      "tr": "masārun",
+      "en": "path",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مسار",
+        "partOfSpeech": "noun",
+        "sourceLine": 59554,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "path",
+        "inspectedForm": "مَسارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "45e8027b3f34dbc9f4198a2960cc8ed06fc476018e415a503de0430f50e44308",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "Adds the short fatha on sin omitted in source مَسارٌ; source masārun supports the reading. Authored vocalisation pending qualified review, not an exact-source-form claim."
+      }
+    },
+    "murshid": {
+      "ar": "مُرْشِدٌ",
+      "tr": "muršidun",
+      "en": "guide",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مرشد",
+        "partOfSpeech": "noun",
+        "sourceLine": 68060,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "guide",
+        "inspectedForm": "مُرْشِدٌ",
+        "formTags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "efc0a4fa03600bf604926b21c4dc72d407fb99c477ed63f1eb87959c5467f270",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "munhadar": {
+      "ar": "مُنْحَدَرٌ",
+      "tr": "munḥadarun",
+      "en": "slope",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "منحدر",
+        "partOfSpeech": "noun",
+        "sourceLine": 70798,
+        "selectedSenseIndex": 0,
+        "selectedGlossFragment": "slope",
+        "inspectedForm": "مُنْحَدَرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "6a7be16177bf9edcc3c8560679ed96c21f53d8f4750c8daedb1096e504789ada",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "rasd": {
+      "ar": "رَصْدٌ",
+      "tr": "raṣdun",
+      "en": "observation",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "رصد",
+        "partOfSpeech": "noun",
+        "sourceLine": 70897,
+        "selectedSenseIndex": 1,
+        "selectedGlossFragment": "observation",
+        "inspectedForm": "رَصْدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "rawLineSha256": "13cfd49791aa3fd6b0e7912821137d4822f09372dbf73ce758494619cd2f93df",
+        "rawHashEncoding": "UTF-8 JSONL record including its newline",
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    }
+  },
+  "unchangedReuses": {
+    "najm": {
+      "ar": "نَجْمٌ",
+      "tr": "najm",
+      "en": "star",
+      "icon": "observatory-star",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma نجم; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "samaa": {
+      "ar": "سَمَاءٌ",
+      "tr": "samāʾ",
+      "en": "sky",
+      "icon": "observatory-sky",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma سماء; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "layl": {
+      "ar": "لَيْلٌ",
+      "tr": "layl",
+      "en": "night",
+      "icon": "observatory-night",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma ليل; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "daw": {
+      "ar": "ضَوْءٌ",
+      "tr": "ḍawʾ",
+      "en": "light",
+      "icon": "observatory-light",
+      "source": "local Kaikki/Wiktionary Arabic extract, lemma ضوء; lexical check, original gloss and nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "sahab": {
+      "ar": "سَحَابٌ",
+      "tr": "saḥāb",
+      "en": "clouds",
+      "icon": "caravan-cloud",
+      "source": "authored collective noun; qualified/native review pending",
+      "review": "pending-native-review"
+    },
+    "shamal": {
+      "ar": "شَمَالٌ",
+      "tr": "shamāl",
+      "en": "north",
+      "icon": "caravan-north",
+      "source": "src/data/vocabulary.json#north_1; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "janub": {
+      "ar": "جَنُوبٌ",
+      "tr": "janūb",
+      "en": "south",
+      "icon": "caravan-south",
+      "source": "src/data/vocabulary.json#south_1; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "sharq": {
+      "ar": "شَرْقٌ",
+      "tr": "sharq",
+      "en": "east",
+      "icon": "caravan-east",
+      "source": "src/data/vocabulary.json#east_1; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "gharb": {
+      "ar": "غَرْبٌ",
+      "tr": "gharb",
+      "en": "west",
+      "icon": "caravan-west",
+      "source": "src/data/vocabulary.json#west_1; authored fully vowelled nominative teaching form",
+      "review": "pending-native-review"
+    },
+    "jiha": {
+      "ar": "جِهَةٌ",
+      "tr": "jiha",
+      "en": "direction",
+      "icon": "caravan-compass",
+      "source": "authored noun; qualified/native review pending",
+      "review": "pending-native-review"
+    }
+  },
+  "predecessors": {
+    "reader": {
+      "save": ".local/complete-game-evidence/gogo-bedouin-stories-reader/trial-state.json",
+      "sha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+      "allTenReusesCarryTaughtFlags": true,
+      "limits": "Most sky/direction taught flags originate in the explicit earlier-world campaign fixtures, not freshly played lessons. Direction was subsequently practised in retained Camp play; no whole fresh campaign or new Stars use is inferred."
+    },
+    "letters": {
+      "save": ".local/complete-game-evidence/gogo-bedouin-stories-letters/trial-state.json",
+      "sha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+      "allTenReusesCarryTaughtFlags": true,
+      "limits": "Most sky/direction taught flags originate in the explicit earlier-world campaign fixtures, not freshly played lessons. Direction was subsequently practised in retained Camp play; no whole fresh campaign or new Stars use is inferred."
+    },
+    "beginner": {
+      "save": ".local/complete-game-evidence/gogo-bedouin-stories-beginner/trial-state.json",
+      "sha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+      "allTenReusesCarryTaughtFlags": true,
+      "limits": "Most sky/direction taught flags originate in the explicit earlier-world campaign fixtures, not freshly played lessons. Direction was subsequently practised in retained Camp play; no whole fresh campaign or new Stars use is inferred."
+    }
+  },
+  "plannedDistrictWords": 20,
+  "newDistinctCandidateDefinitions": 10,
+  "reviewedDefinitions": 0,
+  "currentCampDistinctBank": 65,
+  "plannedCampDistinctAfterThisBank": 84,
+  "regional120WordBank": "Still incomplete; Departure plus meaningful earlier regional study reuses must close the remaining gap, with each definition counted once",
+  "candidateCorrection": "dalil already means evidence in Archives; its existing definition is unchanged. Use the separately inspected murshid, guide, rather than overwriting or double-counting dalil.",
+  "campaignTarget": "800 to 1,200 reviewed words unchanged; candidate and reuse counts are not reviewed learning outcomes",
+  "humanLanguageAudioReview": "pending",
+  "releaseReady": false
+}

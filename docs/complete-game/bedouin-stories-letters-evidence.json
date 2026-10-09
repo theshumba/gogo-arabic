@@ -1,0 +1,348 @@
+{
+  "browser": "Firefox",
+  "profile": "letters",
+  "sourceHashes": {
+    "src/components/Opening/BedouinStoriesMoment.jsx": "c8202e3c5abfd39bb76def590762ab344944ba03f630b96bb85b7c325f7f0823",
+    "src/components/Opening/OpeningWorld.jsx": "d04dd57cdf6315e7d1517b2c9cab250b639402cb770eaf0453f6c2fe7300a46f",
+    "src/data/oasis/bedouinStories.js": "afae72eccd77ed61000cf56009f987e1f1beaee679503762aa5c648792e469f5",
+    "src/data/oasis/bedouinStoriesDemo.js": "6890740004f75e4e1f250717216620088e3dca506fcc5324e1d758c90f258ddb",
+    "src/data/oasis/bedouinStoriesCommands.js": "0651f6295f9b6be41cc0dcf89b2d24773fd541b3c00802d5679e787f2517f7b1",
+    "src/game/systems/BedouinStoriesWorkers.js": "8cf410476eaedbd42240c0332055b86c1f3e471f5c38dcda1461857c382025dc",
+    "src/game/scenes/OpeningScene.js": "73a64187a53afd165da5065b2d5ae98397c87ebf02db384837c55bc0a2167ef4",
+    "src/store/slices/oasisJourneySlice.js": "fde38a98b267d02965928156dc1fdd325dcfa634649bf5b98e6e788f16bae73c",
+    "src/store/slices/openingSlice.js": "79e002a44e29a9c8e6174cdd60caaeaab82be93e7f21023cf966f31cf7a5fd44",
+    "src/data/opening/placements.js": "c1ad0be4bd547acf269a5cd48562d2f0429f281c5871d0790ca83a5f70be3b38",
+    "src/data/oasis/districtTrials.js": "4f5c01def2e0484359815bd1a4d174be5974a027b9c83e93ea6e7750657b8cc5",
+    "scripts/verify-bedouin-stories.mjs": "5ded2cf67a0c826ca4406baa07e11a501003c91e0c96a8e6f9e71396282c0fec",
+    "scripts/bedouin-stories-normal-journey.mjs": "42906c561579add0c1154551f882b5153e034ec70710f829933f20f3f74b5ec0",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806"
+  },
+  "actualPublicBuildJourney": "pending",
+  "actualSameProfileWeaversAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-weavers-letters/trial-state.json",
+  "actualPredecessorSha256": "11ddf63ad31c34dc0cd49f00a49179d4efb80975d915b4a67282c21a1dd61586",
+  "earlierCampaignAndLetterFixturesInherited": true,
+  "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+  "tenNewLessonVisitsAndTenEarlierTaughtReuses": true,
+  "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+  "taughtOnlyChoicesInPractisedModality": true,
+  "modality": "read",
+  "turns": [
+    {
+      "role": "plan",
+      "turn": 0,
+      "answer": "csRedDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "plan",
+      "turn": 1,
+      "answer": "csSquaresDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "plan",
+      "turn": 2,
+      "answer": "csHerStory",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "storyteller",
+      "turn": 0,
+      "answer": "csYourStoryFemale",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "storyteller",
+      "turn": 1,
+      "answer": "csRepeatFemale",
+      "repeat": "csWeaverCarried",
+      "mode": "selected"
+    },
+    {
+      "role": "storyteller",
+      "turn": 2,
+      "answer": "csRedDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "storyteller",
+      "turn": 3,
+      "answer": "csYourStoryFemale",
+      "repeat": null,
+      "mode": "written",
+      "supportBeforeWritten": false
+    },
+    {
+      "role": "witness",
+      "turn": 0,
+      "answer": "csYourDescriptionFemale",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "witness",
+      "turn": 1,
+      "answer": "csRepeatFemale",
+      "repeat": "csWeaverPlaced",
+      "mode": "selected"
+    },
+    {
+      "role": "witness",
+      "turn": 2,
+      "answer": "csCottonDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "witness",
+      "turn": 3,
+      "answer": "csYourDescriptionFemale",
+      "repeat": null,
+      "mode": "written",
+      "supportBeforeWritten": false
+    },
+    {
+      "role": "recorder",
+      "turn": 0,
+      "answer": "csHerDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "recorder",
+      "turn": 1,
+      "answer": "csSameMeaning",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "recorder",
+      "turn": 2,
+      "answer": "csHerStory",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "recorder",
+      "turn": 3,
+      "answer": "csSameMeaning",
+      "repeat": null,
+      "mode": "written",
+      "supportBeforeWritten": false
+    },
+    {
+      "role": "comparison",
+      "turn": 0,
+      "answer": "csHerStory",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "comparison",
+      "turn": 1,
+      "answer": "csRepeatMale",
+      "repeat": "csBlueDescription",
+      "mode": "selected"
+    },
+    {
+      "role": "comparison",
+      "turn": 2,
+      "answer": "csRedDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "comparison",
+      "turn": 3,
+      "answer": "csCorrection",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "comparison",
+      "turn": 4,
+      "answer": "csRedDescription",
+      "repeat": null,
+      "mode": "written",
+      "supportBeforeWritten": false
+    },
+    {
+      "role": "report",
+      "turn": 0,
+      "answer": "csRedDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "report",
+      "turn": 1,
+      "answer": "csSharedDescription",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "report",
+      "turn": 2,
+      "answer": "csSameMeaning",
+      "repeat": null,
+      "mode": "selected"
+    },
+    {
+      "role": "report",
+      "turn": 3,
+      "answer": "csHerStory",
+      "repeat": null,
+      "mode": "written",
+      "supportBeforeWritten": false
+    }
+  ],
+  "restores": [
+    {
+      "role": "plan",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "storyteller",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "witness",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "role": "witness",
+      "turn": 2,
+      "publicBackup": true
+    },
+    {
+      "role": "recorder",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "phase": "gathering",
+      "actors": {
+        "storyteller": {
+          "map": "storycircle",
+          "x": 23,
+          "y": 24,
+          "dir": "right"
+        },
+        "witness": {
+          "map": "storycircle",
+          "x": 33,
+          "y": 38,
+          "dir": "right"
+        },
+        "recorder": {
+          "map": "storycircle",
+          "x": 36,
+          "y": 25,
+          "dir": "left"
+        }
+      },
+      "publicBackup": true
+    },
+    {
+      "role": "comparison",
+      "turn": 2,
+      "reload": true
+    },
+    {
+      "phase": "recording",
+      "progress": 1,
+      "resumedProgress": 1,
+      "publicBackup": true
+    },
+    {
+      "role": "report",
+      "turn": 2,
+      "reload": true
+    }
+  ],
+  "shots": [
+    {
+      "id": "actual-checked-shared-account",
+      "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-stories-letters/actual-checked-shared-account.png"
+    },
+    {
+      "id": "actual-personal-material-card",
+      "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-stories-letters/actual-personal-material-card.png"
+    }
+  ],
+  "variant": "checks",
+  "priorCompletedClothUnchanged": true,
+  "complementaryAccountOwnersAndWrongOwnerRecovery": true,
+  "actualReservedWitnessWalksAndPartialBackup": true,
+  "twoNewRecordClockMinutesAndPartialBackup": true,
+  "comparisons": [
+    "owner",
+    "material",
+    "meaning",
+    "correction"
+  ],
+  "returns": [
+    "host",
+    "storyteller",
+    "witness",
+    "recorder",
+    "path",
+    "reflection"
+  ],
+  "panelHoldsWork": true,
+  "personalMaterialCard": true,
+  "storyLearningRecordsUnchanged": true,
+  "reportedPublicBackupRestored": true,
+  "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+  "onePassNoFifthPage": true,
+  "actualStoriesRoadGatesAndFarmlandWorkshopReturn": true,
+  "allEarlierJourneysAndFourPagesRetained": true,
+  "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+  "canvasCampaignRecovery": {
+    "renderer": 1,
+    "zone": "oasis_village",
+    "usingTiledMap": true,
+    "proceduralGroundTiles": 0,
+    "visibleAuthoredLayers": 2
+  },
+  "controlledModelEndsAndRecallClock": true,
+  "optionalMicrophone": "configured denial, not invoked",
+  "errors": [],
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "terminalHandle": "13668",
+  "terminalExit": 0,
+  "rawResult": ".local/complete-game-evidence/gogo-bedouin-stories-letters/result.json",
+  "rawResultSha256": "cd737811cd64cdb1fc0f3fdc55655196881bad23c681534527c629191e7fe8c3",
+  "rawCompletedSave": ".local/complete-game-evidence/gogo-bedouin-stories-letters/trial-state.json",
+  "rawCompletedSaveSha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+  "taughtRecords": 383,
+  "retainedOriginalTrials": 11,
+  "manuscriptPages": 4,
+  "correctReplies": 24,
+  "incorrectReplies": 2,
+  "familiarWrites": 5,
+  "repetitions": 3,
+  "phoneViews": [
+    {
+      "file": ".local/complete-game-evidence/gogo-bedouin-stories-letters/actual-checked-shared-account.png",
+      "sha256": "0288662fa73604331237f35dbe1a0fbd20008ef1d07c65ded04480a16a4ad9ef",
+      "inspection": "Inspected actual phone frame: player and four circle people beside the supported checked red-square shared card."
+    },
+    {
+      "file": ".local/complete-game-evidence/gogo-bedouin-stories-letters/actual-personal-material-card.png",
+      "sha256": "a8f768dc096950e63f71491c660a2409518b116261f819f44fc28710d68ac068",
+      "inspection": "Inspected actual phone frame: player beside supported yellow-tab personal material card, with checked shared card above; right bench and lower doorway are cropped."
+    }
+  ],
+  "ownerSceneApproval": "pending"
+}

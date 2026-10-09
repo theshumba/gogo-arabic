@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
+import {assetURL} from '../../services/assetURL.js';
 import { useDispatch } from 'react-redux';
 import {
   setName as setPlayerName,
@@ -51,7 +52,7 @@ function CharacterPreview({ outfit, headCovering, skinTone }) {
     // Load body sprite and draw the first frame (128x128 → scaled to 192x192)
     const bodyImg = new Image();
     bodyImg.crossOrigin = 'anonymous';
-    bodyImg.src = `/assets/sprites/player/bodies/${outfit}.png`;
+    bodyImg.src = assetURL(`/assets/sprites/player/bodies/${outfit}.png`);
     bodyImg.onload = () => {
       // Draw first frame (top-left 128x128 cell) scaled to 192
       ctx.clearRect(0, 0, 192, 192);
@@ -73,7 +74,7 @@ function CharacterPreview({ outfit, headCovering, skinTone }) {
       // Load and draw head covering on top
       const headImg = new Image();
       headImg.crossOrigin = 'anonymous';
-      headImg.src = `/assets/sprites/player/heads/${headCovering}.png`;
+      headImg.src = assetURL(`/assets/sprites/player/heads/${headCovering}.png`);
       headImg.onload = () => {
         ctx.drawImage(headImg, 0, 0, 128, 128, 0, 0, 192, 192);
 

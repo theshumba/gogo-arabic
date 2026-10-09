@@ -1,4 +1,5 @@
 import {BEDOUIN_STORIES_ART} from '../src/data/oasis/bedouinStoriesPlaces.js';
+import {bedouinStoriesStillRecipes} from './bedouin-stories-still-recipes.mjs';
 import {bedouinWeaversStillRecipes} from './bedouin-weavers-still-recipes.mjs';
 import {BEDOUIN_WEAVERS_ART} from '../src/data/oasis/bedouinWeaversPlaces.js';
 import {BEDOUIN_HERDS_ART} from '../src/data/oasis/bedouinHerdsPlaces.js';
@@ -368,6 +369,7 @@ await fs.appendFile(new URL('CREDITS.txt',root),'Herds: six shared native places
 // Registered Herds views follow actual saved controller squares, with explicit source fixtures.
 Object.assign(stillStates,bedouinHerdsStillRecipes());
 Object.assign(stillStates,bedouinWeaversStillRecipes());
+Object.assign(stillStates,bedouinStoriesStillRecipes());
 await fs.appendFile(new URL('CREDITS.txt',root),'Weavers: six shared native places and six appended faceless costumes. Original supported samples, finite thread/dye racks, loom stages, drying frames, working cord and cloth cargo from scripts/build-bedouin-weavers-assets.py. Twelve inspected local Kaikki forms and forty-seven fictional fusha models remain pending qualified/native review. Local Majed clips are development placeholders. No external reference pixels, historical reconstruction, practical textile instruction or paid service.\n');
 await fs.writeFile(new URL('../docs/stills-complete-opening/states.json',import.meta.url),JSON.stringify(stillStates,null,2)+'\n');
 

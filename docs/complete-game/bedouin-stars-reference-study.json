@@ -1,0 +1,46 @@
+{
+  "status": "Stars composition preparation only; no scene construction, render or runtime added",
+  "references": [
+    {
+      "id": "368340-006",
+      "game": "CrossCode",
+      "file": "docs/reference-library/media/368340-006.jpg",
+      "sha256": "ce927531d7814d78dc0bcf3184bb6f32f2e502833643c1bf96e6d0efe878fe88",
+      "sourcePage": "https://store.steampowered.com/app/368340/",
+      "sourceImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368340/ss_d3a31c9e26a7621d70e7d6b70bacca187d48d13c.1920x1080.jpg?t=1788522282",
+      "rights": "Third-party reference only; reuse and model-training permission not established.",
+      "inspection": "Actual full-size local picture inspected; no owner approval or game pixels reused.",
+      "relationships": "Desert view: a clear foreground approach frames one distant landmark between flanking cliffs."
+    },
+    {
+      "id": "368340-013",
+      "game": "CrossCode",
+      "file": "docs/reference-library/media/368340-013.jpg",
+      "sha256": "fdf5f1d3b008acd67b6dcd6bc889e61294c2975727f03810f69e883329b17385",
+      "sourcePage": "https://store.steampowered.com/app/368340/",
+      "sourceImage": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368340/ss_6a96ff676c98dc81905a550733086aa911cc9e6a.1920x1080.jpg?t=1788522282",
+      "rights": "Third-party reference only; reuse and model-training permission not established.",
+      "inspection": "Actual full-size local picture inspected; no owner approval or game pixels reused.",
+      "relationships": "Ridge view: a single winding passage and solid cliff edge keep landmark stops separate from the valley view."
+    }
+  ],
+  "ownerReferenceTaste": "Unavailable at docs/reference-library/data/taste.md; suggestions only, no owner choices inferred",
+  "stillroomTaste": {
+    "file": "docs/review-tool/data/taste.md",
+    "sha256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6",
+    "ownerLikesAndBins": "none recorded in this file"
+  },
+  "openCorrection": {
+    "file": "docs/review-tool/data/fix-list.md",
+    "sha256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74",
+    "crop": "docs/review-tool/data/crops/stills__03-downstairs-with-mum__cmuqnr2bj__cc245a.png",
+    "cropSha256": "72365f51c618b83d21edd79dc5914bb143eababd82411f9e8ddacc1fabf9ae0a",
+    "actualInspectedOwnerNote": "Why are there random jars on the floor? This doesn't look good.",
+    "appliedConstraint": "No loose floor jars; cards and lamps require named supports. Owner circles remain open and untouched."
+  },
+  "nativeTranslation": "Use cleared native 16px sand/cliffs and existing faceless 16 by 24 cast. Frame the watch surface with low ridge edges; keep three observation bays along a collision-valid route, separated by clear walking aisles. Do not adopt the reference combat, faces, UI, perspective, terrain textures or fantasy tower.",
+  "newSourcesOrAssetsDownloaded": false,
+  "paidService": false,
+  "sceneReview": "pending",
+  "releaseReady": false
+}

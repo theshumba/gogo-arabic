@@ -1,6 +1,6 @@
 # Camp Stories
 
-Source construction for the next planned Camp district, not registered playable content. Thirty actual normal continuation checkpoints are retained, ten per profile through Weavers. The full game remains the objective.
+Current checkpoint: six registered Stories places, three retained normal profile continuations and 33 actual checkpoints through Stories. The local public journey is running separately on Pages build 91c9b71121bf. The full game remains the objective. The preparation notes below retain their historical source-stage scope.
 
 Use the six stable places already in `route-plan.json`: story-circle, memory-path, storyteller-tent, record-tent, guest-shelter and quiet-tent, under `bedouin_camp:stories`. Enter through the actual Weavers pass and fourth manuscript page. This district adds no fifth page; the regional scholar follows Stories, Stars and Departure.
 
@@ -23,3 +23,5 @@ The account reducer and additive parent save now exist. Both designs complete tw
 Canonical source commands and the twenty-word study declaration now exist. Six source profile/design branches complete the guarded exchanges, walks, two-step record, inspection/report, four comparisons, six returns and changed personal account. Prior teaching/media/approach/clock inputs remain fixtures. 162 isolated source views and 66 affected checks are recorded in bedouin-stories-canonical-evidence.json. Runtime screens, demo, registered clips/words/trial/road and all Firefox journeys remain next.
 
 Source demo now has eleven chapter replacements for each design and nine monotonic forward skips. It keeps normal learning/page fields separate, refuses normal attempts in demo skips and resumes gathering after a restore. Sixty-six source views and 73 affected checks are recorded in bedouin-stories-demo-evidence.json. Root controls/prior-cloth consistency, player screens and all registered runtime/audio/trial/browser work remain next.
+
+The current registered scene proof is bedouin-stories-registered-scenes-evidence.json: 144 new shared views, twelve inspected phones and all 1,111 earlier pictures unchanged. Normal proofs are bedouin-stories-reader-evidence.json, bedouin-stories-letters-evidence.json and bedouin-stories-beginner-evidence.json. Public completion remains pending, followed by Stars, Departure and the fifth scholar/page.

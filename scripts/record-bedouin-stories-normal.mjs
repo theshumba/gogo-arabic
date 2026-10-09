@@ -1,0 +1,18 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {normalEvidenceDir} from './normal-evidence-paths.mjs';
+const [profile,handle]=process.argv.slice(2);assert(['reader','letters','beginner'].includes(profile)&&/^\d+$/.test(handle));
+const root=process.cwd(),out=normalEvidenceDir('bedouin-stories',profile),sha=b=>createHash('sha256').update(b).digest('hex');
+assert.equal((await fs.readFile(out+'/exit-code.txt','utf8')).trim(),'0');
+const resultBytes=await fs.readFile(out+'/result.json'),result=JSON.parse(resultBytes),stateBytes=await fs.readFile(out+'/trial-state.json'),state=JSON.parse(stateBytes);
+assert.equal(result.browser,'Firefox');assert.equal(result.profile,profile);assert.deepEqual(result.errors,[]);assert.equal(result.turns.length,24);assert.equal(result.restores.length,9);
+const priorBytes=await fs.readFile(result.actualSameProfileWeaversAndFourPageCheckpoint),prior=JSON.parse(priorBytes),s=state.oasisJourney.campStories;
+assert.equal(sha(priorBytes),result.actualPredecessorSha256);assert.equal(state.opening.profile,profile);assert.equal(Object.values(state.opening.words).filter(w=>w.taughtAt).length,383);assert.equal(state.opening.trialHistory.length,11);assert.equal(state.oasisJourney.campaign.pages.length,4);
+for(const[key,value]of Object.entries(prior.oasisJourney))if(key!=='campStories')assert.deepEqual(state.oasisJourney[key],value,key);
+assert.deepEqual(state.opening.trialHistory.slice(0,prior.opening.trialHistory.length),prior.opening.trialHistory);assert.equal(s.variant,prior.oasisJourney.campWeavers.work.design);
+for(const[file,hash]of Object.entries(result.sourceHashes))assert.equal(sha(await fs.readFile(file)),hash,file);
+const writes=s.attempts.filter(a=>a.mode==='written').length;assert.equal(writes,profile==='beginner'?0:5);assert.equal(s.attempts.filter(a=>a.correct).length,24);assert.equal(s.attempts.filter(a=>!a.correct).length,2);assert.equal(s.repetitions,3);
+const proof={...result,terminalHandle:handle,terminalExit:0,rawResult:out.replace(root+'/','')+'/result.json',rawResultSha256:sha(resultBytes),rawCompletedSave:out.replace(root+'/','')+'/trial-state.json',rawCompletedSaveSha256:sha(stateBytes),taughtRecords:383,retainedOriginalTrials:11,manuscriptPages:4,correctReplies:24,incorrectReplies:2,familiarWrites:writes,repetitions:3,phoneViews:[]};
+for(const name of ['actual-checked-shared-account.png','actual-personal-material-card.png'])proof.phoneViews.push({file:out.replace(root+'/','')+'/'+name,sha256:sha(await fs.readFile(out+'/'+name)),inspection:'not inferred; reader inspected views are recorded separately'});
+await fs.writeFile(`docs/complete-game/bedouin-stories-${profile}-evidence.json`,JSON.stringify(proof,null,2)+'\n');console.log(JSON.stringify({profile,handle,completedSaveSha256:sha(stateBytes),taught:383,trials:11,pages:4,writes}));

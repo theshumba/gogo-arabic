@@ -19,6 +19,7 @@ const stages=[
  ['bedouin-welcome','campWelcomePassed','bedouin-welcome-normal-journey'],
  ['bedouin-herds','campHerdsPassed','bedouin-herds-normal-journey'],
  ['bedouin-weavers','campWeaversPassed','bedouin-weavers-normal-journey'],
+ ['bedouin-stories','campStoriesPassed','bedouin-stories-normal-journey'],
 ];
 const [district,profile,handle]=process.argv.slice(2),index=stages.findIndex(s=>s[0]===district);
 assert(index>=0&&/^\d+$/.test(handle||''),'Supply the district, profile and observed owned job handle.');
@@ -52,7 +53,7 @@ for(const file of [path.basename(statePath),'result.json','exit-code.txt','termi
 }
 if(prior){
  const earlier=JSON.parse(await fs.readFile(path.resolve(prior.checkpoint.path)));
- const ownLeaf={'canal-junction':'water',orchard:'orchard','animal-care':'animalCare','farm-workshops':'farmWorkshops',harvest:'harvest','farmland-scholar':'campaign','bedouin-welcome':'campWelcome','bedouin-herds':'campHerds','bedouin-weavers':'campWeavers'}[district];
+ const ownLeaf={'canal-junction':'water',orchard:'orchard','animal-care':'animalCare','farm-workshops':'farmWorkshops',harvest:'harvest','farmland-scholar':'campaign','bedouin-welcome':'campWelcome','bedouin-herds':'campHerds','bedouin-weavers':'campWeavers','bedouin-stories':'campStories'}[district];
  entry.earlierJourneyLeavesPreserved=[];
  for(const[k,v]of Object.entries(earlier.oasisJourney))if(k!==ownLeaf){assert.deepEqual(state.oasisJourney[k],v,k);entry.earlierJourneyLeavesPreserved.push(k);}
  assert.deepEqual(state.opening.letters,earlier.opening.letters);
