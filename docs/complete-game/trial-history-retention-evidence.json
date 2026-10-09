@@ -119,5 +119,42 @@
     "firstFarmVillageRecordUnchanged": true,
     "separateNormalEvidence": "docs/complete-game/bedouin-weavers-letters-evidence.json",
     "allEarlierJourneyLeavesAndLettersPreserved": true
+  },
+  "normalBeginnerHerds": {
+    "ownedHandle": 72101,
+    "terminalExit": 0,
+    "predecessorCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-welcome-beginner/trial-state.json",
+      "bytes": 206367,
+      "sha256": "d5b6a867139433bf93911abc95dfa9c3afba86db9bb636d176a9683e70ae6ff0"
+    },
+    "completedCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-herds-beginner/trial-state.json",
+      "bytes": 221010,
+      "sha256": "1a029c37aa0fca6c7fba776e00244f3412bbb44e4c80ab2154439fadc1068b26"
+    },
+    "earlierTrialRecords": 8,
+    "completedTrialRecords": 9,
+    "entireEarlierPrefixPreserved": true,
+    "firstFarmVillageRecordUnchanged": true,
+    "allEarlierJourneyLeavesAndLettersPreserved": true,
+    "evidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
+    "controlledModelEndsAndRecallClock": true,
+    "earlierCampaignPageLetterFixturesRemainExplicit": true
+  },
+  "normalBeginnerWeavers": {
+    "ownedHandle": 75968,
+    "terminalExit": 0,
+    "completedCheckpoint": {
+      "path": ".local/complete-game-evidence/gogo-bedouin-weavers-beginner/trial-state.json",
+      "bytes": 237692,
+      "sha256": "d19f34b568a31295aa2006f898faf7cd6815eb88b4007d2fdb1cb6fbf623a258"
+    },
+    "earlierTrialRecords": 9,
+    "completedTrialRecords": 10,
+    "entireEarlierPrefixPreserved": true,
+    "firstFarmVillageRecordUnchanged": true,
+    "allEarlierJourneyLeavesAndLettersPreserved": true,
+    "separateNormalEvidence": "docs/complete-game/bedouin-weavers-beginner-evidence.json"
   }
 }

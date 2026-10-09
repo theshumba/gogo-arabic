@@ -270,7 +270,7 @@
         "publicChapterPresets": 22,
         "publicFirstReplies": 2,
         "publicFullJourneys": 2,
-        "normalLearnerJourneys": 2,
+        "normalLearnerJourneys": 3,
         "humanReview": "pending",
         "releaseReady": false,
         "publicEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
@@ -280,19 +280,20 @@
         "normalProfiles": {
           "reader": "complete controlled Firefox journey; qualified/human review pending",
           "letters": "complete controlled Firefox journey; qualified/human review pending",
-          "beginner": "pending"
+          "beginner": "complete controlled selected-reply/listening Firefox journey; qualified/human review pending"
         },
         "historicalPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
         "normalEvidence": {
           "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
           "letters": "docs/complete-game/bedouin-weavers-letters-evidence.json",
-          "beginner": "pending"
+          "beginner": "docs/complete-game/bedouin-weavers-beginner-evidence.json"
         },
         "normalTaughtRecordsReader": 373,
         "currentPublicBuild": "bca9faee3872",
         "normalEarlierNineTrialsAndFourPagesRetained": true,
         "normalLearningSpeakingOrHumanDurationOutcome": "not inferred",
-        "normalTaughtRecordsLetters": 373
+        "normalTaughtRecordsLetters": 373,
+        "normalTaughtRecordsBeginner": 373
       }
     },
     {
@@ -1914,7 +1915,7 @@
     "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:weavers"
     ],
-    "runtime": "170 registered native places. Both current Weavers public demo stories and actual reader/letter-aware continuations pass, retaining ten original trials and four pages. Twenty-seven replay checkpoints are retained: ten each for reader/letters and seven beginner stages through the Farmland scholar. The beginner chain remains unfinished. Controlled normal media ends/recall clocks and initial earlier-world fixtures remain explicit. Historical proofs are separate; the full game and human review remain unfinished.",
+    "runtime": "170 registered native places. Both current Weavers public demo stories and reader/letter-aware/beginner continuations pass. Thirty replay checkpoints are retained, ten per profile through Weavers, each retaining ten original trials/four pages. Earlier-world/page/letter fixtures and controlled normal media ends/recall clocks stay explicit. These are Farmland/Camp continuations, not played earlier worlds or human learning outcomes. Historical proofs remain separate; the full game and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7679,7 +7680,7 @@
       "publicChapterPresets": 22,
       "publicFirstReplies": 2,
       "publicFullJourneys": 2,
-      "normalLearnerJourneys": 2,
+      "normalLearnerJourneys": 3,
       "humanReview": "pending",
       "releaseReady": false,
       "publicEvidence": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
@@ -7689,26 +7690,27 @@
       "normalProfiles": {
         "reader": "complete controlled Firefox journey; qualified/human review pending",
         "letters": "complete controlled Firefox journey; qualified/human review pending",
-        "beginner": "pending"
+        "beginner": "complete controlled selected-reply/listening Firefox journey; qualified/human review pending"
       },
       "historicalPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
       "normalEvidence": {
         "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
         "letters": "docs/complete-game/bedouin-weavers-letters-evidence.json",
-        "beginner": "pending"
+        "beginner": "docs/complete-game/bedouin-weavers-beginner-evidence.json"
       },
       "normalTaughtRecordsReader": 373,
       "currentPublicBuild": "bca9faee3872",
       "normalEarlierNineTrialsAndFourPagesRetained": true,
       "normalLearningSpeakingOrHumanDurationOutcome": "not inferred",
-      "normalTaughtRecordsLetters": 373
+      "normalTaughtRecordsLetters": 373,
+      "normalTaughtRecordsBeginner": 373
     },
     "durableNormalReplay": {
       "evidence": "docs/complete-game/normal-checkpoint-replay-evidence.json",
       "storage": ".local/complete-game-evidence/",
       "completedReaderStages": 10,
       "completedLettersStages": 10,
-      "completedBeginnerStages": 7,
+      "completedBeginnerStages": 10,
       "historicalTemporarySavesUnavailable": true,
       "earlierWorldPageLetterFixturesExplicit": true,
       "controlledModelEndsAndRecallClock": true,
@@ -7725,7 +7727,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "170 registered native places. Both current Weavers public stories pass actual models, finite work, partial reloads, comparisons/all six returns, scoped reset and Herds road walking. Reader and letter-aware normal continuations complete with ten original trials/four pages; the fresh beginner chain remains pending. Earlier public chapter/audio and Camp/Farmland proofs remain historical snapshots. The full game and human review remain unfinished.",
+    "campaignIntegration": "170 registered native places. Both current Weavers public demo stories and reader/letter-aware/beginner continuations pass. Thirty replay checkpoints are retained, ten per profile through Weavers, each retaining ten original trials/four pages. Earlier-world/page/letter fixtures and controlled normal media ends/recall clocks stay explicit. These are Farmland/Camp continuations, not played earlier worlds or human learning outcomes. Historical proofs remain separate; the full game and human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,

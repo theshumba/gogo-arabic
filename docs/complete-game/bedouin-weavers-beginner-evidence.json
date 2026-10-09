@@ -1,0 +1,403 @@
+{
+  "district": "bedouin-weavers",
+  "profile": "beginner",
+  "recordedAt": "2026-10-09T06:14:24.433Z",
+  "terminal": {
+    "ownedHandle": 75968,
+    "exitCode": 0
+  },
+  "sourceRevision": "02e6408b3f69b8fd93660d2b87d1e7f845685f8b",
+  "sourceHashes": {
+    "scripts/verify-bedouin-weavers.mjs": "2931435141cb67e025751255c62bd2677e984236de5b57df27b520552f6451e6",
+    "scripts/bedouin-weavers-normal-journey.mjs": "b49df223f254ca9226cbe4ffd3393fe8554f5355115edb7e835764c646ea567e",
+    "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+    "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+  },
+  "predecessor": {
+    "district": "bedouin-herds",
+    "checkpointSha256": "1a029c37aa0fca6c7fba776e00244f3412bbb44e4c80ab2154439fadc1068b26"
+  },
+  "checkpoint": {
+    "path": ".local/complete-game-evidence/gogo-bedouin-weavers-beginner/trial-state.json",
+    "bytes": 237692,
+    "sha256": "d19f34b568a31295aa2006f898faf7cd6815eb88b4007d2fdb1cb6fbf623a258"
+  },
+  "resultSha256": "281509affc2bcbe6173f0399f8bb43283e2484466e9d8c2b8a1ba10fa83d1beb",
+  "result": {
+    "browser": "Firefox",
+    "profile": "beginner",
+    "sourceHashes": {
+      "scripts/verify-bedouin-weavers-build.mjs": "e864e3d81df333ae0dd07bdee370fb1d7d9b47c09a60055eeed80e11db5752b3",
+      "scripts/bedouin-weavers-public-helpers.mjs": "dac9abaccfe6ce78ee57d37074f2891bdb74a1be1194b59af90649d98d35f664",
+      "src/components/Opening/BedouinWeaversMoment.jsx": "ff345ebffbb4f845b5e86bb42e83e5159ddc01b6add65ebf37f95b23bc338c62",
+      "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+      "src/components/Opening/NativeWord.jsx": "1fadf143d6535e288e7a23230f1072e43ab8fdde227386e621ea5818e9132558",
+      "src/data/oasis/bedouinWeavers.js": "d1c9c6f41528bb01a95e44e786f7f374d432b342ff76991c3e70121cfc45670f",
+      "src/data/oasis/bedouinWeaversDemo.js": "053c7b45f8a8d13188e7b1e60a4579a947ad267b9b213643528b402fd6215136",
+      "src/data/oasis/bedouinWeaversWork.js": "2dd269e16f4c548c167e72e53e78eaf475e7cede2b441c3760e99db383b209cc",
+      "src/data/oasis/bedouinWeaversCommands.js": "4fc3ee629e9413798a7bcb05ed255327ce10554a7c2ac9d87273877604c4fdcf",
+      "src/data/oasis/bedouinHerdsPlaces.js": "52e4a856f9bf3e62b4442f8c2bba754385be6a9c3902c3a13739a95a89f0a733",
+      "src/game/systems/BedouinWeaversWorkers.js": "6ca0d91ee48fb935d053e2e755a6828dfd3ec9d8842838a66f8439adefd73c11",
+      "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+      "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+      "src/data/opening/trialHistory.js": "8c0d9e9458192a1d3b339b53a11b5acd2418472a818c3de978dad9bfff0e20e0",
+      "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+      "public/assets/opening/placements.json": "a45cff0564f89a6a858c97674a1d602c05cecb76422e3fd357bf6bbdf6a4093c",
+      "scripts/verify-bedouin-weavers.mjs": "2931435141cb67e025751255c62bd2677e984236de5b57df27b520552f6451e6",
+      "scripts/bedouin-weavers-normal-journey.mjs": "b49df223f254ca9226cbe4ffd3393fe8554f5355115edb7e835764c646ea567e",
+      "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+      "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+      "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+    },
+    "currentPublicRuntimeProof": "docs/complete-game/bedouin-weavers-trial-history-public-evidence.json",
+    "actualSameProfileHerdsAndFourPageCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-herds-beginner/trial-state.json",
+    "earlierCampaignAndLetterFixturesInherited": true,
+    "initialPlayerSquareAndRemovedPagePassAreExplicitGateFixtures": true,
+    "twelveNewLessonVisitsAndEightEarlierTaughtReuses": true,
+    "twentyCurrentDelayedRecallsAndPerfectTrialAnswers": true,
+    "taughtOnlyChoicesInPractisedModality": true,
+    "modality": "listen",
+    "variant": "checks",
+    "turns": [
+      {
+        "role": "order",
+        "turn": 0,
+        "answer": "cwWantSquares",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "order",
+        "turn": 1,
+        "answer": "cwWantCotton",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "order",
+        "turn": 2,
+        "answer": "dpRepeat",
+        "repeat": "cwRedDye",
+        "mode": "selected"
+      },
+      {
+        "role": "order",
+        "turn": 3,
+        "answer": "cwWantRed",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "order",
+        "turn": 4,
+        "answer": "cwWantSquares",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "pattern",
+        "turn": 0,
+        "answer": "cwThin",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "pattern",
+        "turn": 1,
+        "answer": "cwNarrow",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "pattern",
+        "turn": 2,
+        "answer": "wvRepeatFemale",
+        "repeat": "cwThin",
+        "mode": "selected"
+      },
+      {
+        "role": "pattern",
+        "turn": 3,
+        "answer": "cwThin",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "thread",
+        "turn": 0,
+        "answer": "cwWantCotton",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "thread",
+        "turn": 1,
+        "answer": "cwLessThread",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "thread",
+        "turn": 2,
+        "answer": "cwNeedThread",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "thread",
+        "turn": 3,
+        "answer": "cwWantCotton",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "dyer",
+        "turn": 0,
+        "answer": "cwWantRed",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "dyer",
+        "turn": 1,
+        "answer": "wvRepeatFemale",
+        "repeat": "cwRedDye",
+        "mode": "selected"
+      },
+      {
+        "role": "dyer",
+        "turn": 2,
+        "answer": "cwNeedDye",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "dyer",
+        "turn": 3,
+        "answer": "cwWantRed",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "weaver",
+        "turn": 0,
+        "answer": "cwAtLoom",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "weaver",
+        "turn": 1,
+        "answer": "wvReady",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "weaver",
+        "turn": 2,
+        "answer": "wvRepeatFemale",
+        "repeat": "cwCanMake",
+        "mode": "selected"
+      },
+      {
+        "role": "weaver",
+        "turn": 3,
+        "answer": "cwWantSquares",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "report",
+        "turn": 0,
+        "answer": "cwRedCloth",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "report",
+        "turn": 1,
+        "answer": "dpRepeat",
+        "repeat": "cwRedCloth",
+        "mode": "selected"
+      },
+      {
+        "role": "report",
+        "turn": 2,
+        "answer": "cwClothDry",
+        "repeat": null,
+        "mode": "selected"
+      },
+      {
+        "role": "report",
+        "turn": 3,
+        "answer": "cwWantSquares",
+        "repeat": null,
+        "mode": "selected"
+      }
+    ],
+    "restores": [
+      {
+        "role": "order",
+        "turn": 2,
+        "reload": true
+      },
+      {
+        "role": "pattern",
+        "turn": 2,
+        "reload": true
+      },
+      {
+        "role": "thread",
+        "turn": 2,
+        "reload": true
+      },
+      {
+        "role": "thread",
+        "turn": 2,
+        "publicBackup": true
+      },
+      {
+        "role": "dyer",
+        "turn": 2,
+        "reload": true
+      },
+      {
+        "role": "weaver",
+        "turn": 2,
+        "reload": true
+      },
+      {
+        "phase": "weave",
+        "progress": 3,
+        "resumedProgress": 3,
+        "publicBackup": true
+      },
+      {
+        "role": "report",
+        "turn": 2,
+        "reload": true
+      }
+    ],
+    "stock": {
+      "wool": 2,
+      "cotton": 1,
+      "red": 1,
+      "blue": 2
+    },
+    "shots": [
+      {
+        "id": "actual-finished-court-display",
+        "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-weavers-beginner/actual-finished-court-display.png"
+      },
+      {
+        "id": "finished-request-remembered",
+        "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-bedouin-weavers-beginner/finished-request-remembered.png"
+      }
+    ],
+    "changedRequestRetainsTwoOriginalAttempts": true,
+    "failedPromptAndReplyAudioCreateNoProgress": true,
+    "wrongChoicesRecovered": true,
+    "twentyFiveCurrentCorrectRepliesAndFiveRepetitions": true,
+    "sixFamiliarWritesBeforeCurrentHelp": false,
+    "beginnerSelectedRepliesThroughout": true,
+    "actualConservedProductionAndFiniteStock": true,
+    "openPanelHoldsWork": true,
+    "partialLoomPublicBackupAndReload": true,
+    "actualArrivalInspectionAndSeparateReport": true,
+    "fiveSupportedComparisons": true,
+    "sixRememberedReturns": true,
+    "changeablePersonalReplyRestAndDiscovery": true,
+    "normalLearningOrSpokenOutcome": false,
+    "storyLearningRecordsUnchanged": true,
+    "reportedPublicBackupRestored": true,
+    "trialReloadAfterEightAndPublicBackupAfterTwelve": true,
+    "onePassNoFifthPage": true,
+    "actualWeaversRoadGatesAndFarmlandWorkshopReturn": true,
+    "allEarlierJourneysAndFourPagesRetained": true,
+    "demoSkipsResetAndFailedArtPreserveNormalLocalAndIndexedDbBytes": true,
+    "canvasCampaignRecovery": {
+      "renderer": 1,
+      "zone": "oasis_village",
+      "usingTiledMap": true,
+      "proceduralGroundTiles": 0,
+      "visibleAuthoredLayers": 2
+    },
+    "controlledModelEndsAndRecallClock": true,
+    "optionalMicrophone": "configured denial, not invoked",
+    "errors": [],
+    "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+    "releaseReady": false
+  },
+  "taughtRecordCount": 373,
+  "retainedOutputHashes": {
+    "trial-state.json": {
+      "bytes": 237692,
+      "sha256": "d19f34b568a31295aa2006f898faf7cd6815eb88b4007d2fdb1cb6fbf623a258"
+    },
+    "result.json": {
+      "bytes": 8945,
+      "sha256": "281509affc2bcbe6173f0399f8bb43283e2484466e9d8c2b8a1ba10fa83d1beb"
+    },
+    "exit-code.txt": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "terminal.log": {
+      "bytes": 3734,
+      "sha256": "64d5f75e19da904133c4ac97f9aa850259caaf6597bf4e27a69b01ccb9dbd908"
+    }
+  },
+  "earlierJourneyLeavesPreserved": [
+    "version",
+    "campHerds",
+    "campWelcome",
+    "harvest",
+    "farmWorkshops",
+    "animalCare",
+    "orchard",
+    "water",
+    "farmVillage",
+    "council",
+    "evening",
+    "exchange",
+    "makers",
+    "provisions",
+    "marketArrival",
+    "archives",
+    "observatory",
+    "scriptSchool",
+    "catalogue",
+    "binders",
+    "libraryEntrance",
+    "campaign",
+    "caravan",
+    "scholars",
+    "souk",
+    "spring",
+    "road",
+    "groves"
+  ],
+  "earlierLettersAndTrialHistoryPreserved": true,
+  "observedTerminalExit": 0,
+  "normalJourney": true,
+  "normalLearningOutcome": false,
+  "speakingOrHumanOutcome": false,
+  "earlierNineTrialRecordsAndFourPagesRetained": true,
+  "entireEarlierPrefixPreserved": true,
+  "releaseReady": false,
+  "inspectedPhoneViews": [
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-weavers-beginner/actual-finished-court-display.png",
+      "sha256": "ab128e8e245b99dafbb515367ce6a86e89c0b9f9f48f64e28a0ae0142fed51f4",
+      "inspection": "Finished checks cloth is visible on its supported court frame beside the player, with readable comparison guidance.",
+      "ownerApproval": false
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-weavers-beginner/finished-request-remembered.png",
+      "sha256": "e1772d54ea5e51045f66936a8480279efad3af5ffe3281de81ae9c7520ab1cd0",
+      "inspection": "Supported material/texture records and readable next-trial guidance are visible; the player is cropped.",
+      "ownerApproval": false
+    }
+  ]
+}

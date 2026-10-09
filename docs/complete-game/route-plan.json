@@ -128,7 +128,7 @@
       "normalProfiles": {
         "reader": "Historical Welcome/Herds proofs plus newly retained reader chain through Weavers, with explicit initial earlier-world fixtures",
         "letters": "Historical Welcome/Herds proofs plus newly retained letter-aware chain through Weavers, with explicit initial earlier-world fixtures",
-        "beginner": "Welcome and Herds recorded"
+        "beginner": "Historical Welcome/Herds proofs plus newly retained listening/selected-reply beginner chain through Weavers, with explicit initial earlier-world fixtures"
       },
       "regionalStoryComplete": false,
       "humanReview": "pending",
@@ -160,14 +160,14 @@
       "weaversNormalProfiles": {
         "reader": "complete controlled Firefox continuation; human review pending",
         "letters": "complete controlled Firefox continuation; human review pending",
-        "beginner": "pending"
+        "beginner": "complete controlled selected-reply/listening Firefox continuation; human review pending"
       },
       "weaversCurrentViewsEvidence": "docs/complete-game/bedouin-weavers-current-views-evidence.json",
       "historicalWeaversFullPublicEvidence": "docs/complete-game/bedouin-weavers-public-followup-evidence.json",
       "weaversNormalEvidence": {
         "reader": "docs/complete-game/bedouin-weavers-reader-evidence.json",
         "letters": "docs/complete-game/bedouin-weavers-letters-evidence.json",
-        "beginner": "pending"
+        "beginner": "docs/complete-game/bedouin-weavers-beginner-evidence.json"
       },
       "weaversEarlierNineTrialsAndFourPagesRetained": true,
       "durableNormalReplayEvidence": "docs/complete-game/normal-checkpoint-replay-evidence.json"
