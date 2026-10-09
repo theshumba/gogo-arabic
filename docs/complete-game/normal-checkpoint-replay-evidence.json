@@ -5362,6 +5362,483 @@
           "ownerApproval": false
         }
       ]
+    },
+    {
+      "district": "harvest",
+      "profile": "beginner",
+      "recordedAt": "2026-10-09T05:46:41.351Z",
+      "terminal": {
+        "ownedHandle": 16835,
+        "exitCode": 0
+      },
+      "sourceRevision": "7585cd89a4a19e3325f3046ed2cde2b904b2e78c",
+      "sourceHashes": {
+        "scripts/verify-harvest.mjs": "fbfa0ea6fcea039c847ee8809017b0302344a11b82aea83385094cb38b75617e",
+        "scripts/harvest-production-journey.mjs": "8260ff2c0b45b374f55f7e3cf70bd4d79793cea271cb95a05e7d821f51179677",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "farm-workshops",
+        "checkpointSha256": "834506806c0239e7da526724cc7fc3b8dff5c4317a90fc551e8b1bf25b49d0ec"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-harvest-beginner/trial-state.json",
+        "bytes": 186153,
+        "sha256": "51914f8ebe5a0b3e1c8c4fef5bb0f6af94aa2f2f05cea53b054799803cb86783"
+      },
+      "resultSha256": "dad4ebf3fb6143443975cc14b5fd977d40755e62afb55a69000c42b0a17f3d11",
+      "result": {
+        "sourceHashes": {
+          "scripts/harvest-production-journey.mjs": "8260ff2c0b45b374f55f7e3cf70bd4d79793cea271cb95a05e7d821f51179677",
+          "scripts/verify-harvest-build.mjs": "1c050ec455937fa8652d00779b65ee4986ebf47652ca44dc50b55509a974e168",
+          "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
+          "src/components/Opening/HarvestMoment.jsx": "66d324c6acb7a028e14be8c138747cff662437a236f2940efd1358503fef6c3f",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/data/oasis/harvest.js": "877e85a7212215e1e905648cb3f168c4d5270f0a0cb9be9dc5b90b8549bdc93b",
+          "src/data/oasis/harvestCurriculum.js": "f3cb628db75e52cceabc37571bf9db7d73eb15c1b5c10d8e59aaa6709734fa80",
+          "src/data/oasis/harvestPlaces.js": "4b88c33da47d1789f7bf2e0b93f79aa1595a40dfce79fe0084e881c15099a589",
+          "src/data/oasis/harvestCommands.js": "b82cc1270e6b954ab003d49e0531e2cf83ece1d4faf40a9e282ac465d3a39d98",
+          "src/data/oasis/harvestWork.js": "87c9d60bbb7987a3f043ad23abaa7873f80a427a9e31a6e2b0203395e457eced",
+          "src/data/oasis/farmWorkshopsPlaces.js": "f4576a5faa403b6761d0fe0a157f6ac758010cafcde14a5548676371bf4c0555",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "src/game/systems/HarvestWorkers.js": "07dc27e75bd7802de7417957e23473a55569818d33c3bd4cd1be19ab0853bee6",
+          "src/game/scenes/OpeningScene.js": "92fab5edbf553811fa107249128c1b0983b5a95d36ca88409858fdf52008321f",
+          "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+          "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+          "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+          "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+          "src/data/oasis/roadCurriculum.js": "0ce88895dfc11bb7005e030acd6e3558d8de596826d619208c1807ce09b90bb8",
+          "scripts/verify-harvest.mjs": "fbfa0ea6fcea039c847ee8809017b0302344a11b82aea83385094cb38b75617e",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+        },
+        "allEarlierJourneysRetained": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "initialPlayerSquareAndMissingPagePassAreExplicitGateFixtures": true,
+        "browser": "Firefox",
+        "profile": "beginner",
+        "earlierCampaignExplicitFixture": true,
+        "actualEarlierWorkshopPassRetained": true,
+        "earlierWorkshopSource": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-farm-workshops-beginner/trial-state.json",
+        "actualLessonInspectionCheckpointResumed": false,
+        "actualReportedStoryCheckpointResumed": false,
+        "twentyActualLessonsAndDelayedRecalls": true,
+        "taughtOnlyChoicesInPractisedModality": true,
+        "turns": [
+          {
+            "id": "plan",
+            "turn": 0,
+            "answer": "hlHelpTeam",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 1,
+            "answer": "hlCollectFirst",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 2,
+            "answer": "hlToBarn",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 3,
+            "answer": "dpRepeat",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 4,
+            "answer": "hlCooperate",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 5,
+            "answer": "hlTwoAndOne",
+            "mode": "selected"
+          },
+          {
+            "id": "plan",
+            "turn": 6,
+            "answer": "hlCollectFirst",
+            "mode": "written",
+            "supportBeforeWritten": false
+          },
+          {
+            "id": "carrier",
+            "turn": 0,
+            "answer": "hlCarryHarvest",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 1,
+            "answer": "hlToBarn",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 2,
+            "answer": "dpRepeat",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 3,
+            "answer": "hlParticipate",
+            "mode": "selected"
+          },
+          {
+            "id": "carrier",
+            "turn": 4,
+            "answer": "hlToBarn",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 0,
+            "answer": "hlHelpTeam",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 1,
+            "answer": "hlPrepareMeeting",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 2,
+            "answer": "hlTwoAndOne",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 3,
+            "answer": "hlFinish",
+            "mode": "selected"
+          },
+          {
+            "id": "kitchen",
+            "turn": 4,
+            "answer": "hlTwoAndOne",
+            "mode": "written",
+            "supportBeforeWritten": false
+          }
+        ],
+        "restores": [
+          {
+            "conversation": "plan",
+            "turn": 2
+          },
+          {
+            "conversation": "carrier",
+            "turn": 2
+          },
+          {
+            "cargo": 3,
+            "workerBeforeReload": {
+              "map": "harvestfieldroute",
+              "x": 21,
+              "y": 29,
+              "dir": "down"
+            }
+          },
+          {
+            "conversation": "kitchen",
+            "turn": 2
+          },
+          {
+            "cargo": 2,
+            "workerBeforeReload": {
+              "map": "harvestbarn",
+              "x": 21,
+              "y": 12,
+              "dir": "down"
+            }
+          }
+        ],
+        "production": [
+          {
+            "placedMinute": 2212,
+            "partialMinute": 2213,
+            "finishedMinute": 2214
+          }
+        ],
+        "shots": [
+          {
+            "id": "carrier-at-barn",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-beginner/phone-carrier-at-barn.png"
+          },
+          {
+            "id": "carrier-at-kitchen",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-beginner/phone-carrier-at-kitchen.png"
+          },
+          {
+            "id": "cook-at-serving",
+            "path": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-beginner/phone-cook-at-serving.png"
+          }
+        ],
+        "twoActualRepetitions": true,
+        "twoFamiliarWritesBeforeCurrentHelp": true,
+        "nativeCarrierRoutesAndPartialCargoReloads": true,
+        "canonicalClockPreparationAndPartialReload": true,
+        "openPanelHoldsPreparation": true,
+        "wrongSplitRecovery": true,
+        "sixSupportedInspections": true,
+        "fourSupportedReadingsAndRememberedReturns": true,
+        "seasonCardsUseTheirOwnCompleteModels": true,
+        "discoveryAndChangeablePersonalCard": true,
+        "stock": {
+          "atField": 0,
+          "fieldCounter": 0,
+          "carriedToBarn": 0,
+          "barnCounter": 0,
+          "barnReserve": 1,
+          "mealCounter": 0,
+          "carriedToKitchen": 0,
+          "rawAtKitchen": 0,
+          "preparedAtKitchen": 0,
+          "sharedMeal": 2
+        },
+        "normalLearningOrSpokenOutcome": false,
+        "storyLearningRecordsUnchanged": true,
+        "controlledModelEndsAndRecallClock": true,
+        "wrongReplyAndAllocationRecovery": true,
+        "partialConversationCargoAndPreparationReloadAndPublicBackupRestore": true,
+        "actualWorkshopPassAndPageRoadGatesNormalDoorsAndReturn": true,
+        "twoSharedPortionsAndOneBarnReserveConserved": true,
+        "perfectTwentyWordTrialWithPartialReload": true,
+        "demoSkipsResetAndFailedArtPreserveAllNormalLocalAndIndexedDbBytes": true,
+        "canvasCampaignRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "errors": [],
+        "nativeLanguageAudioSceneHumanDurationTransferReview": "pending"
+      },
+      "taughtRecordCount": 343,
+      "retainedOutputHashes": {
+        "trial-state.json": {
+          "bytes": 186153,
+          "sha256": "51914f8ebe5a0b3e1c8c4fef5bb0f6af94aa2f2f05cea53b054799803cb86783"
+        },
+        "result.json": {
+          "bytes": 7538,
+          "sha256": "dad4ebf3fb6143443975cc14b5fd977d40755e62afb55a69000c42b0a17f3d11"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 10247,
+          "sha256": "21f2d159a52f1aa7b8eac6578a9cf50527cf90e99a0f8325396f106d5f485ce5"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campHerds",
+        "campWelcome",
+        "farmWorkshops",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "campaign",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true,
+      "inspectedPhoneViews": [
+        {
+          "path": ".local/complete-game-evidence/gogo-harvest-beginner/phone-carrier-at-barn.png",
+          "sha256": "e3b41aef45ed5b03bbeb602d798cba7f4c5945e7cfe26d3d9cf66cbbcf5d2712",
+          "inspection": "Carrier is visible at the barn receiving counter.",
+          "ownerApproval": false
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-harvest-beginner/phone-carrier-at-kitchen.png",
+          "sha256": "8f5754f37b9f7a652ba6b066ca06b64b2c51f2edd6d5afefa43519a3860ddb41",
+          "inspection": "Carrier and held bundle are visible beside the cook and kitchen work surfaces.",
+          "ownerApproval": false
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-harvest-beginner/phone-cook-at-serving.png",
+          "sha256": "877fa74b23cf1c742d43ae0e91619bac123f82d923a3d21892e7f72ffb4c2022",
+          "inspection": "Cook and player are visible beside two prepared portions on the supported serving table.",
+          "ownerApproval": false
+        }
+      ]
+    },
+    {
+      "district": "farmland-scholar",
+      "profile": "beginner",
+      "recordedAt": "2026-10-09T05:49:19.698Z",
+      "terminal": {
+        "ownedHandle": 41139,
+        "exitCode": 0
+      },
+      "sourceRevision": "7585cd89a4a19e3325f3046ed2cde2b904b2e78c",
+      "sourceHashes": {
+        "scripts/verify-farmland-scholar.mjs": "dd67dab5c5547ba13e07f16214400dbee14a05258fb2fb681255aa9c8ac7c9f8",
+        "scripts/farmland-scholar-evidence.mjs": "8cf57936ffcf5a0b15b2efb55192f1575a631d75dcfc3a3c44d188231433b1a1",
+        "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd",
+        "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806",
+        "scripts/pre-farmland-normal-fixture.mjs": "bb6edbfc8aed85ebe551dbfe58a180ced5c1a46ba4ee3b6e4296f9e096c78498"
+      },
+      "predecessor": {
+        "district": "harvest",
+        "checkpointSha256": "51914f8ebe5a0b3e1c8c4fef5bb0f6af94aa2f2f05cea53b054799803cb86783"
+      },
+      "checkpoint": {
+        "path": ".local/complete-game-evidence/gogo-farmland-scholar-beginner/page-state.json",
+        "bytes": 193279,
+        "sha256": "74443196387444dc4a96a031e4e2985198bccd6313aefce1b4ef700c47daf31d"
+      },
+      "resultSha256": "53534594e5a8a1738fc5a28109ec1d2c981bd402e252ffcfc61195940ecfdbc8",
+      "result": {
+        "browser": "Firefox",
+        "profile": "beginner",
+        "freshDisposableProfile": true,
+        "actualEarlierHarvestCheckpoint": "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-harvest-beginner/trial-state.json",
+        "actualEarlierHarvestCheckpointSha256": "51914f8ebe5a0b3e1c8c4fef5bb0f6af94aa2f2f05cea53b054799803cb86783",
+        "all120ExistingTaughtRecordsRetained": true,
+        "noNewLessonsClaimed": true,
+        "inheritedEarlierCampaignAndLetterFixtures": true,
+        "eachMissingSixDistrictPassAndTaughtOnlyRefused": true,
+        "explicitRemovalGateFixtures": true,
+        "currentDelayedIndependentRecalls": 120,
+        "perfectTrialAnswers": 120,
+        "practisedModality": "listen",
+        "partialReloadAfter48": true,
+        "publicBackupRestores73Answers": true,
+        "oneMasterPassAndFourthPage": true,
+        "supportedFolioReloadAndFourPageViewer": true,
+        "earnedFourthPagePublicBackupRestored": true,
+        "pagePreservesWordsLettersAndTrialHistory": true,
+        "allEarlierJourneysAndSixDistrictPassesRetained": true,
+        "physicalHarvestAndWorkshopReturn": true,
+        "demoSkipAndScopedResetPreserveExactNormalLocalAndIndexedDbBytes": true,
+        "failedArtCanvasRecoveryPreservesExactNormalBytes": true,
+        "canvasRecovery": {
+          "renderer": 1,
+          "zone": "oasis_village",
+          "usingTiledMap": true,
+          "proceduralGroundTiles": 0,
+          "visibleAuthoredLayers": 2
+        },
+        "controlledModelEndsAndRecallClock": true,
+        "optionalMicrophone": "configured denial, not invoked",
+        "errors": [],
+        "sourceHashes": {
+          "src/components/Opening/FarmlandScholarMoment.jsx": "05dc533dc8392196e373de2fd124f59c6d6cbffea8cd07bb4f3fa21edb8a18e2",
+          "src/components/Opening/CampaignMoment.jsx": "43fe6a30b272fb1e22f4facdf4c492f0989d7c1c79c737a226575d94d9d6a2b7",
+          "src/components/Opening/DistrictTrial.jsx": "2b924f16646790efc88393a603e6d9185c8de1bc433bda247f7071ea09218db2",
+          "src/components/Opening/OpeningWorld.jsx": "4d88298717333cba8697a58788ba2ce3834ecf69bae44812b071601e9880380e",
+          "src/data/oasis/farmlandWorldCurriculum.js": "6fb75495202c0fc39386b5821203409786f7a0e6bf1e91d999a3b71738618b87",
+          "src/data/oasis/farmlandScholar.js": "ea417f35dc26407b03703cf376fce6628437f1ad63840f45e4b7865ae162e5d5",
+          "src/data/oasis/campaignJourney.js": "adf9fb1eab034ffb114f5edf21ae8b45c44a7b53c68f4039e8d983aa32c60ec0",
+          "src/data/oasis/districtTrials.js": "fcf976ff3f89347f98679b8761ae1726cff5505e37df4ffe11c13a0024079d2b",
+          "src/data/oasis/harvestPlaces.js": "4b88c33da47d1789f7bf2e0b93f79aa1595a40dfce79fe0084e881c15099a589",
+          "src/data/opening/placements.js": "47fd2034b3240956a75cb8aea2dc7477a28bf4086854ee9a3a426d5cd6b46312",
+          "src/store/slices/openingSlice.js": "ed65bcd23e3af72119654a690e916ac329a7abf8ff22d9e627026b0c88381b7a",
+          "src/store/slices/oasisJourneySlice.js": "697b0ab83ff6d22dfcf145e4a00718593617df2df6961c2d2fa50ca72464133b",
+          "src/store/slices/demoSlice.js": "8bcf7daafef9d5a6bb004b50ac36441a7cb08a1e2642893a530ac14979d29552",
+          "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+          "scripts/verify-farmland-scholar-build.mjs": "e2cda0727535c0ef96b83edd0a288205edf69f5583add6e89b6eb74050233006",
+          "scripts/verify-farmland-scholar.mjs": "dd67dab5c5547ba13e07f16214400dbee14a05258fb2fb681255aa9c8ac7c9f8",
+          "scripts/farmland-scholar-evidence.mjs": "8cf57936ffcf5a0b15b2efb55192f1575a631d75dcfc3a3c44d188231433b1a1",
+          "scripts/opening-production-helpers.mjs": "a19e9b6b9feacd8389a819f9405420e86b0fafca5dfd5e62fa25f0807f8ddf19",
+          "scripts/opening-browser-helpers.mjs": "387bdffcad6dcffe6c31449588e875e3b4c27ac89091faa2d432269cd00c9ffd"
+        },
+        "humanLanguageSceneVoiceLearnerDurationTransfer": "pending",
+        "fullRegression": "pending",
+        "releaseReady": false
+      },
+      "taughtRecordCount": 343,
+      "retainedOutputHashes": {
+        "page-state.json": {
+          "bytes": 193279,
+          "sha256": "74443196387444dc4a96a031e4e2985198bccd6313aefce1b4ef700c47daf31d"
+        },
+        "result.json": {
+          "bytes": 3731,
+          "sha256": "53534594e5a8a1738fc5a28109ec1d2c981bd402e252ffcfc61195940ecfdbc8"
+        },
+        "exit-code.txt": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "terminal.log": {
+          "bytes": 4509,
+          "sha256": "3c97166d4874142081c490c38bb3e3ea5b4e473ffc2c6d187549246381645af2"
+        }
+      },
+      "earlierJourneyLeavesPreserved": [
+        "version",
+        "campWeavers",
+        "campHerds",
+        "campWelcome",
+        "harvest",
+        "farmWorkshops",
+        "animalCare",
+        "orchard",
+        "water",
+        "farmVillage",
+        "council",
+        "evening",
+        "exchange",
+        "makers",
+        "provisions",
+        "marketArrival",
+        "archives",
+        "observatory",
+        "scriptSchool",
+        "catalogue",
+        "binders",
+        "libraryEntrance",
+        "caravan",
+        "scholars",
+        "souk",
+        "spring",
+        "road",
+        "groves"
+      ],
+      "earlierLettersAndTrialHistoryPreserved": true,
+      "inspectedPhoneViews": [
+        {
+          "path": ".local/complete-game-evidence/gogo-farmland-scholar-beginner/fourth-page-phone.png",
+          "sha256": "cf2c367f4eb853048cef6e5487231b74bcefb100c9b59caeeb21a4057743ae9a",
+          "inspection": "Scholar card and fourth-page guidance are readable; the player is cropped/hidden and the folio continues below the frame.",
+          "ownerApproval": false
+        }
+      ]
     }
   ],
   "currentRuntime": {

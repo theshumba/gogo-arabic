@@ -1914,7 +1914,7 @@
     "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:weavers"
     ],
-    "runtime": "170 registered native places. Both current Weavers public demo stories and actual reader/letter-aware continuations pass, retaining ten original trials and four pages. Twenty-five replay checkpoints are retained: ten each for reader/letters and five beginner stages through Workshops. The beginner chain remains unfinished. Controlled normal media ends/recall clocks and initial earlier-world fixtures remain explicit. Historical proofs are separate; the full game and human review remain unfinished.",
+    "runtime": "170 registered native places. Both current Weavers public demo stories and actual reader/letter-aware continuations pass, retaining ten original trials and four pages. Twenty-seven replay checkpoints are retained: ten each for reader/letters and seven beginner stages through the Farmland scholar. The beginner chain remains unfinished. Controlled normal media ends/recall clocks and initial earlier-world fixtures remain explicit. Historical proofs are separate; the full game and human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7708,7 +7708,7 @@
       "storage": ".local/complete-game-evidence/",
       "completedReaderStages": 10,
       "completedLettersStages": 10,
-      "completedBeginnerStages": 5,
+      "completedBeginnerStages": 7,
       "historicalTemporarySavesUnavailable": true,
       "earlierWorldPageLetterFixturesExplicit": true,
       "controlledModelEndsAndRecallClock": true,
