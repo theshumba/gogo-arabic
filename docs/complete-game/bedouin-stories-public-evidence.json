@@ -1,0 +1,1079 @@
+{
+  "browser": "Firefox",
+  "canvas": true,
+  "publicBuild": true,
+  "buildVersion": "d46e255d7772",
+  "precacheFiles": 4421,
+  "developmentHooksAbsent": true,
+  "journeys": [
+    {
+      "variant": "stripes",
+      "turns": [
+        {
+          "role": "plan",
+          "turn": 0,
+          "answer": "csBlueDescription",
+          "repeat": null
+        },
+        {
+          "role": "plan",
+          "turn": 1,
+          "answer": "csLinesDescription",
+          "repeat": null
+        },
+        {
+          "role": "plan",
+          "turn": 2,
+          "answer": "csHerStory",
+          "repeat": null
+        },
+        {
+          "role": "storyteller",
+          "turn": 0,
+          "answer": "csYourStoryFemale",
+          "repeat": null
+        },
+        {
+          "role": "storyteller",
+          "turn": 1,
+          "answer": "csRepeatFemale",
+          "repeat": "csWeaverCarried"
+        },
+        {
+          "role": "storyteller",
+          "turn": 2,
+          "answer": "csBlueDescription",
+          "repeat": null
+        },
+        {
+          "role": "storyteller",
+          "turn": 3,
+          "answer": "csYourStoryFemale",
+          "repeat": null
+        },
+        {
+          "role": "witness",
+          "turn": 0,
+          "answer": "csYourDescriptionFemale",
+          "repeat": null
+        },
+        {
+          "role": "witness",
+          "turn": 1,
+          "answer": "csRepeatFemale",
+          "repeat": "csWeaverPlaced"
+        },
+        {
+          "role": "witness",
+          "turn": 2,
+          "answer": "csWoolDescription",
+          "repeat": null
+        },
+        {
+          "role": "witness",
+          "turn": 3,
+          "answer": "csYourDescriptionFemale",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 0,
+          "answer": "csHerDescription",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 1,
+          "answer": "csSameMeaning",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 2,
+          "answer": "csHerStory",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 3,
+          "answer": "csSameMeaning",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 0,
+          "answer": "csHerStory",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 1,
+          "answer": "csRepeatMale",
+          "repeat": "csRedDescription"
+        },
+        {
+          "role": "comparison",
+          "turn": 2,
+          "answer": "csBlueDescription",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 3,
+          "answer": "csCorrection",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 4,
+          "answer": "csBlueDescription",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 0,
+          "answer": "csBlueDescription",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 1,
+          "answer": "csSharedDescription",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 2,
+          "answer": "csSameMeaning",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 3,
+          "answer": "csHerStory",
+          "repeat": null
+        }
+      ],
+      "partialWalkReload": {
+        "version": 1,
+        "phase": "gathering",
+        "variant": "stripes",
+        "actors": {
+          "storyteller": {
+            "map": "storycircle",
+            "x": 10,
+            "y": 20,
+            "dir": "down"
+          },
+          "witness": {
+            "map": "storycircle",
+            "x": 16,
+            "y": 38,
+            "dir": "right"
+          },
+          "recorder": {
+            "map": "storycircle",
+            "x": 48,
+            "y": 20,
+            "dir": "down"
+          }
+        },
+        "progress": 0,
+        "workMinute": null,
+        "inspected": false,
+        "reported": false
+      },
+      "panelHoldsWork": true,
+      "comparisons": [
+        "owner",
+        "material",
+        "meaning",
+        "correction"
+      ],
+      "returns": [
+        "host",
+        "storyteller",
+        "witness",
+        "recorder",
+        "path",
+        "reflection"
+      ],
+      "priorCompletedClothUnchanged": true,
+      "normalStoresExact": true,
+      "elapsedMs": 151676
+    },
+    {
+      "variant": "checks",
+      "turns": [
+        {
+          "role": "plan",
+          "turn": 0,
+          "answer": "csRedDescription",
+          "repeat": null
+        },
+        {
+          "role": "plan",
+          "turn": 1,
+          "answer": "csSquaresDescription",
+          "repeat": null
+        },
+        {
+          "role": "plan",
+          "turn": 2,
+          "answer": "csHerStory",
+          "repeat": null
+        },
+        {
+          "role": "storyteller",
+          "turn": 0,
+          "answer": "csYourStoryFemale",
+          "repeat": null
+        },
+        {
+          "role": "storyteller",
+          "turn": 1,
+          "answer": "csRepeatFemale",
+          "repeat": "csWeaverCarried"
+        },
+        {
+          "role": "storyteller",
+          "turn": 2,
+          "answer": "csRedDescription",
+          "repeat": null
+        },
+        {
+          "role": "storyteller",
+          "turn": 3,
+          "answer": "csYourStoryFemale",
+          "repeat": null
+        },
+        {
+          "role": "witness",
+          "turn": 0,
+          "answer": "csYourDescriptionFemale",
+          "repeat": null
+        },
+        {
+          "role": "witness",
+          "turn": 1,
+          "answer": "csRepeatFemale",
+          "repeat": "csWeaverPlaced"
+        },
+        {
+          "role": "witness",
+          "turn": 2,
+          "answer": "csCottonDescription",
+          "repeat": null
+        },
+        {
+          "role": "witness",
+          "turn": 3,
+          "answer": "csYourDescriptionFemale",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 0,
+          "answer": "csHerDescription",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 1,
+          "answer": "csSameMeaning",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 2,
+          "answer": "csHerStory",
+          "repeat": null
+        },
+        {
+          "role": "recorder",
+          "turn": 3,
+          "answer": "csSameMeaning",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 0,
+          "answer": "csHerStory",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 1,
+          "answer": "csRepeatMale",
+          "repeat": "csBlueDescription"
+        },
+        {
+          "role": "comparison",
+          "turn": 2,
+          "answer": "csRedDescription",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 3,
+          "answer": "csCorrection",
+          "repeat": null
+        },
+        {
+          "role": "comparison",
+          "turn": 4,
+          "answer": "csRedDescription",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 0,
+          "answer": "csRedDescription",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 1,
+          "answer": "csSharedDescription",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 2,
+          "answer": "csSameMeaning",
+          "repeat": null
+        },
+        {
+          "role": "report",
+          "turn": 3,
+          "answer": "csHerStory",
+          "repeat": null
+        }
+      ],
+      "partialWalkReload": {
+        "version": 1,
+        "phase": "gathering",
+        "variant": "checks",
+        "actors": {
+          "storyteller": {
+            "map": "storycircle",
+            "x": 10,
+            "y": 20,
+            "dir": "down"
+          },
+          "witness": {
+            "map": "storycircle",
+            "x": 16,
+            "y": 38,
+            "dir": "right"
+          },
+          "recorder": {
+            "map": "storycircle",
+            "x": 48,
+            "y": 20,
+            "dir": "down"
+          }
+        },
+        "progress": 0,
+        "workMinute": null,
+        "inspected": false,
+        "reported": false
+      },
+      "panelHoldsWork": true,
+      "comparisons": [
+        "owner",
+        "material",
+        "meaning",
+        "correction"
+      ],
+      "returns": [
+        "host",
+        "storyteller",
+        "witness",
+        "recorder",
+        "path",
+        "reflection"
+      ],
+      "priorCompletedClothUnchanged": true,
+      "normalStoresExact": true,
+      "elapsedMs": 151908
+    }
+  ],
+  "presets": [
+    {
+      "id": "plan",
+      "variant": "stripes",
+      "map": "storycircle",
+      "phase": "plan-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "storyteller",
+      "variant": "stripes",
+      "map": "storytellertent",
+      "phase": "storyteller-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "witness",
+      "variant": "stripes",
+      "map": "storyguestshelter",
+      "phase": "witness-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "recorder",
+      "variant": "stripes",
+      "map": "recordtent",
+      "phase": "recorder-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "gather",
+      "variant": "stripes",
+      "map": "storycircle",
+      "phase": "gathering",
+      "work": "gathering",
+      "normalStoresExact": true
+    },
+    {
+      "id": "comparison",
+      "variant": "stripes",
+      "map": "storycircle",
+      "phase": "comparison-talk",
+      "work": "await-comparison",
+      "normalStoresExact": true
+    },
+    {
+      "id": "record",
+      "variant": "stripes",
+      "map": "storycircle",
+      "phase": "recording",
+      "work": "recording",
+      "normalStoresExact": true
+    },
+    {
+      "id": "inspection",
+      "variant": "stripes",
+      "map": "storycircle",
+      "phase": "recording",
+      "work": "await-check",
+      "normalStoresExact": true
+    },
+    {
+      "id": "report",
+      "variant": "stripes",
+      "map": "storycircle",
+      "phase": "report-talk",
+      "work": "return-report",
+      "normalStoresExact": true
+    },
+    {
+      "id": "remembered",
+      "variant": "stripes",
+      "map": "quietstorytent",
+      "phase": "reported",
+      "work": "reported",
+      "normalStoresExact": true
+    },
+    {
+      "id": "personal",
+      "variant": "stripes",
+      "map": "recordtent",
+      "phase": "reported",
+      "work": "reported",
+      "normalStoresExact": true
+    },
+    {
+      "id": "plan",
+      "variant": "checks",
+      "map": "storycircle",
+      "phase": "plan-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "storyteller",
+      "variant": "checks",
+      "map": "storytellertent",
+      "phase": "storyteller-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "witness",
+      "variant": "checks",
+      "map": "storyguestshelter",
+      "phase": "witness-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "recorder",
+      "variant": "checks",
+      "map": "recordtent",
+      "phase": "recorder-talk",
+      "work": "idle",
+      "normalStoresExact": true
+    },
+    {
+      "id": "gather",
+      "variant": "checks",
+      "map": "storycircle",
+      "phase": "gathering",
+      "work": "gathering",
+      "normalStoresExact": true
+    },
+    {
+      "id": "comparison",
+      "variant": "checks",
+      "map": "storycircle",
+      "phase": "comparison-talk",
+      "work": "await-comparison",
+      "normalStoresExact": true
+    },
+    {
+      "id": "record",
+      "variant": "checks",
+      "map": "storycircle",
+      "phase": "recording",
+      "work": "recording",
+      "normalStoresExact": true
+    },
+    {
+      "id": "inspection",
+      "variant": "checks",
+      "map": "storycircle",
+      "phase": "recording",
+      "work": "await-check",
+      "normalStoresExact": true
+    },
+    {
+      "id": "report",
+      "variant": "checks",
+      "map": "storycircle",
+      "phase": "report-talk",
+      "work": "return-report",
+      "normalStoresExact": true
+    },
+    {
+      "id": "remembered",
+      "variant": "checks",
+      "map": "quietstorytent",
+      "phase": "reported",
+      "work": "reported",
+      "normalStoresExact": true
+    },
+    {
+      "id": "personal",
+      "variant": "checks",
+      "map": "recordtent",
+      "phase": "reported",
+      "work": "reported",
+      "normalStoresExact": true
+    }
+  ],
+  "clipEnds": [
+    {
+      "id": "hikaya",
+      "duration": 0.804263,
+      "ended": true
+    },
+    {
+      "id": "rawi",
+      "duration": 0.476825,
+      "ended": true
+    },
+    {
+      "id": "shahid",
+      "duration": 0.917506,
+      "ended": true
+    },
+    {
+      "id": "dhikra",
+      "duration": 0.640136,
+      "ended": true
+    },
+    {
+      "id": "sahib",
+      "duration": 0.974512,
+      "ended": true
+    },
+    {
+      "id": "tafsil",
+      "duration": 0.892698,
+      "ended": true
+    },
+    {
+      "id": "tasheeh",
+      "duration": 1.008073,
+      "ended": true
+    },
+    {
+      "id": "qawl",
+      "duration": 0.608073,
+      "ended": true
+    },
+    {
+      "id": "maana",
+      "duration": 0.772834,
+      "ended": true
+    },
+    {
+      "id": "hadath",
+      "duration": 0.85932,
+      "ended": true
+    },
+    {
+      "id": "csWhatRemember",
+      "duration": 1.806485,
+      "ended": true
+    },
+    {
+      "id": "csBlueDescription",
+      "duration": 1.626485,
+      "ended": true
+    },
+    {
+      "id": "csRedDescription",
+      "duration": 1.580045,
+      "ended": true
+    },
+    {
+      "id": "csWoolDescription",
+      "duration": 1.893515,
+      "ended": true
+    },
+    {
+      "id": "csCottonDescription",
+      "duration": 1.963175,
+      "ended": true
+    },
+    {
+      "id": "csLinesDescription",
+      "duration": 2.12458,
+      "ended": true
+    },
+    {
+      "id": "csSquaresDescription",
+      "duration": 2.32195,
+      "ended": true
+    },
+    {
+      "id": "csMyStory",
+      "duration": 1.566803,
+      "ended": true
+    },
+    {
+      "id": "csYourStoryFemale",
+      "duration": 1.613243,
+      "ended": true
+    },
+    {
+      "id": "csHerStory",
+      "duration": 1.717732,
+      "ended": true
+    },
+    {
+      "id": "csHisStory",
+      "duration": 1.624853,
+      "ended": true
+    },
+    {
+      "id": "csWhoseStory",
+      "duration": 1.899546,
+      "ended": true
+    },
+    {
+      "id": "csMyDescription",
+      "duration": 1.159048,
+      "ended": true
+    },
+    {
+      "id": "csYourDescriptionFemale",
+      "duration": 1.182268,
+      "ended": true
+    },
+    {
+      "id": "csHerDescription",
+      "duration": 1.205488,
+      "ended": true
+    },
+    {
+      "id": "csHisDescription",
+      "duration": 1.137234,
+      "ended": true
+    },
+    {
+      "id": "csWhoseDescription",
+      "duration": 1.562721,
+      "ended": true
+    },
+    {
+      "id": "csWeaverCarried",
+      "duration": 3.344172,
+      "ended": true
+    },
+    {
+      "id": "csWeaverPlaced",
+      "duration": 4.203311,
+      "ended": true
+    },
+    {
+      "id": "csRepeatFemale",
+      "duration": 1.92839,
+      "ended": true
+    },
+    {
+      "id": "csRepeatMale",
+      "duration": 1.638503,
+      "ended": true
+    },
+    {
+      "id": "csUnderstood",
+      "duration": 0.714104,
+      "ended": true
+    },
+    {
+      "id": "csWhatMeaning",
+      "duration": 0.865624,
+      "ended": true
+    },
+    {
+      "id": "csSameMeaning",
+      "duration": 3.118141,
+      "ended": true
+    },
+    {
+      "id": "csOtherMeaning",
+      "duration": 3.779909,
+      "ended": true
+    },
+    {
+      "id": "csHerStatement",
+      "duration": 1.182268,
+      "ended": true
+    },
+    {
+      "id": "csMyStatement",
+      "duration": 1.032744,
+      "ended": true
+    },
+    {
+      "id": "csAskDetail",
+      "duration": 1.55102,
+      "ended": true
+    },
+    {
+      "id": "csCorrection",
+      "duration": 1.472517,
+      "ended": true
+    },
+    {
+      "id": "csDetail",
+      "duration": 1.368027,
+      "ended": true
+    },
+    {
+      "id": "csCorrectDescription",
+      "duration": 1.7078,
+      "ended": true
+    },
+    {
+      "id": "csIncorrectDescription",
+      "duration": 2.114286,
+      "ended": true
+    },
+    {
+      "id": "csSharedDescription",
+      "duration": 1.228707,
+      "ended": true
+    },
+    {
+      "id": "csMyMemory",
+      "duration": 1.286757,
+      "ended": true
+    },
+    {
+      "id": "csHerMemory",
+      "duration": 1.356417,
+      "ended": true
+    },
+    {
+      "id": "csRememberColour",
+      "duration": 2.212517,
+      "ended": true
+    },
+    {
+      "id": "csRememberMaterial",
+      "duration": 2.514376,
+      "ended": true
+    }
+  ],
+  "campaignCharacterResponses": [
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-thobe.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/kufi.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-thobe.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/kufi.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-thobe.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/travellers-cloak.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-abaya.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/desert-thobe.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/blue-thobe.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/scholars-robe.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/merchants-vest.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/green-abaya.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/bedouin-wrap.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/mountain-cloak.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/captains-coat.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/ghutra.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/royal-garment.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/hijab.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/turban.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/hood.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/none.png",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/mountain-cloak.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/royal-garment.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/ghutra.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/none.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/hijab.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/hood.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-thobe.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/travellers-cloak.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-abaya.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/blue-thobe.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/green-abaya.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/scholars-robe.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/desert-thobe.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/bedouin-wrap.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/captains-coat.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/merchants-vest.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/turban.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/heads/kufi.png",
+      "status": 304
+    },
+    {
+      "url": "http://127.0.0.1:3166/gogo-arabic/assets/sprites/player/bodies/simple-thobe.png",
+      "status": 200
+    }
+  ],
+  "rootCampaignCharacterRequests": [],
+  "scopedResetPreservesEarlierJourney": true,
+  "priorCompletedClothWinsConflictingDropdown": true,
+  "skipThenActualInspectionAndDemoReport": true,
+  "physicalWeaversEntryReturnAndReload": true,
+  "actualWeaversPredecessorSha256": "2886f663cd35c0443161b1b1d353dacc45a463c14790d67c90b64d45fbbade6a",
+  "normalLocalStorageAndIndexedDbExact": true,
+  "actualMutedMediaAtFourTimesSpeed": true,
+  "clock": "Unmodified world clock, one real second per local minute",
+  "requests": 5272,
+  "errors": [],
+  "failed": [],
+  "sourceHashes": {
+    "scripts/verify-bedouin-stories-build.mjs": "5db1b0442c2d4306e91cda9b134f13a303f4d407a6e02c5fbb210c121dacd48f",
+    "scripts/bedouin-stories-public-helpers.mjs": "67ae41666c357ccf9e25b08b9e22820ecfd396a6520e08d3823a6828ef652cd6",
+    "src/components/Opening/BedouinStoriesMoment.jsx": "c8202e3c5abfd39bb76def590762ab344944ba03f630b96bb85b7c325f7f0823",
+    "src/components/Opening/OpeningWorld.jsx": "d04dd57cdf6315e7d1517b2c9cab250b639402cb770eaf0453f6c2fe7300a46f",
+    "src/game/scenes/OpeningScene.js": "73a64187a53afd165da5065b2d5ae98397c87ebf02db384837c55bc0a2167ef4",
+    "src/game/systems/BedouinStoriesWorkers.js": "8cf410476eaedbd42240c0332055b86c1f3e471f5c38dcda1461857c382025dc",
+    "src/store/slices/oasisJourneySlice.js": "fde38a98b267d02965928156dc1fdd325dcfa634649bf5b98e6e788f16bae73c",
+    "src/store/slices/demoSlice.js": "e1f14f0c20e746612c8ceb50ae1023854c395f9fc0e5cbeb4f3bd758698b7bfe",
+    "src/data/oasis/bedouinStories.js": "afae72eccd77ed61000cf56009f987e1f1beaee679503762aa5c648792e469f5",
+    "src/data/oasis/bedouinStoriesCommands.js": "0651f6295f9b6be41cc0dcf89b2d24773fd541b3c00802d5679e787f2517f7b1",
+    "src/data/oasis/bedouinStoriesDemo.js": "6890740004f75e4e1f250717216620088e3dca506fcc5324e1d758c90f258ddb",
+    "src/data/opening/placements.js": "c1ad0be4bd547acf269a5cd48562d2f0429f281c5871d0790ca83a5f70be3b38",
+    "src/data/oasis/districtTrials.js": "4f5c01def2e0484359815bd1a4d174be5974a027b9c83e93ea6e7750657b8cc5",
+    "src/game/scenes/BootScene.js": "f9aabc3517ec0ac89440ab32bf41220815be6628d9d229245bf84f17e742ef99",
+    "src/services/assetURL.js": "314de79b254e798563eb5bd0482c871f46e904022644d95231bc6c75daa883cf",
+    "src/data/zoneAssetManifests.js": "961201748778fc5e9a08412d394ebdd8a49e6064018e1de7a06a1d2b6fb0c514",
+    "src/components/Character/CharacterCreation.jsx": "bbf46f4f99b43773e81a1cea59fc670a4416fd453d3df4234dc33bdb25e024a4"
+  },
+  "humanLanguageAudioSceneLearnerDeviceControllerDurationTransfer": "pending",
+  "releaseReady": false,
+  "terminalHandle": 49397,
+  "terminalExit": 0,
+  "rawResult": ".local/complete-game-evidence/gogo-bedouin-stories-public-recovery/result.json",
+  "rawResultSha256": "f630bef777d3c07872f8cf1acf4de97796196fd517ff061425fd84045cd58a71",
+  "phoneViews": [
+    {
+      "file": ".local/complete-game-evidence/gogo-bedouin-stories-public-recovery/stripes-personal.png",
+      "sha256": "46b5326237f70667658d4ecfa6350149d18b078ca6466b774dd07649f8c07a6e",
+      "inspection": "Supported shared and personal cards visible. Player absent in this initial public capture. No owner verdict; settled pose follow-up pending."
+    },
+    {
+      "file": ".local/complete-game-evidence/gogo-bedouin-stories-public-recovery/checks-personal.png",
+      "sha256": "0576e55b884e547f7262a3b04a99c86f7e76c568d4a55da17b880a4cb785f0bf",
+      "inspection": "Supported shared and personal cards visible. Player absent in this initial public capture. No owner verdict; settled pose follow-up pending."
+    }
+  ],
+  "limitations": [
+    "Demo chapters seed explicit prior cloth and story fixtures. Normal store isolation uses an actual retained Weavers reader checkpoint, not a whole fresh campaign.",
+    "Actual audio decoding and endings use muted four-times playback; pronunciation and native model quality remain unassessed.",
+    "Headless Firefox Canvas phone checks are not physical device, controller, real learner, duration or transfer evidence."
+  ],
+  "settledPublicPose": {
+    "browser": "Firefox",
+    "publicBuild": true,
+    "developmentHooksAbsent": true,
+    "publicPointerMovement": true,
+    "images": [
+      {
+        "variant": "stripes",
+        "approached": {
+          "x": 8,
+          "y": 12,
+          "dir": "left"
+        },
+        "settled": {
+          "x": 8,
+          "y": 15,
+          "dir": "right"
+        },
+        "file": ".local/complete-game-evidence/gogo-bedouin-stories-public-pose/stripes-below-table.png",
+        "sha256": "89ad0740f01acab599ee39c22421308795303a2389cbf5eaff1347fb1b01249c"
+      },
+      {
+        "variant": "checks",
+        "approached": {
+          "x": 8,
+          "y": 12,
+          "dir": "left"
+        },
+        "settled": {
+          "x": 8,
+          "y": 15,
+          "dir": "right"
+        },
+        "file": ".local/complete-game-evidence/gogo-bedouin-stories-public-pose/checks-below-table.png",
+        "sha256": "dafd3365c2c8b7298ac451d54e59b61f41992c5ac20ad2185f79530eab955545"
+      }
+    ],
+    "errors": [],
+    "chapterFixtures": true,
+    "fullJourney": false,
+    "terminalHandle": 81704,
+    "terminalExit": 0,
+    "rawResult": ".local/complete-game-evidence/gogo-bedouin-stories-public-pose/result.json",
+    "rawResultSha256": "3dc541b710d45fe34c678a075986f9c544946f4ec779251fb609f86848f8144a",
+    "inspection": "Both below-table phone frames inspected: native faceless player and separate supported shared/personal cards visible. The settled north approach at 8,12 is fully occluded by the tall personal card, retained as a limitation. Bottom doorway and side furniture cropped. Chapter fixtures, no new earned journey or owner review."
+  }
+}

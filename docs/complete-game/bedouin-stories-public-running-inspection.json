@@ -1,0 +1,15 @@
+{
+  "status": "Historical initial image inspection during run 49397; terminal full success and settled pose now recorded separately",
+  "ownedHandle": 49397,
+  "buildVersion": "d46e255d7772",
+  "images": [
+    {
+      "file": ".local/complete-game-evidence/gogo-bedouin-stories-public-recovery/stripes-personal.png",
+      "sha256": "46b5326237f70667658d4ecfa6350149d18b078ca6466b774dd07649f8c07a6e",
+      "inspection": "Actual public phone frame inspected: supported yellow-tab personal card and checked striped shared record on separate tables are visible. Player is not visible in this captured frame. Side bench and lower doorway are cropped. A settled public player pose still needs inspection; no owner or language approval."
+    }
+  ],
+  "publicJourneysAccepted": 0,
+  "releaseReady": false,
+  "finalEvidence": "docs/complete-game/bedouin-stories-public-evidence.json"
+}

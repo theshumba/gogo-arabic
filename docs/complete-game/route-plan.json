@@ -124,7 +124,7 @@
       "nativeDistrictTrials": 4,
       "nativeMasterScholarPresent": false,
       "nativeManuscriptPagePresent": false,
-      "publicDemo": "Earlier Welcome/Herds/Weavers proofs retain historical builds; current Stories Pages journey running on 91c9b71121bf",
+      "publicDemo": "Earlier Welcome/Herds/Weavers proofs retain historical builds; corrected Stories Pages full journey running on d46e255d7772",
       "normalProfiles": {
         "reader": "Actual retained same-profile continuation through Stories; 383 taught development records, eleven original trial records and four pages; earlier initial campaign/letter fixtures and controlled normal media/recall explicit.",
         "letters": "Actual retained same-profile continuation through Stories; 383 taught development records, eleven original trial records and four pages; earlier initial campaign/letter fixtures and controlled normal media/recall explicit.",
@@ -178,7 +178,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "storiesPublicJourney": "running, not yet accepted"
+      "storiesPublicJourney": "running on handle 49397, corrected Pages build d46e255d7772, not yet accepted"
     },
     {
       "id": "mountain_village",
@@ -2695,7 +2695,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
       "languageReview": "pending",
       "releaseReady": false
@@ -2714,7 +2714,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
       "languageReview": "pending",
       "releaseReady": false
@@ -2733,7 +2733,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
       "languageReview": "pending",
       "releaseReady": false
@@ -2752,7 +2752,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
       "languageReview": "pending",
       "releaseReady": false
@@ -2771,7 +2771,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
       "languageReview": "pending",
       "releaseReady": false
@@ -2790,7 +2790,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "sceneEvidence": "docs/complete-game/bedouin-stories-registered-scenes-evidence.json",
       "languageReview": "pending",
       "releaseReady": false
@@ -12040,7 +12040,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "humanReview": "pending",
       "releaseReady": false
     },
@@ -12066,7 +12066,7 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "publicJourney": "running, not yet accepted",
+      "publicJourney": "Two terminal-zero public cloth journeys and 22 presets on d46e255d7772; docs/complete-game/bedouin-stories-public-evidence.json",
       "humanReview": "pending",
       "releaseReady": false
     },

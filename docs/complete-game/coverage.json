@@ -310,7 +310,7 @@
         "strictTwentyWordTrialAndPhysicalWeaversEntry": true,
         "priorCompletedClothWinsDemoDropdown": true,
         "normalBrowserJourneys": 3,
-        "publicBrowserJourneys": 0,
+        "publicBrowserJourneys": 2,
         "normalProfiles": {
           "reader": "docs/complete-game/bedouin-stories-reader-evidence.json",
           "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
@@ -351,7 +351,12 @@
         "registeredMainViewsAdded": 144,
         "registeredMainViewsInspected": 12,
         "precacheFiles": 4421,
-        "campaignPagesAssetRecoveryEvidence": "docs/complete-game/campaign-pages-asset-recovery-evidence.json"
+        "campaignPagesAssetRecoveryEvidence": "docs/complete-game/campaign-pages-asset-recovery-evidence.json",
+        "publicChapterPresets": 22,
+        "publicActualDecodedEndedClips": 47,
+        "publicEvidence": "docs/complete-game/bedouin-stories-public-evidence.json",
+        "publicNormalLocalStorageAndIndexedDbExact": true,
+        "publicSettledPhoneViewsInspected": 2
       }
     },
     {
@@ -1973,7 +1978,7 @@
     "playerConnectionPendingBrowserDistricts": [
       "bedouin_camp:stories"
     ],
-    "runtime": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; current public real-media journeys remain pending. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
+    "runtime": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; both public real-media journeys and 22 presets now complete on d46e255d7772, with exact normal localStorage/IndexedDB isolation. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7843,7 +7848,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; current public real-media journeys remain pending. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
+    "campaignIntegration": "176 registered native places. Stories source/player screens, guarded account-keeper walks, isolated demo chapters, 47 generated development clips and strict trial are connected and built. Three same-profile normal Stories Firefox continuations retain 383 taught development records, eleven original trials and four pages each. The replay ledger holds 33 actual checkpoints through Stories; 144 registered scene views now exist, with twelve phones inspected; both public real-media journeys and 22 presets now complete on d46e255d7772, with exact normal localStorage/IndexedDB isolation. Controlled normal media/recall and inherited earlier fixtures are explicit. Historical earlier-build proofs remain separate. Full game and all human review remain unfinished.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
