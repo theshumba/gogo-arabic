@@ -20,6 +20,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   },
   setOpeningProfile(state, { payload }) { if (['beginner', 'letters', 'reader'].includes(payload)) { state.profile = payload; state.showSupport = payload !== 'reader'; } },
   setOpeningSupport(state, { payload }) { state.showSupport = Boolean(payload); },
+  rememberBedouinDeparture(state) {if(state.facts.campStarsPassed)state.facts.campDepartureReady=true;},
   rememberBedouinStars(state) {if(state.facts.campStoriesPassed)state.facts.campStarsReady=true;},
   rememberBedouinStories(state) {if(state.facts.campWeaversPassed)state.facts.campStoriesReady=true;},
   rememberBedouinWeavers(state) {if(state.facts.campHerdsPassed)state.facts.campWeaversReady=true;},
@@ -169,3 +170,5 @@ export const {rememberBedouinHerds}=slice.actions;
 export const {rememberBedouinWeavers}=slice.actions;
 
 export const {rememberBedouinStories,rememberBedouinStars}=slice.actions;
+
+export const {rememberBedouinDeparture}=slice.actions;

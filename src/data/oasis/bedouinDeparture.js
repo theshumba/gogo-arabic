@@ -1,5 +1,6 @@
 import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
 import {freshBedouinDepartureWork,validateBedouinDepartureWork,applyBedouinDepartureWorkEvent} from './bedouinDepartureWork.js';
+import {BEDOUIN_DEPARTURE_COMPANION as companion} from './bedouinDeparturePlaces.js';
 import {BEDOUIN_DEPARTURE_LINES} from './bedouinDepartureLines.js';
 export {BEDOUIN_DEPARTURE_LINES};
 export const DEPARTURE_PHASES=['idle','plan-talk','find-companion','brief-talk','ready-packing','packing','loading-report-talk','find-store','store-talk','find-planner','route-talk','find-council','council-talk','find-listener','road-talk','reported'];
@@ -89,6 +90,7 @@ export function validateBedouinDeparture(v,{demo=false}={}){
 }
 export function applyBedouinDepartureEvent(s,e,{demo=false}={}){
  if(!e)return false;
+ if(demo&&e.type==='skip')return applyDepartureDemoSkip(s,e);
  if(e.type==='start'&&s.phase==='idle'&&['blue','green'].includes(e.order)&&['hill','valley'].includes(e.lastLandmark)){
   s.order=e.order;s.lastLandmark=e.lastLandmark;s.variant=e.order+'-'+e.lastLandmark;s.departureTime='morning';phase(s,'plan-talk');return true;
  }
@@ -97,13 +99,7 @@ export function applyBedouinDepartureEvent(s,e,{demo=false}={}){
  const c=bedouinDepartureConversation(s),result=applyNativeDialogue(s,e,c,{demo,task});
  if(result.changed){
   if(result.finished){
-   if(c.id==='plan'){s.agreed=true;phase(s,'find-companion');}
-   if(c.id==='brief'){s.companionBriefed=true;phase(s,'ready-packing');}
-   if(c.id==='loading'){s.loadingReported=true;if(!applyBedouinDepartureWorkEvent(s.work,{type:'report-loading'}))throw new Error('The inspected load must precede its report.');phase(s,'find-store');}
-   if(c.id==='store'){s.delayed=true;s.departureTime='evening';phase(s,'find-planner');}
-   if(c.id==='route'){s.routeChecked=true;phase(s,'find-council');}
-   if(c.id==='council'){s.councilReported=true;phase(s,'find-listener');}
-   if(c.id==='road'){s.reported=true;phase(s,'reported');}
+   finishDepartureConversation(s,c.id);
   }
   return true;
  }
@@ -117,4 +113,43 @@ export function applyBedouinDepartureEvent(s,e,{demo=false}={}){
  if(e.type==='discover'&&s.reported){s.discovery=true;return true;}
  if(e.type==='personal'&&s.reported&&['rest','companionship'].includes(e.id)){s.personal=e.id;return true;}
  return false;
+}
+
+// Both answered and demo-skipped conversations use these same story consequences.
+function finishDepartureConversation(s,id){
+   if(id==='plan'){s.agreed=true;phase(s,'find-companion');}
+   if(id==='brief'){s.companionBriefed=true;phase(s,'ready-packing');}
+   if(id==='loading'){s.loadingReported=true;if(!applyBedouinDepartureWorkEvent(s.work,{type:'report-loading'}))throw new Error('The inspected load must precede its report.');phase(s,'find-store');}
+   if(id==='store'){s.delayed=true;s.departureTime='evening';phase(s,'find-planner');}
+   if(id==='route'){s.routeChecked=true;phase(s,'find-council');}
+   if(id==='council'){s.councilReported=true;phase(s,'find-listener');}
+   if(id==='road'){s.reported=true;phase(s,'reported');}
+}
+
+export const BEDOUIN_DEPARTURE_DEMO_SKIPS=['plan','brief','packing','loading','store','route','council','road','reading'];
+const demoTargets={plan:'find-companion',brief:'ready-packing',packing:'packing',loading:'find-store',store:'find-planner',route:'find-council',council:'find-listener',road:'reported',reading:'reported'};
+function applyDepartureDemoSkip(s,e){
+ if(!BEDOUIN_DEPARTURE_DEMO_SKIPS.includes(e.id)||!Number.isSafeInteger(e.minute)||e.minute<0||s.attempts.length||s.practised.length)return false;
+ const order=s.order||e.order||'blue',lastLandmark=s.lastLandmark||e.lastLandmark||'valley';
+ if(!['blue','green'].includes(order)||!['hill','valley'].includes(lastLandmark))return false;
+ const target=DEPARTURE_PHASES.indexOf(demoTargets[e.id]);
+ if(s.phase==='idle')applyBedouinDepartureEvent(s,{type:'start',order,lastLandmark},{demo:true});
+ while(DEPARTURE_PHASES.indexOf(s.phase)<target||(e.id==='packing'&&s.phase==='packing'&&s.work.phase!=='await-report')){
+  const c=bedouinDepartureConversation(s);
+  if(c){finishDepartureConversation(s,c.id);continue;}
+  const person={'find-companion':'muradcompanion','find-store':'tamimstorekeeper','find-planner':'nuhaplanner','find-council':'sufyanscholar','find-listener':'hafsatraveller'}[s.phase];
+  if(person){applyBedouinDepartureEvent(s,{type:'meet',person},{demo:true});continue;}
+  if(s.phase==='ready-packing'){applyBedouinDepartureEvent(s,{type:'start-packing',order:s.order},{demo:true});continue;}
+  if(s.phase==='packing'){
+   // Authored demo fixture only. This never claims either person's walked route.
+   s.work={...freshBedouinDepartureWork(),phase:'await-report',order:s.order,companion:{...companion.report},workerStage:'ready',loads:{blue:'loaded',green:'loaded'},inspected:true,reported:false};
+   if(e.id==='packing')break;
+   applyBedouinDepartureEvent(s,{type:'meet',person:companion.person},{demo:true});continue;
+  }
+  return false;
+ }
+ if(e.id==='reading'){
+  const readings=bedouinDepartureReadings(s);s.readings=readings.map(r=>r.id);s.readingModels=Object.fromEntries(readings.map(r=>[r.id,[...r.models]]));
+ }
+ return true;
 }

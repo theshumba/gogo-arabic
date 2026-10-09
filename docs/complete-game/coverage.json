@@ -500,6 +500,28 @@
         "nativeLanguageReview": "pending",
         "ownerSceneReview": "pending",
         "releaseReady": false
+      },
+      "nativeDepartureParentDemo": {
+        "parentSaveLeafIntegrated": true,
+        "missingLeafMigration": "adds only fresh campDeparture; earlier leaves and opening records preserved",
+        "sourceDemoChapterVariants": 56,
+        "sourceDemoSkipKinds": 9,
+        "rootCommandsAndScopedReset": true,
+        "demoLearningEvidence": "attempts and practised remain empty; opening evidence unchanged",
+        "actualStarsPredecessorProfiles": 3,
+        "retainedPartialSourceBackupRoundTrips": 144,
+        "retainedPartialSourceMemorySlotRoundTrips": 144,
+        "fullRegressionPassed": 6842,
+        "fullRegressionFailed": 0,
+        "fullRegressionExistingSkipped": 11,
+        "registeredDepartureScenes": 0,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "masterPagesAdded": 0,
+        "evidence": "docs/complete-game/bedouin-departure-parent-demo-evidence.json",
+        "playerIntegration": "pending",
+        "qualifiedLanguageReview": "pending",
+        "releaseReady": false
       }
     },
     {
@@ -8271,6 +8293,28 @@
       "historicalWorkEvidence": "docs/complete-game/bedouin-departure-work-evidence.json",
       "nativeLanguageReview": "pending",
       "ownerSceneReview": "pending",
+      "releaseReady": false
+    },
+    "bedouinDepartureParentDemo": {
+      "parentSaveLeafIntegrated": true,
+      "missingLeafMigration": "adds only fresh campDeparture; earlier leaves and opening records preserved",
+      "sourceDemoChapterVariants": 56,
+      "sourceDemoSkipKinds": 9,
+      "rootCommandsAndScopedReset": true,
+      "demoLearningEvidence": "attempts and practised remain empty; opening evidence unchanged",
+      "actualStarsPredecessorProfiles": 3,
+      "retainedPartialSourceBackupRoundTrips": 144,
+      "retainedPartialSourceMemorySlotRoundTrips": 144,
+      "fullRegressionPassed": 6842,
+      "fullRegressionFailed": 0,
+      "fullRegressionExistingSkipped": 11,
+      "registeredDepartureScenes": 0,
+      "normalBrowserJourneys": 0,
+      "publicBrowserJourneys": 0,
+      "masterPagesAdded": 0,
+      "evidence": "docs/complete-game/bedouin-departure-parent-demo-evidence.json",
+      "playerIntegration": "pending",
+      "qualifiedLanguageReview": "pending",
       "releaseReady": false
     }
   },

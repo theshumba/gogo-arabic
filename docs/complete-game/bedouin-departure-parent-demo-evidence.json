@@ -1,0 +1,1868 @@
+{
+  "status": "source-parent-save-and-demo-implementation",
+  "rawSourceEvidence": {
+    "path": ".local/complete-game-evidence/departure-parent-source-fixed.json",
+    "sha256": "a8426b044bb5b7cd320115bc50859fab4e22ce5c9fe51710ccb225f0768afa42",
+    "ownedSession": 81648,
+    "terminalChunk": "7bc909",
+    "exitCode": 0
+  },
+  "historicalSourceStory": {
+    "path": ".local/complete-game-evidence/departure-story-source-final.json",
+    "sha256": "be07b0a8d4b84f22980817f93deb146575331b08df0cd8607113938692868b8b",
+    "role": "Retained prior source execution snapshots, not a current browser journey."
+  },
+  "sourceHashes": {
+    "src/data/oasis/journey.js": "37e88bc3d87aae77b5380bd5b32d8bd7d6a45d514173373e8d4efc81c120ca63",
+    "src/data/oasis/bedouinDeparture.js": "0dee08b3656284c2b170381f89750e38599c55c4cb37ad887e381bfcb28ad1ec",
+    "src/data/oasis/bedouinDepartureDemo.js": "449f094c937b08b7a326777d74f61a27290637b7f06ddfd4350a01481972ad6a",
+    "src/data/oasis/bedouinDepartureCommands.js": "7a1700e74581d18fa51dd08fdca18b8c4fc415c08857698715050896165e0fe1",
+    "src/store/slices/oasisJourneySlice.js": "921aca2bfe315243370cd58ad62008630d47dbce2011b5e0bd4ecc273706c5f7",
+    "src/store/slices/openingSlice.js": "a2e7bf95505ba0b9c0d9116339b6ef7a89d438bb582067b8ab3f555953492580",
+    "src/store/slices/demoSlice.js": "90851dd5b26a7e186de608b0e44f601f8bbc9d89b84f65a6f3f458cbc1e3bd16",
+    "src/data/__tests__/bedouinDepartureDemo.test.js": "bd6e6674827097afc515a5449aa255fdf7a25c1d83297063259ebb56597d905c",
+    "src/data/__tests__/bedouinDepartureSave.test.js": "767f4b4a1976eb5b5c0345e6aa4954a1b59aec1f94a974880fb5b7a406bb1df4",
+    "src/store/slices/__tests__/bedouinDepartureIntegration.test.js": "8636ca535f087eb326678bb94bbf49fa80710505376a54e9e8a5c187424ab54e",
+    "scripts/verify-bedouin-departure-parent.mjs": "ae28a61bec6d0295d5fe61e03635bbb7a5c67bcf717dc0f329d1f5bc15e7e322",
+    "src/data/__tests__/bedouinDepartureLearning.test.js": "364f669647261ba363b5df0f92e5f850cc390f1a7f51a1822246b9bad5e847df",
+    "src/data/__tests__/bedouinDepartureStory.test.js": "f855be563c1d21d0b1f179d331afad942d3d09e3fc425f84a70ee77becc66789"
+  },
+  "profiles": [
+    {
+      "profile": "reader",
+      "actualPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+      "migratedMissingLeaf": true,
+      "partialAndCompletedBackupRoundTrips": 48,
+      "partialAndCompletedMemorySlotRoundTrips": 48,
+      "openingWordsLettersFactsTrialsAndOtherJourneyLeavesExact": true,
+      "earlierPages": [
+        "oasis_village",
+        "ancient_library",
+        "desert_marketplace",
+        "farmland"
+      ],
+      "receipts": [
+        {
+          "order": "blue",
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "c8797f373a0cc06c42fa0fb8f3a0e9b630550e7d8ba60d8ae53ba92a05c6857c"
+        },
+        {
+          "order": "blue",
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "6ca70d08dcfa18ccd045e68578221393c2d3d966f31a80b1c4dddefe31992680"
+        },
+        {
+          "order": "blue",
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "2740559b76d9c01df428fd783c63902c1cdaaf5e4b1e8d9c7f917036772dcecd"
+        },
+        {
+          "order": "blue",
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "ef5d032de8274b36faa55fbf58ca57f81db64ab757e9c0fd422b0cd4b89101f2"
+        },
+        {
+          "order": "blue",
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "9814ebc01be28d15e3b1e068670e0867b87da35a5043d77551fdec06054185f0"
+        },
+        {
+          "order": "blue",
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "af153ce1a122e05f2c1b234fc64048ba588085a8b8720b69492e997c5c7371c0"
+        },
+        {
+          "order": "blue",
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "1b9f36f4c4d0a1c32b69f0170e35711efad86de6d5e270504646fe0dc69e77ca"
+        },
+        {
+          "order": "blue",
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "await-report",
+          "storySha256": "432837482ac74a9de6865acd1abf9a35c946521d390d1d0f797974ba86fece89"
+        },
+        {
+          "order": "blue",
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "workPhase": "await-report",
+          "storySha256": "a90f0f02b90178d1e820e81483d28b0630d4a75fb3a857152912cca6fc41de12"
+        },
+        {
+          "order": "blue",
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "workPhase": "reported",
+          "storySha256": "5aacb637f790e90cf67a4f395071f7b908920e49e4a3390d3dc030690255643d"
+        },
+        {
+          "order": "blue",
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "37971c33c659e334e850a8243ecc281839c6295d6a7654f73cfd600eff824d6f"
+        },
+        {
+          "order": "blue",
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "d23a576749eedbd7d41d4e88682a895c211c00711e045db2e55bfb43d54c4378"
+        },
+        {
+          "order": "blue",
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "013656059d1f32b42b18cbc4656123b7f1a5f42f92caa112a6e1378c61ce34a6"
+        },
+        {
+          "order": "blue",
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "d46c47ab6c65c501a978baf75f562e9db5e901fb379e8ffc3c2d10a35462181a"
+        },
+        {
+          "order": "blue",
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "d44d57ac031ad794ec8bbb925e7b10997f6fcdfb6235274d693ccabca3ce9772"
+        },
+        {
+          "order": "blue",
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "a111e733c502434e03fe9efe7ea420d782c1b9cc1cffe594ede3b6915f8e08f3"
+        },
+        {
+          "order": "blue",
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "84abee7c4a9a3a027a5ffe629bfe533809dc0459c6efa12cfb73f19f8746c812"
+        },
+        {
+          "order": "blue",
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "38d22bcec0e05e1fd6ccd5ad30631a6f150ead28d1bea9637e8224abefb31991"
+        },
+        {
+          "order": "blue",
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "b2e779910d4eb2d324dd36f4ac99a771c2407519bb5abcc9a216fccf8bf9fb8a"
+        },
+        {
+          "order": "blue",
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "c6359a68858d7f66799d2104943b46e6bab9a0077c617f561801031b15999d48"
+        },
+        {
+          "order": "blue",
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e53c2d072bf825f8621dacc9aa5abe5442546db077e74c6aaed87e42e27af800"
+        },
+        {
+          "order": "blue",
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "30b08b820e0d0376659e0fd7a07dc1e98d89cba473f6614de49629be95e1291d"
+        },
+        {
+          "order": "blue",
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "f310ed6e43865652f772036c0fe570fcf0a89aa114ef6ac30663305af5395402"
+        },
+        {
+          "order": "blue",
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "132d51d9e7103f1b39982e68c729556ba069c2fe53d819ce74c3bcec0036e849"
+        },
+        {
+          "order": "green",
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "b163fafebea8dce2ebcf336fe8c807a453dcf946879d886a0a48e5d4f8d85434"
+        },
+        {
+          "order": "green",
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "148398338d3630e7888671d13e3fde21baacb743ff76c88bf8d288fe9a2356a3"
+        },
+        {
+          "order": "green",
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "b11f4965cb4f7b44a5b45420c2bc7ef663bb05ea7ec26c1086de8b932471f812"
+        },
+        {
+          "order": "green",
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "c708a827b314340551cefcfebecd6038062a7ffd60d3aab2f22b539ec63ce208"
+        },
+        {
+          "order": "green",
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "cee14848e785964e916bf4e5d8c5eb7d275ff860988f3c5d78dadce5fc313651"
+        },
+        {
+          "order": "green",
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "1ff09382e6e5bab25c7f7530cbf24c68535ab90e6f048de002f1b7a92036915a"
+        },
+        {
+          "order": "green",
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "6965da40ffef9a46f9cf47d811a91b72ce133aa8938b0ea05c5b583f7071d0c9"
+        },
+        {
+          "order": "green",
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "await-report",
+          "storySha256": "5a0039b96587671ebf0ab58ee6cd91ef9658b198fe7dbf7085fe893331ac4ae1"
+        },
+        {
+          "order": "green",
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "workPhase": "await-report",
+          "storySha256": "bdbdc86b37cf5740551576139ca13218d06ab0831420c51818cec6a1ae18b572"
+        },
+        {
+          "order": "green",
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "workPhase": "reported",
+          "storySha256": "5053d5e864317f65e3d00b5cfa1d63f1e9f86e4ad30ca1df86bb4f91e7547602"
+        },
+        {
+          "order": "green",
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "31f2e9794a3e372ef803a94d67f754b28fc6c4fd953691d7cf16aef170c9994b"
+        },
+        {
+          "order": "green",
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "6803e77d48401cb3aafeb7189afc16897715bbafb2c6a8a98e5457622851f1ab"
+        },
+        {
+          "order": "green",
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "01a1acdde91b38feaadae6f987bbfce67a5fc7f550d409ade9ce318023b1ba40"
+        },
+        {
+          "order": "green",
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "6c06aaebb9937eef61ec71d5e05a03bb32a8e14aafed8ffdcccdd302573e4247"
+        },
+        {
+          "order": "green",
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "ef42c6295d52d2d63ac4297c4372069ec486ff45bf71b613c03f8f9c1d906eeb"
+        },
+        {
+          "order": "green",
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "063ac97f36cd64f9a4b95f8ddf9bcf0cdde6467a42c2b3fdbd342073a3b4c8cb"
+        },
+        {
+          "order": "green",
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "c47ab7afd6a2e393048d7823f67aae0841bd9fdea4b57bb8c1c2a38e8fadf470"
+        },
+        {
+          "order": "green",
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "20cbdbc1ef816f188ac37f0740bfc2c015cc0a0590fa6c2b452bf1896eff7d95"
+        },
+        {
+          "order": "green",
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e2f0264c7bf465e990ac3262f8091f16c3c76799d904e6ae7e9e9b3e5deb2753"
+        },
+        {
+          "order": "green",
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "2dc410ca59a0c4361e4afb609ac5a5ecec17ad82bc86e458aee86e1b8fd18877"
+        },
+        {
+          "order": "green",
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "a6c118183d4e00ee50879411d350a6bd0ce83bc5d327720d5be59125cfedbb91"
+        },
+        {
+          "order": "green",
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "f82549cffc75f9e605f07ee6f6a64eda7aea7fd0511944f603e57f5ebf042ced"
+        },
+        {
+          "order": "green",
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "0a9d8f17d5e540fda421c01ce369c500abd052e910c7e4571a79ad0a7b933a1b"
+        },
+        {
+          "order": "green",
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "51cb3d8ee988a036e5f510edc1af96ce6f16319febaaea1a089f2ae0c958c127"
+        }
+      ]
+    },
+    {
+      "profile": "letters",
+      "actualPredecessorSha256": "b7357f6c09fca57284366d8428975d166e470dcbf223048d5bcf7f79292e7b11",
+      "migratedMissingLeaf": true,
+      "partialAndCompletedBackupRoundTrips": 48,
+      "partialAndCompletedMemorySlotRoundTrips": 48,
+      "openingWordsLettersFactsTrialsAndOtherJourneyLeavesExact": true,
+      "earlierPages": [
+        "oasis_village",
+        "ancient_library",
+        "desert_marketplace",
+        "farmland"
+      ],
+      "receipts": [
+        {
+          "order": "blue",
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "c8797f373a0cc06c42fa0fb8f3a0e9b630550e7d8ba60d8ae53ba92a05c6857c"
+        },
+        {
+          "order": "blue",
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "6ca70d08dcfa18ccd045e68578221393c2d3d966f31a80b1c4dddefe31992680"
+        },
+        {
+          "order": "blue",
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "2740559b76d9c01df428fd783c63902c1cdaaf5e4b1e8d9c7f917036772dcecd"
+        },
+        {
+          "order": "blue",
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "ef5d032de8274b36faa55fbf58ca57f81db64ab757e9c0fd422b0cd4b89101f2"
+        },
+        {
+          "order": "blue",
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "9814ebc01be28d15e3b1e068670e0867b87da35a5043d77551fdec06054185f0"
+        },
+        {
+          "order": "blue",
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "af153ce1a122e05f2c1b234fc64048ba588085a8b8720b69492e997c5c7371c0"
+        },
+        {
+          "order": "blue",
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "1b9f36f4c4d0a1c32b69f0170e35711efad86de6d5e270504646fe0dc69e77ca"
+        },
+        {
+          "order": "blue",
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "await-report",
+          "storySha256": "432837482ac74a9de6865acd1abf9a35c946521d390d1d0f797974ba86fece89"
+        },
+        {
+          "order": "blue",
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "workPhase": "await-report",
+          "storySha256": "a90f0f02b90178d1e820e81483d28b0630d4a75fb3a857152912cca6fc41de12"
+        },
+        {
+          "order": "blue",
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "workPhase": "reported",
+          "storySha256": "5aacb637f790e90cf67a4f395071f7b908920e49e4a3390d3dc030690255643d"
+        },
+        {
+          "order": "blue",
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "37971c33c659e334e850a8243ecc281839c6295d6a7654f73cfd600eff824d6f"
+        },
+        {
+          "order": "blue",
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "d23a576749eedbd7d41d4e88682a895c211c00711e045db2e55bfb43d54c4378"
+        },
+        {
+          "order": "blue",
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "013656059d1f32b42b18cbc4656123b7f1a5f42f92caa112a6e1378c61ce34a6"
+        },
+        {
+          "order": "blue",
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "d46c47ab6c65c501a978baf75f562e9db5e901fb379e8ffc3c2d10a35462181a"
+        },
+        {
+          "order": "blue",
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "d44d57ac031ad794ec8bbb925e7b10997f6fcdfb6235274d693ccabca3ce9772"
+        },
+        {
+          "order": "blue",
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "a111e733c502434e03fe9efe7ea420d782c1b9cc1cffe594ede3b6915f8e08f3"
+        },
+        {
+          "order": "blue",
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "84abee7c4a9a3a027a5ffe629bfe533809dc0459c6efa12cfb73f19f8746c812"
+        },
+        {
+          "order": "blue",
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "38d22bcec0e05e1fd6ccd5ad30631a6f150ead28d1bea9637e8224abefb31991"
+        },
+        {
+          "order": "blue",
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "b2e779910d4eb2d324dd36f4ac99a771c2407519bb5abcc9a216fccf8bf9fb8a"
+        },
+        {
+          "order": "blue",
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "c6359a68858d7f66799d2104943b46e6bab9a0077c617f561801031b15999d48"
+        },
+        {
+          "order": "blue",
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e53c2d072bf825f8621dacc9aa5abe5442546db077e74c6aaed87e42e27af800"
+        },
+        {
+          "order": "blue",
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "30b08b820e0d0376659e0fd7a07dc1e98d89cba473f6614de49629be95e1291d"
+        },
+        {
+          "order": "blue",
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "f310ed6e43865652f772036c0fe570fcf0a89aa114ef6ac30663305af5395402"
+        },
+        {
+          "order": "blue",
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "132d51d9e7103f1b39982e68c729556ba069c2fe53d819ce74c3bcec0036e849"
+        },
+        {
+          "order": "green",
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "b163fafebea8dce2ebcf336fe8c807a453dcf946879d886a0a48e5d4f8d85434"
+        },
+        {
+          "order": "green",
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "148398338d3630e7888671d13e3fde21baacb743ff76c88bf8d288fe9a2356a3"
+        },
+        {
+          "order": "green",
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "b11f4965cb4f7b44a5b45420c2bc7ef663bb05ea7ec26c1086de8b932471f812"
+        },
+        {
+          "order": "green",
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "c708a827b314340551cefcfebecd6038062a7ffd60d3aab2f22b539ec63ce208"
+        },
+        {
+          "order": "green",
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "cee14848e785964e916bf4e5d8c5eb7d275ff860988f3c5d78dadce5fc313651"
+        },
+        {
+          "order": "green",
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "1ff09382e6e5bab25c7f7530cbf24c68535ab90e6f048de002f1b7a92036915a"
+        },
+        {
+          "order": "green",
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "6965da40ffef9a46f9cf47d811a91b72ce133aa8938b0ea05c5b583f7071d0c9"
+        },
+        {
+          "order": "green",
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "await-report",
+          "storySha256": "5a0039b96587671ebf0ab58ee6cd91ef9658b198fe7dbf7085fe893331ac4ae1"
+        },
+        {
+          "order": "green",
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "workPhase": "await-report",
+          "storySha256": "bdbdc86b37cf5740551576139ca13218d06ab0831420c51818cec6a1ae18b572"
+        },
+        {
+          "order": "green",
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "workPhase": "reported",
+          "storySha256": "5053d5e864317f65e3d00b5cfa1d63f1e9f86e4ad30ca1df86bb4f91e7547602"
+        },
+        {
+          "order": "green",
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "31f2e9794a3e372ef803a94d67f754b28fc6c4fd953691d7cf16aef170c9994b"
+        },
+        {
+          "order": "green",
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "6803e77d48401cb3aafeb7189afc16897715bbafb2c6a8a98e5457622851f1ab"
+        },
+        {
+          "order": "green",
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "01a1acdde91b38feaadae6f987bbfce67a5fc7f550d409ade9ce318023b1ba40"
+        },
+        {
+          "order": "green",
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "6c06aaebb9937eef61ec71d5e05a03bb32a8e14aafed8ffdcccdd302573e4247"
+        },
+        {
+          "order": "green",
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "ef42c6295d52d2d63ac4297c4372069ec486ff45bf71b613c03f8f9c1d906eeb"
+        },
+        {
+          "order": "green",
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "063ac97f36cd64f9a4b95f8ddf9bcf0cdde6467a42c2b3fdbd342073a3b4c8cb"
+        },
+        {
+          "order": "green",
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "c47ab7afd6a2e393048d7823f67aae0841bd9fdea4b57bb8c1c2a38e8fadf470"
+        },
+        {
+          "order": "green",
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "20cbdbc1ef816f188ac37f0740bfc2c015cc0a0590fa6c2b452bf1896eff7d95"
+        },
+        {
+          "order": "green",
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e2f0264c7bf465e990ac3262f8091f16c3c76799d904e6ae7e9e9b3e5deb2753"
+        },
+        {
+          "order": "green",
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "2dc410ca59a0c4361e4afb609ac5a5ecec17ad82bc86e458aee86e1b8fd18877"
+        },
+        {
+          "order": "green",
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "a6c118183d4e00ee50879411d350a6bd0ce83bc5d327720d5be59125cfedbb91"
+        },
+        {
+          "order": "green",
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "f82549cffc75f9e605f07ee6f6a64eda7aea7fd0511944f603e57f5ebf042ced"
+        },
+        {
+          "order": "green",
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "0a9d8f17d5e540fda421c01ce369c500abd052e910c7e4571a79ad0a7b933a1b"
+        },
+        {
+          "order": "green",
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "51cb3d8ee988a036e5f510edc1af96ce6f16319febaaea1a089f2ae0c958c127"
+        }
+      ]
+    },
+    {
+      "profile": "beginner",
+      "actualPredecessorSha256": "f975ad86982175ca67b6507c07f596588d06320de6ba9941389a206bea6f3a36",
+      "migratedMissingLeaf": true,
+      "partialAndCompletedBackupRoundTrips": 48,
+      "partialAndCompletedMemorySlotRoundTrips": 48,
+      "openingWordsLettersFactsTrialsAndOtherJourneyLeavesExact": true,
+      "earlierPages": [
+        "oasis_village",
+        "ancient_library",
+        "desert_marketplace",
+        "farmland"
+      ],
+      "receipts": [
+        {
+          "order": "blue",
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "c8797f373a0cc06c42fa0fb8f3a0e9b630550e7d8ba60d8ae53ba92a05c6857c"
+        },
+        {
+          "order": "blue",
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "6ca70d08dcfa18ccd045e68578221393c2d3d966f31a80b1c4dddefe31992680"
+        },
+        {
+          "order": "blue",
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "2740559b76d9c01df428fd783c63902c1cdaaf5e4b1e8d9c7f917036772dcecd"
+        },
+        {
+          "order": "blue",
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "3fdd43478bedf407e7f442d54994ff22a5e767c38d267664153839e037b3819a"
+        },
+        {
+          "order": "blue",
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "ff0742019833f3439f1717bf11796700ae41043de1c372ff894f20d02336a8a9"
+        },
+        {
+          "order": "blue",
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "02dd1397a33b908f081000dfb220eaa3f2ad632452c5a56efcc55262681fa6ff"
+        },
+        {
+          "order": "blue",
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "27dc9ab58a8847c9260b36ee9ff9acfb98c2869bbfa25ab064a528db1c8e269e"
+        },
+        {
+          "order": "blue",
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "await-report",
+          "storySha256": "f00b864c7dcad15a94cb0e16669caefafc6a388d2fdbe7e19e89f16b1e8960ef"
+        },
+        {
+          "order": "blue",
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "workPhase": "await-report",
+          "storySha256": "3e53b5259c79106cd284ee0070a439bce3381a44495321c552fd168b81e0ab3e"
+        },
+        {
+          "order": "blue",
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "workPhase": "reported",
+          "storySha256": "6d04f4ca1f64433311f88961c1b870df8b5df92a55648e6b690cca52b0097f8c"
+        },
+        {
+          "order": "blue",
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "1710a72d548258d22deb137b6ccf67918bce6c85e541eb6c7c2e6a32d0cc23c6"
+        },
+        {
+          "order": "blue",
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "75d935788bd0284f442284410cf4efceff1aaaaf2132d160683e34f622b3237b"
+        },
+        {
+          "order": "blue",
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "d90919ed305dd0336bfcbf07fb77ceeaac17dc2ffe700057c8f66b0dcd5e99a3"
+        },
+        {
+          "order": "blue",
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "6d714aa8b2754a6fe95310313aad6b11e651682410586cad1c5bd6138f3e3451"
+        },
+        {
+          "order": "blue",
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "cf996b8f9d3c932ae4858b4cd1960530af889cbaea03c9c7b7fc4187d2406183"
+        },
+        {
+          "order": "blue",
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "ea858b6943cd3c3ec0f93418e356550d5f4985d5195b4b093bfa48df056bd850"
+        },
+        {
+          "order": "blue",
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "27a2ea5becd70c85585367dad0d9fa39ea1b8d2779f3b914512690d50e068db3"
+        },
+        {
+          "order": "blue",
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "db31af1fe37c60df9ec821c0cebdc2d6753ed52b5271071cece5a317fbe5bfbe"
+        },
+        {
+          "order": "blue",
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "b547ad8da1567f7ead900eb1f3e1e756839da84408b3babd7bffd61c19f3190c"
+        },
+        {
+          "order": "blue",
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "c05dcf8114ad205c642a6e2ceb22963416add2e91056b067b61243f06c0c2985"
+        },
+        {
+          "order": "blue",
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "9b370ec8b94cb21ab9fb8ff32098816be8b55b6f0edc170319c543c052680dd9"
+        },
+        {
+          "order": "blue",
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "8216752b2360182b66c551badf6245273dc05e1ae33e046bb54a728ae24b9616"
+        },
+        {
+          "order": "blue",
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e1b754bb4074e12d5ab4e1d7c51b4b6f0849dbab0572693a7394a03ecc5a76cc"
+        },
+        {
+          "order": "blue",
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "9d824aa8122d895c7c8089afabeb7e7893cafac329d7680848e2e1c5f30342b7"
+        },
+        {
+          "order": "green",
+          "label": "plan-partial",
+          "phase": "plan-talk",
+          "turn": 1,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "b163fafebea8dce2ebcf336fe8c807a453dcf946879d886a0a48e5d4f8d85434"
+        },
+        {
+          "order": "green",
+          "label": "plan-complete",
+          "phase": "find-companion",
+          "turn": 0,
+          "revision": 1,
+          "workPhase": "idle",
+          "storySha256": "148398338d3630e7888671d13e3fde21baacb743ff76c88bf8d288fe9a2356a3"
+        },
+        {
+          "order": "green",
+          "label": "brief-partial",
+          "phase": "brief-talk",
+          "turn": 1,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "b11f4965cb4f7b44a5b45420c2bc7ef663bb05ea7ec26c1086de8b932471f812"
+        },
+        {
+          "order": "green",
+          "label": "brief-complete",
+          "phase": "ready-packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "idle",
+          "storySha256": "1e7adcdda94d4040a36c789145605028e30ddd044241ae1decc491f49307e995"
+        },
+        {
+          "order": "green",
+          "label": "both-carrying",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "d2d0fe89c504562870d8a420c6a831756e4a9a7b447d93d24da19951f5d2f8cb"
+        },
+        {
+          "order": "green",
+          "label": "partial-companion-route",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "bdd60b28327af4839cde9d28e38986c0949e93a5ea84b9720f26afe97623a3e8"
+        },
+        {
+          "order": "green",
+          "label": "player-loaded",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "working",
+          "storySha256": "833d30f938aea801d0678bbb3769aebe47a185345af2615ca06dbebd4204b3f9"
+        },
+        {
+          "order": "green",
+          "label": "inspected",
+          "phase": "packing",
+          "turn": 0,
+          "revision": 2,
+          "workPhase": "await-report",
+          "storySha256": "f87906bfcecf2a599c421c14ceeaec21f26f60df246cfc33a205e6d3702ffc60"
+        },
+        {
+          "order": "green",
+          "label": "loading-partial",
+          "phase": "loading-report-talk",
+          "turn": 1,
+          "revision": 3,
+          "workPhase": "await-report",
+          "storySha256": "a278ef0c25d73867b76fa5870ebd311482a9e97d6cd2bb9f38bc103d70194926"
+        },
+        {
+          "order": "green",
+          "label": "loading-complete",
+          "phase": "find-store",
+          "turn": 0,
+          "revision": 3,
+          "workPhase": "reported",
+          "storySha256": "3540a2f580508813553409ff43ab9f8b0da4b0a0316e6beb9f2b69e81e2aa2c7"
+        },
+        {
+          "order": "green",
+          "label": "store-partial",
+          "phase": "store-talk",
+          "turn": 1,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "deecfcc0b634f49dd89e2ed4ce8f039c77b3439883f2ebeb8a376c861915bbd1"
+        },
+        {
+          "order": "green",
+          "label": "store-complete",
+          "phase": "find-planner",
+          "turn": 0,
+          "revision": 4,
+          "workPhase": "reported",
+          "storySha256": "1974b3c73f9bb7e05b1f2e6df93f59759bbda2be7f8d556c638b40d53c636cb4"
+        },
+        {
+          "order": "green",
+          "label": "route-partial",
+          "phase": "route-talk",
+          "turn": 1,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "9c4c474bea9e268f807f7a77f726d2ecd3e1f640f03ef85470882b44072ceb2a"
+        },
+        {
+          "order": "green",
+          "label": "route-complete",
+          "phase": "find-council",
+          "turn": 0,
+          "revision": 5,
+          "workPhase": "reported",
+          "storySha256": "1447eb39e98010e34374d94b7f7f57ed65e749249115e1bea1ad5e21266709c0"
+        },
+        {
+          "order": "green",
+          "label": "council-partial",
+          "phase": "council-talk",
+          "turn": 1,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "a12ae679ab97de51963257936d4e8a72939ceb82f526a0155b9ae1cf46204824"
+        },
+        {
+          "order": "green",
+          "label": "council-complete",
+          "phase": "find-listener",
+          "turn": 0,
+          "revision": 6,
+          "workPhase": "reported",
+          "storySha256": "cb37384e0101417ef15a1c4802f6dedc36e803dd8fe350a3bacbef691e2f632b"
+        },
+        {
+          "order": "green",
+          "label": "road-partial",
+          "phase": "road-talk",
+          "turn": 1,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "3c06e6a94314693327b8bc16e0e3a7c2e4357f876cc78a2c925b79d7eb187235"
+        },
+        {
+          "order": "green",
+          "label": "road-complete",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "6615cccdc6db6f75217b84e85032d2211c9af55e9bafd661286f8cab5334bf42"
+        },
+        {
+          "order": "green",
+          "label": "read-tied-load",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e98fda2a4ddf930d778c86ba7d54f6390cee689d971b0e4e99168d8323c4f719"
+        },
+        {
+          "order": "green",
+          "label": "read-new-time",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "8104874d7857f93997d3c5e209a17fd793da06aff4e716834e6af9a096f01162"
+        },
+        {
+          "order": "green",
+          "label": "read-destination",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "c5d2edece729f7c6315f0891f2e07c4173ef3faf34384e5305a96537a757eadb"
+        },
+        {
+          "order": "green",
+          "label": "read-sequence",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "e1a4f5586e8d6d02be7de9a7e88f9b1d8edc0b38aeea4312589ad078c4c5ac1e"
+        },
+        {
+          "order": "green",
+          "label": "read-plan-page",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "38bfeee25459bcf859975be170246628194200c30b642331da82113b8d26bcea"
+        },
+        {
+          "order": "green",
+          "label": "remembered-return",
+          "phase": "reported",
+          "turn": 0,
+          "revision": 7,
+          "workPhase": "reported",
+          "storySha256": "0e041e43e3925c5f456e42e95f839c8a8f0a1ee7873fce338b368d1743fd38c5"
+        }
+      ]
+    }
+  ],
+  "chapterVariants": 56,
+  "chapters": [
+    {
+      "id": "plan",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "plan-talk",
+      "workPhase": "idle",
+      "storySha256": "d3de6a66a6d13c1091f8a3d0412666776f5cb3676fd2bb66fea4dc6314a96cf0"
+    },
+    {
+      "id": "companion",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "find-companion",
+      "workPhase": "idle",
+      "storySha256": "e9345c6fce73371d3f568c80a85673d713589bc8c4ae15a8bbc1c5171309851f"
+    },
+    {
+      "id": "brief",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "brief-talk",
+      "workPhase": "idle",
+      "storySha256": "fee0474be50388c411710f14c5bf926794bd40d63195eec927aa170febc9eb29"
+    },
+    {
+      "id": "packing",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "ready-packing",
+      "workPhase": "idle",
+      "storySha256": "d2bdc4056f433c87476a5a6b8cda937288711f420f463a9a71faa5f7b3807cb7"
+    },
+    {
+      "id": "carrying",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "packing",
+      "workPhase": "working",
+      "storySha256": "349a97c16f9ad87c295461f2b06310a7f4f499228b8491407f12a84534311259"
+    },
+    {
+      "id": "loaded",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "packing",
+      "workPhase": "await-inspection",
+      "storySha256": "139e808e76d0b925a698a1a9bb9e274689e52548304fed9654cee2ad8c8bc056"
+    },
+    {
+      "id": "inspection",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "packing",
+      "workPhase": "await-report",
+      "storySha256": "85701fd2714cfc9150463032a760536204eb9c4dbbba7b2ddd1bb8a7d2e1e24c"
+    },
+    {
+      "id": "loading",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "loading-report-talk",
+      "workPhase": "await-report",
+      "storySha256": "7ec786c33df718ed6b376cfb26c6b060329d6a267fe577a7cba0c4fd9dec6ae5"
+    },
+    {
+      "id": "store",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "store-talk",
+      "workPhase": "reported",
+      "storySha256": "517198595ebbfed26e5ad420780c6ee706a19209f6ccd84c1f1b087519093f14"
+    },
+    {
+      "id": "route",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "route-talk",
+      "workPhase": "reported",
+      "storySha256": "235bd0b8951449a48c434c99fd3d420aed63a6678584e646b07030e6794d24ab"
+    },
+    {
+      "id": "council",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "council-talk",
+      "workPhase": "reported",
+      "storySha256": "21efebfaa25bb2d5ac8860ad497d7389458eee5739fd3def4a123bc556550c92"
+    },
+    {
+      "id": "road",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "road-talk",
+      "workPhase": "reported",
+      "storySha256": "2f03c07abbcf25e5e103609426780637030297702fd2541aef93030e4e95bc6c"
+    },
+    {
+      "id": "remembered",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "068b9a9dac2b992b3ae8f5f4bfe25e70cca00dda57e4827f42d504d4c33850aa"
+    },
+    {
+      "id": "personal",
+      "order": "blue",
+      "lastLandmark": "hill",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "233d64970a48e284d3c2e4db3f461a7a5d2a5b18fe393c8a340c18bcb6174aee"
+    },
+    {
+      "id": "plan",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "plan-talk",
+      "workPhase": "idle",
+      "storySha256": "df11355e1d787b8b1204929d4e176a4f7e988af962e3dc622b77b312813244f6"
+    },
+    {
+      "id": "companion",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "find-companion",
+      "workPhase": "idle",
+      "storySha256": "480bf79175670276fc9712e9cb4b300ccc395e584bd0bfcb7eebc8765b7d4131"
+    },
+    {
+      "id": "brief",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "brief-talk",
+      "workPhase": "idle",
+      "storySha256": "fb7892531401cda9e2d4c89d88f01d1b8c6f6cb72d333f82f8e2bd02fdd95d50"
+    },
+    {
+      "id": "packing",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "ready-packing",
+      "workPhase": "idle",
+      "storySha256": "868a49a22262474cc389a478d9c89fca7f25354bfff5909eb2d218b4ba99e5e4"
+    },
+    {
+      "id": "carrying",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "packing",
+      "workPhase": "working",
+      "storySha256": "a189c68fbb615901e0d101f19e15076224776f333fb12636e6e7050be71d5d62"
+    },
+    {
+      "id": "loaded",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "packing",
+      "workPhase": "await-inspection",
+      "storySha256": "c5f317b17bff4fa2c6902280fba17282df87c0137b889732855718c488877ab7"
+    },
+    {
+      "id": "inspection",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "packing",
+      "workPhase": "await-report",
+      "storySha256": "728c9b5e451204716c73c694ea2f10d04f91191495fad70a7088ee44d9fa908f"
+    },
+    {
+      "id": "loading",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "loading-report-talk",
+      "workPhase": "await-report",
+      "storySha256": "f6937204845b7a2a30efdb4ae2d5234ae07d4c8341b61b4b76b20a0bef69d112"
+    },
+    {
+      "id": "store",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "store-talk",
+      "workPhase": "reported",
+      "storySha256": "9ef55c7243058cd91f13ebede1b9a4bcb13d744c9748fe6dc3b181b38e38c80d"
+    },
+    {
+      "id": "route",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "route-talk",
+      "workPhase": "reported",
+      "storySha256": "612ea5a4bb116599c53b6c6c453d612f75fc311825591e4a3e039c1515e393e0"
+    },
+    {
+      "id": "council",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "council-talk",
+      "workPhase": "reported",
+      "storySha256": "2b85eb614a264702bc1a801172ab4bb497599209a75637c176fef536002b0b3e"
+    },
+    {
+      "id": "road",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "road-talk",
+      "workPhase": "reported",
+      "storySha256": "9b8c2fbc63b3087a467bf0600d572ce64edf65069e3a9fa35d8094ae918537ca"
+    },
+    {
+      "id": "remembered",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "4b209b023b3cf05ef49c9a860f48797d63d7badbba7eb03ba3fcffb4b0d0834b"
+    },
+    {
+      "id": "personal",
+      "order": "blue",
+      "lastLandmark": "valley",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "6aec7f062233f3ddb818426e46496abe8c430f4f2ce91e3fb996f199d3547188"
+    },
+    {
+      "id": "plan",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "plan-talk",
+      "workPhase": "idle",
+      "storySha256": "40a154541f786e016654351f731b0c4478454289cd8a1f0734fa6f5ad9426870"
+    },
+    {
+      "id": "companion",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "find-companion",
+      "workPhase": "idle",
+      "storySha256": "2566337b6cbf66c3bad8ae18ed16f0539a0bb9e60a0951a24100b9257977dc07"
+    },
+    {
+      "id": "brief",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "brief-talk",
+      "workPhase": "idle",
+      "storySha256": "f4954c90b94c438ef047c9560df4b3736933666f84912a48a371ad101909d01f"
+    },
+    {
+      "id": "packing",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "ready-packing",
+      "workPhase": "idle",
+      "storySha256": "2995082814e8e52da90623543cbf2c445bed1c8868aaf452f06b46f312db341a"
+    },
+    {
+      "id": "carrying",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "packing",
+      "workPhase": "working",
+      "storySha256": "40b195f5c30299c735b9975c19fd4a75b70de8ea3f04c6b11be2c87ef234bfd0"
+    },
+    {
+      "id": "loaded",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "packing",
+      "workPhase": "await-inspection",
+      "storySha256": "dbec36f2c62bff9d0bbb99e8d7a23100c56d3500ee82731d037730c3ed4827aa"
+    },
+    {
+      "id": "inspection",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "packing",
+      "workPhase": "await-report",
+      "storySha256": "5233c9742b43d0227ff5a21d986df8cd484b418673e77b4b8a0c3fbacf7323ed"
+    },
+    {
+      "id": "loading",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "loading-report-talk",
+      "workPhase": "await-report",
+      "storySha256": "74ab13ab586213dcaaee82f2779219c3981073b7f09badc4e339143bdfe9ef11"
+    },
+    {
+      "id": "store",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "store-talk",
+      "workPhase": "reported",
+      "storySha256": "8b873911b84e944726de5d7adba6f9c1334d962e8e4d6a287fc75b2884d0e1ff"
+    },
+    {
+      "id": "route",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "route-talk",
+      "workPhase": "reported",
+      "storySha256": "acd1ca8b1341368036648f784321d34b29cb1261ee2d7d373efc06492baf2c73"
+    },
+    {
+      "id": "council",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "council-talk",
+      "workPhase": "reported",
+      "storySha256": "0ccb718727d04efea75e41ee7aca0b00abd3660037a3d026c2d9785dd6b92665"
+    },
+    {
+      "id": "road",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "road-talk",
+      "workPhase": "reported",
+      "storySha256": "a8ba08198fa3fdf47a2c041b1e925a69756713269444232b5f56e822e5c2408b"
+    },
+    {
+      "id": "remembered",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "1f451d48e631de4965506cc0afe516a5374f88ee39ba052377f950cf86501d6b"
+    },
+    {
+      "id": "personal",
+      "order": "green",
+      "lastLandmark": "hill",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "318248365a1798146b25f39e7df0cc98b411347696e9f647658d1dad87173219"
+    },
+    {
+      "id": "plan",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "plan-talk",
+      "workPhase": "idle",
+      "storySha256": "e4471f87e7a270db7a00e5991986e3ec7ca75480e20d972b4533455cdfe79fbc"
+    },
+    {
+      "id": "companion",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "find-companion",
+      "workPhase": "idle",
+      "storySha256": "ccf2a84526a6afab011b6418d48e69afba053601f3e1349bb269dabb015600fc"
+    },
+    {
+      "id": "brief",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "brief-talk",
+      "workPhase": "idle",
+      "storySha256": "4a14c2ff9b79d837e0d004f76adcb8d6b63068aee3404c9c452eccf9deb32e01"
+    },
+    {
+      "id": "packing",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "ready-packing",
+      "workPhase": "idle",
+      "storySha256": "d2962ce8a10297d63d723503877c8b960b06d1b71c9f40ec456353a1097e4794"
+    },
+    {
+      "id": "carrying",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "packing",
+      "workPhase": "working",
+      "storySha256": "c4e5fb1081c4c5e79eeedd99de5c07ded05d61a7fca83bc29c735ec210d3d2f2"
+    },
+    {
+      "id": "loaded",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "packing",
+      "workPhase": "await-inspection",
+      "storySha256": "4258072efc8affa1e820ea5bc5dd96d3c2a877c350e68fb185a1c00b87f6ca9b"
+    },
+    {
+      "id": "inspection",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "packing",
+      "workPhase": "await-report",
+      "storySha256": "6ffda1e1ab5a77d123c057e43d570685282f4182c7bcbb8044e6214bcf47735f"
+    },
+    {
+      "id": "loading",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "loading-report-talk",
+      "workPhase": "await-report",
+      "storySha256": "48d6205f1bf5105961f4a7858ab65e85d55e5e272f0676f81c61ac49ddfaeb27"
+    },
+    {
+      "id": "store",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "store-talk",
+      "workPhase": "reported",
+      "storySha256": "2f889bfe2cc145cfb4fa29bef36119f55ce58b69365adffa31563b2b05e1c39b"
+    },
+    {
+      "id": "route",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "route-talk",
+      "workPhase": "reported",
+      "storySha256": "31a4ee89f8d0cf85030966c11205baa22d20881dcd4ef6bebe16f383948ae76d"
+    },
+    {
+      "id": "council",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "council-talk",
+      "workPhase": "reported",
+      "storySha256": "ffc685423b95df221491e8609bfd38f6a63029ca83c92681bcf211b9437964b4"
+    },
+    {
+      "id": "road",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "road-talk",
+      "workPhase": "reported",
+      "storySha256": "4574e3778825ba93d087c5d2cae9b9ceb6c228e527dc3cd5eba4ef95d46f083d"
+    },
+    {
+      "id": "remembered",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "031a41060e93db2c1be6f13c3a3588a1632eae5b3cc12576d76db1c431eb4558"
+    },
+    {
+      "id": "personal",
+      "order": "green",
+      "lastLandmark": "valley",
+      "phase": "reported",
+      "workPhase": "reported",
+      "storySha256": "5e51866bbc709e325b89edf5eacd2d61e2f95a0c730e7f1f814e784e790c486a"
+    }
+  ],
+  "skipKinds": 9,
+  "narrowTests": {
+    "path": ".local/complete-game-evidence/departure-parent-demo-tests.json",
+    "sha256": "8986b8164d3f078a9fb30058469af351436915413c2547ec785db82cba38b663",
+    "ownedSession": 1323,
+    "terminalChunk": "fd050c",
+    "exitCode": 0,
+    "passed": 39,
+    "failed": 0,
+    "skipped": 0,
+    "files": 6
+  },
+  "fullTests": {
+    "path": ".local/complete-game-evidence/departure-parent-full-tests.json",
+    "sha256": "3764b239a3bcb8243b032d731265fbe036537e53942e18ede12d2d39f395e9d4",
+    "logPath": ".local/complete-game-evidence/departure-parent-full-tests.log",
+    "ownedSession": 48484,
+    "terminalChunk": "0ba117",
+    "exitCode": 0,
+    "passed": 6842,
+    "failed": 0,
+    "skipped": 11,
+    "files": 429,
+    "workers": 2,
+    "existingSkipsRetained": true
+  },
+  "firstSourceDriverRejected": {
+    "toolChunk": "bfe231",
+    "exitCode": 1,
+    "cause": "The driver compared decoded loadSlot data directly with a migrated record. loadSlot intentionally decodes only; the existing slot screen calls migrateState separately. The corrected driver now uses migrateState(loadSlot(1)). No save-manager change was needed.",
+    "stdoutPath": ".local/complete-game-evidence/departure-parent-source.json",
+    "stdoutBytes": 0
+  },
+  "registeredDepartureMaps": 0,
+  "departureBrowserJourneys": 0,
+  "masterPagesAdded": 0,
+  "qualifiedLanguageReview": false,
+  "releaseReady": false,
+  "limits": "Public backup codec and disposable memory slot checks only. Chapter and skip fixtures do not establish walked routes or learning. Existing transient slices remain excluded by the unchanged save codec. Current Pages build has not been rebuilt; six places, new word definitions, audio, trial and player screens are not yet registered.",
+  "next": "Register the six places and cast, word teaching, models and development audio, trial and player interactions; connect Stars physically; expose the isolated chapters/skips/travel/reset; build once and retain actual normal and public Firefox journeys. Then deliver the fifth Camp master/page and the complete remaining game.",
+  "sourceStoryCheckpointCommit": "3a9a3ca7bee25e00c81747be7cd1fcd1b9ca3652"
+}

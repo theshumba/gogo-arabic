@@ -2,7 +2,7 @@ import {wordModality} from '../opening/learning.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {nativeSpaceBlocked} from './nativePlaceTools.js';
 import {BEDOUIN_DEPARTURE_DISTRICT} from './bedouinDepartureCurriculum.js';
-import {freshBedouinDeparture,bedouinDepartureConversation,bedouinDepartureTurn,bedouinDepartureReadings,BEDOUIN_DEPARTURE_LINES,DEPARTURE_RETURNS} from './bedouinDeparture.js';
+import {freshBedouinDeparture,bedouinDepartureConversation,bedouinDepartureTurn,bedouinDepartureReadings,BEDOUIN_DEPARTURE_LINES,DEPARTURE_RETURNS,BEDOUIN_DEPARTURE_DEMO_SKIPS} from './bedouinDeparture.js';
 import {projectBedouinDepartureSpace} from './bedouinDepartureProjection.js';
 import {canonicalBedouinDepartureWorkCommand,bedouinDepartureAvailable} from './bedouinDepartureWorkCommands.js';
 export function bedouinDepartureCanWrite(o,s,demo=false){const t=bedouinDepartureTurn(s);return Boolean(t?.familiarWrite&&(demo||o.profile!=='beginner'&&t.choices.every(id=>s.practised.includes(id))&&BEDOUIN_DEPARTURE_DISTRICT.words.every(id=>o.words?.[id]?.modalities?.read?.taughtAt)));}
@@ -10,6 +10,10 @@ export const writtenBedouinDepartureReply=(s,text)=>bedouinDepartureTurn(s)?.cho
 export function canonicalBedouinDepartureCommand(state,e,demo=false,physical={}){
  const o=demo?state.demo?.opening:state.opening,s=state.oasisJourney?.campDeparture||freshBedouinDeparture();
  if(!e||!o?.position||!bedouinDepartureAvailable(state,demo))return null;
+ if(e.type==='skip'){
+  const minute=state.time?.totalGameMinutes,order=s.order||e.order||'blue',lastLandmark=s.lastLandmark||e.lastLandmark||'valley';
+  return demo&&Number.isSafeInteger(minute)&&minute>=0&&['blue','green'].includes(order)&&['hill','valley'].includes(lastLandmark)&&BEDOUIN_DEPARTURE_DEMO_SKIPS.includes(e.id)&&!s.attempts.length&&!s.practised.length?{type:'skip',id:e.id,minute,order,lastLandmark}:null;
+ }
  if(e.type==='start-packing')return s.phase==='ready-packing'?canonicalBedouinDepartureWorkCommand(state,e,demo,physical):null;
  if(['companion-step','companion-arrived','take-bundle','load-bundle','inspect-loading'].includes(e.type))return s.phase==='packing'?canonicalBedouinDepartureWorkCommand(state,e,demo,physical):null;
  if(e.type==='report-loading')return null;

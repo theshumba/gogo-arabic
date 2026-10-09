@@ -1,3 +1,7 @@
+import {freshBedouinDeparture,applyBedouinDepartureEvent} from '../../data/oasis/bedouinDeparture.js';
+import {bedouinDepartureDemoMoment} from '../../data/oasis/bedouinDepartureDemo.js';
+import {canonicalBedouinDepartureCommand} from '../../data/oasis/bedouinDepartureCommands.js';
+import {rememberBedouinDeparture} from './openingSlice.js';
 import {freshBedouinStars,applyBedouinStarsEvent} from '../../data/oasis/bedouinStars.js';
 import {bedouinStarsDemoMoment} from '../../data/oasis/bedouinStarsDemo.js';
 import {canonicalBedouinStarsCommand} from '../../data/oasis/bedouinStarsCommands.js';
@@ -78,6 +82,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  bedouinDepartureEvent(state,{payload}) {applyBedouinDepartureEvent(state.campDeparture??=freshBedouinDeparture(),payload,{demo:IS_DEMO});},
+  resetDemoBedouinDeparture(state) {if(IS_DEMO)state.campDeparture=freshBedouinDeparture();},
+  setDemoBedouinDepartureMoment(state,{payload}) {if(IS_DEMO){const s=bedouinDepartureDemoMoment(payload?.id,payload?.order,payload?.lastLandmark,payload?.minute);if(s)state.campDeparture=s;}},
   bedouinStarsEvent(state,{payload}) {applyBedouinStarsEvent(state.campStars??=freshBedouinStars(),payload,{demo:IS_DEMO});},
   resetDemoBedouinStars(state) {if(IS_DEMO)state.campStars=freshBedouinStars();},
   setDemoBedouinStarsMoment(state,{payload}) {if(IS_DEMO){const s=bedouinStarsDemoMoment(payload?.id,payload?.route,payload?.minute);if(s)state.campStars=s;}},
@@ -833,4 +840,10 @@ export const {resetDemoBedouinStars,setDemoBedouinStarsMoment}=slice.actions;
 export const bedouinStarsCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinStarsCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinStarsEvent(canonical));const s=getState().oasisJourney.campStars;if(!IS_DEMO&&s.reported&&s.readings.length===4)dispatch(rememberBedouinStars());}
+};
+
+export const {resetDemoBedouinDeparture,setDemoBedouinDepartureMoment}=slice.actions;
+export const bedouinDepartureCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalBedouinDepartureCommand(getState(),event,IS_DEMO,physical);
+ if(canonical){dispatch(slice.actions.bedouinDepartureEvent(canonical));const s=getState().oasisJourney.campDeparture;if(!IS_DEMO&&s.reported&&s.readings.length===5)dispatch(rememberBedouinDeparture());}
 };

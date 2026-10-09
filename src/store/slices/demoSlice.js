@@ -1,3 +1,4 @@
+import {IS_DEMO} from '../../services/playMode.js';
 import { createSlice } from '@reduxjs/toolkit';
 import { OPENING_PLACE_IDS } from '../../data/opening/placements.js';
 const freshOpening = () => ({ map: 'bedroom', position: { x: 7, y: 3, dir: 'down' }, facts: {} });
@@ -25,7 +26,8 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed'].includes(action.payload)) return;
+      if(action.payload==='campDeparturePassed'&&!IS_DEMO)return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -37,6 +39,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoBedouinDepartureChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('campDeparture:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campDeparturePassed;},
     resetDemoBedouinStarsChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campStars:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campStarsPassed;},
     resetDemoBedouinStoriesChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campStories:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campStoriesPassed;},
     resetDemoBedouinWeaversChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campWeavers:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campWeaversPassed;},
@@ -132,3 +135,5 @@ export const {resetDemoBedouinWeaversChecks}=demoSlice.actions;
 export const {resetDemoBedouinStoriesChecks}=demoSlice.actions;
 
 export const {resetDemoBedouinStarsChecks}=demoSlice.actions;
+
+export const {resetDemoBedouinDepartureChecks}=demoSlice.actions;
