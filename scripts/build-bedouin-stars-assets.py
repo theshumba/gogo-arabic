@@ -49,9 +49,13 @@ def generate(data,art_root):
                 elif name.endswith('slope'):line((4,5,17,17),'woodGrain',3)
                 else:line((3,7,9,16,17,7),'woodGrain',2)
                 line((21,8,27,8),'woodGrain');line((21,13,27,13),'woodGrain')
-            elif name=='personal-view':
+            elif name.startswith('personal-'):
                 box((3,3,8,6),'clothYellow','woodInk')
-                for y in [10,14,18]:line((4,y,26,y),'woodGrain')
+                if name=='personal-peak':d.polygon([(5,18),(14,9),(23,18)],fill=p['sandDetail'],outline=p['woodGrain'])
+                elif name=='personal-horizon':line((4,13,26,13),'woodGrain');line((4,18,26,18),'woodLight')
+                elif name=='personal-view':
+                    for y in [10,14,18]:line((4,y,26,y),'woodGrain')
+                else:raise AssertionError(name)
             else:raise AssertionError(name)
         assert im.size==(w,h) and im.getbbox(),key
         im.save(dest/(key+'.png'))
@@ -68,4 +72,10 @@ def build_ground(data,art_root):
                 if cell!='#':continue
                 X,Y=x*16,y*16;d.rectangle((X,Y,X+15,Y+15),fill=p['boundaryGround'])
                 if (x+y)%3==0:d.line((X+3,Y+9,X+10,Y+9),fill=p['sandDetail'])
+        if id=='ridgeroute':
+            # Descending, bounded contours distinguish the low basin from a flat wall.
+            X,Y=62*16,19*16
+            d.line((X,Y,X,Y+12*16-1),fill=p['ledgeSide'],width=2)
+            for offset,tone in [(5,'ledgeTop'),(11,'sandDetail'),(22,'path'),(30,'woodLight')]:
+                d.line((X+offset,Y+offset,X+offset,Y+12*16-offset,X+12*16-offset,Y+12*16-offset),fill=p[tone],width=2)
         im.save(path)

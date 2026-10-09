@@ -1,0 +1,379 @@
+{
+  "sourceJourneyOnly": true,
+  "sourceExercise": {
+    "handle": 69353,
+    "exit": 0,
+    "branches": [
+      {
+        "profile": "reader",
+        "route": "outward",
+        "actualPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+        "correctReplies": 31,
+        "incorrectReplies": 2,
+        "familiarWrites": 5,
+        "repetitions": 3,
+        "readings": [
+          "landmark",
+          "direction",
+          "horizon",
+          "route"
+        ],
+        "returns": [
+          "surveyor",
+          "guide",
+          "chartkeeper",
+          "traveller",
+          "observer",
+          "host"
+        ],
+        "discovery": true,
+        "rested": true,
+        "personal": "peak",
+        "panelHoldsGuide": true,
+        "restores": [
+          "plan-talk",
+          "meeting",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "observed",
+          "compare-talk",
+          "find-chart",
+          "correct-talk",
+          "find-traveller",
+          "returning",
+          "returning",
+          "reported",
+          "reported"
+        ],
+        "earlierLeavesWordsLettersTrialsFactsExact": true,
+        "sourceFixtures": "Actual retained Stories predecessor. Only ten new word teaching records are explicit fixtures with no review strength; actual source approach assignments and media-ended/model events are fixtures. Guide movement is measured. Public backup parser round-trips source state, not a browser restore into the unregistered places. No new runtime teaching, independent recall, district trial, audio playback or speaking claim."
+      },
+      {
+        "profile": "reader",
+        "route": "return",
+        "actualPredecessorSha256": "1674e8133b5b89e2cf3b5c5cfc8986dc1d917d9a15e0d6317d221c9935dbdd4f",
+        "correctReplies": 31,
+        "incorrectReplies": 2,
+        "familiarWrites": 5,
+        "repetitions": 3,
+        "readings": [
+          "landmark",
+          "direction",
+          "horizon",
+          "route"
+        ],
+        "returns": [
+          "surveyor",
+          "guide",
+          "chartkeeper",
+          "traveller",
+          "observer",
+          "host"
+        ],
+        "discovery": true,
+        "rested": true,
+        "personal": "peak",
+        "panelHoldsGuide": true,
+        "restores": [
+          "plan-talk",
+          "meeting",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "observed",
+          "compare-talk",
+          "find-chart",
+          "correct-talk",
+          "find-traveller",
+          "returning",
+          "returning",
+          "reported",
+          "reported"
+        ],
+        "earlierLeavesWordsLettersTrialsFactsExact": true,
+        "sourceFixtures": "Actual retained Stories predecessor. Only ten new word teaching records are explicit fixtures with no review strength; actual source approach assignments and media-ended/model events are fixtures. Guide movement is measured. Public backup parser round-trips source state, not a browser restore into the unregistered places. No new runtime teaching, independent recall, district trial, audio playback or speaking claim."
+      },
+      {
+        "profile": "letters",
+        "route": "outward",
+        "actualPredecessorSha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+        "correctReplies": 31,
+        "incorrectReplies": 2,
+        "familiarWrites": 5,
+        "repetitions": 3,
+        "readings": [
+          "landmark",
+          "direction",
+          "horizon",
+          "route"
+        ],
+        "returns": [
+          "surveyor",
+          "guide",
+          "chartkeeper",
+          "traveller",
+          "observer",
+          "host"
+        ],
+        "discovery": true,
+        "rested": true,
+        "personal": "peak",
+        "panelHoldsGuide": true,
+        "restores": [
+          "plan-talk",
+          "meeting",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "observed",
+          "compare-talk",
+          "find-chart",
+          "correct-talk",
+          "find-traveller",
+          "returning",
+          "returning",
+          "reported",
+          "reported"
+        ],
+        "earlierLeavesWordsLettersTrialsFactsExact": true,
+        "sourceFixtures": "Actual retained Stories predecessor. Only ten new word teaching records are explicit fixtures with no review strength; actual source approach assignments and media-ended/model events are fixtures. Guide movement is measured. Public backup parser round-trips source state, not a browser restore into the unregistered places. No new runtime teaching, independent recall, district trial, audio playback or speaking claim."
+      },
+      {
+        "profile": "letters",
+        "route": "return",
+        "actualPredecessorSha256": "c6ac42e2eb4c09093f0a73ef2946644d4b8e731dedc8398c01b39d3fa2b4e5b2",
+        "correctReplies": 31,
+        "incorrectReplies": 2,
+        "familiarWrites": 5,
+        "repetitions": 3,
+        "readings": [
+          "landmark",
+          "direction",
+          "horizon",
+          "route"
+        ],
+        "returns": [
+          "surveyor",
+          "guide",
+          "chartkeeper",
+          "traveller",
+          "observer",
+          "host"
+        ],
+        "discovery": true,
+        "rested": true,
+        "personal": "peak",
+        "panelHoldsGuide": true,
+        "restores": [
+          "plan-talk",
+          "meeting",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "observed",
+          "compare-talk",
+          "find-chart",
+          "correct-talk",
+          "find-traveller",
+          "returning",
+          "returning",
+          "reported",
+          "reported"
+        ],
+        "earlierLeavesWordsLettersTrialsFactsExact": true,
+        "sourceFixtures": "Actual retained Stories predecessor. Only ten new word teaching records are explicit fixtures with no review strength; actual source approach assignments and media-ended/model events are fixtures. Guide movement is measured. Public backup parser round-trips source state, not a browser restore into the unregistered places. No new runtime teaching, independent recall, district trial, audio playback or speaking claim."
+      },
+      {
+        "profile": "beginner",
+        "route": "outward",
+        "actualPredecessorSha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+        "correctReplies": 31,
+        "incorrectReplies": 2,
+        "familiarWrites": 0,
+        "repetitions": 3,
+        "readings": [
+          "landmark",
+          "direction",
+          "horizon",
+          "route"
+        ],
+        "returns": [
+          "surveyor",
+          "guide",
+          "chartkeeper",
+          "traveller",
+          "observer",
+          "host"
+        ],
+        "discovery": true,
+        "rested": true,
+        "personal": "peak",
+        "panelHoldsGuide": true,
+        "restores": [
+          "plan-talk",
+          "meeting",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "observed",
+          "compare-talk",
+          "find-chart",
+          "correct-talk",
+          "find-traveller",
+          "returning",
+          "returning",
+          "reported",
+          "reported"
+        ],
+        "earlierLeavesWordsLettersTrialsFactsExact": true,
+        "sourceFixtures": "Actual retained Stories predecessor. Only ten new word teaching records are explicit fixtures with no review strength; actual source approach assignments and media-ended/model events are fixtures. Guide movement is measured. Public backup parser round-trips source state, not a browser restore into the unregistered places. No new runtime teaching, independent recall, district trial, audio playback or speaking claim."
+      },
+      {
+        "profile": "beginner",
+        "route": "return",
+        "actualPredecessorSha256": "73a31118edf904537a577c89f80654ea0774816f7789121fd3ab893fe882f712",
+        "correctReplies": 31,
+        "incorrectReplies": 2,
+        "familiarWrites": 0,
+        "repetitions": 3,
+        "readings": [
+          "landmark",
+          "direction",
+          "horizon",
+          "route"
+        ],
+        "returns": [
+          "surveyor",
+          "guide",
+          "chartkeeper",
+          "traveller",
+          "observer",
+          "host"
+        ],
+        "discovery": true,
+        "rested": true,
+        "personal": "peak",
+        "panelHoldsGuide": true,
+        "restores": [
+          "plan-talk",
+          "meeting",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "walking",
+          "observed",
+          "compare-talk",
+          "find-chart",
+          "correct-talk",
+          "find-traveller",
+          "returning",
+          "returning",
+          "reported",
+          "reported"
+        ],
+        "earlierLeavesWordsLettersTrialsFactsExact": true,
+        "sourceFixtures": "Actual retained Stories predecessor. Only ten new word teaching records are explicit fixtures with no review strength; actual source approach assignments and media-ended/model events are fixtures. Guide movement is measured. Public backup parser round-trips source state, not a browser restore into the unregistered places. No new runtime teaching, independent recall, district trial, audio playback or speaking claim."
+      }
+    ],
+    "raw": ".local/complete-game-evidence/bedouin-stars-source-result.json",
+    "sha256": "aa13381b9b81a40eb889d5afc5fa5deb872d0bd8114ec4ac2b4ea65e34efa677"
+  },
+  "render": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 20,
+    "renderedViews": 66,
+    "castRows": 168,
+    "preservedCastRows": 162,
+    "registeredMapsUnchanged": 176,
+    "newArtEntries": 18,
+    "protectedFiles": 7575,
+    "protectedChanged": [],
+    "output": "docs/stills-bedouin-stars-source-study",
+    "releaseReady": false,
+    "evidence": "Canonical source exchanges, guide walks, supported readings and physical personal cards across six actual Stories predecessor/route pairs. Player approaches, teaching and audio events are explicit fixtures. No normal or public browser Stars journey, reviewed language or audio.",
+    "sourceJourneyOnly": true,
+    "handle": 87068,
+    "exit": 0,
+    "inspectedPhoneViews": [
+      {
+        "path": "docs/stills-bedouin-stars-source-study/png/outward-personal-horizon-phone.png",
+        "sha256": "6b6fd904ea10a3ade8cfbafe43d7e4ce3ad4aa6118746cba6df50d3ca8afb7e5"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-source-study/png/outward-personal-peak-phone.png",
+        "sha256": "7f7ada841ca63f7e0a4f0f1245286bfcf4cd935f473081776e25d3ebb1f37818"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-source-study/png/return-stop-valley-confirmed-phone.png",
+        "sha256": "021dc239f59cd4e22f7346a5b471fc43254411e78e406291444d590e2bf1bd63"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-source-study/png/outward-stop-slope-confirmed-phone.png",
+        "sha256": "cb17ac7932b0f688a519bdf3e1a9f8e6c131e7616500ed371e0c53d43eab06b9"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-source-study/png/outward-correction-complete-phone.png",
+        "sha256": "9362594c51a9d016fdcae45f44e165c374c9b56642b4881092912a94b4eb55e1"
+      },
+      {
+        "path": "docs/stills-bedouin-stars-source-study/png/return-report-complete-phone.png",
+        "sha256": "9f2c3f310e0751a9f5d8ea85c5d5093a9e781ca4a258c284d1c8f057eaf5546f"
+      }
+    ]
+  },
+  "sourceHashes": {
+    "scripts/bedouin-stars-source-exercise.mjs": "d376292540543e477b07fb378dfc214d55728fb40cc928cea51e0a87c7008f28",
+    "scripts/verify-bedouin-stars-source.mjs": "ea3b76cff70a1eebdc0b5acc5d4dd3a4b5424d41ec7ce376c09b7330b0df6663",
+    "src/data/oasis/bedouinStars.js": "0f8967dbc5ad8a0c94291f1e4ca6a0f33f5075187b0b9ca7e242e6f23ae9b373",
+    "src/data/oasis/bedouinStarsCommands.js": "1f54b35818278892a26b3915d50fd2dba79ec3c350c4d53ebac034bb83d9f3c3",
+    "src/data/oasis/bedouinStarsCurriculum.js": "663288bd91fb861dc226f1652ba505cca2c232b98d4edcb0fb5167c29dd6a5de",
+    "src/data/oasis/bedouinStarsProjection.js": "d5489b223064c97fc431ad995d272ca057f2b19781271f851c3168a4153f93be",
+    "src/data/oasis/bedouinStarsPlaces.js": "4975718f42428b41d1134bb03d9540014f693939a09472c7abe07e1660067fdc",
+    "src/data/oasis/journey.js": "bb4304a04f41fa075bc72a044bbdd32f92c8fb9cba6e24305879d53889f71ff5",
+    "scripts/build-bedouin-stars-assets.py": "c02f7f3c81f12dac348bada39ecca2e11788de5cc21414c9d8011d65e9be9f1b",
+    "scripts/study-bedouin-stars.py": "f5c9f59ccaebbd2061e4e94fe17ca81868577f64ea2cc2daa22116c9659c9915",
+    "scripts/study-bedouin-stars-source.py": "53f033ec6f194093156f1d39676497f4866316b09113ddfc2892753164ad3554",
+    "src/data/__tests__/bedouinStarsStory.test.js": "4d3eecf20908962935c024e09370a889eabc049e8677ae2fd71eeb9ff20b0d98"
+  },
+  "affectedTests": {
+    "handle": 13866,
+    "exit": 0,
+    "passed": 32,
+    "failed": 0,
+    "files": 5,
+    "raw": ".local/complete-game-evidence/bedouin-stars-readings-tests.json",
+    "sha256": "7953dc0969e673fd8ec193ad0547e456639bec9fb54c3d3c014080c5a24a922c"
+  },
+  "registeredMaps": 176,
+  "registeredDefinitions": 383,
+  "newRegisteredPlaces": 0,
+  "newRegisteredWords": 0,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "releaseReady": false,
+  "limits": "Six actual earlier Stories saves/route pairs supply retained predecessors. Ten new taught records, player approaches and media events are explicit source fixtures. Only guide movement uses the measured controller. Source public-parser round trips do not prove browser restoration into these unregistered scenes. No new FSRS, independent recall, trial, played audio, speech or human approval. Qualified/native language/voice, owner scene, learner, physical device/controller, duration and transfer review remain pending.",
+  "fullRegression": {
+    "handle": 90672,
+    "exit": 0,
+    "passed": 6770,
+    "failed": 0,
+    "skipped": 11,
+    "files": 418,
+    "workers": 2,
+    "raw": ".local/complete-game-evidence/bedouin-stars-source-full-tests.json",
+    "sha256": "d4e8a8bb59edba80e7a858c2b9dac82f249728154d309732772c5147bd6b5f70"
+  }
+}

@@ -1,5 +1,8 @@
 import {describe,it,expect} from 'vitest';
-import {freshBedouinStars,validateBedouinStars,applyBedouinStarsEvent,bedouinStarsConversation,bedouinStarsTurn,BEDOUIN_STARS_LINES} from '../oasis/bedouinStars.js';
+import {freshBedouinStars,validateBedouinStars,applyBedouinStarsEvent,bedouinStarsConversation,bedouinStarsTurn,bedouinStarsReadings,BEDOUIN_STARS_LINES} from '../oasis/bedouinStars.js';
+import {canonicalBedouinStarsCommand} from '../oasis/bedouinStarsCommands.js';
+import {BEDOUIN_STARS_DISTRICT} from '../oasis/bedouinStarsCurriculum.js';
+import {projectBedouinStarsSpace} from '../oasis/bedouinStarsProjection.js';
 import {validateBedouinStarsWork,starsCurrentStop} from '../oasis/bedouinStarsWork.js';
 import {canonicalBedouinStarsWorkCommand} from '../oasis/bedouinStarsWorkCommands.js';
 import {BedouinStarsGuide} from '../../game/systems/BedouinStarsGuide.js';
@@ -35,6 +38,23 @@ describe('Original Stars source story',()=>{
   move('guidetent',13,12);wait('await-report');expect(story.reported).toBe(false);move('watchground',32,29);expect(applyBedouinStarsEvent(story,{type:'meet',person:'nafisasurveyor'})).toBe(true);talk();
   expect(story.phase).toBe('reported');expect(story.work.reported).toBe(true);expect(correct).toBe(31);expect(wrong).toBe(2);expect(writes).toBe(profile==='beginner'?0:5);expect(story.repetitions).toBe(3);expect(story.attempts).toHaveLength(33);expect(story.attempts.every(a=>['written','selected'].includes(a.mode)&&a.task==='ridge-landmark-route-description-and-relay')).toBe(true);
   const before=structuredClone(story);expect(applyBedouinStarsEvent(story,{type:'meet',person:'nafisasurveyor'})).toBe(false);expect(command({type:'report-route'},{})).toBe(null);expect(story).toEqual(before);
+  // Teaching/model callbacks and player approaches remain explicit source fixtures.
+  const mode=profile==='beginner'?'listen':'read';state.opening.words=Object.fromEntries(BEDOUIN_STARS_DISTRICT.words.map(id=>[id,{taughtAt:1,primary:mode,modalities:{[mode]:{taughtAt:1}}}]));
+  const readingCommand=e=>{const c=canonicalBedouinStarsCommand(state,e);return c&&applyBedouinStarsEvent(story,c);};
+  for(const r of bedouinStarsReadings(story)){
+   const map=projectBedouinStarsSpace(r.map,story.work),object=map.objects.find(o=>o.id===r.object),support=object.on?map.objects.find(o=>o.id===object.on):object;
+   move(r.map,support.x,support.y+(support.h||1));expect(readingCommand({type:'reading',id:r.id,selected:r.answer})).toBe(false);
+   const saved=structuredClone(state.opening.words[r.words[0]]);state.opening.words[r.words[0]].modalities={};expect(readingCommand({type:'reading-model',id:r.id,line:r.models[0]})).toBe(null);state.opening.words[r.words[0]]=saved;
+   move(r.map,3,3);expect(readingCommand({type:'reading-model',id:r.id,line:r.models[0],map:r.map,x:support.x,y:support.y})).toBe(null);move(r.map,support.x,support.y+(support.h||1));
+   for(const line of r.models)expect(readingCommand({type:'reading-model',id:r.id,line})).toBe(true);
+   expect(readingCommand({type:'reading',id:r.id,selected:r.models.find(id=>id!==r.answer)})).toBe(false);expect(readingCommand({type:'reading',id:r.id,selected:r.answer})).toBe(true);
+   expect(validateBedouinStars(JSON.parse(JSON.stringify(story)))).toEqual(story);
+   const corrupt=structuredClone(story);corrupt.readingModels[r.id].pop();expect(()=>validateBedouinStars(corrupt)).toThrow(/invalid/);
+  }
+  expect(story.readings).toEqual(['landmark','direction','horizon','route']);
+  const retained=structuredClone(story.attempts);move('observationshelter',13,11);
+  for(const id of ['horizon','peak']){expect(readingCommand({type:'personal',id})).toBe(true);expect(projectBedouinStarsSpace('charttent',story.work,story.personal).objects.find(o=>o.id==='stars-chart-personal-card').asset).toBe('camp-stars-personal-'+id);}
+  expect(story.attempts).toEqual(retained);expect(validateBedouinStars(story)).toEqual(story);
  });
  it('refuses stale and duplicate reply records and excludes learning records in a demo exchange',()=>{
   const s=freshBedouinStars();applyBedouinStarsEvent(s,{type:'start',route:'outward'});const c=bedouinStarsConversation(s),e={id:c.id,map:c.map,person:c.person,turn:0,revision:1};

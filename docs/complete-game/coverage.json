@@ -362,7 +362,7 @@
         "evidence": "docs/complete-game/bedouin-stars-work-evidence.json",
         "sourcePlaces": 6,
         "registeredPlacesAdded": 0,
-        "originalAssets": 16,
+        "originalAssets": 18,
         "sourceOnlyCastRowsAdded": 6,
         "sourcePredecessorRouteBranches": 6,
         "registeredDefinitionsAdded": 0,
@@ -382,16 +382,27 @@
         "newRegisteredDefinitions": 0,
         "originalUnregisteredModels": 45,
         "currentFullRegression": {
-          "handle": 94131,
+          "handle": 90672,
           "exit": 0,
           "passed": 6770,
           "failed": 0,
           "skipped": 11,
           "files": 418,
           "workers": 2,
-          "raw": ".local/complete-game-evidence/bedouin-stars-guards-full-tests.json",
-          "sha256": "6a0a50c391f0ad5f21eba7e4ffa1762ca191da0014a0e6db8b880915f17a1802"
-        }
+          "raw": ".local/complete-game-evidence/bedouin-stars-source-full-tests.json",
+          "sha256": "d4e8a8bb59edba80e7a858c2b9dac82f249728154d309732772c5147bd6b5f70"
+        },
+        "sourceJourneyEvidence": "docs/complete-game/bedouin-stars-source-evidence.json",
+        "renderedCanonicalSourceViews": 66,
+        "canonicalSourcePhoneViewsInspected": 6,
+        "canonicalProtectedFilesUnchanged": 7575,
+        "sourceCanonicalPredecessorRouteBranches": 6,
+        "supportedSourceReadings": 4,
+        "sourceRememberedCharacters": 6,
+        "sourcePersonalCards": [
+          "horizon",
+          "peak"
+        ]
       }
     },
     {

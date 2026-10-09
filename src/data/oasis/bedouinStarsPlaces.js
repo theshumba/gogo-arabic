@@ -8,7 +8,7 @@ export const BEDOUIN_STARS_ART=Object.fromEntries([
  ['ridge-face',32,48],['hill',48,32],['slope',64,48],['horizon-frame',96,64],
  ['sky-pattern',32,24],['route-empty',32,24],
  ...['outward','return'].flatMap(route=>['proposed','corrected','reported'].map(stage=>['route-'+stage+'-'+route,32,24])),
- ['observation-hill',32,24],['observation-slope',32,24],['observation-valley',32,24],['personal-view',32,24],
+ ['observation-hill',32,24],['observation-slope',32,24],['observation-valley',32,24],['personal-view',32,24],['personal-horizon',32,24],['personal-peak',32,24],
 ].map(([id,w,h])=>['camp-stars-'+id,{w,h,original:'scripts/build-bedouin-stars-assets.py'}]));
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(row=>row.replaceAll('p','='));
 const person=(id,x,y,activity,dir='left')=>({id,x,y,dir,activity});
@@ -20,7 +20,7 @@ const ridge=(id,x,y,w)=>Array.from({length:w/2},(_,i)=>art(id+':'+i,'camp-stars-
 export const BEDOUIN_STARS_STOPS={
  hill:{id:'stars-hill-stop',map:'ridgeroute',x:18,y:35,dir:'up',landmark:'stars-ridge-hill',relation:'north'},
  slope:{id:'stars-slope-stop',map:'ridgeroute',x:38,y:26,dir:'right',landmark:'stars-ridge-slope',relation:'east'},
- valley:{id:'stars-valley-stop',map:'ridgeroute',x:58,y:17,dir:'right',landmark:'stars-valley-view',relation:'east'},
+ valley:{id:'stars-valley-stop',map:'ridgeroute',x:61,y:24,dir:'right',landmark:'stars-valley-view',relation:'east'},
 };
 export const BEDOUIN_STARS_ROUTES={outward:['hill','slope','valley'],return:['valley','slope','hill']};
 export const BEDOUIN_STARS_GUIDE={person:'mahdiguide',home:{map:'guidetent',x:13,y:10,dir:'left'},meeting:{map:'watchground',x:35,y:26,dir:'left'},ridgeEntry:{map:'ridgeroute',x:12,y:40,dir:'up'},report:{map:'watchground',x:35,y:28,dir:'left'}};

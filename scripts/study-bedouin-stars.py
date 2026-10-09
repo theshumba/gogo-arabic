@@ -6,11 +6,11 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'docs/stills-bedouin-stars-stu
 def sha(path):return hashlib.sha256(path.read_bytes()).hexdigest()
 def module(name,path):
     spec=importlib.util.spec_from_file_location(name,ROOT/path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
-def main(result_script='scripts/bedouin-stars-construction.mjs'):
+def main(result_script='scripts/bedouin-stars-construction.mjs',result_path=None):
     protected=[ROOT/'public/assets/opening',ROOT/'docs/review-tool/data',ROOT/'docs/reference-library/media']+[p for p in (ROOT/'docs').glob('stills*') if p.is_dir() and p!=OUT]
     baseline={str(p.relative_to(ROOT)):sha(p) for folder in protected for p in folder.rglob('*') if p.is_file()}
     ART.mkdir(parents=True,exist_ok=True)
-    result=json.loads(subprocess.check_output(['node',result_script],cwd=ROOT,text=True));data=result['data'];states=result['states']
+    result=json.loads((ROOT/result_path).read_text()) if result_path else json.loads(subprocess.check_output(['node',result_script],cwd=ROOT,text=True));data=result['data'];states=result['states']
     builder=module('stars_art','scripts/build-bedouin-stars-assets.py');builder.generate(data,ART);builder.build_ground(data,ART)
     for name in {s['asset'] for state in states.values() for s in state['map']['sprites']}:
         path=ART/(name+'.png')
@@ -52,5 +52,8 @@ def main(result_script='scripts/bedouin-stars-construction.mjs'):
     if result.get('workEvidence'):
         proof.update(sourceWorkOnly=True,evidence='Guarded source guide walking over six actual Stories predecessors/route pairs. Conversation/audio/teaching flags are explicit fixtures. No runtime registration, browser learning or human review.')
         (OUT/'work-evidence.json').write_text(json.dumps(result['workEvidence'],ensure_ascii=False,indent=2)+'\n')
+    if result.get('sourceEvidence'):
+        proof.update(sourceJourneyOnly=True,evidence='Canonical source exchanges, guide walks, supported readings and physical personal cards across six actual Stories predecessor/route pairs. Player approaches, teaching and audio events are explicit fixtures. No normal or public browser Stars journey, reviewed language or audio.')
+        (OUT/'source-evidence.json').write_text(json.dumps(result['sourceEvidence'],ensure_ascii=False,indent=2)+'\n')
     (OUT/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(OUT/'protected-hashes.json').write_text(json.dumps(baseline,indent=2)+'\n');print(json.dumps(proof))
 if __name__=='__main__':main()

@@ -2,7 +2,7 @@ import {wordModality} from '../opening/learning.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
 import {nativeSpaceBlocked} from './nativePlaceTools.js';
 import {BEDOUIN_STARS_DISTRICT} from './bedouinStarsCurriculum.js';
-import {freshBedouinStars,bedouinStarsConversation,bedouinStarsTurn,BEDOUIN_STARS_LINES,STARS_RETURNS} from './bedouinStars.js';
+import {freshBedouinStars,bedouinStarsConversation,bedouinStarsTurn,bedouinStarsReadings,BEDOUIN_STARS_LINES,STARS_RETURNS} from './bedouinStars.js';
 import {projectBedouinStarsSpace} from './bedouinStarsProjection.js';
 import {canonicalBedouinStarsWorkCommand,bedouinStarsAvailable} from './bedouinStarsWorkCommands.js';
 import {BEDOUIN_STARS_ROUTES as routes,BEDOUIN_STARS_GUIDE as guide} from './bedouinStarsPlaces.js';
@@ -13,15 +13,21 @@ export function canonicalBedouinStarsCommand(state,e,demo=false,physical={}){
  if(['guide-step','guide-warp','guide-arrived'].includes(e.type))return ['meeting','walking','returning'].includes(s.phase)?canonicalBedouinStarsWorkCommand(state,e,demo,physical):null;
  if(e.type==='start-guide')return s.phase==='ready-guide'?canonicalBedouinStarsWorkCommand(state,e,demo,physical):null;
  if(['leave-watch','observe-landmark','compare-observations','correct-route','relay-route','report-route'].includes(e.type))return null;
- const map=projectBedouinStarsSpace(o.map,s.work);if(!map||nativeSpaceBlocked(map,o.position.x,o.position.y)||map.people.some(p=>p.x===o.position.x&&p.y===o.position.y))return null;
+ const map=projectBedouinStarsSpace(o.map,s.work,s.personal);if(!map||nativeSpaceBlocked(map,o.position.x,o.position.y)||map.people.some(p=>p.x===o.position.x&&p.y===o.position.y))return null;
  const near=t=>{const b=t.on?map.objects.find(p=>p.id===t.on):t;if(!b)return false;const p=o.position;return Math.max(b.x-p.x,0,p.x-b.x-(b.w||1)+1)+Math.max(b.y-p.y,0,p.y-b.y-(b.h||1)+1)<=1;};
  const person=id=>map.people.some(p=>p.id===id&&near(p));
+ const object=id=>map.objects.some(p=>p.id===id&&near(p));
  const taught=ids=>demo||ids.every(id=>o.words?.[id]?.taughtAt&&o.words[id].modalities?.[wordModality(o,id)]?.taughtAt);
  if(e.type==='start')return s.phase==='idle'&&person('nafisasurveyor')&&Object.hasOwn(routes,e.route)?{type:'start',route:e.route,map:o.map,person:'nafisasurveyor'}:null;
  if(e.type==='meet'){
   const expected={meeting:guide.person,walking:guide.person,observed:'lamisobserver','find-chart':'sihamchartkeeper','find-traveller':'nawfaltraveller',returning:'nafisasurveyor'}[s.phase];
   if(s.phase==='meeting'&&s.work.phase!=='await-plan'||s.phase==='walking'&&s.work.phase!=='await-observation'||s.phase==='returning'&&s.work.phase!=='await-report')return null;
   return expected&&e.person===expected&&person(expected)?{type:'meet',person:expected,map:o.map}:null;
+ }
+ const reading=bedouinStarsReadings(s).find(r=>r.id===e.id);
+ if(['reading-model','reading'].includes(e.type)){
+  if(!s.reported||!reading||o.map!==reading.map||!object(reading.object)||!taught(reading.words))return null;
+  return e.type==='reading-model'?reading.models.includes(e.line)?{type:e.type,id:reading.id,line:e.line,map:o.map}:null:reading.models.includes(e.selected)?{type:e.type,id:reading.id,selected:e.selected,map:o.map}:null;
  }
  const c=bedouinStarsConversation(s),t=bedouinStarsTurn(s);
  if(['hear','help','model','replay','answer'].includes(e.type)){
