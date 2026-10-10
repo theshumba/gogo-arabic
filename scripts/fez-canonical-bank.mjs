@@ -1,0 +1,4 @@
+import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';import assert from 'node:assert/strict';import {FEZ_CANDIDATE_REUSES} from '../src/data/oasis/fezCurriculum.js';
+export const fezHash=b=>createHash('sha256').update(b).digest('hex');
+export function fezCanonicalBank(){const names=['audioModels','mountainHealerAudioModels','mountainHearthAudioModels','mountainWeatherAudioModels','mountainShelterAudioModels','mountainPassAudioModels','coastalArrivalAudioModels'],paths=names.map(n=>'src/data/opening/'+n+'.json'),rows=Object.assign({},...paths.map(p=>JSON.parse(readFileSync(p)))),guards=Object.fromEntries(paths.map(p=>[p,fezHash(readFileSync(p))])),files={};for(const[id,row]of Object.entries(rows))files[id]='public/assets/opening/audio/'+row.file;
+return {rows,files,guards,candidateRows:[],productionRegistration:false};}

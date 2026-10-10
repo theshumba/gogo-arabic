@@ -15,15 +15,19 @@ async function carryDirections(c,out,id){
   const before=await c.h.sceneState();if(before.position.x!==route.base.x||before.position.y!==route.base.y)await c.h.tap(route.base.x,route.base.y);await c.h.tap(route.end.x,route.end.y);const row=await c.page.evaluate(()=>{const s=window.__OPENING_GAME__.scene.getScene('OpeningScene'),a=s.coastalArrivalCargoArt;return {map:s.map.id,position:s.walker.position,carryVisible:a.visible,texture:a.texture.key,x:a.x,y:a.y,depth:a.depth,playerDepth:s.playerArt.depth};});assert.equal(row.position.dir,dir);assert(row.carryVisible);assert.equal(row.texture,'opening:coastal-arrival-crate');assert.equal(row.depth-row.playerDepth,dir==='up'?-1:1);assert.equal((await c.leaf()).work.held,id);await c.page.screenshot({path:out+'/actual-crate-'+id+'-'+dir+'.png'});rows.push(row);
  }return rows;
 }
-export async function runCoastalArrivalNormalStory(c,{variant,out,bindings}){
+export async function runCoastalArrivalNormalStory(c,{variant,out,bindings,voiceControl,voiceHits}){
  const lessons=[],turns=[],work=[],restores=[],carry=[],recoveries=[],repeats=[],reusedLessons=[];
  const at=async(map,id,person=false)=>{await c.at(map,id,person);reusedLessons.push(...await c.learnNeeded());};
  await c.walkTo('harbourarrival');assert.equal((await c.leaf()).phase,'idle');
  for(const[id]of Object.entries(COASTAL_ARRIVAL_WORDS)){const map=Object.keys(COASTAL_ARRIVAL_STUDIES).find(m=>COASTAL_ARRIVAL_STUDIES[m].words.includes(id));assert(map,'Purposeful current study '+id);await at(map,'quay-study:'+map+'-card');await c.dialog().locator('[data-coastal-study-word="'+id+'"]').click();lessons.push(await c.word(id));}
  await at('harbourarrival','quayhudacoordinator',true);await c.dialog().getByLabel('Arrival account',{exact:true}).selectOption(variant);let before=await c.leaf();await c.click('Ask about the arrival');await c.changed(before);
  // A real controlled error must not be counted as hearing, practice or a correct reply.
- const failureBefore=await c.leaf(),failedVoice=bindings[coastalArrivalTurn(failureBefore).prompt].file,pattern='**/assets/opening/audio/'+failedVoice,handler=r=>r.fulfill({status:404,contentType:'audio/wav',body:'Disposable actual voice failure'});
- await c.page.route(pattern,handler);await c.click('Hear Huda');await c.dialog().getByRole('status').filter({hasText:/The model voice could not play/}).waitFor();assert.deepEqual(await c.leaf(),failureBefore);await c.page.unroute(pattern,handler);const controlledFailure={file:failedVoice,actualHTTP404:true,leafUnchanged:true,syntheticSuccessfulEnds:false};
+ const failureBefore=await c.leaf(),failedVoice=bindings[coastalArrivalTurn(failureBefore).prompt].file;
+ assert(voiceControl&&Array.isArray(voiceHits),'Require the actual scoped loopback voice fault');
+ assert.equal((await c.page.request.post(voiceControl,{data:{file:failedVoice}})).status(),200);
+ await c.h.flush();await c.page.reload();await c.ready('harbourarrival');await at('harbourarrival','quayhudacoordinator',true);assert.deepEqual(await c.leaf(),failureBefore);
+ await c.click('Hear Huda');await c.dialog().getByRole('status').filter({hasText:/The model voice could not play/}).waitFor();assert.deepEqual(await c.leaf(),failureBefore);assert(voiceHits.some(row=>row.file===failedVoice&&row.status===404));
+ assert.equal((await c.page.request.delete(voiceControl)).status(),200);const controlledFailure={file:failedVoice,actualHTTP404:true,actualProxyHits:structuredClone(voiceHits),leafUnchanged:true,syntheticSuccessfulEnds:false};
  for(let step=0;step<120;step++){
   const s=await c.leaf();if(s.phase==='reported')break;const conv=coastalArrivalConversation(s);
   if(conv){await at(conv.map,conv.person,true);for(let n=s.turn;n<conv.turns.length;n++){

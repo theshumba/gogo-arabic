@@ -1,0 +1,57 @@
+{
+  "destination": "fez",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "1dd73b27ed85f344768da66278063de2b8c3b9c79fb0951f2318d11ce281737e",
+      "privateCandidate": ".local/fez/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "f1538d50b8a19043413661a80d8250655ceda4bb6a4b0c82643dbb48506790e4",
+      "privateCandidate": ".local/fez/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "ea545cc4e9fbdeced0011dc062e50af33fc776a6dd246f03094381e6ac468c7e",
+      "privateCandidate": ".local/fez/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "afterSHA256": "8339e03888ddaecfb3d0754dbb43e39f0f562a32fa5ec7c0d570775d58a34114",
+      "privateCandidate": ".local/fez/integration/src/data/oasis/roadCurriculum.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "2ba1fee5dd12ffc51560ea5d13054785a2c3abff6c246a6dc7b8c9e1afe8bba2",
+      "privateCandidate": ".local/fez/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "0375947a2b4f1fbad0519ef82e860e81e2738dad2d9eb4e03be0b1250fdfdba3",
+      "privateCandidate": ".local/fez/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+    "Qualified/native review and production media materialisation",
+    "Word-image materialisation from the two original contextual source images",
+    "NativeWord.jsx known demo letter-prefix list and ordinary Fez demo check/reset/selector registration",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

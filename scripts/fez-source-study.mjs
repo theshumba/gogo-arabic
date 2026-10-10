@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {FEZ_SPACES,FEZ_IDS,FEZ_CAST,FEZ_ART,FEZ_PERIOD} from '../src/data/oasis/fezPlaces.js';
+import {FEZ_WORD_ART} from '../src/data/oasis/fezTeaching.js';
+import {fezDemoMoment} from '../src/data/oasis/fezDemo.js';
+import {projectFezMap} from '../src/data/oasis/fezProjection.js';
+const out='.local/fez';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:FEZ_SPACES,ids:FEZ_IDS,cast:FEZ_CAST,assets:{...FEZ_ART,...FEZ_WORD_ART}}),maps=Object.fromEntries(Object.keys(FEZ_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(FEZ_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','first','second','remembered'].map(phase=>{const state=fezDemoMoment(phase,'blue-first');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectFezMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/fez.js','src/data/oasis/fezPlaces.js','src/data/oasis/fezLines.js','src/data/oasis/fezCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:FEZ_PERIOD,palette:built.palette,art:{...FEZ_ART,...FEZ_WORD_ART},assets:built.assets,spaces:FEZ_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

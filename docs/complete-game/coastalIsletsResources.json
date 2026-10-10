@@ -1,0 +1,250 @@
+{
+  "observedAt": "2026-10-10T21:32:51.627560+00:00",
+  "status": "Complete isolated source/art/PCM preparation and actual muted media decode proof",
+  "evidenceSHA256": {
+    ".local/coastalIslets/source-evidence.json": "f2ad967977bceeb3a7046ed3832856e1977b093ac2cb7bb088f32bbb8bce24a9",
+    ".local/coastalIslets/syntax.json": "d34acf110c550624a0f3b05d2d88943bcc5de512cd8ebf52cfb3836a129512f0",
+    ".local/coastalIslets/test-results.json": "3ec239ec84735a5937a4303d0869f4423966e71dcd7fda4b8b4bca994a415578",
+    ".local/coastalIslets/study/construction.json": "d5490774ea60b0e203e31c793221b90eea2498724d1e00f9ee9f7ac1bb8102ba",
+    ".local/coastalIslets/study/protected-hashes.json": "7a61dbfa3cdd7e23077a55058d5783b796bc9a55d8a5a13f1b477f3897ff138a",
+    ".local/coastalIslets/word-art/manifest.json": "51fc51f28f8d7f0b8b042068a4c47c603f994566adbbb512dd1eaf1a1ede5cd8",
+    ".local/coastalIslets/audio/manifest.json": "3ed74448b205e817eef05463f11e7ea3cfd1e666c18d88f24d43c798cea1f6c0",
+    ".local/coastalIslets/audio/overlay.json": "65ea4b66df8c8204dfafe18e12511bde25edd2373d18f2991b9f9345d8136f4e",
+    ".local/coastalIslets/inspection.json": "8da15de5f5892d1de1b6d7bbcd8fc25174d34c7bce75bd44e28a1ebc4dc7e4c0",
+    ".local/coastalIslets/audio/firefox.json": "0a1868864eee1d3e7be84706f286341530a8df19b2a41e35d9e7703589727345"
+  },
+  "newDefinitions": 23,
+  "newAuthoredModels": 47,
+  "canonicalFamiliarModelReuses": [
+    "caRepeatMale",
+    "caRepeatFemale",
+    "mhUnderstood"
+  ],
+  "earlierCanonicalWordReuses": 19,
+  "regionalBudget": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "islets": 23,
+    "selected": 95,
+    "remaining": 45,
+    "future": [
+      23,
+      22
+    ]
+  },
+  "dictionarySource": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "dictionarySHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "sourceEvidence": {
+    "status": "Canonical isolated source preparation, not played parents or acceptance",
+    "normal": [
+      {
+        "profile": "beginner",
+        "variant": "watch-route",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "beginner",
+        "variant": "fisher-route",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "watch-route",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "fisher-route",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "watch-route",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "fisher-route",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      }
+    ],
+    "chapters": 48,
+    "normalBrowserRuns": 0,
+    "humanAcceptance": "pending",
+    "releaseReady": false
+  },
+  "tests": {
+    "files": 6,
+    "passed": 45,
+    "failed": 0,
+    "syntaxChecks": 35
+  },
+  "nativeConstruction": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 54,
+    "renderedViews": 114,
+    "originalPieces": 33,
+    "newCastRows": 6,
+    "preservedCastRows": 217,
+    "registeredMapsUnchanged": 231,
+    "protectedFiles": 5271,
+    "protectedChanged": [],
+    "finiteWork": "One supported chalk portion becomes one actual traced feature. Three supported paper sheets, three mounted pointers, actual shelter/return confirmations. Earlier direction remains visible beside the actual return. No sailing.",
+    "nativeQualifiedOwnerReview": "pending",
+    "registeredPlayerJourneys": 0,
+    "releaseReady": false
+  },
+  "wordDiagrams": {
+    "sourceOnly": true,
+    "originalDiagrams": 23,
+    "distinctSha256": 23,
+    "nativeScale": [
+      32,
+      24
+    ],
+    "dictionaryFormPreserved": true,
+    "productionWrites": 0,
+    "protectedFiles": 3956,
+    "protectedChanged": [],
+    "review": "pending-qualified-review",
+    "nativeReview": "pending",
+    "ownerReview": "pending",
+    "registeredTeaching": false,
+    "releaseReady": false,
+    "sourceSha256": "e1d120476fce6809b38714491b54a14ea170ea425c3ae35d5f668cf67a43decf"
+  },
+  "audio": {
+    "newDevelopmentClips": 70,
+    "exactEarlierBindings": 3,
+    "independentNonemptyPCM": 73,
+    "actualMutedFirefoxEnds": 73,
+    "actualRegisteredRowsPreserved": 1816,
+    "privateOverlayRows": 1886,
+    "futureWithBoatyard73Travel66Islets70Rows": 2025,
+    "aliasRows": 0,
+    "speakerOutput": false,
+    "voice": "Installed local Majed writing files only, generated development placeholder",
+    "paidOrNetworkCalls": 0,
+    "protectedFiles": 3964,
+    "protectedChanged": [],
+    "browserClosed": true,
+    "processPref": "media.volume_scale string 0.0",
+    "pageElementsMuted": true,
+    "pageElementVolume": 0,
+    "webAudioGain": 0,
+    "review": "pending-native-review"
+  },
+  "resourceUse": [
+    "Original hand-authored native Islets architecture, stationary moored ferry, landmark/work cards and diagrams",
+    "Retained native cast bases/palette read only, six new styles, earlier cast pixels preserved",
+    "Actual local dictionary forms/senses/line hashes, zero downloads",
+    "Exact canonical earlier recording bytes reused, no aliases"
+  ],
+  "inspection": {
+    "reviewer": "Agent source/composition inspection, not owner approval",
+    "phone": [
+      {
+        "file": "study/png/coastalIsletsFerryStop-phone.png",
+        "sha256": "bb3f273add254fff9caf4ea10bfe22017d9f8702523548462761a57207a85e73"
+      },
+      {
+        "file": "study/png/coastalIsletsPath-phone.png",
+        "sha256": "923660ec7171a6fefb67c97cce34b58e98e421cb0d73b9ead4bdffbcc93916fe"
+      },
+      {
+        "file": "study/png/coastalIsletsWatch-phone.png",
+        "sha256": "348f1d7740f13a59a29c768cf8e89998bda848a4b1f663a16aea6f5783178855"
+      },
+      {
+        "file": "study/png/coastalIsletsFisher-phone.png",
+        "sha256": "885ee967604060c88964da29b743da91cd18904cd70e3ebc8d1d94182636b919"
+      },
+      {
+        "file": "study/png/coastalIsletsStore-phone.png",
+        "sha256": "ca6e580780d00e23228d7ea89f729e4bcc25ce55a25e55887d2af400e9cc978b"
+      },
+      {
+        "file": "study/png/coastalIsletsCabin-phone.png",
+        "sha256": "ea94cee8706b7d75ebcacd41619e6f80150c5f262f24a27f8f7bac8601eac269"
+      },
+      {
+        "file": "study/png/watch-route-original-work-phone.png",
+        "sha256": "d0e26ecce3b8a8799cf79eb2284094783d4d0f15153fb7b2db134155d2cbf9c4"
+      },
+      {
+        "file": "study/png/watch-route-landmark-work-phone.png",
+        "sha256": "f8488b2395dc6ecfb858dba9bacc31106f7e5cd967a3cb3b0d93dfa03b1b40eb"
+      },
+      {
+        "file": "study/png/watch-route-return-turn-work-phone.png",
+        "sha256": "1d6931d550ca234f54acd5ff49003531748b007e0d845f39a1cd03c16aea9644"
+      },
+      {
+        "file": "study/png/fisher-route-landmark-work-phone.png",
+        "sha256": "e4b5e337c41a0469a7155ef8dbc80f8181c9f482b2f1b97122737cab04569c7f"
+      },
+      {
+        "file": "study/png/fisher-route-observation-work-phone.png",
+        "sha256": "042dc5cd92abd21ebbc4f9a10ea073c476b28970fe5b94ca6bba9f128e248555"
+      },
+      {
+        "file": "study/png/fisher-route-return-stop-work-phone.png",
+        "sha256": "bbe191d08da5f0a2bf37ecf605a410441e543d0d4725c227a54fb2bfd33addab"
+      }
+    ],
+    "wordContactSheetSHA256": "3caa98bb396aac56a1955523d9bb9d94e3a36408ef5e24d95df3f15a5be229c2",
+    "findings": "Six native places have supported readings and purposeful work anchors. Source poses prefer the front of a support or side of a person. The watch notch and fisher crossbar stay physically distinct. One active tracing support holds the allocated chalk portion before use; the inactive frame stays blank. Outward and return mounted arrows change separately. The moored ferry has no voyage state.",
+    "qualifiedNativeOwnerReview": "pending"
+  },
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "ownerRecordsWritten": 0,
+  "referenceRecordsWritten": 0,
+  "productionBuilds": 0,
+  "staged": false,
+  "committed": false,
+  "published": false,
+  "normalPlayerJourneys": 0,
+  "publicPlayerJourneys": 0,
+  "nativeQualifiedOwnerReview": "pending",
+  "humanLearningSpeakingTransferAcceptance": "pending",
+  "releaseReady": false,
+  "resolvedPreparationFailures": [
+    "Initial sandbox local Majed service wrote empty PCM, rejected before any browser proof; authorized local service rerun produced verified nonempty files.",
+    "Initial source helper name mismatch was fixed and source/art scripts rerun successfully.",
+    "Initial cloned test expectations retained Travel labels and IDs; exact Islets tests corrected, and nonexistent familiar hajar removed rather than fabricated."
+  ]
+}

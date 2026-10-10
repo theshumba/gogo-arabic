@@ -1,0 +1,57 @@
+{
+  "destination": "samarkand",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "dce8bc84a4f1710fe7a6e431a11cd1700c32ecd3261a32d69bc41d4b14383276",
+      "privateCandidate": ".local/samarkand/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "d0dccae19b56f400222f237f31aab137925a2c440b52266e4744c6c955de9e86",
+      "privateCandidate": ".local/samarkand/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "7e8d25cb39d63823e29c98708f337e4906b4625544521dab1aad5996130f400f",
+      "privateCandidate": ".local/samarkand/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "afterSHA256": "5a6d011cc193810c1fdcaf4dd75e4fff787270c4345b251fa1caaa0873757356",
+      "privateCandidate": ".local/samarkand/integration/src/data/oasis/roadCurriculum.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "4984dac626b2333474c5d915d06b60af8b7bb434b520463fa70885a339503c86",
+      "privateCandidate": ".local/samarkand/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "73d9008be8b4863507b6447f5415dc8b5256bda2e1fd8cc732f9a459b1228409",
+      "privateCandidate": ".local/samarkand/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+    "Qualified/native review and production media materialisation",
+    "Word-image materialisation from the two original contextual source images",
+    "NativeWord.jsx known demo letter-prefix list and ordinary Samarkand demo check/reset/selector registration",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

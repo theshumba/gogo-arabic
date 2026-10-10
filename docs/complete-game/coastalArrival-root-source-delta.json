@@ -1,0 +1,16 @@
+{
+  "file": "scripts/coastalArrival-browser-driver.mjs",
+  "beforeSHA256": "b54fb2e938837f68a65123d5f7a5c421c1a5d369c9b6f2882690fa0f97da43da",
+  "afterSHA256": "b07be21977ee81b2721aca6508c07ed3be27ea531b69ddbce6031fd321be8451",
+  "beforePreserved": ".local/complete-game-evidence/coastal-arrival-cached-voice-failure-rejected/before-driver.mjs",
+  "changes": [
+    "Run the actual missing-prompt test before decoding all 77 registered voice bindings. Decode the whole bank after actual story work.",
+    "Retain detailed HTTP/request/media observations even when a journey fails."
+  ],
+  "gameOrMediaChanges": 0,
+  "activePassSourceHashesUnchanged": true,
+  "earlierRejectedRunsRemainRejected": true,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false
+}

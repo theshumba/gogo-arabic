@@ -2350,3 +2350,14 @@ The boatyard is prepared behind the active world. Its places retain the supporte
 Travel, Palace Gardens and Council, Damascus and Cairo now have frozen local handoffs with their own conversations and purposeful returns. Other isolated work continues on the islets, the final audience and Fez. Prepared stories are not presented as played journeys or native-reviewed teaching. The failed attempts remain on record, and nothing is published.
 
 Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. Two real players now hold six pages, while the remaining learner, full Departure coverage and Coastal journeys continue. Thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.
+
+
+## 226. A failed voice can return quietly
+
+The background game stays silent. The harbour's first missing-voice attempts played the prompt successfully, so their timeout remains a failure rather than evidence of a missing recording. A disposable local voice failure now returns an actual missing-file response and recovers with the real model ending. It earns no story progress. Both harbour players are continuing from their genuine six-page predecessors with that control.
+
+The beginner has reached the Mountain manuscript but its full journey still stops on a strict network check. The earlier observer saved no response rows, so it cannot explain which response failed. Its corrected observer now follows the actual browser page and preserves every response. The earlier unsuccessful attempts stay on record while this player and the complete Departure chapter journey continue quietly.
+
+The islets, final Palace audience, Fez and Samarkand now have frozen source handoffs. Their physical tasks, conversations, retained corrections and teaching material remain separate from the running player until genuine earlier journeys allow integration. The boatyard's prepared player actions preserve earlier progress and keep exploration separate from normal learning. Deliveries, the Royal scholar and ending, and Granada continue independently. No handoff is counted as a played destination, reviewed Arabic or finished game, and nothing is published.
+
+Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. The silent harbour voice can fail and recover without inventing progress. Four actual player journeys remain running, and thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.

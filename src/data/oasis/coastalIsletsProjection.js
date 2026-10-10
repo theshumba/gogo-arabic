@@ -1,0 +1,10 @@
+import {COASTAL_ISLETS_SPACES} from './coastalIsletsPlaces.js';import {validateCoastalIsletsWork,coastalIsletsFirst,coastalIsletsWorkStock} from './coastalIsletsWork.js';
+export function projectCoastalIsletsSpace(id,work){const source=COASTAL_ISLETS_SPACES[id];if(!source)return null;const w=validateCoastalIsletsWork(work),n=w.tasks.length,first=coastalIsletsFirst(w.variant),map={...source,ground:[...source.ground],objects:source.objects.map(o=>({...o})),people:source.people.map(p=>({...p}))};
+ const own=(key,asset)=>{const o=map.objects.find(o=>o.id==='coastalIslets-'+key);if(o)o.asset='coastalIslets-'+asset;return o;};
+ if(id==='coastalIsletsFerryStop'){const old=own('remembered-card',n>=1?'direction-'+first:'direction-blank');old.rememberedDirection=w.original;old.rememberedLandmark=w.rememberedLandmark;const returned=own('return-card',n===6?'return-'+first:'return-blank');returned.actualReturn=n===6;}
+ if(id==='coastalIsletsPath')own('outward-pointer',n>=2?'pointer-'+w.original:'pointer-unset');
+ if(id==='coastalIsletsWatch'||id==='coastalIsletsFisher'){const place=id==='coastalIsletsWatch'?'watch':'fisher',active=place===first,trace=own(place+'-trace-card',active?(n>=3?'trace-'+place:'trace-ready'):'trace-blank');trace.chalkRemaining=active&&n<3?1:0;trace.chalkUsed=active&&n>=3?1:0;trace.actualLandmark=active&&n>=3?w.observedLandmark:null;own(place+'-return-pointer',active&&n>=5?'pointer-'+w.current:'pointer-unset');}
+ if(id==='coastalIsletsStore'){const recorded=own('observed-card',n>=4?'observation-'+first:'observation-blank');recorded.rememberedDirection=w.original;recorded.observedLandmark=n>=4?w.observedLandmark:null;own('outcome-card',n===6?'outcome-'+first:'outcome-blank');}
+ if(id==='coastalIsletsCabin')own('return-account-card',n===6?'return-'+first:'return-blank');return map;}
+export const coastalIsletsProjection=work=>({maps:Object.fromEntries(Object.keys(COASTAL_ISLETS_SPACES).map(id=>[id,projectCoastalIsletsSpace(id,work)])),stock:coastalIsletsWorkStock(work),held:null,sailed:false});
+export const coastalIsletsLiveProjectionKey=work=>JSON.stringify(validateCoastalIsletsWork(work));

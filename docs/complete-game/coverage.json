@@ -10098,5 +10098,125 @@
     },
     "humanNativeOwnerAcceptance": "pending",
     "releaseReady": false
+  },
+  "latestSilentVoiceControlContinuation": {
+    "recordedAtUTC": "2026-10-10T21:47:35.876797+00:00",
+    "build": "12dff2d0a40c",
+    "acceptedDistricts": 35,
+    "acceptedPages": 5,
+    "majorPiecesRemaining": 33,
+    "silent": true,
+    "localAndUnpublished": true,
+    "frozenSharedSourceAndProduction": true,
+    "processVolumePreference": "0.0",
+    "processVolumePreferenceType": "string",
+    "actualVoiceRecovery": {
+      "sessionId": 34720,
+      "observedToolExitCode": 0,
+      "resultSHA256": "90fbc86a6738636e04e64565a1a6162cc99226bc8e0fddc686bdd9ca586e266c",
+      "actualHTTP404": true,
+      "actualRecoveryEnded": true,
+      "source": "scripts/coastalArrival-voice-proxy-proof.mjs",
+      "raw": ".local/complete-game-evidence/coastal-arrival-voice-proxy-proof",
+      "gameJourneyPlayed": false
+    },
+    "newFrozenSourceHandoffs": [
+      {
+        "area": "Islets",
+        "files": 40,
+        "allowlist": "docs/complete-game/coastalIsletsOwnedFiles.json",
+        "allowlistSHA256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+        "privateProof": null,
+        "privateProofSHA256": null,
+        "registered": false,
+        "playerJourneysAccepted": false
+      },
+      {
+        "area": "Palace Audience",
+        "files": 43,
+        "allowlist": "docs/complete-game/palaceAudienceOwnedFiles.json",
+        "allowlistSHA256": "f026bd9ed8bc17016fb1985ab12a2f55bc920c527f8770545aa7e54656b110e0",
+        "privateProof": ".local/palaceAudience/source-evidence.json",
+        "privateProofSHA256": "b70b267a9360eab9094ce422fc6cf8c63b3f04b1645d58143822871388a7a58a",
+        "registered": false,
+        "playerJourneysAccepted": false
+      },
+      {
+        "area": "Fez",
+        "files": 50,
+        "allowlist": "docs/complete-game/fez-owned-files.json",
+        "allowlistSHA256": "fb2384ae206e4f71fc31cbdb1bae86f64edc52b6f7322e6c60991c2ad16915a5",
+        "privateProof": ".local/fez/ready-source-hashes.json",
+        "privateProofSHA256": "36aca2b324933c20ef9d5385e6791ad06bbebeec870208d0645a12c882d7148e",
+        "registered": false,
+        "playerJourneysAccepted": false
+      },
+      {
+        "area": "Samarkand",
+        "files": 50,
+        "allowlist": "docs/complete-game/samarkand-owned-files.json",
+        "allowlistSHA256": "6b7ccc1b74f4018ef28a71291fe04a3be8bfa89e2556469ef8259c8b792d6f60",
+        "privateProof": ".local/samarkand/ready-source-hashes.json",
+        "privateProofSHA256": "ac310048ab68a4cf6026c6ab86274f869ad266ea0f7c9e4baf93c22e39c57aab",
+        "registered": false,
+        "playerJourneysAccepted": false
+      }
+    ],
+    "activeJobs": {
+      "scholarBeginner": {
+        "sessionId": 52201,
+        "status": "running"
+      },
+      "arrivalReader": {
+        "sessionId": 69188,
+        "status": "running",
+        "variant": "warehouse-first"
+      },
+      "arrivalLetters": {
+        "sessionId": 39741,
+        "status": "running",
+        "variant": "court-first"
+      },
+      "passFullPublic": {
+        "sessionId": 76297,
+        "status": "running",
+        "requiredContexts": 16
+      }
+    },
+    "closedRejectedJobs": [
+      {
+        "session": 97537,
+        "actualTerminalExit": 1,
+        "raw": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner",
+        "archive": ".local/complete-game-evidence/silent-continued-network-rejected/gogo-mountain-scholar-beginner"
+      },
+      {
+        "session": 72241,
+        "actualTerminalExit": 1,
+        "raw": ".local/complete-game-evidence/shelter-distinct-choices/gogo-coastal-arrival-reader-warehouse-first",
+        "archive": ".local/complete-game-evidence/silent-continued-network-rejected/gogo-coastal-arrival-reader-warehouse-first"
+      },
+      {
+        "session": 44473,
+        "actualTerminalExit": 1,
+        "raw": ".local/complete-game-evidence/shelter-distinct-choices/gogo-coastal-arrival-letters-court-first",
+        "archive": ".local/complete-game-evidence/silent-continued-network-rejected/gogo-coastal-arrival-letters-court-first"
+      }
+    ],
+    "rejectedArchive": ".local/complete-game-evidence/silent-continued-network-rejected",
+    "previousCanonicalParentReceiptsPreserved": true,
+    "workers": {
+      "coastal_arrival": "Deliveries private source",
+      "mountain_scholar": "Royal scholar and ending private source",
+      "baghdad_content": "Granada private source"
+    },
+    "boatyard": {
+      "privatePlayerReducerAndGraphProofExit0": 64823,
+      "privateCandidateOnly": true,
+      "actualPlayerParents": 0,
+      "actualPlayerJourneys": 0
+    },
+    "humanNativeOwnerAcceptance": "pending",
+    "releaseReady": false
   }
 }

@@ -1,0 +1,8 @@
+import {canonicalFezCommand} from './fezCommands.js';
+import {canonicalFezSkip,fezDemoTarget} from './fezDemo.js';
+import {fezConversation,FEZ_READINGS} from './fez.js';
+import {FEZ_SPACES} from './fezPlaces.js';
+// Future live scene snapshots are mandatory. Authored static actors are not walking actors.
+export function canonicalFezPlayerCommand(root,event,demo=false,physical){const o=demo===true?root.demo?.opening:root.opening,p=o?.position,s=root.oasisJourney?.fez,space=FEZ_SPACES[o?.map];if(!space||!p||!s||physical?.halted||physical?.playerMoving||!physical?.player||!Array.isArray(physical.people)||!Array.isArray(physical.entityTargets))return null;if(physical.player.map!==o.map||physical.player.x!==p.x||physical.player.y!==p.y||physical.revision!==s.revision)return null;if(physical.entityTargets.some(t=>t.map===o.map&&t.x===p.x&&t.y===p.y)||physical.people.some(t=>t.map===o.map&&t.x===p.x&&t.y===p.y))return null;
+ if(physical.playerTarget&&(physical.playerTarget.map!==o.map||physical.playerTarget.x!==p.x||physical.playerTarget.y!==p.y))return null;
+ const actor=['start','report'].includes(event?.type)?'feznura':event?.type==='skip'?fezDemoTarget(s.phase,s.variant):['hear','support','model','clarify','reply'].includes(event?.type)?fezConversation(s)?.person:['return','return-model'].includes(event?.type)?event.person:null;const authored=space.people.find(a=>a.id===actor);if(authored){const live=physical.people.find(a=>a.id===actor&&a.map===o.map);if(!live||live.moving||live.x!==authored.x||live.y!==authored.y)return null;}if(['reading-model','reading'].includes(event?.type)&&!FEZ_READINGS.some(r=>r.id===event.id&&r.map===o.map))return null;return event?.type==='skip'?canonicalFezSkip(root,event,demo):canonicalFezCommand(root,event,demo);}

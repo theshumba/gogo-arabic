@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "destination": "fez",
+  "status": "isolated-unregistered-source-pending-integration-media-browser-native-review-and-human-acceptance",
+  "sourceOnly": true,
+  "registered": false,
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewDefinitions": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "contextualReadings": 4,
+    "individualReturns": 6,
+    "completeModels": 63,
+    "newOriginalCompleteModels": 62,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 64,
+    "canonicalFamiliarDecodedClips": 15,
+    "privateAudioBindings": 79,
+    "actualMediaBindingsEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "historicalFrame": {
+    "period": "fourteenth-century Fez city frame",
+    "primarySource": "https://whc.unesco.org/en/list/170/",
+    "title": "UNESCO World Heritage Centre, Medina of Fez",
+    "checked": "2026-10-10",
+    "verifiedScope": "UNESCO describes prominence in the thirteenth and fourteenth centuries under the Marinids and the urban fabric and principal monuments of that period. This supports only the narrow city and period frame.",
+    "fictionalScope": "All people, five interiors and court/garden layouts, six cloth pieces, two braids, colour choices, work conditions, quantities, procedures, notes and dialogue are original fictional teaching design.",
+    "historicalReconstruction": false,
+    "historicalCraftMethodClaim": false,
+    "historicalLabourAgreementClaim": false,
+    "quotedHistoricalSpeech": false,
+    "qualifiedHistoricalReview": "pending"
+  },
+  "arc": {
+    "purpose": "Explain a sequence of craft work and negotiate its conditions.",
+    "ids": [
+      "fez:makers-court",
+      "fez:materials-store",
+      "fez:workshop",
+      "fez:school-room",
+      "fez:shared-garden"
+    ],
+    "variants": [
+      "blue-first",
+      "yellow-first"
+    ],
+    "finiteAccount": "Six cloth pieces are reserved once and consumed three per braid. The agreed colour must be first; the other must be second. Both completed braids stay on their supporting work tables.",
+    "retainedAgreement": "The earlier no-pause proposal stays beside the negotiated colour order and required pause between rounds. First and second work are separate guarded actions. An ended rest model and actual pause action are required before the second braid.",
+    "completion": "Five three-turn conversations, agreement choice, preparation, both braids, pause, two independent finishes and report. Four supported readings and six individual returns unlock discovery and one finite partner/order follow-up.",
+    "correctionEvidence": "Incorrect choices are retained as assisted choices alongside the correct-turn history. No speaking, transfer or mastery is inferred.",
+    "repeatedOlderChore": false
+  },
+  "learning": {
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "register": "Original fully vowelled modern fusha teaching models, qualified/native review pending; not historical daily speech.",
+    "beginner": "Ended prompt and every complete answer model before selection; clarification and replay remain usable; no mandatory writing.",
+    "letterReader": "Joined Arabic and restorable meaning support, plus familiar correctly practised model writing only after actual teaching.",
+    "guards": [
+      "current revision",
+      "current displayed actor",
+      "native pose",
+      "actor reservation",
+      "current proximity",
+      "pause state",
+      "profile unchanged",
+      "mounted component",
+      "actual current playback ended",
+      "all answer models ended"
+    ],
+    "falseProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/unmounted/moved callbacks",
+      "supported reading without teaching",
+      "speaking evidence from selection/writing",
+      "demo evidence in normal save"
+    ],
+    "save": "Additive exact-field leaf, conservation/order/milestone/correct-history checks, bounded retained correction history, explicit demo skips and isolated presets/reset."
+  },
+  "lexicon": {
+    "receipt": ".local/fez/lexical.json",
+    "receiptSHA256": "76b26affce6dcbaa3fd57be0deeeb6b431e6d94c898eb6b39901e107b5e4f587",
+    "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "sourceSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "dafira": {
+        "ar": "ضَفِيرَةٌ",
+        "lemma": "ضفيرة",
+        "line": 7316,
+        "lineSHA256": "f6b40c0edb4bd0b0ed5268c6bf9822c38c6b9f3787a995fc81ca12df53af042d",
+        "sense": "braid",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "istiraha": {
+        "ar": "اِسْتِرَاحَةٌ",
+        "lemma": "استراحة",
+        "line": 10479,
+        "lineSHA256": "a0a889073d21e07bc2fc5bbfdd4b851368e09a57df953cadf8b696c203f86216",
+        "sense": "pause",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateSourceModules": 66,
+    "dictionaryExports": 65,
+    "lexiconDocuments": 10,
+    "inventoryFiles": 77,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank and frozen destination/Palace/Coastal lexicon; canonical normalized forms and IDs checked.",
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "review": "qualified/native pending"
+  },
+  "audio": {
+    "manifest": ".local/fez/audio/manifest.json",
+    "manifestSHA256": "99903f5fc66aeaf16ff2cf11517b4c2e89e5392c490f3576333cfecd44923c84",
+    "overlay": ".local/fez/audio/overlay.json",
+    "overlaySHA256": "5f928f8d5d5ff7a1431f40dc65aaa473a5f6d74cf025f0cd416225f27bfb6c45",
+    "reuseDecodeReceipt": ".local/fez/audio/reuse-decodes.json",
+    "reuseDecodeReceiptSHA256": "2f16548691b796e8b53ed6bef88e243ebdbcb5ad4a7dd95ae71294fc64ff0e57",
+    "voice": "Already-installed macOS Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 64,
+    "canonicalReusesIndependentlyDecoded": 15,
+    "nonempty16BitPCM": true,
+    "originalProductionRowsPreserved": 1816,
+    "duplicateClips": 0,
+    "aliasRows": 0,
+    "canonicalCompleteModel": "maFirstHelp: exact existing Arabic and production clip retained, no fzSequence alias or duplicate file.",
+    "firstSandboxGeneration": "Nonempty PCM guard failed; rejected. Approved file-only local-service retry succeeded.",
+    "actualFirefoxBindingsEnded": 0,
+    "firefoxReasonPending": "No private browser slot released for Fez. Future script rejects before output/browser unless GOGO_FEZ_MEDIA_SLOT=authorized.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0
+  },
+  "composition": {
+    "source": ".local/fez/source.json",
+    "sourceSHA256": "3c7f2acdce09d2fe954cf2c70cd2ead948293ea8f60c76759ae6455fa81ece8e",
+    "construction": ".local/fez/construction.json",
+    "constructionSHA256": "50ecf39dae310ccfd6d31815f8170dbb6f0269587b31cbdfdaa7aaba2cb5c978",
+    "scalePixels": 16,
+    "originalArtEntries": 24,
+    "sourceStates": 4,
+    "views": 60,
+    "phoneCompositionsInspected": [
+      "fezcourt-idle-phone",
+      "fezstore-first-phone",
+      "fezworkshop-remembered-phone",
+      "fezschool-second-phone",
+      "fezgarden-second-phone"
+    ],
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "support": "Notes and braids fit actual raised supporting table widths; native furniture and ground agree with collision/support footprints; no braid carry or floor document prop.",
+    "cast": "Six original fictional faceless existing native stand-ins, not historically reconstructed people.",
+    "peopleSheetUnchanged": true,
+    "actualPlayerCameraAccepted": false,
+    "animatedWorkHeldSupportAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "humanOwnerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEndingPredecessorSatisfied": false,
+    "requirements": [
+      "same-profile successful actual result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "strict result/backup hashes and exit zero",
+      "public backup, reset and isolation receipts",
+      "no source/demo fixture markers"
+    ],
+    "rejectionReceipt": ".local/fez/normal-preflight-rejections.json",
+    "rejectionReceiptSHA256": "4a3b15fad4ff3af280cdfb49c21fe497a01874942162284923c171361dcac055",
+    "missingEvidenceProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectionBefore": [
+      "browser launch",
+      "network",
+      "listening",
+      "output creation"
+    ],
+    "futureDriverStatus": "Helpers prepared and imported only; no normal/public player journeys. Source fixtures never write actual saves or award predecessor pages or ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "candidateFiles": 6,
+    "guardFile": "docs/complete-game/fez-shared-guards.json",
+    "proposalFile": "docs/complete-game/fez-shared-proposal.json",
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary Fez demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRule": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+  },
+  "frozenEarlierOwnedFiles": {
+    "receipt": ".local/fez/earlier-frozen-check.json",
+    "sha256": "942d29ed28d143ba3c3d2f16514e32fa838e51c3a53fccb2dd1b754a00317d96",
+    "files": 222,
+    "byteExact": true
+  },
+  "sourceTests": {
+    "receipt": ".local/fez/source-tests.json",
+    "sha256": "63ef0a3ef3181b707d201acb6cd8f20eb3f0b1d86d572928b7beddb37fbaf33f",
+    "files": 5,
+    "passed": 127,
+    "failed": 0,
+    "ownedSyntaxFiles": 41,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "resourceLimits": [
+    "Private source/composition/file-only PCM evidence only; source fixtures are not player acceptance.",
+    "No actual Fez Firefox playback, ordinary demo/public/normal journey, production media, native human recording, qualified Arabic acceptance or owner review.",
+    "Shared integration, native work/carry animation, demo letter-prefix/public controls, production assets and three learner-profile player acceptance remain root work."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

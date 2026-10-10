@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {SAMARKAND_SPACES,SAMARKAND_IDS,SAMARKAND_CAST,SAMARKAND_ART,SAMARKAND_PERIOD} from '../src/data/oasis/samarkandPlaces.js';
+import {SAMARKAND_WORD_ART} from '../src/data/oasis/samarkandTeaching.js';
+import {samarkandDemoMoment} from '../src/data/oasis/samarkandDemo.js';
+import {projectSamarkandMap} from '../src/data/oasis/samarkandProjection.js';
+const out='.local/samarkand';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:SAMARKAND_SPACES,ids:SAMARKAND_IDS,cast:SAMARKAND_CAST,assets:{...SAMARKAND_ART,...SAMARKAND_WORD_ART}}),maps=Object.fromEntries(Object.keys(SAMARKAND_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(SAMARKAND_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','observe','assemble','remembered'].map(phase=>{const state=samarkandDemoMoment(phase,'left-mark');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectSamarkandMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/samarkand.js','src/data/oasis/samarkandPlaces.js','src/data/oasis/samarkandLines.js','src/data/oasis/samarkandCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:SAMARKAND_PERIOD,palette:built.palette,art:{...SAMARKAND_ART,...SAMARKAND_WORD_ART},assets:built.assets,spaces:SAMARKAND_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

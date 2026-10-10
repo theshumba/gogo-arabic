@@ -1,0 +1,95 @@
+{
+  "sourceOnly": true,
+  "privateCandidateExecution": true,
+  "applied": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "bridgeProposalSHA256": "a7c67a67d3a60c498aaf96c971ef2b4cdacba22fa3138b7e62e6a703f4455a14",
+  "browserGraphs": [
+    "OpeningWorld",
+    "OpeningScene"
+  ],
+  "browserGraphInputs": 560,
+  "branches": [
+    {
+      "profile": "beginner",
+      "variant": "two-piece",
+      "explicitSourceFixture": true,
+      "staleAndReservedPhysicalRejected": 4,
+      "normalDemoMutationsRejected": 3,
+      "taughtOnlyRejected": true,
+      "invalidTrialPayloadsRejected": 4,
+      "realCandidateReducerPerfectTrialAnswers": 20,
+      "passedFactOnlyFromPerfectTrial": true,
+      "pagesPreserved": true
+    },
+    {
+      "profile": "beginner",
+      "variant": "three-piece",
+      "explicitSourceFixture": true,
+      "staleAndReservedPhysicalRejected": 4,
+      "normalDemoMutationsRejected": 3,
+      "taughtOnlyRejected": true,
+      "invalidTrialPayloadsRejected": 4,
+      "realCandidateReducerPerfectTrialAnswers": 20,
+      "passedFactOnlyFromPerfectTrial": true,
+      "pagesPreserved": true
+    },
+    {
+      "profile": "reader",
+      "variant": "two-piece",
+      "explicitSourceFixture": true,
+      "staleAndReservedPhysicalRejected": 4,
+      "normalDemoMutationsRejected": 3,
+      "taughtOnlyRejected": true,
+      "invalidTrialPayloadsRejected": 4,
+      "realCandidateReducerPerfectTrialAnswers": 20,
+      "passedFactOnlyFromPerfectTrial": true,
+      "pagesPreserved": true
+    },
+    {
+      "profile": "reader",
+      "variant": "three-piece",
+      "explicitSourceFixture": true,
+      "staleAndReservedPhysicalRejected": 4,
+      "normalDemoMutationsRejected": 3,
+      "taughtOnlyRejected": true,
+      "invalidTrialPayloadsRejected": 4,
+      "realCandidateReducerPerfectTrialAnswers": 20,
+      "passedFactOnlyFromPerfectTrial": true,
+      "pagesPreserved": true
+    },
+    {
+      "profile": "letters",
+      "variant": "two-piece",
+      "explicitSourceFixture": true,
+      "staleAndReservedPhysicalRejected": 4,
+      "normalDemoMutationsRejected": 3,
+      "taughtOnlyRejected": true,
+      "invalidTrialPayloadsRejected": 4,
+      "realCandidateReducerPerfectTrialAnswers": 20,
+      "passedFactOnlyFromPerfectTrial": true,
+      "pagesPreserved": true
+    },
+    {
+      "profile": "letters",
+      "variant": "three-piece",
+      "explicitSourceFixture": true,
+      "staleAndReservedPhysicalRejected": 4,
+      "normalDemoMutationsRejected": 3,
+      "taughtOnlyRejected": true,
+      "invalidTrialPayloadsRejected": 4,
+      "realCandidateReducerPerfectTrialAnswers": 20,
+      "passedFactOnlyFromPerfectTrial": true,
+      "pagesPreserved": true
+    }
+  ],
+  "demoPresets": 58,
+  "syntheticFixtureEndingsNotActualParents": true,
+  "actualArrivalParents": 0,
+  "actualBoatyardJourneys": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false,
+  "limits": "Actual candidate Redux reducers and thunks in isolated Node module graphs, using explicit source-only story/recall/trial fixtures. Full component and scene imports resolve in a private browser graph. No player journey, real elapsed recall, actual ending, spoken competence, reviewed Arabic, owner art or native voice is inferred."
+}

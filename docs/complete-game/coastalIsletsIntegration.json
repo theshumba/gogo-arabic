@@ -1,0 +1,151 @@
+{
+  "status": "Unapplied guarded future integration, actual Travel registration and played predecessors pending",
+  "applyNow": false,
+  "requiresIdleSharedCheckpoint": true,
+  "requiresActualRegisteredTravel": true,
+  "sharedBaseSHA256": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "scripts/silent-firefox.mjs": "63e3f756e793f0f89e51a0c1d47757282c256f693e910a26d575788c8f31cfa9",
+    "src/data/oasis/coastalTravelPlaces.js": "b3c46b33754d2b217ad159db0da4ceff85e3760ccc5149ecd64320c2fa532939",
+    "src/data/oasis/coastalTravelCommands.js": "cc2f5fd9ecf04477c6120689475043e351bae322bb9e30f331e8e70de080c2df",
+    "src/data/oasis/coastalTravelReadiness.js": "db9380d45dbd0e35f86ea40fe540d20ac0b77b9e8802f92a3c83fe6887998dc5"
+  },
+  "currentCompiledSW_SHA256": "ee1ec5bd8476ece388c20bd2f301d8fab9dceb16923e2391c7f3833b272db710",
+  "currentRegisteredBase": {
+    "maps": 231,
+    "cast": 217,
+    "audio": 1816
+  },
+  "routeIdentity": {
+    "allocation": "coast_routes",
+    "district": "coastal_port:islets",
+    "suffixes": [
+      "ferry-stop",
+      "islet-path",
+      "watch-shelter",
+      "fisher-house",
+      "store-shelter",
+      "ferry-cabin"
+    ],
+    "purpose": "Ask directions, find a landmark and report the route back",
+    "originalPurposesPreserved": true
+  },
+  "operations": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "imports": "import{freshCoastalIslets,validateCoastalIslets}from'./coastalIslets.js';",
+      "freshField": "coastalIslets:freshCoastalIslets()",
+      "validatedField": "coastalIslets:validateCoastalIslets(value.coastalIslets,{demo})",
+      "contract": "Default an absent leaf only. Retain every earlier leaf; reject malformed existing leaf atomically."
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "definitionExpression": "Object.fromEntries(Object.entries(COASTAL_ISLETS_WORDS).map(([id,w])=>[id,coastalIsletsTeachingDefinition(id,w)]))",
+      "contract": "Append exactly 23 new exact dictionary forms after dedup against actual registered and frozen earlier namespaces. Preserve 19 canonical reuses without definition aliases."
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "entry": "coastalIslets:COASTAL_ISLETS_TRIAL",
+      "contract": "20 unique new words, actual taught primary modality, independently delayed recall at .97, generic real all-20-correct trial."
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "reducers": {
+        "setCoastalIsletsState": "state.coastalIslets=validateCoastalIslets(payload,{demo:IS_DEMO})",
+        "resetDemoCoastalIslets": "if(IS_DEMO)state.coastalIslets=freshCoastalIslets()",
+        "setDemoCoastalIsletsMoment": "if(IS_DEMO){const s=coastalIsletsDemoMoment(payload.id,payload.variant);if(s)state.coastalIslets=s;}"
+      },
+      "command": "coastalIsletsCommandAction(event,freshPhysical,{demo:IS_DEMO,replaceLeaf:slice.actions.setCoastalIsletsState})",
+      "trial": "coastalIsletsTrialAction(payload,{demo:IS_DEMO,physical:freshPhysical,startTrial:startOpeningTrial})",
+      "contract": "No raw earned-route dispatch or player teleport. Source fixtures never enter real runtime command paths."
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "contract": "coastalIsletsReady only through coastalIsletsReadiness after genuine Travel pass/story/history and inherited six pages. coastalIsletsPassed only from actual perfect registered trial."
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "contract": "48 compiled chapter/variant combinations, scoped reset/reveal and current checks. Use coastalIsletsDemoResetCandidate; preserve canonical familiar words, normal stores and all earlier demo checks."
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "compiler": "coastalIsletsPlacementCandidate(buildOpeningPlacements,actualRegisteredTravelPlacements,work)",
+      "connection": "Append coastalTravel-coastalIslets-passage only at TravelHome59,28 to IsletsFerryStop6,28. IsletsFerryStop4,28 returns to TravelHome56,28. Keep every earlier object; guard both foot tiles and actual current compiled Travel source.",
+      "runtimeGate": "coastalIsletsAvailable(root,false)",
+      "projection": "projectCoastalIsletsSpace(id,root.oasisJourney.coastalIslets.work)"
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "component": "CoastalIsletsConnectedMoment",
+      "interfaces": [
+        "snapshot",
+        "demo",
+        "audio",
+        "manifest",
+        "registeredWords",
+        "command(event,freshPhysical)",
+        "physical()",
+        "startTrial",
+        "NativeWordComponent",
+        "TrialComponent",
+        "SpeechComponent",
+        "renderDemoCheck",
+        "onClose"
+      ],
+      "contract": "Show coastalIsletsObjective for all six places. Real NativeWord/current-mode teaching, purposeful source actions and demo-only controls. No simulated successful audio endings or learning."
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "physical": "coastalIsletsPhysicalSnapshot(scene,allLiveNativeProviders)",
+      "preload": "COASTAL_ISLETS_PRELOAD_KEYS",
+      "projection": "coastalIsletsSceneProjection(work,compile,base,textures)",
+      "contract": "Preload every dynamic direction, trace, observation, return and outcome asset, including currently unplaced textures. Actual native walker/reservations/camera preserved, refresh collision and draws only on validated live-projection key. No held cargo or sailing animation."
+    },
+    {
+      "file": "src/services/openingAudio.js",
+      "futureManifest": "src/data/opening/coastalIsletsAudioModels.json",
+      "newRows": 70,
+      "reuseCanonicalIds": [
+        "caRepeatMale",
+        "caRepeatFemale",
+        "mhUnderstood"
+      ],
+      "contract": "Append exactly 23 new word and 47 new model rows with exact source/byte guards. No aliases or familiar rerecordings; future audio playback resolves only on actual decode/end."
+    }
+  ],
+  "artBridge": {
+    "generator": "scripts/coastalIsletsStudy.py",
+    "pieces": 33,
+    "privateAssets": ".local/coastalIslets/study/assets",
+    "copyOnlyDeclaredKeys": "COASTAL_ISLETS_ART plus six exact native ground rows, never all historical private files",
+    "wordGenerator": "scripts/coastalIsletsWordArt.py",
+    "wordDiagrams": 23,
+    "privateWordAssets": ".local/coastalIslets/word-art",
+    "nativeWordAssets": "Copy exact coastalIslets-word-ID.png bytes to future canonical word-ID.png with contextual icon metadata.",
+    "people": "Append six faceless original 16x24 rows after actual current registered Travel rows, rerender against the current protected base. Current private proof preserves 217 earlier rows."
+  },
+  "audioBridge": {
+    "privateManifest": ".local/coastalIslets/audio/manifest.json",
+    "privateOverlay": ".local/coastalIslets/audio/overlay.json",
+    "newRows": 70,
+    "futureFileNames": "coastalIslets-ID.wav for the 70 new clips only",
+    "nativeReview": "pending",
+    "actualMutedFirefoxReceipt": ".local/coastalIslets/audio/firefox.json"
+  },
+  "futureBrowserGate": "scripts/coastalIsletsPreflight.mjs reads only a genuine same-profile completed Travel final-state/result/public-backup/exit0 under .local. Requires actualPlayedStory, actualTravelTrialPassed, actualModelsEnded, actualPublicBackup true, actualTrialWordCount20, actualTrialCorrect20, actualTrialPerfect true, no errors/failures, exact backup/state/result hashes, normal mode, six distinct prior pages and unchanged own idle leaf. No browser imports or fabricated parent. Future Travel drivers must emit these real receipt fields.",
+  "sharedFilesWritten": 0,
+  "productionFilesWritten": 0,
+  "normalPlayerRuns": 0,
+  "publicPlayerRuns": 0,
+  "releaseReady": false,
+  "guardRefresh": "Current hashes expire when root registers Travel. Rerun only this owned handoff at the next idle source checkpoint before reviewing/applying the append-only operations."
+}

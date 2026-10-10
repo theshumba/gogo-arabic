@@ -1,0 +1,76 @@
+{
+  "recordedAtUTC": "2026-10-10T21:47:35.876797+00:00",
+  "actualMutedVoiceFaultProof": {
+    "sessionId": 34720,
+    "observedToolExitCode": 0,
+    "resultSHA256": "90fbc86a6738636e04e64565a1a6162cc99226bc8e0fddc686bdd9ca586e266c",
+    "actualHTTP404": true,
+    "actualRecoveryEnded": true,
+    "source": "scripts/coastalArrival-voice-proxy-proof.mjs",
+    "raw": ".local/complete-game-evidence/coastal-arrival-voice-proxy-proof",
+    "gameJourneyPlayed": false
+  },
+  "rejectedRuns": [
+    {
+      "session": 97537,
+      "actualTerminalExit": 1,
+      "raw": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner",
+      "archive": ".local/complete-game-evidence/silent-continued-network-rejected/gogo-mountain-scholar-beginner"
+    },
+    {
+      "session": 72241,
+      "actualTerminalExit": 1,
+      "raw": ".local/complete-game-evidence/shelter-distinct-choices/gogo-coastal-arrival-reader-warehouse-first",
+      "archive": ".local/complete-game-evidence/silent-continued-network-rejected/gogo-coastal-arrival-reader-warehouse-first"
+    },
+    {
+      "session": 44473,
+      "actualTerminalExit": 1,
+      "raw": ".local/complete-game-evidence/shelter-distinct-choices/gogo-coastal-arrival-letters-court-first",
+      "archive": ".local/complete-game-evidence/silent-continued-network-rejected/gogo-coastal-arrival-letters-court-first"
+    }
+  ],
+  "sourceDelta": {
+    "scripts/mountainScholar-normal-firefox.mjs": {
+      "beforeSHA256": "9805e55df7b37fe6516055a546a01b87da6253f595e20b1c517545adf46b722b",
+      "beforePreserved": ".local/complete-game-evidence/silent-continued-network-rejected/before/scripts/mountainScholar-normal-firefox.mjs",
+      "afterSHA256": "923addbdb006c458d3f6108148de9a6ecbfe9eadb2d4a56a4b370fd22f5f57fb"
+    },
+    "scripts/mountainScholar-normal-network-receipt.mjs": {
+      "beforeSHA256": "b3a3907985c8aee3f8c377775c0dfb2a94d18f6a9dfcabf812c92724395b4135",
+      "beforePreserved": ".local/complete-game-evidence/silent-continued-network-rejected/before/scripts/mountainScholar-normal-network-receipt.mjs",
+      "afterSHA256": "7a81811ad09073b5521646cd509205321add892bb82d370ca9ddeb1166563fc0"
+    },
+    "scripts/coastalArrival-browser-normal-journey.mjs": {
+      "beforeSHA256": "f5ff21b5f57ddf97e9c8715168c27ab8f91ea334c4d25fe94aee1cdd1a4ff7d8",
+      "beforePreserved": ".local/complete-game-evidence/silent-continued-network-rejected/before/scripts/coastalArrival-browser-normal-journey.mjs",
+      "afterSHA256": "bbfde94cdf7c127fb9b3adfa49f90edf2256e12e05ebd64604e68077900b8f23"
+    },
+    "scripts/coastalArrival-browser-driver.mjs": {
+      "beforeSHA256": "b07be21977ee81b2721aca6508c07ed3be27ea531b69ddbce6031fd321be8451",
+      "beforePreserved": ".local/complete-game-evidence/silent-continued-network-rejected/before/scripts/coastalArrival-browser-driver.mjs",
+      "afterSHA256": "f9bf7a32bf9720fb1cc264c0c9e51d08e044907b6a02906dc29277ce29ca99db"
+    },
+    "scripts/coastalArrival-browser-fault.mjs": {
+      "beforeSHA256": "c1facbdb37d7e70012ee09bfa70eb29b912e95d99c73c7235416ef3c5a6119f1",
+      "beforePreserved": ".local/complete-game-evidence/silent-continued-network-rejected/before/scripts/coastalArrival-browser-fault.mjs",
+      "afterSHA256": "5d0b9aeef7ae14cf89c97c6f277e1654edfde0c50d470449d98fd6e0f990098f"
+    },
+    "scripts/coastalArrival-browser-media.mjs": {
+      "beforeSHA256": "1d1be2d9ed1d240de67478920b7a72de49703b33f66d5705092476b9f7609863",
+      "beforePreserved": ".local/complete-game-evidence/silent-continued-network-rejected/before/scripts/coastalArrival-browser-media.mjs",
+      "afterSHA256": "1d1be2d9ed1d240de67478920b7a72de49703b33f66d5705092476b9f7609863"
+    }
+  },
+  "changes": [
+    "Keep the original scholar HTTP predicate strict and retain response rows in its failure receipt.",
+    "Observe pages returned by the actual browser.newPage call instead of an unused browser page event. The previous empty observation contains no HTTP diagnosis.",
+    "Exercise a real scoped loopback prompt HTTP404, retaining its hits and unchanged story state before removing it and continuing real silent models.",
+    "Preserve failed browser-route attempts as rejected; no earlier missing-voice claim is accepted."
+  ],
+  "activePassSourceAndBuildExact": true,
+  "gameSourceOrAssetChanges": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false
+}

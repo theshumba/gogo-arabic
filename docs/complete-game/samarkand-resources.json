@@ -1,0 +1,268 @@
+{
+  "version": 1,
+  "destination": "samarkand",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "isolated-source-pending-integration-media-browser-qualified-native-and-human-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewWords": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "sourceDemoPresets": 26,
+    "completeModels": 65,
+    "newOriginalCompleteModels": 64,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 66,
+    "canonicalDecodedReuses": 12,
+    "privateAudioBindings": 78,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "historicalFrame": {
+    "period": "fifteenth-century Samarkand city frame",
+    "source": "https://whc.unesco.org/en/list/603/",
+    "title": "UNESCO World Heritage Centre, Samarkand, Crossroad of Cultures",
+    "checked": "2026-10-10",
+    "verified": "UNESCO identifies significant Timurid city development in the fourteenth and fifteenth centuries and lists the remains of Ulugh-Beg’s Observatory among the monuments.",
+    "scope": "Only the city and period frame is historical. All people, layouts, teaching instrument models, markers, covers, note counts, results, explanations and dialogue are original fiction.",
+    "reconstruction": false,
+    "astronomicalMeasurements": false,
+    "historicalInstrumentMethodClaims": false,
+    "historicalQuotedSpeech": false,
+    "qualifiedHistoricalReview": "pending"
+  },
+  "arc": {
+    "purpose": "Combine observation notes into a clearly qualified explanation.",
+    "maps": [
+      "samarkand:observation-court",
+      "samarkand:instrument-workshop",
+      "samarkand:record-room",
+      "samarkand:chart-roof",
+      "samarkand:traveller-house"
+    ],
+    "variants": [
+      "left-mark",
+      "right-mark"
+    ],
+    "account": "Three finite supports retain a left/right first model position, centre second position and an obscured third mark. No numeric or celestial measurements are generated. The first model is read again without overwriting its earlier result. All three retained results are assembled independently on matching raised record supports.",
+    "qualification": "A tentative support-may-have-moved explanation states that these incomplete results do not establish the cause. It stays beside earlier certain wording, with both clear readings and the covered gap retained. Wrong observation choices are retained and cannot create a position.",
+    "completed": "Five three-turn conversations, preparation, three model readings, repeated reading, three supported assemblies, explanation qualification and report. Four readings and six individual returns lead to discovery and one finite alternative-observation/explanation-limits follow-up. Rest is optional after reporting.",
+    "physicalResultGuard": "Actual scene model texture, visibility, position and current variant must agree before model-ended observation/recheck commands are canonical. Authored source is not a live pose.",
+    "carry": "Models and retained notes stay on native supports. No carried inventory icon or manuscript/cargo delivery is introduced."
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA teaching, not historical daily speech; qualified/native review pending.",
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "beginner": "Ended prompt and all complete answer models before selection. Physical readings also require both ended choices. Repeat and clarification remain usable. No mandatory writing.",
+    "letterReader": "Joined Arabic, restorable meaning support and writing only an earlier correctly practised familiar model after actual teaching.",
+    "guards": [
+      "actual current model end",
+      "all choices heard",
+      "mounted component",
+      "unchanged profile/audio/context/revision",
+      "current proximity",
+      "unpaused state",
+      "actual displayed static cast",
+      "native safe pose",
+      "actor reservations",
+      "actual current visible position-model texture"
+    ],
+    "unsupportedProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/moved/unmounted callbacks",
+      "reading support as teaching/mastery",
+      "selection/writing as speaking/transfer",
+      "normal demo-skip history"
+    ],
+    "save": "Exact-field additive leaf with bounded retained correction history, three-support conservation, observed-source agreement, independent assembly, repeated-result retention, qualification and reading/return dependencies. Demo presets and bypasses are explicit and isolated."
+  },
+  "lexicon": {
+    "receipt": ".local/samarkand/lexical.json",
+    "receiptSHA256": "c1de4d2e7af46814ce8db42d69f517accf6639bed630ba1589c7987c9ba04424",
+    "corpus": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "corpusSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "fardiya": {
+        "ar": "فَرْضِيَّةٌ",
+        "lemma": "فرضية",
+        "line": 68068,
+        "lineSHA256": "f638bf5b58ff979e32fc3496177851fd22ae74671bc450a6026ad7b3b3423cb2",
+        "sense": "hypothesis",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "istintaj": {
+        "ar": "اِسْتِنْتَاجٌ",
+        "lemma": "استنتاج",
+        "line": 66301,
+        "lineSHA256": "7ce836f7eb31838e80ff15b58a5edec24af543c9254da428e9cce498d66d9359",
+        "sense": "conclusion",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateModules": 70,
+    "dictionaryExports": 70,
+    "lexiconDocuments": 11,
+    "inventoryFiles": 82,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank, all earlier frozen destinations and Palace/Coastal lexicons, canonical IDs and normalized forms.",
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "familiarCanonicalReuses": [
+      "mulahaza",
+      "num_3",
+      "alama",
+      "dalil",
+      "rasd",
+      "yasar",
+      "yamin",
+      "sijill",
+      "natija",
+      "tasheeh",
+      "ihtimal"
+    ],
+    "qualifiedNativeReview": "pending"
+  },
+  "audio": {
+    "manifest": ".local/samarkand/audio/manifest.json",
+    "manifestSHA256": "634ad80cd3480fac0804dd2eb9a102565998b0c60272a5ee9a1fa8183af3ac95",
+    "overlay": ".local/samarkand/audio/overlay.json",
+    "overlaySHA256": "c6f355b23b1b345c8cd4e282037239df768e0fdecde4af1fc8df278ebdf175a3",
+    "canonicalDecodeReceipt": ".local/samarkand/audio/reuse-decodes.json",
+    "canonicalDecodeReceiptSHA256": "e9f2898ef668c9ccaa61955083033c3b7836fb2a4bb0369cb2e543745bb90a93",
+    "voice": "Already-installed Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 66,
+    "canonicalReusesIndependentlyDecoded": 12,
+    "nonempty16BitPCM": true,
+    "baseProductionRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "canonicalCompleteModelReused": "maFirstHelp, exact existing Arabic and production file retained with no new alias or duplicate clip.",
+    "actualBrowserBindingsEnded": 0,
+    "browserReasonPending": "No Samarkand Firefox launch authorized. Future private script requires GOGO_SAMARKAND_MEDIA_SLOT=authorized before output/browser.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0
+  },
+  "composition": {
+    "source": ".local/samarkand/source.json",
+    "sourceSHA256": "e4939802b020ecbc8e06f933c73c9acbaa1606cb4787c119d3cca814f4bd9b23",
+    "construction": ".local/samarkand/construction.json",
+    "constructionSHA256": "b239051bf7c176ea23456a1a62126d046e64cd9a4fddf65da90d08fb307e92f0",
+    "scalePixels": 16,
+    "originalArtEntries": 25,
+    "states": 4,
+    "views": 60,
+    "phoneInspected": [
+      "samarkandcourt-observe-phone",
+      "samarkandworkshop-observe-phone",
+      "samarkandrecord-remembered-phone",
+      "samarkandroof-remembered-phone",
+      "samarkandhouse-remembered-phone"
+    ],
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "cast": "Six original fictional people with existing original faceless native stand-ins; not historical likenesses.",
+    "support": "Three court models share one phone composition. Every position model and retained note fits the actual raised support width. Collision and doors have reachable native approaches. No unsupported floor notes or props.",
+    "peopleSheetUnchanged": true,
+    "nativeWorkAnimationAccepted": false,
+    "actualPlayerCameraAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "ownerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEightPageEndingSatisfied": false,
+    "requirements": [
+      "genuine same-profile actual state and result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "exact receipt/backup hashes and exit zero",
+      "public backup/reset/isolation receipts",
+      "no fixture/demo markers"
+    ],
+    "rejectionReceipt": ".local/samarkand/normal-preflight-rejections.json",
+    "rejectionReceiptSHA256": "18ecdd4f6077893bc5610e331887ff52a5fac8babb37da1e44e347006cded0ea",
+    "missingPredecessorProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectedBefore": [
+      "browser",
+      "network",
+      "listening",
+      "output"
+    ],
+    "futureDrivers": "Ordinary-control normal/public helpers imported only. Root must wire a disposable launcher after true predecessors exist. Fixtures never write actual saves or award predecessor pages/ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "privateCandidates": 6,
+    "guardFile": "docs/complete-game/samarkand-shared-guards.json",
+    "proposalFile": "docs/complete-game/samarkand-shared-proposal.json",
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary Samarkand demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+  },
+  "earlierFrozen": {
+    "receipt": ".local/samarkand/earlier-frozen-check.json",
+    "sha256": "cabd31146b2f4a0ba182bdff7a60a825391f0d1810d8d79646081da804dcbcc3",
+    "byteExactFiles": 272
+  },
+  "sourceChecks": {
+    "receipt": ".local/samarkand/source-tests.json",
+    "sha256": "5e0710f050a524171eef079fb71e91c3b2fc411bef830761055abe30d2839160",
+    "files": 5,
+    "passed": 143,
+    "failed": 0,
+    "ownedSyntaxFiles": 41,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "resourceLimits": [
+    "Source fixtures, private compositions and PCM checks do not establish actual play.",
+    "No actual Samarkand Firefox playback or normal/demo/public journey, native human voice, qualified Arabic/historical acceptance or owner review.",
+    "Production media, shared integration, ordinary demo/public controls, animated native work and all three actual learner-profile journeys remain pending."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

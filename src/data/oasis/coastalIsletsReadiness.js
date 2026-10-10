@@ -1,0 +1,7 @@
+import {openingProgress,wordModality} from '../opening/learning.js';
+import {validateCoastalIslets} from './coastalIslets.js';
+import {COASTAL_ISLETS_DISTRICT} from './coastalIsletsCurriculum.js';
+import {coastalIsletsAvailable} from './coastalIsletsCommands.js';
+export const COASTAL_ISLETS_TRIAL={...COASTAL_ISLETS_DISTRICT,fact:'coastalIsletsPassed',requires:['coastalTravelPassed','coastalIsletsReady'],gate:'coastalTravelPassed',title:'Qasim’s Islets trial',label:'Islets',storyMessage:'Find the named landmark, retain the outward direction beside the actual return, report the observed feature and read all four supported accounts.',after:'The outward direction, observed landmark and actual return are remembered. Earlier places remain available.'};
+export function coastalIsletsStoryReady(s){try{const v=validateCoastalIslets(s);return v.phase==='reported'&&v.work.reported&&v.work.tasks.length===6&&v.retainedDirection&&v.readings.length===4;}catch{return false;}}
+export function coastalIsletsReadiness(state,at=Date.now()){const opening={...state.opening,words:state.opening?.words||{}},progress=openingProgress(opening,at,COASTAL_ISLETS_DISTRICT),storyReady=coastalIsletsAvailable(state)&&coastalIsletsStoryReady(state.oasisJourney?.coastalIslets),modalityTaught=COASTAL_ISLETS_DISTRICT.words.every(id=>opening.words[id]?.modalities?.[wordModality(opening,id)]?.taughtAt);return {...progress,storyReady,ready:storyReady&&modalityTaught&&progress.ready};}

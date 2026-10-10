@@ -1,0 +1,6 @@
+import {describe,it,expect} from 'vitest';import {execFileSync} from 'node:child_process';import fs from 'node:fs';
+import {validateCoastalIsletsPredecessor} from '../../../scripts/coastalIsletsPreflight.mjs';
+describe('Islets future real-parent preparation, no accepted Travel fabricated',()=>{
+ it('rejects fictional parents and mismatched profiles before reading any player checkpoint',()=>{expect(()=>validateCoastalIsletsPredecessor({}, {browser:'source fixture'},'reader',Buffer.from('{}'),Buffer.from('{}'))).toThrow();expect(()=>validateCoastalIsletsPredecessor({}, {browser:'Firefox',mode:'normal',profile:'reader'},'beginner',Buffer.from('{}'),Buffer.from('{}'))).toThrow();});
+ it('fails a missing real same-profile completed Travel receipt before browser or output',()=>{const folder='.local/coastalIslets/player',before=fs.existsSync(folder)?fs.readdirSync(folder):[],env={...process.env};delete env.GOGO_ISLETS_PREDECESSOR;let error;try{execFileSync(process.execPath,['scripts/coastalIsletsPreflight.mjs'],{env,encoding:'utf8',stdio:'pipe'});}catch(e){error=e;}expect(error?.status).toBe(1);expect(error.stderr).toContain('real completed same-profile Travel');expect(fs.existsSync(folder)?fs.readdirSync(folder):[]).toEqual(before);});
+});

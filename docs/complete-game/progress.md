@@ -1,5 +1,16 @@
 # Complete game progress
 
+## Silent voice recovery and four frozen handoffs, 10 October
+
+The harbour browser-route failure attempts returned actual exit 1 without a missing-voice HTTP404. Their actual silent prompt ends remain evidence of successful playback, not failed playback. The scoped localhost proxy now produces an actual prompt HTTP404 and then an actual muted recovery end, finishing zero on session 34720. No game story or pass is earned by this smoke. The source delta and prior rejected raw runs are preserved in silent-voice-control-evidence.json.
+
+The beginner scholar session 97537 returned actual exit 1 on the unchanged strict HTTP predicate. Its observer recorded no responses because it listened on the wrong browser surface. The corrected observer now follows the actual new page, and the normal failure path retains every response. Session 52201 is running silently. Reader harbour 69188, letter-aware harbour 39741 and full sixteen-context Pass public 76297 are also running. Their current completion is not inferred from old files. Shared game source, assets, owner files and the 12dff2d0a40c build remain exact.
+
+Four frozen isolated handoffs contain 183 new owned source files: Islets 40, Palace Audience 43, Fez 50 and Samarkand 50. Islets has 45 source checks and 73 actual silent private model ends; Audience has 92 source checks and 70 silent private ends; Fez has 127 source checks and 79 independently decoded bindings; Samarkand has 143 source checks and 78 independently decoded bindings. These are unregistered preparations, with genuine predecessor and future actual player gates retained. Native, qualified, owner and human acceptance remain pending.
+
+The boatyard's private player candidates resolve the browser graph and exercise actual reducers using explicit source fixtures. No normal parent, voice end, page or player journey is invented. Further public control and trial restoration preparation remains private. Deliveries, the Royal scholar/ending and Granada continue in their separate namespaces. Everything remains local and unpublished. Accepted totals remain 35 districts, five pages and 33 major pieces remaining, alongside the whole optional, continuing-life, system and human scope.
+
+
 ## Silent continuation and manuscript recovery, 10 October
 
 The owner requested silent background game work. Older audible jobs stopped. All owned Firefox now uses the installed string preference `media.volume_scale: "0.0"`, muted zero-volume elements and zero-gain WebAudio. The owner’s browser and system settings are untouched. Everything remains local and unpublished.

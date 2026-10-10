@@ -1,0 +1,6 @@
+// Source-only receipts. Every predecessor/teaching/model/clock/pose is explicitly invented.
+import fs from'node:fs';import{createHash}from'node:crypto';import{runPalaceAudienceSource}from'./palaceAudienceSourceExercise.mjs';
+const sha=b=>createHash('sha256').update(b).digest('hex'),rows=[];
+for(const profile of ['beginner','reader','letters'])for(const variant of ['reversed-order','overclaimed-ending']){const r=runPalaceAudienceSource({profile,variant});rows.push({profile,variant,...Object.fromEntries(Object.entries(r).filter(([k])=>k!=='state'))});}
+const allow=JSON.parse(fs.readFileSync('docs/complete-game/palaceAudienceOwnedFiles.json')),sourceHashes=Object.fromEntries(allow.files.map(p=>[p,sha(fs.readFileSync(p))]));
+const result={sourceFixturesOnly:true,branches:rows,sourceHashes,actualNormalBrowserJourneys:0,actualPublicBrowserJourneys:0,actualPerfectTrials:0,ownerReview:'pending',qualifiedNativeReview:'pending',releaseReady:false};fs.mkdirSync('.local/palaceAudience',{recursive:true});fs.writeFileSync('.local/palaceAudience/source-evidence.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({branches:rows.length,eventsEach:rows[0].events,restoresEach:rows[0].restores,sourceOnly:true,ownedFiles:allow.files.length}));
