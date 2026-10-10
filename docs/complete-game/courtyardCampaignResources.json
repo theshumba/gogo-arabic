@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "ledger": [
+    {
+      "feature": "Physical copy and no windfall undo",
+      "sources": [
+        "src/game/living/simulation.js",
+        "src/data/oasis/life.js",
+        "src/data/oasis/save.js"
+      ],
+      "meaning": "Reuse the existing bounded work and history; no duplicate renderer or authored production task."
+    },
+    {
+      "feature": "Normal/demo isolation",
+      "sources": [
+        "src/services/playMode.js",
+        "src/store/slices/demoSlice.js",
+        "src/store/demoGuard.js"
+      ],
+      "meaning": "Use actual separate demo opening/profile and source key; no demo changes to normal learning."
+    },
+    {
+      "feature": "Public recovery and strict saved leaf",
+      "sources": [
+        "src/services/saveManager.js",
+        "src/services/applySave.js",
+        "src/store/loadSave.js",
+        "node_modules/redux-persist/lib/persistReducer.js"
+      ],
+      "meaning": "Exact public backup string, actual applySave data interface and original-byte storage protection."
+    },
+    {
+      "feature": "Native entry and return",
+      "sources": [
+        "src/game/scenes/OpeningScene.js",
+        "src/data/opening/placements.js",
+        "src/utils/eventBus.js"
+      ],
+      "meaning": "Actual safe scene event and reserved square checks; original placements and frame addressing remain unchanged."
+    },
+    {
+      "feature": "Evidence separation",
+      "sources": [
+        "src/game/living/main.js",
+        "public/assets/living-world/words.json",
+        "src/data/opening/learning.js"
+      ],
+      "meaning": "NoAudio renderer label exposures reuse canonical forms only; no heard/taught/assisted/independent/spoken upgrade."
+    },
+    {
+      "feature": "Visual preservation",
+      "sources": [
+        "docs/GAME-QUALITY-AND-HIRING.md",
+        "docs/review-tool/data/taste.md",
+        "docs/review-tool/data/fix-list.md"
+      ],
+      "meaning": "Keep the rejection, original pixel assets and owner records; no art or ownership verdict changes."
+    }
+  ],
+  "resourceSHA256": {
+    "docs/COMPLETE-GAME-EXECUTION-PROMPT.md": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+    "AGENTS.md": "fd95fba3a7c2e3bc442663e3ffb860bbdb8a24fae2f0af6bb531a95cbfc67409",
+    "docs/GAME-QUALITY-AND-HIRING.md": "18b3f983f293b6dce64dbe271855b1cd07fecce4ae3ab72530ddc0c5a1e9dc38",
+    "docs/handoffs/2026-10-01-courtyard-quality-correction.md": "37b2c7b3982ba5e0aefe06ca987a35a2553eb3e656fa83d0e0fcb4b222b26f84",
+    "docs/handoffs/2026-10-01-living-courtyard.md": "f9240c4f4b83443fd99fe8e6b2789f9c77cd8f5392534591a33f5a91bc7cc91d",
+    "docs/complete-game/oasis-work-evidence.json": "8a26dc0f5fc3720d71b1c6bc3d77c52c31daaea8e19822923e431d7399025a44",
+    "docs/complete-game/oasis-work-normal-evidence.json": "fcc1136aeb3a5e7a58e1580cc37892cc0e7bc8c19d6678800ba86d363125d820",
+    "docs/asset-catalogue/README.md": "3ab20c8385bfd3d5418d70ebb98bc162ea5a919195719b0e51134fbe54d1eb5a",
+    "scripts/asset-library/licences.json": "6febbc7fd94569929238c384fde4098ecae80baadd6f527dd58df1e32eff187c",
+    "node_modules/react/README.md": "faf7a5814bedadb9ecabcb8cf727a3477696bb0d3a5b57d5433110aa6094b85e",
+    "node_modules/react-redux/src/hooks/useStore.ts": "5feb89e2bdea2421904146007d268c78e134aa1c724be90449537a5651b81a7b",
+    "node_modules/@reduxjs/toolkit/README.md": "fd28c3352bb3c9ff1e5eb011c943adc66b8d85c49485d320e23cf676e60a4f01",
+    "node_modules/redux-persist/lib/persistReducer.js": "ea6910b76c5cedfff9c4edb870c5caaa24f453a9d7f78d80bc2276f99bcd8fb7",
+    "node_modules/redux-persist/lib/createMigrate.js": "f0454403aceaef644abfa131c7afdd80a3ba0c73fbce4cba5abc6a3b974f055c",
+    "node_modules/phaser/src/core/Game.js": "3f04fde6307e194518cc1704cc75ab53873c4012ec8d74f858065deb867d6e11",
+    "node_modules/phaser/src/scene/Systems.js": "990cc04022ce08ad930fe97b7a569027a7915fe48a6336914b0f3a998adf2d22",
+    "node_modules/vite/README.md": "223635a2336dd42ac73ec67bbea116086875f640bc28fceb8846c572a496d673",
+    "node_modules/esbuild/lib/main.d.ts": "161c8e0690c46021506e32fda85956d785b70f309ae97011fd27374c065cac9b"
+  },
+  "installedVersions": {
+    "react": "19.2.4",
+    "react-redux": "9.2.0",
+    "@reduxjs/toolkit": "2.11.2",
+    "redux-persist": "6.0.0",
+    "phaser": "3.90.0",
+    "vite": "7.3.1",
+    "esbuild": "0.27.3",
+    "vitest": "3.2.4"
+  },
+  "actualToolReceipts": [
+    {
+      "name": "candidates",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/courtyardCampaignCandidates.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/courtyardCampaign/check-candidates.log",
+      "sha256": "1d4ba0cc671b70728fcf7eecb5fb95811686a2703d92665681dc0fa8eb9c4fbc",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    },
+    {
+      "name": "source",
+      "command": [
+        "/usr/local/bin/node",
+        "scripts/courtyardCampaignSourceProof.mjs"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/courtyardCampaign/check-source.log",
+      "sha256": "66194566b0bd4b328405c47c74834b0088eaff73af20d56dcd8387489c476a3e",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    },
+    {
+      "name": "tests",
+      "command": [
+        "/usr/local/bin/node",
+        "node_modules/vitest/vitest.mjs",
+        "run",
+        "src/services/courtyardCampaign.test.js",
+        "src/components/Opening/CourtyardCampaignImport.test.jsx",
+        "--maxWorkers=1"
+      ],
+      "actualExit": 0,
+      "signal": null,
+      "output": ".local/courtyardCampaign/check-tests.log",
+      "sha256": "4820583c2411ffcb2ffdd61a3d9666ae83246e0fcca3911f218733d360d6415b",
+      "sourceFixturesOnly": true,
+      "actualBrowser": false,
+      "actualGameBuild": false
+    }
+  ],
+  "ownedTestsPassed": 34,
+  "privateCombinedSourceGraphs": [
+    {
+      "entry": "src/components/Opening/CourtyardCampaignPlayer.jsx",
+      "inputs": 198,
+      "sha256": "e2603bdcbca9b2409d77df1ec26f0b5d3ded04cf3e8762e738495122da62a92f",
+      "actualGameBuild": false
+    },
+    {
+      "entry": "src/components/Opening/CourtyardCampaignRecovery.jsx",
+      "inputs": 190,
+      "sha256": "ba2d7ca5517b9c2c3cecd3f67a50c9b6c04a84480c0409ab763ed1ca6fe0cde1",
+      "actualGameBuild": false
+    },
+    {
+      "entry": "src/services/courtyardCampaignBackup.js",
+      "inputs": 187,
+      "sha256": "47ce3f198c5aeede658b6dd2ead8c4d67968af7dfb0643f4fe4ba7dde261e696",
+      "actualGameBuild": false
+    },
+    {
+      "entry": ".local/courtyardCampaign/candidate/store.js",
+      "inputs": 469,
+      "sha256": "91766cd94e9113cb864de183a2c53efec3c30b741104ed2998d8dbf63c1163d9",
+      "actualGameBuild": false
+    },
+    {
+      "entry": ".local/courtyardCampaign/candidate/saveManager.js",
+      "inputs": 186,
+      "sha256": "c443ae9704521b3b101e52ae9e729268ccff3b137d114f9b05c0394699955cb6",
+      "actualGameBuild": false
+    },
+    {
+      "entry": ".local/courtyardCampaign/candidate/OpeningWorld.jsx",
+      "inputs": 577,
+      "sha256": "6b1702109b677f68738d377aa19f9df1d69bfea1f81c1247a622c1b68fff99fe",
+      "actualGameBuild": false
+    },
+    {
+      "entry": ".local/courtyardCampaign/candidate/SaveLoadMenu.jsx",
+      "inputs": 478,
+      "sha256": "ce70c89832b7d0d624dbd07409906e30a2245884b08b716eafca61c3d764b987",
+      "actualGameBuild": false
+    }
+  ],
+  "retainedFailures": {
+    "tests-first.log": {
+      "actualExit": 1,
+      "reason": "Canonical null backup assertion and fake-timer UI waits; corrected test conditions, source warnings removed."
+    },
+    "source-first-failure.log": {
+      "actualExit": 1,
+      "reason": "A private combined candidate imported the still-unapplied original storage export; exact candidate graph resolution now consumes the four private candidates together."
+    }
+  },
+  "failureSHA256": {
+    ".local/courtyardCampaign/tests-first.log": "bdc940b0bf7630b9598e0a641e3e944fccc618cca3c27684e6010ae5e8af1008",
+    ".local/courtyardCampaign/source-first-failure.log": "03fdb2dd46208c257c9481582465cc53a61842252c24ef684dc030188ba02551",
+    ".local/courtyardCampaign/check-first-failed-tools.json": "6738fce4659841064a2af7103444af44d853853ffcc481ddd6f677d711949ecd"
+  },
+  "sourceProofSHA256": "544850fbed3155f0c5e8d4c44d78abdddcc80989b3595ad296cd57b2da9f2872",
+  "concurrentDeltas": [
+    {
+      "file": "src/components/Opening/ContinuingLifeMoment.jsx",
+      "before": "d457e6cbeea11085fcab3f6cdda07f403ff1df6c344e33c1c822dfef6187b3c1",
+      "current": "3bb44c3bd708ce11efbd8d3ff202d98f3fcae9864efbbcd563595f7028b3430f",
+      "authorship": "Concurrent root/other-agent changes, preserved without refreshing historical guards."
+    },
+    {
+      "file": "src/data/oasis/continuingLifeScene.js",
+      "before": "48f0ca6215527f22d9a1ad85c94878eba8737244303b6e84742532b0c52ff2f7",
+      "current": "8c364e5832accce818505a343e5e0ab470967b8a8dc05a16433195cfebe71a76",
+      "authorship": "Concurrent root/other-agent changes, preserved without refreshing historical guards."
+    },
+    {
+      "file": "src/data/oasis/continuingLife.js",
+      "before": "c2286bb774f50a79e890c8c3e2c0f7ba7d3e533e26c7ec55de44124953fb016e",
+      "current": "dfcd22fffe7cb9f5621028317a9b3e13d68d97fe9573a39afdb5d8e40bfb6ea4",
+      "authorship": "Concurrent root/other-agent changes, preserved without refreshing historical guards."
+    },
+    {
+      "file": "src/data/oasis/__tests__/continuingLife.test.js",
+      "before": "81d75f2edab8f0f7f0b2f06c7ca2cfebf861bc5882a5345695b577bd89326e6f",
+      "current": "926879a639b4f0ffda4e26bd9546e470c90f565b3b8b537da6c70c33f03f9c3d",
+      "authorship": "Concurrent root/other-agent changes, preserved without refreshing historical guards."
+    }
+  ],
+  "originalCourtyardAssetFiles": 45,
+  "newAssets": 0,
+  "newWords": 0,
+  "newVoices": 0,
+  "networkCalls": 0,
+  "paidCalls": 0,
+  "browserLaunches": 0,
+  "actualPlayback": false,
+  "microphone": false,
+  "builds": 0,
+  "sharedWrites": 0,
+  "commits": 0,
+  "publication": false,
+  "evidenceLimits": "All new journeys, safe arrivals, clock values, import files and storage interactions are explicit source fixtures. Existing referenced browser records were read, not rerun. No player, native, qualified, learner, hardware or owner acceptance follows."
+}

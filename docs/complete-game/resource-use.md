@@ -754,3 +754,12 @@ Baghdad’s own resource ledger retains the verified Abbasid-period frame, expli
 The installed Firefox 1522 `omni.ja` file's `greprefs.js` declares string `media.volume_scale`, used at `"0.0"` in disposable runs. `scripts/silent-firefox.mjs` retains actual decoding/ended events while suppressing elements and WebAudio output. No system/owner-browser setting is changed.
 
 Arrival reuses its original source placements, supported surfaces, shared native cast builder, exact local Kaikki definition evidence, canonical `mhUnderstood` audio and the existing normal trial/word/save/demo controls. The private generator proof preserves 211 older cast rows and matches 39 original world/word pieces plus six ground layers. Guarded pure candidate execution preserves 225 older places except the separate scholar passage, 543 older definitions, 42 earlier trials and all three actual five-page Pass public backups. Registration/build is evidence of connected source, not a played Arrival or earned sixth page. Corrected Pages build09bf6956c93c and affected94-check result remain separate from pending normal/public journeys and every qualified/native/owner/learner judgement. Worker handoff ledgers record their own isolated sources and limits.
+
+
+## Prepared continuing life, access and courtyard connection, 11 October
+
+`continuingLifeHandoff.md` records actual owned home, collection, profession and world-clock definitions, the frozen ending contract and exact earlier source/resource/media guards. Finite commissions and seasonal choices use conserved stocks and optional local time. Its109 scoped source checks do not create an earned ending or player acceptance.
+
+`worldAccessHandoff.md` and `worldAccessResources.md` record the installed Phaser/native event contracts, real normal/demo backup codec, public host controls and original licensed Arabic font bytes. Forty-nine scoped checks and three silent CoreText compositions cover native source graphs and joined glyphs; actual Firefox, hardware and human reading remain pending.
+
+`courtyardCampaignHandoff.md` and `courtyardCampaignResources.json` retain the original45 courtyard assets, geometry, storage keys and owner visual rejection. Its34 scoped checks use actual opening/oasisLife/demo reducers and the real backup/applySave contracts. Four guarded shared candidates remain private and unapplied. Legacy noAudio flags retain label exposure only. No original save, owner judgement or spoken evidence is manufactured.

@@ -1,0 +1,59 @@
+{
+  "namespace": "continuingLife",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "cd6ea676004133b6e567139f563bb529ba61bf36909215944f63bb61690ac4d1",
+      "privateCandidate": ".local/continuingLife/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/store/store.js",
+      "beforeSHA256": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+      "afterSHA256": "e956cdbf681592a809132fc61db30a5702c7dac9e2d01614587d53766df1c60b",
+      "privateCandidate": ".local/continuingLife/integration/src/store/store.js"
+    },
+    {
+      "path": "src/store/loadSave.js",
+      "beforeSHA256": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+      "afterSHA256": "cff7ce125f2a7215359613c3590e3895c9d08b090be2798547fec2cc2d9c3e4c",
+      "privateCandidate": ".local/continuingLife/integration/src/store/loadSave.js"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "beforeSHA256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+      "afterSHA256": "26eafa80271c0f63392fa4ea6e7a953aca2cd47c209aaff77c36e5838a909647",
+      "privateCandidate": ".local/continuingLife/integration/src/services/saveManager.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "5fc21cd5ea3a69c52bc7bcc34b24f4c314c4495c5965a6d485c5865769dafa35",
+      "privateCandidate": ".local/continuingLife/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "beforeSHA256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+      "afterSHA256": "96f8d3cf444538fcbbfbae267d7eb67515882d4fb442f48b8a04ec44b8eb91bf",
+      "privateCandidate": ".local/continuingLife/integration/src/components/Opening/NativeWord.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "1a371d63ef0dbacd4476558009ee9dbd0b800f781658c9ffd2518684d77bd836",
+      "privateCandidate": ".local/continuingLife/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "rejection": "Reject any guarded shared byte drift; root must compose with frozen ending/Focus/profession/native-atlas candidates at its idle checkpoint. Never overwrite competing proposals.",
+  "remaining": [
+    "Actual eight-page played-ending runtime integration before normal access",
+    "Root-owned native atlas/materialisation without changing owner mixed assets",
+    "Private development media clearance and production registration",
+    "Actual all-three normal/public backup/recovery/demo/player journeys",
+    "Native/qualified/human/owner acceptance"
+  ]
+}

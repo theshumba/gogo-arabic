@@ -1,0 +1,250 @@
+{
+  "namespace": "continuingLife",
+  "sourceOnly": true,
+  "registered": false,
+  "scope": "Guided personal home, bounded collection display, reserved profession outputs, two differing visiting needs and optional locally scheduled hospitality/invitations. Does not replace Focus everyday-life story, profession commissions, Garden, falconry or optional destinations.",
+  "references": [
+    {
+      "path": "docs/COMPLETE-GAME-EXECUTION-PROMPT.md",
+      "sha256": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "docs/complete-game/focusContinuingLifePlan.md",
+      "sha256": "88efde5ec7542d2cc1ff082963c3b05bf872ebaa71e191c965b34574d9d1280f",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/oasis/continuingHome.js",
+      "sha256": "a09290ff1640fd0e45efd46784ee1ab1b619edf0c7187f530d78265d1f153bb0",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/furniture.js",
+      "sha256": "c1493025a1a9e20404ff97a6db4d080673decb0e576985afacc0d5edb5c4b00e",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/companions.js",
+      "sha256": "993c87590a51ed802782e92e0bbbefdff2b84c4f8904ea8970a2822e5fb55cec",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/factions.js",
+      "sha256": "c9dc5e42f0ce5ada429092142b46d6d6ac752811fb4d7f46016fd658658adaba",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/store/slices/timeSlice.js",
+      "sha256": "11aab294a72bde52af1cb3482d2b5a6921027ca8348cea18f54c1636e7338394",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/oasis/focusJourneysState.js",
+      "sha256": "bc8384c72677f04b3586ae2a28513f9a0996d7c47a0e27a7dc5d879d43855a8a",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/oasis/professionDepthState.js",
+      "sha256": "d3307e137d0319759aa9bfad917be00ed1f5d9b03b760bd82892ddfa61e200db",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/oasis/professionDepthArt.js",
+      "sha256": "8ebc54b14560785f7a182d4df581d03034d60a33795e08bb196fd71d452946d2",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/data/opening/learning.js",
+      "sha256": "50dd9df0884c42de610a88c29ef3e5eccec13f26efb6904ab6c930d43ac97eb3",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "sha256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "sha256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+      "use": "Read-only authorised scope or exact current interface"
+    },
+    {
+      "path": "src/store/loadSave.js",
+      "sha256": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+      "use": "Read-only authorised scope or exact current interface"
+    }
+  ],
+  "fiction": {
+    "story": "Original fictional human home and visits, not historical/religious reconstruction",
+    "arabic": "50 original fully vowelled fusha models; qualified/native review pending",
+    "quotationSources": [],
+    "scriptureText": false,
+    "generatedRecitation": false,
+    "religiousDates": "No real religious-calendar claim; owner-selected local game day with no expiry or missed reward"
+  },
+  "optionalLexicon": {
+    "newDefinitions": 0,
+    "campaignRequirementIncrease": 0,
+    "canonicalFamiliarIds": [
+      "bayt",
+      "kursi",
+      "tawila",
+      "tartib",
+      "kitab",
+      "sual",
+      "tawdih",
+      "maa",
+      "sijill"
+    ],
+    "actualRegisteredDictionary": "src/data/opening/learning.js WORDS, exact object identity; no alias rows or frozen-bank additions",
+    "teaching": "Only ordinary NativeWord/OpeningWordLesson changes earlier teaching, supported reading never awards mastery or speaking"
+  },
+  "home": {
+    "frozenRootHelper": "src/data/oasis/continuingHome.js",
+    "grid": [
+      8,
+      10
+    ],
+    "clearColumnZeroBased": 4,
+    "ownership": "Exact existing recorded IDs and quantities, no purchase/reward/ownership fabrication",
+    "originalHomeUnchanged": true,
+    "arrangement": "Separate accepted arrangement and immutable original baseline, max16 earlier arrangements",
+    "tableSupportCells": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        5,
+        0
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "displayCapacity": 3,
+    "installationCapacity": 6,
+    "professionStock": "Only current completed source receipt can first reserve its output; saved reservations retain source ID/quantity/history without altering profession rewards. Current origin projection suppresses relocated output.",
+    "hospitality": "Two shared reusable settings. No food, coin or inventory stock is invented/consumed."
+  },
+  "relationships": {
+    "companion": "Only actually recruited canonical human IDs can be invited; earlier recruitment/XP/relationships unchanged",
+    "faction": "Six existing human groups, remembered exhibit/return preference, original alignment/bonuses unchanged",
+    "choiceHistoryLimit": 16,
+    "legacyInterpretation": "Garden of Spirits concerns plants/human memories; guardians are human route volunteers; retained Barakah field asserts no religious score"
+  },
+  "media": {
+    "privateManifest": ".local/continuingLife/audio/manifest.json",
+    "privateManifestSHA256": "29589f008ba7b0c6a0473223b1f084d62cc889cb5344da4fcbbc512956ce9452",
+    "newSilentFileOnlyMajedClips": 50,
+    "independentlyDecodedNewPCM": 50,
+    "familiarCanonicalReuses": 9,
+    "independentlyDecodedCanonicalReuses": 9,
+    "existingCanonicalRowsPreserved": 1816,
+    "aliasRows": 0,
+    "productionImports": 0,
+    "actualFirefoxBindingsEnded": 0,
+    "voiceStatus": "Installed Majed development placeholder, native-human recording and qualified review pending"
+  },
+  "composition": {
+    "privateSource": ".local/continuingLife/source.json",
+    "privateConstruction": ".local/continuingLife/construction.json",
+    "ownNativeArtEntries": 29,
+    "readOnlyProfessionPixelReuses": 7,
+    "privateCompositionViews": 182,
+    "phoneSize": [
+      390,
+      844
+    ],
+    "cast": "Six existing faceless pixel rows are stand-ins only; actual native atlas materialisation/review remains pending",
+    "humanReview": "pending"
+  },
+  "access": {
+    "sameProfileGenuinePages": 8,
+    "actuallyPlayedEndingRequired": true,
+    "allThreeAbsentPredecessorsRejected": true,
+    "beforeAnyBrowserNetworkOrOutput": true,
+    "sourceFixturesNeverEarnPagesOrEnding": true,
+    "actualPredecessorSatisfied": false
+  },
+  "limits": {
+    "actualPlayerJourneys": 0,
+    "actualBrowserLaunches": 0,
+    "actualHumanAcceptance": false,
+    "qualifiedLanguageReview": "pending",
+    "nativeReview": "pending",
+    "ownerReview": "pending",
+    "sharedWrites": 0,
+    "productionWrites": 0,
+    "builds": 0,
+    "commitsByThisAgent": 0,
+    "publication": false
+  },
+  "retainedFailures": [
+    {
+      "file": ".local/continuingLife/audio-initial.txt",
+      "reason": "Sandbox file generation decoded empty/non-PCM; exact private file-only job was re-run under approved access and50 nonempty independent decodes passed."
+    },
+    {
+      "file": ".local/continuingLife/core-test-initial.txt",
+      "reason": "One ineffective test changed already-complete to complete. Corrected to an actual forged work phase."
+    },
+    {
+      "file": ".local/continuingLife/source-tests-first.txt",
+      "reason": "Three writing fixture loops held a stale replaced path reference. Corrected fixture rereads the actual current path each step."
+    },
+    {
+      "file": ".local/continuingLife/source-tests-second.txt",
+      "reason": "Three component fixtures omitted canonical reply-mode normalisation; unmounted fixture incorrectly tried to rerender. Corrected harness and unmounted check."
+    },
+    {
+      "file": ".local/continuingLife/source-tests-third.txt",
+      "reason": "Three Redux skip fixtures supplied a physical pose different from the actual demo root. Corrected actual demo pose before dispatch."
+    },
+    {
+      "file": ".local/continuingLife/preflight-rejections.json",
+      "reason": "All three missing genuine same-profile endings still intentionally reject exit1."
+    }
+  ],
+  "otherRetainedToolFailures": [
+    "Initial actionTargets field inspection used nonexistent field; actual compiler exposes interactions.",
+    "Initial private profession-pixel renderer expected an array rather than actual {w,h,pixels}; corrected exact interface.",
+    "Read-only exploratory missing guessed filenames returned exit1. No files were deleted."
+  ],
+  "completedSourceChecks": {
+    "passed": 109,
+    "failed": 0,
+    "skipped": 0,
+    "testFiles": 7,
+    "compiledActionTargets": 127,
+    "routedTargetProfileStates": 4572,
+    "sharedReadOnlyGuards": 38,
+    "directSourceTransforms": 45,
+    "privateCandidateTransforms": 7,
+    "earlierOwnedFilesPreserved": 693
+  },
+  "privateEvidenceHashes": {
+    ".local/continuingLife/final-tests.txt": "90d5c9a1c3777e62df4539e64d39f9397da9d9d8cc3cb0604d1da10e9510412b",
+    ".local/continuingLife/final-vitest.json": "6d4cab6af60c035e96c9d147a52990945f7e7cdb44e69655b97362bd0b03ddc1",
+    ".local/continuingLife/source.json": "fcb22c513a8951855f7dd4101471af6a8ed803d74c84c2eb98300bad601b0165",
+    ".local/continuingLife/construction.json": "fe763a9c0217457a844a13247437d8d70dcceec0a22b1a92c22c6a8d8031ee8a",
+    ".local/continuingLife/audio/manifest.json": "29589f008ba7b0c6a0473223b1f084d62cc889cb5344da4fcbbc512956ce9452",
+    ".local/continuingLife/audio/overlay.json": "ce9041d0f7f70b4859ba58da83aedb69d5210a19f56d6953e40694873a4ae1b9",
+    ".local/continuingLife/audio/reuse-decodes.json": "c969312236eb0a70ff3d8fd355582113017bda352041d3ad13cb0611ab730f6c",
+    ".local/continuingLife/preflight-rejections.json": "629c3d9c6d429b9234225d1ee3c65bb6cbf2a0dd53abd08e1ba6e61f6ac012a1"
+  }
+}

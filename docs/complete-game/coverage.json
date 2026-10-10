@@ -10725,7 +10725,11 @@
       21468
     ],
     "freshActualPublicSession": 57056,
-    "freshTerminals": null,
+    "freshTerminals": {
+      "reader": 1,
+      "letters": 1,
+      "beginner": 0
+    },
     "sourceOnlyFrozenSeaOfInkFiles": 46,
     "sourceOnlyFrozenFortressFiles": 55,
     "futureBoatyardReceipt": "docs/complete-game/coastalBoatyardStableHandoffEvidence.json",
@@ -10734,7 +10738,11 @@
     "sourceOnlyFrozenGardenFiles": 34,
     "gardenPublicName": "Garden of Remembered Stories",
     "actualPublicWholeTerminalExitCode": 0,
-    "actualNormalWholeTerminals": null,
+    "actualNormalWholeTerminals": {
+      "reader": 1,
+      "letters": 1,
+      "beginner": 0
+    },
     "actualMutedPublicRegisteredDecodes": 77,
     "actualPublicChapterPictures": 56,
     "playedCohortSnapshotReceipt": "docs/complete-game/playedCoastalCohortEvidence.json",
@@ -10742,6 +10750,18 @@
     "sourceOnlyFrozenWorldContentPackFiles": 24,
     "sourceOnlyContentPackChecks": 20,
     "actualContentPackOfflineAcceptance": false,
-    "combinedPrivateBoatyardSourceAndJSONFiles": 22
+    "combinedPrivateBoatyardSourceAndJSONFiles": 22,
+    "normalWholeJobsClosed": true,
+    "actualNormalProfilesPassed": [
+      "beginner"
+    ],
+    "failedNormalProfilesRetained": [
+      "reader",
+      "letters"
+    ],
+    "sourceOnlyFrozenContinuingLifeFiles": 51,
+    "sourceOnlyFrozenWorldAccessFiles": 33,
+    "sourceOnlyFrozenCourtyardCampaignFiles": 22,
+    "actualContinuingLifeAccessCourtyardPlayerAcceptance": false
   }
 }

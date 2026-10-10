@@ -1,0 +1,21 @@
+@import '../../styles/variables.css';
+.worldTarget { outline-offset: -4px; }
+.worldTarget:focus-visible, .controls button:focus-visible, .settings button:focus-visible, .dialog :is(button,a,input,select,textarea):focus-visible { outline: 3px solid var(--ink-primary); box-shadow: 0 0 0 5px var(--surface-parchment-light); outline-offset: 3px; }
+.controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px; background: var(--surface-parchment); color: var(--ink-primary); border: 2px solid var(--border-gold-dark); touch-action: manipulation; }
+.controls button, .settings button { min-width: 48px; min-height: 48px; padding: 8px 12px; color: var(--ink-primary); background: var(--surface-parchment-light); border: 2px solid var(--border-gold-dark); font: inherit; }
+.pad { display: grid; grid-template-columns: repeat(3,minmax(48px,1fr)); gap: 6px; }
+.up { grid-column: 2; } .left { grid-column: 1; grid-row: 2; } .down { grid-column: 2; grid-row: 2; } .right { grid-column: 3; grid-row: 2; }
+.arabic { display: block; font-family: var(--world-access-font,var(--font-arabic-body)); font-size: calc(1.75rem * var(--world-access-arabic-scale,1)); line-height: 2.05; padding-block: .3em; direction: rtl; unicode-bidi: isolate; text-align: start; letter-spacing: normal; word-spacing: normal; white-space: normal; word-break: normal; overflow-wrap: normal; overflow: visible; height: auto; min-height: 0; font-synthesis: none; }
+.arabic input, .arabic textarea { font: inherit; line-height: inherit; padding-block: .35em; height: auto; min-height: 3em; }
+.dialog { color: var(--ink-primary); background: var(--surface-parchment); max-block-size: 65dvh; overflow-y: auto; padding: 16px; scroll-padding-block: 12px; }
+.dialog [lang="ar"] { font-family: var(--world-access-font,var(--font-arabic-body)); line-height: 2.05; padding-block: .3em; letter-spacing: normal; overflow: visible; height: auto; direction: rtl; unicode-bidi: isolate; }
+.reduced, .reduced * { scroll-behavior: auto !important; animation: none !important; transition: none !important; }
+@media (prefers-reduced-motion: reduce) { .controls,.dialog,.arabic { scroll-behavior:auto; animation:none; transition:none; } .dialog * { animation:none !important; transition:none !important; } }
+@media (max-width:500px) { .controls { max-inline-size:100%; } .controls button, .settings button { min-width:48px; min-height:48px; } }
+
+.dialog [lang="ar"] span { opacity: 1 !important; }
+.dialog :is(input,textarea)[lang="ar"] { min-block-size:3em; padding-block:.35em; }
+
+.settings { display:grid; gap:12px; color:var(--ink-primary); }
+.settings fieldset { display:flex; flex-wrap:wrap; gap:8px; }
+.settings button[aria-pressed="true"] { outline:2px solid var(--ink-primary); outline-offset:-4px; }

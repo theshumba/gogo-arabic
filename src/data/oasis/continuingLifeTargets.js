@@ -1,0 +1,3 @@
+import {CONTINUING_LIFE_IDS} from './continuingLifePlaces.js';import {continuingLifeMoment} from './continuingLifeScene.js';
+export const continuingLifeCompiledTargets=map=>CONTINUING_LIFE_IDS[map?.id]?[...map.interactions,...map.people].filter(t=>t.activity?.startsWith('continuingLife-')).map(t=>({...t,map:map.id})):[];
+export function continuingLifeRouteAll(map){return continuingLifeCompiledTargets(map).map(target=>{const moment=continuingLifeMoment(target);if(!moment||moment.screen!=='ContinuingLifeConnectedMoment')throw Error('Unrouted physical continuing-life target: '+target.id);return moment;});}

@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "status": "frozen-unapplied-source-preparation",
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "builds": 0,
+  "actualBrowser": false,
+  "guards": {
+    "src/game/living/main.js": "195495987aa8dbf9cf42ac52e908162249aae6e3f1f61c09291cfd122a8e4734",
+    "src/game/living/persistence.js": "aa2c61404ee38a4dacfb849903a20226455df3b3921e69e4cbb8ebdd6b04044f",
+    "src/game/living/simulation.js": "9cdcece87ed8bf5fc21cbfe1ad961505bf1ef5830eddc461702a9f01c8ac3a52",
+    "src/game/living/navigation.js": "e30b15fd682e2a484a2f8787a09518cc91ffc7711ba07145b2903a003df3250f",
+    "src/game/living/CourtyardScene.js": "8020c9934c3ec6e42d2d8546da6aaaf6205a4d68c546103d595c449c54d08501",
+    "courtyard.html": "8ee0fe39bc99fbcc88d18d66bfdd61662b31d1dc1d9b32c1200c17c816d3acab",
+    "public/assets/living-world/world.json": "5da2c8ba9a542830e09c4c02f4c1b6d0519cc91a92f9a0b244a0be8681b4719d",
+    "public/assets/living-world/words.json": "445430e5ca7cc4e41d5e4634a84b687bc489295233c3a0e5c93eff785ad1362e",
+    "src/store/store.js": "218cb4042953e4f9420d2bb4ab9729644af3bfb2484505f6913e9df31a7f594a",
+    "src/store/loadSave.js": "eff161da868f4a80711bfd16c9ab2c42a1c2369f2994c56e823c6b2a757ce8dc",
+    "src/store/demoGuard.js": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448",
+    "src/store/slices/oasisLifeSlice.js": "ac7d52b1a880ca14898beee36990982d6b159784824a426c1aa330e21aff5636",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/components/Opening/OasisImport.jsx": "9d7ccd9517416a0becc80640a7a658bd25baf06cd1cfb9996ac63ef068abe345",
+    "src/components/SaveLoad/SaveLoadMenu.jsx": "07cbd7d182bd7c6e2a4d9197dfa04d5e402f2cee707470c4b728004d56aaeacb",
+    "src/data/oasis/life.js": "d72ed6a649060fb5e732f57551f1c727c3a27524207095656807c0c512c411b6",
+    "src/data/oasis/save.js": "d31c1b53b7f5e23d889721b4e344d129355acdb60c76e3292b4bd2bee857ebf7",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/services/applySave.js": "99f482da7c0672b4739745d7343d1c17bd469a3a420a81d6f63db8eaa8fe79fe",
+    "src/services/playMode.js": "a785d7468ca26903708d7ead7ba0b9e006b68d20dc22ad3099e5012e22cfce85",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "vite.config.js": "abe815a35d5df15889d4c52c50d045f1374157da7960cab47bf9f5f6bd4601eb"
+  },
+  "candidates": ".local/courtyardCampaign/candidates.json",
+  "candidatesSHA256": "634d18f87047e881c63351268a4fa2c33c962fa0c40d93c1faa63f0a9800cecd",
+  "applicationOrder": [
+    "Wait for current real journeys to finish. Retain their original source, asset and played-parent cohorts; do not infer new acceptance from this package.",
+    "Check every exact shared guard and all frozen handoffs. A changed guard requires an explicit retained delta and new candidate/source receipts.",
+    "Apply the store candidate semantic delta: mode-scoped courtyardCampaign leaf, persistence whitelist, outer courtyard wrapper around withLoadSave, and the unreadable-byte-preserving storage guard. Keep actual demoGuard and normal opening evidence unchanged.",
+    "Apply the saveManager validation delta before returning migrated backups. Actual applySave continues receiving decoded slice data, using the existing atomic save/load and scoped persistence. Old saves without the new leaf get a fresh empty leaf, never the prior loaded courtyard visit.",
+    "Apply the SaveLoadMenu recovery embed with the same storage-guard instance. Unreadable root bytes remain unwritable until explicitly exported and a valid same-mode backup is selected; keep the original courtyard source separate.",
+    "Replace both OpeningWorld OasisImport embeds with the native CourtyardCampaignPlayer and remove the two old direct undo buttons. Capture the actual OpeningScene instance through a stable ref and callback. Route only to the existing backlanes workyard and the captured prior place after genuine access checks.",
+    "Retain OpeningScene geometry, original courtyard renderer/save keys, original standalone normal/demo routes, all original assets and owner review bytes. The event adapter waits for the real native OPENING_READY emitted after drawing and savePosition, and checks reservations and saved pose.",
+    "Run actual silent Firefox normal/demo import/export, partial reload, rejected/corrupt/oversized/conflicting files, route recovery and public save restoration after integration. Native/qualified/learner/owner judgements remain separate."
+  ],
+  "originalStorageKeys": {
+    "normal": "gogo-living-courtyard-v1",
+    "demo": "gogo-demo:gogo-living-courtyard-v1"
+  },
+  "newPersistentLeaf": "courtyardCampaign",
+  "newSaveGrants": false,
+  "migrationMeaning": "Explicit physical stock/work-history copy to the already connected workyard. No campaign facts, trial passes, pages, FSRS, teaching, independent recall or speech are awarded.",
+  "legacyEvidence": "The actual standalone renderer has audio.noAudio:true. Its water_1 and bread_1 heard flags remain legacy-label-exposed provenance only; they map to canonical maa and khubz without becoming actual hearing.",
+  "nativeRoutes": [
+    "backlanes",
+    "captured prior actual place"
+  ],
+  "limits": [
+    "Private candidates use absolute imports for source checks. Apply their semantic deltas, never copy them directly.",
+    "Host actual safe-arrival and storage/download behaviour require real Firefox proof. Current tests inject explicit events and memory storage.",
+    "Preserved original courtyard visuals remain owner-rejected; this package neither redraws nor reverses that verdict.",
+    "The copied raw history is bounded to 100,000 UTF-8 bytes; public campaign backup and persistence boundaries are bounded to 4 MiB.",
+    "The one previous connected workyard is retained, rebased on explicit undo without time-away production. No wall-clock reward or spoken competence is inferred."
+  ],
+  "actualPlayerAcceptance": false,
+  "actualOwnerAcceptance": false,
+  "releaseReady": false
+}

@@ -1,5 +1,5 @@
 {
-  "recordedUTC": "2026-10-10T23:25:19.174646+00:00",
+  "recordedUTC": "2026-10-10T23:52:59.422433+00:00",
   "aggregateDistricts": 36,
   "aggregatePages": 6,
   "mainPiecesRemaining": 31,
@@ -57,7 +57,11 @@
       "letters": 42515,
       "beginner": 21468
     },
-    "actualNormalTerminalExitCodes": null,
+    "actualNormalTerminalExitCodes": {
+      "reader": 1,
+      "letters": 1,
+      "beginner": 0
+    },
     "actualPrivateServerSession": 98591,
     "privatePort": 3194,
     "actualSourcePreparationExitCode": 0,
@@ -67,7 +71,8 @@
     "privateSourceFiles": 3271,
     "actualPrivateChanges": 3,
     "silent": true,
-    "accepted": false
+    "accepted": false,
+    "wholeJobsClosed": true
   },
   "freshPublic": {
     "actualToolSession": 57056,
@@ -82,7 +87,7 @@
     "actualWholeResultSHA256": "d8eba87ccb1a4fa4f2cffd10a5a111927a8103d308660d544f84cd58127519a2",
     "actualMutedRegisteredDecodes": 77,
     "actualChapterPictures": 56,
-    "normalJobsStillRequired": 3
+    "normalJobsStillRequired": 2
   },
   "freshActualMutePreferences": {
     "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/actual-silent-preferences.json",
@@ -138,6 +143,33 @@
       "scopedCommandsActualExitCode": 0,
       "actualFirefoxOfflineOrPerformanceAcceptance": false,
       "sharedApplication": false
+    },
+    "continuingLife": {
+      "files": 51,
+      "allowlist": "docs/complete-game/continuingLife-owned-files.json",
+      "allowlistSHA256": "118c809b6d0545a02aef43122574d8e9357d73df0a2577d2db75c6024f749bd5",
+      "sourceReceiptSHA256": "87bbb2020a7d4c15a33aa062b461c4e60976557f19fa969e42a058037438cf89",
+      "scopedSourceChecks": 109,
+      "actualPlayerAcceptance": false
+    },
+    "worldAccess": {
+      "files": 33,
+      "allowlist": "docs/complete-game/worldAccessAllowlist.json",
+      "allowlistSHA256": "d43df6f5511911ec4a8fd51b82b0918e2819446484b831c73f9ef4e8270c764f",
+      "sourceReceiptSHA256": "c971c5910e1899deab557aa0ab4f9269dc3a7817d32830abc3936b86aeaed06c",
+      "scopedSourceChecks": 49,
+      "silentArabicCoreTextCompositions": 3,
+      "actualDeviceOrPlayerAcceptance": false
+    },
+    "courtyardCampaign": {
+      "files": 22,
+      "allowlist": "docs/complete-game/courtyardCampaignOwnedFiles.json",
+      "allowlistSHA256": "f5e738ef59d7e187736fbf1399de416ea8a59e14ef1a77a010c2728736108359",
+      "integrationSHA256": "526609dff0789b8bcfb44c45bcb7a3e9d98a367d3bf3eb8bbb3431749e8cf3a9",
+      "scopedSourceChecks": 34,
+      "guardedHostCandidates": 4,
+      "actualPlayerAcceptance": false,
+      "originalOwnerVerdictPreserved": true
     }
   },
   "ownerMixedFilePins": {
@@ -152,5 +184,60 @@
   "releaseReady": false,
   "published": false,
   "checkpointRecordedUTC": "2026-10-10T23:29:13.801627+00:00",
-  "recordedPublicCompletionUTC": "2026-10-10T23:35:34.867222+00:00"
+  "recordedPublicCompletionUTC": "2026-10-10T23:35:34.867222+00:00",
+  "actualFourClosedTerminals": {
+    "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/actual-four-whole-terminals.json",
+    "sha256": "44983815f09fe8607016377c5578815b838338a57e0198205573a70b7c284a78",
+    "normal": {
+      "reader": {
+        "session": 32891,
+        "actualExitCode": 1,
+        "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-reader-warehouse-first",
+        "variant": "warehouse-first",
+        "wholeStoryTrialAndBackupReached": true,
+        "failureSHA256": "38b35bb7eea00fc0cf195807b2e308570fffcf366887a3369f3aa76db9a00977",
+        "networkSHA256": "b671b32d4b66fc7fd9613790657eb08fdbe48d41af1ac70166cd5b9380b815b7",
+        "unexpectedJourneyImageCancellations": 2,
+        "failureRetained": true,
+        "accepted": false
+      },
+      "letters": {
+        "session": 42515,
+        "actualExitCode": 1,
+        "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-letters-court-first",
+        "variant": "court-first",
+        "wholeStoryTrialAndBackupReached": true,
+        "failureSHA256": "d9558b3d85e746e0bd3c96ab88201b6bedc93aac1c48c6fd59eee015d31bcccf",
+        "networkSHA256": "8cf1067e4ca9c992106ae8a7331fda10411ee0d59587dacb3e729d35ce3cf0c1",
+        "unexpectedJourneyImageCancellations": 30,
+        "failureRetained": true,
+        "accepted": false
+      },
+      "beginner": {
+        "session": 21468,
+        "actualExitCode": 0,
+        "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-beginner-warehouse-first",
+        "variant": "warehouse-first",
+        "wholeStoryTrialAndBackupReached": true,
+        "resultSHA256": "f13227261546b4cb83a8bb550560f672f99fe55c8f943f478ebecbf260b9e5cb",
+        "actualMutedRegisteredDecodes": 77,
+        "normalStoresExact": true,
+        "actualWholeProfilePassed": true,
+        "aggregateDistrictAccepted": false
+      }
+    },
+    "public": {
+      "session": 57056,
+      "actualExitCode": 0,
+      "actualToolTerminal": {
+        "session_id": 57056,
+        "chunk_id": "a289da",
+        "wall_time_seconds": 4.8333e-05,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    }
+  },
+  "strictJourneyImageFailuresRemainRejected": true
 }

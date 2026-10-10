@@ -14,12 +14,33 @@
   ],
   "requiredCompiledPublic": true,
   "currentPublicActualExitCode": 0,
-  "currentNormalTerminals": null,
+  "currentNormalTerminals": {
+    "reader": {
+      "actualSession": 32891,
+      "actualExitCode": 1,
+      "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-reader-warehouse-first"
+    },
+    "letters": {
+      "actualSession": 42515,
+      "actualExitCode": 1,
+      "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-letters-court-first"
+    },
+    "beginner": {
+      "actualSession": 21468,
+      "actualExitCode": 0,
+      "evidence": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/evidence/gogo-coastal-arrival-beginner-warehouse-first"
+    }
+  },
   "freshOutputOnly": true,
   "allSnapshotFilesCopiedIndependently": true,
   "publicSnapshotRequiresRealDirectory": true,
   "actualStateBackupSourceMediaHashesRequired": true,
   "humanAcceptance": "pending",
   "releaseReady": false,
-  "published": false
+  "published": false,
+  "actualFourClosedTerminalReceipt": {
+    "path": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/stable-restore-handoff-reruns/actual-four-whole-terminals.json",
+    "sha256": "44983815f09fe8607016377c5578815b838338a57e0198205573a70b7c284a78"
+  },
+  "twoFailedProfilesRemainRequired": true
 }
