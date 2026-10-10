@@ -22,10 +22,10 @@
     "public/assets/opening/placements.json"
   ],
   "publicBrowserJourneys": 4,
-  "normalBrowserJourneys": 0,
+  "normalBrowserJourneys": 3,
   "languageVoiceAndOwnerReview": "pending",
   "releaseReady": false,
-  "basis": "Current production source/pixels, accepted compiled Firefox chapters/media/public backup, and four sequential public demo skip routes. Complete normal Weather journeys remain pending.",
+  "basis": "Current production source/pixels, accepted compiled chapters/media/public backup and four full demo routes, plus all three controlled same-profile normal journeys and earlier Camp-world returns. Human review remains pending.",
   "registeredViews": {
     "registeredMaps": 212,
     "states": 79,
@@ -68,7 +68,7 @@
     "publicSkipJob": 21822,
     "publicSkipExit": 0
   },
-  "next": "Complete all three same-profile normal Weather continuations, physical Hearth entry/return, earlier-world returns, teaching, delayed recall, strict trial, save and art-failure recovery. Then Shelter Workshop, Pass Departure, sixth scholar/page and every remaining whole-game requirement.",
+  "next": "Build Shelter Workshop, then Pass Departure, sixth scholar/page and every remaining whole-game requirement. No publication or human outcome is claimed.",
   "publicCompiledChapterProof": {
     "browser": "Firefox",
     "build": "0939a6aa98b0",
@@ -216,5 +216,8 @@
     "missingTextures": [],
     "rawResultSha256": "46acf3762788d5b2115fa7c46e3caad1122bec79f6695dc1c1949f54dc253a86",
     "limits": "Four sequential public demo skip routes from a selected authored welcome situation. Explicit work bypasses do not establish physically walked observation work or normal learning. Human scene, language, voice and learner outcomes remain pending."
-  }
+  },
+  "normalEarlierCampReturns": 3,
+  "normalConnectionEvidence": "docs/complete-game/mountain-weather-normal-evidence.json",
+  "districtAcceptedControlledLocally": true
 }

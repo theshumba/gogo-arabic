@@ -1189,7 +1189,7 @@
         "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
-        "status": "Public chapters/four skip routes and complete controlled reader normal continuation with earlier Camp return accepted. Letter-aware normal job running; beginner remains required. Human review pending.",
+        "status": "All three controlled same-profile normal journeys and earlier Camp returns accepted, together with 72 compiled public chapters and four complete demo routes. Qualified/native and owner/human review remain pending.",
         "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
         "newNounCandidates": 12,
         "coreEarlierReuses": 8,
@@ -1205,7 +1205,7 @@
           "trials": 1,
           "pages": 0
         },
-        "next": "Complete three same-profile normal Weather journeys, physical entry/return and earlier-world returns, strict teaching/recall/trial and actual recovery. Then Shelter Workshop, Pass Departure, sixth scholar/page and the entire remaining game.",
+        "next": "Build Shelter Workshop, then Pass Departure and the sixth scholar/page. Continue Coastal Port, Royal Palace, sixteen post-story destinations, ending, optional/continuing life and every human/system release requirement.",
         "brief": "docs/complete-game/mountain-weather-next-addition.md",
         "correctedMountainNewDefinitionBudget": 140,
         "currentRegisteredMountainNewDefinitions": 75,
@@ -1260,16 +1260,35 @@
         "actualPublicDemoBackupExportAndRestore": true,
         "normalWebStorageAndIndexedDbExact": true,
         "completePublicSkipRoutes": 4,
-        "normalBrowserJourneys": 1,
+        "normalBrowserJourneys": 3,
         "publicSkipJob": 21822,
-        "districtAcceptedControlledLocally": false,
+        "districtAcceptedControlledLocally": true,
         "publicSkipStepsPerRoute": 16,
         "publicBrowserJourneys": 4,
         "publicSkipJobExit": 0,
-        "actualNormalWeatherBrowserJourneys": 1,
+        "actualNormalWeatherBrowserJourneys": 3,
         "normalReaderEvidence": "docs/complete-game/mountain-weather-normal-reader-evidence.json",
         "normalReaderEarlierCampReturn": true,
-        "normalLettersJob": 37954
+        "normalLettersJob": 37954,
+        "normalLettersEvidence": "docs/complete-game/mountain-weather-normal-letters-evidence.json",
+        "normalLettersEarlierCampReturn": true,
+        "normalBeginnerJob": 88035,
+        "normalEarlierCampWorldReturns": 3,
+        "normalConnectionEvidence": "docs/complete-game/mountain-weather-normal-evidence.json",
+        "normalLearnerProfiles": [
+          "reader",
+          "letters",
+          "beginner"
+        ],
+        "normalBeginnerJobExit": 0,
+        "normalActualVariants": [
+          "east-wet",
+          "west-wet"
+        ],
+        "normalActualOrders": [
+          "messenger-first",
+          "observer-first"
+        ]
       }
     },
     {
@@ -2872,7 +2891,7 @@
     "sourceSceneCount": 212,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "212 registered native places, 478 development definitions, 1515 development model/word entries, 198 cast rows and 39 trial contracts. Controlled local acceptance remains 33 districts and five scholars/pages; Weather actual normal/public journeys and all human review remain pending.",
+    "runtime": "212 registered native places, 478 development definitions, 1515 development model/word entries, 198 cast rows and 39 trial contracts. Controlled local acceptance is 34 districts and five scholars/pages, including all three Weather journeys and earlier Camp returns. All human language/voice/scene/outcome and full-game release requirements remain pending.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -9161,7 +9180,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "212 registered native places, 478 development definitions, 1515 development model/word entries, 198 cast rows and 39 trial contracts. Controlled local acceptance remains 33 districts and five scholars/pages; Weather actual normal/public journeys and all human review remain pending.",
+    "campaignIntegration": "212 registered native places, 478 development definitions, 1515 development model/word entries, 198 cast rows and 39 trial contracts. Controlled local acceptance is 34 districts and five scholars/pages, including all three Weather journeys and earlier Camp returns. All human language/voice/scene/outcome and full-game release requirements remain pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
@@ -9385,10 +9404,10 @@
     ]
   },
   "localAcceptance": {
-    "campaignDistricts": 33,
+    "campaignDistricts": 34,
     "scholarsAndPages": 5,
     "basis": "Controlled normal fixtures and actual disposable Firefox routes, with inherited earlier campaign/letter fixtures explicit. This is not human review or release completion.",
-    "remainingCampaignDistricts": 15,
+    "remainingCampaignDistricts": 14,
     "remainingScholarsAndPages": 3,
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,
