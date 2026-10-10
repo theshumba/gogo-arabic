@@ -24,7 +24,7 @@ export const MOUNTAIN_PASS_SPACES={
   front('pass-council-front','pass-council-front',22,35,'passcouncil',16,21),front('pass-station-front','pass-station-front',75,35,'passstation',16,21),
   ...cliff('pass-court-upper-west',12,22,9),...cliff('pass-court-upper-east',65,22,8),...cliff('pass-court-lower',17,48,9),
   art('pass-court-pine-west','ridge-arrival-pine',14,35,2,1),art('pass-court-pine-east','ridge-arrival-pine',90,35,2,1),art('pass-court-rest','ridge-arrival-bench',37,35,3,1,{activity:'pass-rest'}),...study('passcourt',57,39),
-  exit('pass-court-shelter-return',4,32,'sheltercourt',95,32,'left'),exit('pass-court-stopping-path',99,32,'passshelter',6,28,'right'),exit('pass-court-high-path',50,56,'highpass',6,50,'right'),
+  exit('pass-court-shelter-return',4,32,'sheltercourt',95,45,'left'),exit('pass-court-stopping-path',99,32,'passshelter',6,28,'right'),exit('pass-court-high-path',50,56,'highpass',6,50,'right'),
  ],people:[person('passnabilcoordinator',49,29,'pass-coordinator','left')]},
  passcouncil:room('passcouncil',[
   ...cards('pass-council-earlier',10,12,'pass-earlier-plan','pass-earlier-plan'),...cards('pass-council-current',18,12,'pass-current-plan','pass-current-plan'),...cards('pass-council-condition',18,17,'pass-condition-card','pass-condition-reading'),...study('passcouncil',9,18),door('pass-council-return',16,23,'passcourt',26,39),

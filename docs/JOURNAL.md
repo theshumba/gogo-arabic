@@ -2282,3 +2282,14 @@ Shelter becomes the thirty-fifth district with controlled local acceptance. The 
 Pass preparation finds that its world generator would try to draw the new word diagrams itself. The two generators now share the combined definition while each draws its own pieces. The thirty-nine prepared diagrams keep identical pixels. Its future connection uses a separate lower eastern Shelter branch, preserving the existing quiet-lane route. Main saves and player registration are the next work, before Departure can be counted.
 
 Where the story stands: Shelter is accepted locally on current normal and compiled public evidence. Pass main saves and playable integration are next, then the sixth scholar/page and the whole remaining game. Counts are 35 districts, five pages and 33 major pieces plus the wider scope. The entire goal remains active, local and unpublished.
+
+
+## 219. Departure progress has its own saved place
+
+Pass gains an additive saved journey in the main game. Old backups receive only the missing new leaf. Earlier words, letters, trial history, journeys and five pages stay intact. Partial heard models, a wrong recoverable reply and the guide’s current stage can restore without retaining raw typed text. Normal saves reject demo chapter and completion actions.
+
+The three actual Shelter profiles support twelve normal and twelve separate demo root exercises. Public backups restore after 19,596 events, and all 432 authored demo leaves round-trip. The actual reducers preserve the three independent stop checks, retained retelling and correction, conditional plan, four accounts and six returns. Source teaching and audio/player approaches remain explicit fixtures. These do not grant the Departure trial, another manuscript page or a learning outcome. Sixty-four focused checks and 7,182 full-suite checks pass, with eleven existing skips.
+
+The lower-eastern connection avoids taking over Shelter’s quiet-lane exit. Its source return now points to the new branch. World and teaching generators can share one asset definition while preserving the prepared diagrams. Places, cast, contextual teaching, voices, trials and public demo controls remain the next player integration, before actual learner and demo journeys.
+
+Where the story stands: Shelter is accepted, Pass main saves are connected, and its playable journey is the next work. Counts remain 35 districts, five pages and 33 major pieces plus the whole wider scope. The goal remains active, local and unpublished.

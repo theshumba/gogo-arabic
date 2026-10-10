@@ -22,6 +22,7 @@ const slice = createSlice({ name: 'opening', initialState: freshOpeningLearning(
   setOpeningSupport(state, { payload }) { state.showSupport = Boolean(payload); },
   rememberBedouinDeparture(state) {if(state.facts.campStarsPassed)state.facts.campDepartureReady=true;},
   rememberMountainArrival(state) {if(state.facts.campMasterPassed)state.facts.mountainArrivalReady=true;},
+  rememberMountainPass(state) {if(state.facts.mountainShelterPassed)state.facts.mountainPassReady=true;},
   rememberMountainShelter(state) {if(state.facts.mountainWeatherPassed)state.facts.mountainShelterReady=true;},
   rememberMountainWeather(state) {if(state.facts.mountainHearthPassed)state.facts.mountainWeatherReady=true;},
   rememberMountainHearth(state) {if(state.facts.mountainHealerPassed)state.facts.mountainHearthReady=true;},
@@ -177,4 +178,4 @@ export const {rememberBedouinWeavers}=slice.actions;
 export const {rememberBedouinStories,rememberBedouinStars}=slice.actions;
 
 export const {rememberBedouinDeparture}=slice.actions;
-export const {rememberMountainShelter,rememberMountainWeather,rememberMountainHearth,rememberMountainHealer,rememberMountainArrival}=slice.actions;
+export const {rememberMountainPass,rememberMountainShelter,rememberMountainWeather,rememberMountainHearth,rememberMountainHealer,rememberMountainArrival}=slice.actions;

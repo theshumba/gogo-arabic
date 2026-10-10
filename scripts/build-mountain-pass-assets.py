@@ -20,7 +20,7 @@ def generate(data,art_root):
  # The existing Mountain palette is shared by the terrain and every new object.
  base=mountain_module();p={**data['palette'],**base.mountain_module().mountain_module().mountain_module().ridge_module().RIDGE_PALETTE}
  for key,meta in data['assets'].items():
-  if not key.startswith('pass-'):continue
+  if not key.startswith('pass-') or key.startswith('pass-word-'):continue
   assert meta.get('original')==BUILDER
   name=key.removeprefix('pass-');w,h=meta['w'],meta['h'];im=Image.new('RGBA',(w,h));d=ImageDraw.Draw(im)
   def box(b,t,e=None):d.rectangle(b,fill=p[t],outline=p[e] if e else None)

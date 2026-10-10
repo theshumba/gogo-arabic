@@ -26,8 +26,8 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed'].includes(action.payload)&&!IS_DEMO)return;
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed'].includes(action.payload)) return;
+      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed','mountainPassPassed'].includes(action.payload)&&!IS_DEMO)return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed','mountainHealerPassed','mountainHearthPassed','mountainWeatherPassed','mountainShelterPassed','mountainPassPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;
@@ -40,6 +40,7 @@ const demoSlice = createSlice({
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
     resetDemoMountainArrivalChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainArrival:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainArrivalReady','mountainArrivalPassed'])delete state.opening.facts[key];},
+    resetDemoMountainPassChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainPass:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainPassReady','mountainPassPassed'])delete state.opening.facts[key];},
     resetDemoMountainShelterChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainShelter:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainShelterReady','mountainShelterPassed'])delete state.opening.facts[key];},
     resetDemoMountainWeatherChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainWeather:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainWeatherReady','mountainWeatherPassed'])delete state.opening.facts[key];},
     resetDemoMountainHearthChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainHearth:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainHearthReady','mountainHearthPassed','mountainWeatherPassed'])delete state.opening.facts[key];},
@@ -146,4 +147,4 @@ export const {resetDemoBedouinDepartureChecks}=demoSlice.actions;
 
 export const {resetDemoBedouinScholarChecks}=demoSlice.actions;
 export const {resetDemoMountainArrivalChecks}=demoSlice.actions;
-export const {resetDemoMountainShelterChecks,resetDemoMountainWeatherChecks,resetDemoMountainHearthChecks,resetDemoMountainHealerChecks}=demoSlice.actions;
+export const {resetDemoMountainPassChecks,resetDemoMountainShelterChecks,resetDemoMountainWeatherChecks,resetDemoMountainHearthChecks,resetDemoMountainHealerChecks}=demoSlice.actions;

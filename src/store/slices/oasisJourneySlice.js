@@ -1,3 +1,9 @@
+import {freshMountainPass,applyMountainPassEvent} from '../../data/oasis/mountainPass.js';
+import {mountainPassDemoMoment} from '../../data/oasis/mountainPassDemo.js';
+import {canonicalMountainPassCommand} from '../../data/oasis/mountainPassCommands.js';
+import {mountainPassStoryReady,mountainPassReadiness} from '../../data/oasis/mountainPassReadiness.js';
+import {mountainPassAvailable} from '../../data/oasis/mountainPassWorkCommands.js';
+import {rememberMountainPass} from './openingSlice.js';
 import {freshMountainShelter,applyMountainShelterEvent} from '../../data/oasis/mountainShelter.js';
 import {mountainShelterDemoMoment} from '../../data/oasis/mountainShelterDemo.js';
 import {canonicalMountainShelterCommand} from '../../data/oasis/mountainShelterCommands.js';
@@ -113,6 +119,12 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainPassEvent(state,{payload}) {
+    const next=JSON.parse(JSON.stringify(state.mountainPass||freshMountainPass()));
+    if(applyMountainPassEvent(next,payload,{demo:IS_DEMO}))state.mountainPass=next;
+  },
+  resetDemoMountainPass(state) {if(IS_DEMO)state.mountainPass=freshMountainPass();},
+  setDemoMountainPassMoment(state,{payload}) {if(IS_DEMO){const s=mountainPassDemoMoment(payload?.id,payload?.variant,payload?.route,payload?.weatherVariant,payload?.shelterVariant);if(s)state.mountainPass=s;}},
   mountainShelterEvent(state,{payload}) {
     const next=JSON.parse(JSON.stringify(state.mountainShelter||freshMountainShelter()));
     if(applyMountainShelterEvent(next,payload,{demo:IS_DEMO}))state.mountainShelter=next;
@@ -972,5 +984,18 @@ export const mountainShelterCommand=(event,physical)=>(dispatch,getState)=>{
 export const startMountainShelterTrial=payload=>(dispatch,getState)=>{
  const state=getState(),o=state.opening,p=o?.position;
  if(IS_DEMO||payload?.district!=='mountainShelter'||!Number.isFinite(payload.at)||!mountainShelterReadiness(state,payload.at).ready||o.map!=='sheltercourt'||!p||Math.abs(p.x-49)+Math.abs(p.y-29)>1)return;
+ dispatch(startOpeningTrial(payload));
+};
+
+export const {resetDemoMountainPass,setDemoMountainPassMoment}=slice.actions;
+export const mountainPassCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalMountainPassCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;
+ dispatch(slice.actions.mountainPassEvent(canonical));
+ const state=getState();if(!IS_DEMO&&mountainPassAvailable(state)&&mountainPassStoryReady(state.oasisJourney.mountainPass))dispatch(rememberMountainPass());
+};
+
+export const startMountainPassTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='mountainPass'||!Number.isFinite(payload.at)||!mountainPassReadiness(state,payload.at).ready||o.map!=='passcourt'||!p||Math.abs(p.x-49)+Math.abs(p.y-29)>1)return;
  dispatch(startOpeningTrial(payload));
 };

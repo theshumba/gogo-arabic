@@ -51,14 +51,14 @@
   "firefoxDecodedAndEnded": 145,
   "normalBrowserJourneys": 0,
   "publicGameJourneys": 0,
-  "protectedArtFiles": 3601,
+  "protectedArtFiles": 3715,
   "protectedAudioFiles": 3591,
   "protectedChanged": [],
   "sourceHashes": {
     "src/data/oasis/mountainPassTeaching.js": "580abe5a78fb1a20dabb660cd99e5592044a60685a52a0e81c8ef09897ada430",
     "src/data/oasis/mountainPassCurriculum.js": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
     "scripts/build-mountain-pass-word-art.py": "4a26996d8cdb8aaff2ff5a86a8e1f683cab18d054fe4f23b143dec840eb054ed",
-    "scripts/build-mountain-pass-assets.py": "6538b06f2d26fae4f12b6c013ac0c5157c466df9690b36671ca639c4d67af62f",
+    "scripts/build-mountain-pass-assets.py": "8dd125c4faf290f9dde6782c4c275d699f55e7c5193cefd018d3b70a70608b2b",
     "scripts/build-mountain-pass-audio.mjs": "d1643c937ef7c80fdb24ff3e0e0f6dce9e2959d18c92d3075aa55816affedf70",
     "src/data/oasis/mountainPassLines.js": "9e42024ef2199bca2a2767315537686255cfbd8ba441ba1b3424b66a6301d240",
     "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
@@ -69,7 +69,7 @@
     "scripts/collect-mountain-pass-teaching-audio.py": "6207b9721e64d43e78f4937e2ea5475a8ce513fdb362d15a9ed03e680328f683"
   },
   "retainedProofHashes": {
-    ".local/complete-game-evidence/mountain-pass-word-art/result.json": "7f0db37f4525b349897f74c576a7cdcc8350ba14f1817f39920955c08a4b79f9",
+    ".local/complete-game-evidence/mountain-pass-word-art/result.json": "7311d64a08b3434304fddd1f9d4bccbc8039235d3dddde9c48f2352449ecd031",
     ".local/complete-game-evidence/mountain-pass-development-audio/manifest.json": "6dd6b6476fb4c0d54c82e1153e8c8a34212d79c52d2f60bfb3d201ceded826a2",
     ".local/complete-game-evidence/mountain-pass-development-audio-firefox.json": "8541971e6325a45e4d8cf370b6fb51ab7b59b5ceaf86056a26f040f91a9ae316",
     ".local/complete-game-evidence/mountain-pass-teaching-definition-check.json": "a4c2187214831029d14b092de4b43f8fcf034a2a220c7607bed9d27fde538603"
