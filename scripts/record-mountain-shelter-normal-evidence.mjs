@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {normalEvidenceDir,normalCheckpointPath} from './normal-evidence-paths.mjs';
+import path from 'node:path';
 import {MOUNTAIN_SHELTER_DISTRICT,MOUNTAIN_SHELTER_WORDS} from '../src/data/oasis/mountainShelterCurriculum.js';
 import {shelterLedger,shelterWorkComplete} from '../src/data/oasis/mountainShelterWork.js';
 const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
@@ -36,12 +37,17 @@ for(const profile of selected){
  assert.equal(returned.profile,profile);assert.equal(returned.browser,'Firefox');assert.equal(returned.actualCompletedShelterPredecessorSha256,sha(dir+'/trial-state.json'));assert.deepEqual(returned.errors,[]);
  assert.equal(state.opening.map,'mountainroad');assert.deepEqual(state.oasisJourney,trial.oasisJourney);for(const k of ['words','letters','trialHistory'])assert.deepEqual(state.opening[k],trial.opening[k]);
  for(const[path,hash]of Object.entries(returned.sourceHashes))assert.equal(sha(path),hash,path);
- for(const name of ['result.json','trial-state.json','taught-state.json','http-art-fault.json','earlier-camp-world-return/result.json','earlier-camp-world-return/state.json'])rawEvidenceSha256['gogo-mountain-shelter-'+profile+'/'+name]=sha(dir+'/'+name);
+ for(const name of ['result.json','trial-state.json','taught-state.json','http-art-fault.json','earlier-camp-world-return/result.json','earlier-camp-world-return/state.json'])rawEvidenceSha256[path.relative(process.cwd(),dir+'/'+name)]=sha(dir+'/'+name);
  profiles.push({profile,order:s.order,variant:s.variant,newLessons:26,correctReplies:38,wrongRecoveries:3,familiarWrites:profile==='beginner'?0:2,repetitions:3,readings:4,returns:6,restores:result.restores.length,workSamples:result.workSamples.length,observedDedicatedCarryOutputs:result.observedDedicatedCarryOutputs,separatePhysicalBayChecks:true,ledger,earlierCampWorldReturn:returned.steps,actualTrialCheckpointSha256:sha(dir+'/trial-state.json')});
 }
 const publicPath='docs/complete-game/mountain-shelter-public-evidence.json',publicProof=read(publicPath);
 assert.equal(publicProof.chapterCombinations,84);assert.equal(publicProof.developmentClipsDecodedAndEnded,111);assert.equal(publicProof.completePublicDemoSkipRoutes,4);assert.equal(publicProof.skipStepsPerRoute,19);assert(publicProof.publicControlsOnly&&publicProof.developmentHooksAbsent&&publicProof.normalWebStorageAndIndexedDbExact);
 for(const[path,hash]of Object.entries(publicProof.sourceHashes))assert.equal(sha(path),hash,path);
 const full=profiles.length===3;
+const choiceDependencies=['src/data/opening/questionChoices.js','src/components/Opening/OpeningLesson.jsx'];
+const compiledSharedChoiceDependenciesCurrent=choiceDependencies.every(p=>sharedHashes[p]&&sharedHashes[p]===publicProof.sourceHashes[p]);
+if(full)assert(compiledSharedChoiceDependenciesCurrent,'The compiled public proof must hash the same repaired choices and question component as all normal routes.');
 const receipt={checkpoint:`Shelter ${profiles.length} actual same-profile normal journeys and earlier Camp-world returns`,profiles,sourceHashes:sharedHashes,publicReceiptSha256:sha(publicPath),compiledBuild:publicProof.build,rawEvidenceSha256,acceptance:{acceptedDistricts:full?35:34,acceptedManuscriptPages:5,shelterDistrictAccepted:full,actualNormalShelterBrowserJourneys:profiles.length,wholeGameGoal:'active',published:false},fixtures:'Same-profile accepted Weather saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and both finite repair routines execute normally. Actual development-clip decoding and owner-demo chapters/skips are separate compiled proofs.',pending:[...(full?[]:['Remaining actual same-profile normal journeys and earlier Camp-world returns before Shelter district acceptance']),'Qualified/native Arabic and voice review','Owner scene judgement and learner/device/controller/offline/duration/retention/transfer checks',`The remaining ${full?13:14} districts, beginning with ${full?'Pass Departure':'Shelter normal acceptance'}, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements`],releaseReady:false};
-fs.writeFileSync('docs/complete-game/mountain-shelter-normal'+(full?'':'-'+selected.join('-'))+'-evidence.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({normalJourneys:profiles.length,earlierCampReturns:profiles.length,acceptedDistricts:full?35:34,acceptedPages:5,releaseReady:false}));
+receipt.compiledSharedChoiceDependenciesCurrent=compiledSharedChoiceDependenciesCurrent;
+if(!compiledSharedChoiceDependenciesCurrent)receipt.pending.unshift('Fresh compiled public chapter/skip proof must include the repaired shared choice and component hashes.');
+fs.writeFileSync('docs/complete-game/mountain-shelter-normal'+(full?'':'-'+selected.join('-'))+'-evidence.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({normalJourneys:profiles.length,earlierCampReturns:profiles.length,compiledSharedChoiceDependenciesCurrent,acceptedDistricts:full?35:34,acceptedPages:5,releaseReady:false}));

@@ -1,6 +1,6 @@
 import {wordModality} from '../opening/learning.js';
 import {normalizeModelReply} from '../opening/modelReply.js';
-import {freshMountainPass,mountainPassConversation,mountainPassTurn,mountainPassReadings,PASS_RETURNS,PASS_VARIANTS,PASS_WEATHER_VARIANTS,PASS_SHELTER_VARIANTS,MOUNTAIN_PASS_LINES} from './mountainPass.js';
+import {freshMountainPass,mountainPassConversation,mountainPassTurn,mountainPassReadings,PASS_RETURNS,PASS_VARIANTS,PASS_WEATHER_VARIANTS,PASS_SHELTER_VARIANTS,MOUNTAIN_PASS_LINES,MOUNTAIN_PASS_DEMO_SKIPS} from './mountainPass.js';
 import {MOUNTAIN_PASS_SPACES as spaces,MOUNTAIN_PASS_GUIDE as guide,MOUNTAIN_PASS_ROUTES as routes} from './mountainPassPlaces.js';
 import {mountainPassAvailable,canonicalMountainPassWorkCommand} from './mountainPassWorkCommands.js';
 import {passBlocked} from './mountainPassWork.js';
@@ -10,6 +10,12 @@ export const writtenMountainPassReply=(s,text)=>mountainPassTurn(s)?.choices.fin
 export function canonicalMountainPassCommand(root,e,demo=false,physical={}){
  const o=demo?root.demo?.opening:root.opening,s=root.oasisJourney?.mountainPass||freshMountainPass();
  if(!e||!o?.position||!mountainPassAvailable(root,demo)||root.time?.isPaused||physical.halted)return null;
+ if(e.type==='skip'){
+  if(!demo||!MOUNTAIN_PASS_DEMO_SKIPS.includes(e.id))return null;
+  const choices={variant:PASS_VARIANTS,route:Object.keys(routes),weatherVariant:PASS_WEATHER_VARIANTS,shelterVariant:PASS_SHELTER_VARIANTS};
+  for(const[k,values]of Object.entries(choices))if(e[k]!==undefined&&(!values.includes(e[k])||s.phase!=='idle'&&e[k]!==s[k]))return null;
+  return {type:e.type,id:e.id,variant:s.variant||e.variant||'wrong-time',route:s.route||e.route||'shelter-first',weatherVariant:s.weatherVariant||e.weatherVariant||'east-wet',shelterVariant:s.shelterVariant||e.shelterVariant||'sami-quiet'};
+ }
  if(s.phase!=='idle'&&!demo&&(s.weatherVariant!==root.oasisJourney?.mountainWeather?.variant||s.shelterVariant!==root.oasisJourney?.mountainShelter?.variant))return null;
  if(['guide-step','guide-warp','guide-arrived','check-stop'].includes(e.type))return e.type==='check-stop'&&s.phase!=='check-'+e.stop?null:canonicalMountainPassWorkCommand(root,e,demo,physical);
  // These consequences belong to completed conversations, never to a caller's claimed flag.

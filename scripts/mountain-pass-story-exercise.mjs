@@ -9,7 +9,8 @@ export function exercisePassStory(predecessor,route='shelter-first',variant='wro
  let state=structuredClone(predecessor),controller;const events=[],restores=[],snapshots=[],talks=[],usedModels=new Set();let token=0;
  state.oasisJourney.mountainPass=freshMountainPass();state.time={...state.time,isPaused:false};state.settings={...state.settings,reducedMotion:false};
  // Unregistered nouns cannot be taught through the live lesson screen yet. These 39 records are explicit source fixtures.
- for(const id of Object.keys(MOUNTAIN_PASS_WORDS))state.opening.words[id]={taughtAt:1700000000000,primary:'read',modalities:{read:{taughtAt:1700000000000}}};
+ const modality=state.opening.profile==='beginner'?'listen':'read';
+ for(const id of Object.keys(MOUNTAIN_PASS_WORDS))state.opening.words[id]={taughtAt:1700000000000,primary:modality,modalities:{[modality]:{taughtAt:1700000000000}}};
  const story=()=>state.oasisJourney.mountainPass,work=()=>story().work;
  const command=(event,physical={})=>{const e=canonicalMountainPassCommand(state,event,false,physical);if(!e)return null;const applied=applyMountainPassEvent(story(),e);if(applied)events.push(e);return applied;};
  const reset=()=>controller=new MountainPassGuide(()=>state,()=>null,command);reset();
@@ -60,10 +61,10 @@ export function exercisePassStory(predecessor,route='shelter-first',variant='wro
  approach('passshelter',spaces.passshelter.objects.find(p=>p.activity==='pass-rest'));assert.equal(command({type:'rest'}),true);
  approach('passcouncil',spaces.passcouncil.objects.find(p=>p.id==='pass-council-earlier-card'));assert.equal(command({type:'discover'}),true);
  for(const[id,map,person]of [['plan-memory','passcouncil',PASS_RETURNS.planner],['rest-memory','passshelter',PASS_RETURNS.attendant]]){nearPerson(map,person);assert.equal(command({type:'personal',id}),true);restore(id);}
- assert.deepEqual(talks,passTalkOrder(route));assert.equal(story().attempts.filter(a=>a.correct).length,47);assert.equal(story().attempts.filter(a=>!a.correct).length,3);assert.equal(story().repetitions,3);assert.equal(story().attempts.filter(a=>a.mode==='written').length,2);
+ assert.deepEqual(talks,passTalkOrder(route));assert.equal(story().attempts.filter(a=>a.correct).length,47);assert.equal(story().attempts.filter(a=>!a.correct).length,3);assert.equal(story().repetitions,3);assert.equal(story().attempts.filter(a=>a.mode==='written').length,state.opening.profile==='beginner'?0:2);
  for(const[key,value]of Object.entries(predecessor.oasisJourney))assert.deepEqual(state.oasisJourney[key],value,key);
  for(const[id,value]of Object.entries(predecessor.opening.words))assert.deepEqual(state.opening.words[id],value,id);
  for(const key of ['letters','facts','trialHistory'])assert.deepEqual(state.opening[key],predecessor.opening[key],key);
  assert(!state.opening.facts.mountainPassPassed);assert.deepEqual(state.oasisJourney.campaign.pages,predecessor.oasisJourney.campaign.pages);
- return {state,events,restores,snapshots,route,variant,talks,usedModels:[...usedModels],ledger:passLedger(work()),sourceFixtures:'Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred.'};
+ return {state,events,restores,snapshots,route,variant,talks,usedModels:[...usedModels],ledger:passLedger(work()),sourceFixtures:'Actual same-profile completed Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered '+modality+'-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred.'};
 }

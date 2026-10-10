@@ -8,7 +8,7 @@ import {shelterLedger,shelterWorkComplete} from '../src/data/oasis/mountainShelt
 import {mountainShelterConversation,mountainShelterInspections,shelterTalkOrder,validateMountainShelter} from '../src/data/oasis/mountainShelter.js';
 const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3166/gogo-arabic',out=process.env.GOGO_SHELTER_SKIP_OUT||'.local/complete-game-evidence/gogo-mountain-shelter-public-skips';
 await fs.mkdir(out,{recursive:true});
-const paths=['scripts/verify-mountain-shelter-public-skips.mjs','scripts/bedouin-stories-public-helpers.mjs','src/components/Opening/MountainShelterMoment.jsx','src/components/Opening/OpeningWorld.jsx','src/game/scenes/OpeningScene.js','src/data/oasis/mountainShelter.js','src/store/slices/oasisJourneySlice.js','src/store/slices/demoSlice.js'],sourceHashes={};
+const paths=['src/data/opening/questionChoices.js','src/components/Opening/OpeningLesson.jsx','scripts/verify-mountain-shelter-public-skips.mjs','scripts/bedouin-stories-public-helpers.mjs','src/components/Opening/MountainShelterMoment.jsx','src/components/Opening/OpeningWorld.jsx','src/game/scenes/OpeningScene.js','src/data/oasis/mountainShelter.js','src/store/slices/oasisJourneySlice.js','src/store/slices/demoSlice.js'],sourceHashes={};
 for(const path of paths)sourceHashes[path]=createHash('sha256').update(await fs.readFile(path)).digest('hex');
 await fs.writeFile(out+'/source-hashes-at-start.json',JSON.stringify(sourceHashes,null,2));
 const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],failed=[],textures=[],responses=[],routes=[];

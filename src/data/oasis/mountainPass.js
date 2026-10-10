@@ -1,6 +1,6 @@
 // Unregistered bounded Departure story. Authored exchanges earn meaning before work consequences.
 import {freshNativeDialogue,clearNativeDialogue,applyNativeDialogue,validateNativeDialogue,uniqueNativeId as add} from './boundedNativeDialogue.js';
-import {freshMountainPassWork,validateMountainPassWork,applyMountainPassWorkEvent,passCurrentStop} from './mountainPassWork.js';
+import {freshMountainPassWork,validateMountainPassWork,applyMountainPassWorkEvent,passCurrentStop,mountainPassGuideActive,mountainPassGuideGoal} from './mountainPassWork.js';
 import {MOUNTAIN_PASS_ROUTES as routes,MOUNTAIN_PASS_GUIDE as guide} from './mountainPassPlaces.js';
 import {MOUNTAIN_PASS_LINES} from './mountainPassLines.js';
 export {MOUNTAIN_PASS_LINES};
@@ -107,6 +107,7 @@ function finish(s,id){
 }
 export function applyMountainPassEvent(current,e,{demo=false}={}){
  if(!e)return false;let s;try{s=validateMountainPass(current,{demo});}catch{return false;}let changed=false;
+ if(demo&&e.type==='skip'){if(!applyPassDemoSkip(s,e))return false;try{Object.assign(current,validateMountainPass(s,{demo:true}));return true;}catch{return false;}}
  if(e.type==='start'&&s.phase==='idle'&&PASS_VARIANTS.includes(e.variant)&&Object.hasOwn(routes,e.route)&&PASS_WEATHER_VARIANTS.includes(e.weatherVariant)&&PASS_SHELTER_VARIANTS.includes(e.shelterVariant)){Object.assign(s,{variant:e.variant,route:e.route,weatherVariant:e.weatherVariant,shelterVariant:e.shelterVariant});phase(s,'welcome-talk');changed=true;}
  if(e.type==='meet'&&s.phase.startsWith('find-')&&!mountainPassConversation(s)){const c=specFor(s,nextTalk(s));if(c&&e.person===c.person){phase(s,c.id+'-talk');changed=true;}}
  if(['guide-step','guide-warp','guide-arrived','check-stop'].includes(e.type)){
@@ -122,4 +123,32 @@ export function applyMountainPassEvent(current,e,{demo=false}={}){
  if(e.type==='discover'&&s.reported&&!s.discovery){s.discovery=true;changed=true;}
  if(e.type==='personal'&&s.reported&&['plan-memory','rest-memory'].includes(e.id)&&s.personal!==e.id){s.personal=e.id;changed=true;}
  if(!changed)return false;try{Object.assign(current,validateMountainPass(s,{demo}));return true;}catch{return false;}
+}
+export const MOUNTAIN_PASS_DEMO_SKIPS=[...passTalkOrder('shelter-first'),'guide-meeting','arrive-shelter','arrive-station','arrive-pass','check-shelter','check-station','check-pass','guide-landing','guide-return','reading'];
+function applyPassDemoSkip(s,e){
+ if(!MOUNTAIN_PASS_DEMO_SKIPS.includes(e.id)||s.attempts.length||s.practised.length)return false;
+ const selectors={variant:PASS_VARIANTS,route:Object.keys(routes),weatherVariant:PASS_WEATHER_VARIANTS,shelterVariant:PASS_SHELTER_VARIANTS};
+ for(const[k,values]of Object.entries(selectors))if(e[k]!==undefined&&(!values.includes(e[k])||s.phase!=='idle'&&e[k]!==s[k]))return false;
+ const before=JSON.stringify(s);
+ if(s.phase==='idle'){Object.assign(s,{variant:e.variant||'wrong-time',route:e.route||'shelter-first',weatherVariant:e.weatherVariant||'east-wet',shelterVariant:e.shelterVariant||'sami-quiet'});phase(s,'welcome-talk');}
+ const order=passTalkOrder(s.route),arrival={ 'guide-meeting':'guide-brief','arrive-shelter':'stop-shelter','arrive-station':'stop-station','arrive-pass':'stop-pass','guide-landing':'retelling','guide-return':'report' };
+ const target=e.id==='reading'?order.length:e.id.startsWith('check-')?order.indexOf('stop-'+e.id.slice(6))+1:arrival[e.id]?order.indexOf(arrival[e.id]):order.indexOf(e.id)+1;
+ if(target<s.completedTalks.length)return false;
+ const arrive=()=>{if(!mountainPassGuideActive(s.work))return false;s.work.guide={...mountainPassGuideGoal(s.work)};if(!applyMountainPassWorkEvent(s.work,{type:'guide-arrived'}))return false;phase(s,possiblePhases(s)[0]);return true;};
+ const check=()=>{if(!s.phase.startsWith('check-')||!applyMountainPassWorkEvent(s.work,{type:'check-stop',stop:passCurrentStop(s.work)}))return false;phase(s,possiblePhases(s)[0]);return true;};
+ let guard=0;
+ while(s.completedTalks.length<target&&guard++<80){
+  const c=mountainPassConversation(s);
+  if(c){try{finish(s,c.id);}catch{return false;}continue;}
+  if(s.phase.startsWith('find-')){phase(s,nextTalk(s)+'-talk');continue;}
+  if(mountainPassGuideActive(s.work)){if(!arrive())return false;continue;}
+  if(s.phase.startsWith('check-')){if(!check())return false;continue;}
+  return false;
+ }
+ if(s.completedTalks.length<target)return false;
+ if(arrival[e.id]&&s.phase.startsWith('check-')&&!check())return false;
+ if(arrival[e.id]&&mountainPassGuideActive(s.work)&&!arrive())return false;
+ if(e.id.startsWith('check-')&&s.phase==='check-'+e.id.slice(6)&&!check())return false;
+ if(e.id==='reading'){const readings=mountainPassReadings(s);s.readings=readings.map(r=>r.id);s.readingModels=Object.fromEntries(readings.map(r=>[r.id,[...r.models]]));}
+ return JSON.stringify(s)!==before;
 }

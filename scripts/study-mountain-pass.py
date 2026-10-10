@@ -74,6 +74,18 @@ def main(result_path=None,output='docs/stills-mountain-pass-study'):
         proof['storyStates']=[name for name,state in states.items() if state.get('sourceStoryOnly')]
         proof['mainSaveCodecRegistration']=False
         proof['normalBrowserJourneys']=proof['publicBrowserJourneys']=0
+    if 'storyDemoEvidence' in result:
+        story=result['storyDemoEvidence']
+        for path,digest in story['sourceHashes'].items():assert sha(ROOT/path)==digest,path
+        proof['sourceStoryDemoOnly']=True
+        proof['storyBranches']=story['branches']
+        proof['storySourceHashes']=story['sourceHashes']
+        proof['sourceDemoContinuations']=len(story['demoEvidence'])
+        proof['sourceSequentialSkipRoutes']=len(story['consecutiveRoutes'])
+        proof['sourceChapterKinds']=story['sourceChapterKinds']
+        proof['sourceSkipKinds']=story['sourceSkipKinds']
+        proof['mainSaveCodecRegistration']=False
+        proof['normalBrowserJourneys']=proof['publicBrowserJourneys']=0
     paths=['src/data/oasis/mountainPassPlaces.js','scripts/mountain-pass-construction.mjs','scripts/build-mountain-pass-assets.py','scripts/study-mountain-pass.py','docs/stills/sprites.py','docs/stills/opening.py','src/data/opening/placements.js']
     proof['sourceHashes']={p:sha(ROOT/p) for p in paths}
     (out/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(out/'protected-hashes.json').write_text(json.dumps(protected,indent=2)+'\n');print(json.dumps(proof))

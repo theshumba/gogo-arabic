@@ -1,9 +1,9 @@
 """Retain compact completed public chapter/skip evidence, without disposable saves."""
 from pathlib import Path
-import hashlib,json
+import hashlib,json,os
 
 ROOT=Path(__file__).resolve().parents[1]
-RAW=ROOT/'.local/complete-game-evidence'
+RAW=ROOT/os.environ.get('GOGO_SHELTER_PUBLIC_ROOT','.local/complete-game-evidence')
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
     chapter_path=RAW/'gogo-mountain-shelter-public/result.json'
