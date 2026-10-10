@@ -1,0 +1,168 @@
+{
+  "scope": "Two complete public Departure demo journeys on the local Pages build, separate from three controlled normal continuations. Entire game remains active.",
+  "ownedRun": {
+    "handle": 16692,
+    "terminalChunk": "944abd",
+    "exit": 0,
+    "log": ".local/complete-game-evidence/departure-public-full-journeys-storage-api.log"
+  },
+  "result": {
+    "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/result.json",
+    "sha256": "d79cf5c7ce4a7ef0cf95b37ee821930c876665cdd208444ae4ab8756d2bb05f7"
+  },
+  "browser": "Firefox",
+  "build": "2e4d87caf7f9",
+  "precacheFiles": 4637,
+  "sourceHashes": {
+    "scripts/verify-bedouin-departure-public-journeys.mjs": "6b410a46339f56570c3f0e80281fb937b15095b278aa7281a2550814b1988db2",
+    "scripts/bedouin-stories-public-helpers.mjs": "68492da63d40cc8a4e39cea44c2457ffd946f2528ecfde9ae1d8b33af203e98c",
+    "scripts/bedouin-welcome-camera-public-portals.mjs": "dac9eb6413fe3d1633585ce3d9818beeb1c70b5a83cf9b6abb0d9df55411557b",
+    "src/components/Opening/BedouinDepartureMoment.jsx": "4fce82bdd1c25e914bae596d990777ad14194d535aa2ebcd71f7c2bb634d2edb",
+    "src/components/Opening/ModelledExchange.jsx": "e04df5ce75084ee645ad36109011ea4de7f38951c3acd0fdca0c410ff6963382",
+    "src/game/scenes/OpeningScene.js": "a50257c988cc75d3305561ce6958b7e7150a2ce6f8ffe3485dd2a539ea87549b",
+    "src/game/systems/BedouinDepartureCompanion.js": "2e7b6a2b2bc305e30a48820557274dd0064802c3c745237d7922a66d0bf8f3a5",
+    "src/data/opening/modelledReplyChoices.js": "d2a3480abc46c0c62a3160dca9f839b03441c2219bcc185a09eb45e3e993bb7d",
+    "src/data/oasis/bedouinDeparture.js": "bdb4b9cd93cd711bf167eaecf1cf8392e1227a9f88991b0f4b428ee2b32a21fe",
+    "src/data/opening/placements.js": "5a2882a85af0c94bb7dcd506d67f518d433fd6644ad654ed529eba192edd4f41",
+    "src/store/slices/oasisJourneySlice.js": "921aca2bfe315243370cd58ad62008630d47dbce2011b5e0bd4ecc273706c5f7",
+    "src/store/slices/demoSlice.js": "90851dd5b26a7e186de608b0e44f601f8bbc9d89b84f65a6f3f458cbc1e3bd16"
+  },
+  "actualCompletedNormalStarsPredecessorSha256": "acdc6dfcc2bb67c33f383a2d8c1ef22e6f9c8e119fcc3eafb0ce42829229d30f",
+  "journeys": [
+    {
+      "bundle": "blue",
+      "rememberedLandmark": "valley",
+      "correctReplies": 26,
+      "mandatoryRepetitions": 3,
+      "partialReloads": 9,
+      "supportedReadings": 5,
+      "rememberedReturns": 6,
+      "correctAnswerPositions": [
+        0,
+        1
+      ],
+      "panelHoldsCompanion": true,
+      "actualPlayerAndCompanionLoading": true,
+      "microphoneDenialPreservesTurnAndAttempts": true,
+      "pictures": [
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/blue-carrying.png",
+          "sha256": "a505a6df74f7e69bede2ad6915409281e0ef0fba07d0b44144b7ffc865c46110",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/blue-caravanstore.png",
+          "sha256": "6c4c25c54607f2e747b4283fa6cae78061403a0f5be5c70519449148211267ed",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/blue-maptent.png",
+          "sha256": "7ef50efee082c3626997314db5e643a9bfc5234435620f8d576151279d8b3047",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/blue-counciltent.png",
+          "sha256": "6970399cd508292f62daad2b8cc2119b8f4aa8ae945c13ee66b9fd1db59c5c44",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/blue-mountainroad.png",
+          "sha256": "2d7c0e794cdac256098d9eaeb68fc747c7f3ec0274685ca80a8e98555bf7a67a",
+          "inspected": true
+        }
+      ]
+    },
+    {
+      "bundle": "green",
+      "rememberedLandmark": "valley",
+      "correctReplies": 26,
+      "mandatoryRepetitions": 3,
+      "partialReloads": 9,
+      "supportedReadings": 5,
+      "rememberedReturns": 6,
+      "correctAnswerPositions": [
+        0,
+        1
+      ],
+      "panelHoldsCompanion": true,
+      "actualPlayerAndCompanionLoading": true,
+      "microphoneDenialPreservesTurnAndAttempts": true,
+      "pictures": [
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/green-carrying.png",
+          "sha256": "0d06513b3d36047e4cafe6f2b55d68539fd1066c739a93f775b8059a2ebb3f6d",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/green-caravanstore.png",
+          "sha256": "6c4c25c54607f2e747b4283fa6cae78061403a0f5be5c70519449148211267ed",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/green-maptent.png",
+          "sha256": "7ef50efee082c3626997314db5e643a9bfc5234435620f8d576151279d8b3047",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/green-counciltent.png",
+          "sha256": "6970399cd508292f62daad2b8cc2119b8f4aa8ae945c13ee66b9fd1db59c5c44",
+          "inspected": true
+        },
+        {
+          "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/green-mountainroad.png",
+          "sha256": "2d7c0e794cdac256098d9eaeb68fc747c7f3ec0274685ca80a8e98555bf7a67a",
+          "inspected": true
+        }
+      ]
+    }
+  ],
+  "physicalStarsEntryDepartureReturnReload": true,
+  "scopedResetPreservesEarlierLeaves": true,
+  "normalSnapshotBytesIdentical": true,
+  "normalSnapshots": [
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/normal-before-demo.json",
+      "sha256": "939a0d28f4ff7721cb58b49e8e7a425f9ad6a0d0f9a21cdf2ffdc782a1b65f4a"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/normal-after-blue.json",
+      "sha256": "939a0d28f4ff7721cb58b49e8e7a425f9ad6a0d0f9a21cdf2ffdc782a1b65f4a"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/normal-after-green.json",
+      "sha256": "939a0d28f4ff7721cb58b49e8e7a425f9ad6a0d0f9a21cdf2ffdc782a1b65f4a"
+    },
+    {
+      "path": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys/normal-after-reset.json",
+      "sha256": "939a0d28f4ff7721cb58b49e8e7a425f9ad6a0d0f9a21cdf2ffdc782a1b65f4a"
+    }
+  ],
+  "openingResponses": 23022,
+  "pageErrors": [],
+  "failedRequests": [],
+  "developmentHooksAbsent": true,
+  "realMutedMediaAtFourTimesSpeed": true,
+  "realClockUnmodified": true,
+  "backgroundServiceWorkerDisabled": true,
+  "normalStorageEnumeration": "Storage.length/key plus every baseline key queried with getItem; missing values are still failures",
+  "earlierRejectedRun": {
+    "handle": 93762,
+    "terminalChunk": "90d0ad",
+    "exit": 1,
+    "rawFolder": ".local/complete-game-evidence/gogo-bedouin-departure-public-journeys-preference-enumeration-failure",
+    "difference": "Object.keys snapshot lacked normal gogo-a11y-high-contrast=false; game-save entry and IndexedDB matched. No source deletion found. Missing preference did not recur with direct Storage key reads. Cause unproven, no game correction claimed."
+  },
+  "initialSandboxLaunch": {
+    "toolChunk": "d25f80",
+    "exit": 1,
+    "reason": "Firefox aborted before game launch; same disposable browser rerun outside sandbox."
+  },
+  "sceneLimits": "Carrying panel crops player feet; vertical cast overlap remains. Ten route views inspected, without owner approval.",
+  "pending": [
+    "Spring and Souk fixed-position conversation corrections",
+    "Fifth Camp scholar/page",
+    "Entire remaining game",
+    "Qualified/native language/audio, owner/learner, offline/device/controller, duration/retention/transfer outcomes"
+  ],
+  "releaseReady": false
+}

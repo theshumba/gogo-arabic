@@ -1,0 +1,190 @@
+{
+  "scope": "Read-only source audit of ten older separate conversation panels. Index zero is the first reply. No browser or comprehension claim.",
+  "actualSourceReadChunk": "23bb6c",
+  "actualEnumeratedToolChunk": "3b7c96",
+  "correctAnswerPositionsAcrossAuthoredConversations": {
+    "Binders": [
+      [
+        0,
+        0,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "CaravanDeparture": [
+      [
+        0,
+        1,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "Catalogue": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ]
+    ],
+    "Archives": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "MarketArrival": [
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "Observatory": [
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "ScriptSchool": [
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "Souk": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "SpringRoute": [
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "TownRecords": [
+      [
+        1,
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  "fixedPositionShortcutFound": [
+    "Souk",
+    "SpringRoute"
+  ],
+  "otherEightConversationsAlreadyRequireDifferentPositions": true,
+  "implementation": "Audit complete. Spring and Souk corrections remain pending; public run 16692 is terminal exit zero.",
+  "releaseReady": false,
+  "sourceHashes": {
+    "src/data/oasis/archives.js": "31ece6b68f44f84c87b9ae1ab8b3eb76dfd514947fd0ea18dec1add6dd2c98ac",
+    "src/data/oasis/binders.js": "b5c420d558936820539bdac9694fa6dd2bd64697ec6954c11ab2a579ed1f1ff3",
+    "src/data/oasis/caravanDeparture.js": "e42e1c0fb81b5464d526ada9eb9b546a1f3cd53e23c3120d2fc8c4af83985878",
+    "src/data/oasis/catalogue.js": "c5de436ea2ab6de1d34f0c2fb5a2e2ee402d3c0bb4d24dcac5c7f12a95152a84",
+    "src/data/oasis/marketArrival.js": "d4998bb348383f9826b3ebbdee5b1b4d5b0efc902948c0bd2bff7df7e8a50b34",
+    "src/data/oasis/observatory.js": "afcae76e314f678f678a5109f1fd211d5d6b83a1e0f3ef0562c40c97cc06d431",
+    "src/data/oasis/scriptSchool.js": "3e2e101b92710e39a6991622a6d49f3ab2da905cd7c0f520bba44e593facfbb2",
+    "src/data/oasis/souk.js": "4378cae423fb304ffb8e8006582168a4ca67cc5af75c81b5b1df0a1f369cdc83",
+    "src/data/oasis/springRoute.js": "43c2b698b9775bced16f66ea0874f8b7463a9c15491dc22b7c857433fd9782c4",
+    "src/data/oasis/townRecords.js": "26fd3582f9df1956bdfc930e40a5d32eda66e53da97e2ec207a1ac8b14de863b"
+  }
+}
