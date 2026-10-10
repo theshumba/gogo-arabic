@@ -1,0 +1,13 @@
+// Observe real browser decoding. Successful events are never manufactured.
+export function installCoastalArrivalBrowserMedia(){
+ const play=HTMLMediaElement.prototype.play;
+ HTMLMediaElement.prototype.play=function(...args){this.muted=true;this.volume=0;this.playbackRate=4;const began=performance.now();this.addEventListener('ended',()=>{const rows=JSON.parse(sessionStorage.getItem('coastalArrival-real-media-ends')||'[]');rows.push({src:this.currentSrc,duration:this.duration,currentTime:this.currentTime,ended:this.ended,muted:this.muted,volume:this.volume,playbackRate:this.playbackRate,actualWallMs:performance.now()-began});sessionStorage.setItem('coastalArrival-real-media-ends',JSON.stringify(rows));},{once:true});this.addEventListener('error',()=>{const rows=JSON.parse(sessionStorage.getItem('coastalArrival-real-media-errors')||'[]');rows.push({src:this.currentSrc,code:this.error?.code,muted:this.muted,volume:this.volume});sessionStorage.setItem('coastalArrival-real-media-errors',JSON.stringify(rows));},{once:true});return play.apply(this,args);};
+}
+export async function decodeCoastalArrivalRegisteredMedia(page,base,bindings){
+ return page.evaluate(async({base,bindings})=>{const rows=[];for(const[id,b]of Object.entries(bindings)){const a=new Audio(base+'/assets/opening/audio/'+b.file);a.muted=true;a.volume=0;a.playbackRate=4;try{await new Promise((resolve,reject)=>{const timer=setTimeout(()=>reject(Error('Actual registered decode timed out: '+id)),Math.max(15000,b.seconds*1000));a.addEventListener('ended',()=>{clearTimeout(timer);resolve();},{once:true});a.addEventListener('error',()=>{clearTimeout(timer);reject(Error('Actual registered decode failed: '+id));},{once:true});a.play().catch(e=>{clearTimeout(timer);reject(e);});});}catch(e){a.pause();throw e;}if(!a.ended||!Number.isFinite(a.duration)||a.duration<=0||!a.muted||a.volume!==0)throw Error('Actual registered decode did not end silently: '+id);rows.push({id,canonicalAudioId:b.canonicalAudioId,sha256:b.sha256,duration:a.duration,currentTime:a.currentTime,ended:a.ended,muted:a.muted,volume:a.volume,playbackRate:a.playbackRate});}return rows;},{base,bindings});
+}
+export async function coastalArrivalActualMediaReceipts(page){return page.evaluate(()=>({ends:JSON.parse(sessionStorage.getItem('coastalArrival-real-media-ends')||'[]'),errors:JSON.parse(sessionStorage.getItem('coastalArrival-real-media-errors')||'[]')}));}
+export function installCoastalArrivalNormalClock(at){
+ Date.now=()=>Number(sessionStorage.getItem('coastalArrival-clock')||at);
+ Object.defineProperty(navigator,'mediaDevices',{configurable:true,value:{getUserMedia:()=>Promise.reject(new DOMException('Disposable microphone denial','NotAllowedError'))}});
+}

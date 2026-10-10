@@ -9910,5 +9910,50 @@
     "releaseReady": false,
     "currentRuntimeBuild": "09bf6956c93c",
     "currentRuntimeBrowserAcceptance": "pending for repaired scholar/new Arrival/current Pass public coverage"
+  },
+  "latestSilentContinuation": {
+    "build": "12dff2d0a40c",
+    "ownerRequest": "Silent background game work, all local and unpublished",
+    "acceptedDistricts": 35,
+    "acceptedPages": 5,
+    "majorPiecesRemaining": 33,
+    "actualPartialTrialResumeAndHTTPArtRecovery": {
+      "checkpointIndex": 48,
+      "exitCode": 0,
+      "alternateTextures": 16,
+      "pageGranted": false
+    },
+    "registeredCampaignChecks": {
+      "exitCode": 0,
+      "passed": 7289,
+      "skipped": 11,
+      "files": 477,
+      "onlyExclusions": "Unregistered independent worker namespaces"
+    },
+    "normalScholarJobs": {
+      "reader": 53975,
+      "letters": 30007,
+      "beginner": 37413
+    },
+    "publicCoverage": "Current scholar and all16 Pass chapter/skip reruns still required",
+    "isolatedCandidates": {
+      "palaceGallery": {
+        "files": 33,
+        "checks": 61,
+        "playerAccepted": false
+      },
+      "timbuktu": {
+        "files": 40,
+        "checks": 117,
+        "playerAccepted": false
+      },
+      "arrivalBrowserPreparation": {
+        "files": 11,
+        "checks": 20,
+        "actualJourneys": 0
+      }
+    },
+    "nativeOwnerHumanReview": "pending",
+    "releaseReady": false
   }
 }

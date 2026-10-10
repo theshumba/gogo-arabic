@@ -1,0 +1,79 @@
+{
+  "registered": true,
+  "productionPureDefinitionsMatchPrivatelyExecutedCandidate": true,
+  "sharedSourcesMatchGuardedCandidatesExceptVerifiedPreloadFix": true,
+  "registeredPlaces": 231,
+  "castRows": 217,
+  "wordDefinitions": 567,
+  "trials": 43,
+  "build": "12dff2d0a40c",
+  "precacheFiles": 5859,
+  "backups": [
+    {
+      "profile": "reader",
+      "actualParentSHA256": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
+      "backupRoundTrip": true,
+      "fivePagesRetained": true,
+      "arrivalFresh": true
+    },
+    {
+      "profile": "letters",
+      "actualParentSHA256": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260",
+      "backupRoundTrip": true,
+      "fivePagesRetained": true,
+      "arrivalFresh": true
+    },
+    {
+      "profile": "beginner",
+      "actualParentSHA256": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa",
+      "backupRoundTrip": true,
+      "fivePagesRetained": true,
+      "arrivalFresh": true
+    }
+  ],
+  "guardedSharedFilesAtRegistration": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "src/components/Opening/NativeWord.jsx": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "f71d2a3a2abab734faa4fc16e370e20685df8f05b0c27e29c6926980e2849731",
+    "docs/stills/sprites.py": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+    "scripts/build-opening-assets.py": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+    "scripts/build-opening.mjs": "02a78c31e9f86f64f0ae827b3eb41b26529fca55a3068d331d02115398145069"
+  },
+  "currentSharedHashes": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "src/components/Opening/NativeWord.jsx": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "docs/stills/sprites.py": "ee3b1a780efdb25f1b8a5b21590725d3a50645d37faaba2d426218641c7ac063",
+    "scripts/build-opening-assets.py": "aaea3e73dcdacd2e32ba76d62f4fa88f3115a6074922c1f1937e96a028153a4d",
+    "scripts/build-opening.mjs": "02a78c31e9f86f64f0ae827b3eb41b26529fca55a3068d331d02115398145069"
+  },
+  "verifiedPreloadFollowup": {
+    "path": "src/game/scenes/OpeningScene.js",
+    "beforeSHA256": "f71d2a3a2abab734faa4fc16e370e20685df8f05b0c27e29c6926980e2849731",
+    "afterSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "receipt": ".local/complete-game-evidence/mountain-scholar-preload-trial-resume-fix/after.json",
+    "smokeExitCode": 0
+  },
+  "actualArrivalNormalJourneys": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "humanReview": "pending",
+  "releaseReady": false,
+  "limits": "Current pure registration, exact shared sources except the separately recorded actual preload correction, correct Pages compilation and actual five-page parent backup preservation only. No sixth page, normal Arrival journey, native voice or human acceptance is inferred."
+}

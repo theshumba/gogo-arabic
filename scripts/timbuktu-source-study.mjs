@@ -1,0 +1,12 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {TIMBUKTU_SPACES,TIMBUKTU_IDS,TIMBUKTU_CAST,TIMBUKTU_ART,TIMBUKTU_PERIOD} from '../src/data/oasis/timbuktuPlaces.js';
+import {timbuktuDemoMoment} from '../src/data/oasis/timbuktuDemo.js';
+import {projectTimbuktuMap} from '../src/data/oasis/timbuktuProjection.js';
+const out='.local/timbuktu';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:TIMBUKTU_SPACES,ids:TIMBUKTU_IDS,cast:TIMBUKTU_CAST,assets:TIMBUKTU_ART}),maps=Object.fromEntries(Object.keys(TIMBUKTU_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'not-recorded'}}]));
+const originalRows=Object.fromEntries(TIMBUKTU_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','compare','circle','remembered'].map(phase=>{const state=timbuktuDemoMoment(phase,'changed-witness');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectTimbuktuMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/timbuktu.js','src/data/oasis/timbuktuPlaces.js','src/data/oasis/timbuktuLines.js','src/data/oasis/timbuktuCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,period:TIMBUKTU_PERIOD,palette:built.palette,art:TIMBUKTU_ART,assets:built.assets,spaces:TIMBUKTU_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

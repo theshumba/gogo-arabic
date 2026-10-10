@@ -1,0 +1,251 @@
+{
+  "version": 1,
+  "destination": "timbuktu",
+  "status": "isolated-source-pending-shared-integration-and-human-review",
+  "sourceOnly": true,
+  "counts": {
+    "maps": 5,
+    "castRoles": 6,
+    "conversationTurns": 15,
+    "completeOriginalModels": 63,
+    "contextualChecks": 4,
+    "distinctModelEndedReturns": 6,
+    "variants": 2,
+    "profiles": 3,
+    "originalArtStateEntries": 18,
+    "compositionViews": 60,
+    "optionalWords": 4,
+    "campaignRequirementWordsAdded": 0,
+    "scopedTestsPassed": 117,
+    "actualPlayerJourneys": 0,
+    "actualBrowserBindingsEnded": 0,
+    "nativeHumanAcceptances": 0,
+    "ownerAcceptances": 0
+  },
+  "historicalFrame": {
+    "period": "Fifteenth–sixteenth century",
+    "primarySource": {
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/119/",
+      "consulted": "2026-10-10",
+      "section": "Description and Outstanding Universal Value",
+      "usedClaim": "Timbuktu was an intellectual centre in the fifteenth and sixteenth centuries.",
+      "limit": "Period frame only; no quoted manuscript, statistics, local ceremony or reconstructed building."
+    },
+    "fiction": "Every cast member, exercise folio, custody condition, seat, counter, account, question, place and conversation is original fictional game design.",
+    "register": "Fully vowelled MSA/fusha drafts, not historical everyday-speech reconstruction.",
+    "qualifiedNativeHistoricalReview": "pending"
+  },
+  "learning": {
+    "beginner": "Listening-led, no mandatory writing. Hear the prompt and every complete choice before selection.",
+    "letters": "Joined full-model reading plus meaning support; no new letter knowledge is fabricated.",
+    "reader": "Complete-model practice with restorable meaning support; familiar writing needs actual read teaching and a correct prior practised model.",
+    "callbackGuards": [
+      "actual adapter ended only",
+      "all choices heard",
+      "failed/stopped",
+      "unmounted",
+      "stale revision",
+      "changed profile or audio",
+      "native proximity/pose",
+      "moving cast and reserved squares"
+    ],
+    "supportIsTeachingEvidence": false,
+    "selectionsAreSpeakingEvidence": false,
+    "supportedChecksAreTransferEvidence": false,
+    "correction": "The earlier attribution/place remains beside the checked correction.",
+    "finiteWork": "Three available seats become three reserved speaker turns, then three used turns. One fictional exercise copy always stays on its stand, closes once and retains its owner."
+  },
+  "lexicon": {
+    "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "sourceSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "actualExactFormAndSenseEvidence": {
+      "riwaya": {
+        "ar": "رِوَايَةٌ",
+        "lemma": "رواية",
+        "line": 898,
+        "lineSHA256": "e514f38c65a45e08190ebd15b81c847975b29e296006fd8e2f32ea2b311da4a0",
+        "sense": "narration",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "munaqasha": {
+        "ar": "مُنَاقَشَةٌ",
+        "lemma": "مناقشة",
+        "line": 2900,
+        "lineSHA256": "644d13a48053b8548bf5701be6757dd59add6dd5f04b59ed17b63d367395c3fa",
+        "sense": "argument, controversy, dispute, debate, discussion",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "muqarana": {
+        "ar": "مُقَارَنَةٌ",
+        "lemma": "مقارنة",
+        "line": 64752,
+        "lineSHA256": "7b498b2ce7d4308e52921bb3a4d4f24744015894da88e14ecc2114de4258bcf9",
+        "sense": "comparison",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "waqfa": {
+        "ar": "وَقْفَةٌ",
+        "lemma": "وقفة",
+        "line": 77673,
+        "lineSHA256": "fdeddcd38ca6cc48e539ceb5f80ee1e6faae67f64a8ac6b70fc6cf43c2aa660d",
+        "sense": "stand, stop",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL. Original English teaching glosses.",
+    "canonicalReuses": [
+      "num_3",
+      "majlis",
+      "sahib",
+      "nuskha",
+      "rawi",
+      "qawl",
+      "tawdih",
+      "tasheeh"
+    ],
+    "sourceReview": "pending-qualified-native-review",
+    "noCampaignInflation": true
+  },
+  "audio": {
+    "privateRoot": ".local/timbuktu/audio/",
+    "voice": "Already-installed local macOS Majed, development placeholder; generation always writes output files. No paid or network voice calls.",
+    "newClips": 67,
+    "newWordClips": 4,
+    "newCompleteModelClips": 63,
+    "nonemptyIndependentlyDecodedNewClips": 67,
+    "independentlyDecodedCanonicalReuses": 8,
+    "bindings": 75,
+    "earlierRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateFamiliarClips": 0,
+    "productionImports": 0,
+    "actualFirefoxBindingsEnded": 0,
+    "nativeHumanRecordings": false,
+    "review": "pending-native-review",
+    "manifestSHA256": "74e51896de4d0522e5762b7c992a364ddeb3ff381064e7f1dd6356cafebcac7c",
+    "overlaySHA256": "a552790814541eb6e704304ded0fd780c6fe5688fc7118f49ed21b16bc8f0651",
+    "reuseDecodeSHA256": "7a88f4719845708c9ae762122cab6ff2f0427a801de94ca6ffa212cff6774bd8",
+    "ownedPlayback": "No browser launched and no audible playback run. No owned audio process remains.",
+    "futureSilence": "media.volume_scale='0.0', every media muted/volume0 and WebAudio destination through zero gain",
+    "sandboxAttempt": "Initial sandboxed local-voice conversion rejected its empty/invalid decoded PCM. Authorized access to the already-installed local service then generated the verified private bank. No native acceptance is inferred."
+  },
+  "visual": {
+    "nativeTilePx": 16,
+    "facelessStandInPx": [
+      16,
+      24
+    ],
+    "artAuthoring": "Original Python raster primitives using existing semantic palette, no external pixels copied.",
+    "generatedArtStateHashes": {
+      "timbuktu-guest-note.png": "6ded50e6ae478ce54e5d84a69ab3173597e0c7edb5601811ba36bcedf8a4f35b",
+      "timbuktu-folio-open.png": "f59f8e3032d59a2c4c3c3fce6007d90021a2ad3ad4fee1d3c6c7cbf1611a535a",
+      "timbuktu-three-seats.png": "ac4fc0dbc2ec092f70816cbea35ad9c95a9b688823ed171742b7365b7930e12b",
+      "timbuktu-copy-front.png": "80346b95be77b10bb2579b3e5068cbb53ea34a8ca258fb26b4b0e7430ec58fbe",
+      "timbuktu-store-front.png": "cf4b9480517390540dec667fc9893f415ebbf0bfc5a17569c8adf0e22be439a7",
+      "timbuktu-store-note.png": "edcb2b0c9aafc2823fa108f311d9789283247b373782acb153df616274b52971",
+      "timbuktu-folio-closed.png": "1b0d6fda71dd68222d5f1517d5f9f85ed815acebc4f9c779bf4df157ce29799c",
+      "timbuktu-turn-second.png": "aff48c0e4072b848041cd2861646550025192d575e57472f1855db40e845eb9b",
+      "timbuktu-turn-first.png": "72f075b34dcf540e1b84bf879a5ea8d23a80d92b6617b10bdd8250f11d3f2596",
+      "timbuktu-reserved-seats.png": "65312b846b642447ca9c222054b1d6b03686ae4b3c6d05aa9574f0b9fa9b2de7",
+      "timbuktu-used-seats.png": "9cebb160ab0211b6c734260e6bb0421535fa3e7ae84df1d55c15714da69e1c60",
+      "timbuktu-turn-third.png": "628a775dee82b88e7ec058f706247f8494b087925e314a1e55c35c695e2c6bcb",
+      "timbuktu-margin-hidden.png": "1657cb6a1f57f73d1bdb4208edf28ca76519eea4d6bfe646c5409203862b0cc6",
+      "timbuktu-margin-found.png": "f947fe0b23a13f5ab1e56b757b427c334475f2a1b80ed8b8f6cb8201de348bee",
+      "timbuktu-reading-front.png": "6fc3d00adabd30316e338e4ae647a322c2902f0d0db4965bf0f1f5f1cd6779cf",
+      "timbuktu-lodge-front.png": "ca58ce8c0de6f6220c8bf743dc2770545eb98dfd9d1b477d99ad1a4b52ee9d7f",
+      "timbuktu-paired-note.png": "554638bcc38283d962f82c806d0cfbc073a48373c224d77078405fa6249b4bdf",
+      "timbuktu-earlier-note.png": "524293b83b437c5324983a96d8d7edae11ac054551c297a69a9a1331f5f4c61e"
+    },
+    "phoneViewsInspected": [
+      "timbuktucourt-idle-phone.png",
+      "timbuktucopyroom-compare-phone.png",
+      "timbuktubookstore-compare-phone.png",
+      "timbuktulodge-compare-phone.png",
+      "timbuktureadinghouse-remembered-phone.png"
+    ],
+    "cast": "Existing original faceless designs are private stand-ins, not six newly accepted portraits.",
+    "ownerTaste": "pending",
+    "limits": [
+      "Sparse private compositions, not accepted Romestead depth.",
+      "No cast/work animation or actual player camera evidence.",
+      "Source compilation and private rendering are not production materialisation."
+    ],
+    "peopleSheetBefore": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "peopleSheetAfter": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9"
+  },
+  "resourceUse": [
+    {
+      "source": "docs/LEARNING-JOURNEY.md and existing NativeWord/Opening lessons",
+      "use": "Current modality and three profiles, no invented teaching/mastery from support."
+    },
+    {
+      "source": "src/data/oasis/nativePlaceTools.js and src/data/opening/placements.js",
+      "use": "Same native footprints, raised supports, blocking and compiled coordinates."
+    },
+    {
+      "source": "src/data/oasis/cordoba* and src/components/Opening/Cordoba*",
+      "use": "Read-only patterns for additive leaf, finite state, local play-ended adapter, physical guards and source component scaffolds. Frozen49 unchanged."
+    },
+    {
+      "source": "docs/research/open-game-repositories-2026-10-01/review.md",
+      "use": "Worker-specific reachable stations and visible finite reserved/used work. This reviewed report was read; no external repository execution or imported engine is claimed."
+    },
+    {
+      "source": "docs/research/deep-expansion-2026-10-02/integration-plan.md and round-2/integration-plan.md",
+      "use": "Explicit task dependencies, idempotent consequence, Arabic draft/educator review distinction."
+    },
+    {
+      "source": "docs/asset-catalogue/README.md, out/catalogue.json, layouts.md",
+      "use": "Existing owned native palette/furnishing/cast inspection. No new animal or incompatible asset import."
+    },
+    {
+      "source": "docs/POKEMON-TO-GOGO-IMPLEMENTATION-PLAN.md",
+      "use": "Clear native transitions and interaction-scale measurements. No actual reconstruction checkout or Nintendo pixels used."
+    },
+    {
+      "source": "docs/review-tool/data/taste.md and fix-list.md; referenced random-jars crop",
+      "use": "Preserve locked decisions; folio and accounts on raised supports, seat legs, no arbitrary floor jars."
+    },
+    {
+      "source": "docs/reference-library/selection.json and .local/timbuktu/reference-brief.md",
+      "use": "Search excludes binned suggestions; rankings are not owner approval."
+    },
+    {
+      "source": "docs/reference-library/media/1139980-003.jpg",
+      "sourceSHA256": "bc70907418bbb250657a296ccbf8565ab1f5a796c712ecae74a323abe36c139b",
+      "sourceURL": "https://store.steampowered.com/app/1139980/",
+      "ownerStatus": "unreviewed",
+      "use": "Inspected grouping of raised furniture and clear passage only; no external pixels, people faces or motifs reused."
+    }
+  ],
+  "accessAndIntegration": {
+    "normalGate": "Exactly eight distinct canonical manuscript pages and actual completed manuscript-ending v1, with the same eight observed pages.",
+    "actualGateSatisfied": false,
+    "preflight": "Missing genuine same-profile actual ending, public backup and per-page receipts rejects before browser creation/network/listening.",
+    "publicBrowserDriver": "Future helper only. Root still owns actual launch, public backup/reset/isolation and all profile journeys.",
+    "save": "Only owned timbuktu leaf, exact validation and retained correct-turn history. Other root/learning/campaign leaves preserved. Demo bypasses separate.",
+    "sharedRegistered": false,
+    "sharedApplied": false,
+    "sharedGuardReceipt": "docs/complete-game/timbuktu-shared-guards.json",
+    "guardCheckpoint": "Frozen Arrival source, before root’s later scholar-resume/dynamic-art-preload work. Intentionally preserved; reject any drift.",
+    "productionBuilt": false,
+    "published": false,
+    "sourceGuardStatus": "The frozen checkpoint pins are preserved. Root announced subsequent shared scene/build changes; the guard rejects any drift and no root change is attributed to this agent."
+  },
+  "evidence": {
+    ".local/timbuktu/tests.txt": "6e5055572d55b755ed4717ec0bbbdbc80eff3a60f90202fa1c9732a1d50059c4",
+    ".local/timbuktu/lexical.json": "f57984f1246c534a67574c9ebde59c9ede56fe7d71570dcc39e22326e8c24e1c",
+    ".local/timbuktu/source.json": "14a8cee03581bbc8d6adb39d5884707342f49f3d15ff7808befa4d995a00fcaa",
+    ".local/timbuktu/construction.json": "2d6a8efba53396274208d57aefad5d11e8b8660ffd57064fcf1b391e2b632a90",
+    ".local/timbuktu/things.json": "3d3962fac84575eba154e7f58be634e1787eb74bb9f85ad20a8a00efef396177"
+  }
+}

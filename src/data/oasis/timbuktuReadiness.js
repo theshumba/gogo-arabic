@@ -1,0 +1,7 @@
+import {timbuktuAvailable,validateTimbuktu} from './timbuktu.js';
+import {TIMBUKTU_SPACES,TIMBUKTU_IDS,TIMBUKTU_ART} from './timbuktuPlaces.js';
+import {nativeSpaceBlocked} from './nativePlaceTools.js';
+// A destination’s optional stock does not expand campaign or scholar requirements.
+export function timbuktuEntryPlan(root,demo=false){if(!timbuktuAvailable(root,demo))return {ready:false,reason:'genuine-eight-page-ending-required'};try{validateTimbuktu(root?.oasisJourney?.timbuktu,{demo:demo===true});}catch{return {ready:false,reason:'invalid-owned-save'};}return {ready:true,destination:'timbuktu',arrival:{map:'timbuktucourt',position:{x:23,y:22,dir:'up'}},sourceOnly:true,playerAccepted:false};}
+export function timbuktuSafePose(map,position,physical){const s=TIMBUKTU_SPACES[map];return Boolean(s&&position&&!nativeSpaceBlocked(s,position.x,position.y)&&!s.people.some(p=>p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.entityTargets)&&!physical.entityTargets.some(p=>p.map===map&&p.x===position.x&&p.y===position.y)&&Array.isArray(physical?.people)&&!physical.people.some(p=>p.map===map&&p.x===position.x&&p.y===position.y));}
+export const timbuktuRegistrationRequirements=()=>({destination:'timbuktu',ids:TIMBUKTU_IDS,assets:Object.keys(TIMBUKTU_ART),sharedApplied:false,normalPredecessorSatisfied:false,productionMediaMaterialised:false,playerJourneys:0,nativeLanguageAccepted:false,humanAccepted:false});

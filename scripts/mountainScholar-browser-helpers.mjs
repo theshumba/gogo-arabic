@@ -13,7 +13,8 @@ export function mountainScholarNormalControls(page,h,{base,out,profile}){
   // Explicit development fixture: suppress unrelated scheduled review popups.
   await page.evaluate(()=>{window.__OPENING_GAME__.scene.getScene('OpeningScene').nextReviewAt=Infinity;});
   const review=dialog().filter({has:page.locator('[data-opening-question]')});
-  if(await review.isVisible())await review.getByRole('button',{name:'Close',exact:true}).click();
+  const trial=(await h.state()).opening.trial;
+  if(trial?.status!=='active'&&await review.isVisible())await review.getByRole('button',{name:'Close',exact:true}).click();
   const run=page.getByRole('button',{name:'Run',exact:true});if(await run.count())await run.click();
  }
  async function restore(value,name){
