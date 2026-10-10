@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "destination": "cairo",
+  "status": "read-only-current-interface-pins-not-an-applied-patch",
+  "sharedWrites": 0,
+  "candidateFiles": 0,
+  "rejection": "Any byte drift requires root review and fresh composition. No patch is applied by this script.",
+  "guards": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "observedSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "observedSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "observedSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "observedSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "observedSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "observedSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015"
+    },
+    {
+      "path": "src/services/openingAudio.js",
+      "observedSHA256": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346"
+    },
+    {
+      "path": "src/data/oasis/campaignJourney.js",
+      "observedSHA256": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700"
+    },
+    {
+      "path": "src/data/oasis/mountainScholar.js",
+      "observedSHA256": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarActions.js",
+      "observedSHA256": "0f90ba8a41a2b985110de480ef0796ec5dd76d0d1cd91603dd1c0b6feab8a29a"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCommands.js",
+      "observedSHA256": "afa03c67cf3ee5cdf572336d28e566a7cd90f714722e5d63bc6a5b9551a06800"
+    },
+    {
+      "path": "src/data/oasis/mountainScholarCurriculum.js",
+      "observedSHA256": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71"
+    },
+    {
+      "path": "src/services/saveManager.js",
+      "observedSHA256": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902"
+    },
+    {
+      "path": "src/store/demoGuard.js",
+      "observedSHA256": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448"
+    },
+    {
+      "path": "src/data/opening/camera.js",
+      "observedSHA256": "9e5c217a9708be28b85fa2f004c0944a4735385e6ca69b6c80bdcae8d7c8be8f"
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "observedSHA256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058"
+    },
+    {
+      "path": "src/components/Opening/OpeningLesson.jsx",
+      "observedSHA256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c"
+    },
+    {
+      "path": "src/data/oasis/nativePlaceTools.js",
+      "observedSHA256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e"
+    },
+    {
+      "path": "src/data/opening/modelReply.js",
+      "observedSHA256": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839"
+    },
+    {
+      "path": "public/assets/opening/people.png",
+      "observedSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9"
+    },
+    {
+      "path": "docs/review-tool/data/review.json",
+      "observedSHA256": "f6ed4ce8e83dec5beea5111e7dabb94b244d80577b8d51526d87f28691efe968"
+    },
+    {
+      "path": "docs/review-tool/data/taste.md",
+      "observedSHA256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6"
+    },
+    {
+      "path": "docs/review-tool/data/fix-list.md",
+      "observedSHA256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74"
+    }
+  ]
+}

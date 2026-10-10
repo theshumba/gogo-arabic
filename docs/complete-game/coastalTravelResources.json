@@ -1,0 +1,229 @@
+{
+  "observedAt": "2026-10-10T21:16:48.349959+00:00",
+  "status": "Isolated source and private original compositions/development media, no registered player acceptance",
+  "evidenceSHA256": {
+    ".local/coastalTravel/source-evidence.json": "2c3f7538d52b41e70c75d28de03c43683ec479a6eab0e9a53b8b10cccc4b933e",
+    ".local/coastalTravel/syntax.json": "5f86b683595ffc8c9ea4ad30535cbf4dcd36d8a7829d2e1eb1e9b1fc3e4e0514",
+    ".local/coastalTravel/test-results.json": "1248ed04cef31636ce072daf7a0c9aa9bf4c1aa6816a67388b0606e18e7b7a37",
+    ".local/coastalTravel/study/construction.json": "71ae5e0a8ddfb68bac9ea79f0a3ada2648da7b0abd3b6540a743ef59175a4660",
+    ".local/coastalTravel/study/protected-hashes.json": "7a61dbfa3cdd7e23077a55058d5783b796bc9a55d8a5a13f1b477f3897ff138a",
+    ".local/coastalTravel/word-art/manifest.json": "8418a3651eee7712c66e71ad24eeb3b94cf17384f4c0c5290fd179eb90990c2b",
+    ".local/coastalTravel/audio/manifest.json": "4ec36a2435ae831026d0680a8fc8a121a9bc7f3f965458d638971f16451ff2a1",
+    ".local/coastalTravel/audio/overlay.json": "28c8d68891527af3dfe280241d7981a9b7c42c34dd0263d7e02fe1bbf817d60b",
+    ".local/coastalTravel/audio/firefox.json": "ea6ca95af047bd9d5108c4ac2271d38a67d9ca4077ba88006127e5777c912ea8",
+    ".local/coastalTravel/inspection.json": "6f840b1a84db158d35b9a5aad944fcc83eef94cb16afba20b33e62107abc05a8"
+  },
+  "lexicalSource": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "lexicalSourceSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "canonicalBudget": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "selected": 72,
+    "remaining": 68,
+    "future": [
+      23,
+      23,
+      22
+    ]
+  },
+  "newDefinitions": 24,
+  "newModels": 42,
+  "canonicalFamiliarModels": [
+    "caRepeatMale",
+    "caRepeatFemale",
+    "mhUnderstood"
+  ],
+  "earlierWordReuses": "19 canonical existing forms, including sign/signal, observation, approval and evidence. Their exact teaching definitions remain unchanged; no guidebook reinterpretation of dalil is registered.",
+  "sourceEvidence": {
+    "status": "Canonical isolated source preparation, not played parents or acceptance",
+    "normal": [
+      {
+        "profile": "beginner",
+        "variant": "court-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "beginner",
+        "variant": "home-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "court-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "home-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "court-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "home-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      }
+    ],
+    "chapters": 48,
+    "normalBrowserRuns": 0,
+    "humanAcceptance": "pending",
+    "releaseReady": false
+  },
+  "tests": {
+    "files": 6,
+    "passed": 45,
+    "failed": 0,
+    "syntaxChecks": 26,
+    "scope": "Owned source/component/preflight contracts only"
+  },
+  "nativeConstruction": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 54,
+    "renderedViews": 114,
+    "originalPieces": 36,
+    "newCastRows": 6,
+    "preservedCastRows": 217,
+    "registeredMapsUnchanged": 231,
+    "protectedFiles": 5271,
+    "protectedChanged": [],
+    "finiteWork": "Two finite route markers and one retained original sheet, with a visible corrected sheet and actual stop confirmation cards. No departure is claimed.",
+    "nativeQualifiedOwnerReview": "pending",
+    "registeredPlayerJourneys": 0,
+    "releaseReady": false
+  },
+  "wordDiagrams": {
+    "sourceOnly": true,
+    "originalDiagrams": 24,
+    "distinctSha256": 24,
+    "nativeScale": [
+      32,
+      24
+    ],
+    "dictionaryFormPreserved": true,
+    "productionWrites": 0,
+    "protectedFiles": 3956,
+    "protectedChanged": [],
+    "review": "pending-qualified-review",
+    "nativeReview": "pending",
+    "ownerReview": "pending",
+    "registeredTeaching": false,
+    "releaseReady": false,
+    "sourceSha256": "ec7642e4f3ea4df917f8ac076ef6d17793025dc89f39e94f97379d4bb5f1c737"
+  },
+  "audio": {
+    "newWordClips": 24,
+    "newModelClips": 42,
+    "newDevelopmentClips": 66,
+    "exactEarlierBindings": 3,
+    "independentNonemptyPCMDecodes": 69,
+    "actualMutedFirefoxEnds": 69,
+    "registeredBaseRowsPreserved": 1816,
+    "preparedTravelOverlayRows": 1882,
+    "futureAfterBoatyardAndTravelRows": 1955,
+    "aliasRows": 0,
+    "actualGameJourneys": 0,
+    "processPref": "media.volume_scale string 0.0",
+    "speakerOutput": false,
+    "voice": "Installed local Majed, files only, generated development placeholders",
+    "paidOrNetworkVoiceCalls": 0,
+    "earlierProtectedFiles": 3964,
+    "protectedChanged": [],
+    "browserClosed": true
+  },
+  "originalResourceUse": [
+    "Hand-authored native coastal drawing primitives in coastalTravelStudy.py and coastalTravelWordArt.py",
+    "Read-only retained project palette, native ground/cast renderer and approved original 16x24 base grids, with six original styles; earlier cast bytes unchanged",
+    "Retained dictionary JSONL exact forms/senses/line hashes, no downloads",
+    "Existing exact production caRepeatMale/caRepeatFemale/mhUnderstood bytes reused without aliases or duplicate generation"
+  ],
+  "inspectedPrivatePhoneCompositions": {
+    "reviewer": "Agent source/composition inspection, not owner approval",
+    "phone": [
+      {
+        "file": "study/png/coastalTravelCourt-phone.png",
+        "sha256": "39e3319af86db885194aaef7c7dbf9010808f5faeb8083e101ee056c1609947f"
+      },
+      {
+        "file": "study/png/court-first-first-turn-work-phone.png",
+        "sha256": "3652804e46523c70e30dc8dc848ea124aec4f34415b7e56e0b764af69db0ff31"
+      },
+      {
+        "file": "study/png/court-first-correction-work-phone.png",
+        "sha256": "d18a8b30971f9b171034738d6dbc684119d069e01952d6359f491a230996be5d"
+      },
+      {
+        "file": "study/png/court-first-outcome-talk-phone.png",
+        "sha256": "3dab969351afac3f6540ab38a6e8dfc7738470e683b8428ee44412a593f46517"
+      },
+      {
+        "file": "study/png/court-first-account-talk-phone.png",
+        "sha256": "62fea021d3a07b14b3abedec687a09b10fc49644f0d74e11a8899f0330576cd4"
+      },
+      {
+        "file": "study/png/home-first-first-talk-phone.png",
+        "sha256": "76f16f0407b341f2022698d47f9712239241bba8aaa2e8db1b50fdcde382c598"
+      }
+    ],
+    "wordContactSheetSHA256": "dd0b9ea38f597e8621990772110bf25ea3656365f96f4dfca7f6e5bc2c9c4be6",
+    "findings": "Adjacent source poses prefer a support’s front tile or a person’s side, keeping the original traveller visible. The revised straight route physically reaches the northern logbook door. Original and corrected cards, route marker stock and visited-stop changes are visible in their authored source phases.",
+    "qualifiedNativeOwnerReview": "pending"
+  },
+  "referenceRecordsWritten": 0,
+  "ownerRecordsWritten": 0,
+  "sharedFilesWritten": 0,
+  "productionFilesWritten": 0,
+  "productionBuilds": 0,
+  "staged": false,
+  "committed": false,
+  "published": false,
+  "normalPlayerRuns": 0,
+  "publicPlayerRuns": 0,
+  "qualifiedReview": "pending",
+  "nativePronunciationAndRecordingReview": "pending",
+  "ownerApproval": "pending",
+  "humanLearningAndTransferAcceptance": "pending",
+  "releaseReady": false,
+  "resolvedPreparationFailures": [
+    "Initial sandbox Majed output decoded to empty PCM and was rejected; authorized installed service execution later produced all nonempty files.",
+    "A sandbox Firefox launch aborted before playback; the single successful disposable local Firefox run was muted and closed.",
+    "Audio preflight rejected five existing canonical IDs; four exact familiar forms became reuses, four genuinely new dictionary forms filled their budget slots, and going uses distinct dhahabGoing instead of gold dhahab.",
+    "An initial delayed-recall source test lacked an attempts fixture; the explicit fixture was completed and all final 45 tests passed."
+  ]
+}

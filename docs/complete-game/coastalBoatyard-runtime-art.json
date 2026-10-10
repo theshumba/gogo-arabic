@@ -1,0 +1,2134 @@
+{
+  "wordGeneratorDelta": {
+    "file": "scripts/coastalBoatyardWordArt.py",
+    "beforeSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+    "afterSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+    "originalPrivateReceipt": ".local/coastalBoatyard/word-art/result.json",
+    "originalReceiptPreserved": true,
+    "drawingsRetainedVerbatim": true,
+    "registered": false
+  },
+  "unregistered": true,
+  "productionWrites": 0,
+  "originalPieces": 32,
+  "wordDiagrams": 24,
+  "groundLayers": 6,
+  "nativeCastRowsAdded": 6,
+  "earlierCastRowsExact": 217,
+  "newCardinalWalkPixelsExact": false,
+  "authoredCastBodyAndGeometryExact": true,
+  "outlinedWalkHemDelta": [
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 20,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 21,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 58,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 59,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 83,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 85,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 86,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 121,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 124,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 147,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 150,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 185,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 186,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 188,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 212,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 213,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 250,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardSawsan",
+      "x": 251,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 20,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 21,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 58,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 59,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 83,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 85,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 86,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 121,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 124,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 147,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 150,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 185,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 186,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 188,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 212,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 213,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 250,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardRuqayya",
+      "x": 251,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 20,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 21,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 58,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 59,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 83,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 85,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 86,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 121,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 124,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 147,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 150,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 185,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 186,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 188,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 212,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 213,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 250,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardBilal",
+      "x": 251,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 20,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 21,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 58,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 59,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 83,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 85,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 86,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 121,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 124,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 147,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 150,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 185,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 186,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 188,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 212,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 213,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 250,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardDana",
+      "x": 251,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 20,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 21,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 58,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 59,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 83,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 85,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 86,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 121,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 124,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 147,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 150,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 185,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 186,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 188,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 212,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 213,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 250,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardYasir",
+      "x": 251,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 20,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 21,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 58,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 59,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 83,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 85,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 86,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 121,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 124,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 147,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 150,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 185,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 186,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 188,
+      "rowY": 22,
+      "before": [
+        0,
+        0,
+        0,
+        70
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 212,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 213,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 250,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    },
+    {
+      "cast": "coastalBoatyardMarwan",
+      "x": 251,
+      "rowY": 22,
+      "before": [
+        74,
+        41,
+        32,
+        255
+      ],
+      "after": [
+        32,
+        20,
+        26,
+        255
+      ]
+    }
+  ],
+  "exactPixels": {
+    "coastalBoatyard-workshop": {
+      "sha256": "2ab153e2145f6fa4d59ec7ed8ee1ba9a66831599aec9d7fb01cecce20cb62002",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-shade": {
+      "sha256": "6b4cad8aa7edaa945ff63c43dacca2b3aafbeb7bd79623a06bc044ffbc922d8f",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-post": {
+      "sha256": "3a44cc7f18b68cb672cf4305e5e3459287bc29ddeb8e2c608d7b202ab4241080",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-bench": {
+      "sha256": "1806b312adb4ab9cba3b61583c4bef4a3c360479886b698a3ffa4b81ac534a9c",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-cradle": {
+      "sha256": "0150426aa413a898bb35fb4df38fa009f7e7f5aa75b0b2beefbd5e574e6bb4e7",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-boat-damaged": {
+      "sha256": "47c05c7b263073b5dc84626bfe16ee69ac4a5104a0c5e901bb12d4ea642a8571",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-boat-fitted": {
+      "sha256": "54ebcb973e9ce388fe0fb01db04be3da41169c11cfd5c5e9ccf22c10d62ea592",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-boat-pegged": {
+      "sha256": "46bbbaaaaf9b9761abaa66761b3f7ab031b7619701fcc7f0f35960f47b7e2ad5",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-boat-sealed": {
+      "sha256": "7480c55b62d89d5a8b6d2e8e2d19b8a073a3800e4eefeae0958dfd1d59531f8d",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-boat-ready": {
+      "sha256": "f719a0c31cd8a67e42479ae4b7513fbd83e0210fbc6c62b16907d2ee4cafe17c",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-edge": {
+      "sha256": "664f86b5c79abd51b81329ba79bf438232dc163ab26f5020f9fb3a50c706d542",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-winch": {
+      "sha256": "409b631f147dda87c652d5eddd0fe4d6cc8a41d26596c88057a54d093c8da4e9",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-tool-wall": {
+      "sha256": "c99f32a20b4a8d0befa9608190e731fb867727bbf77c4f08fd4add2bc9d956d1",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-loft-tools": {
+      "sha256": "76b3e0adaf689c1ddd0e0bf4a7a1a06705a7620062fb3b903b34db57a81a43f4",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-shavings-bin": {
+      "sha256": "0840824f39b57b5bbf78eebef8f8876984628f521a27154c5af78bbf5c1d2ae7",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-hull-kit": {
+      "sha256": "048843fff801fb0cd7fdac75e481ac09001df66f25e468f45ace8540693bcb6d",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-kit-held": {
+      "sha256": "c63d0e686139707c3417f05ab8519cdcce3c7f6a7a42dc6b232d0d7f5d79672f",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-cloth-stock": {
+      "sha256": "cff31a672a18f1c64f129a2194e3ffb58aa618750561fedd53dc3278b23dccfb",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-thread-spool": {
+      "sha256": "69fe8fc78af4d4ddc5bf637fbd2d0062a79b5e35b8651cfc44d69bbdfdeeb895",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-patch-two": {
+      "sha256": "48da4e54fdda7358a132c16d256af2c10c151e1d1dd912476d85cc7ebb9afcea",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-patch-three": {
+      "sha256": "5566cdadf28653fc0caaed4274e0288eeaf504ba28b9d30efd555f3b9a565ee8",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-patch-held": {
+      "sha256": "1f059bc0a4084b980e966378baf331a3ca49a3966d793639155fbad572af172c",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-patch-stitched": {
+      "sha256": "a1c7e9977ebc66e552de696d7f7dc8ae270409b7ce1ea6a62f3332463b98284b",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-cloth-remnant": {
+      "sha256": "f71d807d5efc84563dab15e23e4545edc0d4fe2820b9600498db064cff598cc9",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-original-account": {
+      "sha256": "9a2443b5521c05ceea73d663b22e4e5234fbeb4d42709a59777495c95e7b7703",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-revised-account": {
+      "sha256": "7ea7fdfc8dea07ea69fbd29cc00f50240fb33810cde37a1cb750831c08a1020c",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-hull-card": {
+      "sha256": "ddb409f60dce5011df32c0de4add8b9d8947beb7023d6f419d50b6dc6405361d",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-sail-card": {
+      "sha256": "3062fe021d14ebf1503a0c34ee775e545de5c401a9eb636514bc4bfb3f80e616",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-measure-card": {
+      "sha256": "270c6015e4c3df856fb54eef3d090a3c8e6621ae5fd541ed204304120cb95747",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-complete-account": {
+      "sha256": "5d839acd34818223be5a4797073788a3119ad0c8cdfac2cb52c932b2f6479cbd",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-coating-samples": {
+      "sha256": "5b8dc1df6559102f6245e27c33ba9990ff4b094b7da378cbb8722b3594972cd6",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-study-card": {
+      "sha256": "efdb1897991dd5023e748bb13373e14d59a6feef97ece79fcb6cb870f5a2b72d",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-sumk": {
+      "sha256": "72805bcff6c027e303ac49f4ba9c5252c22087e4deef64b5091e443d83e9dcb0",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-qitran": {
+      "sha256": "1a45504684327c5f4a544bf36658b05cb6020bdc91a46a6f3b330160de89bbf0",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-dihan": {
+      "sha256": "74932724d2af9760f506ce9792b28830450c2442ddc9e5f9e1894856eb8dbc39",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-tul": {
+      "sha256": "f21ba522aa3accf74b5c2282b0f3af0238b283e3503d6baf7d8d5fedaba90c6b",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-bakara": {
+      "sha256": "af14929aa71b2f95cefe6ac359b872185a16d18d912ec7c19bb0fa09905982d9",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-qiyas": {
+      "sha256": "44847d31140cd9b6451288439d21d6b2b9632d4ee6aedc0538a94b9375bdf2a4",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-arida": {
+      "sha256": "f80af9ba5b0e2e818e24b275363224f1ff219449a70434b6099b459c4cb06574",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-siqala": {
+      "sha256": "217b2a93a823a25057095779275a7cea62cac552686e0705bc6af4bd0ca7db8e",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-itar": {
+      "sha256": "ed9ef07cd321f901ebdead3e460093d5b606f9067ac3e5b9cfc2b45ff618d4d4",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-tarmim": {
+      "sha256": "b82550aca02b645c5a5de8ce3c416d2fd0f460bbbe894d36552e83dafddd33b8",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-watad": {
+      "sha256": "0bbb4c42d008404fe16e517f3d508e2a071b01fbf8f05ca96000b55822a5442f",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-isfin": {
+      "sha256": "cf2196423d08287c29d10f72d3772edaed9d793c9b3817bef9eb53ce3e3b2032",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-daffa": {
+      "sha256": "17a749364144375c6b9d22232ed4c61bb4dd975de51b1ba6508cca53cc518f18",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-mishbak": {
+      "sha256": "bf26b4aa95a85b2bc644a850a1a80d56fcc1dc46874b829cb1464ccf1d675985",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-nijara": {
+      "sha256": "b66ea35678d4fe4034ae08b405156ae837a6c9c428bc7d10acfae0141f2dd26c",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-sham": {
+      "sha256": "9a3286ab1b8d30a1c318e0f403c2b1a3a7e8ad7ccd33cf703d47835e899be1dc",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-mafsil": {
+      "sha256": "dc764306559e7d15ccbb6eea3c35abe75eda996a3b9813f9c715361398ba1beb",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-siyana": {
+      "sha256": "8e3d187c3adde8106cecf17e05f3535e1d2d1595d1b7ce629f5d87616d3ce8a4",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-qaaBottom": {
+      "sha256": "f60abf8e59ead2b112f4d8717418a66c636ea3ed1b6f4a5f25a13f45ac427e8b",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-tilaa": {
+      "sha256": "b94a4743ac7046fb31634cddb761f1964817102fcfb4a805de729408b8d999b0",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-izmil": {
+      "sha256": "44dc3a073a6f81832c3c52c84dda09f0daa032c0995c15018a3751b3eca5e2b2",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-burghi": {
+      "sha256": "d52166997067daa9c70cd405e0209e7fb80374d5ff723fd261585445f90d5b63",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-bursham": {
+      "sha256": "c326cd128cea18eab85ffcbbf1f6aa6ff29590b5909c2646cae3d9ef34b81c06",
+      "authoredPixelsExact": true
+    },
+    "coastalBoatyard-word-nushara": {
+      "sha256": "37d7cef7e199d844ee014026c27c87492774cccbe4de361cf9a5e2faf5a8fe56",
+      "authoredPixelsExact": true
+    },
+    "ground-coastalBoatyardGate": {
+      "sha256": "a51774426a53e749f93bcbb7a1930c5986cbc8188edfdfe6a69fb02fde974b0d",
+      "authoredPixelsExact": true
+    },
+    "ground-coastalBoatyardSlip": {
+      "sha256": "3423376f525ab3178de20c4d0cd1f22b2eae313ec75c0f2b3ab8c22a6dbbc16b",
+      "authoredPixelsExact": true
+    },
+    "ground-coastalBoatyardTimber": {
+      "sha256": "8dae9086703e6798e27f65a030575cd41a9a00f4e89a182eb266bca64f1f55c9",
+      "authoredPixelsExact": true
+    },
+    "ground-coastalBoatyardLoft": {
+      "sha256": "8dae9086703e6798e27f65a030575cd41a9a00f4e89a182eb266bca64f1f55c9",
+      "authoredPixelsExact": true
+    },
+    "ground-coastalBoatyardRecords": {
+      "sha256": "8dae9086703e6798e27f65a030575cd41a9a00f4e89a182eb266bca64f1f55c9",
+      "authoredPixelsExact": true
+    },
+    "ground-coastalBoatyardLaunch": {
+      "sha256": "d66fa2e82d46c2c5f6e7101dc65e1af97f62d70d8c48930eaf012ab85c0ffb48",
+      "authoredPixelsExact": true
+    }
+  },
+  "compiledCanonicalPathsSamePixels": true,
+  "malformedMetadataRejected": [
+    "coastalBoatyard-workshop:path",
+    "coastalBoatyard-workshop:w",
+    "coastalBoatyard-workshop:original",
+    "coastalBoatyard-workshop:unexpected",
+    "coastalBoatyard-word-sumk:path",
+    "coastalBoatyard-word-sumk:w",
+    "coastalBoatyard-word-sumk:original",
+    "coastalBoatyard-word-sumk:unexpected",
+    "missing-world-asset"
+  ],
+  "protectedFiles": 5224,
+  "protectedChanged": [],
+  "sourceHashes": {
+    "scripts/coastalBoatyard-runtime-art.py": "b8cc4cb2c2467e53d792371d814e8577f5192a9e0a8c7666d607454b207b0d40",
+    "scripts/coastalBoatyard-runtime-art-proof.py": "048c503ab9d9e4e959665ad0975204e13971a03f68c57c2a8f218017b17ab7ce",
+    "scripts/coastalBoatyardWordArt.py": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+    "scripts/coastalBoatyardStudy.py": "27fc4c0280c7f845ec79299f7cfebd56d8e59e742353f78eff78b62b1ef8db89",
+    "src/data/oasis/coastalBoatyardArt.js": "daf1360a9d74964bdebcef92eed955e5dc086395736de51957afb0ebb74d4c61",
+    "src/data/oasis/coastalBoatyardPlaces.js": "a6b25e8bf968044a4c86b2bee0924f1024a414d9708ae64df1fe7710d6ffde87",
+    "src/data/oasis/coastalBoatyardTeaching.js": "ede50e875e40430a8ec84db85820a64807913b614aae1a39bbd77b9f631b774b"
+  },
+  "ownerQualifiedNativeReview": "pending",
+  "releaseReady": false,
+  "limits": "Private execution of the drawing interface. The current shared walking outline differs from the earlier private cast by 18 stepping pixels per character; all other body/pose pixels and current 217 rows are exact. No shared build edits, production registration, actual player routes or human verdicts."
+}

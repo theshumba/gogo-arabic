@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {DAMASCUS_SPACES,DAMASCUS_IDS,DAMASCUS_CAST,DAMASCUS_ART,DAMASCUS_PERIOD} from '../src/data/oasis/damascusPlaces.js';
+import {DAMASCUS_WORD_ART} from '../src/data/oasis/damascusTeaching.js';
+import {damascusDemoMoment} from '../src/data/oasis/damascusDemo.js';
+import {projectDamascusMap} from '../src/data/oasis/damascusProjection.js';
+const out='.local/damascus';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:DAMASCUS_SPACES,ids:DAMASCUS_IDS,cast:DAMASCUS_CAST,assets:{...DAMASCUS_ART,...DAMASCUS_WORD_ART}}),maps=Object.fromEntries(Object.keys(DAMASCUS_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(DAMASCUS_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','correction','install','remembered'].map(phase=>{const state=damascusDemoMoment(phase,'changed-length');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectDamascusMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/damascus.js','src/data/oasis/damascusPlaces.js','src/data/oasis/damascusLines.js','src/data/oasis/damascusCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:DAMASCUS_PERIOD,palette:built.palette,art:{...DAMASCUS_ART,...DAMASCUS_WORD_ART},assets:built.assets,spaces:DAMASCUS_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

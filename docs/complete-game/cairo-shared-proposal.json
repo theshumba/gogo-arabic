@@ -1,0 +1,57 @@
+{
+  "destination": "cairo",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "af8224622e42fa7d81a6799e1689d55b34d07e133cf70c18fc8beff74ef36508",
+      "privateCandidate": ".local/cairo/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "e9b0c182ea097b480d14633f8d6d547ea6069e011ba75a8f04423af53d0f3175",
+      "privateCandidate": ".local/cairo/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "0259e4a878b8c7635f3b3b89903b55a795df995df5a0dc73f4c7815b012a5941",
+      "privateCandidate": ".local/cairo/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "afterSHA256": "582f2a14fa2f32896d5cd7c9a52a0a99da61b2a50e5eb8c0d8e9d5a5dfd507e1",
+      "privateCandidate": ".local/cairo/integration/src/data/oasis/roadCurriculum.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "d6ace534be90b5472ecfe2b927f1b1ddfddcab1816c86a3d2862905b7eef18a4",
+      "privateCandidate": ".local/cairo/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "0b83b39d4bed0331e15a7c2296db9d68366480e11829c3c9b1c26e984ff64477",
+      "privateCandidate": ".local/cairo/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Exact frozen Coastal Travel canonical teaching registration for istifsar; no duplicate source/voice",
+    "Qualified/native review and production media materialisation",
+    "Word-image materialisation from the two original contextual source images",
+    "NativeWord.jsx known demo letter-prefix list and ordinary Cairo demo check/reset/selector registration",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

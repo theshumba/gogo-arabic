@@ -1,0 +1,10 @@
+{
+  "file": "scripts/coastalTravelStudy.py",
+  "beforeSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+  "afterSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+  "change": "Remove trailing spaces on blank line28 only",
+  "pythonASTExact": true,
+  "sharedPlayerWrites": 0,
+  "productionWrites": 0,
+  "priorSourceReceiptPreserved": true
+}

@@ -1,0 +1,56 @@
+{
+  "destination": "damascus",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "7fbb4c5dd62473a0fb1f39f4659e61893e6ceb41abd9ecdc950234e785f6dead",
+      "privateCandidate": ".local/damascus/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "e91a8a78725af7e8668516d41bc20807b6bd653a9a0f2a1201d31013be4dbc56",
+      "privateCandidate": ".local/damascus/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "1521ec21458eb61eb8d32a45f7795974f31587849a9f544ba9e8c03738a14c46",
+      "privateCandidate": ".local/damascus/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "beforeSHA256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "afterSHA256": "0c8e608cbf94abaea1524dcb37003dc4e7ae4b84264b5635c9a786b1a60ba57a",
+      "privateCandidate": ".local/damascus/integration/src/data/oasis/roadCurriculum.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "73f729b6e22ecade84fd12905790817debd58d011e985da121c418114c0f4069",
+      "privateCandidate": ".local/damascus/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "73cadd57ff892add6c1ed29fa36409eefe9f0bbafef45b1b71455f06849df4bc",
+      "privateCandidate": ".local/damascus/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Exact frozen Boatyard canonical teaching registration for itar/qiyas/tul; no duplicate source/voice",
+    "Qualified/native review and production media materialisation",
+    "Word-image materialisation from the two original contextual source images",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

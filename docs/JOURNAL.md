@@ -2337,3 +2337,16 @@ The local Pages build is 12dff2d0a40c. The source checks that timed out during c
 The reading gallery and Timbuktu have finished isolated source handoffs. They contain their own conversations, retained corrections, purposeful places and guarded future entries. Travel, Palace Gardens and Damascus continue independently. None of these prepared areas is presented as a played destination, reviewed Arabic or a finished game. Everything remains local and unpublished.
 
 Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. The Mountain challenge and changing folio can now recover correctly, and genuine player journeys continue. Thirty-three major pieces remain, alongside the wider activities, continuing world, systems and human review. The full game goal is active.
+
+
+## 225. The manuscript returns without breaking the save
+
+The public manuscript visit now finishes silently. Adila's six recollections play their real models, the folio gives a separate exploration page, and returning after a failed picture brings back a drawn campaign world. Every image cancelled with that failed scene loads again. The normal save stays unchanged through the visit, travelling, restoring and resetting exploration.
+
+The reader and letter-aware players have each recalled the entire Mountain bank, completed the perfect challenge and physically collected the sixth page. Their unfinished challenge survives both returning and a public backup. They carry the real page back into earlier places, then continue toward the harbour. The beginner player is still taking the same journey; no completion is inferred from a prior rejected file.
+
+The boatyard is prepared behind the active world. Its places retain the supported dry hull, finite repair supplies, measured sail patch and old estimate beside the correction. Its drawings preserve the existing people and use the current walking outline for the six new workers. Those private candidates have not yet entered the running game or earned a boatyard pass.
+
+Travel, Palace Gardens and Council, Damascus and Cairo now have frozen local handoffs with their own conversations and purposeful returns. Other isolated work continues on the islets, the final audience and Fez. Prepared stories are not presented as played journeys or native-reviewed teaching. The failed attempts remain on record, and nothing is published.
+
+Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. Two real players now hold six pages, while the remaining learner, full Departure coverage and Coastal journeys continue. Thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.

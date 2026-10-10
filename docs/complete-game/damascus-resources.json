@@ -1,0 +1,437 @@
+{
+  "version": 1,
+  "destination": "damascus",
+  "status": "isolated-unregistered-source-pending-integration-native-review-and-human-acceptance",
+  "sourceOnly": true,
+  "counts": {
+    "places": 5,
+    "castRoles": 6,
+    "conversationTurns": 15,
+    "completeOriginalModels": 63,
+    "contextualChecks": 4,
+    "distinctCompleteModelReturns": 6,
+    "variants": 2,
+    "profiles": 3,
+    "optionalNewWords": 2,
+    "canonicalCandidateReuses": 3,
+    "otherFamiliarWordReuses": 8,
+    "campaignRequirementWordsAdded": 0,
+    "privateArtStateContextEntries": 25,
+    "privateCompositionViews": 60,
+    "scopedTestsPassed": 127,
+    "actualBrowserBindingsEnded": 0,
+    "actualPlayerJourneys": 0,
+    "nativeHumanAcceptances": 0,
+    "ownerAcceptances": 0
+  },
+  "historicalFrame": {
+    "period": "Thirteenth-century Damascus, original fictional commission",
+    "primarySource": {
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/20/",
+      "consulted": "2026-10-10",
+      "section": "Description and Outstanding Universal Value",
+      "usedClaim": "Medieval specialised craft areas and city expansion from the thirteenth century.",
+      "limit": "Only a period/city frame. All screen-making processes and buildings are fictional, with no historic recipe or reconstruction claim."
+    },
+    "register": "Original fully vowelled MSA/fusha drafts, not historical daily-speech reconstruction",
+    "qualifiedNativeHistoricalReview": "pending",
+    "historicalQuotesScriptureStatisticsAdded": 0
+  },
+  "arc": {
+    "purpose": "Compare workshop specifications and clarify a misunderstood commission",
+    "finiteMaterial": {
+      "iron": 8,
+      "cloth": 2,
+      "prototypes": 2,
+      "perPrototypeIron": 4,
+      "perPrototypeCloth": 1
+    },
+    "independentChecks": [
+      "early-sample",
+      "recorded-pattern"
+    ],
+    "variants": [
+      "changed-length",
+      "changed-height"
+    ],
+    "correction": "Earlier specification/sample retained beside corrected length-three/height-two account; unitless fictional exercise",
+    "returnReasons": [
+      "client remembers both approved tests",
+      "cloth worker remembers supported material use",
+      "metal worker remembers both dimensions",
+      "keeper retains both accounts",
+      "garden keeper remembers installed pair",
+      "host invites one carefully specified idea"
+    ],
+    "finiteOptionalThread": [
+      "shade",
+      "seat"
+    ],
+    "animationAcceptance": "pending; abstract state work only"
+  },
+  "learning": {
+    "beginner": "Listen to the request and every complete reply, no mandatory writing.",
+    "letters": "Joined complete-model reading and restorable meaning support. No letter mastery is fabricated.",
+    "reader": "Familiar writing requires actual read teaching and an already correctly practised model.",
+    "modelEndedGuards": "Failed/stopped/unmounted/replaced audio/changed profile/stale revision/native proximity/live displayed pose and reserved-square guards",
+    "supportCreatesTeaching": false,
+    "selectionsAssessSpeaking": false,
+    "supportedChecksAssessTransfer": false,
+    "priorTeachingChanged": false
+  },
+  "lexicon": {
+    "sourceOnly": true,
+    "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "sha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "words": {
+      "namudhaj": {
+        "ar": "نَمُوذَجٌ",
+        "lemma": "نموذج",
+        "line": 58031,
+        "lineSHA256": "f8fc78398ff168927d815c5a0a65163da8ddb68ff6d5b8a0bf8647bc6e608f6d",
+        "sense": "model, outline",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "irtifaa": {
+        "ar": "اِرْتِفَاعٌ",
+        "lemma": "ارتفاع",
+        "line": 3532,
+        "lineSHA256": "d7274a3265bacaadf4c2554f5a9d5767166e4e76347991320f1933b6923154b5",
+        "sense": "height (of a terrestrial object)",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "frozenCandidateSourcesChecked": [
+      "animalCareCurriculum.js",
+      "archivesCurriculum.js",
+      "baghdadCurriculum.js",
+      "bedouinDepartureCurriculum.js",
+      "bedouinHerdsCurriculum.js",
+      "bedouinStarsCurriculum.js",
+      "bedouinStoriesCurriculum.js",
+      "bedouinWeaversCurriculum.js",
+      "bedouinWelcomeCurriculum.js",
+      "bedouinWorldCurriculum.js",
+      "bindersCurriculum.js",
+      "canalJunctionCurriculum.js",
+      "caravanCurriculum.js",
+      "catalogueCurriculum.js",
+      "coastalArrivalCurriculum.js",
+      "coastalArrivalWords.js",
+      "coastalBoatyardCurriculum.js",
+      "coastalBoatyardWords.js",
+      "coastalTravelCurriculum.js",
+      "coastalTravelWords.js",
+      "cordobaCurriculum.js",
+      "councilCurriculum.js",
+      "eveningCurriculum.js",
+      "exchangeCurriculum.js",
+      "farmVillageCurriculum.js",
+      "farmWorkshopsCurriculum.js",
+      "farmlandWorldCurriculum.js",
+      "groveCurriculum.js",
+      "harvestCurriculum.js",
+      "libraryEntranceCurriculum.js",
+      "libraryWorldCurriculum.js",
+      "makersCurriculum.js",
+      "marketArrivalCurriculum.js",
+      "marketWorldCurriculum.js",
+      "mountainArrivalCurriculum.js",
+      "mountainHealerCurriculum.js",
+      "mountainHearthCurriculum.js",
+      "mountainPassCurriculum.js",
+      "mountainScholarCurriculum.js",
+      "mountainShelterCurriculum.js",
+      "mountainWeatherCurriculum.js",
+      "observatoryCurriculum.js",
+      "orchardCurriculum.js",
+      "palaceArrivalCurriculum.js",
+      "palaceArrivalWords.js",
+      "palaceChanceryCurriculum.js",
+      "palaceChanceryWords.js",
+      "palaceGalleryCurriculum.js",
+      "palaceGalleryWords.js",
+      "palaceGardensCurriculum.js",
+      "palaceGardensWords.js",
+      "provisionsCurriculum.js",
+      "roadCurriculum.js",
+      "scholarsCurriculum.js",
+      "scriptSchoolCurriculum.js",
+      "soukCurriculum.js",
+      "springCurriculum.js",
+      "timbuktuCurriculum.js"
+    ],
+    "frozenDictionariesChecked": [
+      "animalCareCurriculum.js:ANIMAL_CARE_WORDS",
+      "archivesCurriculum.js:ARCHIVES_WORDS",
+      "baghdadCurriculum.js:BAGHDAD_WORDS",
+      "bedouinDepartureCurriculum.js:BEDOUIN_DEPARTURE_WORDS",
+      "bedouinHerdsCurriculum.js:BEDOUIN_HERDS_WORDS",
+      "bedouinStarsCurriculum.js:BEDOUIN_STARS_WORDS",
+      "bedouinStoriesCurriculum.js:BEDOUIN_STORIES_WORDS",
+      "bedouinWeaversCurriculum.js:BEDOUIN_WEAVERS_WORDS",
+      "bedouinWelcomeCurriculum.js:BEDOUIN_WELCOME_WORDS",
+      "bindersCurriculum.js:BINDERS_WORDS",
+      "canalJunctionCurriculum.js:CANAL_WORDS",
+      "caravanCurriculum.js:CARAVAN_WORDS",
+      "catalogueCurriculum.js:CATALOGUE_WORDS",
+      "coastalArrivalCurriculum.js:COASTAL_ARRIVAL_WORDS",
+      "coastalArrivalWords.js:COASTAL_ARRIVAL_WORDS",
+      "coastalBoatyardCurriculum.js:COASTAL_BOATYARD_WORDS",
+      "coastalBoatyardWords.js:COASTAL_BOATYARD_WORDS",
+      "coastalTravelCurriculum.js:COASTAL_TRAVEL_WORDS",
+      "coastalTravelWords.js:COASTAL_TRAVEL_WORDS",
+      "cordobaCurriculum.js:CORDOBA_TALK_WORDS",
+      "cordobaCurriculum.js:CORDOBA_WORDS",
+      "councilCurriculum.js:COUNCIL_WORDS",
+      "eveningCurriculum.js:EVENING_WORDS",
+      "exchangeCurriculum.js:EXCHANGE_WORDS",
+      "farmVillageCurriculum.js:FARM_VILLAGE_WORDS",
+      "farmWorkshopsCurriculum.js:FARM_WORKSHOPS_WORDS",
+      "groveCurriculum.js:GROVE_WORDS",
+      "harvestCurriculum.js:FARM_HARVEST_WORDS",
+      "libraryEntranceCurriculum.js:LIBRARY_WORDS",
+      "makersCurriculum.js:MAKERS_WORDS",
+      "marketArrivalCurriculum.js:MARKET_ARRIVAL_WORDS",
+      "mountainArrivalCurriculum.js:MOUNTAIN_ARRIVAL_WORDS",
+      "mountainHealerCurriculum.js:MOUNTAIN_HEALER_WORDS",
+      "mountainHearthCurriculum.js:MOUNTAIN_HEARTH_WORDS",
+      "mountainPassCurriculum.js:MOUNTAIN_PASS_WORDS",
+      "mountainShelterCurriculum.js:MOUNTAIN_SHELTER_WORDS",
+      "mountainWeatherCurriculum.js:MOUNTAIN_WEATHER_WORDS",
+      "observatoryCurriculum.js:OBSERVATORY_WORDS",
+      "orchardCurriculum.js:ORCHARD_WORDS",
+      "palaceArrivalCurriculum.js:PALACE_ARRIVAL_WORDS",
+      "palaceArrivalWords.js:PALACE_ARRIVAL_WORDS",
+      "palaceChanceryCurriculum.js:PALACE_CHANCERY_PRIOR_WORDS",
+      "palaceChanceryCurriculum.js:PALACE_CHANCERY_WORDS",
+      "palaceChanceryWords.js:PALACE_CHANCERY_WORDS",
+      "palaceGalleryCurriculum.js:PALACE_GALLERY_WORDS",
+      "palaceGalleryWords.js:PALACE_GALLERY_WORDS",
+      "palaceGardensCurriculum.js:PALACE_GARDENS_WORDS",
+      "palaceGardensWords.js:PALACE_GARDENS_WORDS",
+      "provisionsCurriculum.js:PROVISIONS_WORDS",
+      "roadCurriculum.js:NATIVE_WORDS",
+      "roadCurriculum.js:OASIS_WORDS",
+      "roadCurriculum.js:ROAD_WORDS",
+      "scholarsCurriculum.js:SCHOLARS_WORDS",
+      "scriptSchoolCurriculum.js:SCRIPT_WORDS",
+      "soukCurriculum.js:SOUK_WORDS",
+      "springCurriculum.js:SPRING_WORDS",
+      "timbuktuCurriculum.js:TIMBUKTU_TALK_WORDS",
+      "timbuktuCurriculum.js:TIMBUKTU_WORDS"
+    ],
+    "frozenLexiconsChecked": [
+      "coastalArrivalLexicon.json",
+      "coastalBoatyardLexicon.json",
+      "coastalTravelLexicon.json",
+      "palaceArrivalLexicon.json",
+      "palaceChanceryLexicon.json",
+      "palaceGalleryLexicon.json",
+      "palaceGardensLexicon.json"
+    ],
+    "canonicalCandidateReuses": [
+      "itar",
+      "qiyas",
+      "tul"
+    ],
+    "productionWrites": 0,
+    "campaignWordsAdded": 0
+  },
+  "audio": {
+    "developmentVoice": "Already-installed macOS Majed, file-only generated placeholder",
+    "newClips": 65,
+    "newWordClips": 2,
+    "newCompleteModelClips": 63,
+    "decodedNewPCMClips": 65,
+    "decodedCanonicalFamiliarClips": 11,
+    "bindings": 76,
+    "earlierProductionRowsPreserved": 1816,
+    "unregisteredBoatyardRowsPreserved": 3,
+    "canonicalCandidateReuses": [
+      "itar",
+      "qiyas",
+      "tul"
+    ],
+    "canonicalVoicesCopiedOrRegenerated": 0,
+    "aliasRows": 0,
+    "productionImports": 0,
+    "nativeHumanRecording": false,
+    "review": "pending-qualified-native-review",
+    "releaseReady": false,
+    "actualFirefoxBindingsEnded": 0,
+    "initialSandboxAttempt": "Empty PCM was rejected; approved local-service file-only retry generated verified PCM. No speaker playback.",
+    "silence": "Future own Firefox uses string media.volume_scale='0.0', muted/volume0 media and zero-gain WebAudio; no owner/global settings changes.",
+    "manifest": ".local/damascus/audio/manifest.json",
+    "manifestSHA256": "57df252183ce818e50e214a74751dd2d9f98d4b73a1f270a51d0b9ac2ac35790",
+    "reuseDecodesSHA256": "cdf395649232fd3158f2b506be226bb7f1aa2d2da8a0566319ab2f972bfebca1",
+    "jobStatus": "All owned generation and decoding calls completed; no owned browser launched"
+  },
+  "composition": {
+    "evidence": ".local/damascus/construction.json",
+    "evidenceSHA256": "c73ea72485d7c93ad1f73b5f98eead556bcbd657bf9556a6d21ba896c1a7f1a5",
+    "views": 60,
+    "artStateContextEntries": 25,
+    "phoneViewsActuallyInspected": 5,
+    "scale": "16px native tiles; 16x24 original faceless stand-ins; whole-image integer scaling",
+    "support": "All work models fit actual table width; early sample retained; completed workshop models removed after installation; two supported garden models only",
+    "humanReview": "pending",
+    "RomesteadDepthAccepted": false,
+    "historicReconstruction": false
+  },
+  "normalGate": {
+    "satisfied": false,
+    "predecessor": "Genuine same-profile eight earned pages, completed manuscript ending, public backup and per-page receipts",
+    "missingPredecessorPreflight": "Actual rejection before browser/network/listening",
+    "sourceFixtureIsPredecessor": false,
+    "sourceFixturesWriteActualSave": false,
+    "sourceFixturesAwardPagesOrEnding": false,
+    "normalHelperRun": false,
+    "publicHelperRun": false,
+    "publicBackupResetIsolationAccepted": false
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "candidateFiles": 6,
+    "interfacePins": 23,
+    "proposal": "docs/complete-game/damascus-shared-proposal.json",
+    "rejectsByteDrift": true,
+    "productionBuildRun": false,
+    "privateMediaIncludedInCommit": false,
+    "remaining": [
+      "Boatyard canonical optional teaching registration once",
+      "Production word-image/audio/cast materialisation",
+      "Own demo/public reset/save isolation controls and guidance",
+      "Actual three-profile silent Firefox ended/player/public journeys",
+      "Animated craft/held-support evidence",
+      "Qualified/native historical and Arabic review, native human voice",
+      "Owner taste and human player acceptance"
+    ]
+  },
+  "actualLocalSourcesUsed": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "fd95fba3a7c2e3bc442663e3ffb860bbdb8a24fae2f0af6bb531a95cbfc67409",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/COMPLETE-GAME-EXECUTION-PROMPT.md",
+      "sha256": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/COMPLETE-GAME-BRIEF.md",
+      "sha256": "2ba996f3c6907466baf5f27055022931d1a55c6f65a069feef5c7664c3e5c0b8",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/LEARNING-JOURNEY.md",
+      "sha256": "e1347e7c91de77f6f5b822a4c930ca073ed6d486c6edf200ee3a2a3874a68807",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/WORLD-STRUCTURE.md",
+      "sha256": "0fcf78e64da8d67b7bd38ff990b867de26814ad8785d10c9536bbc18d31d7eb8",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/LIVING-WORLD-BUILD.md",
+      "sha256": "5c4b0624fa123d9b92a364030e50e57828efef447c470d60817e074fa124eb4c",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/GAME-QUALITY-AND-HIRING.md",
+      "sha256": "18b3f983f293b6dce64dbe271855b1cd07fecce4ae3ab72530ddc0c5a1e9dc38",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/FEEL-GAPS.md",
+      "sha256": "ef439e5f672c48a29e1c2cc18d72d99cb1a879d336332b6491173c4b16eacd7d",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/review-tool/data/taste.md",
+      "sha256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/review-tool/data/fix-list.md",
+      "sha256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/review-tool/data/crops/stills__03-downstairs-with-mum__cmuqnr2bj__cc245a.png",
+      "sha256": "72365f51c618b83d21edd79dc5914bb143eababd82411f9e8ddacc1fabf9ae0a",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/data/oasis/nativePlaceTools.js",
+      "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/data/oasis/coastalBoatyardWords.js",
+      "sha256": "95bcc8f434a491e78d115baa31e83251b364b66a75a6591513b109641a3665ad",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "docs/complete-game/coastalBoatyardLexicon.json",
+      "sha256": "cc0194a4017970357c01d32448e73279d3108dc4a6cc2793ec2fb5087b154732",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/data/oasis/roadCurriculum.js",
+      "sha256": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "sha256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/components/Opening/NativeWord.jsx",
+      "sha256": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/components/Opening/OpeningLesson.jsx",
+      "sha256": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "sha256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "ownerAcceptanceInferred": false
+    },
+    {
+      "path": "public/assets/opening/people.png",
+      "sha256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+      "ownerAcceptanceInferred": false
+    }
+  ],
+  "resourceLimits": [
+    "No commercial reference media reused as game assets or training corpus",
+    "No Mana Seed/Seliel assets, paid tools or network voice calls",
+    "Current taste has no positive verdicts; open floor-jar rejection is respected by raised supports",
+    "Reference-library data/taste.md is absent; no verdict invented",
+    "No fabricated historic quotations, corpus sentences, statistics or scripture"
+  ],
+  "skillsRead": [
+    "/Users/theshumba/.codex/skills/gogo-world-look/SKILL.md",
+    "/Users/theshumba/.agents/skills/closed-doors/SKILL.md",
+    "/Users/theshumba/.agents/skills/definition-of-done/SKILL.md",
+    "/Users/theshumba/.agents/skills/do-not-cross/SKILL.md"
+  ]
+}

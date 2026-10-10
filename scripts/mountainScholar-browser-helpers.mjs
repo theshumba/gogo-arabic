@@ -61,12 +61,13 @@ export function mountainScholarNormalControls(page,h,{base,out,profile}){
 }
 
 export async function mountainScholarPublicCanvas(page){
- return page.evaluate(()=>{
-  const canvas=[...document.querySelectorAll('canvas')].find(c=>{const r=c.getBoundingClientRect();return r.width>0&&r.height>0;});if(!canvas)throw Error('The public campaign canvas did not appear.');
-  const ctx=canvas.getContext('2d');if(!ctx)throw Error('The disposable Firefox Canvas renderer is unavailable.');
+ const rendered=await page.waitForFunction(()=>{
+  const canvas=[...document.querySelectorAll('canvas')].find(c=>{const r=c.getBoundingClientRect();return r.width>0&&r.height>0;});if(!canvas)return false;
+  const ctx=canvas.getContext('2d');if(!ctx)return false;
   const pixels=ctx.getImageData(0,0,canvas.width,canvas.height).data,colours=new Set();let opaque=0,sampled=0;
   for(let y=0;y<canvas.height;y+=8)for(let x=0;x<canvas.width;x+=8){const i=(y*canvas.width+x)*4;sampled++;if(pixels[i+3]){opaque++;colours.add(pixels[i]+','+pixels[i+1]+','+pixels[i+2]);}}
-  if(opaque<sampled/2||colours.size<20)throw Error('The public campaign canvas did not draw its ground and art.');
+  if(opaque<sampled/2||colours.size<20)return false;
   return {width:canvas.width,height:canvas.height,sampledPixels:sampled,nontransparentSamples:opaque,distinctColours:colours.size,publicDOMPixelsOnly:true};
- });
+ },null,{timeout:60000,polling:250});
+ return rendered.jsonValue();
 }

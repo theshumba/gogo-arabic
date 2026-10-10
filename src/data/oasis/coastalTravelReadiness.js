@@ -1,0 +1,7 @@
+import {openingProgress,wordModality} from '../opening/learning.js';
+import {validateCoastalTravel} from './coastalTravel.js';
+import {COASTAL_TRAVEL_DISTRICT} from './coastalTravelCurriculum.js';
+import {coastalTravelAvailable} from './coastalTravelCommands.js';
+export const COASTAL_TRAVEL_TRIAL={...COASTAL_TRAVEL_DISTRICT,fact:'coastalTravelPassed',requires:['coastalBoatyardPassed','coastalTravelReady'],gate:'coastalBoatyardPassed',title:'Bashir’s Travel trial',label:'Travel Office',storyMessage:'Walk both confirmed itinerary stops, retain the original and corrected plan, recount the dated meeting and read all four supported accounts.',after:'The route, its correction and the meeting account are remembered. Earlier places remain available.'};
+export function coastalTravelStoryReady(s){try{const v=validateCoastalTravel(s);return v.phase==='reported'&&v.work.reported&&v.work.tasks.length===6&&v.retainedOld&&v.readings.length===4;}catch{return false;}}
+export function coastalTravelReadiness(state,at=Date.now()){const opening={...state.opening,words:state.opening?.words||{}},progress=openingProgress(opening,at,COASTAL_TRAVEL_DISTRICT),storyReady=coastalTravelAvailable(state)&&coastalTravelStoryReady(state.oasisJourney?.coastalTravel),modalityTaught=COASTAL_TRAVEL_DISTRICT.words.every(id=>opening.words[id]?.modalities?.[wordModality(opening,id)]?.taughtAt);return {...progress,storyReady,ready:storyReady&&modalityTaught&&progress.ready};}

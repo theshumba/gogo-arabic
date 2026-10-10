@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {CAIRO_SPACES,CAIRO_IDS,CAIRO_CAST,CAIRO_ART,CAIRO_PERIOD} from '../src/data/oasis/cairoPlaces.js';
+import {CAIRO_WORD_ART} from '../src/data/oasis/cairoTeaching.js';
+import {cairoDemoMoment} from '../src/data/oasis/cairoDemo.js';
+import {projectCairoMap} from '../src/data/oasis/cairoProjection.js';
+const out='.local/cairo';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:CAIRO_SPACES,ids:CAIRO_IDS,cast:CAIRO_CAST,assets:{...CAIRO_ART,...CAIRO_WORD_ART}}),maps=Object.fromEntries(Object.keys(CAIRO_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(CAIRO_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','select','verify','remembered'].map(phase=>{const state=cairoDemoMoment(phase,'changed-person');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectCairoMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/cairo.js','src/data/oasis/cairoPlaces.js','src/data/oasis/cairoLines.js','src/data/oasis/cairoCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:CAIRO_PERIOD,palette:built.palette,art:{...CAIRO_ART,...CAIRO_WORD_ART},assets:built.assets,spaces:CAIRO_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

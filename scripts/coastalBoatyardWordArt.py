@@ -4,9 +4,18 @@ from PIL import Image,ImageDraw,ImageFont
 import hashlib,json,subprocess
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'.local/coastalBoatyard/word-art'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
-def main():
- data=json.loads(subprocess.check_output(['node','--input-type=module','-e',"import {COASTAL_BOATYARD_WORDS as words} from './src/data/oasis/coastalBoatyardWords.js';import {COASTAL_BOATYARD_TEACHING as teaching,COASTAL_BOATYARD_WORD_ART as assets,coastalBoatyardTeachingDefinition as bind,validateCoastalBoatyardTeaching as valid} from './src/data/oasis/coastalBoatyardTeaching.js';import {COASTAL_BOATYARD_PALETTE as palette} from './src/data/oasis/coastalBoatyardArt.js';if(!valid())throw Error('Invalid metadata');console.log(JSON.stringify({words,teaching,assets,palette,bindings:Object.fromEntries(Object.entries(words).map(([id,w])=>[id,bind(id,w)]))}));"],cwd=ROOT,text=True))
- OUT.mkdir(parents=True,exist_ok=True);(OUT/'assets').mkdir(exist_ok=True);p={k:tuple(v) for k,v in data['palette'].items()};images={}
+def word_data():
+ return json.loads(subprocess.check_output(['node','--input-type=module','-e',"import {COASTAL_BOATYARD_WORDS as words} from './src/data/oasis/coastalBoatyardWords.js';import {COASTAL_BOATYARD_TEACHING as teaching,COASTAL_BOATYARD_WORD_ART as assets,coastalBoatyardTeachingDefinition as bind,validateCoastalBoatyardTeaching as valid} from './src/data/oasis/coastalBoatyardTeaching.js';import {COASTAL_BOATYARD_PALETTE as palette} from './src/data/oasis/coastalBoatyardArt.js';if(!valid())throw Error('Invalid metadata');console.log(JSON.stringify({words,teaching,assets,palette,bindings:Object.fromEntries(Object.entries(words).map(([id,w])=>[id,bind(id,w)]))}));"],cwd=ROOT,text=True))
+
+def generate(data,art_root):
+ expected=word_data()
+ for key in ('words','teaching','palette','bindings'):assert data[key]==expected[key],key
+ for key,canonical in expected['assets'].items():
+  actual=data['assets'][key]
+  assert set(actual) in (set(canonical),set(canonical)|{'path'}),key
+  assert {field:actual[field] for field in canonical}==canonical,key
+  assert 'path' not in actual or actual['path']=='assets/opening/'+key+'.png',key
+ destination=Path(art_root);destination.mkdir(parents=True,exist_ok=True);p={k:tuple(v) for k,v in data['palette'].items()};images={}
  for id,word in data['words'].items():
   im=Image.new('RGBA',(32,24));d=ImageDraw.Draw(im)
   def box(b,t='linen',edge='coastInk'):d.rectangle(b,fill=p[t],outline=p[edge] if edge else None)
@@ -46,8 +55,13 @@ def main():
   else:raise AssertionError(id)
   if id=='nushara':
    for x,y in [(6,4),(13,6),(20,3),(24,7),(10,9),(19,8)]:line((x,y,x+3,y+1),'gold',2)
-  assert im.getbbox();file='assets/coastalBoatyard-word-'+id+'.png';im.save(OUT/file);binding=data['bindings'][id];assert {k:binding[k] for k in word}==word;images[id]={'file':file,'sha256':sha(OUT/file),'size':[32,24],**data['teaching'][id]}
+  assert im.getbbox();file='coastalBoatyard-word-'+id+'.png';im.save(destination/file);binding=data['bindings'][id];assert {k:binding[k] for k in word}==word;images[id]={'file':file,'sha256':sha(destination/file),'size':[32,24],**data['teaching'][id]}
  assert len(images)==24 and len({v['sha256'] for v in images.values()})==24
+ return images
+def main():
+ data=word_data();OUT.mkdir(parents=True,exist_ok=True);images=generate(data,OUT/'assets')
+ for row in images.values():row['file']='assets/'+row['file']
+ p={k:tuple(v) for k,v in data['palette'].items()}
  sheet=Image.new('RGB',(640,756),p['linen']);draw=ImageDraw.Draw(sheet);font=ImageFont.load_default()
  for i,(id,word) in enumerate(data['words'].items()):
   x=i%4*160;y=i//4*126;im=Image.open(OUT/images[id]['file']).resize((128,96),Image.Resampling.NEAREST);sheet.paste(im,(x+16,y+3),im);draw.text((x+6,y+103),word['en'],font=font,fill=p['coastInk'])

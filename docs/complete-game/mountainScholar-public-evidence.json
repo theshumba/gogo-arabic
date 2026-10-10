@@ -1,0 +1,108 @@
+{
+  "status": "Actual compiled silent public route completed, human acceptance pending",
+  "toolSessionId": 54724,
+  "observedToolExitCode": 0,
+  "build": "12dff2d0a40c",
+  "rawResult": ".local/complete-game-evidence/gogo-mountain-scholar-public-canvas-ready-silent/result.json",
+  "rawResultSHA256": "f33f225d4620227fbb526419f6823f5efa47f8b0bfcfbe894ffbc7fb69ab9413",
+  "sourceHashes": {
+    "src/components/Opening/MountainScholarMoment.jsx": "46041d9830dcad3f4062df9a0fb397d5f872659b73f04f7f427442cf33aba470",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/NativeWord.jsx": "344c67447169be8ccc29bd5cb35cb855ce5a2622607df27f814e7e4525d59058",
+    "src/components/Opening/OpeningLesson.jsx": "ee7f4fefd9e26b3d9035dc5f5cb594742c0bdba15a27341a17852e1b95a6981c",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/components/Opening/CampaignMoment.jsx": "bd5d800ff1e8fc5746d6ec7e7bf936b5e5e0fffc324a6c338a3f77656cf74797",
+    "src/data/oasis/mountainScholar.js": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174",
+    "src/data/oasis/mountainScholarCurriculum.js": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71",
+    "src/data/oasis/mountainScholarPlaces.js": "425728ff2e25666c4503d411c7ea5ac07ec21ca2ffa8f76b6b425f1a52e3d72b",
+    "src/data/oasis/mountainScholarReadiness.js": "10679e4f452d6cc51be7a70d57547148540cd3a72596ef90dcd98457b7bf00f7",
+    "src/data/oasis/mountainScholarCommands.js": "afa03c67cf3ee5cdf572336d28e566a7cd90f714722e5d63bc6a5b9551a06800",
+    "src/data/oasis/mountainScholarActions.js": "0f90ba8a41a2b985110de480ef0796ec5dd76d0d1cd91603dd1c0b6feab8a29a",
+    "src/data/oasis/mountainScholarProjection.js": "68de466f867789cb6166532ca61d508ce845c22b619f7dfaea31c7d111ad835a",
+    "src/data/oasis/campaignJourney.js": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/mountainPassTeaching.js": "580abe5a78fb1a20dabb660cd99e5592044a60685a52a0e81c8ef09897ada430",
+    "src/data/opening/learning.js": "50dd9df0884c42de610a88c29ef3e5eccec13f26efb6904ab6c930d43ac97eb3",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/data/opening/camera.js": "9e5c217a9708be28b85fa2f004c0944a4735385e6ca69b6c80bdcae8d7c8be8f",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/store/demoGuard.js": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "scripts/silent-firefox.mjs": "63e3f756e793f0f89e51a0c1d47757282c256f693e910a26d575788c8f31cfa9",
+    "scripts/firefox-art-recovery-requests.mjs": "dc3b145629b2a190648aed0f66e9dbba18b87cb6982a12451c42e6ffacb11728",
+    "scripts/mountainScholar-normal-firefox.mjs": "9805e55df7b37fe6516055a546a01b87da6253f595e20b1c517545adf46b722b",
+    "scripts/mountainScholar-public-firefox.mjs": "9e84019bfa0a00a53ede5be57f84de6ca1b8b7ccb07fd0074c2374be9f65d2c0",
+    "scripts/mountainScholar-browser-helpers.mjs": "3572273817a448909c82710a87c7725c821c6b10a924f639752dee8f5f2400fb",
+    "scripts/mountainScholar-browser-evidence.mjs": "ea26a938b8cdc911d91c7e435cd0c88da9a7662cb27b33b9477d4bc0ed6086af",
+    "scripts/mountainScholar-art-fault-server.mjs": "5f12602e37381d457a9bcb58e2ab8140641f71e7de2ab81a4ccd86bcc3642851",
+    "scripts/mountainScholar-art.py": "ce723b6236a3cbf583c2889af209d6ac385a2e446a646d6c0bb0b0b3d3c7d78b",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/bedouin-stories-public-helpers.mjs": "c2507e5222fa69e9ca18dc1890427acad4eea36ff1471b8d3c2f6157697a8666",
+    "scripts/normal-evidence-paths.mjs": "069b38846c3ac27b5fec68a39a9b515f90fc482d06608fc1c54b706887146806"
+  },
+  "actualModelEnds": true,
+  "recaps": [
+    {
+      "id": "arrival",
+      "realControlModelEnd": true,
+      "completion": "reveal"
+    },
+    {
+      "id": "healer",
+      "realControlModelEnd": true,
+      "completion": "skip"
+    },
+    {
+      "id": "hearth",
+      "realControlModelEnd": true,
+      "completion": "remember"
+    },
+    {
+      "id": "weather",
+      "realControlModelEnd": true,
+      "completion": "remember"
+    },
+    {
+      "id": "shelter",
+      "realControlModelEnd": true,
+      "completion": "remember"
+    },
+    {
+      "id": "departure",
+      "realControlModelEnd": true,
+      "completion": "remember"
+    }
+  ],
+  "normalStoresExact": true,
+  "separateDemoPageAndIdempotentReload": true,
+  "actualDemoBackup": {
+    "path": ".local/complete-game-evidence/gogo-mountain-scholar-public-canvas-ready-silent/actual-sixth-page-demo-public-backup.json",
+    "sha256": "449d51f3ffbd6218dbde15d832081a0ef07574760e7198f12c6c25588aaffd6d"
+  },
+  "actualHTTPArtFailures": [
+    {
+      "path": "/gogo-arabic/assets/opening/mountain-scholar-folio-open.png",
+      "status": 404
+    }
+  ],
+  "recoveredCampaignCanvas": {
+    "width": 1280,
+    "height": 720,
+    "sampledPixels": 14400,
+    "nontransparentSamples": 14400,
+    "distinctColours": 122,
+    "publicDOMPixelsOnly": true
+  },
+  "controlledFaultSceneCancellations": 24,
+  "allCancelledImagesRecoveredAsHTTP200PNG": true,
+  "earlierTravelAndScopedReset": true,
+  "nativeHumanOwnerAcceptance": "pending",
+  "releaseReady": false,
+  "limits": "Disposable Firefox pointer journeys with explicit model-ended callbacks and delayed-recall clock in normal runs. Public demo uses real muted accelerated development clips. These are automated journeys, not human learning, Arabic, voice, duration or transfer acceptance. No predecessor is created, and no build, asset generation or publication is performed."
+}

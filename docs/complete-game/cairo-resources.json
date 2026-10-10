@@ -1,0 +1,371 @@
+{
+  "version": 1,
+  "destination": "cairo",
+  "status": "isolated-unregistered-source-pending-integration-native-review-and-human-acceptance",
+  "sourceOnly": true,
+  "registered": false,
+  "counts": {
+    "places": 5,
+    "castRoles": 6,
+    "conversationTurns": 15,
+    "originalCompleteModels": 63,
+    "contextualChecks": 4,
+    "individualReturns": 6,
+    "retainedRequests": 2,
+    "matchingCopies": 1,
+    "variants": 2,
+    "profiles": 3,
+    "optionalNewWords": 2,
+    "canonicalCandidateReuses": 1,
+    "otherFamiliarWordReuses": 12,
+    "campaignRequirementWordsAdded": 0,
+    "privateArtStateContextEntries": 20,
+    "privateCompositionViews": 60,
+    "scopedTestsPassed": 115,
+    "actualBrowserBindingsEnded": 78,
+    "actualPlayerJourneys": 0,
+    "nativeHumanAcceptances": 0,
+    "ownerAcceptances": 0
+  },
+  "historicalFrame": {
+    "period": "Fourteenth-century Cairo, original fictional record search",
+    "primarySource": {
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/89/",
+      "consulted": "2026-10-10",
+      "section": "Description and Outstanding Universal Value",
+      "usedClaim": "Cairo’s fourteenth-century golden age and urban/cultural prominence.",
+      "limit": "Only the narrow city/period frame is sourced. Every person, record, date, copy, procedure, building and conversation is fictional; no actual document, quotation, everyday-speech reconstruction or historical record-search practice is claimed."
+    },
+    "register": "Original fully vowelled MSA/fusha teaching drafts",
+    "qualifiedNativeHistoricalReview": "pending",
+    "historicalQuotesScriptureStatisticsAdded": 0
+  },
+  "arc": {
+    "purpose": "Find the correct record through precise person/date follow-up questions",
+    "finiteAccount": "Two supported plausible requests always retained, each inspected independently; person and date clarified before choosing request B; exactly one supported matching copy checked against its source before reporting. No custody, cargo, material or prototype work.",
+    "variants": [
+      "changed-person",
+      "changed-date"
+    ],
+    "originalFictionalClarifiedRequest": "Salima, day three",
+    "requestA": "Salim, day three OR Salima, day two; retained alongside request B and clarification.",
+    "visibleConsequences": [
+      "two-request stand retains old fields beside clarified marks",
+      "copy support changes blank to matched to checked",
+      "question support reveals a finite further detail after all contextual checks and returns"
+    ],
+    "returnReasons": {
+      "cairolina": "Client remembers why both fields were needed",
+      "cairohaytham": "Catalogue keeper remembers the precise follow-up",
+      "cairomaha": "Copy worker remembers the source comparison",
+      "cairoyusuf": "Witness remembers the person clarification",
+      "caironadia": "Reader remembers the date clarification",
+      "cairohuda": "Host invites a further carefully framed question"
+    },
+    "finiteOptionalThread": [
+      "person",
+      "date"
+    ],
+    "rest": "An ended complete rest model permits one saved brief rest at the supported river bench. No health, speaking or teaching evidence is inferred.",
+    "animationAcceptance": "pending; supported static state compositions only"
+  },
+  "learning": {
+    "beginner": "Listen to prompt and both complete replies before choosing. No mandatory writing.",
+    "letters": "Joined full-model reading and restorable meaning support, with no fabricated letter mastery.",
+    "reader": "Writing only for a familiar model already correctly practised and words actually taught for reading.",
+    "modelEndedGuards": "Actual media resolution only; failed, stopped, replaced audio, changed profile, stale revision, moved player, unmounted component, paused state, missing/displayed/moving cast and reserved-position guards fail closed.",
+    "supportCreatesTeaching": false,
+    "selectionsAssessSpeaking": false,
+    "supportedChecksAssessTransfer": false,
+    "priorTeachingChanged": false
+  },
+  "lexicon": {
+    "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "sha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "words": {
+      "iltibas": {
+        "ar": "اِلْتِبَاسٌ",
+        "lemma": "التباس",
+        "line": 68867,
+        "lineSHA256": "3528db4ef495715f678c2666ab03dbee1b86dda6a880d4e460e15eaf77caa63b",
+        "sense": "ambiguity",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "diqqa": {
+        "ar": "دِقَّةٌ",
+        "lemma": "دقة",
+        "line": 58744,
+        "lineSHA256": "4e5c16f78f027d32ab422e828342ca6aca811f22b29264d178d53a1c1e7fe0bb",
+        "sense": "accuracy, precision",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "receipt": ".local/cairo/lexical.json",
+    "receiptSHA256": "11acf1cdae5b051f2c0a23369698bcdfa4604902d272a5dccc2369b118190c0b",
+    "registeredWORDSRowsChecked": 567,
+    "registeredSource": "actual src/data/opening/learning.js WORDS export, including JSON-backed imports",
+    "frozenSourceFilesChecked": 61,
+    "exportedWordDictionariesChecked": 62,
+    "frozenLexiconsChecked": [
+      "coastalArrivalLexicon.json",
+      "coastalBoatyardLexicon.json",
+      "coastalTravelLexicon.json",
+      "palaceArrivalLexicon.json",
+      "palaceChanceryLexicon.json",
+      "palaceCouncilLexicon.json",
+      "palaceGalleryLexicon.json",
+      "palaceGardensLexicon.json"
+    ],
+    "exactAndNormalisedFormsChecked": true,
+    "canonicalReuse": {
+      "id": "istifsar",
+      "ar": "اِسْتِفْسَارٌ",
+      "definition": "src/data/oasis/coastalTravelWords.js:COASTAL_TRAVEL_WORDS.istifsar",
+      "source": "docs/complete-game/coastalTravelLexicon.json:words.istifsar",
+      "voice": ".local/coastalTravel/audio/istifsar.wav",
+      "voiceSHA256": "906e1493fcf2b06ddca43d96e079a6a719155d792137ced0524d0ee58a78f73c",
+      "newOrAliasDefinition": false
+    },
+    "palaceGalleryAccuracy": "ضَبْطٌ, a distinct canonical form, never replaced",
+    "campaignRequirementWordsAdded": 0,
+    "review": "pending-qualified-native-review"
+  },
+  "audio": {
+    "developmentVoice": "Already-installed macOS Majed, generated file-only development placeholder",
+    "newWordClips": 2,
+    "newOriginalCompleteModelClips": 63,
+    "newClips": 65,
+    "decodedNewPCMClips": 65,
+    "decodedCanonicalFamiliarClips": 13,
+    "bindings": 78,
+    "preservedProductionRows": 1816,
+    "preservedUnregisteredTravelRows": 1,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "productionAudioImports": 0,
+    "manifest": ".local/cairo/audio/manifest.json",
+    "manifestSHA256": "baccb044e24c7e009092ad3a3742024885a9d1c3612dd2ac8bb8a3c3c3f82bf2",
+    "overlay": ".local/cairo/audio/overlay.json",
+    "overlaySHA256": "746256fe5beee43f12db07a4eec66b850ad10bc4cce4d1e5452dac6e38c7d1f2",
+    "independentDecodeReceipt": ".local/cairo/audio/reuse-decodes.json",
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "actualFirefoxBindingsEnded": 78,
+    "actualPlayerJourneys": 0,
+    "silentPreference": "media.volume_scale='0.0' (string)",
+    "elements": "muted=true, volume=0",
+    "webAudio": "zero-gain destination interception; not used by this fixture",
+    "firstGenerationAttempt": "Initial sandbox attempt failed the independent nonempty PCM guard and was rejected. Approved local file-only service retry independently decoded every new clip. No speakers or network synthesis.",
+    "allGenerationCallsCompleted": true,
+    "actualMediaProofDirectory": ".local/cairo/audio-browser/1791666990283",
+    "actualMediaProofSHA256": "0c3750a1474211d9ca372606831d0e6a565b5c8d829577af23afd44e79c53a20",
+    "ownedFirefoxClosed": true,
+    "actualMediaErrors": [],
+    "actualMediaFailedRequests": [],
+    "firstMediaAttempt": "Sandbox loopback listen EPERM before Firefox launch; retained as a separate failed private run. Approved loopback retry ended all 78 actual media bindings."
+  },
+  "composition": {
+    "placementReceipt": ".local/cairo/source.json",
+    "constructionReceipt": ".local/cairo/construction.json",
+    "things": ".local/cairo/things.json",
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "sourceStates": [
+      "idle",
+      "select",
+      "verify",
+      "remembered"
+    ],
+    "maps": 5,
+    "views": 60,
+    "originalArtEntries": 20,
+    "phoneViewsActuallyInspected": 5,
+    "scale": "16px native tiles, 16x24 original faceless stand-ins, whole-scene integer scaling",
+    "support": "All record models fit their actual raised table widths. Old request supports remain. River is hard collision within its bank. Bench has its own physical footprint.",
+    "humanReview": "pending",
+    "RomesteadDepthAccepted": false,
+    "historicReconstruction": false
+  },
+  "normalGate": {
+    "satisfied": false,
+    "predecessor": "Genuine same-profile eight distinct earned canonical pages, actual completed manuscript ending, public backup and per-page normal Firefox receipts",
+    "missingPredecessorPreflight": "Observed exit 1 before browser launch/network/listening or normal output",
+    "sourceFixtureIsPredecessor": false,
+    "sourceFixturesWriteActualSave": false,
+    "sourceFixturesAwardPagesOrEnding": false,
+    "normalHelperRun": false,
+    "publicHelperRun": false,
+    "publicBackupResetIsolationAccepted": false
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "candidateFiles": 6,
+    "interfacePins": 23,
+    "proposal": "docs/complete-game/cairo-shared-proposal.json",
+    "proposalSHA256": "79da1d85040221a1339378eec9e7299300c4bc07e447521fbc176180e81475cf",
+    "rejectsByteDrift": true,
+    "productionBuildRun": false,
+    "remaining": [
+      "Exact frozen Coastal Travel canonical teaching registration for istifsar; no duplicate source/voice",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary Cairo demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "privateMediaIncludedInCommit": false
+  },
+  "frozenEarlierOwnedFiles": {
+    "receipt": ".local/cairo/earlier-frozen-check.json",
+    "files": 172,
+    "changed": []
+  },
+  "featureEvidence": [
+    {
+      "feature": "Exact five-map purpose and ending access",
+      "sources": [
+        "docs/complete-game/route-plan.json",
+        "docs/COMPLETE-GAME-EXECUTION-PROMPT.md"
+      ]
+    },
+    {
+      "feature": "Full-model three-profile teaching and canonical word evidence",
+      "sources": [
+        "docs/LEARNING-JOURNEY.md",
+        "src/components/Opening/NativeWord.jsx",
+        "src/components/Opening/OpeningLesson.jsx",
+        "src/data/opening/learning.js"
+      ]
+    },
+    {
+      "feature": "Native geometry, collision and raised record supports",
+      "sources": [
+        "src/data/oasis/nativePlaceTools.js",
+        "src/data/opening/placements.js",
+        "docs/FEEL-GAPS.md",
+        "docs/review-tool/data/fix-list.md"
+      ]
+    },
+    {
+      "feature": "Original scene art and contextual noun models",
+      "sources": [
+        "scripts/cairo-native-study.py",
+        ".local/cairo/construction.json",
+        ".local/cairo/things.json"
+      ]
+    },
+    {
+      "feature": "Exact optional forms and bounded source attribution",
+      "sources": [
+        "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+        ".local/cairo/lexical.json",
+        "docs/complete-game/coastalTravelLexicon.json"
+      ]
+    },
+    {
+      "feature": "Private voice reuse, independently decoded PCM and media-ended callbacks",
+      "sources": [
+        "scripts/cairo-canonical-bank.mjs",
+        ".local/cairo/audio/manifest.json",
+        ".local/cairo/audio/reuse-decodes.json",
+        "src/data/oasis/cairoDevelopmentAudio.js"
+      ]
+    }
+  ],
+  "localSourcePins": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "fd95fba3a7c2e3bc442663e3ffb860bbdb8a24fae2f0af6bb531a95cbfc67409"
+    },
+    {
+      "path": "docs/COMPLETE-GAME-EXECUTION-PROMPT.md",
+      "sha256": "61c19b4249844f95f14b74ed5bb8fb5d1914ae56015c9ce6f92c3d8ae7db26fb"
+    },
+    {
+      "path": "docs/COMPLETE-GAME-BRIEF.md",
+      "sha256": "2ba996f3c6907466baf5f27055022931d1a55c6f65a069feef5c7664c3e5c0b8"
+    },
+    {
+      "path": "docs/LEARNING-JOURNEY.md",
+      "sha256": "e1347e7c91de77f6f5b822a4c930ca073ed6d486c6edf200ee3a2a3874a68807"
+    },
+    {
+      "path": "docs/WORLD-STRUCTURE.md",
+      "sha256": "0fcf78e64da8d67b7bd38ff990b867de26814ad8785d10c9536bbc18d31d7eb8"
+    },
+    {
+      "path": "docs/LIVING-WORLD-BUILD.md",
+      "sha256": "5c4b0624fa123d9b92a364030e50e57828efef447c470d60817e074fa124eb4c"
+    },
+    {
+      "path": "docs/GAME-QUALITY-AND-HIRING.md",
+      "sha256": "18b3f983f293b6dce64dbe271855b1cd07fecce4ae3ab72530ddc0c5a1e9dc38"
+    },
+    {
+      "path": "docs/FEEL-GAPS.md",
+      "sha256": "ef439e5f672c48a29e1c2cc18d72d99cb1a879d336332b6491173c4b16eacd7d"
+    },
+    {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    {
+      "path": "docs/review-tool/data/taste.md",
+      "sha256": "2c4dee454fa8419f235d09eca1f3bc25b94e4c83d00a5e0630a08e385c8acdf6"
+    },
+    {
+      "path": "docs/review-tool/data/fix-list.md",
+      "sha256": "081cdc98da256caaf022bac98f238c33ee60bb6e2818f61e50ac7e5944690a74"
+    },
+    {
+      "path": "src/data/oasis/nativePlaceTools.js",
+      "sha256": "41eba999c3441ffb56f2c30d8d294b7b005a58efdf5bd08f1ceba1f60a41763e"
+    },
+    {
+      "path": "src/data/oasis/coastalTravelWords.js",
+      "sha256": "783fbfa51bb4c0c4d27026625ad312e7234d52ceae48e99b7063268c86a48342"
+    },
+    {
+      "path": "docs/complete-game/coastalTravelLexicon.json",
+      "sha256": "b54a659b1c8a6cac4a22b802ce028a93375077b59790d47f66853d2c8d79767c"
+    },
+    {
+      "path": "src/data/opening/learning.js",
+      "sha256": "50dd9df0884c42de610a88c29ef3e5eccec13f26efb6904ab6c930d43ac97eb3"
+    },
+    {
+      "path": "public/assets/opening/people.png",
+      "sha256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9"
+    }
+  ],
+  "resourceLimits": [
+    "No external reference media are game assets or a model-training corpus",
+    "No Mana Seed/Seliel, paid tools or network voices",
+    "No owner verdict invented; floor-jar rejection respected by raised supports",
+    "Reference-library data/taste.md absent, no acceptance inferred",
+    "Source counts do not establish native/human or actual player acceptance"
+  ],
+  "skillsRead": [
+    "/Users/theshumba/.codex/skills/gogo-world-look/SKILL.md",
+    "/Users/theshumba/.agents/skills/closed-doors/SKILL.md",
+    "/Users/theshumba/.agents/skills/definition-of-done/SKILL.md",
+    "/Users/theshumba/.agents/skills/do-not-cross/SKILL.md"
+  ],
+  "sourceTests": {
+    "receipt": ".local/cairo/source-tests.json",
+    "sha256": "118bbd85e99263d7b3c1aa16319745f8ef508ac44e9eb9876115220d0f29c586",
+    "files": 5,
+    "passed": 115,
+    "failed": 0,
+    "sourceOnly": true
+  }
+}

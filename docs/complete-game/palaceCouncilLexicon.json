@@ -1,0 +1,2818 @@
+{
+  "status": "Unregistered source candidates, not native approval or learner acceptance.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "Wiktionary contributors via Kaikki, CC BY-SA 4.0/GFDL; retained SOURCE.txt. Exact short selections only.",
+  "words": {
+    "palaceCouncilProposal": {
+      "ar": "اِقْتِرَاحٌ",
+      "tr": "iqtirāḥun",
+      "en": "proposal",
+      "canonicalForm": "اِقْتِرَاح",
+      "sourceLine": 10545,
+      "sourceLineSha256": "a7b613be9f264133a73ce9075c9696055520a5a3f4e9b85ed12b0debbbcc1ab0",
+      "selectedGloss": "proposal",
+      "sourceSense": {
+        "links": [
+          [
+            "proposal",
+            "proposal"
+          ]
+        ],
+        "glosses": [
+          "proposal"
+        ],
+        "id": "en-اقتراح-ar-noun-7NE3i8nc"
+      },
+      "sourceForms": [
+        {
+          "form": "اِقْتِرَاح",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "اِقْتِرَاح",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iqtirāḥ",
+          "links": [
+            [
+              "اِقْتِرَاح",
+              "اقتراح#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِقْتِرَاح",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iqtirāḥ",
+          "links": [
+            [
+              "اِقْتِرَاح",
+              "اقتراح#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِقْتِرَاحٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iqtirāḥun",
+          "links": [
+            [
+              "اِقْتِرَاحٌ",
+              "اقتراح#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilOpinion": {
+      "ar": "رَأْيٌ",
+      "tr": "raʾyun",
+      "en": "opinion",
+      "canonicalForm": "رَأْي",
+      "sourceLine": 2629,
+      "sourceLineSha256": "d451cc9f3db0351a874280e3e6f0bf9d38e4b6f94dc2434afadd2d641606b302",
+      "selectedGloss": "an opinion; a view",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "مَا الَّذِي أَضْحَكَ مِنِّي الظِّبْيَاتِ الْعَامِرِيِّةَ / أَلِأَنِّي أَنَا شِيعِيٌّ وَلَيْلَى أُمَوِيَّة / اِخْتِلَافُ الرَّأْيِ لَا يُفْسِدُ لِلْوِدِّ قَضِيَّة",
+            "english": "What made the 'Amirid antelopes laugh at me? Is it because I myself am a Shia and Layla is an Umayyad? Difference in opinion does not ruin intimacy!",
+            "roman": "mā llaḏī ʔaḍḥaka minnī ẓ-ẓibyāti l-ʕāmiriyyiata / ʔaliʔannī ʔanā šīʕiyyun walaylā ʔumawiyya(t) / iḵtilāfu ar-raʔyi lā yufsidu lilwiddi qaḍiyya",
+            "type": "example",
+            "bold_text_offsets": [
+              [
+                120,
+                129
+              ]
+            ],
+            "translation": "What made the 'Amirid antelopes laugh at me? Is it because I myself am a Shia and Layla is an Umayyad? Difference in opinion does not ruin intimacy!",
+            "bold_translation_offsets": [
+              [
+                117,
+                124
+              ]
+            ]
+          },
+          {
+            "text": "كي نضمِّن أن توصلنا قراراتنا في المجالات الأخلاقية إلى نتائج جيدة، لا نقدر أن نتَّكل فقط على إحساسنا أو رأي الآخرين.",
+            "translation": "In order to ensure that our decisions in ethical areas lead to good results, we cannot rely solely on our own feelings or the opinions of others.",
+            "english": "In order to ensure that our decisions in ethical areas lead to good results, we cannot rely solely on our own feelings or the opinions of others.",
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "idea",
+            "idea"
+          ],
+          [
+            "notion",
+            "notion"
+          ],
+          [
+            "concept",
+            "concept"
+          ],
+          [
+            "conception",
+            "conception"
+          ],
+          [
+            "particular",
+            "particular"
+          ],
+          [
+            "way",
+            "way"
+          ],
+          [
+            "thinking",
+            "thinking"
+          ],
+          [
+            "ideology",
+            "ideology"
+          ],
+          [
+            "philosophy",
+            "philosophy"
+          ],
+          [
+            "opinion",
+            "opinion"
+          ],
+          [
+            "view",
+            "view"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "قَوْل"
+          },
+          {
+            "word": "مَقَالَة"
+          }
+        ],
+        "raw_glosses": [
+          "(countable, of cultures, societies, sects, schools of thought, philosophies, ideologies, and the like) an idea, a notion, a concept, a conception; a particular way of thinking, an ideology; a philosophy",
+          "an opinion; a view"
+        ],
+        "qualifier": "societies; sects; schools of thought; philosophies; ideologies; and the like",
+        "glosses": [
+          "an idea, a notion, a concept, a conception; a particular way of thinking, an ideology; a philosophy",
+          "an opinion; a view"
+        ],
+        "tags": [
+          "countable"
+        ],
+        "raw_tags": [
+          "of cultures"
+        ],
+        "id": "en-رأي-ar-noun-0qUzIlbB",
+        "categories": [
+          {
+            "name": "Pages with 3 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "1 13 13 13 14 2 3 4 12 12 6 6 1 1"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "0 16 16 16 17 1 2 2 8 8 7 7 0 0"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "رَأْي",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "رَأْي",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "raʔy",
+          "links": [
+            [
+              "رَأْي",
+              "رأي#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "رَأْي",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "raʔy",
+          "links": [
+            [
+              "رَأْي",
+              "رأي#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "رَأْيٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "raʔyun",
+          "links": [
+            [
+              "رَأْيٌ",
+              "رأي#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilObjection": {
+      "ar": "اِعْتِرَاضٌ",
+      "tr": "iʿtirāḍun",
+      "en": "objection",
+      "canonicalForm": "اِعْتِرَاض",
+      "sourceLine": 2877,
+      "sourceLineSha256": "ec0a937e784833f29e4f445efc7a32158e7eaa4cbeec6115fbd195b29faab97d",
+      "selectedGloss": "demure, rebuke, disagreement, reproval, censure",
+      "sourceSense": {
+        "links": [
+          [
+            "demure",
+            "demure"
+          ],
+          [
+            "rebuke",
+            "rebuke"
+          ],
+          [
+            "disagreement",
+            "disagreement"
+          ],
+          [
+            "reproval",
+            "reproval"
+          ],
+          [
+            "censure",
+            "censure"
+          ]
+        ],
+        "glosses": [
+          "demure, rebuke, disagreement, reproval, censure"
+        ],
+        "id": "en-اعتراض-ar-noun-bit3ywmj",
+        "categories": [
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "7 60 7 8 18"
+          },
+          {
+            "name": "Pages with 4 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "6 55 6 7 27"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "4 68 4 5 19"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 76 3 4 15"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "اِعْتِرَاض",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "اِعْتِرَاض",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iʕtirāḍ",
+          "links": [
+            [
+              "اِعْتِرَاض",
+              "اعتراض#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِعْتِرَاض",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iʕtirāḍ",
+          "links": [
+            [
+              "اِعْتِرَاض",
+              "اعتراض#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِعْتِرَاضٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iʕtirāḍun",
+          "links": [
+            [
+              "اِعْتِرَاضٌ",
+              "اعتراض#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilDisagreement": {
+      "ar": "خِلَافٌ",
+      "tr": "ḫilāfun",
+      "en": "disagreement",
+      "canonicalForm": "خِلَاف",
+      "sourceLine": 17042,
+      "sourceLineSha256": "f0b6cb7600f64c9ffb349cdfd96bd9d64990e1ff01fb892ce685bc3d7acfbe42",
+      "selectedGloss": "controversy, disagreement, dispute",
+      "sourceSense": {
+        "links": [
+          [
+            "controversy",
+            "controversy"
+          ],
+          [
+            "disagreement",
+            "disagreement"
+          ],
+          [
+            "dispute",
+            "dispute"
+          ]
+        ],
+        "antonyms": [
+          {
+            "word": "وِفَاق"
+          }
+        ],
+        "glosses": [
+          "controversy, disagreement, dispute"
+        ],
+        "id": "en-خلاف-ar-noun-xDodKPSr",
+        "categories": [
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "31 16 29 0 25"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "خِلَاف",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "خِلَاف",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḵilāf",
+          "links": [
+            [
+              "خِلَاف",
+              "خلاف#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "خِلَاف",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḵilāf",
+          "links": [
+            [
+              "خِلَاف",
+              "خلاف#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "خِلَافٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḵilāfun",
+          "links": [
+            [
+              "خِلَافٌ",
+              "خلاف#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilDiscussion": {
+      "ar": "نِقَاشٌ",
+      "tr": "niqāšun",
+      "en": "discussion",
+      "canonicalForm": "نِقَاش",
+      "sourceLine": 2663,
+      "sourceLineSha256": "62829d1c8275d9ece636e35e6759c80ffd0e3e04540e586be40bc5477dc11342",
+      "selectedGloss": "discussion",
+      "sourceSense": {
+        "links": [
+          [
+            "discussion",
+            "discussion"
+          ]
+        ],
+        "glosses": [
+          "discussion"
+        ],
+        "id": "en-نقاش-ar-noun-PMYQJA7H"
+      },
+      "sourceForms": [
+        {
+          "form": "نِقَاش",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "نِقَاش",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "niqāš",
+          "links": [
+            [
+              "نِقَاش",
+              "نقاش#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "نِقَاش",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "niqāš",
+          "links": [
+            [
+              "نِقَاش",
+              "نقاش#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "نِقَاشٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "niqāšun",
+          "links": [
+            [
+              "نِقَاشٌ",
+              "نقاش#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilDeliberation": {
+      "ar": "مُدَاوَلَةٌ",
+      "tr": "mudāwalatun",
+      "en": "deliberation",
+      "canonicalForm": "مُدَاوَلَة",
+      "sourceLine": 67411,
+      "sourceLineSha256": "fe4ddb212d79c823420e99d6eed3d6ec5220d19ced5c8d8a7f4120ee1f72bc86",
+      "selectedGloss": "deliberation, consultation",
+      "sourceSense": {
+        "links": [
+          [
+            "deliberation",
+            "deliberation"
+          ],
+          [
+            "consultation",
+            "consultation"
+          ]
+        ],
+        "glosses": [
+          "deliberation, consultation"
+        ],
+        "id": "en-مداولة-ar-noun-cVJLuYgs",
+        "categories": [
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "34 29 17 20"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "36 41 11 12"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "مُدَاوَلَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "مُدَاوَلَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mudāwala",
+          "links": [
+            [
+              "مُدَاوَلَة",
+              "مداولة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مُدَاوَلَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mudāwalat",
+          "links": [
+            [
+              "مُدَاوَلَة",
+              "مداولة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مُدَاوَلَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mudāwalatun",
+          "links": [
+            [
+              "مُدَاوَلَةٌ",
+              "مداولة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilAgreement": {
+      "ar": "تَفَاهُمٌ",
+      "tr": "tafāhumun",
+      "en": "understanding",
+      "canonicalForm": "تَفَاهُم",
+      "sourceLine": 4443,
+      "sourceLineSha256": "d506f5d86f345f056fb2e8cf8efaa6c0f9cc9e8acd622c3d34aa8c00d738b90e",
+      "selectedGloss": "agreement (“understanding between individuals”), accord",
+      "sourceSense": {
+        "links": [
+          [
+            "agreement",
+            "agreement#English"
+          ],
+          [
+            "accord",
+            "accord"
+          ]
+        ],
+        "glosses": [
+          "agreement (“understanding between individuals”), accord"
+        ],
+        "id": "en-تفاهم-ar-noun-K3s666Oo",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "44 18 19 18"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 26 17 27"
+          },
+          {
+            "name": "Arabic terms belonging to the root ف ه م",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "28 23 25 24"
+          },
+          {
+            "name": "Arabic verbs with impersonal passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "36 24 19 20"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "24 14 19 15 24 4"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "39 11 14 12 21 4"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "40 11 13 11 21 4"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "33 13 17 13 21 3"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "تَفَاهُم",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "تَفَاهُم",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tafāhum",
+          "links": [
+            [
+              "تَفَاهُم",
+              "تفاهم#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَفَاهُم",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tafāhum",
+          "links": [
+            [
+              "تَفَاهُم",
+              "تفاهم#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَفَاهُمٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tafāhumun",
+          "links": [
+            [
+              "تَفَاهُمٌ",
+              "تفاهم#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilRecommendation": {
+      "ar": "تَوْصِيَةٌ",
+      "tr": "tawṣiyatun",
+      "en": "recommendation",
+      "canonicalForm": "تَوْصِيَة",
+      "sourceLine": 67748,
+      "sourceLineSha256": "86bb5435ee7b5faa655270c5c6deab5a1134bedfa368372d6514dc6accf83702",
+      "selectedGloss": "recommendation",
+      "sourceSense": {
+        "links": [
+          [
+            "recommendation",
+            "recommendation"
+          ]
+        ],
+        "glosses": [
+          "recommendation"
+        ],
+        "id": "en-توصية-ar-noun-2~6TdYW0",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "46 54"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "46 54"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "34 66"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "تَوْصِيَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "تَوْصِيَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tawṣiya",
+          "links": [
+            [
+              "تَوْصِيَة",
+              "توصية#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَوْصِيَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tawṣiyat",
+          "links": [
+            [
+              "تَوْصِيَة",
+              "توصية#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَوْصِيَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tawṣiyatun",
+          "links": [
+            [
+              "تَوْصِيَةٌ",
+              "توصية#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilClaim": {
+      "ar": "اِدِّعَاءٌ",
+      "tr": "iddiʿāʾun",
+      "en": "claim",
+      "canonicalForm": "اِدِّعَاء",
+      "sourceLine": 16845,
+      "sourceLineSha256": "8d9a81a043cd87ff2e64ceca45dd54f05a012e94815cfca56a9fec08024223ac",
+      "selectedGloss": "allegation, claim, contention",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وقال المتحدث باسم الكرملين ديمتري بيسكوف للصحافيين إن \"السلطات الاسبانية وحلف شمال الأطلسي والصحف لم تأت بحجة واحدة ذات قيمة لدعم هذه الادعاءات\".",
+            "ref": "2017 November 15, “روسيا تصف اتهامات مدريد لها بالتدخل في كاتالونيا بـ\"الهستيريا\"”, in Al-Quds, archived from the original on 15 Nov 2017:",
+            "english": "The speaker in the name of the Kremlin Dmitri Peskov said to the journalists that “the Spanish authorities and the North Atlantic Treaty and the papers have not come out with a single valuable piece of evidence to support these allegations [that the Russian government has interfered in the Catalonia crisis by spreading disinformation].”",
+            "type": "quotation",
+            "translation": "The speaker in the name of the Kremlin Dmitri Peskov said to the journalists that “the Spanish authorities and the North Atlantic Treaty and the papers have not come out with a single valuable piece of evidence to support these allegations [that the Russian government has interfered in the Catalonia crisis by spreading disinformation].”"
+          }
+        ],
+        "links": [
+          [
+            "اِدَّعَى",
+            "ادعى#Arabic"
+          ],
+          [
+            "allegation",
+            "allegation"
+          ],
+          [
+            "claim",
+            "claim"
+          ],
+          [
+            "contention",
+            "contention"
+          ]
+        ],
+        "glosses": [
+          "verbal noun of اِدَّعَى (iddaʕā) (form VIII)",
+          "allegation, claim, contention"
+        ],
+        "id": "en-ادعاء-ar-noun-hwYZ-gSV",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "76 24"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "73 27"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "87 13"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "اِدِّعَاء",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "اِدِّعَاء",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iddiʕāʔ",
+          "links": [
+            [
+              "اِدِّعَاء",
+              "ادعاء#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِدِّعَاء",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iddiʕāʔ",
+          "links": [
+            [
+              "اِدِّعَاء",
+              "ادعاء#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِدِّعَاءٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "iddiʕāʔun",
+          "links": [
+            [
+              "اِدِّعَاءٌ",
+              "ادعاء#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilVerification": {
+      "ar": "تَحَقُّقٌ",
+      "tr": "taḥaqququn",
+      "en": "verification",
+      "canonicalForm": "تَحَقُّق",
+      "sourceLine": 20737,
+      "sourceLineSha256": "20d44d87faee5eb9dfc381216a3556a7414eae4e6ae5f71609aa778cb5be2a40",
+      "selectedGloss": "verification, assurance",
+      "sourceSense": {
+        "links": [
+          [
+            "verification",
+            "verification"
+          ],
+          [
+            "assurance",
+            "assurance"
+          ]
+        ],
+        "glosses": [
+          "verification, assurance"
+        ],
+        "id": "en-تحقق-ar-noun-zD2WOnIy"
+      },
+      "sourceForms": [
+        {
+          "form": "تَحَقُّق",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "تَحَقُّق",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taḥaqquq",
+          "links": [
+            [
+              "تَحَقُّق",
+              "تحقق#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَحَقُّق",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taḥaqquq",
+          "links": [
+            [
+              "تَحَقُّق",
+              "تحقق#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَحَقُّقٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "taḥaqququn",
+          "links": [
+            [
+              "تَحَقُّقٌ",
+              "تحقق#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilCircle": {
+      "ar": "حَلْقَةٌ",
+      "tr": "ḥalqatun",
+      "en": "discussion circle",
+      "canonicalForm": "حَلْقَة",
+      "sourceLine": 8407,
+      "sourceLineSha256": "915268852ca35082409e1273e648b709b8cb5842303d3efb4278a90fc553c34e",
+      "selectedGloss": "circle of people (e.g. for discussion, studying)",
+      "sourceSense": {
+        "links": [
+          [
+            "circle",
+            "circle"
+          ]
+        ],
+        "glosses": [
+          "circle of people (e.g. for discussion, studying)"
+        ],
+        "id": "en-حلقة-ar-noun-Z1NMnUg5"
+      },
+      "sourceForms": [
+        {
+          "form": "حَلْقَة",
+          "tags": [
+            "canonical"
+          ]
+        },
+        {
+          "form": "حَلْقَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥalqa",
+          "links": [
+            [
+              "حَلْقَة",
+              "حلقة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَلْقَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥalqat",
+          "links": [
+            [
+              "حَلْقَة",
+              "حلقة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حَلْقَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥalqatun",
+          "links": [
+            [
+              "حَلْقَةٌ",
+              "حلقة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilConsent": {
+      "ar": "اِسْتِحْسَانٌ",
+      "tr": "istiḥsānun",
+      "en": "consent",
+      "canonicalForm": "اِسْتِحْسَان",
+      "sourceLine": 10468,
+      "sourceLineSha256": "f19e795c4cd29e78d8d30bd93a5bf23861eef42806ea25c6739a6c2533f9d6b5",
+      "selectedGloss": "approval, consent",
+      "sourceSense": {
+        "links": [
+          [
+            "approval",
+            "approval"
+          ],
+          [
+            "consent",
+            "consent"
+          ]
+        ],
+        "glosses": [
+          "approval, consent"
+        ],
+        "id": "en-استحسان-ar-noun-TeZMSYkA"
+      },
+      "sourceForms": [
+        {
+          "form": "اِسْتِحْسَان",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "اِسْتِحْسَان",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "istiḥsān",
+          "links": [
+            [
+              "اِسْتِحْسَان",
+              "استحسان#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِسْتِحْسَان",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "istiḥsān",
+          "links": [
+            [
+              "اِسْتِحْسَان",
+              "استحسان#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "اِسْتِحْسَانٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "istiḥsānun",
+          "links": [
+            [
+              "اِسْتِحْسَانٌ",
+              "استحسان#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilParticipation": {
+      "ar": "مُشَارَكَةٌ",
+      "tr": "mušārakatun",
+      "en": "participation",
+      "canonicalForm": "مُشَارَكَة",
+      "sourceLine": 11184,
+      "sourceLineSha256": "50c9dd396dd5f3e2b4c58467cbd6982bdbf6f9a5d02f1aec162769ac864b3941",
+      "selectedGloss": "participation, involvement",
+      "sourceSense": {
+        "links": [
+          [
+            "participation",
+            "participation"
+          ],
+          [
+            "involvement",
+            "involvement"
+          ]
+        ],
+        "glosses": [
+          "participation, involvement"
+        ],
+        "id": "en-مشاركة-ar-noun-3bqXXwbS",
+        "categories": [
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "55 45"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "38 62"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 75"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "مُشَارَكَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "مُشَارَكَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mušāraka",
+          "links": [
+            [
+              "مُشَارَكَة",
+              "مشاركة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مُشَارَكَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mušārakat",
+          "links": [
+            [
+              "مُشَارَكَة",
+              "مشاركة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مُشَارَكَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mušārakatun",
+          "links": [
+            [
+              "مُشَارَكَةٌ",
+              "مشاركة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilContribution": {
+      "ar": "مُدَاخَلَةٌ",
+      "tr": "mudāḫalatun",
+      "en": "discussion contribution",
+      "canonicalForm": "مُدَاخَلَة",
+      "sourceLine": 10827,
+      "sourceLineSha256": "5bf73e1a9e4e581ff7c4a60e91c74083b47c9bdf9e660f03104f05ca7a976cbb",
+      "selectedGloss": "intervention, interruption, participation, contribution (in reference to a discussion)",
+      "sourceSense": {
+        "examples": [
+          {
+            "tags": [
+              "collocation"
+            ],
+            "text": "مُدَاخَلَةٌ هَاتِفِيَّةٌ",
+            "roman": "mudāḵalatun hātifiyyatun",
+            "translation": "phone-in commentary",
+            "english": "phone-in commentary",
+            "type": "example"
+          },
+          {
+            "tags": [
+              "collocation"
+            ],
+            "text": "مُدَاخَلَةٌ عَلَى الهَوَاءِ",
+            "roman": "mudāḵalatun ʕalā l-hawāʔi",
+            "translation": "live phone-in",
+            "english": "live phone-in",
+            "type": "example"
+          },
+          {
+            "text": "فِي يَوْمِ عَمَلٍ صَاخِبٍ فِي طَهْرَانَ، تَتَوَالَى فِيهِ الْأَخْبَارُ مِنْ كُلِّ حَدَبٍ وَصَوْبٍ كَعَادَتِهَا، اِسْتَقْبَلْتُ فِي مَكْتَبِي زَائِرًا بَعْدَ أَنْ أَنْهَىٰ مُدَاخَلَتَهُ عَلَى شَاشَةِ التِّلْفِزْيُونِ الْعَرَبِيِّ.",
+            "ref": "2026 June 30, Al Araby Television Network:",
+            "english": "On a busy working day in Tehran, with news arriving from every direction as usual, I received a visitor in my office after he had finished his appearance on Al Araby TV.",
+            "roman": "fī yawmi ʕamalin ṣāḵibin fī ṭahrāna, tatawālā fīhi l-ʔaḵbāru min kulli ḥadabin waṣawbin kaʕādatihā, istaqbaltu fī maktabī zāʔiran baʕda ʔan ʔanhā mudāḵalatahu ʕalā šāšati t-tilfizyūni l-ʕarabiyyi.",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                171,
+                184
+              ]
+            ],
+            "translation": "On a busy working day in Tehran, with news arriving from every direction as usual, I received a visitor in my office after he had finished his appearance on Al Araby TV.",
+            "bold_translation_offsets": [
+              [
+                143,
+                153
+              ]
+            ]
+          }
+        ],
+        "links": [
+          [
+            "intervention",
+            "intervention"
+          ],
+          [
+            "interruption",
+            "interruption"
+          ],
+          [
+            "participation",
+            "participation"
+          ],
+          [
+            "contribution",
+            "contribution"
+          ]
+        ],
+        "glosses": [
+          "intervention, interruption, participation, contribution (in reference to a discussion)"
+        ],
+        "id": "en-مداخلة-ar-noun-vE1qExqB",
+        "categories": [
+          {
+            "name": "Arabic terms with collocations",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 70"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "48 52"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "37 63"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "9 91"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "21 79"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "مُدَاخَلَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "مُدَاخَلَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mudāḵala",
+          "links": [
+            [
+              "مُدَاخَلَة",
+              "مداخلة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مُدَاخَلَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mudāḵalat",
+          "links": [
+            [
+              "مُدَاخَلَة",
+              "مداخلة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "مُدَاخَلَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "mudāḵalatun",
+          "links": [
+            [
+              "مُدَاخَلَةٌ",
+              "مداخلة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilCommitment": {
+      "ar": "عَهْدٌ",
+      "tr": "ʿahdun",
+      "en": "commitment",
+      "canonicalForm": "عَهْد",
+      "sourceLine": 5751,
+      "sourceLineSha256": "40acca1432fbf4d20f42e18286f3c8427fb38ced87f58dd2d6f5ca92c1dd08ba",
+      "selectedGloss": "commitment, obligation, liability, responsibility",
+      "sourceSense": {
+        "links": [
+          [
+            "commitment",
+            "commitment"
+          ],
+          [
+            "obligation",
+            "obligation"
+          ],
+          [
+            "liability",
+            "liability"
+          ],
+          [
+            "responsibility",
+            "responsibility"
+          ]
+        ],
+        "glosses": [
+          "commitment, obligation, liability, responsibility"
+        ],
+        "id": "en-عهد-ar-noun-U1N7NzGc"
+      },
+      "sourceForms": [
+        {
+          "form": "عَهْد",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "عَهْد",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕahd",
+          "links": [
+            [
+              "عَهْد",
+              "عهد#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "عَهْد",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕahd",
+          "links": [
+            [
+              "عَهْد",
+              "عهد#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "عَهْدٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕahdun",
+          "links": [
+            [
+              "عَهْدٌ",
+              "عهد#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilArgument": {
+      "ar": "حِجَاجٌ",
+      "tr": "ḥijājun",
+      "en": "argument",
+      "canonicalForm": "حِجَاج",
+      "sourceLine": 15242,
+      "sourceLineSha256": "1c1b64f1479395449fe29ae75afe07ab060ddf7800314dfa19285722e17fbf87",
+      "selectedGloss": "argument",
+      "sourceSense": {
+        "links": [
+          [
+            "argument",
+            "argument"
+          ]
+        ],
+        "glosses": [
+          "argument"
+        ],
+        "id": "en-حجاج-ar-noun-t0-DyTU7",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "30 52 18"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "38 19 42"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "33 33 33"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "25 48 27"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "حِجَاج",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "حِجَاج",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥijāj",
+          "links": [
+            [
+              "حِجَاج",
+              "حجاج#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حِجَاج",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥijāj",
+          "links": [
+            [
+              "حِجَاج",
+              "حجاج#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "حِجَاجٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ḥijājun",
+          "links": [
+            [
+              "حِجَاجٌ",
+              "حجاج#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilConsensus": {
+      "ar": "إِجْمَاعٌ",
+      "tr": "ijmāʿun",
+      "en": "consensus",
+      "canonicalForm": "إِجْمَاع",
+      "sourceLine": 16757,
+      "sourceLineSha256": "6a241885a4fbbc7f74e1bd768ad6d78351e317a5ee3601c9536ed09a27d6dd2d",
+      "selectedGloss": "consensus, concurrence, agreement",
+      "sourceSense": {
+        "links": [
+          [
+            "أَجْمَعَ",
+            "أجمع#Arabic"
+          ],
+          [
+            "consensus",
+            "consensus"
+          ],
+          [
+            "concurrence",
+            "concurrence"
+          ],
+          [
+            "agreement",
+            "agreement"
+          ]
+        ],
+        "glosses": [
+          "verbal noun of أَجْمَعَ (ʔajmaʕa) (form IV)",
+          "consensus, concurrence, agreement"
+        ],
+        "id": "en-إجماع-ar-noun-EMnMlEEY",
+        "categories": []
+      },
+      "sourceForms": [
+        {
+          "form": "إِجْمَاع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "إِجْمَاع",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʔijmāʕ",
+          "links": [
+            [
+              "إِجْمَاع",
+              "إجماع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "إِجْمَاع",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʔijmāʕ",
+          "links": [
+            [
+              "إِجْمَاع",
+              "إجماع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "إِجْمَاعٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʔijmāʕun",
+          "links": [
+            [
+              "إِجْمَاعٌ",
+              "إجماع#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilPersuasion": {
+      "ar": "إِقْنَاعٌ",
+      "tr": "iqnāʿun",
+      "en": "persuasion",
+      "canonicalForm": "إِقْنَاع",
+      "sourceLine": 16796,
+      "sourceLineSha256": "b8d1dbb7f5d96376da3adea6f98f61223e65ae06e02063c68d15604d5f103b37",
+      "selectedGloss": "convincing, persuasion",
+      "sourceSense": {
+        "links": [
+          [
+            "convincing",
+            "convincing"
+          ],
+          [
+            "persuasion",
+            "persuasion"
+          ]
+        ],
+        "raw_glosses": [
+          "(uncountable) convincing, persuasion"
+        ],
+        "glosses": [
+          "convincing, persuasion"
+        ],
+        "tags": [
+          "uncountable"
+        ],
+        "id": "en-إقناع-ar-noun-7gN-JzBS",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "16 84"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "48 52"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "20 80"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "10 90"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "إِقْنَاع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "إِقْنَاع",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʔiqnāʕ",
+          "links": [
+            [
+              "إِقْنَاع",
+              "إقناع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "إِقْنَاع",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʔiqnāʕ",
+          "links": [
+            [
+              "إِقْنَاع",
+              "إقناع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "إِقْنَاعٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʔiqnāʕun",
+          "links": [
+            [
+              "إِقْنَاعٌ",
+              "إقناع#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilConsequence": {
+      "ar": "عَاقِبَةٌ",
+      "tr": "ʿāqibatun",
+      "en": "consequence",
+      "canonicalForm": "عَاقِبَة",
+      "sourceLine": 60367,
+      "sourceLineSha256": "a6acc00d95dfc800ef25dc8c91e42e31e11c378892b0de82388dc67cb59e3394",
+      "selectedGloss": "consequence, ramification, aftermath (result of actions, especially if such a result is unwanted or unpleasant)",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "وَإِلَّا سَتَكُون العَوَاقِب وَخِيمَة",
+            "bold_text_offsets": [
+              [
+                82,
+                94
+              ]
+            ],
+            "roman": "waʔillā satakūn al-ʕawāqib waḵīma",
+            "translation": "otherwise consequences will be severe",
+            "english": "otherwise consequences will be severe",
+            "bold_translation_offsets": [
+              [
+                10,
+                22
+              ]
+            ],
+            "type": "example"
+          },
+          {
+            "text": "وَلَقَدْ بَعَثْنَا فِي كُلِّ أُمَّةٍ رَسُولًا أَنِ ٱعْبُدُوا اللّٰهَ وَٱجْتَنِبُوا ٱلطَّاغُوتَ ۖ فَمِنْهُم مَّنْ هَدَى اللّٰهُ وَمِنْهُم مَنْ حَقَّتْ عَلَيْهِ ٱلضَّلَالَةُ ۚ فَسِيرُوا فِي ٱلْأَرْضِ فَٱنْظُرُوا كَيْفَ كَانَ عَاقِبَةُ ٱلْمُكَذِّبِينَ",
+            "ref": "609–632 CE, Qur'an, 16:36:",
+            "english": "And we certainly sent into every nation a messenger [saying] “worship God and avoid the idol”. And among them were those whom God guided, and among them were those upon whom error was deservedly enacted. So proceed through the earth and see how was the end of the deniers.",
+            "roman": "walaqad baʕaṯnā fī kulli ʔummatin rasūlan ʔani ʕbudū llāha wajtanibū ṭ-ṭāḡūtafaminhum man hadā llāhu waminhum man ḥaqqat ʕalayhi ḍ-ḍalālatufasīrū fī l-ʔarḍi fanẓurū kayfa kāna ʕāqibatu l-mukaḏḏibīna",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                223,
+                232
+              ]
+            ],
+            "translation": "And we certainly sent into every nation a messenger [saying] “worship God and avoid the idol”. And among them were those whom God guided, and among them were those upon whom error was deservedly enacted. So proceed through the earth and see how was the end of the deniers."
+          }
+        ],
+        "links": [
+          [
+            "consequence",
+            "consequence"
+          ],
+          [
+            "ramification",
+            "ramification"
+          ],
+          [
+            "aftermath",
+            "aftermath"
+          ]
+        ],
+        "glosses": [
+          "consequence, ramification, aftermath (result of actions, especially if such a result is unwanted or unpleasant)"
+        ],
+        "id": "en-عاقبة-ar-noun-qZVspr7W",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "56 44"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "56 44"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "55 45"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "62 38"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "61 39"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "عَاقِبَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "عَاقِبَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕāqiba",
+          "links": [
+            [
+              "عَاقِبَة",
+              "عاقبة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "عَاقِبَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕāqibat",
+          "links": [
+            [
+              "عَاقِبَة",
+              "عاقبة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "عَاقِبَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "ʕāqibatun",
+          "links": [
+            [
+              "عَاقِبَةٌ",
+              "عاقبة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilSession": {
+      "ar": "دَوْرَةٌ",
+      "tr": "dawratun",
+      "en": "session",
+      "canonicalForm": "دَوْرَة",
+      "sourceLine": 60194,
+      "sourceLineSha256": "de13b48d0febb7c653eb61a039243c566840f5cd44f3c790a6caf21bd4925a9a",
+      "selectedGloss": "meeting, session; event",
+      "sourceSense": {
+        "links": [
+          [
+            "meeting",
+            "meeting"
+          ],
+          [
+            "session",
+            "session"
+          ],
+          [
+            "event",
+            "event"
+          ]
+        ],
+        "glosses": [
+          "meeting, session; event"
+        ],
+        "id": "en-دورة-ar-noun-QdbCxoEc",
+        "categories": [
+          {
+            "name": "Arabic entries referencing pages with etymology sections missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "33 33 21 10 3"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 25 23 20 12"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "32 32 22 12 3"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "دَوْرَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        },
+        {
+          "form": "دَوْرَة",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "dawra",
+          "links": [
+            [
+              "دَوْرَة",
+              "دورة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "دَوْرَة",
+          "tags": [
+            "ar-infl-a",
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "dawrat",
+          "links": [
+            [
+              "دَوْرَة",
+              "دورة#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "دَوْرَةٌ",
+          "tags": [
+            "ar-infl-a",
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "dawratun",
+          "links": [
+            [
+              "دَوْرَةٌ",
+              "دورة#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilMediation": {
+      "ar": "تَوَسُّطٌ",
+      "tr": "tawassuṭun",
+      "en": "mediation",
+      "canonicalForm": "تَوَسُّط",
+      "sourceLine": 68628,
+      "sourceLineSha256": "9778219a5c265b23cc2ab0f2a5fafe57c6d228b75f3ff1770713f50d07224d8a",
+      "selectedGloss": "mediation, intermediation agency",
+      "sourceSense": {
+        "links": [
+          [
+            "mediation",
+            "mediation"
+          ],
+          [
+            "intermediation",
+            "intermediation"
+          ],
+          [
+            "agency",
+            "agency"
+          ]
+        ],
+        "glosses": [
+          "mediation, intermediation agency"
+        ],
+        "id": "en-توسط-ar-noun-AnVa0cgN"
+      },
+      "sourceForms": [
+        {
+          "form": "تَوَسُّط",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "تَوَسُّط",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tawassuṭ",
+          "links": [
+            [
+              "تَوَسُّط",
+              "توسط#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَوَسُّط",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tawassuṭ",
+          "links": [
+            [
+              "تَوَسُّط",
+              "توسط#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "تَوَسُّطٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "tawassuṭun",
+          "links": [
+            [
+              "تَوَسُّطٌ",
+              "توسط#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilListener": {
+      "ar": "سَامِعٌ",
+      "tr": "sāmiʿun",
+      "en": "listener",
+      "canonicalForm": "سَامِع",
+      "sourceLine": 69284,
+      "sourceLineSha256": "b68b425bd877fb78215bded673dc447a221f10908e6c7263856382eac0cb368e",
+      "selectedGloss": "listener, hearer (person listening to something)",
+      "sourceSense": {
+        "links": [
+          [
+            "listener",
+            "listener"
+          ],
+          [
+            "hearer",
+            "hearer"
+          ]
+        ],
+        "glosses": [
+          "listener, hearer (person listening to something)"
+        ],
+        "id": "en-سامع-ar-noun-oZEy7MUR",
+        "categories": [
+          {
+            "name": "Arabic adjectives with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "37 63"
+          },
+          {
+            "name": "Arabic adjectives with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "37 63"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "54 46"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "34 66"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "سَامِع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        },
+        {
+          "form": "سَامِع",
+          "tags": [
+            "indefinite",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "sāmiʕ",
+          "links": [
+            [
+              "سَامِع",
+              "سامع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَامِع",
+          "tags": [
+            "construct",
+            "informal",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "sāmiʕ",
+          "links": [
+            [
+              "سَامِع",
+              "سامع#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "سَامِعٌ",
+          "tags": [
+            "indefinite",
+            "nominative",
+            "singular",
+            "triptote"
+          ],
+          "source": "declension",
+          "roman": "sāmiʕun",
+          "links": [
+            [
+              "سَامِعٌ",
+              "سامع#Arabic"
+            ]
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    },
+    "palaceCouncilSpeaker": {
+      "ar": "مُتَحَدِّثٌ",
+      "tr": "mutaḥaddiṯun",
+      "en": "speaker",
+      "canonicalForm": "مُتَحَدِّث",
+      "sourceLine": 71611,
+      "sourceLineSha256": "5afd1ddb1ee1f51d18c81e57d55e448d2a63d85012bebe38de66066bf4d66b15",
+      "selectedGloss": "spokesman, speaker",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "الْمُتَحَدِّثُونَ فِي الْمُؤْتَمِرِ يَمْثَلُونَ مَجْمُوعَةً مِنَ الثَّقَافَاتِ.",
+            "bold_text_offsets": [
+              [
+                0,
+                17
+              ]
+            ],
+            "roman": "al-mutaḥaddiṯūna fī l-muʔtamiri yamṯalūna majmūʕatan mina ṯ-ṯaqāfāti.",
+            "bold_roman_offsets": [
+              [
+                0,
+                16
+              ]
+            ],
+            "translation": "The speakers at the conference represent a diverse range of cultures.",
+            "english": "The speakers at the conference represent a diverse range of cultures.",
+            "bold_translation_offsets": [
+              [
+                4,
+                12
+              ]
+            ],
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "spokesman",
+            "spokesman"
+          ],
+          [
+            "speaker",
+            "speaker"
+          ]
+        ],
+        "glosses": [
+          "spokesman, speaker"
+        ],
+        "id": "en-متحدث-ar-noun-7jYIidVi",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "sourceForms": [
+        {
+          "form": "مُتَحَدِّث",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to exact source canonical form; English contextual adaptation and qualified/native review pending."
+    }
+  },
+  "verbFormEvidence": {
+    "قَرَأَ": {
+      "sourceLine": 3368,
+      "sourceLineSha256": "33a29015192e516e616eeeda52c982f3b13c6af86395e9828895ffaec3f9568a",
+      "exactSelectedForm": "قَرَأَ",
+      "sourceForms": [
+        {
+          "form": "قَرَأَ",
+          "tags": [
+            "canonical",
+            "form-i"
+          ]
+        },
+        {
+          "form": "قَرَأَ",
+          "tags": [
+            "active",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular",
+            "third-person"
+          ],
+          "source": "conjugation",
+          "roman": "qaraʔa",
+          "links": [
+            [
+              "قَرَأَ",
+              "قرأ#Arabic"
+            ]
+          ]
+        }
+      ],
+      "contextForms": [],
+      "selectedGloss": "to read",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "مَا أَنَا بِقَارِئٍ.",
+            "roman": "mā ʔana biqāriʔin.",
+            "translation": "I cannot read.",
+            "english": "I cannot read.",
+            "type": "example"
+          },
+          {
+            "text": "فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ فَيَقُولُ هَاؤُمُ ٱقْرَءُوا كِتَابِيَهْ",
+            "ref": "609–632 CE, Qur'an, 69:19:",
+            "english": "As for those given their records in their right hand, they will cry ˹happily˺, “Here ˹everyone˺! Read my record!",
+            "roman": "faʔammā man ʔūtiya kitābahu biyamīnihi fayaqūlu hāʔumu qraʔū kitābiyah",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                62,
+                71
+              ]
+            ],
+            "translation": "As for those given their records in their right hand, they will cry ˹happily˺, “Here ˹everyone˺! Read my record!",
+            "bold_translation_offsets": [
+              [
+                97,
+                101
+              ]
+            ]
+          }
+        ],
+        "links": [
+          [
+            "read",
+            "read"
+          ]
+        ],
+        "glosses": [
+          "to read"
+        ],
+        "id": "en-قرأ-ar-verb-OQnC8LFq",
+        "categories": [
+          {
+            "name": "Arabic form-I verbs with ء as third radical",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "13 14 13 15 16 15 15"
+          },
+          {
+            "name": "Arabic verbs with full passive",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "13 14 13 15 16 15 15"
+          }
+        ]
+      },
+      "adaptation": "Authored fictional sentence contexts, suffixes and connected endings remain pending qualified/native review."
+    },
+    "أَعَادَ": {
+      "sourceLine": 13873,
+      "sourceLineSha256": "64cd89e1a5d793ae03cf18227679e18b783982f8005e9777b1fff63ed2748095",
+      "exactSelectedForm": "أَعَادَ",
+      "sourceForms": [
+        {
+          "form": "أَعَادَ",
+          "tags": [
+            "canonical",
+            "form-iv"
+          ]
+        },
+        {
+          "form": "أَعَادَ",
+          "tags": [
+            "active",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular",
+            "third-person"
+          ],
+          "source": "conjugation",
+          "roman": "ʔaʕāda",
+          "links": [
+            [
+              "أَعَادَ",
+              "أعاد#Arabic"
+            ]
+          ]
+        }
+      ],
+      "contextForms": [
+        {
+          "form": "أَعِيدِي",
+          "tags": [
+            "active",
+            "feminine",
+            "imperative",
+            "second-person",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "ʔaʕīdī",
+          "links": [
+            [
+              "أَعِيدِي",
+              "أعيدي#Arabic"
+            ]
+          ]
+        }
+      ],
+      "selectedGloss": "to repeat",
+      "sourceSense": {
+        "links": [
+          [
+            "repeat",
+            "repeat"
+          ]
+        ],
+        "glosses": [
+          "to repeat"
+        ],
+        "id": "en-أعاد-ar-verb-iGgTzPUi"
+      },
+      "adaptation": "Authored fictional sentence contexts, suffixes and connected endings remain pending qualified/native review."
+    }
+  },
+  "endingFormEvidence": {},
+  "verbBudgetStatus": "Supporting lemmas are not additional new standalone definitions."
+}

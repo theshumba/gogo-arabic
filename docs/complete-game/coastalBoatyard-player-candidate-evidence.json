@@ -1,0 +1,481 @@
+{
+  "sourceOnly": true,
+  "privateCandidateExecution": true,
+  "applied": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "earlierPlacesExactExceptSeparateBoatyardPassageAndListedBoundaryInstanceIds": 231,
+  "boundaryInstanceChanges": [
+    {
+      "before": "boundary:7",
+      "after": "boundary:8"
+    },
+    {
+      "before": "boundary:8",
+      "after": "boundary:9"
+    },
+    {
+      "before": "boundary:9",
+      "after": "boundary:10"
+    },
+    {
+      "before": "boundary:10",
+      "after": "boundary:11"
+    },
+    {
+      "before": "boundary:11",
+      "after": "boundary:12"
+    },
+    {
+      "before": "boundary:12",
+      "after": "boundary:13"
+    },
+    {
+      "before": "boundary:13",
+      "after": "boundary:14"
+    },
+    {
+      "before": "boundary:14",
+      "after": "boundary:15"
+    },
+    {
+      "before": "boundary:15",
+      "after": "boundary:16"
+    },
+    {
+      "before": "boundary:16",
+      "after": "boundary:17"
+    },
+    {
+      "before": "boundary:17",
+      "after": "boundary:18"
+    },
+    {
+      "before": "boundary:18",
+      "after": "boundary:19"
+    },
+    {
+      "before": "boundary:19",
+      "after": "boundary:20"
+    },
+    {
+      "before": "boundary:20",
+      "after": "boundary:21"
+    },
+    {
+      "before": "boundary:21",
+      "after": "boundary:22"
+    },
+    {
+      "before": "boundary:22",
+      "after": "boundary:23"
+    },
+    {
+      "before": "boundary:23",
+      "after": "boundary:24"
+    },
+    {
+      "before": "boundary:24",
+      "after": "boundary:25"
+    },
+    {
+      "before": "boundary:25",
+      "after": "boundary:26"
+    },
+    {
+      "before": "boundary:26",
+      "after": "boundary:27"
+    },
+    {
+      "before": "boundary:27",
+      "after": "boundary:28"
+    },
+    {
+      "before": "boundary:28",
+      "after": "boundary:29"
+    },
+    {
+      "before": "boundary:29",
+      "after": "boundary:30"
+    },
+    {
+      "before": "boundary:30",
+      "after": "boundary:31"
+    },
+    {
+      "before": "boundary:31",
+      "after": "boundary:32"
+    },
+    {
+      "before": "boundary:32",
+      "after": "boundary:33"
+    },
+    {
+      "before": "boundary:33",
+      "after": "boundary:34"
+    },
+    {
+      "before": "boundary:34",
+      "after": "boundary:35"
+    },
+    {
+      "before": "boundary:35",
+      "after": "boundary:36"
+    },
+    {
+      "before": "boundary:36",
+      "after": "boundary:37"
+    },
+    {
+      "before": "boundary:37",
+      "after": "boundary:38"
+    },
+    {
+      "before": "boundary:38",
+      "after": "boundary:39"
+    },
+    {
+      "before": "boundary:39",
+      "after": "boundary:40"
+    },
+    {
+      "before": "boundary:40",
+      "after": "boundary:41"
+    },
+    {
+      "before": "boundary:41",
+      "after": "boundary:42"
+    },
+    {
+      "before": "boundary:42",
+      "after": "boundary:43"
+    },
+    {
+      "before": "boundary:43",
+      "after": "boundary:44"
+    },
+    {
+      "before": "boundary:44",
+      "after": "boundary:45"
+    },
+    {
+      "before": "boundary:45",
+      "after": "boundary:46"
+    },
+    {
+      "before": "boundary:46",
+      "after": "boundary:47"
+    },
+    {
+      "before": "boundary:47",
+      "after": "boundary:48"
+    },
+    {
+      "before": "boundary:48",
+      "after": "boundary:49"
+    },
+    {
+      "before": "boundary:49",
+      "after": "boundary:50"
+    },
+    {
+      "before": "boundary:50",
+      "after": "boundary:51"
+    },
+    {
+      "before": "boundary:51",
+      "after": "boundary:52"
+    },
+    {
+      "before": "boundary:52",
+      "after": "boundary:53"
+    },
+    {
+      "before": "boundary:53",
+      "after": "boundary:54"
+    },
+    {
+      "before": "boundary:54",
+      "after": "boundary:55"
+    },
+    {
+      "before": "boundary:55",
+      "after": "boundary:56"
+    },
+    {
+      "before": "boundary:56",
+      "after": "boundary:57"
+    },
+    {
+      "before": "boundary:57",
+      "after": "boundary:58"
+    },
+    {
+      "before": "boundary:58",
+      "after": "boundary:59"
+    },
+    {
+      "before": "boundary:59",
+      "after": "boundary:60"
+    },
+    {
+      "before": "boundary:60",
+      "after": "boundary:61"
+    },
+    {
+      "before": "boundary:61",
+      "after": "boundary:62"
+    },
+    {
+      "before": "boundary:62",
+      "after": "boundary:63"
+    },
+    {
+      "before": "boundary:63",
+      "after": "boundary:64"
+    },
+    {
+      "before": "boundary:64",
+      "after": "boundary:65"
+    },
+    {
+      "before": "boundary:65",
+      "after": "boundary:66"
+    },
+    {
+      "before": "boundary:66",
+      "after": "boundary:67"
+    },
+    {
+      "before": "boundary:67",
+      "after": "boundary:68"
+    },
+    {
+      "before": "boundary:68",
+      "after": "boundary:69"
+    },
+    {
+      "before": "boundary:69",
+      "after": "boundary:70"
+    },
+    {
+      "before": "boundary:70",
+      "after": "boundary:71"
+    },
+    {
+      "before": "boundary:71",
+      "after": "boundary:72"
+    },
+    {
+      "before": "boundary:72",
+      "after": "boundary:73"
+    },
+    {
+      "before": "boundary:73",
+      "after": "boundary:74"
+    },
+    {
+      "before": "boundary:74",
+      "after": "boundary:75"
+    },
+    {
+      "before": "boundary:75",
+      "after": "boundary:76"
+    },
+    {
+      "before": "boundary:76",
+      "after": "boundary:77"
+    },
+    {
+      "before": "boundary:77",
+      "after": "boundary:78"
+    },
+    {
+      "before": "boundary:78",
+      "after": "boundary:79"
+    },
+    {
+      "before": "boundary:79",
+      "after": "boundary:80"
+    },
+    {
+      "before": "boundary:80",
+      "after": "boundary:81"
+    },
+    {
+      "before": "boundary:81",
+      "after": "boundary:82"
+    },
+    {
+      "before": "boundary:82",
+      "after": "boundary:83"
+    },
+    {
+      "before": "boundary:83",
+      "after": "boundary:84"
+    },
+    {
+      "before": "boundary:84",
+      "after": "boundary:85"
+    },
+    {
+      "before": "boundary:85",
+      "after": "boundary:86"
+    },
+    {
+      "before": "boundary:86",
+      "after": "boundary:87"
+    },
+    {
+      "before": "boundary:87",
+      "after": "boundary:88"
+    },
+    {
+      "before": "boundary:88",
+      "after": "boundary:89"
+    },
+    {
+      "before": "boundary:89",
+      "after": "boundary:90"
+    },
+    {
+      "before": "boundary:90",
+      "after": "boundary:91"
+    },
+    {
+      "before": "boundary:91",
+      "after": "boundary:92"
+    },
+    {
+      "before": "boundary:92",
+      "after": "boundary:93"
+    },
+    {
+      "before": "boundary:93",
+      "after": "boundary:94"
+    },
+    {
+      "before": "boundary:94",
+      "after": "boundary:95"
+    },
+    {
+      "before": "boundary:95",
+      "after": "boundary:96"
+    },
+    {
+      "before": "boundary:96",
+      "after": "boundary:97"
+    },
+    {
+      "before": "boundary:97",
+      "after": "boundary:98"
+    },
+    {
+      "before": "boundary:98",
+      "after": "boundary:99"
+    },
+    {
+      "before": "boundary:99",
+      "after": "boundary:100"
+    },
+    {
+      "before": "boundary:100",
+      "after": "boundary:101"
+    },
+    {
+      "before": "boundary:101",
+      "after": "boundary:102"
+    },
+    {
+      "before": "boundary:102",
+      "after": "boundary:103"
+    },
+    {
+      "before": "boundary:103",
+      "after": "boundary:104"
+    },
+    {
+      "before": "boundary:104",
+      "after": "boundary:105"
+    },
+    {
+      "before": "boundary:105",
+      "after": "boundary:106"
+    },
+    {
+      "before": "boundary:106",
+      "after": "boundary:107"
+    },
+    {
+      "before": "boundary:107",
+      "after": "boundary:108"
+    },
+    {
+      "before": "boundary:108",
+      "after": "boundary:109"
+    },
+    {
+      "before": "boundary:109",
+      "after": "boundary:110"
+    },
+    {
+      "before": "boundary:110",
+      "after": "boundary:111"
+    },
+    {
+      "before": "boundary:111",
+      "after": "boundary:112"
+    },
+    {
+      "before": "boundary:112",
+      "after": "boundary:113"
+    }
+  ],
+  "candidatePlaces": 237,
+  "earlierCastRowsExact": 217,
+  "candidateCastRows": 223,
+  "earlierDefinitionsExact": 567,
+  "candidateDefinitions": 591,
+  "earlierTrialsExact": 43,
+  "candidateTrials": 44,
+  "twentyWordTrial": true,
+  "resolvedNewPortalDestinations": true,
+  "supportedNativeHull": true,
+  "finiteWorkStates": 29,
+  "productionCompilerProjectionComparisons": 174,
+  "unrelatedPlacesRecompiledAtRuntime": 0,
+  "backups": [
+    {
+      "profile": "reader",
+      "genuineFivePagePassCheckpoint": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-reader/trial-state.json",
+      "sha256": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
+      "allExistingLeavesAndOpeningExact": true,
+      "boatyardFresh": true,
+      "publicBackupRoundTrip": true
+    },
+    {
+      "profile": "letters",
+      "genuineFivePagePassCheckpoint": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-letters/trial-state.json",
+      "sha256": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260",
+      "allExistingLeavesAndOpeningExact": true,
+      "boatyardFresh": true,
+      "publicBackupRoundTrip": true
+    },
+    {
+      "profile": "beginner",
+      "genuineFivePagePassCheckpoint": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-beginner/trial-state.json",
+      "sha256": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa",
+      "allExistingLeavesAndOpeningExact": true,
+      "boatyardFresh": true,
+      "publicBackupRoundTrip": true
+    }
+  ],
+  "proposalSHA256": "c89784e3d8194a46ecf55946467f0b4770e32fe628a5452de41f704a0316cb57",
+  "bundleSHA256": "f6f9e071125cb0ef0721624cda04f9644010cc0eb9ae2e5c56b1f5ec19ce415a",
+  "actualArrivalParents": 0,
+  "actualBoatyardJourneys": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false,
+  "limits": "Pure future source registration and genuine five-page predecessor backup preservation only. Store/scene/components/demo/art remain unapplied; no Arrival or Boatyard journey, six-page parent, reviewed Arabic, native voice or human acceptance is invented."
+}

@@ -1,0 +1,5 @@
+import {CAIRO_WORDS,CAIRO_CANDIDATE_REUSES} from './cairoCurriculum.js';
+export const CAIRO_CONTEXTS={iltibas:{map:'cairocourt',context:'Two descriptions could refer to different records until the person and date are clarified.',icon:'cairo-word-iltibas'},diqqa:{map:'cairoreading',context:'The matched record keeps both the precise name and date, rather than only one field.',icon:'cairo-word-diqqa'},istifsar:{map:'cairocatalogue',context:'A follow-up inquiry asks which person and which date distinguish the two records. Preserve Coastal Travel’s exact canonical definition and voice.'}};
+export const CAIRO_WORD_ART=Object.fromEntries(Object.keys(CAIRO_WORDS).map(id=>['cairo-word-'+id,{w:32,h:24,original:'scripts/cairo-native-study.py',review:'pending-owner-native-review'}]));
+export function cairoTeachingDefinition(id,word=CAIRO_WORDS[id]){const canonical=CAIRO_WORDS[id];if(!canonical||!word||!Object.keys(canonical).every(k=>canonical[k]===word[k]))return null;return {...word,icon:CAIRO_CONTEXTS[id].icon,teachingContext:CAIRO_CONTEXTS[id].context};}
+export const cairoCandidateContext=id=>CAIRO_CANDIDATE_REUSES[id]?CAIRO_CONTEXTS[id]:null;

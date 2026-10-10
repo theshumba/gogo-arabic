@@ -1,0 +1,20 @@
+// Installed offline development voice only. No download, spend, production import or player evidence.
+import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+import {palaceCouncilAudioSources,palaceCouncilAudioOverlay} from '../src/data/oasis/palaceCouncilAudio.js';
+const out='.local/palaceCouncil/audio',sha=b=>createHash('sha256').update(b).digest('hex'),source=palaceCouncilAudioSources(),sourceFiles=['src/data/oasis/palaceCouncilAudio.js','src/data/oasis/palaceCouncilWords.js','src/data/oasis/palaceCouncilLines.js','scripts/palaceCouncilAudio.mjs'];
+const sourceHashes=Object.fromEntries(sourceFiles.map(p=>[p,sha(fs.readFileSync(p))])),protectedPaths=['src/data/oasis/roadCurriculum.js','public/assets/opening/people.png',...fs.readdirSync('src/data/opening').filter(f=>f==='audioModels.json'||f.endsWith('AudioModels.json')).map(f=>'src/data/opening/'+f)],protectedBefore=Object.fromEntries(protectedPaths.map(p=>[p,sha(fs.readFileSync(p))]));
+assert(/^Majed\s+ar_001\s/m.test(execFileSync('/usr/bin/say',['-v','?'],{encoding:'utf8'})),'Installed Majed required, no network fallback.');
+fs.mkdirSync(out+'/aiff',{recursive:true});const previous=fs.existsSync(out+'/manifest.json')?JSON.parse(fs.readFileSync(out+'/manifest.json')).clips||{}:{},clips={};
+function pcm(bytes){assert.equal(bytes.toString('ascii',0,4),'RIFF');assert.equal(bytes.toString('ascii',8,12),'WAVE');let fmt,data;for(let at=12;at+8<=bytes.length;){const tag=bytes.toString('ascii',at,at+4),size=bytes.readUInt32LE(at+4);assert(at+8+size<=bytes.length);if(tag==='fmt ')fmt={encoding:bytes.readUInt16LE(at+8),channels:bytes.readUInt16LE(at+10),sampleRate:bytes.readUInt32LE(at+12),bits:bytes.readUInt16LE(at+22)};if(tag==='data')data=bytes.subarray(at+8,at+8+size);at+=8+size+size%2;}assert(fmt?.encoding===1&&fmt.bits===16&&data?.length>0&&data.length%2===0);let peak=0;for(let i=0;i<data.length;i+=2)peak=Math.max(peak,Math.abs(data.readInt16LE(i)));assert(peak>0);return {...fmt,sampleBytes:data.length,seconds:data.length/(fmt.channels*fmt.sampleRate*2),peak};}
+for(const[id,line]of Object.entries(source)){
+ assert(/^[A-Za-z][A-Za-z0-9]*$/.test(id));const file=out+'/'+id+'.wav',aiff=out+'/aiff/'+id+'.aiff';
+ if(!fs.existsSync(file)||previous[id]?.ar!==line.ar||previous[id]?.sha256!==sha(fs.readFileSync(file))){execFileSync('/usr/bin/say',['-v','Majed','-r','150','-o',aiff,line.ar]);execFileSync('/usr/bin/afconvert',['-f','WAVE','-d','LEI16',aiff,file]);}
+ const bytes=fs.readFileSync(file),decoded=out+'/'+id+'.decoded.wav';execFileSync('/usr/bin/afconvert',['-f','WAVE','-d','LEI16',file,decoded]);const originalPCM=pcm(bytes),decodedPCM=pcm(fs.readFileSync(decoded));assert.deepEqual(decodedPCM,originalPCM);
+ clips[id]={file,ar:line.ar,en:line.en,source:line.source,sha256:sha(bytes),...originalPCM,decodedFile:decoded,decodedSha256:sha(fs.readFileSync(decoded)),generatedForPalaceCouncil:true,voice:'installed macOS Majed, generated development placeholder',nativeHumanRecording:false,review:'pending-native-review'};
+ fs.writeFileSync(out+'/manifest.json',JSON.stringify({sourceOnly:true,releaseReady:false,clips},null,2)+'\n');if(Object.keys(clips).length%10===0)console.log(JSON.stringify({privateDecoded:Object.keys(clips).length,total:Object.keys(source).length}));
+}
+const protectedChanged=Object.keys(protectedBefore).filter(p=>sha(fs.readFileSync(p))!==protectedBefore[p]);assert.deepEqual(protectedChanged,[]);for(const[p,h]of Object.entries(sourceHashes))assert.equal(sha(fs.readFileSync(p)),h,p);
+const manifest={sourceOnly:true,words:23,models:Object.keys(source).length-23,independentlyDecoded:Object.keys(clips).length,actualBrowserPlayback:0,productionImports:0,nativeHumanRecording:false,review:'pending-native-review',releaseReady:false,clips,sourceHashes,protectedBefore,protectedChanged};palaceCouncilAudioOverlay({},manifest);fs.writeFileSync(out+'/manifest.json',JSON.stringify(manifest,null,2)+'\n');console.log(JSON.stringify({decoded:Object.keys(clips).length,protectedChanged}));

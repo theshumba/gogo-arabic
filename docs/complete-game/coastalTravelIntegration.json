@@ -1,0 +1,143 @@
+{
+  "status": "Unapplied guarded future integration, Boatyard is not yet registered",
+  "applyNow": false,
+  "sharedFilesWritten": 0,
+  "productionFilesWritten": 0,
+  "requiresIdleSharedCheckpoint": true,
+  "requiresActualRegisteredBoatyard": true,
+  "requiresRealSameProfileBoatyardNormalCheckpointBeforeBrowser": true,
+  "sharedBaseSHA256": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "src/data/oasis/coastalBoatyardPlaces.js": "a6b25e8bf968044a4c86b2bee0924f1024a414d9708ae64df1fe7710d6ffde87",
+    "src/data/oasis/coastalBoatyardCommands.js": "48b2b14528deb0fa9ed8be89ab0e66f05d56dfd962c60f944c5cab315d939240",
+    "src/data/oasis/coastalBoatyardReadiness.js": "62ce467d697a96e72cb1375ff3633534e7201cd0d2924126980fe4d9499acf7c",
+    "src/data/opening/coastalArrivalAudioModels.json": "9bc3310c2229441412397cddd3cc908422598e9ed69b7d57949d620390d17aa4",
+    "scripts/silent-firefox.mjs": "63e3f756e793f0f89e51a0c1d47757282c256f693e910a26d575788c8f31cfa9"
+  },
+  "currentCompiledSW_SHA256": "ee1ec5bd8476ece388c20bd2f301d8fab9dceb16923e2391c7f3833b272db710",
+  "registeredBaseAtConstruction": {
+    "places": 231,
+    "castRows": 217,
+    "actualAudioRows": 1816
+  },
+  "routeIdentity": {
+    "allocation": "travel_office",
+    "plannedDistrict": "coastal_port:records",
+    "canonicalIdsPreserved": true,
+    "originalPurposesPreserved": true,
+    "sharedPlannedOrderingChanged": false
+  },
+  "operations": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "imports": "import {freshCoastalTravel,validateCoastalTravel} from './coastalTravel.js';",
+      "freshField": "coastalTravel:freshCoastalTravel()",
+      "validatedField": "coastalTravel:validateCoastalTravel(value.coastalTravel,{demo})",
+      "contract": "Retain every earlier leaf and default only an absent Travel leaf; reject malformed existing leaves atomically."
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "definitionExpression": "Object.fromEntries(Object.entries(COASTAL_TRAVEL_WORDS).map(([id,word])=>[id,coastalTravelTeachingDefinition(id,word)]))",
+      "contract": "Append only the 24 new IDs after actual registered WORDS and Boatyard collision checks. Preserve the 19 canonical reused definitions exactly."
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "entry": "coastalTravel:COASTAL_TRAVEL_TRIAL",
+      "contract": "Twenty unique new trial words, all taught in actual primary modality and independently recalled after current delay, with strength .97; generic actual trial still requires all 20 correct."
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "reducers": {
+        "setCoastalTravelState": "state.coastalTravel=validateCoastalTravel(payload,{demo:IS_DEMO})",
+        "resetDemoCoastalTravel": "if(IS_DEMO)state.coastalTravel=freshCoastalTravel()",
+        "setDemoCoastalTravelMoment": "if(IS_DEMO){const leaf=coastalTravelDemoMoment(payload.id,payload.variant);if(leaf)state.coastalTravel=leaf;}"
+      },
+      "actionInterface": "coastalTravelCommandAction(event,freshPhysical,{demo:IS_DEMO,replaceLeaf:slice.actions.setCoastalTravelState})",
+      "trialInterface": "coastalTravelTrialAction(payload,{demo:IS_DEMO,physical:freshPhysical,startTrial:startOpeningTrial})",
+      "contract": "Never accept raw Redux leaf/pose mutations from earned-route browser drivers. Only validated source commands replace this leaf. Remember Travel ready only after normal storyReady and inherited real predecessor gate."
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "contract": "Add coastalTravelReady only after normal Travel story and inherited Boatyard/Arrival/six-page gates. Add coastalTravelPassed only through the actual all-correct registered trial. Ordinary demonstration flags cannot grant normal facts."
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "contract": "Add IS_DEMO-only 24 chapters and two itinerary selectors, scoped reset/reveal and current Travel completed checks. Use coastalTravelDemoResetCandidate for clearing only new Travel words/facts/trial history, preserve canonical reuse words, normal stores and every earlier district/check."
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "compilerInterface": "coastalTravelPlacementCandidate(buildOpeningPlacements,actualRegisteredBoatyardPlacements,work)",
+      "connection": "Append coastalBoatyard-coastalTravel-passage at 54,31 only to actual coastalBoatyardLaunch; return at coastalTravelCourt 4,28 to BoatyardLaunch 51,31. Preserve every earlier compiled place except this guarded appended exit.",
+      "runtimeGate": "coastalTravelAvailable(root,false)",
+      "projection": "projectCoastalTravelSpace(id,root.oasisJourney.coastalTravel.work)",
+      "contract": "Actual passed Boatyard trial history, normal completed Boatyard source story, Arrival and all six unique earlier pages are required. Do not treat a source fixture as an actual earned browser predecessor. The normal browser preflight is a separate stricter receipt gate."
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "component": "CoastalTravelConnectedMoment",
+      "interfaces": [
+        "snapshot",
+        "demo",
+        "audio",
+        "manifest",
+        "registeredWords",
+        "command(event,freshPhysical)",
+        "physical()",
+        "startTrial",
+        "NativeWordComponent",
+        "TrialComponent",
+        "SpeechComponent",
+        "renderDemoCheck",
+        "onClose"
+      ],
+      "contract": "Show coastalTravelObjective on all six places. Inject the real NativeWord/current-mode interfaces. Register 24 chapter keys with both variants, real purposeful actions and public scoped reset/reveal. Show no fabricated success or fallback voice. Source physical fixture helpers never enter normal player code."
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "physical": "coastalTravelPhysicalSnapshot(scene,allLiveNativeProviders)",
+      "preload": "COASTAL_TRAVEL_PRELOAD_KEYS",
+      "projection": "coastalTravelSceneProjection(work,compile,base,textures)",
+      "contract": "Preload every dynamic original/revised, direction, stock, visited and outcome texture before changing the scene. Refresh collision and world draws only when coastalTravelLiveProjectionKey changes. Retain current real native walker, foot alignment, NPC reservations and camera code. This district holds no cargo."
+    },
+    {
+      "file": "src/services/openingAudio.js",
+      "newManifest": "src/data/opening/coastalTravelAudioModels.json",
+      "newRows": 66,
+      "reuseCanonicalIds": [
+        "caRepeatMale",
+        "caRepeatFemale",
+        "mhUnderstood"
+      ],
+      "contract": "Append only 24 new word clips and 42 new model clips with exact private source/byte guards. Keep the actual 1,816 base rows and future Boatyard rows unchanged. Canonical familiar clips keep their earlier IDs, sources and bytes, with zero new alias rows. Playback promise resolves only on real decoded ended events."
+    }
+  ],
+  "futurePrivateArtBridge": {
+    "generator": "scripts/coastalTravelStudy.py",
+    "privateAssets": ".local/coastalTravel/study/assets",
+    "newNativePieces": 36,
+    "wordGenerator": "scripts/coastalTravelWordArt.py",
+    "privateWordAssets": ".local/coastalTravel/word-art",
+    "newWordDiagrams": 24,
+    "canonicalQuestionIcons": "Copy each exact original coastalTravel-word-ID.png byte-for-byte to future word-ID.png, while keeping contextual icon metadata. No production copies occurred.",
+    "groundAssets": 6,
+    "people": "Append exactly six native 16x24 original rows after all actually registered Boatyard cast rows; current private study preserves all 217 earlier rows. Recompile this append against actual current registered rows after Boatyard integration."
+  },
+  "futurePrivateAudioBridge": {
+    "privateManifest": ".local/coastalTravel/audio/manifest.json",
+    "privateOverlay": ".local/coastalTravel/audio/overlay.json",
+    "actualSilentDecodeReceipt": ".local/coastalTravel/audio/firefox.json",
+    "futureFileName": "coastalTravel-ID.wav for only 66 new exact clips; preserve canonical earlier row files",
+    "review": "All generated Majed development placeholders, pending native review"
+  },
+  "actualBrowserLimit": "No Travel normal/public player driver was launched or accepted. scripts/coastalTravelPreflight.mjs only rejects missing/fictional/wrong-profile/incomplete actual Boatyard receipts, and has no browser import. Future real Boatyard receipts must supply final-state and actual public-backup hashes, exit0, actualPlayedStory/actualBoatyardTrialPassed/actualModelsEnded/actualPublicBackup=true; the existing prepared driver needs those exact final receipt fields before this strict gate can succeed.",
+  "gateRefresh": "Current exact shared hashes intentionally expire when root registers Boatyard. Rerun only this own handoff script at the later idle checkpoint, inspect the proposal and connect to actual registered Boatyard. No generic find/replace or shared writes run here."
+}

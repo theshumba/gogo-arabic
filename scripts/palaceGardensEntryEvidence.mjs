@@ -1,0 +1,16 @@
+// Private source geometry proposal only, never mutates the parent Gallery.
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {PALACE_GALLERY_SPACES} from '../src/data/oasis/palaceGalleryPlaces.js';
+import {PALACE_GARDENS_SPACES} from '../src/data/oasis/palaceGardensPlaces.js';
+import {nativeArt,nativeSpaceBlocked} from '../src/data/oasis/nativePlaceTools.js';
+const before=JSON.stringify(PALACE_GALLERY_SPACES),old=PALACE_GALLERY_SPACES.palaceGalleryCourt;
+const front=nativeArt('palaceGardens-entry-front','palaceGardens-office',25,37,6,3,{doors:[{x:28,y:39,to:'palaceGardensCourt',ax:36,ay:30,dir:'up'}],normalRequiresFact:'palaceGalleryPassed'}),proposed={...old,objects:[...old.objects,front]};
+function reachable(space){const seen=new Set(),q=[[space.start.x,space.start.y]];for(let at=0;at<q.length;at++){const[x,y]=q[at],key=x+','+y;if(seen.has(key)||nativeSpaceBlocked(space,x,y)||space.people.some(p=>p.x===x&&p.y===y))continue;seen.add(key);q.push([x+1,y],[x-1,y],[x,y+1],[x,y-1]);}return seen;}
+const reached=reachable(proposed),stops=[];
+for(const o of [...old.objects,...old.people]){if(!o.activity&&!o.warp&&!o.doors&&!old.people.includes(o))continue;const b=o.on?old.objects.find(t=>t.id===o.on):o;let count=0;for(let y=b.y-1;y<=b.y+(b.h||1);y++)for(let x=b.x-1;x<=b.x+(b.w||1);x++)if(Math.max(b.x-x,0,x-b.x-(b.w||1)+1)+Math.max(b.y-y,0,y-b.y-(b.h||1)+1)<=1&&!nativeSpaceBlocked(old,x,y)&&!old.people.some(p=>p.x===x&&p.y===y)){assert(reached.has(x+','+y),'Old safe adjacent stop stays reachable: '+o.id);count++;}assert(count>0,o.id);stops.push({id:o.id,reachableExistingStops:count});}
+const arrivals=[];for(const space of Object.values(PALACE_GALLERY_SPACES))for(const o of space.objects){const candidates=[...(o.warp?[o.warp]:[]),...(o.doors||[]).map(d=>({to:d.to,x:d.ax,y:d.ay}))];for(const d of candidates.filter(d=>d.to==='palaceGalleryCourt')){assert(reached.has(d.x+','+d.y),o.id);arrivals.push({from:o.id,x:d.x,y:d.y});}}
+assert(!nativeSpaceBlocked(proposed,28,39));assert(reached.has('28,40'));assert(!nativeSpaceBlocked(PALACE_GARDENS_SPACES.palaceGardensCourt,36,30));assert.equal(JSON.stringify(PALACE_GALLERY_SPACES),before);
+const artBytes=fs.readFileSync('.local/palaceGardens/study/assets/palaceGardens-office.png');assert.equal(artBytes.readUInt32BE(16),96);assert.equal(artBytes.readUInt32BE(20),80);assert.equal(front.w*16,96);assert.equal(front.h*16,48);
+const result={privateArtSha256:createHash('sha256').update(artBytes).digest('hex'),sourceOnly:true,actualBrowserTraversal:false,originalGallerySourceSha256:createHash('sha256').update(fs.readFileSync('src/data/oasis/palaceGalleryPlaces.js')).digest('hex'),front,exactPixels:{w:96,h:80,groundFootprint:{w:96,h:48},doorCentreX:56},stops,arrivals,externalReturn:{map:'palaceGalleryCourt',x:28,y:40,sourceClear:true},limits:'Source grid reachability only. Actual root guide animation, stopped reservations, camera and browser traversal pending; no shared edit.'};fs.mkdirSync('.local/palaceGardens',{recursive:true});fs.writeFileSync('.local/palaceGardens/entry-evidence.json',JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify({sourceGridOnly:true,oldInteractionTargets:stops.length,oldArrivalWarps:arrivals.length,sourceReturnClear:true,sharedMutations:0}));

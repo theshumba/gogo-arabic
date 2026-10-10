@@ -612,7 +612,7 @@
         },
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "Build Healer’s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
+        "next": "Build Healer\u2019s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
         "unregisteredDefinitions": 0,
         "unregisteredCoreWords": 0,
         "unregisteredRegionalWords": 0,
@@ -2014,7 +2014,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_oasis",
             "label": "Ancient Library",
-            "labelArabic": "المَكتَبَة القَديمَة"
+            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
           }
         ]
       },
@@ -2034,7 +2034,7 @@
             "targetZone": "oasis_village",
             "targetEntry": "from_library",
             "label": "Oasis Village",
-            "labelArabic": "واحَة الحُروف"
+            "labelArabic": "\u0648\u0627\u062d\u064e\u0629 \u0627\u0644\u062d\u064f\u0631\u0648\u0641"
           },
           {
             "id": "library-to-marketplace",
@@ -2046,7 +2046,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_library",
             "label": "Desert Marketplace",
-            "labelArabic": "سوق الصَّحراء"
+            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
           }
         ]
       },
@@ -2067,7 +2067,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_marketplace",
             "label": "Ancient Library",
-            "labelArabic": "المَكتَبَة القَديمَة"
+            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
           },
           {
             "id": "market-to-farmland",
@@ -2079,7 +2079,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_marketplace",
             "label": "Farmland",
-            "labelArabic": "الأَرض الزِّراعِيَّة"
+            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
           }
         ]
       },
@@ -2101,7 +2101,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_farmland",
             "label": "Desert Marketplace",
-            "labelArabic": "سوق الصَّحراء"
+            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
           },
           {
             "id": "farm-to-bedouin",
@@ -2113,7 +2113,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_farmland",
             "label": "Bedouin Camp",
-            "labelArabic": "مُخَيَّم البَدو"
+            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
           }
         ]
       },
@@ -2135,7 +2135,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_bedouin",
             "label": "Farmland",
-            "labelArabic": "الأَرض الزِّراعِيَّة"
+            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
           },
           {
             "id": "bedouin-to-mountain",
@@ -2147,7 +2147,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_bedouin",
             "label": "Mountain Village",
-            "labelArabic": "قَرية الجَبَل"
+            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
           }
         ]
       },
@@ -2169,7 +2169,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_mountain",
             "label": "Bedouin Camp",
-            "labelArabic": "مُخَيَّم البَدو"
+            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
           },
           {
             "id": "mountain-to-port",
@@ -2181,7 +2181,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_mountain",
             "label": "Coastal Port",
-            "labelArabic": "المِيناء"
+            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
           }
         ]
       },
@@ -2203,7 +2203,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_port",
             "label": "Mountain Village",
-            "labelArabic": "قَرية الجَبَل"
+            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
           },
           {
             "id": "port-to-palace",
@@ -2215,7 +2215,7 @@
             "targetZone": "royal_palace",
             "targetEntry": "from_port",
             "label": "Royal Palace",
-            "labelArabic": "القَصر المَلَكي"
+            "labelArabic": "\u0627\u0644\u0642\u064e\u0635\u0631 \u0627\u0644\u0645\u064e\u0644\u064e\u0643\u064a"
           }
         ]
       },
@@ -2237,7 +2237,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_palace",
             "label": "Coastal Port",
-            "labelArabic": "المِيناء"
+            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
           }
         ]
       }
@@ -8344,7 +8344,7 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
     "modelVoice": "1816 registered development rows, including 76 new Arrival clips and one exact canonical reuse. Human native recordings and qualified review remain pending.",
@@ -9954,6 +9954,149 @@
       }
     },
     "nativeOwnerHumanReview": "pending",
+    "releaseReady": false
+  },
+  "latestSilentRecoveryContinuation": {
+    "recordedAtUTC": "2026-10-10T21:25:10.072578+00:00",
+    "build": "12dff2d0a40c",
+    "acceptedDistricts": 35,
+    "acceptedPages": 5,
+    "majorPiecesRemaining": 33,
+    "silent": true,
+    "localAndUnpublished": true,
+    "firefoxProcessVolumePreference": "0.0",
+    "processVolumePreferenceType": "string",
+    "frozenSharedSourceAndProduction": true,
+    "normalScholar": {
+      "reader": {
+        "sessionId": 58304,
+        "observedToolExitCode": 0,
+        "status": "completed",
+        "resultSHA256": "73c24f5d2db98105812d52a22912ae24749ebbb59b05e392542431b77256b217",
+        "pageStateSHA256": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
+        "actualPages": 6
+      },
+      "letters": {
+        "sessionId": 33529,
+        "observedToolExitCode": 0,
+        "status": "completed",
+        "resultSHA256": "a3fd069a0d6cf67c5e9eaea8c50ce3cba5df0775da4d5cf1dc9bde6534923548",
+        "pageStateSHA256": "91e229295f478f9d87f1ac9b191a823f2fd0a98aceb9a3a1db110fc1e2b5d182",
+        "actualPages": 6
+      },
+      "beginner": {
+        "sessionId": 68061,
+        "status": "running",
+        "previousRejectedExitCode": 1,
+        "currentExitNotInferredFromPriorFiles": true
+      }
+    },
+    "publicScholar": {
+      "sessionId": 54724,
+      "observedToolExitCode": 0,
+      "receipt": "docs/complete-game/mountainScholar-public-evidence.json"
+    },
+    "previousRejectedNormalScholar": {
+      "reader": 53975,
+      "letters": 30007,
+      "beginner": 37413,
+      "observedToolExitCodes": [
+        1,
+        1,
+        1
+      ],
+      "archive": ".local/complete-game-evidence/mountain-scholar-fault-navigation-rejected"
+    },
+    "previousRejectedPublicCanvas": {
+      "sessionId": 76424,
+      "observedToolExitCode": 1,
+      "archive": ".local/complete-game-evidence/mountain-scholar-public-canvas-timing-rejected"
+    },
+    "actualRecoverySmoke": {
+      "sessionId": 5376,
+      "observedToolExitCode": 0,
+      "result": ".local/complete-game-evidence/mountain-scholar-art-recovery-smoke/result.json",
+      "purpose": "Recovery from an actual earlier rejected six-page checkpoint, no new acceptance"
+    },
+    "normalArrival": {
+      "reader": {
+        "sessionId": 7287,
+        "variant": "warehouse-first",
+        "status": "running"
+      },
+      "letters": {
+        "sessionId": 27545,
+        "variant": "court-first",
+        "status": "running"
+      }
+    },
+    "publicPassChapters": {
+      "sessionId": 76297,
+      "status": "running",
+      "contexts": 16,
+      "out": ".local/complete-game-evidence/gogo-mountain-pass-public-12dff-silent"
+    },
+    "previousNormalPassAndCampReturns": "All three actual jobs finished0 on retained earlier source cohort",
+    "previousPassSkips": "16 actual routes432steps finished0 on retained99819c606186 build",
+    "frozenSourceHandoffs": {
+      "palaceGardensOwnedFiles": {
+        "files": 34,
+        "sourceChecks": 72,
+        "allowlistSHA256": "6e755f2c2f43c970e2d7a0eb9002262c9e6a4ed7085f20fddf1863d3dcdefea3",
+        "playerAccepted": false,
+        "humanAccepted": false
+      },
+      "damascus-owned-files": {
+        "files": 48,
+        "sourceChecks": 127,
+        "allowlistSHA256": "c5f562299088885f3e0ed96808c7863d12a76a47d44347af52d204a61760646e",
+        "playerAccepted": false,
+        "humanAccepted": false
+      },
+      "coastalTravelOwnedFiles": {
+        "files": 39,
+        "sourceChecks": 45,
+        "allowlistSHA256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+        "playerAccepted": false,
+        "humanAccepted": false
+      },
+      "palaceCouncilOwnedFiles": {
+        "files": 40,
+        "sourceChecks": 82,
+        "allowlistSHA256": "7cad7b98e1c681360c5872cbdeef9530bd5f3e057488b9e1b8bd24d83588519a",
+        "playerAccepted": false,
+        "humanAccepted": false
+      },
+      "cairo-owned-files": {
+        "files": 50,
+        "sourceChecks": 115,
+        "allowlistSHA256": "053213fe616e890e0010a9907eab212722ee72d3f3802ff64cd9f16c6bb08127",
+        "playerAccepted": false,
+        "humanAccepted": false
+      }
+    },
+    "workers": {
+      "coastal_arrival": "New Coastal Islets",
+      "mountain_scholar": "New Palace Audience",
+      "baghdad_content": "New Fez"
+    },
+    "boatyardPrivatePreparation": {
+      "pureCandidates": 5,
+      "applied": false,
+      "candidatePlaces": 237,
+      "candidateCastRows": 223,
+      "candidateDefinitions": 591,
+      "candidateTrials": 44,
+      "finiteProjectionComparisons": 174,
+      "artPieces": 32,
+      "wordDiagrams": 24,
+      "groundLayers": 6,
+      "earlierCastRowsPixelExact": 217,
+      "newWalkingOutlineAndShadowDeltaPixels": 108,
+      "actualArrivalParents": 0,
+      "actualBoatyardJourneys": 0
+    },
+    "humanNativeOwnerAcceptance": "pending",
     "releaseReady": false
   }
 }
