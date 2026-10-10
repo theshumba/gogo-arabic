@@ -1,0 +1,734 @@
+{
+  "status": "Compiled public owner-demo chapter probes and four continuous skip routes accepted locally. Normal learner journeys and human review remain required.",
+  "browser": "disposable Firefox",
+  "build": "4a1a4597d61d",
+  "precacheFiles": 5493,
+  "publicControlsOnly": true,
+  "developmentHooksAbsent": true,
+  "backgroundServiceWorkerDisabled": true,
+  "chapterCombinations": 84,
+  "correctConversationReplies": 152,
+  "repetitionRequests": 12,
+  "separateBayInspectionChapterBranches": 8,
+  "developmentClipsDecodedAndEnded": 111,
+  "completePublicDemoSkipRoutes": 4,
+  "skipStepsPerRoute": 19,
+  "routes": [
+    {
+      "variant": "sami-quiet",
+      "order": "cloth-first",
+      "steps": [
+        {
+          "id": "welcome",
+          "before": "welcome-talk",
+          "after": "find-sami-request",
+          "revision": 1
+        },
+        {
+          "id": "sami-request",
+          "before": "sami-request-talk",
+          "after": "find-rana-request",
+          "revision": 2
+        },
+        {
+          "id": "rana-request",
+          "before": "rana-request-talk",
+          "after": "find-request-clarify",
+          "revision": 3
+        },
+        {
+          "id": "request-clarify",
+          "before": "request-clarify-talk",
+          "after": "find-allocation",
+          "revision": 4
+        },
+        {
+          "id": "allocation",
+          "before": "allocation-talk",
+          "after": "find-cloth-start",
+          "revision": 5
+        },
+        {
+          "id": "cloth-start",
+          "before": "cloth-start-talk",
+          "after": "find-carpentry-start",
+          "revision": 6
+        },
+        {
+          "id": "carpentry-start",
+          "before": "carpentry-start-talk",
+          "after": "working",
+          "revision": 7
+        },
+        {
+          "id": "work-ready",
+          "before": "working",
+          "after": "find-quiet-explain",
+          "revision": 7
+        },
+        {
+          "id": "quiet-explain",
+          "before": "quiet-explain-talk",
+          "after": "inspect-quiet",
+          "revision": 8
+        },
+        {
+          "id": "inspect-quiet",
+          "before": "inspect-quiet",
+          "after": "find-dry-explain",
+          "revision": 8
+        },
+        {
+          "id": "dry-explain",
+          "before": "dry-explain-talk",
+          "after": "inspect-dry",
+          "revision": 9
+        },
+        {
+          "id": "inspect-dry",
+          "before": "inspect-dry",
+          "after": "find-assignment",
+          "revision": 9
+        },
+        {
+          "id": "assignment",
+          "before": "assignment-talk",
+          "after": "find-assignment-clarify",
+          "revision": 10
+        },
+        {
+          "id": "assignment-clarify",
+          "before": "assignment-clarify-talk",
+          "after": "find-correction",
+          "revision": 11
+        },
+        {
+          "id": "correction",
+          "before": "correction-talk",
+          "after": "find-promise",
+          "revision": 12
+        },
+        {
+          "id": "promise",
+          "before": "promise-talk",
+          "after": "find-promise-clarify",
+          "revision": 13
+        },
+        {
+          "id": "promise-clarify",
+          "before": "promise-clarify-talk",
+          "after": "find-report",
+          "revision": 14
+        },
+        {
+          "id": "report",
+          "before": "report-talk",
+          "after": "reported",
+          "revision": 15
+        },
+        {
+          "id": "reading",
+          "before": "reported",
+          "after": "reported",
+          "revision": 15
+        }
+      ],
+      "reloads": [
+        {
+          "during": "welcome",
+          "turn": 1,
+          "skipThenContinueFromAnsweredTurn": true
+        },
+        {
+          "after": "inspect-quiet",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "inspect-dry",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "correction",
+          "retainedCorrectionAndBothChecksExact": true
+        }
+      ],
+      "finiteRemainingStock": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "sami",
+        "dryVisitor": "rana",
+        "oldAssignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "assignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "oldAssignmentKept": true
+      },
+      "twoIndependentPhysicalBayChecks": true,
+      "olderAssignmentAndCorrectionRetained": true,
+      "normalStoresExact": true,
+      "earlierJourneysExact": true
+    },
+    {
+      "variant": "sami-quiet",
+      "order": "carpentry-first",
+      "steps": [
+        {
+          "id": "welcome",
+          "before": "welcome-talk",
+          "after": "find-sami-request",
+          "revision": 1
+        },
+        {
+          "id": "sami-request",
+          "before": "sami-request-talk",
+          "after": "find-rana-request",
+          "revision": 2
+        },
+        {
+          "id": "rana-request",
+          "before": "rana-request-talk",
+          "after": "find-request-clarify",
+          "revision": 3
+        },
+        {
+          "id": "request-clarify",
+          "before": "request-clarify-talk",
+          "after": "find-allocation",
+          "revision": 4
+        },
+        {
+          "id": "allocation",
+          "before": "allocation-talk",
+          "after": "find-carpentry-start",
+          "revision": 5
+        },
+        {
+          "id": "carpentry-start",
+          "before": "carpentry-start-talk",
+          "after": "find-cloth-start",
+          "revision": 6
+        },
+        {
+          "id": "cloth-start",
+          "before": "cloth-start-talk",
+          "after": "working",
+          "revision": 7
+        },
+        {
+          "id": "work-ready",
+          "before": "working",
+          "after": "find-quiet-explain",
+          "revision": 7
+        },
+        {
+          "id": "quiet-explain",
+          "before": "quiet-explain-talk",
+          "after": "inspect-quiet",
+          "revision": 8
+        },
+        {
+          "id": "inspect-quiet",
+          "before": "inspect-quiet",
+          "after": "find-dry-explain",
+          "revision": 8
+        },
+        {
+          "id": "dry-explain",
+          "before": "dry-explain-talk",
+          "after": "inspect-dry",
+          "revision": 9
+        },
+        {
+          "id": "inspect-dry",
+          "before": "inspect-dry",
+          "after": "find-assignment",
+          "revision": 9
+        },
+        {
+          "id": "assignment",
+          "before": "assignment-talk",
+          "after": "find-assignment-clarify",
+          "revision": 10
+        },
+        {
+          "id": "assignment-clarify",
+          "before": "assignment-clarify-talk",
+          "after": "find-correction",
+          "revision": 11
+        },
+        {
+          "id": "correction",
+          "before": "correction-talk",
+          "after": "find-promise",
+          "revision": 12
+        },
+        {
+          "id": "promise",
+          "before": "promise-talk",
+          "after": "find-promise-clarify",
+          "revision": 13
+        },
+        {
+          "id": "promise-clarify",
+          "before": "promise-clarify-talk",
+          "after": "find-report",
+          "revision": 14
+        },
+        {
+          "id": "report",
+          "before": "report-talk",
+          "after": "reported",
+          "revision": 15
+        },
+        {
+          "id": "reading",
+          "before": "reported",
+          "after": "reported",
+          "revision": 15
+        }
+      ],
+      "reloads": [
+        {
+          "after": "inspect-quiet",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "inspect-dry",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "correction",
+          "retainedCorrectionAndBothChecksExact": true
+        }
+      ],
+      "finiteRemainingStock": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "sami",
+        "dryVisitor": "rana",
+        "oldAssignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "assignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "oldAssignmentKept": true
+      },
+      "twoIndependentPhysicalBayChecks": true,
+      "olderAssignmentAndCorrectionRetained": true,
+      "normalStoresExact": true,
+      "earlierJourneysExact": true
+    },
+    {
+      "variant": "rana-quiet",
+      "order": "cloth-first",
+      "steps": [
+        {
+          "id": "welcome",
+          "before": "welcome-talk",
+          "after": "find-sami-request",
+          "revision": 1
+        },
+        {
+          "id": "sami-request",
+          "before": "sami-request-talk",
+          "after": "find-rana-request",
+          "revision": 2
+        },
+        {
+          "id": "rana-request",
+          "before": "rana-request-talk",
+          "after": "find-request-clarify",
+          "revision": 3
+        },
+        {
+          "id": "request-clarify",
+          "before": "request-clarify-talk",
+          "after": "find-allocation",
+          "revision": 4
+        },
+        {
+          "id": "allocation",
+          "before": "allocation-talk",
+          "after": "find-cloth-start",
+          "revision": 5
+        },
+        {
+          "id": "cloth-start",
+          "before": "cloth-start-talk",
+          "after": "find-carpentry-start",
+          "revision": 6
+        },
+        {
+          "id": "carpentry-start",
+          "before": "carpentry-start-talk",
+          "after": "working",
+          "revision": 7
+        },
+        {
+          "id": "work-ready",
+          "before": "working",
+          "after": "find-quiet-explain",
+          "revision": 7
+        },
+        {
+          "id": "quiet-explain",
+          "before": "quiet-explain-talk",
+          "after": "inspect-quiet",
+          "revision": 8
+        },
+        {
+          "id": "inspect-quiet",
+          "before": "inspect-quiet",
+          "after": "find-dry-explain",
+          "revision": 8
+        },
+        {
+          "id": "dry-explain",
+          "before": "dry-explain-talk",
+          "after": "inspect-dry",
+          "revision": 9
+        },
+        {
+          "id": "inspect-dry",
+          "before": "inspect-dry",
+          "after": "find-assignment",
+          "revision": 9
+        },
+        {
+          "id": "assignment",
+          "before": "assignment-talk",
+          "after": "find-assignment-clarify",
+          "revision": 10
+        },
+        {
+          "id": "assignment-clarify",
+          "before": "assignment-clarify-talk",
+          "after": "find-correction",
+          "revision": 11
+        },
+        {
+          "id": "correction",
+          "before": "correction-talk",
+          "after": "find-promise",
+          "revision": 12
+        },
+        {
+          "id": "promise",
+          "before": "promise-talk",
+          "after": "find-promise-clarify",
+          "revision": 13
+        },
+        {
+          "id": "promise-clarify",
+          "before": "promise-clarify-talk",
+          "after": "find-report",
+          "revision": 14
+        },
+        {
+          "id": "report",
+          "before": "report-talk",
+          "after": "reported",
+          "revision": 15
+        },
+        {
+          "id": "reading",
+          "before": "reported",
+          "after": "reported",
+          "revision": 15
+        }
+      ],
+      "reloads": [
+        {
+          "after": "inspect-quiet",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "inspect-dry",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "correction",
+          "retainedCorrectionAndBothChecksExact": true
+        }
+      ],
+      "finiteRemainingStock": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "rana",
+        "dryVisitor": "sami",
+        "oldAssignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "assignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "oldAssignmentKept": true
+      },
+      "twoIndependentPhysicalBayChecks": true,
+      "olderAssignmentAndCorrectionRetained": true,
+      "normalStoresExact": true,
+      "earlierJourneysExact": true
+    },
+    {
+      "variant": "rana-quiet",
+      "order": "carpentry-first",
+      "steps": [
+        {
+          "id": "welcome",
+          "before": "welcome-talk",
+          "after": "find-sami-request",
+          "revision": 1
+        },
+        {
+          "id": "sami-request",
+          "before": "sami-request-talk",
+          "after": "find-rana-request",
+          "revision": 2
+        },
+        {
+          "id": "rana-request",
+          "before": "rana-request-talk",
+          "after": "find-request-clarify",
+          "revision": 3
+        },
+        {
+          "id": "request-clarify",
+          "before": "request-clarify-talk",
+          "after": "find-allocation",
+          "revision": 4
+        },
+        {
+          "id": "allocation",
+          "before": "allocation-talk",
+          "after": "find-carpentry-start",
+          "revision": 5
+        },
+        {
+          "id": "carpentry-start",
+          "before": "carpentry-start-talk",
+          "after": "find-cloth-start",
+          "revision": 6
+        },
+        {
+          "id": "cloth-start",
+          "before": "cloth-start-talk",
+          "after": "working",
+          "revision": 7
+        },
+        {
+          "id": "work-ready",
+          "before": "working",
+          "after": "find-quiet-explain",
+          "revision": 7
+        },
+        {
+          "id": "quiet-explain",
+          "before": "quiet-explain-talk",
+          "after": "inspect-quiet",
+          "revision": 8
+        },
+        {
+          "id": "inspect-quiet",
+          "before": "inspect-quiet",
+          "after": "find-dry-explain",
+          "revision": 8
+        },
+        {
+          "id": "dry-explain",
+          "before": "dry-explain-talk",
+          "after": "inspect-dry",
+          "revision": 9
+        },
+        {
+          "id": "inspect-dry",
+          "before": "inspect-dry",
+          "after": "find-assignment",
+          "revision": 9
+        },
+        {
+          "id": "assignment",
+          "before": "assignment-talk",
+          "after": "find-assignment-clarify",
+          "revision": 10
+        },
+        {
+          "id": "assignment-clarify",
+          "before": "assignment-clarify-talk",
+          "after": "find-correction",
+          "revision": 11
+        },
+        {
+          "id": "correction",
+          "before": "correction-talk",
+          "after": "find-promise",
+          "revision": 12
+        },
+        {
+          "id": "promise",
+          "before": "promise-talk",
+          "after": "find-promise-clarify",
+          "revision": 13
+        },
+        {
+          "id": "promise-clarify",
+          "before": "promise-clarify-talk",
+          "after": "find-report",
+          "revision": 14
+        },
+        {
+          "id": "report",
+          "before": "report-talk",
+          "after": "reported",
+          "revision": 15
+        },
+        {
+          "id": "reading",
+          "before": "reported",
+          "after": "reported",
+          "revision": 15
+        }
+      ],
+      "reloads": [
+        {
+          "after": "inspect-quiet",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "inspect-dry",
+          "independentBayCheckExact": true
+        },
+        {
+          "after": "correction",
+          "retainedCorrectionAndBothChecksExact": true
+        }
+      ],
+      "finiteRemainingStock": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "rana",
+        "dryVisitor": "sami",
+        "oldAssignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "assignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "oldAssignmentKept": true
+      },
+      "twoIndependentPhysicalBayChecks": true,
+      "olderAssignmentAndCorrectionRetained": true,
+      "normalStoresExact": true,
+      "earlierJourneysExact": true
+    }
+  ],
+  "actualPublicBackupExportAndRestore": true,
+  "scopedResetExact": true,
+  "normalWebStorageAndIndexedDbExact": true,
+  "inspectedCurrentPhoneViews": [
+    "sami-quiet-cloth-first-welcome",
+    "sami-quiet-cloth-first-inspect-quiet",
+    "sami-quiet-cloth-first-inspect-dry"
+  ],
+  "sourceHashes": {
+    "scripts/verify-mountain-shelter-build.mjs": "cf20c86ae9d534f133e2d66644be4ee9b7c2b0a6d8fcf6b49302ab72d182a3c8",
+    "scripts/bedouin-stories-public-helpers.mjs": "341671cec86901f1f126d9f362ec9027ac419e8f639fa071b799d91dec9daefe",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "src/components/Opening/MountainShelterMoment.jsx": "95d14509ef9e11ed163ad28112ea66b1478dab53a1f7924d131ddc7fd71e7fd3",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "60d179bf12b4ee56fe1a76bec7a302a430db0f2ecd1b68a187e96a6397659191",
+    "src/game/scenes/OpeningScene.js": "6383d4a79f803f189e0e434acaed04706798a815f6f2791c1b47df4ec1bf256e",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/opening/placements.js": "54649458115cc4c64b8f5583128b50e1093fac08c1e6d9740532b340b7e2a272",
+    "src/data/oasis/roadCurriculum.js": "7796ea1927da58829ddaacd11a8856bccc0fe6155f1ca3eb507d7b6fb55e5017",
+    "src/data/oasis/districtTrials.js": "220790e4c7d879611a7ec00d20ad04598b041af785cb6c1d76408fd180bab8c3",
+    "src/store/slices/oasisJourneySlice.js": "6523085c4b5ac1472b1441bf80f6003739f4cee7d61147fc55a8c8b8c68b58db",
+    "src/store/slices/demoSlice.js": "3287f02adc735af29e5d5b3746e88bbddbec6ce15e247c0f8a015bc385b6ec40",
+    "src/services/openingAudio.js": "c48a6ae05231a837496bce94944fc8578bd41c7ec1e38f4e3eaba98a228d2bb8",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/data/oasis/mountainShelterProjection.js": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71",
+    "src/game/systems/MountainShelterWorkers.js": "4415e5163748ca8fc08be4523b726947c27589ccd746e5efe5126f04a7807fe7",
+    "scripts/verify-mountain-shelter-public-skips.mjs": "c9097b3772a92a493fbce9cef0c8af0c41e3c60235d81ee014486755a112c2a3",
+    "src/data/oasis/mountainShelter.js": "4d1aeb18053faa69d377b1f72751ad41a6a753e527aec9083b988cb211ec0863",
+    "scripts/collect-mountain-shelter-public.py": "3788d8ea9cb492dda6935d518d5a571b63ae5d1857336b8fec28ddb8f7cf8225"
+  },
+  "retainedProofHashes": {
+    ".local/complete-game-evidence/gogo-mountain-shelter-public/result.json": "e0f4d58398de66d8c017f7a58a30bf74f4409bf5edd7856950b8520242035678",
+    ".local/complete-game-evidence/gogo-mountain-shelter-public-skips/result.json": "c0f257c6b0a3de5d5d4d87bbabaf0a700a7756fba71ce14c4e66474c2b274241"
+  },
+  "acceptedDistricts": 34,
+  "scholarsAndPages": 5,
+  "normalBrowserJourneys": 0,
+  "limits": "Actual public controls and accelerated muted development media. Demo work skips remain explicit and do not establish normal physical work or learning. No native voice, qualified language, owner scene, human learner, device/controller/offline/duration/retention/transfer approval inferred.",
+  "releaseReady": false
+}

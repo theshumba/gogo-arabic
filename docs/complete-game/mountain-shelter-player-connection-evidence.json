@@ -1,5 +1,5 @@
 {
-  "status": "Shelter places, finite workers, requests, two physical inspections, teaching, development audio, strict trial and owner-demo chapters connected. Full normal/demo journeys and human review still required.",
+  "status": "Shelter places, finite workers, requests, two physical inspections, teaching, development audio, strict trial and owner-demo chapters connected. Full normal learner journeys and human review still required.",
   "registration": {
     "base": "210d8085503bb8243d404702093cedbfc456e22f",
     "preservedPlaces": 212,
@@ -38,7 +38,7 @@
   "pages": 5,
   "majorPiecesRemaining": 34,
   "normalBrowserJourneys": 0,
-  "completePublicDemoSkipRoutes": 0,
+  "completePublicDemoSkipRoutes": 4,
   "humanLanguageVoiceSceneLearnerDeviceControllerOfflineDurationRetentionTransfer": "pending",
   "sourceHashes": {
     "src/components/Opening/MountainShelterMoment.jsx": "95d14509ef9e11ed163ad28112ea66b1478dab53a1f7924d131ddc7fd71e7fd3",
@@ -67,11 +67,26 @@
     "scripts/verify-mountain-shelter-build.mjs": "cf20c86ae9d534f133e2d66644be4ee9b7c2b0a6d8fcf6b49302ab72d182a3c8",
     "scripts/bedouin-stories-public-helpers.mjs": "341671cec86901f1f126d9f362ec9027ac419e8f639fa071b799d91dec9daefe",
     "docs/stills/sprites.py": "6bb29002030b8e471dfc22122b75224a9e6f0935c7680aa1d71365534860c2c8",
-    "scripts/collect-mountain-shelter-connection.py": "85cdba6ad5f7f8d4b4ec98c9e8921719844ff6b7e88f30ac534296e9e7c3747c"
+    "scripts/collect-mountain-shelter-connection.py": "08594bb4bb13de74cd9b8e814de8b36b04b66fc7407e395e7b489cfbceba7b8b"
   },
   "retainedProofHashes": {
     ".local/complete-game-evidence/mountain-shelter-registration.json": "4dfae329dac84d246711203b27f142a265031a4f5f4ee2a14ebefbfa3f3fa7c8",
-    ".local/complete-game-evidence/mountain-shelter-connection-tests-final.json": "08cea2abd795f15843b7d9ce6b59712a8a4a0bafc2538e9c6282b1228bcb63ca"
+    ".local/complete-game-evidence/mountain-shelter-connection-tests-final.json": "08cea2abd795f15843b7d9ce6b59712a8a4a0bafc2538e9c6282b1228bcb63ca",
+    ".local/complete-game-evidence/gogo-mountain-shelter-public/result.json": "e0f4d58398de66d8c017f7a58a30bf74f4409bf5edd7856950b8520242035678",
+    ".local/complete-game-evidence/gogo-mountain-shelter-public-skips/result.json": "c0f257c6b0a3de5d5d4d87bbabaf0a700a7756fba71ce14c4e66474c2b274241"
   },
-  "releaseReady": false
+  "releaseReady": false,
+  "publicChapterProbes": {
+    "chapters": 84,
+    "correctReplies": 152,
+    "repetitions": 12,
+    "separateBayInspectionChapterBranches": 8,
+    "decodedEndedDevelopmentClips": 111,
+    "backupExportRestore": true,
+    "normalStoresExact": true,
+    "scopedResetExact": true,
+    "completeJourneyEstablished": false,
+    "evidence": ".local/complete-game-evidence/gogo-mountain-shelter-public/result.json"
+  },
+  "publicDemoSkipStepsPerRoute": 19
 }

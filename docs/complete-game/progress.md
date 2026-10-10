@@ -1,5 +1,16 @@
 # Complete game progress
 
+## Shelter compiled demo routes, 10 October
+
+Previous goal turn: progress, Shelter’s player connection was committed locally. Current HEAD/worktree and owned chapter process were revalidated before continuing. Firefox chapter run 59933 ends zero on local compiled build 4a1a4597d61d: all 84 request/order/chapter combinations, 152 correct conversation replies, twelve repetitions and 111 decoded/ended development clips pass. Both separate bay inspections reject the wrong model and then advance only their own check. Actual backup export/restore, travel, reload and Shelter-only reset retain earlier journeys and normal Web Storage/IndexedDB exactly. Page errors, missing textures and failed opening requests are empty. The whole quiet bay, dry bay and supported inspection cards have been inspected in current phone screenshots.
+
+Owned compiled skip run 86493 also ends zero. All four visitor/work-order combinations continue from welcome through fifteen conversations, one explicit finite-work bypass, two separate physical-card inspection skips and one reading bypass: nineteen steps each. A correctly answered opening turn survives reload before its remaining exchange is skipped. Reload after each bay check and after correction retains both checks, the older assignment and its correction. Four remembered cards, the clarified future promise and the separate demo trial fact remain coherent. Earlier journeys and normal storage stay exact through each full route and reset. Demo bypasses do not establish normal work, recall or speaking.
+
+Receipts: `mountain-shelter-public-evidence.json` and updated `mountain-shelter-player-connection-evidence.json`. Reader normal continuation is now active on owned handle 1684, using its actual completed Weather five-page parent and owned development server 78211 at port 3178. It uses real pointer routes and finite work; controlled model ends, a recall-clock fixture and suppressed background reviews remain explicit. Letter-aware/beginner continuations and all earlier Camp returns still follow. Their drivers are prepared and syntax-checked, not accepted as completed routes.
+
+Controlled acceptance stays at 34 of 48 districts and five of eight scholars/pages. Shelter is not yet the 35th accepted district and awards no sixth page. Thirty-four major pieces, all wider optional/continuing-life work and every human/system release requirement remain. The whole goal stays active, local and unpublished.
+
+
 ## Shelter player connection, 10 October
 
 Previous goal turn: no progress, a status-only remaining count. The current worktree and complete-game instruction were revalidated before continuing. Shelter now connects six places, six appended faceless cast rows, 26 dictionary-sourced development nouns, 85 fictional model lines, 111 separate development clips and Basim’s strict twenty-word trial. Runtime totals are 218 places, 504 definitions, 1,626 word/model entries, 204 cast rows and 40 trial contracts. The lower eastern Weather Ridge fork opens Shelter while preserving the existing lookout path and all earlier gates.

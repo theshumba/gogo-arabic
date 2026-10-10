@@ -25,7 +25,7 @@ def main():
         'scripts/verify-mountain-shelter-build.mjs','scripts/bedouin-stories-public-helpers.mjs','docs/stills/sprites.py',
         'scripts/collect-mountain-shelter-connection.py']
     result={
-        'status':'Shelter places, finite workers, requests, two physical inspections, teaching, development audio, strict trial and owner-demo chapters connected. Full normal/demo journeys and human review still required.',
+        'status':'Shelter places, finite workers, requests, two physical inspections, teaching, development audio, strict trial and owner-demo chapters connected. Full normal learner journeys and human review still required.',
         'registration':registration,'earlierCastPixelsPreserved':198,
         'regression':{k:tests[k] for k in ['numPassedTests','numFailedTests','numPendingTests']},
         'regressionFiles':len(tests['testResults']),
@@ -50,6 +50,17 @@ def main():
             'backupExportRestore':True,'normalStoresExact':True,'scopedResetExact':True,
             'completeJourneyEstablished':False,'evidence':str(public_path.relative_to(ROOT))}
         result['retainedProofHashes'][str(public_path.relative_to(ROOT))]=sha(public_path)
+    skip_path=RAW/'gogo-mountain-shelter-public-skips/result.json'
+    if skip_path.exists():
+        skips=json.loads(skip_path.read_text())
+        assert (skip_path.parent/'exit-code.txt').read_text().strip()=='0'
+        assert skips['build']==build['version'] and len(skips['routes'])==4
+        assert not skips['errors'] and not skips['failed'] and not skips['textures']
+        for p,h in skips['sourceHashes'].items():assert sha(ROOT/p)==h,p
+        assert all(len(r['steps'])==19 and r['normalStoresExact'] and r['earlierJourneysExact'] for r in skips['routes'])
+        result['completePublicDemoSkipRoutes']=4
+        result['publicDemoSkipStepsPerRoute']=19
+        result['retainedProofHashes'][str(skip_path.relative_to(ROOT))]=sha(skip_path)
     target=ROOT/'docs/complete-game/mountain-shelter-player-connection-evidence.json'
     target.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(str(target.relative_to(ROOT)))

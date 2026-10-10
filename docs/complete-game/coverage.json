@@ -1291,7 +1291,7 @@
         ]
       },
       "nativeShelterPreparation": {
-        "status": "Registered Shelter player places, finite workers, teaching, audio, strict trial and 84 owner-demo chapter combinations. Full normal/public journeys and human review remain pending; no new district acceptance.",
+        "status": "Shelter player connection, all 84 compiled public chapter combinations and four complete public demo skip routes accepted locally. All three normal learner continuations, earlier-world returns and human review remain required.",
         "newSourceMaps": 6,
         "sourceCastRowsAdded": 6,
         "originalArtEntries": 63,
@@ -1302,9 +1302,9 @@
         "workLeafJSONRestores": 672,
         "mainSaveCodecRegistration": true,
         "normalBrowserJourneys": 0,
-        "publicBrowserJourneys": 0,
+        "publicBrowserJourneys": 4,
         "releaseReady": false,
-        "next": "Finish actual compiled public chapter/skip routes, all three normal Firefox journeys and earlier-world returns before accepting Shelter. Continue Pass Departure, sixth scholar/page and the entire later scope.",
+        "next": "Complete the active reader continuation, then letter-aware and beginner normal routes with same-profile Weather parents, physical work, teaching, delayed recall, strict trial and earlier Camp returns. Continue Pass Departure, sixth scholar/page and every later requirement.",
         "evidence": "docs/complete-game/mountain-shelter-work-evidence.json",
         "sourceStoryBranches": 24,
         "sourceStoryAcceptedEvents": 32652,
@@ -1370,10 +1370,25 @@
           "files": 464
         },
         "currentCompiledBuild": "4a1a4597d61d",
-        "currentPublicChapterActiveSession": 59933,
+        "currentPublicChapterActiveSession": null,
         "currentPublicPreviewActiveSession": 53270,
         "registeredFirefoxClipsDecodedAndEnded": 111,
-        "publicChapterResult": "Running; no complete chapter acceptance recorded yet."
+        "publicChapterResult": "Accepted with backup/restore/reset, earlier journeys and normal Web Storage/IndexedDB exact.",
+        "currentPublicChapterAcceptedSession": 59933,
+        "currentPublicChapterExit": 0,
+        "compiledChapterProbes": 84,
+        "compiledCorrectReplies": 152,
+        "compiledRepetitionRequests": 12,
+        "compiledSeparateInspectionChapterBranches": 8,
+        "compiledDecodedEndedClips": 111,
+        "completePublicSkipRoutes": 4,
+        "publicSkipStepsPerRoute": 19,
+        "currentPublicSkipAcceptedSession": 86493,
+        "currentPublicSkipExit": 0,
+        "publicEvidence": "docs/complete-game/mountain-shelter-public-evidence.json",
+        "currentNormalReaderActiveSession": 1684,
+        "currentNormalDevelopmentServerSession": 78211,
+        "currentNormalDevelopmentServer": "http://127.0.0.1:3178"
       }
     },
     {
