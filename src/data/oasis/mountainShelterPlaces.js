@@ -40,13 +40,13 @@ export const MOUNTAIN_SHELTER_SPACES={
  shelterlane:{name:MOUNTAIN_SHELTER_NAMES.shelterlane,districtId:district,w:80,h:52,interior:false,floor:'mountain-stone',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:0,y:23,w:9,h:12},{x:34,y:43,w:12,h:9}],start:{x:39,y:30,dir:'up'},ground:paths(80,52,[[0,25,68,9],[35,21,10,31],[21,23,35,8]]),objects:[
   ...cliff('shelter-lane-upper',13,19,17),...cliff('shelter-lane-lower-west',13,38,7),...cliff('shelter-lane-lower-east',46,38,9),
   art('shelter-lane-bay','shelter-quiet-bay-open',34,25,8,2,{activity:'shelter-quiet-bay',look:'A curtain frame, low resting bench and clear doorway make a separate quiet alcove.'}),
-  ...cards('shelter-lane-test',44,30,'shelter-quiet-test','shelter-quiet-test'),...cards('shelter-lane-request',29,30,'shelter-requests-card','shelter-quiet-request'),art('shelter-lane-rest','ridge-arrival-bench',23,34,3,1,{activity:'shelter-rest'}),...study('shelterlane',54,32),
+  ...cards('shelter-lane-test',38,28,'shelter-quiet-test','shelter-quiet-test'),...cards('shelter-lane-request',29,30,'shelter-requests-card','shelter-quiet-request'),art('shelter-lane-rest','ridge-arrival-bench',23,34,3,1,{activity:'shelter-rest'}),...study('shelterlane',54,32),
   exit('shelter-lane-court-return',4,28,'sheltercourt',95,32,'left'),exit('shelter-lane-covered-path',39,48,'sheltercovered',64,28,'left'),
  ],people:[person('sheltersamirestvisitor',39,29,'shelter-restvisitor','left')]},
  sheltercovered:{name:MOUNTAIN_SHELTER_NAMES.sheltercovered,districtId:district,w:72,h:52,interior:false,floor:'mountain-stone',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:31,y:0,w:12,h:9},{x:63,y:23,w:9,h:12}],start:{x:36,y:30,dir:'left'},ground:paths(72,52,[[33,0,9,39],[17,25,55,9],[18,24,12,17]]),objects:[
   ...cliff('shelter-covered-west-edge',12,21,6),...cliff('shelter-covered-east-edge',45,21,6),
   art('shelter-covered-bay','shelter-dry-bay-open',31,26,8,2,{activity:'shelter-dry-bay',look:'A raised belongings shelf and a cover frame leave a clear approach to the dry stopping bay.'}),
-  ...cards('shelter-covered-test',41,30,'shelter-dry-test','shelter-dry-test'),...cards('shelter-covered-request',26,30,'shelter-requests-card','shelter-dry-request'),art('shelter-covered-rest','ridge-arrival-bench',22,35,3,1,{activity:'shelter-rest'}),...study('sheltercovered',49,35),
+  ...cards('shelter-covered-test',37,29,'shelter-dry-test','shelter-dry-test'),...cards('shelter-covered-request',26,30,'shelter-requests-card','shelter-dry-request'),art('shelter-covered-rest','ridge-arrival-bench',22,35,3,1,{activity:'shelter-rest'}),...study('sheltercovered',49,35),
   exit('shelter-covered-court-return',36,4,'sheltercourt',50,52,'up'),exit('shelter-covered-lane-return',68,28,'shelterlane',39,44,'up'),
  ],people:[person('shelterranastopvisitor',35,30,'shelter-stopvisitor','left')]},
  shelterstore:room('shelterstore',32,26,[

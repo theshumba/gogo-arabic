@@ -1,5 +1,19 @@
 # Complete game progress
 
+## Shelter Workshop source story and demo, 10 October
+
+Previous implementation turn: progress, the construction and conserved repair work were committed. The intervening count answer changed no implementation state. Current HEAD and protected owner-mixed files were checked before continuing the full approved game scope.
+
+Fifteen conversations carry the two distinct requests into finite allocation, both worker agreements, separate physical place inspections, comparison with the older swapped assignment, correction that preserves it and a promise to return tomorrow at noon. Each visitor's stated need can swap independently of appearance. Visitors remain at their waiting positions while the player prepares and inspects the bays; no new visitor commute is claimed. Completed repairs alone do not complete either inspection. Canonical commands require the actual supported test-card approach and both models before each place check. Direct narrative work commands cannot replace conversations or inspections.
+
+Twenty-four source branches continue all three actual accepted Weather parents, both request variants and both worker orders in normal and isolated demo modes. Normal branches complete 38 correct replies, three wrong recoveries, three repetitions, four readings and six returns. Reader and letter-aware profiles use two familiar written replies; beginner uses none. Rest, retained-assignment discovery and both personal memories survive. There are 32,652 accepted events and 2,388 whole-story-leaf JSON restores. Native workers run real measured movement and authored task timers with paused/held work unchanged. Four finished outputs retain one owner and finite materials remain. Earlier 478 taught records, eighteen trials, journey leaves and five pages stay exact. New teaching, model ends and nearby player positions are explicit source fixtures; selected or written answers are not speech evidence.
+
+Twenty-one demo chapters and nineteen skip kinds produce 160 source continuations plus four complete sequential skip routes, all without changing normal learning. Fresh teaching and reported story do not grant delayed recall readiness. Eighty-five original fictional fusha model drafts, 26 noun candidates, a twenty-word core and 44 contextual words remain pending qualified/native review and unregistered. Thirty-one affected source tests pass, with no failures or skips; full regression is not rerun.
+
+The initial source driver used the wrong ledger shape for a carried output; that rejected run is retained and the driver now reads the actual four output fields. The first story render places both bays off the phone edge during their checks. Shared test tables are moved beside the bays, and source/demo approaches now keep the whole bay visible at 390px width and native zoom two. Current source branches and affected tests pass after this change. Current render has 58 states and 238 views, leaves 12,148 protected files exact and has eight inspected current views. Earlier source/render attempts remain local. Receipt: `mountain-shelter-story-demo-evidence.json`.
+
+Next: strict root/public normal and demo saves, player places and physical travel, development models, teaching and trial, then actual normal/public Firefox journeys and earlier-world returns. Shelter remains unregistered and does not add a page, pass or runtime word. Local acceptance remains 34 of 48 districts and five of eight scholars/pages. Thirty-four major pieces, the wider optional/continuing-life scope and all human/system release requirements remain. The entire game goal stays active, local and unpublished.
+
 ## Shelter Workshop construction and finite work, 10 October
 
 Previous goal turn: no progress, a status-only answer. Current HEAD and owner-mixed worktree were revalidated before taking the next approved action. Weather remains the 34th controlled locally accepted district; Shelter follows the approved Mountain sequence.

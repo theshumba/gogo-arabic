@@ -1,0 +1,51 @@
+import fs from 'node:fs/promises';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {mountainShelterConstruction} from './mountain-shelter-construction.mjs';
+import {exerciseMountainShelterStory} from './mountain-shelter-story-exercise.mjs';
+import {readCompletedNormalCheckpoint,normalCheckpointPath} from './normal-evidence-paths.mjs';
+import {projectMountainShelterMap} from '../src/data/oasis/mountainShelterProjection.js';
+import {MOUNTAIN_SHELTER_WORDS,MOUNTAIN_SHELTER_DISTRICT,MOUNTAIN_SHELTER_REGIONAL_WORDS} from '../src/data/oasis/mountainShelterCurriculum.js';
+import {MOUNTAIN_SHELTER_LINES} from '../src/data/oasis/mountainShelterLines.js';
+import {mountainShelterReadiness} from '../src/data/oasis/mountainShelterReadiness.js';
+import {MOUNTAIN_SHELTER_DEMO_MOMENTS,mountainShelterDemoMoment,mountainShelterDemoPose} from '../src/data/oasis/mountainShelterDemo.js';
+import {MOUNTAIN_SHELTER_DEMO_SKIPS,validateMountainShelter,applyMountainShelterEvent,freshMountainShelter,shelterTalkOrder} from '../src/data/oasis/mountainShelter.js';
+import {shelterBlocked,shelterLedger} from '../src/data/oasis/mountainShelterWork.js';
+import {WORDS} from '../src/data/opening/learning.js';
+const sha=b=>createHash('sha256').update(b).digest('hex'),base=mountainShelterConstruction(),states={...base.states},branches=[];
+for(const profile of ['reader','letters','beginner'])for(const variant of ['sami-quiet','rana-quiet'])for(const order of ['cloth-first','carpentry-first'])for(const demo of [false,true]){
+ const bytes=await readCompletedNormalCheckpoint('mountain-weather',profile),prior=JSON.parse(bytes);assert(prior.opening.facts.mountainWeatherPassed&&prior.oasisJourney.mountainWeather.reported&&prior.opening.facts.campMasterPassed);assert.equal(Object.values(prior.opening.words).filter(w=>w.taughtAt).length,478);assert.equal(prior.opening.trialHistory.length,18);assert.equal(prior.oasisJourney.campaign.pages.length,5);
+ const result=exerciseMountainShelterStory(prior,{variant,order,demo}),s=result.state.oasisJourney.mountainShelter;
+ if(!demo){assert.equal(s.attempts.filter(a=>a.correct).length,38);assert.equal(s.attempts.filter(a=>!a.correct).length,3);assert.equal(s.attempts.filter(a=>a.mode==='written').length,profile==='beginner'?0:2);assert(mountainShelterReadiness(result.state).storyReady);assert(!mountainShelterReadiness(result.state).ready,'Source taught fixtures do not invent delayed recall strength');}
+ for(const snapshot of result.snapshots){
+  const maps=Object.fromEntries(Object.entries(base.data.maps).map(([id,map])=>[id,projectMountainShelterMap(map,snapshot.story.work,base.data.maps)]));
+  for(const id of ['shelterrahatclothmaker','shelterimadcarpenter'])assert.equal(Object.values(maps).flatMap(m=>m.people.filter(p=>p.id===id)).length,1);
+  const images=Object.values(maps).flatMap(m=>m.sprites),people=Object.values(maps).flatMap(m=>m.people);
+  for(const output of ['curtain','cover','bench','shelf']){
+   const carry='shelter-held-'+({bench:'bench-top',shelf:'shelf-top'}[output]||output);
+   assert.equal(images.filter(p=>p.workOutput===output).length+images.filter(p=>p.workContents?.includes(output)).length+people.filter(p=>p.carryAsset===carry).length,Number(['bench','carried','quiet-bay','dry-bay'].includes(snapshot.ledger[output])),'One finished owner for '+output);
+  }
+  assert.equal(images.filter(p=>p.objectId==='shelter-store-old-card').length,1);
+  assert.equal(images.filter(p=>p.objectId==='shelter-store-corrected-card').length,Number(snapshot.story.work.assignmentsCorrected));
+  if(profile==='reader'&&order==='cloth-first'&&!demo&&['sami-request-wrong','allocation-complete','quiet-explain-complete','inspected-quiet','dry-explain-complete','inspected-dry','assignment-complete','correction-complete','promise-complete','carrying','report-complete','reading-requests','reading-finite-stock','reading-older-assignment','reading-future-promise','remembered'].includes(snapshot.label)){
+   let map=maps[snapshot.opening.map],player=snapshot.opening.position;
+   if(snapshot.label==='carrying'){const role=['cloth','carpentry'].find(role=>['curtain','cover','bench','shelf'].some(output=>snapshot.ledger[output]==='carried'&&(role==='cloth'?['curtain','cover']:['bench','shelf']).includes(output)));const a=snapshot.story.work.actors[role];map=maps[a.map];player=null;for(const[dx,dy]of[[-1,0],[1,0],[0,1],[0,-1]]){const p={x:a.x+dx,y:a.y+dy,dir:'up'};if(!shelterBlocked(a.map,p.x,p.y)&&!map.people.some(n=>n.x===p.x&&n.y===p.y)){player=p;break;}}assert(player);}
+   states[variant+'-'+snapshot.label]={map,player,sourceStoryOnly:true,renderPlayerApproachFixture:snapshot.label==='carrying',evidence:result.sourceFixtures};
+  }
+ }
+ branches.push({profile,variant,order,demo,actualPredecessorPath:normalCheckpointPath('mountain-weather',profile),actualPredecessorSha256:sha(bytes),priorTaught:478,priorTrials:18,pages:5,correct:s.attempts.filter(a=>a.correct).length,wrong:s.attempts.filter(a=>!a.correct).length,written:s.attempts.filter(a=>a.mode==='written').length,repetitions:s.repetitions,readings:s.readings.length,returns:s.returns.length,events:result.events,restores:result.restores,snapshots:result.snapshots,priorOpeningAndJourneyRecordsUnchanged:true,conservedFinalLedger:shelterLedger(s.work),bothPhysicalInspectionsAndOldAssignmentRetained:true,normalLearningUnchangedBySourceDemo:demo,noLearningTrialOrPageConsequence:true,fixtures:result.sourceFixtures});
+}
+const draft=JSON.parse(await fs.readFile('docs/complete-game/mountain-shelter-content-draft.json'));for(const[id,w]of Object.entries(MOUNTAIN_SHELTER_WORDS)){assert.equal(w.ar,draft.words[id].ar);assert.equal(w.en,draft.words[id].en);assert.equal(w.tr,draft.words[id].tr);assert(!WORDS[id],'Draft Shelter words stay unregistered');}assert.equal(MOUNTAIN_SHELTER_DISTRICT.words.length,20);assert.equal(MOUNTAIN_SHELTER_REGIONAL_WORDS.length,44);for(const id of MOUNTAIN_SHELTER_REGIONAL_WORDS)assert(MOUNTAIN_SHELTER_WORDS[id]||WORDS[id]);
+const demoEvidence=[],consecutiveRoutes=[],prior=JSON.parse(await readCompletedNormalCheckpoint('mountain-weather','reader'));
+for(const variant of ['sami-quiet','rana-quiet'])for(const order of ['cloth-first','carpentry-first']){
+ for(const id of Object.keys(MOUNTAIN_SHELTER_DEMO_MOMENTS)){
+  const s=mountainShelterDemoMoment(id,variant,order),pose=mountainShelterDemoPose(id,variant,order);assert(s&&pose,id);assert(!shelterBlocked(pose.map,pose.position.x,pose.position.y));assert.deepEqual(validateMountainShelter(s,{demo:true}),s);
+  if(order==='cloth-first'&&['working','work-ready','inspect-quiet','inspect-dry','assignment','correction','promise','report','remembered'].includes(id))states['demo-'+variant+'-'+id]={map:projectMountainShelterMap(base.data.maps[pose.map],s.work,base.data.maps),player:pose.position,sourceDemoChapterOnly:true,evidence:'Authored demo consequences and safe player pose, not a walked or learned browser chapter.'};
+  const result=exerciseMountainShelterStory(prior,{variant,order,demo:true,startChapter:id});demoEvidence.push({variant,order,chapter:id,phase:s.phase,safePose:pose,storyLeafRestores:result.restores.length,continuedToReportAndFourReadings:true,normalOpeningAndEarlierJourneysUnchanged:true,attempts:result.state.oasisJourney.mountainShelter.attempts.length});
+ }
+ for(const id of MOUNTAIN_SHELTER_DEMO_SKIPS){const result=exerciseMountainShelterStory(prior,{variant,order,demo:true,skipBefore:id});demoEvidence.push({variant,order,skip:id,storyLeafRestores:result.restores.length,continuedToReportAndFourReadings:true,normalOpeningAndEarlierJourneysUnchanged:true,attempts:result.state.oasisJourney.mountainShelter.attempts.length});}
+ let s=freshMountainShelter();const steps=[],skip=id=>{assert.equal(applyMountainShelterEvent(s,{type:'skip',id,variant,order},{demo:true}),true,id);steps.push(id);s=validateMountainShelter(JSON.parse(JSON.stringify(s)),{demo:true});};
+ for(const id of shelterTalkOrder(order)){if(id==='quiet-explain')skip('work-ready');if(id==='dry-explain')skip('inspect-quiet');if(id==='assignment')skip('inspect-dry');skip(id);}skip('reading');assert.equal(s.phase,'reported');assert.equal(s.readings.length,4);assert.equal(s.attempts.length,0);assert.equal(applyMountainShelterEvent(s,{type:'skip',id:'report',variant,order},{demo:true}),false);consecutiveRoutes.push({variant,order,steps,restoredAfterEverySkip:true,conservedFinalLedger:shelterLedger(s.work),bothPlaceChecks:s.work.quietChecked&&s.work.dryChecked,oldAssignmentRetained:s.oldAssignmentRetained,promiseClarified:s.promiseClarified,attempts:0,practised:0});
+}
+const paths=['src/data/oasis/mountainShelterPlaces.js','src/data/oasis/mountainShelter.js','src/data/oasis/mountainShelterCommands.js','src/data/oasis/mountainShelterCurriculum.js','src/data/oasis/mountainShelterLines.js','src/data/oasis/mountainShelterReadiness.js','src/data/oasis/mountainShelterDemo.js','src/data/oasis/mountainShelterWork.js','src/data/oasis/mountainShelterWorkCommands.js','src/data/oasis/mountainShelterProjection.js','src/game/systems/MountainShelterWorkers.js','src/game/systems/NativeGridWalker.js','src/data/oasis/boundedNativeDialogue.js','scripts/mountain-shelter-construction.mjs','scripts/mountain-shelter-story-exercise.mjs','scripts/verify-mountain-shelter-story.mjs','scripts/study-mountain-shelter.py','docs/complete-game/mountain-shelter-content-draft.json'],sourceHashes={};for(const p of paths)sourceHashes[p]=sha(await fs.readFile(p));
+console.log(JSON.stringify({...base,states,sourceEvidence:{branches,demoEvidence,consecutiveRoutes,sourceHashes,registeredMaps:base.registeredMaps,registeredDefinitions:Object.keys(WORDS).length,registeredDistrictDefinitions:Object.keys(MOUNTAIN_SHELTER_WORDS).filter(id=>WORDS[id]).length,draftDistrictDefinitions:Object.keys(MOUNTAIN_SHELTER_WORDS).length,districtCoreWords:MOUNTAIN_SHELTER_DISTRICT.words.length,districtRegionalWords:MOUNTAIN_SHELTER_REGIONAL_WORDS.length,pendingReviewModelDrafts:Object.keys(MOUNTAIN_SHELTER_LINES).length,sourceDemoChapters:Object.keys(MOUNTAIN_SHELTER_DEMO_MOMENTS).length,sourceDemoSkips:MOUNTAIN_SHELTER_DEMO_SKIPS.length,normalBrowserJourneys:0,publicBrowserJourneys:0,mainSaveCodecExercisedByThisSourceRun:false,releaseReady:false}}));

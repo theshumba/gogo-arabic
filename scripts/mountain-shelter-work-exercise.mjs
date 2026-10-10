@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import {MOUNTAIN_SHELTER_SPACES as spaces} from '../src/data/oasis/mountainShelterPlaces.js';
 import {freshMountainShelterWork,validateMountainShelterWork,applyMountainShelterWorkEvent,shelterLedger,shelterBlocked,shelterAt,shelterTask} from '../src/data/oasis/mountainShelterWork.js';
 import {canonicalMountainShelterWorkCommand} from '../src/data/oasis/mountainShelterWorkCommands.js';
 import {MountainShelterWorkers} from '../src/game/systems/MountainShelterWorkers.js';
@@ -25,7 +26,7 @@ export function exerciseMountainShelterWork(prior,{variant='sami-quiet',order='c
  assert.equal(work().phase,'await-checks','Finite work completes: '+JSON.stringify(work()));
  assert.deepEqual(Object.fromEntries(['clothStock','patchStock','boardStock','fastenerStock','curtain','cover','bench','shelf','sewingTools','carpentryTools','quietPrepared','dryPrepared'].map(k=>[k,shelterLedger(work())[k]])),{clothStock:1,patchStock:1,boardStock:2,fastenerStock:2,curtain:'quiet-bay',cover:'dry-bay',bench:'quiet-bay',shelf:'dry-bay',sewingTools:'table',carpentryTools:'table',quietPrepared:true,dryPrepared:true});
  for(const place of order==='cloth-first'?['quiet','dry']:['dry','quiet']){
-  approach(place==='quiet'?{map:'shelterlane',x:44,y:30}:{map:'sheltercovered',x:41,y:30});assert.equal(command({type:'check-place',place}),false);story()[place+'CheckExplained']=true;assert(command({type:'check-place',place}));assert.equal(command({type:'check-place',place}),false);restore();
+  const map=place==='quiet'?'shelterlane':'sheltercovered',table=spaces[map].objects.find(o=>o.id==='shelter-'+(place==='quiet'?'lane':'covered')+'-test-table');approach({map,...table});assert.equal(command({type:'check-place',place}),false);story()[place+'CheckExplained']=true;assert(command({type:'check-place',place}));assert.equal(command({type:'check-place',place}),false);restore();
  }
  approach(keeper);assert.equal(command({type:'correct-assignments'}),false);story().correctionExplained=true;assert.equal(command({type:'correct-assignments'}),false);story().oldAssignmentRetained=true;assert(command({type:'correct-assignments'}));restore();
  approach(coordinator);assert.equal(command({type:'keep-promise'}),false);story().promiseExplained=true;assert(command({type:'keep-promise'}));restore();assert.equal(command({type:'report-work'}),false);story().reported=true;assert(command({type:'report-work'}));restore();
