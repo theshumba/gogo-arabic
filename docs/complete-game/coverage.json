@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court and Hearth, each accepted in all three controlled normal profiles with earlier-world returns. Compiled public demo and isolated save proofs are retained; qualified/native and owner review remain pending.",
+      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court, Hearth and Weather, each accepted in all three controlled normal profiles with earlier-world returns. Shelter now has unregistered construction, finite work and sourced curriculum; human language/voice/owner review remains pending.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1289,6 +1289,23 @@
           "messenger-first",
           "observer-first"
         ]
+      },
+      "nativeShelterPreparation": {
+        "status": "Source construction, conserved work and contextual vocabulary only. Shelter is not registered or counted as a playable district.",
+        "newSourceMaps": 6,
+        "sourceCastRowsAdded": 6,
+        "originalArtEntries": 63,
+        "newSourceDefinitions": 26,
+        "districtCoreWords": 20,
+        "regionalStudyWords": 44,
+        "sourceBranches": 12,
+        "workLeafJSONRestores": 672,
+        "mainSaveCodecRegistration": false,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "releaseReady": false,
+        "next": "Author the full conversation/readings/returns/discovery/personal story and isolated demo chapters, then root/public saves and player/audio/trial integration, actual normal/demo Firefox journeys and earlier-world returns.",
+        "evidence": "docs/complete-game/mountain-shelter-work-evidence.json"
       }
     },
     {

@@ -1,0 +1,510 @@
+{
+  "status": "Source construction, conserved work and contextual vocabulary only. Shelter is not registered or counted as a playable district.",
+  "registeredMaps": 212,
+  "registeredDefinitions": 478,
+  "registeredCastRows": 198,
+  "acceptedDistricts": 34,
+  "manuscriptPages": 5,
+  "newSourceMaps": 6,
+  "sourceCastRowsAdded": 6,
+  "originalArtEntries": 63,
+  "newSourceDefinitions": 26,
+  "districtCoreWords": 20,
+  "regionalStudyWords": 44,
+  "sourceBranches": 12,
+  "sourceAcceptedEvents": 14040,
+  "workLeafJSONRestores": 672,
+  "fourFinishedOutputsUnique": true,
+  "finiteStockRetained": {
+    "clothPanels": 1,
+    "patches": 1,
+    "boards": 2,
+    "fasteners": 2
+  },
+  "twoPlaceChecksRequired": true,
+  "olderAssignmentRetained": true,
+  "earlierRecordsExact": true,
+  "mainSaveCodecRegistration": false,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "sourceFixtures": "Request/material/check/correction/promise/report dialogue flags and adjacent player approaches are explicit source fixtures. Actual bounded controllers, measured grid movement, authored portals and work timers run. Work-leaf JSON restores do not prove root/public save registration, browser journeys or learner outcomes.",
+  "directionFixtureLimit": "Actual curtain and bench routes use up/down/right. Cover and shelf routes use all four directions. All four grips are checked using explicit projection poses in unit tests; no extra walked direction is inferred.",
+  "branches": [
+    {
+      "profile": "reader",
+      "variant": "sami-quiet",
+      "order": "cloth-first",
+      "actualPredecessorSha256": "b1b3584db788f1bd47e8b4ffb8f6ec437dc484fdc3d3fa10572dddc51e3682c6",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "reader",
+      "variant": "sami-quiet",
+      "order": "carpentry-first",
+      "actualPredecessorSha256": "b1b3584db788f1bd47e8b4ffb8f6ec437dc484fdc3d3fa10572dddc51e3682c6",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "reader",
+      "variant": "rana-quiet",
+      "order": "cloth-first",
+      "actualPredecessorSha256": "b1b3584db788f1bd47e8b4ffb8f6ec437dc484fdc3d3fa10572dddc51e3682c6",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "reader",
+      "variant": "rana-quiet",
+      "order": "carpentry-first",
+      "actualPredecessorSha256": "b1b3584db788f1bd47e8b4ffb8f6ec437dc484fdc3d3fa10572dddc51e3682c6",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "letters",
+      "variant": "sami-quiet",
+      "order": "cloth-first",
+      "actualPredecessorSha256": "ad0da5b56538d91cde8edfde63d5aa5d9a064ee58b99bdb4f59b118f512e2eed",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "letters",
+      "variant": "sami-quiet",
+      "order": "carpentry-first",
+      "actualPredecessorSha256": "ad0da5b56538d91cde8edfde63d5aa5d9a064ee58b99bdb4f59b118f512e2eed",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "letters",
+      "variant": "rana-quiet",
+      "order": "cloth-first",
+      "actualPredecessorSha256": "ad0da5b56538d91cde8edfde63d5aa5d9a064ee58b99bdb4f59b118f512e2eed",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "letters",
+      "variant": "rana-quiet",
+      "order": "carpentry-first",
+      "actualPredecessorSha256": "ad0da5b56538d91cde8edfde63d5aa5d9a064ee58b99bdb4f59b118f512e2eed",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "beginner",
+      "variant": "sami-quiet",
+      "order": "cloth-first",
+      "actualPredecessorSha256": "e76f94c5763747e2329683f969e5461ce8236a6a9d9e0f1192280e140ab795ae",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "beginner",
+      "variant": "sami-quiet",
+      "order": "carpentry-first",
+      "actualPredecessorSha256": "e76f94c5763747e2329683f969e5461ce8236a6a9d9e0f1192280e140ab795ae",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "beginner",
+      "variant": "rana-quiet",
+      "order": "cloth-first",
+      "actualPredecessorSha256": "e76f94c5763747e2329683f969e5461ce8236a6a9d9e0f1192280e140ab795ae",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    },
+    {
+      "profile": "beginner",
+      "variant": "rana-quiet",
+      "order": "carpentry-first",
+      "actualPredecessorSha256": "e76f94c5763747e2329683f969e5461ce8236a6a9d9e0f1192280e140ab795ae",
+      "priorTaught": 478,
+      "priorTrials": 18,
+      "pages": 5,
+      "restores": 56,
+      "ticks": 3530,
+      "actualCarryDirections": {
+        "curtain": [
+          "up",
+          "down",
+          "right"
+        ],
+        "cover": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ],
+        "bench": [
+          "up",
+          "down",
+          "right"
+        ],
+        "shelf": [
+          "up",
+          "down",
+          "left",
+          "right"
+        ]
+      }
+    }
+  ],
+  "render": {
+    "folder": "docs/stills-mountain-shelter-work-current",
+    "states": 37,
+    "views": 154,
+    "protectedFiles": 11594,
+    "protectedChanged": [],
+    "nativeCompositionAndPlayerPoseFixtures": true,
+    "ownerVerdictsChanged": false,
+    "inspected": [
+      "six construction phones",
+      "current six whole-place studies",
+      "four carried-output phones",
+      "current quiet/dry finished phones",
+      "current court and curtain-install laptop studies"
+    ]
+  },
+  "scopedTests": {
+    "passed": 12,
+    "failed": 0,
+    "exitCode": 0,
+    "report": ".local/complete-game-evidence/mountain-shelter-work-current-tests.json",
+    "sha256": "887358912ce6ab876f579fc0df14b01423237e627fe9c2db8f15d8843f575a66"
+  },
+  "sourceHashes": {
+    "src/data/oasis/mountainShelterPlaces.js": "8c7dd3c7de31b394c5bb6a291636df9659f0c332fe3edabe6596b13b42c8f957",
+    "src/data/oasis/mountainShelterWork.js": "d491d1b5909f003e6b0c79b83ac325c4517f739326d2abf0905af6d874f84cd2",
+    "src/data/oasis/mountainShelterWorkCommands.js": "ab5146ffc809dd6c550219560d59bb0a3bc2e44c93800c6d1c0a3c38e4647e56",
+    "src/data/oasis/mountainShelterProjection.js": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71",
+    "src/data/oasis/mountainShelterCurriculum.js": "27cd00483a2a8e8e1b883c5aea91fd4fc2ad9c48beaeb4ca7778fe7cfd2d16c6",
+    "src/game/systems/MountainShelterWorkers.js": "4415e5163748ca8fc08be4523b726947c27589ccd746e5efe5126f04a7807fe7",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "scripts/mountain-shelter-construction.mjs": "603719d3cf34bb6789de69018f16b5f70b42984c514951cbc8b7af7775733bd2",
+    "scripts/mountain-shelter-work-exercise.mjs": "84ab488d755f622b201236e9ae4650cd0308a25530e4183507e1e141ef04a488",
+    "scripts/verify-mountain-shelter-work.mjs": "70650372a4a676d0babc869b906b829478aba7f332cded45437f657e7b6e5e83",
+    "scripts/build-mountain-shelter-assets.py": "d395aa9867f98e9cfa2233cf13f92444f37e52b120f4bd2457254f0b54c46308",
+    "scripts/study-mountain-shelter.py": "8324eb9e1dbcab82678118337b07deefd4bc8128067e18d01c570a844e137ae6",
+    "docs/complete-game/mountain-shelter-content-draft.json": "9e7f8c666451e5ee6ec03cc8ebcf12b2079c6a71713c50614492054b125ea00e"
+  },
+  "retainedRawEvidence": {
+    "source": {
+      "path": ".local/complete-game-evidence/mountain-shelter-work-current-source.json",
+      "sha256": "80f837afe3ef922c6249f30f72b1e21bd023d58a83cbd9f5f5153ac88d9ad779"
+    },
+    "render": {
+      "path": "docs/stills-mountain-shelter-work-current/construction.json",
+      "sha256": "40234ef86221ccb6459bff5572bd511a6899f5f20dca8562f436c67336410976"
+    }
+  },
+  "correctedAttempts": [
+    "Construction rejected a spawn on Rana’s occupied square; spawn moved to the adjacent clear square.",
+    "The first direction assertion required every carry route to turn left. It was narrowed to actual route observations, with the unobserved directions tested as explicit pose fixtures.",
+    "Scene inspection moved the court frame lower into the camera and kept the installed cover red to match the carried piece."
+  ],
+  "humanOwnerLanguageVoiceReview": "pending",
+  "releaseReady": false,
+  "next": "Author the full conversation/readings/returns/discovery/personal story and isolated demo chapters, then root/public saves and player/audio/trial integration, actual normal/demo Firefox journeys and earlier-world returns."
+}

@@ -1,0 +1,759 @@
+{
+  "status": "Exact-source unregistered noun selections. Qualified/native review remains pending. No runtime maps, words, audio, trials or pages are added.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki, local SOURCE.txt.",
+  "purpose": "Shelter Workshop: hear two different requests, reserve finite cloth and timber, prepare two places, test the actual requested conditions, correct a mistaken assignment and promise a later return. Fictional repair work is not building or safety instruction.",
+  "existingDefinitionBaseline": 478,
+  "newDefinitions": 26,
+  "coreWords": [
+    "minshar",
+    "saqf",
+    "tathbit",
+    "raf",
+    "haml",
+    "rabt",
+    "fahs",
+    "ataba",
+    "sitar",
+    "wisada",
+    "battaniya",
+    "dif",
+    "dajij",
+    "khiyata",
+    "haja",
+    "raha",
+    "shart",
+    "waad",
+    "ghadan",
+    "malja"
+  ],
+  "regionalReuse": [
+    "lawh",
+    "mismar",
+    "mitraqa",
+    "qumash",
+    "khayt",
+    "ibra",
+    "ruqaa",
+    "shaqq",
+    "khashab",
+    "habl",
+    "hudu",
+    "waqt"
+  ],
+  "existingReuseForms": {
+    "haja": {
+      "ar": "حَاجَةٌ",
+      "en": "need"
+    },
+    "raha": {
+      "ar": "رَاحَةٌ",
+      "en": "rest"
+    },
+    "shart": {
+      "ar": "شَرْطٌ",
+      "en": "condition"
+    },
+    "waad": {
+      "ar": "وَعْدٌ",
+      "en": "promise"
+    },
+    "ghadan": {
+      "ar": "غَدًا",
+      "en": "tomorrow"
+    },
+    "malja": {
+      "ar": "مَلْجَأٌ",
+      "en": "shelter"
+    },
+    "lawh": {
+      "ar": "لَوْحٌ",
+      "en": "plank"
+    },
+    "mismar": {
+      "ar": "مِسْمَارٌ",
+      "en": "nail"
+    },
+    "mitraqa": {
+      "ar": "مِطْرَقَةٌ",
+      "en": "hammer"
+    },
+    "qumash": {
+      "ar": "قُمَاشٌ",
+      "en": "cloth"
+    },
+    "khayt": {
+      "ar": "خَيْطٌ",
+      "en": "thread"
+    },
+    "ibra": {
+      "ar": "إِبْرَةٌ",
+      "en": "needle"
+    },
+    "ruqaa": {
+      "ar": "رُقْعَةٌ",
+      "en": "patch"
+    },
+    "shaqq": {
+      "ar": "شَقٌّ",
+      "en": "crack"
+    },
+    "khashab": {
+      "ar": "خَشَبٌ",
+      "en": "wood"
+    },
+    "habl": {
+      "ar": "حَبْلٌ",
+      "en": "rope"
+    },
+    "hudu": {
+      "ar": "هُدُوءٌ",
+      "en": "calm"
+    },
+    "waqt": {
+      "ar": "وَقْتٌ",
+      "en": "time"
+    }
+  },
+  "mountainUnionBefore": 104,
+  "mountainUnionWithDraft": 141,
+  "mountainNewDefinitionsBefore": 75,
+  "mountainNewDefinitionsWithDraft": 101,
+  "remainingMountainNewDefinitionAllowance": 39,
+  "overlapMethod": "Stable ID and NFD-stripped unvowelled lemma compared against all 478 current definitions and all selected new forms; no overlap. Homographs are selected by exact dictionary line and sense.",
+  "words": {
+    "minshar": {
+      "ar": "مِنْشَارٌ",
+      "tr": "minšārun",
+      "en": "saw",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "منشار",
+        "partOfSpeech": "noun",
+        "sourceLine": 5652,
+        "rawLineSha256": "90f996733762c035e36856a4bfdfd72860386c3f977c67c430ead745874a568f",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "saw"
+        ],
+        "inspectedForm": "مِنْشَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "saqf": {
+      "ar": "سَقْفٌ",
+      "tr": "saqfun",
+      "en": "roof",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "سقف",
+        "partOfSpeech": "noun",
+        "sourceLine": 3917,
+        "rawLineSha256": "6674e8533763d60ad81fbb7c71ddc69939239a8e5e422222c705e5e257208ad3",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "roof"
+        ],
+        "inspectedForm": "سَقْفٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "tathbit": {
+      "ar": "تَثْبِيتٌ",
+      "tr": "taṯbītun",
+      "en": "fixing",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "تثبيت",
+        "partOfSpeech": "noun",
+        "sourceLine": 72879,
+        "rawLineSha256": "90d0600225fb3061704c0f3a2a8a5eaa47ddb23efd6d06894c55b2c0087c5058",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "stabilization, fixing"
+        ],
+        "inspectedForm": "تَثْبِيتٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "raf": {
+      "ar": "رَفْعٌ",
+      "tr": "rafʕun",
+      "en": "lifting",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "رفع",
+        "partOfSpeech": "noun",
+        "sourceLine": 3511,
+        "rawLineSha256": "d7c0936700aaab18539b602e601e5466bc4f1b88171fb04b4e8bf32a52dab756",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "lifting, hoisting"
+        ],
+        "inspectedForm": "رَفْعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "haml": {
+      "ar": "حَمْلٌ",
+      "tr": "ḥamlun",
+      "en": "carrying",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حمل",
+        "partOfSpeech": "noun",
+        "sourceLine": 4018,
+        "rawLineSha256": "d895f763534543eb33377905519e6ec64c5b95185b542992e7a8ff9955029111",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "carrying"
+        ],
+        "inspectedForm": "حَمْلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "rabt": {
+      "ar": "رَبْطٌ",
+      "tr": "rabṭun",
+      "en": "tying",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ربط",
+        "partOfSpeech": "noun",
+        "sourceLine": 6565,
+        "rawLineSha256": "4ad0455360d2a7f7cc26b5254d89f43ea7ace1b5eb46716782d49bd9edbc17f2",
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "tying"
+        ],
+        "inspectedForm": "رَبْطٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "fahs": {
+      "ar": "فَحْصٌ",
+      "tr": "faḥṣun",
+      "en": "examination",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "فحص",
+        "partOfSpeech": "noun",
+        "sourceLine": 67143,
+        "rawLineSha256": "87d43e31b711bc1788b664d8db4760bf147babc8c235c1f6d01b23cc37f84760",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "examination, investigation"
+        ],
+        "inspectedForm": "فَحْصٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "ataba": {
+      "ar": "عَتَبَةٌ",
+      "tr": "ʕatabatun",
+      "en": "threshold",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عتبة",
+        "partOfSpeech": "noun",
+        "sourceLine": 66696,
+        "rawLineSha256": "82097968c799e473e343e11dd47907dce07e73c4bf2e00c8dbc81dee996d0f37",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "threshold, doorsill"
+        ],
+        "inspectedForm": "عَتَبَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "sitar": {
+      "ar": "سِتَارٌ",
+      "tr": "sitārun",
+      "en": "curtain",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ستار",
+        "partOfSpeech": "noun",
+        "sourceLine": 61524,
+        "rawLineSha256": "ae57d20ca3ae5fb45a9f3bd631cb3b4ac660d8096d4e4c3eb6fbdd959f427512",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "veil; screen; curtain"
+        ],
+        "inspectedForm": "سِتَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "wisada": {
+      "ar": "وِسَادَةٌ",
+      "tr": "wisādatun",
+      "en": "cushion",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "وسادة",
+        "partOfSpeech": "noun",
+        "sourceLine": 14973,
+        "rawLineSha256": "d43105714c181001bb46aa990367bf4738023c86ad8dbab89efc0bd9f82bc18a",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "pillow, cushion, bolster"
+        ],
+        "inspectedForm": "وِسَادَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "battaniya": {
+      "ar": "بَطَّانِيَّةٌ",
+      "tr": "baṭṭāniyyatun",
+      "en": "blanket",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "بطانية",
+        "partOfSpeech": "noun",
+        "sourceLine": 5653,
+        "rawLineSha256": "66b408ea46e48bac8a6ccd7051edc41fc8c525c1ffed232d70ed471b9ff019dd",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "blanket"
+        ],
+        "inspectedForm": "بَطَّانِيَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "dif": {
+      "ar": "دِفْءٌ",
+      "tr": "difʔun",
+      "en": "warmth",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "دفء",
+        "partOfSpeech": "noun",
+        "sourceLine": 67742,
+        "rawLineSha256": "ceccee68b4579d85c96c3b6fb46efa23d376afd436dc3cac888f6b1d0891981c",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "warmth, warmness"
+        ],
+        "inspectedForm": "دِفْءٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "dajij": {
+      "ar": "ضَجِيجٌ",
+      "tr": "ḍajījun",
+      "en": "noise",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ضجيج",
+        "partOfSpeech": "noun",
+        "sourceLine": 69646,
+        "rawLineSha256": "0d4f32b2da8202d2d41fb9a486c5c7509692917ad1c7e32eb23eecffe524e7ce",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "noise, clamor, tumult"
+        ],
+        "inspectedForm": "ضَجِيجٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "khiyata": {
+      "ar": "خِيَاطَةٌ",
+      "tr": "ḵiyāṭatun",
+      "en": "sewing",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "خياطة",
+        "partOfSpeech": "noun",
+        "sourceLine": 74470,
+        "rawLineSha256": "a3aaf66e0f594cf945f42ed7fff296c5eb1a9155162bd6612b788d6df6420de1",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "sewing, tailoring, dressmaking"
+        ],
+        "inspectedForm": "خِيَاطَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "firash": {
+      "ar": "فِرَاشٌ",
+      "tr": "firāšun",
+      "en": "mattress",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "فراش",
+        "partOfSpeech": "noun",
+        "sourceLine": 533,
+        "rawLineSha256": "0a143d8bae487c878940b08f5a6d4fbad4af912bb2316ff4b7f118c83fa986d6",
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "mattress, bed"
+        ],
+        "inspectedForm": "فِرَاشٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "jidar": {
+      "ar": "جِدَارٌ",
+      "tr": "jidārun",
+      "en": "wall",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "جدار",
+        "partOfSpeech": "noun",
+        "sourceLine": 3937,
+        "rawLineSha256": "98bf291267bb07f7acac93d677733030bf5a3f7e43a0ee0e99d0b37fffcc3bfb",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "wall (division in a building)"
+        ],
+        "inspectedForm": "جِدَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "qufl": {
+      "ar": "قُفْلٌ",
+      "tr": "quflun",
+      "en": "lock",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "قفل",
+        "partOfSpeech": "noun",
+        "sourceLine": 1790,
+        "rawLineSha256": "dfca524a9bed5a157d2c450d20e672d2c1a804e32c2925f964a6cd018ee0a7dd",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "lock, bolt"
+        ],
+        "inspectedForm": "قُفْلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "fath": {
+      "ar": "فَتْحٌ",
+      "tr": "fatḥun",
+      "en": "opening",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "فتح",
+        "partOfSpeech": "noun",
+        "sourceLine": 3785,
+        "rawLineSha256": "a150a5bb725a51c8c9aa3ce5482b20351ba177f3351727dfc9ea62a7bd188b52",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "opening"
+        ],
+        "inspectedForm": "فَتْحٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "daf": {
+      "ar": "دَفْعٌ",
+      "tr": "dafʕun",
+      "en": "push",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "دفع",
+        "partOfSpeech": "noun",
+        "sourceLine": 6744,
+        "rawLineSha256": "a0def9ba88c2e7578d22f1b54185355ff3ab168b192302f91045b514eea8f2b5",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "push"
+        ],
+        "inspectedForm": "دَفْعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "aman": {
+      "ar": "أَمَانٌ",
+      "tr": "ʔamānun",
+      "en": "safety",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "أمان",
+        "partOfSpeech": "noun",
+        "sourceLine": 8683,
+        "rawLineSha256": "53a0ade52cb1e2107a199631f548ecba1620464706e8fcb2c83f75f86765124c",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "security, safety, peace"
+        ],
+        "inspectedForm": "أَمَانٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "ikhtibar": {
+      "ar": "اِخْتِبَارٌ",
+      "tr": "iḵtibārun",
+      "en": "test",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "اختبار",
+        "partOfSpeech": "noun",
+        "sourceLine": 10446,
+        "rawLineSha256": "988ba703f0b824a7f56ac6827be9a7429955eee75d337aea4bb1ed8406998971",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "test"
+        ],
+        "inspectedForm": "اِخْتِبَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "sukun": {
+      "ar": "سُكُونٌ",
+      "tr": "sukūnun",
+      "en": "quiet",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "سكون",
+        "partOfSpeech": "noun",
+        "sourceLine": 10972,
+        "rawLineSha256": "d6964f1fda853fe802637420b3a8325b71446c4cea68a6a1d2853a2a3378d023",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "quiet, rest, quietude"
+        ],
+        "inspectedForm": "سُكُونٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "tayya": {
+      "ar": "طَيَّةٌ",
+      "tr": "ṭayyatun",
+      "en": "fold",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "طية",
+        "partOfSpeech": "noun",
+        "sourceLine": 63974,
+        "rawLineSha256": "10f4099be30781e72558ebf34338d308587c49d1f7aef7a7f98e6cc062f3334d",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "fold, flap, flexure"
+        ],
+        "inspectedForm": "طَيَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "hafa": {
+      "ar": "حَافَةٌ",
+      "tr": "ḥāfatun",
+      "en": "edge",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حافة",
+        "partOfSpeech": "noun",
+        "sourceLine": 65910,
+        "rawLineSha256": "c5573c4b527368b18829a47e726ec455a016fb35b5b67f39ddb722b3eaf3a972",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "edge, border"
+        ],
+        "inspectedForm": "حَافَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "matana": {
+      "ar": "مَتَانَةٌ",
+      "tr": "matānatun",
+      "en": "sturdiness",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "متانة",
+        "partOfSpeech": "noun",
+        "sourceLine": 66671,
+        "rawLineSha256": "a3541eea3591fa022d2a938230b6b371cb813128835ff2b3234ff3236c777db7",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "sturdiness"
+        ],
+        "inspectedForm": "مَتَانَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "hasir": {
+      "ar": "حَصِيرٌ",
+      "tr": "ḥaṣīrun",
+      "en": "mat",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حصير",
+        "partOfSpeech": "noun",
+        "sourceLine": 67496,
+        "rawLineSha256": "6983c8820db389a1c9da4d2e9ae655c94eb209df8e379b582679126a14110c8a",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "mat"
+        ],
+        "inspectedForm": "حَصِيرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    }
+  }
+}
