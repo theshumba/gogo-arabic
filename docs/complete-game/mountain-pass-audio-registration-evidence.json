@@ -1,0 +1,27 @@
+{
+  "checkpoint": "Pass development clips copied into the game asset directory with an unimported overlay. Playback integration remains pending.",
+  "copiedNewWordClips": 39,
+  "copiedNewModelClips": 75,
+  "familiarEarlierClipsReused": 31,
+  "totalPreparedClips": 145,
+  "currentCopiedAndReusedBytesExact": true,
+  "olderFilesUnchangedDuringInitialRegistration": 3591,
+  "isolatedFirefoxDecodedAndEnded": 145,
+  "mainAudioServiceImportsPass": false,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "sourceHashes": {
+    "scripts/register-mountain-pass-audio.mjs": "8140af8be36f4effc62460fc51242748c0e8c02845bb8eb834fac1db5a8f1077",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/data/oasis/mountainPassCurriculum.js": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
+    "src/data/oasis/mountainPassLines.js": "9e42024ef2199bca2a2767315537686255cfbd8ba441ba1b3424b66a6301d240"
+  },
+  "retainedProofHashes": {
+    ".local/complete-game-evidence/mountain-pass-development-audio/manifest.json": "6dd6b6476fb4c0d54c82e1153e8c8a34212d79c52d2f60bfb3d201ceded826a2",
+    ".local/complete-game-evidence/mountain-pass-development-audio-firefox.json": "8541971e6325a45e4d8cf370b6fb51ab7b59b5ceaf86056a26f040f91a9ae316",
+    ".local/complete-game-evidence/mountain-pass-audio-registration.log": "a7f8a1f686ea8e0ccd1049d80acbe79deaeba5b19f6f2e3d171ee99b1b0e2621"
+  },
+  "nativeHumanRecording": false,
+  "qualifiedNativeReview": "pending",
+  "releaseReady": false
+}

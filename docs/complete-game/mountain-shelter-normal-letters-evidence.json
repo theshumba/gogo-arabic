@@ -57,10 +57,12 @@
           "to": "mountainroad"
         }
       ],
-      "actualTrialCheckpointSha256": "79363f6c50e41d3a4b49ec9e26f598b71869cb969652b73f4dbed4463fd7c15d"
+      "actualTrialCheckpointSha256": "ede0fee5f18ebf57ffad0a6321de1c066303dadf0117aee418a5f3456be11e68"
     }
   ],
   "sourceHashes": {
+    "src/data/opening/questionChoices.js": "1d2a2c220396d7329c391ccb3d65a4671986d3b6da2f321595ad43ac11937fc4",
+    "src/components/Opening/OpeningLesson.jsx": "2a2f114f2b430913dc7df95e05952daebf46e94c4d5b8785fffd347653f4a01a",
     "src/data/oasis/mountainShelterWork.js": "d491d1b5909f003e6b0c79b83ac325c4517f739326d2abf0905af6d874f84cd2",
     "src/data/oasis/mountainShelterWorkCommands.js": "ab5146ffc809dd6c550219560d59bb0a3bc2e44c93800c6d1c0a3c38e4647e56",
     "src/data/oasis/mountainShelter.js": "4d1aeb18053faa69d377b1f72751ad41a6a753e527aec9083b988cb211ec0863",
@@ -80,7 +82,7 @@
     "src/data/oasis/mountainShelterProjection.js": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71",
     "src/data/oasis/mountainShelterCommands.js": "20587ede39e284f7d2bce1b8426516c130d4dcef8d588cdd9d647058601e3a1f",
     "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
-    "scripts/verify-mountain-shelter.mjs": "9cf7f75a46b3a7b92ead4bc4e346cba2a77e59c358b4481019fde1ce4a025c09",
+    "scripts/verify-mountain-shelter.mjs": "b409b1cf12ccd3577fb27fa04bfaf14382cb6117ec411844a7ab8f65e7321961",
     "scripts/mountain-shelter-normal-journey.mjs": "b2ee694a1f5b1e44ca8611fadf9a7572ff6e6aaebe195e592d66f64df71c92ee",
     "scripts/mountain-shelter-art-fault-server.mjs": "589d2553c9e9c5fdb41a69ad3fa654ff1900c40bfa526034ae6af056664a2da7",
     "scripts/record-mountain-shelter-normal.mjs": "e3cfeb163ab9ed86072f9b1efc27787891a6248694e6ab39ae5cb6743f669f9e"
@@ -88,12 +90,12 @@
   "publicReceiptSha256": "fe8784846cc24133b58aec234e7c5e5974567f33a622af8932170046d105b0db",
   "compiledBuild": "4a1a4597d61d",
   "rawEvidenceSha256": {
-    "gogo-mountain-shelter-letters/result.json": "a8882f9b7963f10ff7864f5e94ca358586bdf9c09d24ed913ee6c0c9c5faf566",
-    "gogo-mountain-shelter-letters/trial-state.json": "79363f6c50e41d3a4b49ec9e26f598b71869cb969652b73f4dbed4463fd7c15d",
-    "gogo-mountain-shelter-letters/taught-state.json": "cfeff7cf2746e0965ed01d160731dd0d6ee5de2c5a6762ac74e23ab4e8a1cb27",
-    "gogo-mountain-shelter-letters/http-art-fault.json": "eea8510e449870284b7d2ff0fa65c4ee5bd9727876c46f1e14ee7243f24e997c",
-    "gogo-mountain-shelter-letters/earlier-camp-world-return/result.json": "7c988eb1ada4d01dfeeed87571fadb3fe252395cfa9289173f8c59acac1144de",
-    "gogo-mountain-shelter-letters/earlier-camp-world-return/state.json": "146ec9288e3e01bfa385470e70f87c3781b710390cdf5a11237a46c1b11d6a27"
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/result.json": "784f9c5e2f970f7faa025687241182db7050bf0fb7319aa49e5cdbdadbc1f8ee",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/trial-state.json": "ede0fee5f18ebf57ffad0a6321de1c066303dadf0117aee418a5f3456be11e68",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/taught-state.json": "58db84b20b7bc2c08e76ffaae7d63e5543d792812b046ee41a8f41dc0605bc27",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/http-art-fault.json": "eea8510e449870284b7d2ff0fa65c4ee5bd9727876c46f1e14ee7243f24e997c",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/earlier-camp-world-return/result.json": "88b7ff7db1166cbe00238a113b763bb9234c96bfd4399a9a206360753424b41f",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-shelter-letters/earlier-camp-world-return/state.json": "4303baef117c665ea2f1d64934738dce126b5ddf30aff617d365f5242916b14f"
   },
   "acceptance": {
     "acceptedDistricts": 34,
@@ -105,10 +107,14 @@
   },
   "fixtures": "Same-profile accepted Weather saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and both finite repair routines execute normally. Actual development-clip decoding and owner-demo chapters/skips are separate compiled proofs.",
   "pending": [
+    "Fresh compiled public chapter/skip proof must include the repaired shared choice and component hashes.",
+    "The retained public receipt is historical. Rebuilt public chapter/skip proofs are required before full district acceptance.",
     "Remaining actual same-profile normal journeys and earlier Camp-world returns before Shelter district acceptance",
     "Qualified/native Arabic and voice review",
     "Owner scene judgement and learner/device/controller/offline/duration/retention/transfer checks",
     "The remaining 14 districts, beginning with Shelter normal acceptance, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements"
   ],
-  "releaseReady": false
+  "releaseReady": false,
+  "compiledSharedChoiceDependenciesCurrent": false,
+  "compiledPublicSourcesCurrent": false
 }

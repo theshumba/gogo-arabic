@@ -2260,3 +2260,14 @@ Pass's thirty-nine nouns gain distinct teaching diagrams and short explanations 
 Thirty-one familiar Weather and Shelter recordings keep their original bytes. Thirty-nine noun clips and seventy-five new model clips use the installed local development voice. The first empty sandbox WAV is rejected. The approved retry supplies nonempty samples, and all 145 isolated clips decode and end in disposable Firefox. No production media or owner record changes. These are still development voices, awaiting native review and player registration.
 
 Where the story stands: reader and beginner Shelter/Camp routes pass, the letter-aware route is active, and rebuilt public chapter/skip evidence remains required. Pass has source story/demo, trial preparation and contextual teaching/audio preparation, with main saves and player integration ahead. Counts remain 34 districts, five pages and 34 major pieces plus the wider scope. The entire game stays active, local and unpublished.
+
+
+## 217. Three Shelter routes and the right preview path
+
+The repaired letter-aware Shelter journey finishes, followed by its real Camp return and reload. All three current profiles now retain the earlier learning and five pages on matching source. The two bays are checked separately, the finite repair work produces all four carried pieces, and the strict word trial keeps its original rules. The current dry-bay phone is inspected. The controlled voice and recall fixtures remain explicit; these journeys do not stand in for human language assessment.
+
+The rebuilt demo first stops at a blank title. Firefox finds actual missing script requests: the files were built for the root path while the local preview expects the Pages path. The rejected proof stays intact. An explicitly corrected build preserves the six owner-mixed files and starts the chapter run again. It plays all 111 Shelter clips and continues the public chapters, with the complete chapter and skip results still pending.
+
+Pass's new development recordings move into the game asset directory. Familiar Weather and Shelter models keep their exact earlier bytes without duplicate copies. The audio overlay is still unimported, and the prepared root/save and contextual teaching changes remain separate until current Shelter acceptance is collected. The Departure screen source is prepared around the existing conversations and three independent rehearsal checks, without counting it as playable. Native recording, review and the whole remaining game still follow.
+
+Where the story stands: all three repaired Shelter/Camp routes pass, the corrected public chapter run is active, and current skips still precede district acceptance. Pass has prepared story, demo, teaching and media, with main saves and player integration ahead. Counts remain 34 districts, five pages and 34 major pieces plus the wider scope. The entire game stays active, local and unpublished.
