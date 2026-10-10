@@ -28,7 +28,7 @@ try{
   await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset Weather',exact:true}).click();await ready();
   // The public welcome preset selects the authored situation and order only. No later step is jumped.
   await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByLabel('Weather moment',{exact:true}).selectOption('welcome');await page.getByLabel('Observation side',{exact:true}).selectOption(variant);await page.getByLabel('Weather work order',{exact:true}).selectOption(order);await page.getByRole('button',{name:'Enter Weather moment',exact:true}).click();await ready();
-  const steps=[],reloads=[];let compared=false;
+  const steps=[],reloads=[];let compared=false,activePerson=null;
   for(const id of weatherTalkOrder(order)){
    let s=await entry();
    if(s.phase==='working'){
@@ -37,8 +37,8 @@ try{
    }
    let c=mountainWeatherConversation(s);
    if(!c){if(await dialog().isVisible())await back();const next=mountainWeatherConversation({...s,phase:id+'-talk'});assert(next,s.phase);await world.travel(next.map);await world.approach(next.person,true);await dialog().locator('[data-weather-meet="'+next.person+'"]').click();c=mountainWeatherConversation(await entry());}
-   else if(!await dialog().isVisible())await world.approach(c.person,true);
-   assert.equal(c.id,id);
+   else if(!await dialog().isVisible()||activePerson!==c.person){if(await dialog().isVisible())await back();await world.travel(c.map);await world.approach(c.person,true);}
+   activePerson=c.person;assert.equal(c.id,id);
    if(id==='welcome'&&variant==='east-wet'&&order==='messenger-first'){
     await click('Hear Nadir');await click('Hear reply model 1');await click('Hear reply model 2');await dialog().locator('[data-weather-reply="'+c.turns[0].answer+'"]').click();await page.waitForFunction(()=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).oasisJourney).mountainWeather.turn===1);const partial=await entry();await back();await page.reload();await ready();assert.deepEqual(await entry(),partial);await world.approach(c.person,true);reloads.push({during:id,turn:1,skipThenContinueFromAnsweredTurn:true});
    }

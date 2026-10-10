@@ -1189,7 +1189,7 @@
         "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
-        "status": "Registered six places, twelve development definitions, six cast rows, 87 development clips, strict trial and player/demo controls. Public chapter replay running; complete normal/public journeys pending.",
+        "status": "Registered player connection, all 72 compiled public chapter probes and four consecutive public demo skip routes accepted. Three normal continuations and earlier-world returns remain required.",
         "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
         "newNounCandidates": 12,
         "coreEarlierReuses": 8,
@@ -1205,7 +1205,7 @@
           "trials": 1,
           "pages": 0
         },
-        "next": "Complete actual public chapter and four skip routes, then all three same-profile normal continuations and earlier-world returns. Continue Shelter Workshop, Pass Departure, sixth scholar/page and the entire remaining game.",
+        "next": "Complete three same-profile normal Weather journeys, physical entry/return and earlier-world returns, strict teaching/recall/trial and actual recovery. Then Shelter Workshop, Pass Departure, sixth scholar/page and the entire remaining game.",
         "brief": "docs/complete-game/mountain-weather-next-addition.md",
         "correctedMountainNewDefinitionBudget": 140,
         "currentRegisteredMountainNewDefinitions": 75,
@@ -1251,7 +1251,21 @@
         "playerConnectionEvidence": "docs/complete-game/mountain-weather-player-connection-evidence.json",
         "registeredStaticViews": 244,
         "inspectedRegisteredViews": 6,
-        "earlierCastPixelsPreserved": true
+        "earlierCastPixelsPreserved": true,
+        "compiledChapterProbes": 72,
+        "compiledCorrectReplies": 140,
+        "compiledRepetitionRequests": 12,
+        "compiledIndependentConversationSkips": 56,
+        "compiledDecodedEndedClips": 87,
+        "actualPublicDemoBackupExportAndRestore": true,
+        "normalWebStorageAndIndexedDbExact": true,
+        "completePublicSkipRoutes": 4,
+        "normalBrowserJourneys": 0,
+        "publicSkipJob": 21822,
+        "districtAcceptedControlledLocally": false,
+        "publicSkipStepsPerRoute": 16,
+        "publicBrowserJourneys": 4,
+        "publicSkipJobExit": 0
       }
     },
     {
@@ -7866,7 +7880,7 @@
     "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "1515 local development model/word entries. Weather adds 87 separate clips, with current compiled Firefox media decoding accepted during the running chapter probe. Qualified/native voice review remains pending.",
+    "modelVoice": "1515 local development model/word entries. Weather adds 87 separate clips, all decoded and ended in the accepted compiled Firefox chapter probe. Qualified/native voice review remains pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",

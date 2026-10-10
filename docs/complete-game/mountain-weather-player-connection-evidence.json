@@ -21,11 +21,11 @@
     "public/assets/opening/people.png",
     "public/assets/opening/placements.json"
   ],
-  "publicBrowserJourneys": 0,
+  "publicBrowserJourneys": 4,
   "normalBrowserJourneys": 0,
   "languageVoiceAndOwnerReview": "pending",
   "releaseReady": false,
-  "basis": "Current production source and generated pixels; no normal or public Weather journey acceptance yet.",
+  "basis": "Current production source/pixels, accepted compiled Firefox chapters/media/public backup, and four sequential public demo skip routes. Complete normal Weather journeys remain pending.",
   "registeredViews": {
     "registeredMaps": 212,
     "states": 79,
@@ -55,14 +55,166 @@
     "Initial full regression: 7035 passed, 28 failed, 11 existing skips. Old registry totals and a transient Arrival suite were retained.",
     "Second regression: 7071 passed, one failed old map total, 11 existing skips.",
     "Original registered-pixel check ran after the JavaScript builder reset the sheet to eight rows, before the native asset builder. The complete sequential build now preserves all 192 previous rows.",
-    "Initial compiled Firefox start failed because root-built chunks were served under the Pages prefix. Correct Pages build and fresh disposable replay pending."
+    "Initial compiled Firefox start failed because root-built chunks were served under the Pages prefix. Correct Pages build and fresh disposable replay pending.",
+    "First complete skip route stops at plan-clarify: the driver leaves Husam\u2019s panel open although the next clarification belongs to Nadir on the ridge. The driver now travels when the active conversation person changes; game source is unchanged. The rejected run remains separate."
   ],
   "build": {
     "version": "0939a6aa98b0",
     "precacheFiles": 5287,
     "pagesBase": "/gogo-arabic/",
     "publicChapterJob": 75764,
-    "status": "running, no acceptance inferred"
+    "status": "Compiled public chapter probes and four sequential public demo skip routes accepted. All three normal continuations remain required.",
+    "publicChapterExit": 0,
+    "publicSkipJob": 21822,
+    "publicSkipExit": 0
   },
-  "next": "Complete actual public chapter/skip routes and all three same-profile normal continuations, with earlier-world returns. Then Shelter Workshop, Pass Departure, sixth scholar/page and the whole remaining game."
+  "next": "Complete all three same-profile normal Weather continuations, physical Hearth entry/return, earlier-world returns, teaching, delayed recall, strict trial, save and art-failure recovery. Then Shelter Workshop, Pass Departure, sixth scholar/page and every remaining whole-game requirement.",
+  "publicCompiledChapterProof": {
+    "browser": "Firefox",
+    "build": "0939a6aa98b0",
+    "chapters": 72,
+    "correctReplies": 140,
+    "repetitionRequests": 12,
+    "independentConversationSkips": 56,
+    "decodedEndedDevelopmentClips": 87,
+    "normalLocalStorageAndIndexedDbExact": true,
+    "actualPublicDemoBackupExportAndRestore": true,
+    "developmentHooksAbsent": true,
+    "earlierJourneyLeavesExact": true,
+    "scopedResetExact": true,
+    "pageErrors": [],
+    "failedRequests": [],
+    "missingTextures": [],
+    "sourceHashes": {
+      "scripts/verify-mountain-weather-build.mjs": "a78daf99149891113441644928e91ad4539bba26c6b52846257397251d24d9a0",
+      "scripts/bedouin-stories-public-helpers.mjs": "d9519e4ddd746b080669fde197843fae2479112e24e972a659d010bd88c27e13",
+      "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+      "src/components/Opening/MountainWeatherMoment.jsx": "01dcc02f9fb104b279793495198df34ce129b97d17a8db4a1d1a6b86fa0fddab",
+      "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+      "src/components/Opening/OpeningWorld.jsx": "f1d94b3e56d644b859c609d69fac97f090b30a16f66f17b52f01b804b6e9345f",
+      "src/game/scenes/OpeningScene.js": "a0ccdb39b9fdbb6c0ec9d78d0a343677059e11b8c8de40b1d5533d154f10a153",
+      "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+      "src/data/opening/placements.js": "cef6bbb518300711af441808b8c8362c5ab88838d20dae8b52a260ce13a81fa9",
+      "src/data/oasis/roadCurriculum.js": "522144b58a704d00f12e86b799a0f3b171b13c7bad3f8600f5b3e0c948ccb66b",
+      "src/data/oasis/districtTrials.js": "bc95514ba54ed979965ab866c0411d963b192688ca909428664231d9bd6ea33f",
+      "src/store/slices/oasisJourneySlice.js": "b8c131a621f20afb7a8c02fcd02fc96351c6c881ac220459a1058a715f6cddd9",
+      "src/store/slices/demoSlice.js": "84ab6b0cda01a1e2f61c636b14449303d6fa99d8d6fb284f6270d37f390de27b",
+      "src/services/openingAudio.js": "75c62e4842940ee12dc52aa37c1240bda8c4aa4979177152fe2e2c732631ea08",
+      "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a",
+      "src/data/oasis/mountainWeatherProjection.js": "50c7ded3572e59f00538143ac14d2960ff3d86ea56871feccaa1547d35932ed2",
+      "src/game/systems/MountainWeatherWorkers.js": "0de48e106fc73743658d6263badc6fa958ee72640097d3feacb743c894404bc2"
+    },
+    "actualHearthPredecessorSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+    "rawResultSha256": "1c189ccbb989338d9d7a68b0e83efea51677b014f36b25f5147fb0af75ea7374",
+    "inspectedCompiledPhones": [
+      "east-wet messenger-first welcome",
+      "west-wet messenger-first work-ready"
+    ],
+    "limits": "Authored demo chapter probes, actual public controls and decoded accelerated development media. These probes do not establish a complete normal or demo journey. Real learner outcomes, qualified language/voice, owner scene, offline/device/controller/duration and transfer work remain pending."
+  },
+  "completePublicSkipRoutes": 4,
+  "fullSequentialPublicDemo": {
+    "browser": "Firefox",
+    "build": "0939a6aa98b0",
+    "routes": [
+      {
+        "variant": "east-wet",
+        "order": "messenger-first",
+        "steps": 16,
+        "reloads": [
+          {
+            "during": "welcome",
+            "turn": 1,
+            "skipThenContinueFromAnsweredTurn": true
+          },
+          {
+            "after": "comparison",
+            "observationAccountExact": true
+          },
+          {
+            "after": "correction",
+            "retainedCorrectionExact": true
+          }
+        ],
+        "twoNotesAndTwoReturnedVessels": true,
+        "olderExpectationAndCorrectionRetained": true,
+        "earlierJourneysExact": true,
+        "normalStoresExact": true
+      },
+      {
+        "variant": "east-wet",
+        "order": "observer-first",
+        "steps": 16,
+        "reloads": [
+          {
+            "after": "comparison",
+            "observationAccountExact": true
+          },
+          {
+            "after": "correction",
+            "retainedCorrectionExact": true
+          }
+        ],
+        "twoNotesAndTwoReturnedVessels": true,
+        "olderExpectationAndCorrectionRetained": true,
+        "earlierJourneysExact": true,
+        "normalStoresExact": true
+      },
+      {
+        "variant": "west-wet",
+        "order": "messenger-first",
+        "steps": 16,
+        "reloads": [
+          {
+            "after": "comparison",
+            "observationAccountExact": true
+          },
+          {
+            "after": "correction",
+            "retainedCorrectionExact": true
+          }
+        ],
+        "twoNotesAndTwoReturnedVessels": true,
+        "olderExpectationAndCorrectionRetained": true,
+        "earlierJourneysExact": true,
+        "normalStoresExact": true
+      },
+      {
+        "variant": "west-wet",
+        "order": "observer-first",
+        "steps": 16,
+        "reloads": [
+          {
+            "after": "comparison",
+            "observationAccountExact": true
+          },
+          {
+            "after": "correction",
+            "retainedCorrectionExact": true
+          }
+        ],
+        "twoNotesAndTwoReturnedVessels": true,
+        "olderExpectationAndCorrectionRetained": true,
+        "earlierJourneysExact": true,
+        "normalStoresExact": true
+      }
+    ],
+    "totalSkips": 64,
+    "scopedResetExact": true,
+    "sourceHashes": {
+      "scripts/verify-mountain-weather-public-skips.mjs": "2d4d4cddabb243613d46f6dcacaa74f327c43587989466f6cf197e5b41ef42a2",
+      "scripts/bedouin-stories-public-helpers.mjs": "d9519e4ddd746b080669fde197843fae2479112e24e972a659d010bd88c27e13",
+      "src/components/Opening/MountainWeatherMoment.jsx": "01dcc02f9fb104b279793495198df34ce129b97d17a8db4a1d1a6b86fa0fddab",
+      "src/components/Opening/OpeningWorld.jsx": "f1d94b3e56d644b859c609d69fac97f090b30a16f66f17b52f01b804b6e9345f",
+      "src/game/scenes/OpeningScene.js": "a0ccdb39b9fdbb6c0ec9d78d0a343677059e11b8c8de40b1d5533d154f10a153",
+      "src/data/oasis/mountainWeather.js": "bb8d1b001e7d03d949f2d547d6f994f1a0f9b7b45894d13d2bbb6664a3469bcd",
+      "src/store/slices/oasisJourneySlice.js": "b8c131a621f20afb7a8c02fcd02fc96351c6c881ac220459a1058a715f6cddd9",
+      "src/store/slices/demoSlice.js": "84ab6b0cda01a1e2f61c636b14449303d6fa99d8d6fb284f6270d37f390de27b"
+    },
+    "pageErrors": [],
+    "failedRequests": [],
+    "missingTextures": [],
+    "rawResultSha256": "46acf3762788d5b2115fa7c46e3caad1122bec79f6695dc1c1949f54dc253a86",
+    "limits": "Four sequential public demo skip routes from a selected authored welcome situation. Explicit work bypasses do not establish physically walked observation work or normal learning. Human scene, language, voice and learner outcomes remain pending."
+  }
 }
