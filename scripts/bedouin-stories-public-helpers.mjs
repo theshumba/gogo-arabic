@@ -1,3 +1,4 @@
+import {MOUNTAIN_WEATHER_IDS} from '../src/data/oasis/mountainWeatherPlaces.js';
 import {MOUNTAIN_HEARTH_IDS} from '../src/data/oasis/mountainHearthPlaces.js';
 import {MOUNTAIN_HEALER_IDS} from '../src/data/oasis/mountainHealerPlaces.js';
 import {MOUNTAIN_ARRIVAL_IDS} from '../src/data/oasis/mountainArrivalPlaces.js';
@@ -26,7 +27,7 @@ export function bedouinStoriesProduction(page, { interactionRetryMs = 60000 } = 
   }
   async function projector(map,position){
     const guide=await page.locator('[data-opening-guide]').boundingBox();
-    const inset=(BEDOUIN_WELCOME_IDS[map.id]||BEDOUIN_HERDS_IDS[map.id]||BEDOUIN_WEAVERS_IDS[map.id]||BEDOUIN_STORIES_IDS[map.id]||BEDOUIN_STARS_IDS[map.id]||BEDOUIN_DEPARTURE_IDS[map.id]||MOUNTAIN_HEARTH_IDS[map.id]||MOUNTAIN_ARRIVAL_IDS[map.id]||MOUNTAIN_HEALER_IDS[map.id])&&guide?Math.ceil(844-guide.y+12):0;
+    const inset=(BEDOUIN_WELCOME_IDS[map.id]||BEDOUIN_HERDS_IDS[map.id]||BEDOUIN_WEAVERS_IDS[map.id]||BEDOUIN_STORIES_IDS[map.id]||BEDOUIN_STARS_IDS[map.id]||BEDOUIN_DEPARTURE_IDS[map.id]||MOUNTAIN_WEATHER_IDS[map.id]||MOUNTAIN_HEARTH_IDS[map.id]||MOUNTAIN_ARRIVAL_IDS[map.id]||MOUNTAIN_HEALER_IDS[map.id])&&guide?Math.ceil(844-guide.y+12):0;
     const focus=openingCameraFocus(map,position,390,844,2,inset);
     return cell=>({x:195+(cell.x*16+8-focus.x)*2,y:422+(cell.y*16+8-focus.y)*2});
   }

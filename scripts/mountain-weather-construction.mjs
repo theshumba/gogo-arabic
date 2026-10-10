@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import {buildOpeningPlacements,OPENING_PLACEMENTS,OPENING_PLACE_IDS,openingBlocked} from '../src/data/opening/placements.js';
 import {MOUNTAIN_WEATHER_SPACES as spaces,MOUNTAIN_WEATHER_IDS as ids,MOUNTAIN_WEATHER_ART as assets,MOUNTAIN_WEATHER_CAST as cast} from '../src/data/oasis/mountainWeatherPlaces.js';
 export function mountainWeatherConstruction(){
- const full=buildOpeningPlacements({spaces,ids,assets,cast});
- assert(Object.keys(ids).every(id=>!OPENING_PLACE_IDS.includes(id)),'Weather remains unregistered');
+ const registered=Object.keys(ids).every(id=>OPENING_PLACE_IDS.includes(id));
+ assert(registered||Object.keys(ids).every(id=>!OPENING_PLACE_IDS.includes(id)),'Weather registration is atomic');
+ const full=registered?OPENING_PLACEMENTS:buildOpeningPlacements({spaces,ids,assets,cast});
  for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))assert.deepEqual(full.maps[id],map,'Preserve registered place '+id);
  const data={...full,maps:Object.fromEntries(Object.keys(ids).map(id=>[id,full.maps[id]]))};
  for(const map of Object.values(data.maps))map.review={composition:'native observation mast, paired observation places, supported measuring vessels, dated record comparison, covered route and note relay; owner review pending',language:'pending-qualified-review',audio:'local-development-placeholder; native review pending'};

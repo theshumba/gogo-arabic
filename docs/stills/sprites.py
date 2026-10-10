@@ -1129,3 +1129,11 @@ for _new,_old,_skin,_head,_extras_hearth,_cloth,_shade,_wrap,_wrap_shade in [
     ('hearth_lubna','healer_muna','tan','shayla',['tail','pin'],(164,120,134),(108,72,84),(152,175,127),(92,114,70)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_extras_hearth,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+# Weather adults reuse the inspected native bodies with distinct costumes.
+import importlib.util as _weather_import
+from pathlib import Path as _WeatherPath
+_weather_spec=_weather_import.spec_from_file_location('weather_cast_builder',_WeatherPath(__file__).resolve().parents[2]/'scripts/build-mountain-weather-assets.py')
+_weather_module=_weather_import.module_from_spec(_weather_spec);_weather_spec.loader.exec_module(_weather_module)
+from types import SimpleNamespace as _WeatherNamespace
+_weather_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))

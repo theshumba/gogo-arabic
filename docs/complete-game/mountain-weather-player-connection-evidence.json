@@ -1,0 +1,68 @@
+{
+  "registeredPlaces": 212,
+  "registeredDefinitions": 478,
+  "registeredTrials": 39,
+  "registeredCastRows": 198,
+  "weatherPlaces": 6,
+  "weatherDefinitions": 12,
+  "weatherDevelopmentClips": 87,
+  "weatherChapterRecipes": 72,
+  "earlierMapsExactExceptDeliberateHearthEasternPath": 206,
+  "earlierDefinitionsExact": 466,
+  "earlierTrialsExact": 38,
+  "earlierCastRowsAndPixelsExact": 192,
+  "earlierModelsExact": true,
+  "earlierStillRecipesAndThingsExact": true,
+  "protectedFiles": 4510,
+  "expectedGeneratedChanges": [
+    "docs/stills-complete-opening/states.json",
+    "public/assets/opening/CREDITS.txt",
+    "public/assets/opening/ground-hearthterrace.png",
+    "public/assets/opening/people.png",
+    "public/assets/opening/placements.json"
+  ],
+  "publicBrowserJourneys": 0,
+  "normalBrowserJourneys": 0,
+  "languageVoiceAndOwnerReview": "pending",
+  "releaseReady": false,
+  "basis": "Current production source and generated pixels; no normal or public Weather journey acceptance yet.",
+  "registeredViews": {
+    "registeredMaps": 212,
+    "states": 79,
+    "renderedViews": 244,
+    "chapterPresets": 72,
+    "protectedFiles": 12476,
+    "protectedChanged": [],
+    "limits": "Registered map projection using explicit authored demo chapters and current generated production pixels. Static fixtures, not earned play, human approval or new normal/browser learning evidence.",
+    "releaseReady": false
+  },
+  "inspectedViews": [
+    "hearthterrace-phone",
+    "east-wet messenger-first working-phone",
+    "east-wet messenger-first correction-phone",
+    "west-wet observer-first comparison-phone",
+    "east-wet messenger-first work-ready-phone",
+    "weathercovered-laptop"
+  ],
+  "fullRegression": {
+    "passed": 7072,
+    "failed": 0,
+    "existingSkips": 11,
+    "files": 460,
+    "rawResult": ".local/complete-game-evidence/mountain-weather-player-regression-final.json"
+  },
+  "retainedFailures": [
+    "Initial full regression: 7035 passed, 28 failed, 11 existing skips. Old registry totals and a transient Arrival suite were retained.",
+    "Second regression: 7071 passed, one failed old map total, 11 existing skips.",
+    "Original registered-pixel check ran after the JavaScript builder reset the sheet to eight rows, before the native asset builder. The complete sequential build now preserves all 192 previous rows.",
+    "Initial compiled Firefox start failed because root-built chunks were served under the Pages prefix. Correct Pages build and fresh disposable replay pending."
+  ],
+  "build": {
+    "version": "0939a6aa98b0",
+    "precacheFiles": 5287,
+    "pagesBase": "/gogo-arabic/",
+    "publicChapterJob": 75764,
+    "status": "running, no acceptance inferred"
+  },
+  "next": "Complete actual public chapter/skip routes and all three same-profile normal continuations, with earlier-world returns. Then Shelter Workshop, Pass Departure, sixth scholar/page and the whole remaining game."
+}

@@ -1,4 +1,4 @@
-// Unregistered sourced noun drafts. All forms, sentence use and models await qualified/native review.
+// Sourced development noun definitions. All forms, sentence use and models await qualified/native review.
 export const MOUNTAIN_WEATHER_WORDS={
   "barq": {
     "ar": "بَرْقٌ",

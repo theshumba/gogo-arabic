@@ -1,4 +1,4 @@
-// Unregistered shared native Weather Ridge placements. Owner and language review remain pending.
+// Shared native Weather Ridge placements. Owner and language review remain pending.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='mountain_village:weather';
 export const MOUNTAIN_WEATHER_NAMES={weatherridge:'Weather Ridge',weatherinstruments:'The instrument workroom',weatherlookout:'The high lookout',weatherrecords:'The record room',weathercovered:'The covered passage',weatherrelay:'The relay shelter'};
@@ -22,7 +22,7 @@ export const MOUNTAIN_WEATHER_SPACES={
   front('weather-instrument-front','weather-instrument-front',19,37,'weatherinstruments',9,18,23),front('weather-record-front','weather-record-front',73,24,'weatherrecords',8,16,19),front('weather-relay-front','weather-relay-front',71,40,'weatherrelay',6,14,19),
   ...cliff('weather-ridge-west-edge',13,24,9),...cliff('weather-ridge-east-edge',61,21,9),...cliff('weather-ridge-low-edge',20,47,9),
   art('weather-ridge-west-pine','ridge-arrival-pine',15,34,2,1),art('weather-ridge-east-pine','ridge-arrival-pine',87,36,2,1),...study('weatherridge',58,38),art('weather-ridge-rest','ridge-arrival-bench',37,35,3,1,{activity:'weather-rest'}),
-  exit('weather-ridge-hearth-return',4,32,'hearthterrace',38,29,'up'),exit('weather-ridge-lookout-path',99,32,'weatherlookout',6,28,'right'),exit('weather-ridge-covered-path',50,56,'weathercovered',36,6,'down'),
+  exit('weather-ridge-hearth-return',4,32,'hearthterrace',71,28,'left'),exit('weather-ridge-lookout-path',99,32,'weatherlookout',6,28,'right'),exit('weather-ridge-covered-path',50,56,'weathercovered',36,6,'down'),
  ],people:[person('weathernadircoordinator',49,29,'weather-coordinator','left')]},
  weatherinstruments:room('weatherinstruments',36,28,[
   art('weather-tools-collector','weather-collector',7,9,3,2,{activity:'weather-collector'}),...cards('weather-vessel-west',13,12,'weather-vessel-empty','weather-vessel-west'),...cards('weather-vessel-east',20,12,'weather-vessel-filled','weather-vessel-east'),

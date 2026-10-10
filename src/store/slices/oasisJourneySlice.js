@@ -1,7 +1,7 @@
 import {freshMountainWeather,applyMountainWeatherEvent} from '../../data/oasis/mountainWeather.js';
 import {mountainWeatherDemoMoment} from '../../data/oasis/mountainWeatherDemo.js';
 import {canonicalMountainWeatherCommand} from '../../data/oasis/mountainWeatherCommands.js';
-import {mountainWeatherStoryReady} from '../../data/oasis/mountainWeatherReadiness.js';
+import {mountainWeatherStoryReady,mountainWeatherReadiness} from '../../data/oasis/mountainWeatherReadiness.js';
 import {mountainWeatherAvailable} from '../../data/oasis/mountainWeatherWorkCommands.js';
 import {rememberMountainWeather} from './openingSlice.js';
 import {freshMountainHearth,applyMountainHearthEvent} from '../../data/oasis/mountainHearth.js';
@@ -942,4 +942,10 @@ export const mountainWeatherCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalMountainWeatherCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;
  dispatch(slice.actions.mountainWeatherEvent(canonical));
  const state=getState();if(!IS_DEMO&&mountainWeatherAvailable(state)&&mountainWeatherStoryReady(state.oasisJourney.mountainWeather))dispatch(rememberMountainWeather());
+};
+
+export const startMountainWeatherTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='mountainWeather'||!Number.isFinite(payload.at)||!mountainWeatherReadiness(state,payload.at).ready||o.map!=='weatherridge'||!p||Math.abs(p.x-49)+Math.abs(p.y-29)>1)return;
+ dispatch(startOpeningTrial(payload));
 };

@@ -1,3 +1,4 @@
+import {MOUNTAIN_WEATHER_TRIAL} from './mountainWeatherReadiness.js';
 import {MOUNTAIN_HEARTH_TRIAL} from './mountainHearthReadiness.js';
 import {MOUNTAIN_HEALER_TRIAL} from './mountainHealerReadiness.js';
 import {MOUNTAIN_ARRIVAL_TRIAL} from './mountainArrivalReadiness.js';
@@ -37,6 +38,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  mountainWeather:MOUNTAIN_WEATHER_TRIAL,
   mountainHearth:MOUNTAIN_HEARTH_TRIAL,
   mountainHealer:MOUNTAIN_HEALER_TRIAL,
   mountainArrival:MOUNTAIN_ARRIVAL_TRIAL,
@@ -79,6 +81,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  mountainWeather:{id:'weathernadircoordinator',activity:'weather-trial',map:'weatherridge',trial:true},
   mountainHearth:{id:'hearthnaylaorganiser',activity:'hearth-trial',map:'hearthlane',trial:true},
   mountainHealer:{id:'courtanwarhealer',activity:'healer-trial',map:'healerreception',trial:true},
   mountainArrival:{id:'ridgemahirteacher',activity:'ridge-arrival-trial',map:'ridgeguidehouse',trial:true},
