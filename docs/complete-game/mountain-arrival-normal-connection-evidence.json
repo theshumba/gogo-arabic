@@ -1,24 +1,26 @@
 {
-  "status": "Normal Arrival trial guard, full lodge body bank, consecutive demo skips and nearby occupied-door arrivals are connected. Both current compiled demo skip routes are accepted. All three complete normal profiles remain pending.",
-  "previousGoalTurn": "No progress: answered the remaining-content count. This turn changes playable normal/demo behavior and obtains current Firefox route evidence.",
-  "previousCheckpoint": "5ca9e15bab7ad9219f900cb0ce19f162ff5fdcb4",
+  "status": "Current Arrival accepted locally: all three normal profiles, 34 compiled public chapters and both complete 12-skip routes on 0525c5726573. Human and system release requirements remain pending.",
+  "previousGoalTurn": "No progress: answered the remaining-content count. Revalidated the live reader replay, diagnosed a native Firefox stall, preserved the rejected receipt and obtained terminal exit 1 before starting one fresh replay.",
+  "previousCheckpoint": "8eefdff1cbafda9166a1cc2f064e1823745575be",
   "changes": [
-    "Normal trial start uses the coherent story, all four readings, actual fifth page/Camp pass and all twenty delayed independent word recalls, at Mahir’s actual house and approach.",
+    "Normal trial start uses the coherent story, all four readings, actual fifth page/Camp pass and all twenty delayed independent word recalls, at Mahir\u2019s actual house and approach.",
     "A completed lodge body reading retains access to back, knee, forearm and shoulder lessons at its physical study table.",
     "Consecutive demo conversation skips each get their own completion state, while repeated use of a single mounted check remains guarded.",
     "Normal escort driver reads one traveller snapshot before requesting its next stopping place. The previous timing race is retained as rejected driver evidence.",
     "Mountain arrivals blocked by the moving traveller choose a nearby collision-free square instead of the distant authored start. Older district fallback stays unchanged.",
     "Physical travel driver retries actual pointer interaction until the requested place is reached, rather than assuming two taps crossed a moving entrance.",
-    "Normal storage snapshots use Storage.length/key and direct getItem values, retaining every enumerated normal key rather than object-property enumeration."
+    "Normal storage snapshots use Storage.length/key and direct getItem values, retaining every enumerated normal key rather than object-property enumeration.",
+    "Mountain doorway pointer taps respect the moving traveller\u2019s dynamic reservation and choose an adjacent approach.",
+    "A moved traveller no longer opens a stale Mountain conversation."
   ],
   "fullRegression": {
-    "session": 2453,
+    "session": 29086,
     "exitCode": 0,
-    "passed": 6949,
+    "passed": 6951,
     "failed": 0,
     "existingSkips": 11,
     "files": 447,
-    "raw": ".local/complete-game-evidence/mountain-arrival-safe-connected-full.json"
+    "raw": ".local/complete-game-evidence/mountain-arrival-lodge-pointer-full.json"
   },
   "affected": {
     "session": 72302,
@@ -28,6 +30,492 @@
     "raw": ".local/complete-game-evidence/mountain-arrival-safe-arrival-affected.json"
   },
   "pagesBuild": {
+    "session": 59757,
+    "exitCode": 0,
+    "version": "0525c5726573",
+    "precacheFiles": 4779,
+    "raw": ".local/complete-game-evidence/mountain-arrival-lodge-pointer-pages-build.log",
+    "published": false
+  },
+  "completePublicSkips": {
+    "session": 16884,
+    "exitCode": 0,
+    "browser": "Firefox",
+    "build": "0525c5726573",
+    "routes": [
+      {
+        "situation": "heat",
+        "skips": 12,
+        "consecutiveConversationSkips": true,
+        "restoredSeatedAccount": true,
+        "arbitraryTravelReloadExact": true,
+        "earlierJourneysExact": true,
+        "normalLocalAndIndexedDbSnapshotExact": true
+      },
+      {
+        "situation": "cold",
+        "skips": 12,
+        "consecutiveConversationSkips": true,
+        "restoredSeatedAccount": true,
+        "arbitraryTravelReloadExact": true,
+        "earlierJourneysExact": true,
+        "normalLocalAndIndexedDbSnapshotExact": true
+      }
+    ],
+    "publicControlsOnly": true,
+    "developmentHooksAbsent": true,
+    "scopedResetExact": true,
+    "errors": [],
+    "sourceHashes": {
+      "src/components/Opening/MountainArrivalMoment.jsx": "3dfead20a461264302aaf07d50e78c2126d7b4971a8e894ed969c4028361c2c1",
+      "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+      "src/game/scenes/OpeningScene.js": "414cca6ec52e02ffb714fb778bdcac18e7f866d28415f96fcdcf4fb17fc068e9",
+      "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+      "src/store/slices/oasisJourneySlice.js": "6afb7bb9142f1d07f94cfc522393518e057727b7fbb36b7e6dad5bf573356118",
+      "src/data/oasis/mountainArrivalDemo.js": "36cf008dc8f948d8caf5432f1396e56b6bb8c8ee700d7f3bf1459d37d0476b5b",
+      "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+      "scripts/verify-mountain-arrival-public-skips.mjs": "7d5ae1da211b51ca89f7a22023fa6bf1931093bd1a964ae7c25cdeeda1f3c2e5",
+      "scripts/bedouin-stories-public-helpers.mjs": "761720386780c09951b77f3e79c17a03dd49d53f705fd1668ddcee1ad8121c6f"
+    },
+    "inspectedPhones": [
+      "heat-seated-account.png",
+      "cold-seated-account.png"
+    ],
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-lodge/result.json",
+    "limits": "Authored demo skips include explicit traveller route consequences, not physically walked escort or learning evidence. Human scene, language, voice and learner outcomes remain pending.",
+    "normalStoreEnumeration": "Web Storage length/key and direct values, plus every Redux IndexedDB row"
+  },
+  "normalArrivalProfilesAccepted": 3,
+  "rejectedEvidence": [
+    {
+      "session": 80402,
+      "exitCode": 1,
+      "reason": "Driver read walking and arrived state separately, then requested a nonexistent next stopping place.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-route-race"
+    },
+    {
+      "session": 94878,
+      "exitCode": 1,
+      "reason": "The remembered lodge body reading exposed only its body word, hiding remaining body lessons. Fixed in the playable component.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-study-reading"
+    },
+    {
+      "session": 44091,
+      "exitCode": 1,
+      "reason": "New public driver incorrectly required a revision increment for every story phase. Replaced by waiting for the actual saved story consequence.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-rejected-revision"
+    },
+    {
+      "session": 1026,
+      "exitCode": 1,
+      "reason": "Actual consecutive clarification skip did nothing because the component retained its preceding check\u2019s completed ref. Fixed by a distinct component key.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-rejected-consecutive"
+    },
+    {
+      "session": 5652,
+      "exitCode": 1,
+      "reason": "New body lesson check used a single-element query for two body buttons. The corrected check verifies the whole body bank and opens the back lesson.",
+      "raw": ".local/complete-game-evidence/mountain-arrival-normal-study-affected-rejected-query.json"
+    },
+    {
+      "session": 98792,
+      "exitCode": 1,
+      "reason": "Two travel taps did not cross the moving entrance. Saved pointer replay crosses, but also proves that an occupied arrival previously sent the player far away from Kamal. Nearby arrival and bounded actual-pointer retry repair both cases.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-portal-race"
+    },
+    {
+      "session": 2544,
+      "exitCode": 1,
+      "reason": "Static door passability overrode the traveller\u2019s reserved square, so pointer commands failed to approach while Kamal occupied the lodge doorway. Actual saved replay after repair approaches beside him and crosses once he enters.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-letters-rejected-lodge-transition"
+    },
+    {
+      "session": 38529,
+      "exitCode": 1,
+      "reason": "Owned Firefox stopped responding after guide-house travel. Same-process inspector confirmed a pending Frame.waitForFunction, unanswered page evaluation and screenshot failure; native stacks were captured. Only its disposable browser was closed, then original session returned terminal 1. Existing failure collector masked the initiating error. No current reader acceptance is inferred.",
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-native-browser-stall",
+      "receipt": ".local/complete-game-evidence/gogo-mountain-arrival-reader-native-browser-stall/stall-receipt.json"
+    }
+  ],
+  "preservation": {
+    "earlierDefinitionsExact": 403,
+    "earlierCastRowsAndPixelsExact": 174,
+    "earlierModelsExact": 1151,
+    "earlierTrialsExact": 35,
+    "protectedArtAudioExact": 2732,
+    "earlierStillRecipesExact": true,
+    "raw": ".local/complete-game-evidence/mountain-arrival-safe-connected-registration.log",
+    "protectedSixOwnerMixedGeneratedFilesExcludedFromGit": true
+  },
+  "sourceHashes": {
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/MountainArrivalMoment.jsx": "3dfead20a461264302aaf07d50e78c2126d7b4971a8e894ed969c4028361c2c1",
+    "src/components/Opening/MountainArrivalMoment.test.jsx": "c368b5aabbeb4a7f70998ce3e18bb6a2cba1e89e9da0a0507b51e6424672e3f6",
+    "src/store/slices/oasisJourneySlice.js": "6afb7bb9142f1d07f94cfc522393518e057727b7fbb36b7e6dad5bf573356118",
+    "src/store/slices/__tests__/mountainArrivalTrial.test.js": "d663ed698638f3ecdd7508ced22a635ba6cd8382996f79f78f6daff2e92e4cf9",
+    "scripts/verify-mountain-arrival.mjs": "be1fac66faca0ddea858067578ce43683241ab422fe2d7f924f64e799ad1bdc6",
+    "scripts/mountain-arrival-normal-journey.mjs": "895c8e982e13bce4b83d487fe5b52761b934f278dc62be7d5c4a3ea04d66dbde",
+    "scripts/mountain-arrival-art-fault-server.mjs": "2ce7ec58078f374e8892fe3f2a304a95f149ee0a697191b8e3c62ced64f8f430",
+    "scripts/record-mountain-arrival-normal.mjs": "b7259cc8df66dc82aa9748ff75c809bdf020da7bf16f89a90a7ddfd6437c8bbb",
+    "scripts/verify-mountain-arrival-public-skips.mjs": "7d5ae1da211b51ca89f7a22023fa6bf1931093bd1a964ae7c25cdeeda1f3c2e5",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/__tests__/safeOpeningArrival.test.js": "cf00653de7074860a58607aa1c171be286e723423ea193e5367df079df7951eb",
+    "src/game/scenes/OpeningScene.js": "b5932493fcb4bbbfccca397a2e9572259895b0d6eedee901e16507220f7bd20e",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75"
+  },
+  "remaining": "Seventeen districts, three scholars/pages, sixteen post-story destinations, ending, optional activities, continuing life and every human/system release requirement remain. Build Healer\u2019s Court next; its 22 sourced noun candidates and brief remain unregistered preparation.",
+  "humanLanguageVoiceOwnerLearnerOfflineDeviceControllerDurationRetentionTransfer": "pending",
+  "sceneLimits": "The cold demo account panel covers the distant seated traveller. Vertical adjacent-cast overlap remains in the actual guide phone. No owner approval is inferred.",
+  "releaseReady": false,
+  "goalStatus": "active",
+  "pushedOrPublished": false,
+  "occupiedEntranceReplay": {
+    "beforeSession": 92426,
+    "afterSession": 3817,
+    "bothExitCode": 0,
+    "browser": "Firefox",
+    "actualSavedFailedEscortUsed": true,
+    "actualPointerTraversal": true,
+    "beforePlayer": {
+      "map": "restcourtyard",
+      "x": 29,
+      "y": 27
+    },
+    "afterPlayer": {
+      "map": "restcourtyard",
+      "x": 6,
+      "y": 28
+    },
+    "travellerArrival": {
+      "map": "restcourtyard",
+      "x": 6,
+      "y": 27
+    },
+    "playerRemainsWithinEscortRange": true,
+    "inspectedPicture": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-portal-race/portal-retry-arrived.png",
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-portal-race/portal-retry-result.json",
+    "limits": "Actual saved failure and real pointer crossing, with controlled media ends/clock. This is a diagnostic continuation, not a completed normal profile."
+  },
+  "priorAcceptedDemoSkipBuild": {
+    "version": "64992551f3d4",
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-before-nearby-arrival",
+    "limits": "Historical preceding behavior and object-property enumeration; the current receipt uses direct Storage key enumeration."
+  },
+  "normalLetters": {
+    "session": 55337,
+    "exitCode": 0,
+    "browser": "Firefox",
+    "profile": "letters",
+    "situation": "cold",
+    "correctReplies": 26,
+    "wrongRecoveries": 2,
+    "familiarWrittenReplies": 2,
+    "repetitions": 3,
+    "actualNewLessons": 17,
+    "currentDelayedRecalls": 20,
+    "perfectTrialAnswers": 20,
+    "modality": "read",
+    "journeyRestores": 12,
+    "physicalEscortAndIndependentReturn": true,
+    "seatedPicturePointerOpensLogicalTraveller": true,
+    "reportedPublicBackupRestored": true,
+    "partialTrialReloadAfterEightAndBackupAfterTwelve": true,
+    "taughtRecords": 420,
+    "trialHistory": 15,
+    "pages": 5,
+    "allEarlierJourneysAndFivePagesRetained": true,
+    "oneArrivalPassNoSixthPage": true,
+    "demoResetAndActualFailedArtNormalSnapshotExact": true,
+    "actualImage404Requests": [
+      "/assets/opening/ridge-arrival-weather-fog.png"
+    ],
+    "sourceHashesCurrentAtCompletion": true,
+    "inspectedPhones": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-letters/actual-seated-account.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-letters/actual-lowerlookout.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-letters/actual-ridgeguidehouse.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-letters/actual-ridgeentry.png"
+    ],
+    "errors": [],
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-letters/result.json",
+    "limits": "Controlled model ends/clock, suppressed background reviews, existing Run travel control, disabled service worker and inherited earlier campaign/letter fixtures. No human learning, voice or owner approval is inferred."
+  },
+  "normalBeginner": {
+    "session": 6983,
+    "exitCode": 0,
+    "browser": "Firefox",
+    "profile": "beginner",
+    "situation": "heat",
+    "correctReplies": 26,
+    "wrongRecoveries": 2,
+    "familiarWrittenReplies": 0,
+    "repetitions": 3,
+    "actualNewLessons": 17,
+    "currentDelayedRecalls": 20,
+    "perfectTrialAnswers": 20,
+    "modality": "listen",
+    "journeyRestores": 12,
+    "physicalEscortAndIndependentReturn": true,
+    "seatedPicturePointerOpensLogicalTraveller": true,
+    "reportedPublicBackupRestored": true,
+    "partialTrialReloadAfterEightAndBackupAfterTwelve": true,
+    "taughtRecords": 420,
+    "trialHistory": 15,
+    "pages": 5,
+    "allEarlierJourneysAndFivePagesRetained": true,
+    "oneArrivalPassNoSixthPage": true,
+    "demoResetAndActualFailedArtNormalSnapshotExact": true,
+    "actualImage404Requests": [
+      "/assets/opening/ridge-arrival-weather-fog.png"
+    ],
+    "sourceHashesCurrentAtCompletion": true,
+    "fourPhonesByteIdenticalToInspectedEarlierReader": true,
+    "errors": [],
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-beginner/result.json",
+    "limits": "Controlled model ends/clock, suppressed background reviews, existing Run travel control, disabled service worker and inherited earlier campaign/letter fixtures. No human learning, voice or owner approval is inferred."
+  },
+  "priorReader": {
+    "session": 42200,
+    "exitCode": 0,
+    "browser": "Firefox",
+    "profile": "reader",
+    "situation": "heat",
+    "correctReplies": 26,
+    "wrongRecoveries": 2,
+    "familiarWrittenReplies": 2,
+    "repetitions": 3,
+    "actualNewLessons": 17,
+    "currentDelayedRecalls": 20,
+    "perfectTrialAnswers": 20,
+    "journeyRestores": 12,
+    "physicalEscortAndIndependentReturn": true,
+    "seatedPicturePointerOpensLogicalTraveller": true,
+    "reportedPublicBackupRestored": true,
+    "partialTrialReloadAfterEightAndBackupAfterTwelve": true,
+    "taughtRecords": 420,
+    "trialHistory": 15,
+    "pages": 5,
+    "oneArrivalPassNoSixthPage": true,
+    "allEarlierJourneysAndFivePagesRetained": true,
+    "demoResetAndActualFailedArtNormalSnapshotExact": true,
+    "actualImage404Requests": [
+      "/assets/opening/ridge-arrival-weather-fog.png"
+    ],
+    "canvasCampaignRecovery": {
+      "renderer": 1,
+      "zone": "oasis_village",
+      "usingTiledMap": true,
+      "proceduralGroundTiles": 0,
+      "visibleAuthoredLayers": 2
+    },
+    "errors": [],
+    "inspectedPhones": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader-before-lodge-pointer/actual-seated-account.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader-before-lodge-pointer/actual-lowerlookout.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader-before-lodge-pointer/actual-ridgeguidehouse.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader-before-lodge-pointer/actual-ridgeentry.png"
+    ],
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-before-lodge-pointer/result.json",
+    "rawLog": ".local/complete-game-evidence/mountain-arrival-normal-reader-safe-final.log",
+    "limits": "Controlled model ends and recall clock, suppressed background reviews, existing Run travel control, disabled service worker and inherited earlier campaign/letter fixtures. No human learning, voice or owner approval is inferred.",
+    "sourceHashesCurrentAtCompletion": true
+  },
+  "normalReader": {
+    "session": 93313,
+    "exitCode": 0,
+    "browser": "Firefox",
+    "profile": "reader",
+    "situation": "heat",
+    "correctReplies": 26,
+    "wrongRecoveries": 2,
+    "familiarWrittenReplies": 2,
+    "repetitions": 3,
+    "actualNewLessons": 17,
+    "currentDelayedRecalls": 20,
+    "perfectTrialAnswers": 20,
+    "modality": "read",
+    "journeyRestores": 12,
+    "physicalEscortAndIndependentReturn": true,
+    "seatedPicturePointerOpensLogicalTraveller": true,
+    "reportedPublicBackupRestored": true,
+    "partialTrialReloadAfterEightAndBackupAfterTwelve": true,
+    "taughtRecords": 420,
+    "trialHistory": 15,
+    "pages": 5,
+    "allEarlierJourneysAndFivePagesRetained": true,
+    "oneArrivalPassNoSixthPage": true,
+    "demoResetAndActualFailedArtNormalSnapshotExact": true,
+    "actualImage404Requests": [
+      "/assets/opening/ridge-arrival-weather-fog.png"
+    ],
+    "sourceHashesCurrentAtCompletion": true,
+    "errors": [],
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader/result.json",
+    "limits": "Controlled model ends/clock, suppressed background reviews, existing Run travel control, disabled service worker and inherited earlier campaign/letter fixtures. No human learning, voice or owner approval is inferred.",
+    "rawLog": ".local/complete-game-evidence/mountain-arrival-normal-reader-native-retry.log",
+    "sourceHashes": {
+      "src/components/Opening/MountainArrivalMoment.jsx": "3dfead20a461264302aaf07d50e78c2126d7b4971a8e894ed969c4028361c2c1",
+      "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+      "src/components/Opening/OpeningWorld.jsx": "addfb00743f11319a890e3dd2c0ffd2d2ec9039d2bde76813a544233125d3a50",
+      "src/game/scenes/OpeningScene.js": "414cca6ec52e02ffb714fb778bdcac18e7f866d28415f96fcdcf4fb17fc068e9",
+      "src/store/slices/oasisJourneySlice.js": "6afb7bb9142f1d07f94cfc522393518e057727b7fbb36b7e6dad5bf573356118",
+      "src/store/slices/openingSlice.js": "72b018b079878b7b8dfffc4bf284658033dcfc8458feb536e1674d563a23e57e",
+      "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+      "src/data/oasis/mountainArrivalReadiness.js": "a6bc9caae0362f9a21cdf97c399087ccb87c636904d41096236619355bdefb44",
+      "src/data/oasis/mountainArrivalCommands.js": "3871f044f94b98a6ebf470bf9c6871f5f472afc95a170d405340732dca568d2a",
+      "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+      "scripts/verify-mountain-arrival.mjs": "be1fac66faca0ddea858067578ce43683241ab422fe2d7f924f64e799ad1bdc6",
+      "scripts/mountain-arrival-normal-journey.mjs": "895c8e982e13bce4b83d487fe5b52761b934f278dc62be7d5c4a3ea04d66dbde",
+      "scripts/mountain-arrival-art-fault-server.mjs": "2ce7ec58078f374e8892fe3f2a304a95f149ee0a697191b8e3c62ced64f8f430",
+      "scripts/record-mountain-arrival-normal.mjs": "b7259cc8df66dc82aa9748ff75c809bdf020da7bf16f89a90a7ddfd6437c8bbb"
+    },
+    "resultSha256": "b121a3aef31646cbdb9b3fe2919577ba43aaa859be97c7b8a9d1f26423a70c47",
+    "fourPhonesByteIdenticalToInspectedEarlierReader": true,
+    "currentPhones": [
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader/actual-seated-account.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader/actual-lowerlookout.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader/actual-ridgeguidehouse.png",
+      "/Users/theshumba/Documents/GitHub/gogo-arabic/.local/complete-game-evidence/gogo-mountain-arrival-reader/actual-ridgeentry.png"
+    ],
+    "canvasCampaignRecovery": {
+      "renderer": 1,
+      "zone": "oasis_village",
+      "usingTiledMap": true,
+      "proceduralGroundTiles": 0,
+      "visibleAuthoredLayers": 2
+    }
+  },
+  "lodgePointerRepair": {
+    "diagnosticSession": 20174,
+    "exitCode": 0,
+    "affectedSession": 81292,
+    "affectedExitCode": 0,
+    "affectedPassed": 16,
+    "browser": "Firefox",
+    "actualSavedLetterAwareFailure": true,
+    "actualPointerTraversal": true,
+    "firstApproach": {
+      "map": "ridgesquare",
+      "x": 42,
+      "y": 28
+    },
+    "thenArrival": {
+      "map": "travellerslodge",
+      "x": 13,
+      "y": 19
+    },
+    "travellerRemainsNearby": true,
+    "missingMovedTravellerDoesNotOpenStaleConversation": true,
+    "inspectedPhone": ".local/complete-game-evidence/gogo-mountain-arrival-letters-rejected-lodge-transition/portal-retry-arrived.png",
+    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-letters-rejected-lodge-transition/portal-retry-result.json",
+    "sourceHashes": {
+      "src/game/scenes/OpeningScene.js": "414cca6ec52e02ffb714fb778bdcac18e7f866d28415f96fcdcf4fb17fc068e9",
+      "src/game/scenes/__tests__/OpeningScene.mountainArrival.test.js": "8b3e0634e7435378b41fd614cdedcb1b57637bdb8d85e7602220ca3a071a5671",
+      "scripts/verify-mountain-arrival-build.mjs": "14ad84c527d77222ee7362ef53e3157c3b0ce4ee8d39bbd4b4986fcfcdf26246"
+    }
+  },
+  "currentContinuation": {
+    "previousCheckpoint": "8eefdff1cbafda9166a1cc2f064e1823745575be",
+    "fullRegression": {
+      "session": 29086,
+      "exitCode": 0,
+      "passed": 6951,
+      "failed": 0,
+      "existingSkips": 11,
+      "files": 447,
+      "raw": ".local/complete-game-evidence/mountain-arrival-lodge-pointer-full.json"
+    },
+    "pagesBuild": {
+      "session": 59757,
+      "exitCode": 0,
+      "version": "0525c5726573",
+      "precacheFiles": 4779,
+      "raw": ".local/complete-game-evidence/mountain-arrival-lodge-pointer-pages-build.log",
+      "published": false
+    },
+    "normalLetters": {
+      "session": 55337,
+      "exitCode": 0,
+      "evidenceSection": "normalLetters"
+    },
+    "normalReaderAndBeginner": "Current reader 93313, letters 55337 and beginner 6983 all end zero with matching current 14-file source hashes.",
+    "currentCompiledDemoChaptersAndSkipRoutes": {
+      "chaptersSession": 12427,
+      "chaptersExitCode": 0,
+      "build": "0525c5726573",
+      "chapters": 34,
+      "answeredReplies": 52,
+      "actualDecodedEndedDevelopmentClips": 80,
+      "normalLocalAndIndexedDbBytesExact": true,
+      "developmentHooksAbsent": true,
+      "sourceHashes": {
+        "scripts/verify-mountain-arrival-build.mjs": "14ad84c527d77222ee7362ef53e3157c3b0ce4ee8d39bbd4b4986fcfcdf26246",
+        "scripts/bedouin-stories-public-helpers.mjs": "761720386780c09951b77f3e79c17a03dd49d53f705fd1668ddcee1ad8121c6f",
+        "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+        "src/components/Opening/MountainArrivalMoment.jsx": "3dfead20a461264302aaf07d50e78c2126d7b4971a8e894ed969c4028361c2c1",
+        "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+        "src/components/Opening/OpeningWorld.jsx": "addfb00743f11319a890e3dd2c0ffd2d2ec9039d2bde76813a544233125d3a50",
+        "src/game/scenes/OpeningScene.js": "414cca6ec52e02ffb714fb778bdcac18e7f866d28415f96fcdcf4fb17fc068e9",
+        "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+        "src/data/opening/placements.js": "747d31156cd95f0e853ceefe12607aeb8318811be3bcf5ab1aebdba3ce316a60",
+        "src/data/oasis/roadCurriculum.js": "68a9d63a2b57dfe2a2e09d0cb24567ea2e2b07723275380e51219c6f427e1025",
+        "src/data/oasis/districtTrials.js": "fb968cbfac30550745bc473556d1e6d1f22d3aaee2e5a763e1e1e7f9ce7f7167",
+        "src/store/slices/oasisJourneySlice.js": "6afb7bb9142f1d07f94cfc522393518e057727b7fbb36b7e6dad5bf573356118",
+        "src/store/slices/demoSlice.js": "c5aa9127f9a0f3ec809ca353dbbe5b19e150f0a917d61357b1982098d3ec2008",
+        "scripts/opening-audio-manifest.mjs": "aade20bed042cf98a8f68b1bc4d224b559973e28c8ec9a72e265d1a09ff8f6d1"
+      },
+      "normalStorageEnumeration": "Web Storage length/key and direct values, plus every Redux IndexedDB row",
+      "responses": 3621,
+      "errors": [],
+      "failedMedia": [],
+      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-lodge-pages/result.json",
+      "inspectedPhones": [
+        "heat-escort.png",
+        "heat-rest.png",
+        "heat-weather.png",
+        "heat-remembered.png",
+        "cold-rest.png",
+        "cold-account.png"
+      ],
+      "ownerReview": "pending",
+      "skipRoutesSession": 16884,
+      "skipRoutesStatus": "accepted terminal exit zero",
+      "limits": "Authored demo chapter probes, actual public controls and decoded accelerated development media. These probes do not establish a complete normal or demo journey. Real learner outcomes, qualified language/voice, owner scene, offline/device/controller/duration and transfer work remain pending.",
+      "skipRoutesExitCode": 0,
+      "skipRoutesRaw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-lodge/result.json",
+      "completeSkipRoutes": 2,
+      "completeSkipSteps": 24,
+      "actualRepeatedEnds": 6,
+      "conversationChaptersAnsweredAndSkipped": 18
+    },
+    "protectedArtAudioExact": 2732,
+    "registrationRaw": ".local/complete-game-evidence/mountain-arrival-lodge-pointer-registration.log",
+    "normalReaderSession": null,
+    "normalReader": {
+      "session": 93313,
+      "exitCode": 0,
+      "evidenceSection": "normalReader"
+    },
+    "parentCheckpointTurn": "Progress: committed normal trial/lesson/demo/arrival repairs and accepted both compiled skip routes.",
+    "previousGoalTurn": "No progress: answered the remaining-content count. Revalidated the live reader replay, diagnosed a native Firefox stall, preserved the rejected receipt and obtained terminal exit 1 before starting one fresh replay."
+  },
+  "historicalPrePointerProofKeys": [
+    "priorFullRegression",
+    "priorPagesBuild",
+    "priorCompletePublicSkips",
+    "affected",
+    "sourceHashes"
+  ],
+  "priorFullRegression": {
+    "session": 2453,
+    "exitCode": 0,
+    "passed": 6949,
+    "failed": 0,
+    "existingSkips": 11,
+    "files": 447,
+    "raw": ".local/complete-game-evidence/mountain-arrival-safe-connected-full.json"
+  },
+  "priorPagesBuild": {
     "session": 92629,
     "exitCode": 0,
     "version": "9fa80d07e2ed",
@@ -35,7 +523,7 @@
     "raw": ".local/complete-game-evidence/mountain-arrival-safe-connected-pages-build.log",
     "published": false
   },
-  "completePublicSkips": {
+  "priorCompletePublicSkips": {
     "session": 17876,
     "exitCode": 0,
     "browser": "Firefox",
@@ -71,113 +559,24 @@
     "limits": "Authored demo skips include explicit traveller route consequences, not physically walked escort or learning evidence. Human scene, language, voice and learner outcomes remain pending.",
     "normalStoreEnumeration": "Web Storage length/key and direct values, plus every Redux IndexedDB row"
   },
-  "normalReader": {
-    "session": 42200,
-    "status": "Running, confirmed live through its tool handle at this checkpoint. Revalidate that same handle before restarting.",
-    "rawLog": ".local/complete-game-evidence/mountain-arrival-normal-reader-safe-final.log",
-    "out": ".local/complete-game-evidence/gogo-mountain-arrival-reader"
+  "acceptedCampaignDistricts": 31,
+  "acceptedScholarsAndPages": 5,
+  "ownedCurrentJobs": {
+    "reader93313": 0,
+    "chapters12427": 0,
+    "skipRoutes16884": 0,
+    "rejectedReader38529": 1,
+    "allTerminal": true
   },
-  "normalArrivalProfilesAccepted": 0,
-  "rejectedEvidence": [
-    {
-      "session": 80402,
-      "exitCode": 1,
-      "reason": "Driver read walking and arrived state separately, then requested a nonexistent next stopping place.",
-      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-route-race"
-    },
-    {
-      "session": 94878,
-      "exitCode": 1,
-      "reason": "The remembered lodge body reading exposed only its body word, hiding remaining body lessons. Fixed in the playable component.",
-      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-study-reading"
-    },
-    {
-      "session": 44091,
-      "exitCode": 1,
-      "reason": "New public driver incorrectly required a revision increment for every story phase. Replaced by waiting for the actual saved story consequence.",
-      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-rejected-revision"
-    },
-    {
-      "session": 1026,
-      "exitCode": 1,
-      "reason": "Actual consecutive clarification skip did nothing because the component retained its preceding check’s completed ref. Fixed by a distinct component key.",
-      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-rejected-consecutive"
-    },
-    {
-      "session": 5652,
-      "exitCode": 1,
-      "reason": "New body lesson check used a single-element query for two body buttons. The corrected check verifies the whole body bank and opens the back lesson.",
-      "raw": ".local/complete-game-evidence/mountain-arrival-normal-study-affected-rejected-query.json"
-    },
-    {
-      "session": 98792,
-      "exitCode": 1,
-      "reason": "Two travel taps did not cross the moving entrance. Saved pointer replay crosses, but also proves that an occupied arrival previously sent the player far away from Kamal. Nearby arrival and bounded actual-pointer retry repair both cases.",
-      "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-portal-race"
-    }
-  ],
-  "preservation": {
-    "earlierDefinitionsExact": 403,
-    "earlierCastRowsAndPixelsExact": 174,
-    "earlierModelsExact": 1151,
-    "earlierTrialsExact": 35,
-    "protectedArtAudioExact": 2732,
-    "earlierStillRecipesExact": true,
-    "raw": ".local/complete-game-evidence/mountain-arrival-safe-connected-registration.log",
-    "protectedSixOwnerMixedGeneratedFilesExcludedFromGit": true
-  },
-  "sourceHashes": {
-    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
-    "src/components/Opening/MountainArrivalMoment.jsx": "3dfead20a461264302aaf07d50e78c2126d7b4971a8e894ed969c4028361c2c1",
-    "src/components/Opening/MountainArrivalMoment.test.jsx": "c368b5aabbeb4a7f70998ce3e18bb6a2cba1e89e9da0a0507b51e6424672e3f6",
-    "src/store/slices/oasisJourneySlice.js": "6afb7bb9142f1d07f94cfc522393518e057727b7fbb36b7e6dad5bf573356118",
-    "src/store/slices/__tests__/mountainArrivalTrial.test.js": "d663ed698638f3ecdd7508ced22a635ba6cd8382996f79f78f6daff2e92e4cf9",
-    "scripts/verify-mountain-arrival.mjs": "be1fac66faca0ddea858067578ce43683241ab422fe2d7f924f64e799ad1bdc6",
-    "scripts/mountain-arrival-normal-journey.mjs": "895c8e982e13bce4b83d487fe5b52761b934f278dc62be7d5c4a3ea04d66dbde",
-    "scripts/mountain-arrival-art-fault-server.mjs": "2ce7ec58078f374e8892fe3f2a304a95f149ee0a697191b8e3c62ced64f8f430",
-    "scripts/record-mountain-arrival-normal.mjs": "b7259cc8df66dc82aa9748ff75c809bdf020da7bf16f89a90a7ddfd6437c8bbb",
-    "scripts/verify-mountain-arrival-public-skips.mjs": "7d5ae1da211b51ca89f7a22023fa6bf1931093bd1a964ae7c25cdeeda1f3c2e5",
-    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
-    "src/data/__tests__/safeOpeningArrival.test.js": "cf00653de7074860a58607aa1c171be286e723423ea193e5367df079df7951eb",
-    "src/game/scenes/OpeningScene.js": "b5932493fcb4bbbfccca397a2e9572259895b0d6eedee901e16507220f7bd20e",
-    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75"
-  },
-  "remaining": "Finish all three current normal profiles and current compiled answered demo chapters. Thirty districts and five scholars/pages are accepted locally. All later campaign districts, three scholars/pages, sixteen post-story destinations, ending, optional activities and continuing life remain required.",
-  "humanLanguageVoiceOwnerLearnerOfflineDeviceControllerDurationRetentionTransfer": "pending",
-  "sceneLimits": "The cold demo account panel covers the distant seated traveller. No owner approval is inferred from either inspected phone.",
-  "releaseReady": false,
-  "goalStatus": "active",
-  "pushedOrPublished": false,
-  "occupiedEntranceReplay": {
-    "beforeSession": 92426,
-    "afterSession": 3817,
-    "bothExitCode": 0,
-    "browser": "Firefox",
-    "actualSavedFailedEscortUsed": true,
-    "actualPointerTraversal": true,
-    "beforePlayer": {
-      "map": "restcourtyard",
-      "x": 29,
-      "y": 27
-    },
-    "afterPlayer": {
-      "map": "restcourtyard",
-      "x": 6,
-      "y": 28
-    },
-    "travellerArrival": {
-      "map": "restcourtyard",
-      "x": 6,
-      "y": 27
-    },
-    "playerRemainsWithinEscortRange": true,
-    "inspectedPicture": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-portal-race/portal-retry-arrived.png",
-    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-reader-rejected-portal-race/portal-retry-result.json",
-    "limits": "Actual saved failure and real pointer crossing, with controlled media ends/clock. This is a diagnostic continuation, not a completed normal profile."
-  },
-  "priorAcceptedDemoSkipBuild": {
-    "version": "64992551f3d4",
-    "raw": ".local/complete-game-evidence/gogo-mountain-arrival-public-skips-before-nearby-arrival",
-    "limits": "Historical preceding behavior and object-property enumeration; the current receipt uses direct Storage key enumeration."
+  "healerPreparation": {
+    "contentDraft": "docs/complete-game/mountain-healer-content-draft.json",
+    "brief": "docs/complete-game/mountain-healer-next-addition.md",
+    "newNounCandidates": 22,
+    "coreNewNouns": 12,
+    "coreExistingReuses": 8,
+    "regionalOnlyCandidates": 10,
+    "actualRuntimeDefinitionsAdded": 0,
+    "selectionReceipt": ".local/complete-game-evidence/mountain-healer-lexical-selection-receipt.json",
+    "qualifiedReview": "pending"
   }
 }

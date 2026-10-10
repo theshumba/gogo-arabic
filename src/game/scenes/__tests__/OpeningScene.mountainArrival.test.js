@@ -8,9 +8,20 @@ import {freshOasisJourney} from '../../../data/oasis/journey.js';
 import {freshOpeningLearning} from '../../../data/opening/learning.js';
 import {mountainArrivalDemoMoment,mountainArrivalDemoPose} from '../../../data/oasis/mountainArrivalDemo.js';
 import {getOpeningMap,OPENING_PLACEMENTS,openingBlocked} from '../../../data/opening/placements.js';
+import {EventBus} from '../../../utils/eventBus.js';
 const art=()=>({setTexture(key,frame){this.key=key;this.frame=frame;return this;},setPosition(x,y){this.x=x;this.y=y;return this;},setDepth(depth){this.depth=depth;return this;}});
 beforeEach(()=>{fixture.state={opening:freshOpeningLearning(),oasisJourney:freshOasisJourney(),settings:{reducedMotion:false}};});
 describe('Arrival native scene connection',()=>{
+ it('approaches a traveller occupying the lodge doorway instead of ignoring the tap',()=>{
+  const story=mountainArrivalDemoMoment('escort','cold');story.work.leg=1;story.work.traveller={map:'ridgesquare',x:42,y:27,dir:'up'};fixture.state.oasisJourney.mountainArrival=story;
+  const s=new OpeningScene();s.map=getOpeningMap('ridgesquare',{},null,undefined,fixture.state.oasisJourney);s.walker={position:{x:44,y:32,dir:'right'},motion:null,path:[],blocked:(x,y)=>x===42&&y===27,walkTo:vi.fn(function(){this.path=[{x:42,y:28}];return true;})};
+  expect(openingBlocked(s.map,42,27)).toBe(false);s.tap(42,27);
+  expect(s.walker.walkTo).toHaveBeenCalledWith({x:42,y:28},s.map.width,s.map.height,expect.any(Function));expect(s.nextInteraction.id).toBe('ridgekamaltraveller');
+ });
+ it('does not open a conversation with a traveller who crossed while the player approached',()=>{
+  fixture.state.oasisJourney.mountainArrival=mountainArrivalDemoMoment('arrived','cold');const s=new OpeningScene();s.map=getOpeningMap('ridgesquare',{},null,undefined,fixture.state.oasisJourney);s.walker={position:{x:42,y:28,dir:'up'},motion:null};EventBus.emit.mockClear();
+  s.interact({id:'ridgekamaltraveller',kind:'person',x:42,y:27});expect(EventBus.emit).not.toHaveBeenCalled();expect(s.frozen).not.toBe(true);
+ });
  it('loads all weather, remembered-place and seated variants before they become visible',()=>{
   const s=new OpeningScene();s.load={on:vi.fn(),image:vi.fn(),spritesheet:vi.fn()};s.preload();
   for(const id of Object.keys(OPENING_PLACEMENTS.assets).filter(id=>id.startsWith('ridge-arrival-')))expect(s.load.image).toHaveBeenCalledWith('opening:'+id,expect.stringContaining(id+'.png'));

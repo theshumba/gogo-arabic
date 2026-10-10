@@ -344,6 +344,7 @@ export class OpeningScene extends Phaser.Scene {
     if (target.warp && !target.locked) { this.portal(target); return; }
     if (target.kind === 'person') {
       const person = this.map.people.find((item) => item.id === target.id);
+      if (!person && MOUNTAIN_ARRIVAL_IDS[this.map.id]) return;
       if (person && Math.abs(person.x - this.walker.position.x) + Math.abs(person.y - this.walker.position.y) > 1) { this.tap(person.x, person.y); return; }
     }
     this.frozen = true;
@@ -381,7 +382,8 @@ export class OpeningScene extends Phaser.Scene {
     const target = this.targetAt(x, y);
     const position = this.walker.position;
     const avoidOtherDoors = (tx,ty) => this.map.interactions.some((item) => item.warp && !item.locked && item.id !== target?.id && item.x === tx && item.y === ty);
-    if (!openingBlocked(this.map, x, y)) {
+    const occupied=Boolean(MOUNTAIN_ARRIVAL_IDS[this.map.id]&&this.walker.blocked(x,y));
+    if (!openingBlocked(this.map, x, y)&&!occupied) {
       this.nextInteraction = target && (target.warp || target.word || target.teach || target.sign || target.work || target.activity) ? target : null;
       if (!this.walker.walkTo({ x, y }, this.map.width, this.map.height, avoidOtherDoors)) this.nextInteraction = null;
       if (!this.walker.path.length && this.nextInteraction) { const item = this.nextInteraction; this.nextInteraction = null; this.interact(item); }

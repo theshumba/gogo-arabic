@@ -1,0 +1,654 @@
+{
+  "status": "Selected source nouns only. No registered lesson, voice, art, trial, playable district or qualified review is added.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki, local SOURCE.txt.",
+  "purpose": "Mountain Village health, feelings and asking for help; ordinary descriptions and stated requests, without treatment or diagnosis outcomes.",
+  "newDefinitions": 22,
+  "coreWords": [
+    "siha",
+    "marad",
+    "sudaa",
+    "intizar",
+    "mumarrid",
+    "tabib",
+    "iyada",
+    "inaya",
+    "nazafa",
+    "minshafa",
+    "idhn",
+    "qalaq",
+    "haja",
+    "raha",
+    "risala",
+    "zaair",
+    "sabun",
+    "musaada",
+    "mawid",
+    "hudu"
+  ],
+  "regionalOnlyWords": [
+    "udhun",
+    "isaba",
+    "tanaffus",
+    "jurh",
+    "humma",
+    "sinn",
+    "sadr",
+    "dimad",
+    "aynEye",
+    "nabd"
+  ],
+  "existingReuseForms": {
+    "haja": {
+      "ar": "حَاجَةٌ",
+      "tr": "ḥājatun",
+      "en": "need",
+      "icon": "ridge-arrival-condition-card",
+      "review": "pending-native-review",
+      "source": "docs/complete-game/mountain-arrival-content-draft.json:words.haja",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "raha": {
+      "ar": "رَاحَةٌ",
+      "tr": "rāḥatun",
+      "en": "rest",
+      "icon": "ridge-arrival-covered-bench",
+      "review": "pending-native-review",
+      "source": "docs/complete-game/mountain-arrival-content-draft.json:words.raha",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "risala": {
+      "ar": "رِسَالَةٌ",
+      "tr": "risāla",
+      "en": "letter, message",
+      "icon": "library-letter",
+      "source": "src/data/vocabulary.json#write_1.exampleSentence; authored nominative",
+      "review": "pending-native-review"
+    },
+    "zaair": {
+      "ar": "زَائِرٌ",
+      "tr": "zāʔirun",
+      "en": "visitor",
+      "icon": "camp-welcome-zaair",
+      "source": "inspected local Kaikki selected form/sense; docs/complete-game/bedouin-welcome-content-draft.json",
+      "review": "pending-native-review"
+    },
+    "sabun": {
+      "ar": "صَابُونٌ",
+      "tr": "ṣābūn",
+      "en": "soap",
+      "icon": "souk-soap",
+      "source": "docs/learning-journey/letter-path.json:steps[23]",
+      "review": "pending-native-review"
+    },
+    "musaada": {
+      "ar": "مُسَاعَدَةٌ",
+      "tr": "musāʕadatun",
+      "en": "help",
+      "icon": "ridge-arrival-help-card",
+      "review": "pending-native-review",
+      "source": "docs/complete-game/mountain-arrival-content-draft.json:words.musaada",
+      "teachingFormAdaptation": "No teaching-form change."
+    },
+    "mawid": {
+      "ar": "مَوْعِدٌ",
+      "tr": "mawʿid",
+      "en": "appointment",
+      "icon": "evening-mawid",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review"
+    },
+    "hudu": {
+      "ar": "هُدُوءٌ",
+      "tr": "hudūʾ",
+      "en": "calm",
+      "icon": "evening-hudu",
+      "source": "inspected local Kaikki canonical noun/adjective and selected sense; docs/complete-game/evening-market.md",
+      "review": "pending-native-review"
+    }
+  },
+  "existingDefinitionBaseline": 420,
+  "overlapMethod": "Harakat-stripped lemma compared with every actual 420 NATIVE_WORDS form; IDs also checked. Sense selection and sentence grammar remain subject to qualified review.",
+  "words": {
+    "siha": {
+      "ar": "صِحَّةٌ",
+      "tr": "ṣiḥḥatun",
+      "en": "health",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "صحة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13877,
+        "rawLineSha256": "9af34cd3a20d6c80c17390549088ba1d18f14cfbd8b50792398acce90cffd22f",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "health"
+        ],
+        "inspectedForm": "صِحَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "marad": {
+      "ar": "مَرَضٌ",
+      "tr": "maraḍun",
+      "en": "illness",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مرض",
+        "partOfSpeech": "noun",
+        "sourceLine": 6945,
+        "rawLineSha256": "875cdade938a22f739696b1d50209365f8d45aed455ba8e6e4c858608a4542f7",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "disease, sickness, illness"
+        ],
+        "inspectedForm": "مَرَضٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "sudaa": {
+      "ar": "صُدَاعٌ",
+      "tr": "ṣudāʕun",
+      "en": "headache",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "صداع",
+        "partOfSpeech": "noun",
+        "sourceLine": 3863,
+        "rawLineSha256": "c1e9e3f917c125fcc8e4bce24889645c51acfd953be337398a93f78a81021762",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "headache"
+        ],
+        "inspectedForm": "صُدَاعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "intizar": {
+      "ar": "اِنْتِظَارٌ",
+      "tr": "intiẓārun",
+      "en": "waiting",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "انتظار",
+        "partOfSpeech": "noun",
+        "sourceLine": 1123,
+        "rawLineSha256": "b530ba6b8766a62736012c534d1efb5abc07b98678fd5377fa49348a0d7b74d7",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "waiting"
+        ],
+        "inspectedForm": "اِنْتِظَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "mumarrid": {
+      "ar": "مُمَرِّضٌ",
+      "tr": "mumarriḍun",
+      "en": "nurse",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ممرض",
+        "partOfSpeech": "noun",
+        "sourceLine": 3837,
+        "rawLineSha256": "e7e54c2586cba8192ec89ea6d9775a443212c10ab3175cc664a3f31201452900",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "nurse (person who takes care of the sick)"
+        ],
+        "inspectedForm": "مُمَرِّضٌ",
+        "formTags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "tabib": {
+      "ar": "طَبِيبٌ",
+      "tr": "ṭabībun",
+      "en": "doctor",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "طبيب",
+        "partOfSpeech": "noun",
+        "sourceLine": 3831,
+        "rawLineSha256": "0f2caab93f215f22b7a251c49cc811d9bdf1215783d92ecc85fff07ca7532c7b",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "doctor, physician"
+        ],
+        "inspectedForm": "طَبِيبٌ",
+        "formTags": [
+          "indefinite",
+          "masculine",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "iyada": {
+      "ar": "عِيَادَةٌ",
+      "tr": "ʕiyādatun",
+      "en": "clinic",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عيادة",
+        "partOfSpeech": "noun",
+        "sourceLine": 11382,
+        "rawLineSha256": "7eedeef5beaee6fe9cf370c7f7fdef93b984f28ce39789970925eda37272b2b3",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "clinic"
+        ],
+        "inspectedForm": "عِيَادَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "inaya": {
+      "ar": "عِنَايَةٌ",
+      "tr": "ʕināyatun",
+      "en": "care",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عناية",
+        "partOfSpeech": "noun",
+        "sourceLine": 11432,
+        "rawLineSha256": "a8aca09f182cd80a6b4c4cfac66024bce84b20e127e90c5c3bb66f23c92d82fe",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "care"
+        ],
+        "inspectedForm": "عِنَايَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "nazafa": {
+      "ar": "نَظَافَةٌ",
+      "tr": "naẓāfatun",
+      "en": "cleanliness",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "نظافة",
+        "partOfSpeech": "noun",
+        "sourceLine": 64064,
+        "rawLineSha256": "05c8921577e30a5b062e4c669c51d80eec5c0397d1a47e0acf7afce2ae012033",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "cleanliness"
+        ],
+        "inspectedForm": "نَظَافَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "minshafa": {
+      "ar": "مِنْشَفَةٌ",
+      "tr": "minšafatun",
+      "en": "towel",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "منشفة",
+        "partOfSpeech": "noun",
+        "sourceLine": 14923,
+        "rawLineSha256": "37051d07ad97d39c009573f4aecbfc18db0f0f4a0f5ff17ffb586f0a6b4a606a",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "towel, drying towel"
+        ],
+        "inspectedForm": "مِنْشَفَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "idhn": {
+      "ar": "إِذْنٌ",
+      "tr": "ʔiḏnun",
+      "en": "permission",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "إذن",
+        "partOfSpeech": "noun",
+        "sourceLine": 10079,
+        "rawLineSha256": "c483ca32f16302e8dc2b4f83d0224e9ad0f3b6c7626cd97cc139ca2576e1d2fe",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "permission, authorization"
+        ],
+        "inspectedForm": "إِذْنٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "qalaq": {
+      "ar": "قَلَقٌ",
+      "tr": "qalaqun",
+      "en": "worry",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "قلق",
+        "partOfSpeech": "noun",
+        "sourceLine": 14344,
+        "rawLineSha256": "9765d4725900cd89ce3f127837c214b0eb126d01d20b2cdd12cab5c8c88f1f49",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "agitation, worry, trouble, disquietude, anxiety"
+        ],
+        "inspectedForm": "قَلَقٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "udhun": {
+      "ar": "أُذُنٌ",
+      "tr": "ʔuḏunun",
+      "en": "ear",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "أذن",
+        "partOfSpeech": "noun",
+        "sourceLine": 757,
+        "rawLineSha256": "6eba4a752d699e5bd4cbfbae341131fdc0b5a13cd5db20aa2887eb9d6c86b051",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "ear"
+        ],
+        "inspectedForm": "أُذُنٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "isaba": {
+      "ar": "إِصَابَةٌ",
+      "tr": "ʔiṣābatun",
+      "en": "injury",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "إصابة",
+        "partOfSpeech": "noun",
+        "sourceLine": 14861,
+        "rawLineSha256": "855de8649573a3ffe293198b603a26b5ae4c028ce1ecb480bf124cfc7d4b5049",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "injury, trauma"
+        ],
+        "inspectedForm": "إِصَابَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "tanaffus": {
+      "ar": "تَنَفُّسٌ",
+      "tr": "tanaffusun",
+      "en": "breathing",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "تنفس",
+        "partOfSpeech": "noun",
+        "sourceLine": 5039,
+        "rawLineSha256": "37c3b5ec12c8d116e60f26843bfdfe4855135d2def695fdf3a3652495f644440",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "breathing"
+        ],
+        "inspectedForm": "تَنَفُّسٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "jurh": {
+      "ar": "جُرْحٌ",
+      "tr": "jurḥun",
+      "en": "wound",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "جرح",
+        "partOfSpeech": "noun",
+        "sourceLine": 4349,
+        "rawLineSha256": "5fe84253e4568d71eefcac608fb724da5f86299b27e6b0e18d2ef0a11b58d58b",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "wound"
+        ],
+        "inspectedForm": "جُرْحٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "humma": {
+      "ar": "حُمَّى",
+      "tr": "ḥummā",
+      "en": "fever",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حمى",
+        "partOfSpeech": "noun",
+        "sourceLine": 3556,
+        "rawLineSha256": "e61caf512bd0accf13d7c6c959cae2f0d5ecbfff1d15d558007d4f6a97e6ee70",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "fever"
+        ],
+        "inspectedForm": "حُمَّى",
+        "formTags": [
+          "indefinite",
+          "invariable",
+          "nominative",
+          "singular"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "sinn": {
+      "ar": "سِنٌّ",
+      "tr": "sinnun",
+      "en": "tooth",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "سن",
+        "partOfSpeech": "noun",
+        "sourceLine": 1675,
+        "rawLineSha256": "a18414d68a3dc78eda312b0f112e5e080d0e8d919f6e2aff58f4c7b39c7bdabf",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "tooth, tusk, fang"
+        ],
+        "inspectedForm": "سِنٌّ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "sadr": {
+      "ar": "صَدْرٌ",
+      "tr": "ṣadrun",
+      "en": "chest",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "صدر",
+        "partOfSpeech": "noun",
+        "sourceLine": 327,
+        "rawLineSha256": "e83023c7aca374daf4d47cc73bb4e8bd6de14428eb1f214abdd292a18e2a4631",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "a chest, a breast",
+          "a bust, a bosom"
+        ],
+        "inspectedForm": "صَدْرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "dimad": {
+      "ar": "ضِمَادٌ",
+      "tr": "ḍimādun",
+      "en": "bandage",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ضماد",
+        "partOfSpeech": "noun",
+        "sourceLine": 64631,
+        "rawLineSha256": "77efbf2921538efca7400b4ab39579b23a18d84a38d37c238bb715bb4fc7b3ed",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "bandage, dressing, gauze, fillet, cast"
+        ],
+        "inspectedForm": "ضِمَادٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "aynEye": {
+      "ar": "عَيْنٌ",
+      "tr": "ʕaynun",
+      "en": "eye",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عين",
+        "partOfSpeech": "noun",
+        "sourceLine": 151,
+        "rawLineSha256": "6c738664d5fb0c859159ae4e4a0d43fd7e1a1f841ea9ab8504d96aabdf8fde04",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "eye (organ)"
+        ],
+        "inspectedForm": "عَيْنٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    },
+    "nabd": {
+      "ar": "نَبْضٌ",
+      "tr": "nabḍun",
+      "en": "pulse",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "نبض",
+        "partOfSpeech": "noun",
+        "sourceLine": 6941,
+        "rawLineSha256": "043996f32216a15ef9194da9ede0df9c504dea8cccee20c2cc5010aaba878d2e",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "pulsating vein or artery, pulse"
+        ],
+        "inspectedForm": "نَبْضٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None."
+      }
+    }
+  },
+  "rawExtract": ".local/complete-game-evidence/mountain-healer-lexicon-full.json"
+}
