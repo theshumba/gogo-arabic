@@ -13,7 +13,7 @@ export function exerciseMountainArrivalStory(predecessor,situation='heat',{demo=
  state.oasisJourney.mountainArrival=freshMountainArrival();if(demo)state.demo={opening:structuredClone(state.opening)};
  state.time={...state.time,isPaused:false};state.settings={...state.settings,reducedMotion:false};
  const o=()=>demo?state.demo.opening:state.opening,s=()=>state.oasisJourney.mountainArrival;
- if(!demo)for(const id of Object.keys(MOUNTAIN_ARRIVAL_WORDS)){assert(!o().words[id],'Source definition must remain new: '+id);const modality=o().profile==='beginner'?'listen':'read';o().words[id]={taughtAt:1,primary:modality,modalities:{[modality]:{taughtAt:1}},sourceTeachingFixture:true};}
+ if(!demo)for(const id of Object.keys(MOUNTAIN_ARRIVAL_WORDS)){if(o().words[id])continue;const modality=o().profile==='beginner'?'listen':'read';o().words[id]={taughtAt:1,primary:modality,modalities:{[modality]:{taughtAt:1}},sourceTeachingFixture:true};}
  const command=(e,physical={})=>{const c=canonicalMountainArrivalCommand(state,e,demo,physical);if(!c)return null;const changed=applyMountainArrivalEvent(s(),c,{demo});if(changed){events.push(c);assert.deepEqual(validateMountainArrival(s(),{demo}),s());}return changed;};
  const reset=()=>controller=new MountainArrivalTraveller(()=>state,()=>null,command,()=>false,demo);
  const save=label=>snapshots.push({label,story:structuredClone(s()),opening:{map:o().map,position:{...o().position}}});

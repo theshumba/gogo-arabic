@@ -1,3 +1,5 @@
+import {MOUNTAIN_ARRIVAL_WORDS} from '../src/data/oasis/mountainArrivalCurriculum.js';
+import {MOUNTAIN_ARRIVAL_LINES} from '../src/data/oasis/mountainArrivalLines.js';
 import {BEDOUIN_DEPARTURE_WORDS} from '../src/data/oasis/bedouinDepartureCurriculum.js';
 import {BEDOUIN_DEPARTURE_LINES} from '../src/data/oasis/bedouinDepartureLines.js';
 import {BEDOUIN_STARS_WORDS} from '../src/data/oasis/bedouinStarsCurriculum.js';
@@ -93,7 +95,10 @@ const starsLines=Object.fromEntries(Object.entries({...BEDOUIN_STARS_WORDS,...BE
 for(const id of Object.keys(starsLines))if(earlierLines[id]||weaversLines[id]||storiesLines[id])throw new Error('Stars clip ID overlaps earlier media: '+id);
 const departureLines=Object.fromEntries(Object.entries({...BEDOUIN_DEPARTURE_WORDS,...BEDOUIN_DEPARTURE_LINES}).map(([id,line])=>[id,{...line,source:line.source||'Original fictional shared-loading and changed-plan model; qualified/native review pending.'}]));
 for(const id of Object.keys(departureLines))if(earlierLines[id]||weaversLines[id]||storiesLines[id]||starsLines[id])throw new Error('Departure clip ID overlaps earlier media: '+id);
-const lines={...earlierLines,...weaversLines,...storiesLines,...starsLines,...departureLines};
+const previousLines={...earlierLines,...weaversLines,...storiesLines,...starsLines,...departureLines};
+const arrivalLines=Object.fromEntries(Object.entries({...MOUNTAIN_ARRIVAL_WORDS,...MOUNTAIN_ARRIVAL_LINES}).map(([id,line])=>[id,{...line,source:line.source||'Original fictional Mountain Arrival model; qualified/native review pending.'}]));
+for(const id of Object.keys(arrivalLines))if(previousLines[id])throw new Error('Mountain Arrival clip ID overlaps earlier media: '+id);
+const lines={...previousLines,...arrivalLines};
 function hasSamples(path) {
   if (!existsSync(path)) return false;
   const data = readFileSync(path);
@@ -163,4 +168,6 @@ writeFileSync(new URL('bedouin-weavers-manifest.json',root),JSON.stringify(Objec
 writeFileSync(new URL('bedouin-stories-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(storiesLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('bedouin-stars-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(starsLines).map(id=>[id,manifest[id]])),null,2)+'\n');
 writeFileSync(new URL('bedouin-departure-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(departureLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+writeFileSync(new URL('mountain-arrival-manifest.json',root),JSON.stringify(Object.fromEntries(Object.keys(arrivalLines).map(id=>[id,manifest[id]])),null,2)+'\n');
+
 await writeOpeningAudioManifest();

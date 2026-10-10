@@ -7,7 +7,7 @@ import {MOUNTAIN_ARRIVAL_WORDS,MOUNTAIN_ARRIVAL_DISTRICT,MOUNTAIN_ARRIVAL_REGION
 import {MOUNTAIN_ARRIVAL_ART} from '../oasis/mountainArrivalPlaces.js';
 import {mountainArrivalConstruction} from '../../../scripts/mountain-arrival-construction.mjs';
 import {projectMountainArrivalStoryMap} from '../oasis/mountainArrivalProjection.js';
-const prior=(profile='reader')=>({opening:{profile,words:Object.fromEntries(Object.keys(NATIVE_WORDS).map(id=>[id,{taughtAt:1,primary:profile==='beginner'?'listen':'read',modalities:{read:{taughtAt:1},listen:{taughtAt:1}}}])),facts:{campMasterPassed:true},letters:{old:true},trialHistory:[{id:'earlier-trial'}],map:'mountainroad',position:{x:57,y:27,dir:'right'}},oasisJourney:{campaign:{pages:['oasis_village','ancient_library','desert_marketplace','farmland','bedouin_camp']},campDeparture:{reported:true,work:{reported:true}}},time:{isPaused:false},settings:{reducedMotion:false}});
+const prior=(profile='reader')=>({opening:{profile,words:Object.fromEntries(Object.keys(NATIVE_WORDS).filter(id=>!MOUNTAIN_ARRIVAL_WORDS[id]).map(id=>[id,{taughtAt:1,primary:profile==='beginner'?'listen':'read',modalities:{read:{taughtAt:1},listen:{taughtAt:1}}}])),facts:{campMasterPassed:true},letters:{old:true},trialHistory:[{id:'earlier-trial'}],map:'mountainroad',position:{x:57,y:27,dir:'right'}},oasisJourney:{campaign:{pages:['oasis_village','ancient_library','desert_marketplace','farmland','bedouin_camp']},campDeparture:{reported:true,work:{reported:true}}},time:{isPaused:false},settings:{reducedMotion:false}});
 const initial=()=>{const state=prior();state.oasisJourney.mountainArrival=freshMountainArrival();state.opening.map='ridgeentry';state.opening.position={x:29,y:28,dir:'right'};return state;};
 const dispatch=(state,e,demo=false)=>{const c=canonicalMountainArrivalCommand(state,e,demo);return c&&applyMountainArrivalEvent(state.oasisJourney.mountainArrival,c,{demo});};
 describe('Mountain Arrival bounded source conversation, need and future plan',()=>{
@@ -49,9 +49,9 @@ describe('Mountain Arrival bounded source conversation, need and future plan',()
    expect(projectMountainArrivalStoryMap(maps.ridgeentry,s,maps).sprites.find(p=>p.objectId==='ridge-entry-rest-card').asset).toBe('ridge-arrival-rest-'+(s.destination==='shade'?'shade':'room'));
   }
  });
- it('keeps seventeen source definitions and all model drafts unregistered and explicitly awaiting review',()=>{
+ it('registers seventeen development definitions and keeps models explicitly awaiting review',()=>{
   expect(Object.keys(MOUNTAIN_ARRIVAL_WORDS)).toHaveLength(17);expect(MOUNTAIN_ARRIVAL_DISTRICT.words).toHaveLength(20);expect(new Set(MOUNTAIN_ARRIVAL_REGIONAL_WORDS).size).toBeGreaterThan(20);
-  for(const[id,w]of Object.entries(MOUNTAIN_ARRIVAL_WORDS)){expect(NATIVE_WORDS[id]).toBeUndefined();expect(w.review).toBe('pending-native-review');expect(w.source).toContain('content-draft.json');expect(MOUNTAIN_ARRIVAL_ART[w.icon]).toBeTruthy();}
+  for(const[id,w]of Object.entries(MOUNTAIN_ARRIVAL_WORDS)){expect(NATIVE_WORDS[id]).toEqual(w);expect(w.review).toBe('pending-native-review');expect(w.source).toContain('content-draft.json');expect(MOUNTAIN_ARRIVAL_ART[w.icon]).toBeTruthy();}
   for(const id of MOUNTAIN_ARRIVAL_DISTRICT.words)expect(MOUNTAIN_ARRIVAL_WORDS[id]||NATIVE_WORDS[id]).toBeTruthy();
   for(const line of Object.values(MOUNTAIN_ARRIVAL_LINES))expect(line.review).toBe('pending-native-review');
  });

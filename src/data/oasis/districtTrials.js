@@ -1,3 +1,4 @@
+import {MOUNTAIN_ARRIVAL_TRIAL} from './mountainArrivalReadiness.js';
 import {BEDOUIN_WORLD_WORDS,BEDOUIN_WORLD_FACTS} from './bedouinWorldCurriculum.js';
 import {BEDOUIN_DEPARTURE_DISTRICT} from './bedouinDepartureCurriculum.js';
 import {BEDOUIN_STARS_DISTRICT} from './bedouinStarsCurriculum.js';
@@ -34,6 +35,7 @@ import { GROVE_DISTRICT } from './groveCurriculum.js';
 import { SPRING_DISTRICT } from './springCurriculum.js';
 import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
+  mountainArrival:MOUNTAIN_ARRIVAL_TRIAL,
   campMaster:{words:BEDOUIN_WORLD_WORDS,strong:.97,fact:'campMasterPassed',requires:BEDOUIN_WORLD_FACTS,gate:'campDeparturePassed',title:'Sufyan’s Camp scholar challenge',label:'Camp scholar',storyMessage:'Pass all six Camp district trials before meeting this world challenge.',after:'The Camp scholar challenge is passed. Collect the fifth manuscript page from Sufyan’s folio in the council tent. Return to the Camp people and their work whenever you like.'},
   campDeparture:{...BEDOUIN_DEPARTURE_DISTRICT,fact:'campDeparturePassed',requires:['campStarsPassed','campDepartureReady'],gate:'campStarsPassed',title:'Aziza’s Departure trial',label:'Departure',storyMessage:'Divide and load both bundles, inspect and report the work, carry the changed evening plan to the council, retell it to Hafsa and remember the five supported readings first.',after:'Your shared loading and changed plan are remembered. Meet Sufyan at the council-tent folio for the Camp scholar challenge, revisit the Camp people, or return to the Stars route.'},
   campStars:{...BEDOUIN_STARS_DISTRICT,fact:'campStarsPassed',requires:['campStoriesPassed','campStarsReady'],gate:'campStoriesPassed',title:'Nafisa’s Stars trial',label:'Stars',storyMessage:'Follow the three ridge stops, compare the observations, correct the chart, relay the route, report it and remember the four supported examples first.',after:'The checked route and your word work are remembered. Revisit the guide, traveller and chart table, or return to the Stories road.'},
@@ -73,6 +75,7 @@ export const NATIVE_TRIALS = {
 
 // Restoring a trial reopens its own teacher, without granting another district's pass.
 export const NATIVE_TRIAL_MOMENTS = {
+  mountainArrival:{id:'ridgemahirteacher',activity:'ridge-arrival-trial',map:'ridgeguidehouse',trial:true},
   campMaster:{id:'departure-master-folio-card',activity:'camp-master',map:'counciltent',trial:true},
   campDeparture:{id:'azizacoordinator',activity:'camp-departure-plan',map:'departurecircle',trial:true},
   campStars:{id:'nafisasurveyor',activity:'camp-stars-plan',map:'watchground',trial:true},

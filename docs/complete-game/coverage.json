@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "legacy-exterior-and-interiors",
+      "sourceStatus": "legacy-exterior-and-interiors; native Arrival registered/public-demo accepted, normal acceptance pending",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -596,7 +596,7 @@
       "humanLanguageReview": "not recorded",
       "humanSceneReview": "not inferred from source",
       "nativeArrivalSource": {
-        "status": "unregistered source story/demo, canonical root saves, trial readiness, seated pose and isolated development audio, not playable",
+        "status": "Registered playable Arrival screens and accepted compiled public demo chapters. Normal Arrival journeys and all human/release review remain unproven.",
         "places": 6,
         "cast": 6,
         "originalArtEntries": 37,
@@ -604,14 +604,19 @@
         "isolatedViews": 234,
         "inspectedCurrentViews": 7,
         "protectedFilesUnchanged": 7772,
-        "addedRuntimeWordsPlacesTrialsPages": 0,
+        "addedRuntimeWordsPlacesTrialsPages": {
+          "definitions": 17,
+          "places": 6,
+          "trial": 1,
+          "pages": 0
+        },
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "Playable connection: model screens, NativeWord lessons, physical traveller updates, registered maps/bank/audio/trial, and demo travel/chapter/reset controls, then actual three-profile normal/public continuations.",
-        "unregisteredDefinitions": 17,
-        "unregisteredCoreWords": 20,
-        "unregisteredRegionalWords": 27,
-        "unregisteredModelDrafts": 63,
+        "next": "Connect strict source story/page readiness to actual normal trial start, then exercise all three same-profile Camp parents through lessons, physical escort/return, conversations/readings, delayed recalls, perfect trial, mid-task reload/public backups, earlier-world return, demo isolation and actual asset-failure recovery. Add complete public skip-then-continue routes beyond authored chapter probes.",
+        "unregisteredDefinitions": 0,
+        "unregisteredCoreWords": 0,
+        "unregisteredRegionalWords": 0,
+        "unregisteredModelDrafts": 0,
         "sourceRepliesPerProfileSituation": 26,
         "sourceLeafSaveCodecRoundTrips": 144,
         "sourceDemoChapterChoices": 17,
@@ -626,11 +631,24 @@
         "sourceTrialReadinessContract": true,
         "sourceRestPosture": true,
         "sourceDevelopmentAudioClips": 80,
-        "registeredArrivalAudioClips": 0,
+        "registeredArrivalAudioClips": 80,
         "sourceRestViews": 234,
         "sourceRestCurrentPhonesInspected": 4,
         "sourceRestProtectedFilesUnchanged": 8300,
-        "restRootAudioEvidence": "docs/complete-game/mountain-arrival-rest-root-audio-evidence.json"
+        "restRootAudioEvidence": "docs/complete-game/mountain-arrival-rest-root-audio-evidence.json",
+        "registeredDefinitions": 17,
+        "registeredCoreWords": 20,
+        "registeredRegionalWords": 27,
+        "registeredModelDrafts": 63,
+        "registeredPlaces": 6,
+        "registeredDistrictTrials": 1,
+        "normalArrivalProfilesAccepted": 0,
+        "playerConnectionEvidence": "docs/complete-game/mountain-arrival-player-connection-evidence.json",
+        "publicDemoChapters": 34,
+        "publicDemoReplies": 52,
+        "publicDemoConversationSkips": 18,
+        "publicDemoDecodedClips": 80,
+        "publicDemoBuild": "b7ca7e43b98b"
       }
     },
     {
@@ -912,7 +930,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_oasis",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           }
         ]
       },
@@ -932,7 +950,7 @@
             "targetZone": "oasis_village",
             "targetEntry": "from_library",
             "label": "Oasis Village",
-            "labelArabic": "\u0648\u0627\u062d\u064e\u0629 \u0627\u0644\u062d\u064f\u0631\u0648\u0641"
+            "labelArabic": "واحَة الحُروف"
           },
           {
             "id": "library-to-marketplace",
@@ -944,7 +962,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_library",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           }
         ]
       },
@@ -965,7 +983,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_marketplace",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           },
           {
             "id": "market-to-farmland",
@@ -977,7 +995,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_marketplace",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           }
         ]
       },
@@ -999,7 +1017,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_farmland",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           },
           {
             "id": "farm-to-bedouin",
@@ -1011,7 +1029,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_farmland",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           }
         ]
       },
@@ -1033,7 +1051,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_bedouin",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           },
           {
             "id": "bedouin-to-mountain",
@@ -1045,7 +1063,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_bedouin",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           }
         ]
       },
@@ -1067,7 +1085,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_mountain",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           },
           {
             "id": "mountain-to-port",
@@ -1079,7 +1097,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_mountain",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       },
@@ -1101,7 +1119,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_port",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           },
           {
             "id": "port-to-palace",
@@ -1113,7 +1131,7 @@
             "targetZone": "royal_palace",
             "targetEntry": "from_port",
             "label": "Royal Palace",
-            "labelArabic": "\u0627\u0644\u0642\u064e\u0635\u0631 \u0627\u0644\u0645\u064e\u0644\u064e\u0643\u064a"
+            "labelArabic": "القَصر المَلَكي"
           }
         ]
       },
@@ -1135,7 +1153,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_palace",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       }
@@ -2230,10 +2248,12 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 182,
+    "sourceSceneCount": 194,
     "constructionOnlyDistricts": [],
-    "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "188 registered native places, 403 development definitions, 1151 model entries, 174 cast rows, 30 district trials and five master trials/pages. The fifth Camp scholar has three accepted controlled normal same-profile Departure continuations and a complete compiled public owner-demo journey on 34490de6738a. Each normal continuation retains 403 taught records, 14 current trial records and five pages with earlier campaign/letter fixtures explicit. Eighteen districts across Mountain Village, Coastal Port and Royal Palace, three scholars/pages, sixteen post-story destinations, the ending, optional depth and continuing life remain, along with all human/offline/cloud/device/controller/duration/retention/transfer work. Work is local and unpublished.",
+    "playerConnectionPendingBrowserDistricts": [
+      "mountainArrival"
+    ],
+    "runtime": "194 registered native places, 420 development definitions, 1231 model entries, 180 cast rows, 31 district trial contracts and five master trials/pages. Thirty districts and five scholars/pages are accepted in controlled normal profiles; registered Mountain Arrival has accepted compiled public demo chapters, not yet normal profile journeys. Eighteen districts including Arrival, three scholars/pages, sixteen post-story destinations, ending, optional/continuing-life and all human/offline/cloud/device/controller/duration/retention/transfer work remain. Local and unpublished.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7242,7 +7262,7 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
     "modelVoice": "1,019 registered local development models, including 47 new Stories clips with nonempty WAV sample evidence. Actual Stories muted Firefox ends and all qualified/native voice and language review are pending.",
@@ -8503,6 +8523,12 @@
       "normalEachTaughtWords": 403,
       "normalEachTrialRecords": 14,
       "normalEachPages": 5
+    },
+    "mountainArrivalPlayerConnection": {
+      "evidence": "docs/complete-game/mountain-arrival-player-connection-evidence.json",
+      "status": "Registered playable Arrival screens and accepted compiled public demo chapters. Normal Arrival journeys and all human/release review remain unproven.",
+      "publicBuild": "b7ca7e43b98b",
+      "normalAcceptance": false
     }
   },
   "learning": {

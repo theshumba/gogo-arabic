@@ -2,7 +2,7 @@ import {openingProgress,wordModality} from '../opening/learning.js';
 import {validateMountainArrival,mountainArrivalReadings} from './mountainArrival.js';
 import {MOUNTAIN_ARRIVAL_DISTRICT} from './mountainArrivalCurriculum.js';
 import {mountainArrivalAvailable} from './mountainArrivalWorkCommands.js';
-// Source trial contract, to be registered with the complete playable addition.
+// Arrival trial requires the completed help story and four supported readings.
 export const MOUNTAIN_ARRIVAL_TRIAL={...MOUNTAIN_ARRIVAL_DISTRICT,fact:'mountainArrivalPassed',requires:['campMasterPassed','mountainArrivalReady'],gate:'campMasterPassed',title:'Mahir’s Arrival trial',label:'Mountain Arrival',storyMessage:'Ask what help Kamal wants, clarify his request, walk together, confirm the rest, hear his account, observe and relay the weather, report to Zayna and remember the four supported readings first.',after:'The requested rest, observed weather and your word work are remembered. Revisit the lodge, lookout, guide and Camp road.'};
 export function mountainArrivalStoryReady(s){
  try{

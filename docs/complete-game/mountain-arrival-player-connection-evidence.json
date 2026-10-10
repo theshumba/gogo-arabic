@@ -1,0 +1,180 @@
+{
+  "status": "Registered playable Arrival screens and accepted compiled public demo chapters. Normal Arrival journeys and all human/release review remain unproven.",
+  "previousCheckpoint": "5232b7b8c7e5b19318d493ae5b526f49b5bb8696",
+  "previousGoalTurn": "No progress: answered the remaining-content question. This turn changes the registered playable game and obtains actual Firefox evidence.",
+  "runtime": {
+    "places": 194,
+    "developmentDefinitions": 420,
+    "modelEntries": 1231,
+    "castRows": 180,
+    "registeredDistrictTrials": 31,
+    "registeredMasterTrials": 5,
+    "districtsAcceptedInAllThreeNormalProfiles": 30,
+    "scholarsAndPagesAcceptedLocally": 5
+  },
+  "registration": {
+    "registeredPlaces": 194,
+    "registeredDefinitions": 420,
+    "registeredTrials": 36,
+    "registeredCastRows": 180,
+    "registeredModels": 1231,
+    "arrivalPlaces": 6,
+    "arrivalClips": 80,
+    "earlierMapsExactExceptDeliberateCampExit": 188,
+    "earlierDefinitionsExact": 403,
+    "earlierTrialContractsExact": 35,
+    "earlierCastRowsAndPixelsExact": 174,
+    "earlierModelsExact": 1151,
+    "protectedArtAudioFilesUnchanged": 2732,
+    "expectedGeneratedChanges": [
+      "public/assets/opening/CREDITS.txt",
+      "public/assets/opening/people.png",
+      "public/assets/opening/placements.json",
+      "src/data/opening/audioModels.json"
+    ],
+    "earlierStillRecipesExact": true,
+    "newChapterRecipes": 34,
+    "privateBaselineSha256": "34cf2a45192381ebd584eeddbc37dd46602dd247269e646b7364377a0993e52e",
+    "humanReview": "pending",
+    "releaseReady": false
+  },
+  "publicDemo": {
+    "browser": "Firefox",
+    "build": "b7ca7e43b98b",
+    "precacheFiles": 4779,
+    "chapters": 34,
+    "answeredReplies": 52,
+    "repeatedModels": 6,
+    "conversationSkips": 18,
+    "decodedAndEndedDevelopmentClips": 80,
+    "responses": 3621,
+    "pageErrors": [],
+    "failedRequests": [],
+    "developmentHooksAbsent": true,
+    "normalLocalStorageAndIndexedDbExact": true,
+    "chapterCodecRoundTrips": 34,
+    "arbitraryTravelAndReloadKeepArrivalStory": true,
+    "trialBypassCreatesOnlyDemoFact": true,
+    "scopedResetClearsArrivalFactAndKeepsEarlierJourneyLeaves": true,
+    "actualCampReaderBackupSha256": "31dc0e31400b360643876ddf5e16557b0810ff2113b750dd21700966e8a11428",
+    "normalArrivalPlayed": false,
+    "media": "Real decoded/end events at four times speed, muted in disposable Firefox. Development Majed voices, pending qualified review."
+  },
+  "inspectedPhones": {
+    "heat-account": {
+      "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/heat-account.png",
+      "sha256": "5954b81ade4bf54957f695d7268ba6bf21c0459603ffb4fdb5e793f1e37bd544",
+      "ownerReview": "pending"
+    },
+    "heat-weather": {
+      "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/heat-weather.png",
+      "sha256": "aa2d6bc65d94a07ab1d7ea60776e8551b9feb945c1ecf5a431b5e08c1eb23f37",
+      "ownerReview": "pending"
+    },
+    "cold-account": {
+      "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/cold-account.png",
+      "sha256": "a08c2c35af87208856de616b376fb815bc709f654ea5b72486adf2ca49c85e8f",
+      "ownerReview": "pending"
+    },
+    "cold-weather": {
+      "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/cold-weather.png",
+      "sha256": "25d45ff078d72f53cba6640360b1795f585236442d0b84b18e1ca2a3b757f67b",
+      "ownerReview": "pending"
+    },
+    "heat-welcome": {
+      "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/heat-welcome.png",
+      "sha256": "86b57a91082126d5aed929b67fbcb3bbb045ece056bf6cb1b08a6cb720b99a8c",
+      "ownerReview": "pending"
+    },
+    "cold-rest": {
+      "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/cold-rest.png",
+      "sha256": "9f4f303b63768b364d9ce732d64ec4c1bde19fe18e44de0bd5dcf2e37bfa3184",
+      "ownerReview": "pending"
+    }
+  },
+  "tests": {
+    "passed": 6944,
+    "failed": 0,
+    "skipped": 11,
+    "files": 445,
+    "newArrivalUIAndSceneChecks": 9,
+    "existingSkips": "Eleven existing checks remain skipped; no claim that these requirements are achieved."
+  },
+  "terminalJobs": {
+    "initialAffected4943": 1,
+    "initialUI9304": 1,
+    "initialFull95191": 1,
+    "initialSceneProbe": "exit 1, mocked EventBus lacked emit; corrected",
+    "affectedUI60247": 0,
+    "finalFull29152": 0,
+    "rootBuild1208": 0,
+    "rootBuild65221": 0,
+    "pagesBuild2329": 0,
+    "initialPublic86546": 1,
+    "correctedPublic15367": 0,
+    "registrationProof": "exit 0"
+  },
+  "initialFailures": "The first affected run retained four source-only expectations. Four global totals retained the old registry size. New screen tests inherited fake timers, and a scene test needed the EventBus mock. The first public run used the root build with the Pages URL and timed out at Play normally. Corrected final runs are recorded separately; failed raw receipts remain local.",
+  "rawEvidence": {
+    "mountain-arrival-registration-before.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registration-before.json",
+      "sha256": "34cf2a45192381ebd584eeddbc37dd46602dd247269e646b7364377a0993e52e"
+    },
+    "mountain-arrival-registration-protected.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registration-protected.json",
+      "sha256": "f605f426e4ac0888143d0f5c0db614e9e449f17f8f66b2c47e361355f416afe9"
+    },
+    "mountain-arrival-registration-result.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registration-result.json",
+      "sha256": "6c5038e0bf9061c068ba188b8afdd81752255ff7b8f210124c132b55d5ea3dd5"
+    },
+    "mountain-arrival-registration.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registration.log",
+      "sha256": "f8f3d65ba76a032728a504b4710ab8b20fce780e9f7cfd2a7b37815b31c1d2f2"
+    },
+    "mountain-arrival-registered-full-final.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registered-full-final.json",
+      "sha256": "88c447b23a06cc57633ee0bed5aaf7e7006438118b29aed1612f06b8d219047c"
+    },
+    "mountain-arrival-registered-full-final.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registered-full-final.log",
+      "sha256": "42defde38e90a6138e939d3180ff65844fadca4f187255ad5a176722f2442928"
+    },
+    "mountain-arrival-registered-pages-build.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-registered-pages-build.log",
+      "sha256": "93f8c9f99ac8d8267e5d4dcdffaa9b3fe28b21b11d563b5cb67cf550679d979b"
+    },
+    "mountain-arrival-public-pages.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-public-pages.log",
+      "sha256": "d6a5bb177332a6c0d785e307558f8084d93c54cd2abfbd80646ee2498789b3b1"
+    }
+  },
+  "publicRawReceipt": {
+    "path": ".local/complete-game-evidence/gogo-mountain-arrival-public-pages/result.json",
+    "sha256": "9741dac105a4a3625a4f7612c15230b728bc878b541c9ecc25e67f3a38a327b5",
+    "exitCode": 0
+  },
+  "sourceHashes": {
+    "src/components/Opening/MountainArrivalMoment.jsx": "92aa76d76fb84866841fa927bdfe4bcd95557636ec31bced2bdc10ab561d63a3",
+    "src/components/Opening/MountainArrivalMoment.test.jsx": "8bcf70c65d076124b57cd1f8f3bd81b53ee33ccb68d3de5c9ecdaa46c235f089",
+    "src/game/scenes/__tests__/OpeningScene.mountainArrival.test.js": "4b725d6ea11224bf503de9c1215cd528534023a6f5e71ca57522c2a58f35a147",
+    "src/components/Opening/OpeningWorld.jsx": "addfb00743f11319a890e3dd2c0ffd2d2ec9039d2bde76813a544233125d3a50",
+    "src/components/Opening/NativeWord.jsx": "5dc7c46f779b6d6aa373d97d3318c1552e9d110c8570d30e0f7d1742cbd099d0",
+    "src/game/scenes/OpeningScene.js": "4bfa1d4c8aa0fdaae39c03d41ae8c701e3f979970235811bee851fc8b5a643e0",
+    "src/data/opening/placements.js": "747d31156cd95f0e853ceefe12607aeb8318811be3bcf5ab1aebdba3ce316a60",
+    "src/data/oasis/roadCurriculum.js": "68a9d63a2b57dfe2a2e09d0cb24567ea2e2b07723275380e51219c6f427e1025",
+    "src/data/oasis/districtTrials.js": "fb968cbfac30550745bc473556d1e6d1f22d3aaee2e5a763e1e1e7f9ce7f7167",
+    "src/store/slices/demoSlice.js": "c5aa9127f9a0f3ec809ca353dbbe5b19e150f0a917d61357b1982098d3ec2008",
+    "scripts/build-opening.mjs": "07c88730cb272371d668ba36e4b34af128cb9069755f2cc8d5c2c23527756a89",
+    "scripts/build-opening-assets.py": "3c9d8513e12e86f12c2a562c9667500b147842df3006409c5beee8af579b7f74",
+    "scripts/build-road-audio.mjs": "48814298a705dc87a676a1d38bc505ba5eaa7af4a17d6ebb812aae8578c17e9f",
+    "scripts/opening-audio-manifest.mjs": "aade20bed042cf98a8f68b1bc4d224b559973e28c8ec9a72e265d1a09ff8f6d1",
+    "scripts/mountain-arrival-still-recipes.mjs": "fa2e7abcd2b553fc627193ffde93a18cb250605b4c3069e3df6475e0878fd312",
+    "scripts/verify-mountain-arrival-registration.mjs": "039289d957298b69c3947ebca5011cf1f33c5a28feae6c3d20194ffd60afe37a",
+    "scripts/verify-mountain-arrival-build.mjs": "eb275ce1ae4f6e81f04ea444db7ea0ce17b62ca6fe799a116e1766c30271ff20",
+    "scripts/bedouin-stories-public-helpers.mjs": "761720386780c09951b77f3e79c17a03dd49d53f705fd1668ddcee1ad8121c6f"
+  },
+  "next": "Connect strict source story/page readiness to actual normal trial start, then exercise all three same-profile Camp parents through lessons, physical escort/return, conversations/readings, delayed recalls, perfect trial, mid-task reload/public backups, earlier-world return, demo isolation and actual asset-failure recovery. Add complete public skip-then-continue routes beyond authored chapter probes.",
+  "remaining": "Eighteen campaign districts including not-yet-normal-accepted Arrival, three scholars/pages, sixteen post-story destinations, ending, focus/profession/home/seasonal/continuing-life depth, offline/cloud/device/controller/duration/retention/transfer and all qualified/human review remain. Local work only, no publication or spending.",
+  "releaseReady": false
+}

@@ -26,8 +26,8 @@ const demoSlice = createSlice({
       state.opening.position = position;
     },
     setDemoOpeningFact(state, action) {
-      if(['campDeparturePassed','campMasterPassed'].includes(action.payload)&&!IS_DEMO)return;
-      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed'].includes(action.payload)) return;
+      if(['campDeparturePassed','campMasterPassed','mountainArrivalPassed'].includes(action.payload)&&!IS_DEMO)return;
+      if (!['errand', 'bread', 'delivered', 'roadOpen', 'grovesPassed', 'springPassed', 'soukPassed','scholarsPassed','caravanPassed','oasisMasterPassed','libraryEntrancePassed','bindersPassed','cataloguePassed','scriptPassed','observatoryPassed','archivesPassed','libraryMasterPassed','marketArrivalPassed','provisionsPassed','makersPassed','exchangePassed','eveningPassed','councilPassed','marketMasterPassed','farmVillagePassed','canalPassed','orchardPassed','animalCarePassed','farmWorkshopsPassed','harvestPassed','farmlandMasterPassed','campWelcomePassed','campHerdsPassed','campWeaversPassed','campStoriesPassed','campStarsPassed','campDeparturePassed','campMasterPassed','mountainArrivalPassed'].includes(action.payload)) return;
       state.opening ??= freshOpening();
       state.opening.facts ??= {};
       state.opening.facts[action.payload] = true;

@@ -1,4 +1,4 @@
-// Unregistered source bank. Exact selected noun evidence remains in the lexical draft.
+// Registered development bank. Exact selected noun evidence remains in the lexical draft.
 export const MOUNTAIN_ARRIVAL_WORDS={
   "qadam": {
     "ar": "قَدَمٌ",

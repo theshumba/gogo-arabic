@@ -62,7 +62,7 @@ describe('Departure finite shared loading',()=>{
   const s=freshBedouinDepartureWork();s.loads.green='loaded';expect(departureManifestAsset(s)).toBe('camp-departure-manifest-green');s.loads.green='source';s.loads.blue='loaded';expect(departureManifestAsset(s)).toBe('camp-departure-manifest-blue');
  });
  it('registered construction preserves earlier cast rows and exposes six source places with pending review',()=>{
-  const c=departureConstruction();expect(c.registeredDeparture).toBe(true);expect(c.data.peopleRows.slice(0,168)).toEqual(OPENING_PLACEMENTS.peopleRows.slice(0,168));expect(c.data.peopleRows).toHaveLength(174);
+  const c=departureConstruction();expect(c.registeredDeparture).toBe(true);expect(c.data.peopleRows.slice(0,168)).toEqual(OPENING_PLACEMENTS.peopleRows.slice(0,168));expect(c.data.peopleRows).toHaveLength(180);
   for(const map of Object.values(c.data.maps)){expect(OPENING_PLACE_IDS).toContain(map.id);expect(map.review.composition).toContain('pending-owner-review');expect(map.review.audio).toContain('native-review-require-separate-build-evidence');}
   expect(Object.keys(c.reachability)).toHaveLength(6);
  });

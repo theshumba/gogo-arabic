@@ -3,7 +3,8 @@ import {buildOpeningPlacements,OPENING_PLACEMENTS,OPENING_PLACE_IDS,openingBlock
 import {MOUNTAIN_ARRIVAL_SPACES as spaces,MOUNTAIN_ARRIVAL_IDS as ids,MOUNTAIN_ARRIVAL_ART as assets,MOUNTAIN_ARRIVAL_CAST as cast} from '../src/data/oasis/mountainArrivalPlaces.js';
 export function mountainArrivalConstruction(){
 const full=buildOpeningPlacements({spaces,ids,assets,cast});
-assert(!OPENING_PLACE_IDS.some(id=>ids[id]),'Mountain construction remains unregistered');
+const registered=Object.keys(ids).filter(id=>OPENING_PLACE_IDS.includes(id));
+assert(registered.length===0||registered.length===6,'Arrival registration must include all six native places');
 for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))assert.deepEqual(full.maps[id],map,'Preserve actual registered map '+id);
 const data={...full,maps:Object.fromEntries(Object.keys(ids).map(id=>[id,full.maps[id]]))};
 for(const map of Object.values(data.maps))map.review={composition:'original native stone/stair/rest-centre construction; inspected unreviewed reference relationships; pending owner review',language:'pending-native-review',audio:'not-authored'};

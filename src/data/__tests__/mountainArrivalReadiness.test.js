@@ -7,7 +7,7 @@ const at=1700000000000;
 const taught=profile=>{const o=freshOpeningLearning(),mode=profile==='beginner'?'listen':'read';o.profile=profile;o.facts={campMasterPassed:true};o.words=Object.fromEntries(MOUNTAIN_ARRIVAL_DISTRICT.words.map(id=>[id,{taughtAt:at,primary:mode,modalities:{[mode]:{taughtAt:at,assisted:0,independent:0}}}]));return o;};
 const state=profile=>({opening:taught(profile),oasisJourney:{mountainArrival:mountainArrivalDemoMoment('personal','heat'),campaign:{pages:['bedouin_camp']}}});
 const recall=(o,assisted=false,offset=120000)=>{for(const id of MOUNTAIN_ARRIVAL_DISTRICT.words)expect(applyOpeningAnswer(o,{id,modality:o.words[id].primary,correct:true,assisted,token:'source-recall:'+id,at:at+offset})).toBe(true);};
-describe('Mountain Arrival unregistered source trial contract',()=>{
+describe('Mountain Arrival registered trial contract',()=>{
  it('requires twenty unique words, 97 percent strength and the Camp/report prerequisites',()=>{
   expect(MOUNTAIN_ARRIVAL_TRIAL.words).toHaveLength(20);expect(new Set(MOUNTAIN_ARRIVAL_TRIAL.words).size).toBe(20);expect(MOUNTAIN_ARRIVAL_TRIAL.strong).toBe(.97);expect(MOUNTAIN_ARRIVAL_TRIAL.requires).toEqual(['campMasterPassed','mountainArrivalReady']);
   expect(mountainArrivalReadiness({}).ready).toBe(false);

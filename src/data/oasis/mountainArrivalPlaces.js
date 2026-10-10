@@ -1,4 +1,4 @@
-// Unregistered Ridge Arrival construction. No runtime place, story pass or page is added here.
+// Ridge Arrival native places. Entry requires the Camp scholar and fifth page.
 import {nativeArt as art,nativeTable as table,surfaceItem as item,nativeExit as exit,nativeDoor as door,nativePaths} from './nativePlaceTools.js';
 const district='mountain_village:ridge_arrival';
 export const MOUNTAIN_ARRIVAL_NAMES={ridgeentry:'The ridge arrival',ridgesquare:'The stair terrace',travellerslodge:'The travellers’ lodge',restcourtyard:'The rest courtyard',ridgeguidehouse:'The guide’s house',lowerlookout:'The lower lookout'};

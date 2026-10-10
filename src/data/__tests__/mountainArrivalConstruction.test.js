@@ -5,19 +5,20 @@ import {mountainArrivalConstruction} from '../../../scripts/mountain-arrival-con
 const data=buildOpeningPlacements({spaces,ids,assets,cast});
 const point=p=>p.x+','+p.y;
 function reachable(map){const found=new Set([point(map.start)]),queue=[map.start];for(let i=0;i<queue.length;i++)for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const p={x:queue[i].x+dx,y:queue[i].y+dy};if(!found.has(point(p))&&!openingBlocked(map,p.x,p.y)){found.add(point(p));queue.push(p);}}return found;}
-describe('Unregistered Mountain Arrival shared construction',()=>{
+describe('Registered Mountain Arrival shared construction',()=>{
  it('uses the same six compiled scenes and safe poses in the isolated renderer',()=>{
   const construction=mountainArrivalConstruction();expect(Object.keys(construction.states)).toHaveLength(9);
   for(const id of Object.keys(ids))expect(construction.data.maps[id]).toEqual({...data.maps[id],review:construction.data.maps[id].review});
   for(const state of Object.values(construction.states))expect(openingBlocked(state.map,state.player.x,state.player.y)).toBe(false);
  });
- it('adds only isolated source places and cast while preserving every registered map and row',()=>{
+ it('reuses registered places and cast without duplicate rows or changed maps',()=>{
   expect(Object.keys(ids)).toHaveLength(6);expect(cast).toHaveLength(6);
   expect(Object.keys(assets)).toHaveLength(37);
-  for(const id of Object.keys(ids))expect(OPENING_PLACE_IDS).not.toContain(id);
+  for(const id of Object.keys(ids))expect(OPENING_PLACE_IDS).toContain(id);
   for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))expect(data.maps[id]).toEqual(map);
   expect(data.peopleRows.slice(0,OPENING_PLACEMENTS.peopleRows.length)).toEqual(OPENING_PLACEMENTS.peopleRows);
-  expect(data.peopleRows.slice(OPENING_PLACEMENTS.peopleRows.length)).toEqual(cast.map(([id])=>id));
+  expect(data.peopleRows).toEqual(OPENING_PLACEMENTS.peopleRows);
+  expect(data.peopleRows.slice(-6)).toEqual(cast.map(([id])=>id));
  });
  for(const id of Object.keys(ids))it(id+' has reachable work, supported cards and safe portals',()=>{
   const map=data.maps[id],found=reachable(map);expect(openingBlocked(map,map.start.x,map.start.y)).toBe(false);

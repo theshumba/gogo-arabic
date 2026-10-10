@@ -16,7 +16,7 @@ describe('Mountain Arrival request, measured escort and separate return account'
   expect(result.restores).toContain('walking');expect(result.restores).toContain('returning');expect(result.restores).toContain('await-account');
   expect(result.snapshots.find(p=>p.label==='rest-arrival').work.traveller.map).toBe(destination==='shade'?'restcourtyard':'travellerslodge');
   const maps=buildOpeningPlacements({spaces,ids,assets,cast}).maps;
-  for(const snapshot of result.snapshots){const projected=Object.values(maps).map(m=>projectMountainArrivalMap(m,snapshot.work,maps));expect(projected.flatMap(m=>m.people.filter(p=>p.id==='ridgekamaltraveller'))).toHaveLength(1);for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))expect(projected.find(m=>m.id===id)).toEqual(map);}
+  for(const snapshot of result.snapshots){const projected=Object.values(maps).map(m=>projectMountainArrivalMap(m,snapshot.work,maps));expect(projected.flatMap(m=>m.people.filter(p=>p.id==='ridgekamaltraveller'))).toHaveLength(1);for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))if(!ids[id])expect(projected.find(m=>m.id===id)).toEqual(map);}
  });
  it('requires the actual fifth page/pass and canonical request, ignoring payload location and destination',()=>{
   for(const mutate of [s=>s.opening.facts.campMasterPassed=false,s=>s.oasisJourney.campaign.pages=[],s=>s.oasisJourney.mountainArrival.requested=false,s=>s.oasisJourney.mountainArrival.destination='unknown',s=>s.opening.position.x=4]){const s=fixture();mutate(s);const before=structuredClone(s);expect(command(s,{type:'start-request',destination:'shade',map:'ridgesquare',x:34,y:29})).toBe(null);expect(s).toEqual(before);}
