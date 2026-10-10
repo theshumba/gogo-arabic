@@ -674,7 +674,7 @@
         "currentPublicSkipAcceptedSession": 16884
       },
       "nativeHealerPreparation": {
-        "status": "Six unregistered native places and finite source help, not accepted normal or public demo journeys",
+        "status": "Unregistered places, finite work, changing conversations, curriculum, strict story leaf and source demo chapters/skips. No accepted normal/public player journeys.",
         "newNounCandidates": 22,
         "coreNewNouns": 12,
         "coreEarlierReuses": 8,
@@ -706,7 +706,33 @@
         "normalBrowserJourneys": 0,
         "publicBrowserJourneys": 0,
         "evidence": "docs/complete-game/mountain-healer-work-evidence.json",
-        "next": "Changing conversations, curriculum/readings/returns, strict save/demo definitions and actual player integration"
+        "next": "Strict main/public save connection, player learning/studies, development clips, registered normal/demo routes and actual Firefox journeys. Continue every later requirement.",
+        "unregisteredDefinitions": 22,
+        "unregisteredCoreWords": 20,
+        "unregisteredRegionalWords": 32,
+        "unregisteredModelDrafts": 73,
+        "sourceStoryProfileBranches": 24,
+        "sourceRepliesPerNormalBranch": 30,
+        "sourceWrongRecoveriesPerNormalBranch": 3,
+        "sourceFamiliarWritesPerReadingProfile": 2,
+        "sourceBeginnerWrites": 0,
+        "sourceRepeats": 3,
+        "sourceReadings": 4,
+        "sourceReturns": 6,
+        "sourceWholeLeafRestores": [
+          51,
+          54,
+          57
+        ],
+        "sourceDemoChapters": 16,
+        "sourceDemoSkips": 14,
+        "sourceDemoContinuationBranches": 120,
+        "sourceDemoConsecutiveRoutes": 4,
+        "sourceStoryStates": 34,
+        "sourceStoryViews": 142,
+        "sourceStoryCurrentPhonesInspected": 8,
+        "sourceStoryProtectedFilesUnchanged": 9268,
+        "sourceStoryDemoEvidence": "docs/complete-game/mountain-healer-story-demo-evidence.json"
       }
     },
     {

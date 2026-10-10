@@ -44,5 +44,8 @@ def main(result_path=None,output='docs/stills-mountain-healer-study'):
     if result.get('workEvidence'):
         proof.update(sourceWorkOnly=True,sourceBranches=len(result['workEvidence']['branches']),fixtures='Request/account flags and player approaches are explicit source fixtures; worker movement uses real measured grid walkers, not browser learning.')
         (out/'work-evidence.json').write_text(json.dumps(result['workEvidence'],ensure_ascii=False,indent=2)+'\n')
+    if result.get('sourceEvidence'):
+        source=result['sourceEvidence'];proof.update(sourceStoryOnly=True,sourceBranches=len(source['branches']),unregisteredDefinitions=source['unregisteredDefinitions'],unregisteredCoreWords=source['unregisteredCoreWords'],unregisteredRegionalWords=source['unregisteredRegionalWords'],unregisteredModelDrafts=source['unregisteredModelDrafts'],sourceDemoChapters=source.get('sourceDemoChapters',0),sourceDemoSkips=source.get('sourceDemoSkips',0),sourceDemoContinuations=len(source.get('demoEvidence',[])),fixtures=source['branches'][0]['fixtures'])
+        (out/'story-evidence.json').write_text(json.dumps(source,ensure_ascii=False,indent=2)+'\n')
     (out/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(out/'protected-hashes.json').write_text(json.dumps(protected,indent=2)+'\n');print(json.dumps(proof))
 if __name__=='__main__':main(sys.argv[1] if len(sys.argv)>1 else None,sys.argv[2] if len(sys.argv)>2 else 'docs/stills-mountain-healer-study')
