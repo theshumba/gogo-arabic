@@ -1,0 +1,1104 @@
+{
+  "status": "Exact-source unregistered noun selections. Qualified/native review pending. No runtime places, words, audio, trials or pages added.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki, local SOURCE.txt.",
+  "purpose": "Pass Departure: relay the corrected weather account, distinguish a forecast from a confirmed plan, retain individual rest needs, agree a departure condition and hand the account to the next guide. Studies compare timing, directions, alternatives and commitments. No travel-safety certification or guaranteed forecast.",
+  "existingDefinitionBaseline": 504,
+  "newDefinitions": 39,
+  "coreWords": [
+    "tansiq",
+    "tawdih",
+    "khulasa",
+    "takid",
+    "istilam",
+    "mamarr",
+    "ubur",
+    "marhala",
+    "mahatta",
+    "imkan",
+    "ihtimal",
+    "mustaqbal",
+    "wusul",
+    "masuliya",
+    "ghadan",
+    "waad",
+    "haja",
+    "shart",
+    "tawaqqu",
+    "qarar"
+  ],
+  "regionalReuse": [
+    "taab",
+    "raha",
+    "tahdhir",
+    "malja",
+    "khutta",
+    "rahil",
+    "rafiq",
+    "murshid",
+    "wijha",
+    "khabar",
+    "sijill",
+    "tasheeh",
+    "takhir",
+    "mawid",
+    "niyya",
+    "haml",
+    "fahs",
+    "ittifaq"
+  ],
+  "existingReuseForms": {
+    "ghadan": {
+      "ar": "غَدًا",
+      "en": "tomorrow"
+    },
+    "waad": {
+      "ar": "وَعْدٌ",
+      "en": "promise"
+    },
+    "haja": {
+      "ar": "حَاجَةٌ",
+      "en": "need"
+    },
+    "shart": {
+      "ar": "شَرْطٌ",
+      "en": "condition"
+    },
+    "tawaqqu": {
+      "ar": "تَوَقُّعٌ",
+      "en": "expectation"
+    },
+    "qarar": {
+      "ar": "قَرَارٌ",
+      "en": "decision"
+    },
+    "taab": {
+      "ar": "تَعَبٌ",
+      "en": "fatigue"
+    },
+    "raha": {
+      "ar": "رَاحَةٌ",
+      "en": "rest"
+    },
+    "tahdhir": {
+      "ar": "تَحْذِيرٌ",
+      "en": "warning"
+    },
+    "malja": {
+      "ar": "مَلْجَأٌ",
+      "en": "shelter"
+    },
+    "khutta": {
+      "ar": "خُطَّةٌ",
+      "en": "plan"
+    },
+    "rahil": {
+      "ar": "رَحِيلٌ",
+      "en": "departure"
+    },
+    "rafiq": {
+      "ar": "رَفِيقٌ",
+      "en": "companion"
+    },
+    "murshid": {
+      "ar": "مُرْشِدٌ",
+      "en": "guide"
+    },
+    "wijha": {
+      "ar": "وِجْهَةٌ",
+      "en": "destination"
+    },
+    "khabar": {
+      "ar": "خَبَرٌ",
+      "en": "report"
+    },
+    "sijill": {
+      "ar": "سِجِلٌّ",
+      "en": "register"
+    },
+    "tasheeh": {
+      "ar": "تَصْحِيحٌ",
+      "en": "correction"
+    },
+    "takhir": {
+      "ar": "تَأْخِيرٌ",
+      "en": "delay"
+    },
+    "mawid": {
+      "ar": "مَوْعِدٌ",
+      "en": "appointment"
+    },
+    "niyya": {
+      "ar": "نِيَّةٌ",
+      "en": "intention"
+    },
+    "haml": {
+      "ar": "حَمْلٌ",
+      "en": "carrying"
+    },
+    "fahs": {
+      "ar": "فَحْصٌ",
+      "en": "examination"
+    },
+    "ittifaq": {
+      "ar": "اِتِّفَاقٌ",
+      "en": "agreement"
+    }
+  },
+  "mountainUnionBefore": 141,
+  "mountainUnionWithDraft": 189,
+  "mountainNewDefinitionsBefore": 101,
+  "mountainNewDefinitionsWithDraft": 140,
+  "remainingMountainNewDefinitionAllowance": 0,
+  "overlapMethod": "Stable IDs and NFD-stripped unvowelled lemmas compared with all 504 registered definitions and every new selection. Different meanings use the inspected dictionary sense, never an inferred homograph.",
+  "words": {
+    "tansiq": {
+      "ar": "تَنْسِيقٌ",
+      "tr": "tansīqun",
+      "en": "coordination",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "تنسيق",
+        "partOfSpeech": "noun",
+        "sourceLine": 69317,
+        "rawLineSha256": "570393b269ccfdd00f6ef812040fe62fd745d43abb46bbbc3a97347e715073dc",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "coordination, harmonization"
+        ],
+        "inspectedForm": "تَنْسِيقٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "tawdih": {
+      "ar": "تَوْضِيحٌ",
+      "tr": "tawḍīḥun",
+      "en": "clarification",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "توضيح",
+        "partOfSpeech": "noun",
+        "sourceLine": 72517,
+        "rawLineSha256": "fa0ba492a541956e4e3fe9d41398badca83131d2e97a53ce65e092af5f2277be",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "clarification, explanation, elucidation, disambiguation"
+        ],
+        "inspectedForm": "تَوْضِيحٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "khulasa": {
+      "ar": "خُلَاصَةٌ",
+      "tr": "ḵulāṣatun",
+      "en": "gist",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "خلاصة",
+        "partOfSpeech": "noun",
+        "sourceLine": 69227,
+        "rawLineSha256": "48fb11b364184cb3f9ca1615a2350a6f52536c19242343db8a51d4f7fa1780d8",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "synopsis, synthesis, essence, quintessence, gist, abstract, résumé etc."
+        ],
+        "inspectedForm": "خُلَاصَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "takid": {
+      "ar": "تَأْكِيدٌ",
+      "tr": "taʔkīdun",
+      "en": "confirmation",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "تأكيد",
+        "partOfSpeech": "noun",
+        "sourceLine": 16798,
+        "rawLineSha256": "4f03ee983c41890b4c17bbc0533460f6dd6486512a4c9d6fa0133d611d5d213f",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "confirmation, affirmation"
+        ],
+        "inspectedForm": "تَأْكِيدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "istilam": {
+      "ar": "اِسْتِلَامٌ",
+      "tr": "istilāmun",
+      "en": "receiving",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "استلام",
+        "partOfSpeech": "noun",
+        "sourceLine": 10507,
+        "rawLineSha256": "0f83dc161d690c3b0ab48f0f7c8a867e5986afaf31f260dc40615a02b9f309f3",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "receiving"
+        ],
+        "inspectedForm": "اِسْتِلَامٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "mamarr": {
+      "ar": "مَمَرٌّ",
+      "tr": "mamarrun",
+      "en": "pass",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ممر",
+        "partOfSpeech": "noun",
+        "sourceLine": 13714,
+        "rawLineSha256": "d27505c14ac67f04990b4a3f92b1e8991ad196279dfa6218468706eaa629fafe",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "passage, pass, ford"
+        ],
+        "inspectedForm": "مَمَرٌّ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ubur": {
+      "ar": "عُبُورٌ",
+      "tr": "ʕubūrun",
+      "en": "crossing",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عبور",
+        "partOfSpeech": "noun",
+        "sourceLine": 17163,
+        "rawLineSha256": "ae721edcd62057e6b7776a9bdb895e1edfa3d96fceef0925bae1f1d04efbcc9a",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "crossing, passing"
+        ],
+        "inspectedForm": "عُبُورٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "marhala": {
+      "ar": "مَرْحَلَةٌ",
+      "tr": "marḥalatun",
+      "en": "stage",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مرحلة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13269,
+        "rawLineSha256": "2cb782bd336a4e4aa3a5759749a9d44fc8f7d1c8be5bfaf4a6612f62e02d2885",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "phase, stage"
+        ],
+        "inspectedForm": "مَرْحَلَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "mahatta": {
+      "ar": "مَحَطَّةٌ",
+      "tr": "maḥaṭṭatun",
+      "en": "station",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "محطة",
+        "partOfSpeech": "noun",
+        "sourceLine": 5141,
+        "rawLineSha256": "c7ffe310a3e3406b0a7b80cf155d1439452778b5919da1870a86544733d47678",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "station"
+        ],
+        "inspectedForm": "مَحَطَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "imkan": {
+      "ar": "إِمْكَانٌ",
+      "tr": "ʔimkānun",
+      "en": "possibility",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "إمكان",
+        "partOfSpeech": "noun",
+        "sourceLine": 13252,
+        "rawLineSha256": "915a26a59444d28ab5b5266bf12edfc9ed868868907d410b285646e8ccc0d716",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "possibility"
+        ],
+        "inspectedForm": "إِمْكَانٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ihtimal": {
+      "ar": "اِحْتِمَالٌ",
+      "tr": "iḥtimālun",
+      "en": "probability",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "احتمال",
+        "partOfSpeech": "noun",
+        "sourceLine": 2961,
+        "rawLineSha256": "f51d48a9b1dc4faf21dd5be227ea13f5d1304162fa516a8debf01310ab7f7eaa",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "probability"
+        ],
+        "inspectedForm": "اِحْتِمَالٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "mustaqbal": {
+      "ar": "مُسْتَقْبَلٌ",
+      "tr": "mustaqbalun",
+      "en": "future",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مستقبل",
+        "partOfSpeech": "noun",
+        "sourceLine": 8249,
+        "rawLineSha256": "9a7723e207c32043351a6e59a861b481144c734a8395f86b26dde599f9f3acc0",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "future"
+        ],
+        "inspectedForm": "مُسْتَقْبَلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "wusul": {
+      "ar": "وُصُولٌ",
+      "tr": "wuṣūlun",
+      "en": "arrival",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "وصول",
+        "partOfSpeech": "noun",
+        "sourceLine": 11795,
+        "rawLineSha256": "ddc9564607f04220df956c4afe6238e4ba12f62538790c426fb8ff82d9f7e9d5",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "arrival"
+        ],
+        "inspectedForm": "وُصُولٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "masuliya": {
+      "ar": "مَسْؤُولِيَّةٌ",
+      "tr": "masʔūliyyatun",
+      "en": "responsibility",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مسؤولية",
+        "partOfSpeech": "noun",
+        "sourceLine": 785,
+        "rawLineSha256": "3c12e6fc6117b4d8ed107b84a28f799b54651102252754e2c0936c9d67beb782",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "responsibility"
+        ],
+        "inspectedForm": "مَسْؤُولِيَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "muhimma": {
+      "ar": "مُهِمَّةٌ",
+      "tr": "muhimmatun",
+      "en": "mission",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مهمة",
+        "partOfSpeech": "noun",
+        "sourceLine": 2048,
+        "rawLineSha256": "d68eecd89c8c5a0bbdd3130b6018d4ea6704b24bea1cea66abd86a9b7e769fdf",
+        "selectedSenseIndex": 4,
+        "selectedGlosses": [
+          "mission"
+        ],
+        "inspectedForm": "مُهِمَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "tawzi": {
+      "ar": "تَوْزِيعٌ",
+      "tr": "tawzīʕun",
+      "en": "distribution",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "توزيع",
+        "partOfSpeech": "noun",
+        "sourceLine": 66836,
+        "rawLineSha256": "6122911cb884e1401ab082dc3b7b22fd7857708c8db9470cffdca7ae62c4f09a",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "distribution, dispensation"
+        ],
+        "inspectedForm": "تَوْزِيعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "maabar": {
+      "ar": "مَعْبَرٌ",
+      "tr": "maʕbarun",
+      "en": "crossing",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "معبر",
+        "partOfSpeech": "noun",
+        "sourceLine": 69002,
+        "rawLineSha256": "1a43a74412dd5c3ce4689c81b92fb0e798dd4b3368272fd906b77c77868d7cc3",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "crossing, passage, traverse"
+        ],
+        "inspectedForm": "مَعْبَرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ruju": {
+      "ar": "رُجُوعٌ",
+      "tr": "rujūʕun",
+      "en": "return",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "رجوع",
+        "partOfSpeech": "noun",
+        "sourceLine": 10882,
+        "rawLineSha256": "0142970c5fb144d859848dadb795dcb43394b296da11f826d447a215816c016e",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "return"
+        ],
+        "inspectedForm": "رُجُوعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "khuruj": {
+      "ar": "خُرُوجٌ",
+      "tr": "ḵurūjun",
+      "en": "going out",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "خروج",
+        "partOfSpeech": "noun",
+        "sourceLine": 10108,
+        "rawLineSha256": "2221e8290ed6bc5452b6c69823a71be533a301030dbb84f11ad364083e58d2af",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "exit, going out"
+        ],
+        "inspectedForm": "خُرُوجٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "dukhul": {
+      "ar": "دُخُولٌ",
+      "tr": "duḵūlun",
+      "en": "entering",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "دخول",
+        "partOfSpeech": "noun",
+        "sourceLine": 10840,
+        "rawLineSha256": "9623625b0c1eb05facada5ff9c5ed388dc016862dd5ea1685b8f8fa93b570e2d",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "entering"
+        ],
+        "inspectedForm": "دُخُولٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "suud": {
+      "ar": "صُعُودٌ",
+      "tr": "ṣuʕūdun",
+      "en": "climbing",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "صعود",
+        "partOfSpeech": "noun",
+        "sourceLine": 17132,
+        "rawLineSha256": "fdad6257635acfe8cec92f92372932dca93007e08617fbdabaa733c19ee47c16",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "climbing, mounting"
+        ],
+        "inspectedForm": "صُعُودٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "hudur": {
+      "ar": "حُضُورٌ",
+      "tr": "ḥuḍūrun",
+      "en": "attendance",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حضور",
+        "partOfSpeech": "noun",
+        "sourceLine": 10768,
+        "rawLineSha256": "0de589b66ebc46ef78af1af950f4cd7f36107181c8ba6e6d20e1c61a82967505",
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "waiting, attendance, ceremonious call"
+        ],
+        "inspectedForm": "حُضُورٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ikhtiyar": {
+      "ar": "اِخْتِيَارٌ",
+      "tr": "iḵtiyārun",
+      "en": "choice",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "اختيار",
+        "partOfSpeech": "noun",
+        "sourceLine": 10445,
+        "rawLineSha256": "155ef62a7f5dd5668de589b2a0efc94eb7fd5cee5a392cd62e70bcfbc228586e",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "choice"
+        ],
+        "inspectedForm": "اِخْتِيَارٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ajal": {
+      "ar": "أَجَلٌ",
+      "tr": "ʔajalun",
+      "en": "deadline",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "أجل",
+        "partOfSpeech": "noun",
+        "sourceLine": 18231,
+        "rawLineSha256": "a8e11a459a8d79f15ed73d8b08ec8e0d7c7114b23cdfd15c91e5e38eb87bb73b",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "appointed time, deadline"
+        ],
+        "inspectedForm": "أَجَلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "mudda": {
+      "ar": "مُدَّةٌ",
+      "tr": "muddatun",
+      "en": "duration",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مدة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13080,
+        "rawLineSha256": "974936b5f4603086563d8e8ceb0435c91b672be1dd3566ac61e7fa2e13162932",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "duration"
+        ],
+        "inspectedForm": "مُدَّةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "fajr": {
+      "ar": "فَجْرٌ",
+      "tr": "fajrun",
+      "en": "dawn",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "فجر",
+        "partOfSpeech": "noun",
+        "sourceLine": 925,
+        "rawLineSha256": "4f5fbd702cf47ed7f7aedce03884d3c599bdadbfdee7cf262cf8ee92ccacf2ba",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "dawn, daybreak; dayspring"
+        ],
+        "inspectedForm": "فَجْرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ghurub": {
+      "ar": "غُرُوبٌ",
+      "tr": "ḡurūbun",
+      "en": "sunset",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "غروب",
+        "partOfSpeech": "noun",
+        "sourceLine": 1765,
+        "rawLineSha256": "4542784982db2c200cff0b0d5663dc74a62bfad9fb072cfc73de4b5c47fd961d",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "sunset"
+        ],
+        "inspectedForm": "غُرُوبٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "ithbat": {
+      "ar": "إِثْبَاتٌ",
+      "tr": "ʔiṯbātun",
+      "en": "proof",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "إثبات",
+        "partOfSpeech": "noun",
+        "sourceLine": 63076,
+        "rawLineSha256": "cda6b67d1b4e89b6d5c1787aaf20ebaf79aa2507a2ee2aa38e4e4e19e9f5cfe2",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "proof"
+        ],
+        "inspectedForm": "إِثْبَاتٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "mubadara": {
+      "ar": "مُبَادَرَةٌ",
+      "tr": "mubādaratun",
+      "en": "initiative",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مبادرة",
+        "partOfSpeech": "noun",
+        "sourceLine": 71895,
+        "rawLineSha256": "34ae052a48fba8ec07fd075d35aa28efca862838ee020b2f8908b93bd48766cc",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "an initiative"
+        ],
+        "inspectedForm": "مُبَادَرَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "miad": {
+      "ar": "مِيعَادٌ",
+      "tr": "mīʕādun",
+      "en": "schedule",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ميعاد",
+        "partOfSpeech": "noun",
+        "sourceLine": 60436,
+        "rawLineSha256": "8d9b78fe4d78c14e9a8c4421ea662135142bc6d98b9bb2f2fe5fe63dc5e7216c",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "schedule, visiting time, opening time, business hours"
+        ],
+        "inspectedForm": "مِيعَادٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "qafila": {
+      "ar": "قَافِلَةٌ",
+      "tr": "qāfilatun",
+      "en": "caravan",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "قافلة",
+        "partOfSpeech": "noun",
+        "sourceLine": 2377,
+        "rawLineSha256": "594a7041ef80a3afc39330a73af881cf5b7723d8b00d10da6806b68e30ac6ffc",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "caravan"
+        ],
+        "inspectedForm": "قَافِلَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "jadwal": {
+      "ar": "جَدْوَلٌ",
+      "tr": "jadwalun",
+      "en": "schedule",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "جدول",
+        "partOfSpeech": "noun",
+        "sourceLine": 2521,
+        "rawLineSha256": "51e17eb516a0d95672588cd1242a02f2532cb0bf5dd9a6fe97e15c10a2923631",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "tabulated form, list, roster, index, chart, table, schedule"
+        ],
+        "inspectedForm": "جَدْوَلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "sabab": {
+      "ar": "سَبَبٌ",
+      "tr": "sababun",
+      "en": "reason",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "سبب",
+        "partOfSpeech": "noun",
+        "sourceLine": 704,
+        "rawLineSha256": "d4dcce276189a15141764439ed4f3d3d57d03cc8a38a3927c785a205d3c9698a",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "cause, grounds, aetiological reason"
+        ],
+        "inspectedForm": "سَبَبٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "natija": {
+      "ar": "نَتِيجَةٌ",
+      "tr": "natījatun",
+      "en": "result",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "نتيجة",
+        "partOfSpeech": "noun",
+        "sourceLine": 7906,
+        "rawLineSha256": "eff54dfea7bb1f3fbb9bf2b2a1ad1b7dbe58418b4c57fe365c653da354df6bb0",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "result"
+        ],
+        "inspectedForm": "نَتِيجَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "madkhal": {
+      "ar": "مَدْخَلٌ",
+      "tr": "madḵalun",
+      "en": "entrance",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مدخل",
+        "partOfSpeech": "noun",
+        "sourceLine": 13736,
+        "rawLineSha256": "d87b6593588ffa727a9fb062b71978e9387cf08eacb08be58b9ba8092e2857cc",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "entrance (place of entrance), ingress, access"
+        ],
+        "inspectedForm": "مَدْخَلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "makhraj": {
+      "ar": "مَخْرَجٌ",
+      "tr": "maḵrajun",
+      "en": "exit",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مخرج",
+        "partOfSpeech": "noun",
+        "sourceLine": 4381,
+        "rawLineSha256": "265a60424bcba4499026218ec0b87641bbb1743a630ce5e8c53b3bbe62610b4d",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "exit, place of issue"
+        ],
+        "inspectedForm": "مَخْرَجٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "qaida": {
+      "ar": "قَاعِدَةٌ",
+      "tr": "qāʕidatun",
+      "en": "rule",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "قاعدة",
+        "partOfSpeech": "noun",
+        "sourceLine": 5210,
+        "rawLineSha256": "a02e23dd3dddc4cb5c0085085820c0dfb4e6998207c93198d059f940db318dd5",
+        "selectedSenseIndex": 7,
+        "selectedGlosses": [
+          "rule"
+        ],
+        "inspectedForm": "قَاعِدَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "hadaf": {
+      "ar": "هَدَفٌ",
+      "tr": "hadafun",
+      "en": "goal",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "هدف",
+        "partOfSpeech": "noun",
+        "sourceLine": 1950,
+        "rawLineSha256": "35ae7412c426025d42baf5b35d0e284e903b3b7a0da4a40fe2116264d8ff8afc",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "goal"
+        ],
+        "inspectedForm": "هَدَفٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    },
+    "iltizam": {
+      "ar": "اِلْتِزَامٌ",
+      "tr": "iltizāmun",
+      "en": "commitment",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "التزام",
+        "partOfSpeech": "noun",
+        "sourceLine": 59980,
+        "rawLineSha256": "360d57cfbf3eab2053092292f38d1e34627c3c1f560641816c8cd7f4f6a0478e",
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "commitment"
+        ],
+        "inspectedForm": "اِلْتِزَامٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact local indefinite nominative singular form."
+      }
+    }
+  }
+}

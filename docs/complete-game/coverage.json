@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court, Hearth and Weather accepted in all three controlled normal profiles. Shelter now has connected places, finite workers, requests, two independent inspections, teaching, development audio, strict trial and owner-demo chapters. Actual normal/public journeys and all human review remain pending.",
+      "sourceStatus": "Legacy rooms plus native Arrival, Healer Court, Hearth and Weather accepted in all three controlled normal profiles. Shelter compiled chapters/four demo routes and reader normal/Camp return pass; letter-aware/beginner continuations and human review remain required. Pass Departure has unregistered exact-source preparation.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1291,7 +1291,7 @@
         ]
       },
       "nativeShelterPreparation": {
-        "status": "Shelter player connection, all 84 compiled public chapter combinations and four complete public demo skip routes accepted locally. All three normal learner continuations, earlier-world returns and human review remain required.",
+        "status": "Shelter player connection, all 84 compiled public chapters, four continuous public demo routes and the reader normal continuation/earlier Camp return accepted locally. Letter-aware and beginner normal routes and human review remain required.",
         "newSourceMaps": 6,
         "sourceCastRowsAdded": 6,
         "originalArtEntries": 63,
@@ -1301,10 +1301,10 @@
         "sourceBranches": 12,
         "workLeafJSONRestores": 672,
         "mainSaveCodecRegistration": true,
-        "normalBrowserJourneys": 0,
+        "normalBrowserJourneys": 1,
         "publicBrowserJourneys": 4,
         "releaseReady": false,
-        "next": "Complete the active reader continuation, then letter-aware and beginner normal routes with same-profile Weather parents, physical work, teaching, delayed recall, strict trial and earlier Camp returns. Continue Pass Departure, sixth scholar/page and every later requirement.",
+        "next": "Complete the active letter-aware continuation and earlier Camp return, then beginner normal route/return on the same current sources. Build Pass Departure, sixth scholar/page and every later requirement.",
         "evidence": "docs/complete-game/mountain-shelter-work-evidence.json",
         "sourceStoryBranches": 24,
         "sourceStoryAcceptedEvents": 32652,
@@ -1386,9 +1386,35 @@
         "currentPublicSkipAcceptedSession": 86493,
         "currentPublicSkipExit": 0,
         "publicEvidence": "docs/complete-game/mountain-shelter-public-evidence.json",
-        "currentNormalReaderActiveSession": 1684,
+        "currentNormalReaderActiveSession": null,
         "currentNormalDevelopmentServerSession": 78211,
-        "currentNormalDevelopmentServer": "http://127.0.0.1:3178"
+        "currentNormalDevelopmentServer": "http://127.0.0.1:3178",
+        "currentNormalReaderAcceptedSession": 1684,
+        "currentNormalReaderExit": 0,
+        "currentReaderCampReturnAcceptedSession": 73526,
+        "currentReaderCampReturnExit": 0,
+        "currentNormalLettersActiveSession": 89368,
+        "readerNormalEvidence": "docs/complete-game/mountain-shelter-normal-reader-evidence.json",
+        "readerWorkSamples": 1014,
+        "readerStoryRestorePoints": 20,
+        "readerObservedDedicatedCarryOutputs": [
+          "curtain",
+          "cover",
+          "bench",
+          "shelf"
+        ],
+        "nextDistrictPreparation": {
+          "district": "Pass Departure",
+          "sourceDefinitionsRegistered": 0,
+          "newPlacesRegistered": 0,
+          "unregisteredExactSourceNouns": 39,
+          "proposedCoreWords": 20,
+          "currentBaselineDefinitions": 504,
+          "plannedMountainIntroductionsAfterImplementation": 140,
+          "qualifiedNativeReview": "pending",
+          "brief": "docs/complete-game/mountain-pass-next-addition.md",
+          "lexicalDraft": "docs/complete-game/mountain-pass-content-draft.json"
+        }
       }
     },
     {

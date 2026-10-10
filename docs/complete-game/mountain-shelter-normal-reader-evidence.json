@@ -1,0 +1,114 @@
+{
+  "checkpoint": "Shelter 1 actual same-profile normal journeys and earlier Camp-world returns",
+  "profiles": [
+    {
+      "profile": "reader",
+      "order": "cloth-first",
+      "variant": "sami-quiet",
+      "newLessons": 26,
+      "correctReplies": 38,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 20,
+      "workSamples": 1014,
+      "observedDedicatedCarryOutputs": {
+        "curtain": true,
+        "cover": true,
+        "bench": true,
+        "shelf": true
+      },
+      "separatePhysicalBayChecks": true,
+      "ledger": {
+        "clothStock": 1,
+        "patchStock": 1,
+        "boardStock": 2,
+        "fastenerStock": 2,
+        "clothAllocated": 2,
+        "boardsAllocated": 2,
+        "curtain": "quiet-bay",
+        "cover": "dry-bay",
+        "bench": "quiet-bay",
+        "shelf": "dry-bay",
+        "patch": "cover",
+        "benchFasteners": "bench",
+        "shelfFasteners": "shelf",
+        "sewingTools": "table",
+        "carpentryTools": "table",
+        "quietPrepared": true,
+        "dryPrepared": true,
+        "quietVisitor": "sami",
+        "dryVisitor": "rana",
+        "oldAssignment": {
+          "quiet": "rana",
+          "dry": "sami"
+        },
+        "assignment": {
+          "quiet": "sami",
+          "dry": "rana"
+        },
+        "oldAssignmentKept": true
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "98f6547be096e6385a9807656f98537848b2719fd9dfd4565e355785a996720e"
+    }
+  ],
+  "sourceHashes": {
+    "src/data/oasis/mountainShelterWork.js": "d491d1b5909f003e6b0c79b83ac325c4517f739326d2abf0905af6d874f84cd2",
+    "src/data/oasis/mountainShelterWorkCommands.js": "ab5146ffc809dd6c550219560d59bb0a3bc2e44c93800c6d1c0a3c38e4647e56",
+    "src/data/oasis/mountainShelter.js": "4d1aeb18053faa69d377b1f72751ad41a6a753e527aec9083b988cb211ec0863",
+    "src/data/oasis/mountainShelterCurriculum.js": "aa20ea2bb72e0ebcd44e111d912ae8b6346613065eacf7f66d48c25306a94d8d",
+    "src/data/oasis/mountainShelterPlaces.js": "f5a7fb6e1302ba2e606b5bfcafd3dad44b3a39c3d4db55744112e47939b5ae6b",
+    "src/data/opening/placements.js": "54649458115cc4c64b8f5583128b50e1093fac08c1e6d9740532b340b7e2a272",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/components/Opening/MountainShelterMoment.jsx": "95d14509ef9e11ed163ad28112ea66b1478dab53a1f7924d131ddc7fd71e7fd3",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "60d179bf12b4ee56fe1a76bec7a302a430db0f2ecd1b68a187e96a6397659191",
+    "src/game/scenes/OpeningScene.js": "6383d4a79f803f189e0e434acaed04706798a815f6f2791c1b47df4ec1bf256e",
+    "src/store/slices/oasisJourneySlice.js": "6523085c4b5ac1472b1441bf80f6003739f4cee7d61147fc55a8c8b8c68b58db",
+    "src/store/slices/openingSlice.js": "6e819fd46db58e9ec9204f20180326ca97c3984ff795a027208de1c7e6a340a0",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/oasis/mountainShelterReadiness.js": "491db325115e255d93a92aa9955984701a2f8cb91446075b91321f0c6a10cd4f",
+    "src/game/systems/MountainShelterWorkers.js": "4415e5163748ca8fc08be4523b726947c27589ccd746e5efe5126f04a7807fe7",
+    "src/data/oasis/mountainShelterProjection.js": "0c7590626b327a07c913170bf2a32bf1c1a44f881ff6827dce0bb1af926f9f71",
+    "src/data/oasis/mountainShelterCommands.js": "20587ede39e284f7d2bce1b8426516c130d4dcef8d588cdd9d647058601e3a1f",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/verify-mountain-shelter.mjs": "9cf7f75a46b3a7b92ead4bc4e346cba2a77e59c358b4481019fde1ce4a025c09",
+    "scripts/mountain-shelter-normal-journey.mjs": "b2ee694a1f5b1e44ca8611fadf9a7572ff6e6aaebe195e592d66f64df71c92ee",
+    "scripts/mountain-shelter-art-fault-server.mjs": "589d2553c9e9c5fdb41a69ad3fa654ff1900c40bfa526034ae6af056664a2da7",
+    "scripts/record-mountain-shelter-normal.mjs": "e3cfeb163ab9ed86072f9b1efc27787891a6248694e6ab39ae5cb6743f669f9e"
+  },
+  "publicReceiptSha256": "fe8784846cc24133b58aec234e7c5e5974567f33a622af8932170046d105b0db",
+  "compiledBuild": "4a1a4597d61d",
+  "rawEvidenceSha256": {
+    "gogo-mountain-shelter-reader/result.json": "44391ac6566b61635430bafe03b920165f50b456754f067ece43191081e5a133",
+    "gogo-mountain-shelter-reader/trial-state.json": "98f6547be096e6385a9807656f98537848b2719fd9dfd4565e355785a996720e",
+    "gogo-mountain-shelter-reader/taught-state.json": "d0e7e21acbd903996f8a6d6cbd958c88370f129e07b6d34f521e8b698706107c",
+    "gogo-mountain-shelter-reader/http-art-fault.json": "eea8510e449870284b7d2ff0fa65c4ee5bd9727876c46f1e14ee7243f24e997c",
+    "gogo-mountain-shelter-reader/earlier-camp-world-return/result.json": "523e44ddf02f0e837fc938e6a26518b91b2c714417ecb5f3dec654dfabb80b01",
+    "gogo-mountain-shelter-reader/earlier-camp-world-return/state.json": "f43b91121ef0a6e76fba3675455bd5df6539a0521b5ce7110799979c8273f526"
+  },
+  "acceptance": {
+    "acceptedDistricts": 34,
+    "acceptedManuscriptPages": 5,
+    "shelterDistrictAccepted": false,
+    "actualNormalShelterBrowserJourneys": 1,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "fixtures": "Same-profile accepted Weather saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and both finite repair routines execute normally. Actual development-clip decoding and owner-demo chapters/skips are separate compiled proofs.",
+  "pending": [
+    "Remaining actual same-profile normal journeys and earlier Camp-world returns before Shelter district acceptance",
+    "Qualified/native Arabic and voice review",
+    "Owner scene judgement and learner/device/controller/offline/duration/retention/transfer checks",
+    "The remaining 14 districts, beginning with Shelter normal acceptance, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements"
+  ],
+  "releaseReady": false
+}
