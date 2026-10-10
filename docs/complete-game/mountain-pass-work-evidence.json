@@ -1,0 +1,113 @@
+{
+  "status": "Unregistered six-place construction and four measured source route rehearsals. Story flags and player approaches are explicit fixtures. No normal/public campaign journey or language approval.",
+  "sourceOnly": true,
+  "maps": 6,
+  "originalArtEntries": 20,
+  "newSourceCastRows": 6,
+  "earlierRegisteredCastRowsPreserved": 204,
+  "branches": [
+    {
+      "route": "shelter-first",
+      "variant": "wrong-time",
+      "events": 624,
+      "snapshots": 19,
+      "workLeafRestores": 14,
+      "sourceFixtures": "Actual accepted Shelter reader parent. Agreement, briefing, checked-stop replies, linked summary, model-heard retelling, correction, condition and report flags plus player approaches are explicit authored source fixtures. The controller runs measured NativeGridWalker movement. No played voice, teaching, public save codec, registered map, trial or browser journey is inferred."
+    },
+    {
+      "route": "shelter-first",
+      "variant": "wrong-need",
+      "events": 624,
+      "snapshots": 19,
+      "workLeafRestores": 14,
+      "sourceFixtures": "Actual accepted Shelter reader parent. Agreement, briefing, checked-stop replies, linked summary, model-heard retelling, correction, condition and report flags plus player approaches are explicit authored source fixtures. The controller runs measured NativeGridWalker movement. No played voice, teaching, public save codec, registered map, trial or browser journey is inferred."
+    },
+    {
+      "route": "station-first",
+      "variant": "wrong-time",
+      "events": 557,
+      "snapshots": 19,
+      "workLeafRestores": 14,
+      "sourceFixtures": "Actual accepted Shelter reader parent. Agreement, briefing, checked-stop replies, linked summary, model-heard retelling, correction, condition and report flags plus player approaches are explicit authored source fixtures. The controller runs measured NativeGridWalker movement. No played voice, teaching, public save codec, registered map, trial or browser journey is inferred."
+    },
+    {
+      "route": "station-first",
+      "variant": "wrong-need",
+      "events": 557,
+      "snapshots": 19,
+      "workLeafRestores": 14,
+      "sourceFixtures": "Actual accepted Shelter reader parent. Agreement, briefing, checked-stop replies, linked summary, model-heard retelling, correction, condition and report flags plus player approaches are explicit authored source fixtures. The controller runs measured NativeGridWalker movement. No played voice, teaching, public save codec, registered map, trial or browser journey is inferred."
+    }
+  ],
+  "acceptedEvents": 2362,
+  "workLeafJSONRestores": 56,
+  "sourceStates": 76,
+  "renderedViews": 310,
+  "constructionChecks": {
+    "reachablePurposes": 45,
+    "checkedDoors": 13,
+    "supportedItems": 19,
+    "allSixPlacesConnected": true
+  },
+  "protectedFilesUnchanged": 12673,
+  "inspectedCurrentViews": {
+    "docs/stills-mountain-pass-study/png/passcourt-phone.png": "5fe75e36d3618d4a2a45d23b57400e5d4770b8f7870e5d6f215f2dbd6e59796a",
+    "docs/stills-mountain-pass-study/png/passcouncil-phone.png": "5c14fc97473b38a1e6a274db7a8775d722639e027295bb41ca78729a216f9190",
+    "docs/stills-mountain-pass-study/png/passstation-phone.png": "5eda3faa2bce28a5f0cd74d73cd130fa76b12dd679a6210fa0f033ad575ae633",
+    "docs/stills-mountain-pass-study/png/highpass-phone.png": "6278f30a52a74ceec468aaedf8b22c67048a6f7d5b503db0ad41264d264b0e88",
+    "docs/stills-mountain-pass-study/png/shelter-first-wrong-time-shelter-arrival-phone.png": "739b238f040801be2f40fde5c66a9c63cbbe4dddedd3cdfb6abf537a75775c90",
+    "docs/stills-mountain-pass-study/png/shelter-first-wrong-time-next-guide-phone.png": "4d7cdb9ceee3ac90418003be14705352057a459e2e480047b0507f374528cf44",
+    "docs/stills-mountain-pass-study/png/shelter-first-wrong-time-pass-arrival-phone.png": "bb7dc5d49fceb4e05139ba9aa380e9880dc7d2b67980a4935af9a3a8066e19bd"
+  },
+  "sourceHashes": {
+    "src/data/oasis/mountainPassPlaces.js": "565c5559345ccec4ab968d9cd7b52e7751d58395ad63439cd69f9cb773687855",
+    "src/data/oasis/mountainPassWork.js": "ca54f4f3f654d8e450d0b42e236fdfef0aca756498d3a7ba74f67734b8baffda",
+    "src/data/oasis/mountainPassWorkCommands.js": "28ad41107001dbbdea67bc48a75c732e1c424ca91398121bd260fd80ee69eb97",
+    "src/data/oasis/mountainPassProjection.js": "47b70231f47879d42c8ef6358f987b6f3b4e0b893e5f669faea73596242a5f45",
+    "src/game/systems/MountainPassGuide.js": "2ab648ced2e4d67a6148c805404831137218399a0409583c2649cb82a16b1d90",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "scripts/mountain-pass-construction.mjs": "5f178e4574f3cd4bcdd3842ed8c98866db077fc8f06641a2dd2a0e32334d6273",
+    "scripts/mountain-pass-work-exercise.mjs": "eec65cf44fc2ab16c4b3fffde3f1b5629fd9ca2211bba1bd3d59b3db4c271bc1",
+    "scripts/verify-mountain-pass-work.mjs": "11dce9098fcd10f5fb9a8b3d544556b4bb9241aa1dcd1ac6aa2ef69a24672959",
+    "scripts/build-mountain-pass-assets.py": "6538b06f2d26fae4f12b6c013ac0c5157c466df9690b36671ca639c4d67af62f",
+    "scripts/study-mountain-pass.py": "172b9fe7f6ef2e4825c9df5305918bdda9c5eccde5e7cabb4c9e3c5c14e9e543",
+    "docs/stills/sprites.py": "6bb29002030b8e471dfc22122b75224a9e6f0935c7680aa1d71365534860c2c8",
+    "docs/stills/opening.py": "5eafc7e4f326fe032339c0a3aa105eb6be2a7d609df12b14c9fa4ab44cc940f5",
+    "src/data/opening/placements.js": "54649458115cc4c64b8f5583128b50e1093fac08c1e6d9740532b340b7e2a272",
+    "scripts/collect-mountain-pass-work.py": "cf538de2004e15dc356153e816bc2bf401670521e7f092b447b08369548eb78f"
+  },
+  "retainedProofHashes": {
+    ".local/complete-game-evidence/mountain-pass-work/result.json": "9534bfdf37e4d7cbba91d0f5890956c24b3c5ae41c64f114f1ce601e663d54e0",
+    "docs/stills-mountain-pass-study/construction.json": "855ec9b772845ab6ac5b976e96533e2ea31effc7f4bfd243c363b35734194828",
+    ".local/complete-game-evidence/mountain-pass-work/scoped-tests-observed.json": "0d6447eeed8df7f20b4574dc176d8f902c775c58a3626c6b59223b07c9ce0b2f"
+  },
+  "actualShelterReaderParentSha256": "98f6547be096e6385a9807656f98537848b2719fd9dfd4565e355785a996720e",
+  "scopedTestsObservedInSession": {
+    "observedTerminalSession": 5485,
+    "exit": 0,
+    "passed": 14,
+    "failed": 0,
+    "files": 1,
+    "observation": "Terminal output from this session: 14 tests passed in mountainPassWork.test.js. This is an observed result, not a generated Vitest JSON report.",
+    "sourceHashes": {
+      "src/data/oasis/__tests__/mountainPassWork.test.js": "20c35d71fe1ba935c7ca1f40a882f46865b368dfb3347bb5694045b385cb6689",
+      "src/data/oasis/mountainPassWork.js": "ca54f4f3f654d8e450d0b42e236fdfef0aca756498d3a7ba74f67734b8baffda",
+      "src/data/oasis/mountainPassWorkCommands.js": "28ad41107001dbbdea67bc48a75c732e1c424ca91398121bd260fd80ee69eb97",
+      "src/game/systems/MountainPassGuide.js": "2ab648ced2e4d67a6148c805404831137218399a0409583c2649cb82a16b1d90"
+    }
+  },
+  "mainSaveCodecRegistration": false,
+  "runtimeWordsVoicesTrialsPagesAdded": 0,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "acceptedDistricts": 34,
+  "acceptedPages": 5,
+  "pending": [
+    "Three completed same-profile Shelter parents before full-profile Pass source continuation",
+    "Canonical guarded conversations, fully vowelled fictional models, teaching and strict trial",
+    "Public normal/demo save integration, chapter jumps/skips/reset and actual player journeys",
+    "Qualified/native language and voice review, owner scene judgement and all learner/device/offline/outcome evidence",
+    "Sixth Mountain scholar/page and every later campaign/post-story/optional/continuing-life/full-game requirement"
+  ],
+  "releaseReady": false
+}

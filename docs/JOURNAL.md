@@ -2216,3 +2216,14 @@ Where the story stands: Shelter’s full reader continuation passes, with its ea
 Reader’s actual Camp return 73526 now ends zero, retaining exact earlier learning, letters, trials and the complete saved journey through physical travel/reload. The compact normal reader receipt checks all current runtime/driver hashes and retained raw proof hashes. Letter-aware continuation 89368 is now running with carpentry-first work. No game source changes between the two profiles.
 
 Where the story stands: Shelter’s reader route and earlier Camp return are accepted locally. Letter-aware is active, with beginner and all human review still required before district acceptance. Pass Departure remains source preparation. Counts remain 34 districts/five pages and 34 major pieces plus the wider scope; the whole goal stays active, local and unpublished.
+
+
+## 213. The next guide rehearses the Mountain account
+
+Shelter’s letter-aware continuation now finishes with carpentry-first work. Its actual earlier Camp return also passes. The two accepted profiles keep earlier learning, letters, trials, story records and five pages on identical game/driver sources. Beginner listening is now running; no third profile or 35th district is counted yet.
+
+Pass Departure’s approved brief becomes six source places rather than a travel-menu promise. A raised route board centres the court, the council keeps earlier and current plans beside each other, and the stopping shelter has separate rest and belongings supports. A real measured guide rehearses three stops in either order, waits for each separate check, hears the linked account at the onward landing and returns after its correction and condition. The route book has a supported starting place and a dedicated held drawing. Meaningful story replies are explicit fixtures until the full conversation layer is authored.
+
+Four source branches over the actual accepted Shelter reader record complete 2,362 controller events and 56 work-leaf restores. They grant no learning, trial or page and preserve the earlier 504 records. The first high-pass phone leaves its arch offscreen; the shared placement now brings it above the stopping card while retaining the clear aisle. Seven current phone views are inspected among 310 renders, with every protected earlier picture and owner record unchanged. Fourteen boundary tests pass. None of this is owner scene approval or a walked public campaign journey.
+
+Where the story stands: Shelter has two accepted normal continuations and Camp returns, with beginner active. Departure has unregistered places and bounded source rehearsal; conversation, saves, teaching, voices, demo and player integration remain ahead. Counts remain 34 districts/five pages and 34 major pieces plus the wider scope. The entire game stays active, local and unpublished.
