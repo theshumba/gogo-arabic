@@ -1,3 +1,5 @@
+import {MOUNTAIN_SCHOLAR_TRIAL} from './mountainScholarCurriculum.js';
+import {MOUNTAIN_SCHOLAR_TRIAL_MOMENT} from './mountainScholarPlaces.js';
 import {MOUNTAIN_PASS_TRIAL} from './mountainPassReadiness.js';
 import {MOUNTAIN_SHELTER_TRIAL} from './mountainShelterReadiness.js';
 import {MOUNTAIN_WEATHER_TRIAL} from './mountainWeatherReadiness.js';
@@ -42,6 +44,7 @@ import { SCHOLARS_DISTRICT } from './scholarsCurriculum.js';
 export const NATIVE_TRIALS = {
   mountainShelter:MOUNTAIN_SHELTER_TRIAL,
   mountainPass:MOUNTAIN_PASS_TRIAL,
+  mountainMaster:MOUNTAIN_SCHOLAR_TRIAL,
   mountainWeather:MOUNTAIN_WEATHER_TRIAL,
   mountainHearth:MOUNTAIN_HEARTH_TRIAL,
   mountainHealer:MOUNTAIN_HEALER_TRIAL,
@@ -87,6 +90,7 @@ export const NATIVE_TRIALS = {
 export const NATIVE_TRIAL_MOMENTS = {
   mountainShelter:{id:'shelterbasimcoordinator',activity:'shelter-trial',map:'sheltercourt',trial:true},
   mountainPass:{id:'passnabilcoordinator',activity:'pass-trial',map:'passcourt',trial:true},
+  mountainMaster:MOUNTAIN_SCHOLAR_TRIAL_MOMENT,
   mountainWeather:{id:'weathernadircoordinator',activity:'weather-trial',map:'weatherridge',trial:true},
   mountainHearth:{id:'hearthnaylaorganiser',activity:'hearth-trial',map:'hearthlane',trial:true},
   mountainHealer:{id:'courtanwarhealer',activity:'healer-trial',map:'healerreception',trial:true},

@@ -32,6 +32,16 @@
   "fullSuiteCheckpointFailed": 0,
   "fullSuiteCheckpointSkipped": 11,
   "fullSuiteCheckpointScope": "Accepted after teaching fixture and source-exercise repairs, before later Pass control-name, camera-spacing and travel-menu repairs. Current compiled browser probes exercise those repairs.",
+  "inspectedCurrentPhoneViews": [
+    "welcome",
+    "meeting",
+    "check-shelter",
+    "check-station",
+    "check-pass",
+    "correction",
+    "remembered"
+  ],
+  "inspectedCurrentPhoneEvidence": ".local/complete-game-evidence/gogo-mountain-pass-public-travel-connected",
   "publicContextsProbed": 1,
   "allPublicContextsProbed": false,
   "compiledChapterProbes": 27,
@@ -45,7 +55,7 @@
   "normalWebStorageAndIndexedDbExact": true,
   "normalBrowserJourneys": 0,
   "continuousPublicSkipJourneys": 1,
-  "normalDriverAssessment": "Normal reader is running; no completed normal journey is inferred.",
+  "normalDriverAssessment": "The later reader completes the story then rejects duplicate study labels, before trial. No completed normal route is inferred.",
   "sourceHashes": {
     "scripts/verify-mountain-pass-registration.mjs": "c038a4d95a1ba64edde7b82bface7be75bb88a6ece8addb887737083bab470e8",
     "src/data/opening/placements.js": "eb119cf6351d25a83c79e3bb39a91dc056c001acd20596bcbfbff2a18fd05137",
@@ -75,7 +85,7 @@
     "src/data/oasis/mountainPassProjection.js": "47b70231f47879d42c8ef6358f987b6f3b4e0b893e5f669faea73596242a5f45",
     "src/store/slices/oasisJourneySlice.js": "13ea3f061288f4a6de58f7d117af337f97be513c7a5ae51416d3b2bf0f45c9b7",
     "src/store/slices/demoSlice.js": "b9574dd0b5468bfd942f13e98a3d3a2f6a63fe327edb1aa78a1c2a356494a477",
-    "scripts/collect-mountain-pass-player.py": "1718a444ee0e015a7186f3accd78261468b58202308cde2543fdf184c7df969f",
+    "scripts/collect-mountain-pass-player.py": "8750c84d45c8f0df2b26e29e5b6a1dda61161bf3513ee953d1bfd64d87a23878",
     "scripts/verify-mountain-pass-public-skips.mjs": "af8bb6f96cb857811b1cf698d4fe9a7c3fda98b57d0963f215f0f4fcf9580077"
   },
   "proofHashes": {
@@ -91,5 +101,7 @@
   "releaseReady": false,
   "continuousPublicSkipSteps": 27,
   "allContinuousPublicSkipContexts": false,
-  "skipLimits": "Continuous authored public demo skip routes, with six explicit travel bypasses and three separate card checks. Travel bypasses are not measured normal guide work or learning. Human scene, language, voice and learner outcomes remain pending."
+  "skipLimits": "Continuous authored public demo skip routes, with six explicit travel bypasses and three separate card checks. Travel bypasses are not measured normal guide work or learning. Human scene, language, voice and learner outcomes remain pending.",
+  "historicalAfterStudyLabelRepairAndScholarRegistration": true,
+  "currentSourcesMatch": false
 }

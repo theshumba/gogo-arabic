@@ -72,6 +72,17 @@ describe('Departure conversation and independent stop screens',()=>{
   }
   expect(saved(store).attempts.every(a=>a.mode==='selected'&&!a.spoken)).toBe(true);
  });
+ it('distinguishes the meeting time from the several-stop schedule at the study table',()=>{
+  const {store,audio,view}=mount('council');
+  view.rerender(<Provider store={store}><MountainPassMoment moment={{id:'pass-study:passcouncil-card',map:'passcouncil',study:'passcouncil',activity:'pass-study'}} audio={audio} onClose={vi.fn()} /></Provider>);
+  const labels=screen.getAllByRole('button').map(b=>b.textContent).filter(text=>text.startsWith('Learn '));
+  expect(new Set(labels).size).toBe(labels.length);
+  fireEvent.click(screen.getByRole('button',{name:'Learn schedule, a time set for the meeting',exact:true}));
+  expect(screen.getByText('The supported card records a time set for the meeting.')).toBeTruthy();
+  fireEvent.click(screen.getByRole('button',{name:'Leave for now',exact:true}));
+  fireEvent.click(screen.getByRole('button',{name:'Learn schedule, several stops and times',exact:true}));
+  expect(screen.getByText('The planning table puts several stops and times into a schedule.')).toBeTruthy();
+ });
  it('does not hear a model after failed playback, moving away or closing the screen',async()=>{
   let a=mount('welcome','wrong-time','shelter-first',{stop:vi.fn(),play:vi.fn(()=>Promise.reject(new Error('Departure voice unavailable')))});fireEvent.click(screen.getByRole('button',{name:'Hear Nabil'}));await screen.findByText('Departure voice unavailable');expect(saved(a.store).heard).toBe(false);cleanup();
   let finish;const delayed={stop:vi.fn(),play:()=>new Promise(resolve=>{finish=resolve;})};a=mount('welcome','wrong-time','shelter-first',delayed);fireEvent.click(screen.getByRole('button',{name:'Hear Nabil'}));act(()=>a.store.dispatch(setOpeningPosition({map:'passcourt',position:{x:70,y:29,dir:'up'}})));await act(async()=>finish());expect(saved(a.store).heard).toBe(false);cleanup();

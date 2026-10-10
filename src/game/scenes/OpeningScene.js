@@ -465,6 +465,7 @@ export class OpeningScene extends Phaser.Scene {
       const opening = this.openingSave;
       const emit = (extra) => { this.frozen = true; EventBus.emit(EVENTS.OPENING_INTERACT, { ...target, map: this.map.id, ...extra }); };
       if (this.map.id === 'bedroom' && !opening.profile) { emit({ profileQuestion: true, deferredWarp: true }); return; }
+      if(target.requiresMasterPages?.some(id=>!store.getState().oasisJourney.campaign?.pages.includes(id))){emit({gateMessage:target.pageGateMessage});return;}
       if(target.requiresMasterPage&&!store.getState().oasisJourney.campaign?.pages.includes(target.requiresMasterPage)){emit({gateMessage:target.pageGateMessage||'Collect the Oasis page from Nabil’s folio before taking this Library road.'});return;}
       if (target.requires?.some((fact) => !opening.facts[fact])) { emit({gateMessage:target.gateMessage||'The Souk opens after the Groves and Spring trials. You can finish them in either order. Meet Omar at the date farm and Khadija beside the Spring.'}); return; }
       if (target.gate && !opening.facts[target.gate === 'gotErrand' ? 'errand' : target.gate]) { emit({ gateMessage: target.gate === 'roadOpen' ? 'Meet Tariq at the northern road and finish the village word trial.' : target.gate === 'delivered' ? target.gateLabel ? 'Bring the first loaf home to Mum before visiting the neighbours.' : 'Bring the first loaf home to Mum before visiting the workyard.' : 'Go and see Mum before leaving for the bakery.' }); return; }

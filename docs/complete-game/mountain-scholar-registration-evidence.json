@@ -1,0 +1,41 @@
+{
+  "checkpoint": "Mountain scholar runtime registration, without actual page acquisition or browser/human acceptance",
+  "runtimeAssetsGenerated": true,
+  "build": "99819c606186",
+  "precacheFiles": 5714,
+  "registeredPlaces": 225,
+  "registeredCastRows": 211,
+  "trialContracts": 42,
+  "earlier204CastPixelRowsExact": true,
+  "registered211CastPixelsMatchPrivateComposition": true,
+  "registeredScholarArtPixelsMatchPreparation": [
+    "mountain-scholar-folio-closed",
+    "mountain-scholar-folio-open",
+    "ground-mountainscholarroom"
+  ],
+  "protectedEarlierMediaExact": 3711,
+  "masterWords": 189,
+  "newScholarWords": 0,
+  "actualScholarBrowserJourneys": 0,
+  "sixthPageAccepted": false,
+  "pendingCameraAssessment": "Actual phone must assess the existing room camera and guidance inset near the lower desk. Private source stills exclude the live guidance UI.",
+  "sourceHashes": {
+    "src/data/oasis/mountainScholarReadiness.js": "10679e4f452d6cc51be7a70d57547148540cd3a72596ef90dcd98457b7bf00f7",
+    "src/data/oasis/mountainScholarPlaces.js": "425728ff2e25666c4503d411c7ea5ac07ec21ca2ffa8f76b6b425f1a52e3d72b",
+    "src/data/oasis/mountainScholarCurriculum.js": "8bd4956731ff9e9bd1ef98084ed3d71958d0cfa0c8ea7094b5a927435c122c71",
+    "src/data/oasis/mountainScholarCommands.js": "afa03c67cf3ee5cdf572336d28e566a7cd90f714722e5d63bc6a5b9551a06800",
+    "src/data/oasis/mountainScholar.js": "54f81db4f791744518c069c5167e9a56fd00f1bd9aa8bd7e85ecd9b82158a174",
+    "src/data/oasis/mountainScholarProjection.js": "68de466f867789cb6166532ca61d508ce845c22b619f7dfaea31c7d111ad835a",
+    "src/data/oasis/mountainScholarActions.js": "0f90ba8a41a2b985110de480ef0796ec5dd76d0d1cd91603dd1c0b6feab8a29a",
+    "src/components/Opening/MountainScholarMoment.jsx": "46041d9830dcad3f4062df9a0fb397d5f872659b73f04f7f427442cf33aba470",
+    "scripts/mountainScholar-art.py": "ce723b6236a3cbf583c2889af209d6ac385a2e446a646d6c0bb0b0b3d3c7d78b"
+  },
+  "proofHashes": {
+    ".local/complete-game-evidence/mountain-pass-registration-result.json": "484e1e71c3a066b1b3e6add2a586d3d70a63a36c73dc500218305a1e2e3b2cf9",
+    ".local/complete-game-evidence/mountainScholar-shared-integration-applied.json": "3cf875d3a40fbcc89de9d4f71ca4e1d6e52327927663539d3408ee27deafa8f0",
+    ".local/complete-game-evidence/mountainScholar-generator/result.json": "7ae7ddcafb3f7263cba6ebbbb1f1be9eddd353742b9b66eb1e95d285df5ee87e",
+    ".local/complete-game-evidence/mountain-scholar-and-pass-label-build-fixed.log": "17cbc39d073511c5cf49c6cd323727d90625595fb82c6d2b1e977873dc2f4f83"
+  },
+  "qualifiedNativeOwnerLearnerReview": "pending",
+  "releaseReady": false
+}

@@ -1,3 +1,5 @@
+import {freshMountainScholar,applyMountainScholarEvent} from '../../data/oasis/mountainScholar.js';
+import {canonicalMountainScholarCommand} from '../../data/oasis/mountainScholarCommands.js';
 import {freshMountainPass,applyMountainPassEvent} from '../../data/oasis/mountainPass.js';
 import {mountainPassDemoMoment} from '../../data/oasis/mountainPassDemo.js';
 import {canonicalMountainPassCommand} from '../../data/oasis/mountainPassCommands.js';
@@ -119,6 +121,11 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainScholarEvent(state,{payload}) {
+    const next=JSON.parse(JSON.stringify(state.mountainScholar||freshMountainScholar()));
+    if(applyMountainScholarEvent(next,payload))state.mountainScholar=next;
+  },
+  resetDemoMountainScholar(state) {if(!IS_DEMO)return;state.mountainScholar=freshMountainScholar();const c=state.campaign??=freshCampaignJourney();c.met=c.met.filter(w=>w!=='mountain_village');c.pages=c.pages.filter(w=>w!=='mountain_village');},
   mountainPassEvent(state,{payload}) {
     const next=JSON.parse(JSON.stringify(state.mountainPass||freshMountainPass()));
     if(applyMountainPassEvent(next,payload,{demo:IS_DEMO}))state.mountainPass=next;
@@ -536,6 +543,7 @@ export const answerDeparture=(payload)=>(dispatch,getState)=>{
 export const {resetDemoFirstScholar}=slice.actions;
 export const campaignCommand=(event)=>(dispatch,getState)=>{
   const s=getState(),o=IS_DEMO?s.demo.opening:s.opening,c=s.oasisJourney.campaign||freshCampaignJourney();
+  if(event?.world==='mountain_village'&&['meet','page'].includes(event.type)){const canonical=canonicalMountainScholarCommand(s,event,IS_DEMO);if(canonical){dispatch(slice.actions.campaignEvent(canonical));if(canonical.type==='meet')dispatch(slice.actions.mountainScholarEvent({type:'meet'}));}return;}
   if(event?.world==='bedouin_camp'&&['meet','page'].includes(event.type)){const canonical=canonicalBedouinScholarCommand(s,event,IS_DEMO);if(canonical)dispatch(slice.actions.campaignEvent(canonical));return;}
   if(event?.world==='farmland'&&['meet','page'].includes(event.type)){const canonical=canonicalFarmlandScholarCommand(s,event,IS_DEMO);if(canonical)dispatch(slice.actions.campaignEvent(canonical));return;}
   if(event?.type==='meet'&&event.world==='oasis_village'&&o.map==='libraryborder')dispatch(slice.actions.campaignEvent(event));

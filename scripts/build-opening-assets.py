@@ -43,6 +43,9 @@ def generate():
     spec = importlib.util.spec_from_file_location('pass_assets', ROOT / 'scripts/build-mountain-pass-assets.py')
     pass_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(pass_assets)
     pass_assets.generate(DATA, ART)
+    spec = importlib.util.spec_from_file_location('mountainScholar_assets', ROOT / 'scripts/mountainScholar-art.py')
+    mountainScholar_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(mountainScholar_assets)
+    mountainScholar_assets.generate(DATA, ART)
     spec = importlib.util.spec_from_file_location('pass_word_assets', ROOT / 'scripts/build-mountain-pass-word-art.py')
     pass_word_assets = importlib.util.module_from_spec(spec); spec.loader.exec_module(pass_word_assets)
     pass_word_assets.generate(DATA, ART)
@@ -315,6 +318,7 @@ def generate():
     weather_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='mountain_village:weather'}}, ART)
     shelter_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='mountain_village:shelter'}}, ART)
     hearth_assets.build_ground({**DATA, 'maps': {id:m for id,m in DATA['maps'].items() if m['districtId']=='mountain_village:hearth_lane'}}, ART)
+    mountainScholar_assets.build_ground(DATA, ART)
     print(f"Built {len(DATA['maps'])} native ground layers, four water states, held jug and {len(DATA['peopleRows'])} cast rows.")
 
 if __name__ == '__main__': generate()

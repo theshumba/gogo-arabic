@@ -25,7 +25,7 @@ export default function MountainPassMoment({moment,audio,onClose}){
  const call=(type,extra={})=>dispatch(mountainPassCommand({type,...extra}));
  const exchange=(type,extra={})=>call(type,{...extra,id:c.id,turn:s.turn,revision:s.revision,...(type==='model'?{line:extra.id}:type==='replay'?{line:spec.repeat}:{})});
  const taught=ids=>IS_DEMO||ids.every(id=>opening.words[id]?.taughtAt&&opening.words[id].modalities?.[wordModality(opening,id)]?.taughtAt);
- const study=ids=><div className={styles.choices}>{[...new Set(ids)].map(id=><button key={id} disabled={busy} onClick={()=>setWord(id)}>Learn {WORDS[id].en}</button>)}</div>;
+ const study=ids=><div className={styles.choices}>{[...new Set(ids)].map(id=><button key={id} data-pass-study-word={id} disabled={busy} onClick={()=>setWord(id)}>Learn {WORDS[id].en}{id==='miad'?', a time set for the meeting':id==='jadwal'?', several stops and times':''}</button>)}</div>;
  const needed=ids=>{const next=ids.find(id=>!taught([id]));return next&&<><p>Learn the next word, then return to this conversation.</p><button data-pass-next-word={next} disabled={busy} onClick={()=>setWord(next)}>Learn {WORDS[next].en}</button></>;};
  const skip=(id,answer)=><div data-pass-check={id}><DemoCheckActions key={id} checkId={`mountainPass:${id}`} answer={answer} onContinue={()=>call('skip',{id,variant,route:s.route||route})} onSkip={()=>call('skip',{id,variant,route:s.route||route})} /></div>;
  const back=<><p role="status">{note}</p><button disabled={busy} onClick={onClose}>Back to the Departure story</button></>;
