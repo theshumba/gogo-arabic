@@ -1107,7 +1107,7 @@
         }
       },
       "nativeHearthPreparation": {
-        "status": "24 exact sourced noun candidates only; not registered or playable",
+        "status": "Six unregistered native source places and six cast variants rendered/inspected. Finite work/story/learning/player integration pending.",
         "contentDraft": "docs/complete-game/mountain-hearth-content-draft.json",
         "brief": "docs/complete-game/mountain-hearth-next-addition.md",
         "newNounCandidates": 24,
@@ -1120,7 +1120,24 @@
           "places": 0,
           "districtTrialContracts": 0,
           "pages": 0
-        }
+        },
+        "places": 6,
+        "cast": 6,
+        "originalArtEntries": 25,
+        "isolatedStates": 8,
+        "isolatedViews": 38,
+        "inspectedCurrentPhoneViews": 8,
+        "registeredMapsUnchanged": 200,
+        "earlierCastRowsUnchanged": 186,
+        "protectedFilesUnchanged": 9638,
+        "constructionChecks": {
+          "reachablePurposes": 45,
+          "checkedDoors": 13,
+          "supportedItems": 16,
+          "allSixPlacesConnected": true
+        },
+        "evidence": "docs/complete-game/mountain-hearth-construction-evidence.json",
+        "next": "Build bounded conserved meal and bread work from actual same-profile Court parents, then changing conversations/curriculum/saves, player/audio/demo integration and all three normal/public journeys."
       }
     },
     {

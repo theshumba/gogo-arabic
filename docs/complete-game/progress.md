@@ -1,5 +1,11 @@
 # Complete game progress
 
+## Hearth Lane source construction
+
+Six new native places connect the meal lane, shared kitchen, measured pantry, household rest courtyard, bakery and terrace stair. Six source-only adults and 25 original art entries share the native scale and placement renderer. The meal table’s four setting centres and support bounds come from one definition used by art and interaction metadata. Eight source states produce 38 views; all eight current phones, three whole outdoor places, pantry/bakery laptops and kitchen monitor are inspected. The first player/Nayla overlap and four separate counters were revised before this checkpoint. Forty-five purposes and thirteen door/return points are reachable; sixteen separate on-surface items and four embedded meal settings have supports. All 200 registered places, 186 earlier cast rows, 558 earlier source poses and 9,638 protected files remain exact. The first source cast checker lacked the direct-key fallback for the eight original rows; the corrected comparison passes without changing game art.
+
+This is unregistered construction, with static bread/kneading samples. Finite conserved work, changing dialogue, teaching, audio, strict/public saves and actual normal/demo routes are pending. The 24 selected nouns remain source evidence with qualified review pending. Next: measured meal/bread routines from the three actual accepted Court parents, then complete the playable district. Counts stay 32 of 48 districts and five of eight pages accepted locally. Sixteen districts, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and every human/system release requirement remain. Whole goal active, local and unpublished. Evidence: `mountain-hearth-construction-evidence.json`.
+
 ## Healer player and save integration, current checkpoint
 
 Healer’s Court is registered in the shared game: six places, six cast variants, 22 new definitions, eleven changing conversations, four readings, six returns, a conserved towel and three finite helper routines. NativeWord, ModelledExchange, optional on-device speech and the current strict trial are reused. Sixteen owner-demo moments have both waiting places and help orders, safe arrival poses and scoped reset. The Ridge entrance requires Arrival, the Camp scholar and the fifth page normally.

@@ -1,0 +1,88 @@
+{
+  "constructionOnly": true,
+  "registeredMapsUnchanged": 200,
+  "maps": 6,
+  "states": 8,
+  "renderedViews": 38,
+  "castRows": 192,
+  "preservedCastRows": 186,
+  "originalArtEntries": 25,
+  "constructionChecks": {
+    "reachablePurposes": 45,
+    "checkedDoors": 13,
+    "supportedItems": 16,
+    "allSixPlacesConnected": true
+  },
+  "protectedFiles": 9638,
+  "protectedChanged": [],
+  "runtimeWordsVoicesTrialsPagesAdded": 0,
+  "humanOwnerLanguageReview": "pending",
+  "releaseReady": false,
+  "sourceHashes": {
+    "src/data/oasis/mountainHearthPlaces.js": "b0dca3ac61be94ad20f966f4b75fd1979adcd1cf56a09728d01c58ccb9c14501",
+    "scripts/mountain-hearth-construction.mjs": "30f34841fe7e977e2ce2333f2f194f6e98ff084531a45fc73a8c34c870e4c3d5",
+    "scripts/build-mountain-hearth-assets.py": "480bb74ac5c0ca5a1928a0edf04f4931e0cbb568089bfaa49578209730b16a74",
+    "scripts/study-mountain-hearth.py": "1c1cc5cc7ef2c09bc36823c1970cd54fa3f6f6c8ec6f108c802125b2ffdee714",
+    "docs/stills/sprites.py": "539cc34e2766f3564867f789ab912fab0f6e2fc76b0e690a68b815ca8a7bf22e",
+    "docs/stills/opening.py": "5eafc7e4f326fe032339c0a3aa105eb6be2a7d609df12b14c9fa4ab44cc940f5",
+    "src/data/opening/placements.js": "5bb77a7f0c0b0a64ab85ff8568674ccbaf3f00eb2bf3b6ce98a86625ba622d67"
+  },
+  "checkpoint": "Hearth native source construction, not registered or playable",
+  "inspectedCurrentPhoneViews": {
+    "docs/stills-mountain-hearth-study/png/hearthbakery-phone.png": "03534251eddcd557d76a406d6685260355565ad5a5b464038e89ccf318f05efd",
+    "docs/stills-mountain-hearth-study/png/hearthterrace-phone.png": "0f60d729c5543960e2a926836f7e0e731c8a2fb0720dc916d8562aa781a490d3",
+    "docs/stills-mountain-hearth-study/png/hearth-bakery-oven-phone.png": "de5adc13e7e4c83d5d8f27fd3249d9d867478c15cb4873c73b03127741382710",
+    "docs/stills-mountain-hearth-study/png/hearthkitchen-phone.png": "ca73f47d84a00a5082ae5246ec6231884c3d9f52d6a1effddb9557d809ff290f",
+    "docs/stills-mountain-hearth-study/png/hearth-kitchen-cooking-phone.png": "8bc7e7abf29606116d761dede81f8d8b7b9b316a8352bfb997f042576b4918b9",
+    "docs/stills-mountain-hearth-study/png/hearthcourtyard-phone.png": "dd97aae815a1663b512348373458ab391524e6f0a592b95b270b6cb24449d0c5",
+    "docs/stills-mountain-hearth-study/png/hearthlane-phone.png": "4623e4cb44ca1fa93ae0858f33019706976dec9934ef21a839b09477d0f839ca",
+    "docs/stills-mountain-hearth-study/png/hearthpantry-phone.png": "7d201af02723ec3e60f29af586ef6ad076152cc6d17a8f4700c09574e3ce82a0"
+  },
+  "inspectedWholePlaceViews": [
+    "hearthlane",
+    "hearthcourtyard",
+    "hearthterrace"
+  ],
+  "inspectedAdditionalViews": [
+    "hearthpantry laptop",
+    "hearthbakery laptop",
+    "hearthkitchen monitor"
+  ],
+  "earlierSourceCastCheck": {
+    "comparedRegisteredCastRows": 186,
+    "comparedNativeBasePoses": 558,
+    "allEarlierNativePosePixelsExact": true,
+    "sourceSha256": "539cc34e2766f3564867f789ab912fab0f6e2fc76b0e690a68b815ca8a7bf22e",
+    "initialCheckerCorrection": "The eight original rows use their direct cast keys; all later rows use data.castKeys. The first checker lacked that fallback and stopped before pixel comparison. No game or sprite repair was made.",
+    "releaseReady": false
+  },
+  "sourceNounSelection": {
+    "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "checkedCurrentDefinitions": 442,
+    "selectedNewNouns": 24,
+    "coreNewNouns": 12,
+    "coreEarlierReuses": 8,
+    "regionalNewNouns": 12,
+    "allSelectedFormsAndSensesExact": true,
+    "qualifiedReview": "pending",
+    "registered": false
+  },
+  "referenceEvidence": "docs/complete-game/mountain-hearth-reference-brief.md",
+  "referenceTasteRecord": "docs/reference-library/data/taste.md is absent. Six local search results remain unreviewed suggestions; Chef RPG and Eastward Octopia full images were inspected. No owner approval inferred.",
+  "appliedRelationships": [
+    "Shared meal table and separate cooking area, with a clear working aisle.",
+    "Supplies, accounts and plates have shelves or table supports.",
+    "Nayla and the player occupy different columns, keeping both figures readable."
+  ],
+  "limits": "Construction stills only, no finite worker/controller, conversation, registered teaching/audio/trial/public-save support or normal/demo browser journey. Phone crops focus on one working centre; some side shelves/tools remain outside the current camera. Bread-rack and kneading art are static construction samples, not evidence of produced stock. Human/owner review pending.",
+  "next": "Build bounded conserved meal and bread work from actual same-profile Court parents, then changing conversations/curriculum/saves, player/audio/demo integration and all three normal/public journeys.",
+  "fullGame": {
+    "acceptedDistricts": 32,
+    "acceptedPages": 5,
+    "remainingDistricts": 16,
+    "remainingPages": 3,
+    "remainingPostStoryDestinations": 16,
+    "ending": "pending",
+    "optionalContinuingLifeHumanSystem": "pending"
+  }
+}

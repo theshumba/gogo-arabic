@@ -1,0 +1,110 @@
+"""Original native Hearth Lane work art, written only to an explicit output folder."""
+from pathlib import Path
+from PIL import Image,ImageDraw
+import importlib.util
+ROOT=Path(__file__).resolve().parents[1]
+BUILDER='scripts/build-mountain-hearth-assets.py'
+def mountain_module():
+    spec=importlib.util.spec_from_file_location('hearth_mountain_ground',ROOT/'scripts/build-mountain-healer-assets.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m
+def generate(data,art_root):
+    dest=Path(art_root);dest.mkdir(parents=True,exist_ok=True)
+    p={**data['palette'],**mountain_module().ridge_module().RIDGE_PALETTE}
+    for key,meta in data['assets'].items():
+        if not key.startswith('hearth-'):continue
+        assert meta.get('original')==BUILDER
+        name=key.removeprefix('hearth-');w,h=meta['w'],meta['h'];im=Image.new('RGBA',(w,h));d=ImageDraw.Draw(im)
+        def box(b,t,e=None):d.rectangle(b,fill=p[t],outline=p[e] if e else None)
+        def line(b,t,width=1):d.line(b,fill=p[t],width=width)
+        def loaf(x,y,ww=20,hh=10):
+            d.ellipse((x,y,x+ww,y+hh),fill=p['woodLight'],outline=p['woodInk'])
+            for dx in [5,10,15]:line((x+dx,y+2,x+dx-2,y+hh-2),'woodGrain')
+        def bowl(x,y,ww=22,hh=12,fill='clothWhite'):
+            d.ellipse((x,y+3,x+ww,y+hh),fill=p['stoneShade'],outline=p['woodInk']);d.ellipse((x,y,x+ww,y+7),fill=p[fill],outline=p['woodInk']);line((x+3,y+2,x+ww-3,y+2),'stoneLight')
+        def bench(top=15):
+            box((2,top,w-3,top+12),'woodTop','woodInk');line((4,top+3,w-5,top+3),'woodLight');box((5,top+13,w-6,h-6),'woodSide','woodInk')
+            for x in [7,w-12]:box((x,h-8,x+4,h-1),'woodGrain','woodInk')
+        if name.endswith('-front'):
+            if name!='pantry-front':
+                box((18,6,28,31),'stoneShade','stoneInk');box((16,5,30,9),'stoneLight','stoneInk')
+            box((8,34,w-9,h-8),'stoneLight','stoneInk')
+            for y in range(42,h-10,8):
+                line((10,y,w-11,y),'stoneShade')
+                for x in range(12+(y//8%2)*8,w-10,16):line((x,y-7,x,y),'stoneShade')
+            d.polygon([(1,32),(w//2,2),(w-2,32),(w-5,40),(4,40)],fill=p['roof'],outline=p['roofInk'])
+            for y in range(14,38,6):line((w//2-y*2+8,y,w//2+y*2-8,y),'roofLight')
+            cx=w//2;box((cx-10,h-39,cx+9,h-8),'woodSide','woodInk');line((cx,h-37,cx,h-9),'woodGrain');d.point((cx+5,h-23),fill=p['woodLight'])
+            for x in [16,w-32]:box((x,47,x+14,61),'woodInk');box((x+2,49,x+12,59),'sky');line((x+7,48,x+7,60),'woodGrain')
+            box((5,h-7,w-6,h-1),'stoneShade','stoneInk');line((7,h-5,w-8,h-5),'stoneLight')
+            box((cx-14,43,cx+13,54),'clothWhite','woodInk')
+            if name=='kitchen-front':bowl(cx-9,45,17,7,'clothBlue')
+            elif name=='pantry-front':
+                for x in [cx-8,cx,cx+8]:box((x-2,47,x+2,51),'woodTop','woodInk')
+            else:loaf(cx-10,45,20,7)
+        elif name=='meal-awning':
+            d.polygon([(3,15),(15,2),(w-17,2),(w-4,14),(w-2,28),(2,28)],fill=p['clothRed'],outline=p['woodInk'])
+            for x in range(14,w-7,15):line((x,5,x-4,23),'woodLight',2)
+            line((4,29,w-5,29),'woodGrain',2)
+        elif name=='meal-table':
+            box((2,9,w-3,43),'woodTop','woodInk');box((4,6,w-5,36),'clothWhite','woodInk');line((6,9,w-7,9),'clothBlue');line((6,33,w-7,33),'clothBlue')
+            box((6,44,w-7,52),'woodSide','woodInk')
+            for x in [8,w-13]:box((x,50,x+4,63),'woodGrain','woodInk')
+            for slot in meta['portionSlots']:
+                x,y=slot['x'],slot['y'];surface=meta['surface']
+                assert x-6>=surface['x'] and x+9<=surface['x']+surface['w'] and y-6>=surface['y'] and y+5<=surface['y']+surface['h']
+                d.ellipse((x-6,y-6,x+6,y+5),fill=p['clothWhite'],outline=p['woodInk']);d.ellipse((x-3,y-3,x+3,y+2),outline=p['clothBlue']);line((x+9,y-5,x+9,y+4),'woodGrain')
+        elif name=='hearth':
+            box((5,9,w-6,h-4),'stoneShade','stoneInk');box((10,3,w-11,11),'stone','stoneInk')
+            for y in [17,25,33,41,49]:line((7,y,w-8,y),'stoneInk');line((9,y+1,w-10,y+1),'stoneLight')
+            d.ellipse((15,23,w-16,h-8),fill=p['woodInk'],outline=p['stoneLight']);box((16,40,w-17,h-8),'woodInk')
+            d.polygon([(23,52),(19,46),(27,38),(28,44),(35,35),(41,47),(37,52)],fill=p['clothRed'],outline=p['woodGrain']);d.polygon([(27,50),(27,45),(33,40),(36,49)],fill=p['woodLight'])
+            box((4,h-4,w-5,h-1),'stoneLight','stoneInk')
+        elif name in ['pantry-shelf','bread-rack']:
+            box((3,3,w-4,h-1),'woodGrain','woodInk');box((6,6,w-7,h-5),'woodSide')
+            for y in [24,43,59]:
+                box((4,y,w-5,y+3),'woodTop','woodInk')
+                if name=='bread-rack':loaf(9,y-11,w-20,9)
+                else:
+                    for x in [10,34]:bowl(x,y-11,18,10,'clothWhite')
+        elif name=='kneading-bench':
+            bench();bowl(8,16,17,8);d.ellipse((32,17,51,25),fill=p['woodLight'],outline=p['woodInk']);line((34,20,48,20),'clothWhite');line((31,12,55,12),'woodGrain',3)
+        elif name=='firewood-rack':
+            for x in [3,w-7]:box((x,5,x+3,h-1),'woodGrain','woodInk')
+            box((2,h-8,w-3,h-5),'woodSide','woodInk')
+            for y in [9,16,23]:
+                box((7,y,w-8,y+5),'woodGrain','woodInk');line((10,y+2,w-12,y+2),'woodLight')
+        elif name=='terrace-rail':
+            for x in [3,29,57]:box((x,4,x+3,h-1),'woodGrain','woodInk')
+            for y in [3,15]:box((1,y,w-2,y+3),'woodTop','woodInk');line((3,y+1,w-4,y+1),'woodLight')
+        elif name in ['meal-plan','changed-plan','portion-ledger','bakery-note','terrace-account']:
+            box((1,1,w-2,h-2),'clothWhite','woodInk')
+            if name in ['meal-plan','changed-plan']:
+                d.ellipse((5,5,12,12),fill=p['woodLight'],outline=p['woodInk']);d.ellipse((21,5,27,11),fill=p['clothBlue'],outline=p['woodInk']);line((5,17,26,17),'woodGrain')
+                if name=='changed-plan':line((13,8,19,8,17,6),'clothRed',2);line((5,20,26,20),'clothBlue')
+            elif name=='portion-ledger':
+                for x in [6,12,18,24]:line((x,6,x,13),'clothBlue',2)
+                line((5,18,26,18),'woodGrain')
+            elif name=='bakery-note':loaf(6,5,20,10);line((6,19,25,19),'clothBlue')
+            else:line((6,7,24,7),'clothBlue');line((6,12,20,12),'woodGrain');line((6,17,24,17),'grassShade')
+        elif name=='tablecloth':
+            box((1,3,w-2,h-3),'clothWhite','woodInk');line((4,6,w-5,6),'clothBlue');line((4,h-6,w-5,h-6),'clothBlue')
+        elif name in ['portion-tray','held-tray']:
+            box((0,h//2,w-1,h-2),'woodTop','woodInk');line((2,h-3,w-3,h-3),'woodLight')
+            if name=='held-tray':
+                for x in [2,9]:bowl(x,2,4,5,'clothBlue')
+            else:
+                for x in [3,11,19]:bowl(x,6,7,7,'clothBlue')
+        elif name=='pot':
+            d.ellipse((6,7,26,22),fill=p['stoneShade'],outline=p['woodInk']);d.ellipse((5,5,27,12),fill=p['stone'],outline=p['woodInk']);line((8,8,24,8),'stoneLight');d.arc((0,8,10,17),90,270,fill=p['woodInk'],width=2);d.arc((22,8,31,17),270,90,fill=p['woodInk'],width=2)
+        elif name=='flour-bowl':bowl(4,6,24,14)
+        elif name=='dough':
+            d.ellipse((3,9,28,20),fill=p['woodLight'],outline=p['woodInk']);line((9,13,16,11,23,14),'clothWhite')
+        elif name=='bread':loaf(4,7,24,13)
+        elif name=='plate':
+            d.ellipse((1,4,14,14),fill=p['clothWhite'],outline=p['woodInk']);d.ellipse((4,6,11,11),outline=p['clothBlue'])
+        elif name=='spoon':
+            d.ellipse((3,1,9,7),fill=p['woodTop'],outline=p['woodInk']);line((7,7,12,14),'woodGrain',2)
+        else:raise AssertionError('Missing purposeful Hearth picture '+name)
+        im.save(dest/(key+'.png'))
+def build_ground(data,art_root):
+    # Exactly the established Mountain stone/grass and boards, from the same place data.
+    mountain_module().build_ground(data,art_root)

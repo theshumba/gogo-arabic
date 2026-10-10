@@ -1118,3 +1118,14 @@ def healer_rest_sprite():
     _paint(out,CAMP_SEATED_BODY,_pal('healer_badr'),oy=18)
     out.alpha_composite(cast_sprite('healer_badr','up').crop((0,0,16,13)),(0,5))
     return out
+
+# Source-only Hearth adults. Every registered costume and walking row stays unchanged.
+for _new,_old,_skin,_head,_extras_hearth,_cloth,_shade,_wrap,_wrap_shade in [
+    ('hearth_nayla','healer_siham','deep','khimar',['khimar','pin'],(143,115,154),(91,67,105),(210,184,131),(140,112,76)),
+    ('hearth_harun','healer_anwar','tan','turban',['imamah_tail','belt'],(126,152,112),(75,102,63),(190,164,119),(124,98,67)),
+    ('hearth_fawzi','healer_badr','dark','kufi',['front','belt'],(170,143,107),(111,88,59),(139,165,177),(82,108,120)),
+    ('hearth_salwa','healer_ruqayya','light','hijab',['pattern','pin'],(118,143,163),(69,94,114),(184,135,116),(123,80,64)),
+    ('hearth_rashid','ridge_kamal','medium','ghutra',['front','belt'],(154,133,102),(99,81,54),(188,188,165),(124,125,101)),
+    ('hearth_lubna','healer_muna','tan','shayla',['tail','pin'],(164,120,134),(108,72,84),(152,175,127),(92,114,70)),
+]:
+    G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_extras_hearth,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
