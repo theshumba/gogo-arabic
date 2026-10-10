@@ -173,7 +173,7 @@
     "SpringRoute"
   ],
   "otherEightConversationsAlreadyRequireDifferentPositions": true,
-  "implementation": "Audit complete. Spring and Souk corrections remain pending; public run 16692 is terminal exit zero.",
+  "implementation": "Spring and Souk now use the shared saved-turn ordering; 27 affected checks pass. Eight other older panels already vary. Public build predates these two screen edits; no new public replay is claimed.",
   "releaseReady": false,
   "sourceHashes": {
     "src/data/oasis/archives.js": "31ece6b68f44f84c87b9ae1ab8b3eb76dfd514947fd0ea18dec1add6dd2c98ac",
@@ -186,5 +186,30 @@
     "src/data/oasis/souk.js": "4378cae423fb304ffb8e8006582168a4ca67cc5af75c81b5b1df0a1f369cdc83",
     "src/data/oasis/springRoute.js": "43c2b698b9775bced16f66ea0874f8b7463a9c15491dc22b7c857433fd9782c4",
     "src/data/oasis/townRecords.js": "26fd3582f9df1956bdfc930e40a5d32eda66e53da97e2ec207a1ac8b14de863b"
+  },
+  "correctionEvidence": {
+    "red": {
+      "handle": 6812,
+      "terminal": "512bd5",
+      "exit": 1,
+      "passed": 5,
+      "failed": 2,
+      "path": ".local/complete-game-evidence/spring-souk-reply-positions-red.json"
+    },
+    "green": {
+      "handle": 31756,
+      "terminal": "95fb94",
+      "exit": 0,
+      "passed": 27,
+      "failed": 0,
+      "files": 5,
+      "path": ".local/complete-game-evidence/spring-souk-reply-positions-green.json"
+    },
+    "sources": {
+      "src/components/Opening/SpringRoute.jsx": "c1c7f81b350c1290523676ec0f65cbcd4bad01ceb3199b603bd7c954fdffa2d4",
+      "src/components/Opening/SoukMoment.jsx": "cf5a5b6c2a34db641877f87f8e1001a3be7825afbfcdf29094d5ea9402ff9653",
+      "src/components/Opening/SpringRoute.test.jsx": "1bb803c7f158d4efb160f1bce70c216132e99bc263811afffdb6d50f623cbf0b",
+      "src/components/Opening/SoukMoment.test.jsx": "9fa81cf8505394fda750952867807bb9ae441802ab6d1790dfa75887011f0e33"
+    }
   }
 }

@@ -10,6 +10,7 @@ import DistrictTrial from './DistrictTrial.jsx';
 import OpeningSpeech from './OpeningSpeech.jsx';
 import SoukPrices from './SoukPrices.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import {modelledReplyChoices} from '../../data/opening/modelledReplyChoices.js';
 import styles from './OpeningWorld.module.css';
 
 export default function SoukMoment({ moment,audio,onClose }) {
@@ -36,7 +37,7 @@ export default function SoukMoment({ moment,audio,onClose }) {
   if(shop){
     if(souk.phase==='idle')return <><h2>Zahra’s honey counter</h2><p>Hassan’s travellers need two jars of honey. You have ten order coins. Agree the price before spending them.</p>{teach(SOUK_SHOP_WORDS)}<button onClick={() => {dispatch(introduceSouk());dispatch(beginSoukShop());}}>Talk about the price</button>{demo('purchase','Agree four dirhams per jar, pay eight for two jars, then thank Zahra. Two order coins remain.')}<button onClick={onClose}>Back to the Souk</button></>;
     if(['carrying','placed'].includes(souk.phase))return <><h2>Zahra remembers the purchase</h2><p>Two jars cost eight dirhams. Two of the ten order coins remain. {souk.honeyPlaced?'The jars stand on the caravanserai meal table.':'The jars are yours. Bring them to the clear meal table in the caravanserai yard.'}</p><button onClick={onClose}>Back to the Souk</button></>;
-    const index=souk.talkIndex,turn=SOUK_TALK[index];
+    const index=souk.talkIndex,turn=SOUK_TALK[index],choices=modelledReplyChoices(turn.choices,'souk-purchase',{turn:index});
     const submit=async (selected,mode='selected') => {
       if(mode==='written'&&!writtenSoukReply(text,index)){setNote('This does not match the practised reply. You can hear a model and try again.');return;}
       const correct=(mode==='written'?writtenSoukReply(text,index):selected)===turn.answer;
@@ -47,7 +48,7 @@ export default function SoukMoment({ moment,audio,onClose }) {
       <button disabled={busy} onClick={() => play(turn.prompt,() => dispatch(hearSoukTurn(index)))}>Hear Zahra</button>{(souk.supported||profile!=='beginner')&&caption(turn.prompt)}
       <button onClick={() => dispatch(supportSoukTurn())}>Show the words and meaning</button>
       {turn.writing&&!IS_DEMO&&<><label className={styles.replyLabel} htmlFor="souk-reply">Write a reply in Arabic, or hear the reply models below.</label><input className={styles.arabicReply} id="souk-reply" lang="ar" dir="rtl" value={text} maxLength={100} onChange={(e) => setText(e.target.value)} autoComplete="off" /><button disabled={busy||!souk.heard||!soukReady(opening)||!text.trim()} onClick={() => submit(turn.answer,'written')}>Use my written reply</button><p>Use the familiar reply from memory, or hear the models first.</p></>}
-      <div className={styles.choices}>{turn.choices.map((id) => <div key={id}><button disabled={busy} onClick={() => play(id,() => dispatch(hearSoukModel(id)))}>Hear reply: {(SOUK_LINES[id]||WORDS[id]).en}</button>{souk.models.includes(id)&&caption(id)}{!IS_DEMO&&<button disabled={busy||!souk.heard||souk.models.length!==2||!soukReady(opening)} onClick={() => submit(id)}>Choose reply: {(SOUK_LINES[id]||WORDS[id]).en}</button>}</div>)}</div>
+      <div className={styles.choices}>{choices.map((id) => <div key={id}><button disabled={busy} onClick={() => play(id,() => dispatch(hearSoukModel(id)))}>Hear reply: {(SOUK_LINES[id]||WORDS[id]).en}</button>{souk.models.includes(id)&&caption(id)}{!IS_DEMO&&<button disabled={busy||!souk.heard||souk.models.length!==2||!soukReady(opening)} onClick={() => submit(id)}>Choose reply: {(SOUK_LINES[id]||WORDS[id]).en}</button>}</div>)}</div>
       {demo('purchase','Agree four dirhams for each jar. Pay eight for two, then thank Zahra.')}<p role="status">{note}</p><button disabled={busy} onClick={onClose}>Pause this purchase</button></>;
   }
   if(moment.activity==='souk-meal')return <><h2>The traders’ meal table</h2><p>{souk.complete?'The honey, cloth and bread are together. Hassan remembers the shared meal.':'The traders’ separate work meets here. Place each finished piece once.'}</p>

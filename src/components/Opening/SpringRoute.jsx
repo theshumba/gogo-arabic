@@ -7,6 +7,7 @@ import { beginSpringRoute, hearSpringRoute, hearSpringReply, supportSpringRoute,
 import NativeWord from './NativeWord.jsx';
 import OpeningSpeech from './OpeningSpeech.jsx';
 import DemoCheckActions from '../Demo/DemoCheckActions.jsx';
+import {modelledReplyChoices} from '../../data/opening/modelledReplyChoices.js';
 import styles from './OpeningWorld.module.css';
 
 export default function SpringRoute({ moment, audio, onClose }) {
@@ -41,11 +42,11 @@ export default function SpringRoute({ moment, audio, onClose }) {
   if (moment.activity === 'spring-route-garden') return <><h2>The reed-bank planting bed</h2><p>{['opened','returned'].includes(route.phase) ? 'Water flows from the pool into the planting bed. The seedlings stand in watered soil.' : 'The bed is dry. Its channel meets the reed pool, but the source behind the falls is closed. Khadija is waiting beside the Spring table.'}</p><button onClick={onClose}>Back to the Spring</button></>;
   if (route.phase === 'idle') return <><h2>Khadija’s missing water route</h2><p>The reed-bank planting bed is dry. Three outlets have painted plates, but only one feeds its channel.</p><button onClick={() => dispatch(beginSpringRoute())}>Hear what happened</button><DemoCheckActions checkId="spring:route:talk" answer="Offer help, ask where to look, ask Khadija to repeat, then confirm blue." onContinue={() => skip('talk')} onSkip={() => skip('talk')} /><button onClick={onClose}>Back to the Spring</button></>;
   if (route.phase === 'talking') {
-    const turn = SPRING_ROUTE_TALK[route.talkIndex];
+    const turn = SPRING_ROUTE_TALK[route.talkIndex],choices=modelledReplyChoices(turn.choices,'spring-route',{turn:route.talkIndex});
     return <><h2>Talking with Khadija</h2><p>Turn {route.talkIndex + 1} of 4. {turn.purpose}</p>
       <button disabled={busy} onClick={() => play(turn.prompt,() => dispatch(hearSpringRoute(route.talkIndex)))}>Hear Khadija</button>{help && caption(turn.prompt)}<button onClick={() => dispatch(supportSpringRoute())}>Show Khadija’s words and meaning</button>
       <p>Hear both complete reply models, then choose. These replies are supported practice.</p>
-      <div className={styles.choices}>{turn.choices.map((id) => <div key={id}>
+      <div className={styles.choices}>{choices.map((id) => <div key={id}>
         <button disabled={busy} onClick={() => play(id,() => dispatch(hearSpringReply(id)))}>Hear reply: {(SPRING_ROUTE_LINES[id] || WORDS[id]).en}</button>
         {route.repliesHeard.includes(id) && caption(id)}
         {!IS_DEMO && <button disabled={busy || !route.heard || route.repliesHeard.length !== 2} onClick={() => {

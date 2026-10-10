@@ -7,8 +7,8 @@ import opening from '../../store/slices/openingSlice.js';
 import oasisJourney from '../../store/slices/oasisJourneySlice.js';
 import demo from '../../store/slices/demoSlice.js';
 import { freshOasisJourney } from '../../data/oasis/journey.js';
-import { freshOpeningLearning } from '../../data/opening/learning.js';
-import { SPRING_ROUTE_WORDS } from '../../data/oasis/springRoute.js';
+import { WORDS,freshOpeningLearning } from '../../data/opening/learning.js';
+import { SPRING_ROUTE_WORDS,SPRING_ROUTE_TALK,SPRING_ROUTE_LINES } from '../../data/oasis/springRoute.js';
 beforeEach(() => vi.useRealTimers()); afterEach(cleanup);
 function mount(route,audio,moment={ map:'springpool' }) {
   const j=freshOasisJourney(); Object.assign(j.spring.route,route);
@@ -31,4 +31,17 @@ describe('Spring route audio failure protection',() => {
     const s=mount({ phase:'talking',talkIndex:2,heard:true,repliesHeard:['springRouteRepeat','springRouteThanks'] },{ stop:() => {},play:() => Promise.reject(new Error('Repeat unavailable')) });
     fireEvent.click(screen.getByRole('button',{ name:'Choose reply: Repeat, please.',exact:true })); await screen.findByText('Repeat unavailable'); expect(s.getState().oasisJourney.spring.route.talkIndex).toBe(2); expect(s.getState().oasisJourney.spring.route.repetitions).toBe(0);
   });
+});
+
+it('cannot finish Khadija’s four turns by choosing the first displayed reply',async()=>{
+ const positions=[];
+ for(const [talkIndex,t]of SPRING_ROUTE_TALK.entries()){
+  const s=mount({phase:'talking',talkIndex,heard:true,repliesHeard:[...t.choices]},{stop:()=>{},play:()=>Promise.resolve()});
+  const choices=screen.getAllByRole('button',{name:/^Choose reply:/});
+  const correct=screen.getByRole('button',{name:'Choose reply: '+(SPRING_ROUTE_LINES[t.answer]||WORDS[t.answer]).en,exact:true});
+  positions.push(choices.indexOf(correct));fireEvent.click(choices[0]);
+  await waitFor(()=>expect(s.getState().oasisJourney.spring.route.talkIndex).toBe(choices[0]===correct?talkIndex+1:talkIndex));
+  cleanup();
+ }
+ expect(new Set(positions).size).toBe(2);
 });
