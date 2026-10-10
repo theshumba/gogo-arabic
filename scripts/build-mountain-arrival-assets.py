@@ -1,11 +1,14 @@
 """Original native Ridge Arrival art and stone/grass grounds, without borrowed pixels."""
 from pathlib import Path
 from PIL import Image,ImageDraw
+import sys
 BUILDER='scripts/build-mountain-arrival-assets.py'
 # Semantic drawing colours, separate from the older districts' fixed palette.
 RIDGE_PALETTE={'stone':(148,149,137),'stoneLight':(187,188,170),'stoneShade':(105,111,109),'stoneInk':(67,77,77),'grass':(115,137,104),'grassLight':(155,172,125),'grassShade':(83,107,82),'roof':(116,109,96),'roofLight':(158,147,124),'roofInk':(77,75,70),'snow':(224,230,219),'sky':(163,191,191)}
 def generate(data,art_root):
     dest=Path(art_root);dest.mkdir(parents=True,exist_ok=True);p={**data['palette'],**RIDGE_PALETTE}
+    sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'docs/stills'))
+    from sprites import ridge_rest_sprite
     for key,meta in data['assets'].items():
         if not key.startswith('ridge-arrival-'):continue
         assert meta.get('original')==BUILDER
@@ -18,7 +21,8 @@ def generate(data,art_root):
             box((3,11,w-4,18),'woodTop','woodInk');box((5,3,w-6,9),'woodGrain','woodInk');line((7,5,w-8,5),'woodLight');line((7,14,w-8,14),'woodLight')
             for x in [5,w-9]:box((x,18,x+3,23),'woodSide','woodInk')
             if cover:box((10,8,29,15),'clothBlue','woodInk');line((12,11,27,11),'clothWhite')
-        if name=='cliff':
+        if name=='seated-kamal':im=ridge_rest_sprite()
+        elif name=='cliff':
             d.polygon([(0,9),(9,4),(18,6),(27,2),(39,4),(47,9),(47,44),(39,47),(5,46),(0,41)],fill=p['stoneShade'],outline=p['stoneInk'])
             d.polygon([(1,9),(9,5),(18,7),(27,3),(39,5),(46,10),(40,15),(7,15)],fill=p['stoneLight'],outline=p['stoneShade'])
             for y in [23,33,43]:line((3,y,44,y-1),'stoneInk');line((5,y+1,42,y),'stone')

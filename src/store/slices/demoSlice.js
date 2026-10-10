@@ -39,6 +39,7 @@ const demoSlice = createSlice({
     resetDemoOasisChecks(state) {
       state.completedChecks = Object.fromEntries(Object.entries(state.completedChecks).filter(([id]) => !id.startsWith('oasis:')));
     },
+    resetDemoMountainArrivalChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('mountainArrival:'))delete state.completedChecks[key];if(state.opening?.facts)for(const key of ['mountainArrivalReady','mountainArrivalPassed'])delete state.opening.facts[key];},
     resetDemoBedouinDepartureChecks(state) {if(!IS_DEMO)return;for(const key of Object.keys(state.completedChecks))if(key.startsWith('campDeparture:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campDeparturePassed;},
     resetDemoBedouinStarsChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campStars:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campStarsPassed;},
     resetDemoBedouinStoriesChecks(state) {for(const key of Object.keys(state.completedChecks))if(key.startsWith('campStories:'))delete state.completedChecks[key];if(state.opening?.facts)delete state.opening.facts.campStoriesPassed;},
@@ -140,3 +141,4 @@ export const {resetDemoBedouinStarsChecks}=demoSlice.actions;
 export const {resetDemoBedouinDepartureChecks}=demoSlice.actions;
 
 export const {resetDemoBedouinScholarChecks}=demoSlice.actions;
+export const {resetDemoMountainArrivalChecks}=demoSlice.actions;

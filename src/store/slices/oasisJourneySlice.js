@@ -1,4 +1,10 @@
 import {canonicalBedouinScholarCommand} from '../../data/oasis/bedouinScholar.js';
+import {freshMountainArrival,applyMountainArrivalEvent} from '../../data/oasis/mountainArrival.js';
+import {mountainArrivalDemoMoment} from '../../data/oasis/mountainArrivalDemo.js';
+import {canonicalMountainArrivalCommand} from '../../data/oasis/mountainArrivalCommands.js';
+import {mountainArrivalStoryReady} from '../../data/oasis/mountainArrivalReadiness.js';
+import {mountainArrivalAvailable} from '../../data/oasis/mountainArrivalWorkCommands.js';
+import {rememberMountainArrival} from './openingSlice.js';
 import {freshBedouinDeparture,applyBedouinDepartureEvent} from '../../data/oasis/bedouinDeparture.js';
 import {bedouinDepartureDemoMoment} from '../../data/oasis/bedouinDepartureDemo.js';
 import {canonicalBedouinDepartureCommand} from '../../data/oasis/bedouinDepartureCommands.js';
@@ -83,6 +89,9 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainArrivalEvent(state,{payload}) {applyMountainArrivalEvent(state.mountainArrival??=freshMountainArrival(),payload,{demo:IS_DEMO});},
+  resetDemoMountainArrival(state) {if(IS_DEMO)state.mountainArrival=freshMountainArrival();},
+  setDemoMountainArrivalMoment(state,{payload}) {if(IS_DEMO){const s=mountainArrivalDemoMoment(payload?.id,payload?.situation);if(s)state.mountainArrival=s;}},
   bedouinDepartureEvent(state,{payload}) {applyBedouinDepartureEvent(state.campDeparture??=freshBedouinDeparture(),payload,{demo:IS_DEMO});},
   resetDemoBedouinDeparture(state) {if(IS_DEMO)state.campDeparture=freshBedouinDeparture();},
   setDemoBedouinDepartureMoment(state,{payload}) {if(IS_DEMO){const s=bedouinDepartureDemoMoment(payload?.id,payload?.order,payload?.lastLandmark,payload?.minute);if(s)state.campDeparture=s;}},
@@ -849,6 +858,14 @@ export const {resetDemoBedouinDeparture,setDemoBedouinDepartureMoment}=slice.act
 export const bedouinDepartureCommand=(event,physical)=>(dispatch,getState)=>{
  const canonical=canonicalBedouinDepartureCommand(getState(),event,IS_DEMO,physical);
  if(canonical){dispatch(slice.actions.bedouinDepartureEvent(canonical));const s=getState().oasisJourney.campDeparture;if(!IS_DEMO&&s.reported&&s.readings.length===5)dispatch(rememberBedouinDeparture());}
+};
+
+export const {resetDemoMountainArrival,setDemoMountainArrivalMoment}=slice.actions;
+export const mountainArrivalCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalMountainArrivalCommand(getState(),event,IS_DEMO,physical);
+ if(!canonical)return;
+ dispatch(slice.actions.mountainArrivalEvent(canonical));
+ const state=getState();if(!IS_DEMO&&mountainArrivalAvailable(state)&&mountainArrivalStoryReady(state.oasisJourney.mountainArrival))dispatch(rememberMountainArrival());
 };
 
 export const {resetDemoBedouinScholar}=slice.actions;

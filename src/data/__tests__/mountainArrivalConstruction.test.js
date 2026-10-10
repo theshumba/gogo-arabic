@@ -13,7 +13,7 @@ describe('Unregistered Mountain Arrival shared construction',()=>{
  });
  it('adds only isolated source places and cast while preserving every registered map and row',()=>{
   expect(Object.keys(ids)).toHaveLength(6);expect(cast).toHaveLength(6);
-  expect(Object.keys(assets)).toHaveLength(36);
+  expect(Object.keys(assets)).toHaveLength(37);
   for(const id of Object.keys(ids))expect(OPENING_PLACE_IDS).not.toContain(id);
   for(const[id,map]of Object.entries(OPENING_PLACEMENTS.maps))expect(data.maps[id]).toEqual(map);
   expect(data.peopleRows.slice(0,OPENING_PLACEMENTS.peopleRows.length)).toEqual(OPENING_PLACEMENTS.peopleRows);

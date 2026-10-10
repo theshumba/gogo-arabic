@@ -1,0 +1,225 @@
+{
+  "status": "Unregistered Arrival save commands, source trial readiness, seated rest presentation and isolated development audio. Not a playable district.",
+  "previousCheckpoint": "09380884e5a6e85931c6e08f1bc3b4e50db7e62a",
+  "previousGoalTurn": "Progress: committed coherent source demo chapters/skips and actual source continuation/save evidence.",
+  "registeredRuntime": {
+    "places": 188,
+    "developmentDefinitions": 403,
+    "districts": 30,
+    "scholarsAndPages": 5,
+    "newArrivalPlacesWordsVoicesTrialsPages": 0
+  },
+  "sourceRootSavePreparation": {
+    "normalEntry": "Actual saved position near Zayna, Camp master pass and fifth page required.",
+    "storyReady": "Strict coherent reported traveller account and all four remembered readings, without a trial pass or learning reward.",
+    "demoChaptersRoundTripThroughPublicCodec": 34,
+    "chapterReplacementChangesTravel": false,
+    "scopedDemoReset": true,
+    "normalDemoBypassesInert": true,
+    "normalMemorySlotSentinelsExact": true,
+    "demoSlotWritten": "gogo-demo:gogo_save_1",
+    "actualFirefoxSaveJourneys": 0,
+    "fixtures": "Synthetic source root states and disposable Vitest jsdom storage, with actual reducers, demo evidence middleware and public codec. No owner/browser store is touched."
+  },
+  "sourceTrialContract": {
+    "words": 20,
+    "strong": 0.97,
+    "requires": [
+      "campMasterPassed",
+      "mountainArrivalReady"
+    ],
+    "profiles": [
+      "reader",
+      "letters",
+      "beginner"
+    ],
+    "missingWordRejected": true,
+    "nineteenStrongRejected": true,
+    "assistedImmediateAndWrongModalityRejected": true,
+    "campPageAndFourReadingsRequired": true,
+    "registered": false,
+    "fixtures": "Synthetic taught records and recall timestamps passed through the existing production FSRS helper. No played lesson, elapsed learner retention or trial pass is inferred."
+  },
+  "sourceRestPresentation": {
+    "nativeSprite": "ridge-arrival-seated-kamal",
+    "dimensions": [
+      16,
+      24
+    ],
+    "condition": "Confirmed rest, await-account work phase and exact authored resting stop.",
+    "standingBeforeConfirmationAndDuringReturn": true,
+    "logicalCoordinatesCollisionSupportsUnchanged": true,
+    "poseOffsets": {
+      "shade": -24,
+      "inside": -26
+    },
+    "continuousSitDownAnimation": false,
+    "humanOwnerReview": "pending"
+  },
+  "sourceParentContinuations": {
+    "actualCampProfiles": 3,
+    "situationBranches": 6,
+    "parentSourceSnapshotsThroughPublicCodec": 144,
+    "earlierCampBookmarksAndLearningRecordsExact": true
+  },
+  "construction": {
+    "constructionOnly": true,
+    "registeredMapsUnchanged": 188,
+    "maps": 6,
+    "states": 57,
+    "renderedViews": 234,
+    "castRows": 180,
+    "preservedCastRows": 174,
+    "newOriginalArtEntries": 37,
+    "protectedFiles": 8300,
+    "protectedChanged": [],
+    "runtimeWordsVoicesTrialsPagesAdded": 0,
+    "humanOwnerLanguageReview": "pending",
+    "releaseReady": false,
+    "sourceStoryOnly": true,
+    "sourceBranches": 6,
+    "fixtures": "New-word teaching/modality, model ends and saved player approaches are explicit source fixtures; no browser learning or played voice."
+  },
+  "developmentAudio": {
+    "words": 17,
+    "models": 63,
+    "clips": 80,
+    "voice": "Installed macOS Majed, rate 150, generated development placeholder",
+    "allWavs": "Nonempty nonzero 16-bit PCM samples and exact source text/hash records.",
+    "protectedFiles": 2736,
+    "protectedChanged": [],
+    "existingModelIdConflicts": [],
+    "registeredClips": 0,
+    "browserDecodedOrPlayedClips": 0,
+    "qualifiedNativeLanguageVoiceReview": "pending",
+    "sourceManifest": ".local/complete-game-evidence/mountain-arrival-development-audio/manifest.json"
+  },
+  "receipts": {
+    "affectedTests": {
+      "session": 51597,
+      "terminalChunk": "84a5f1",
+      "exitCode": 0,
+      "passed": 59,
+      "files": 9,
+      "scope": "54 Arrival checks and five related Departure root checks before final empty-opening readiness handling, followed by the full current suite."
+    },
+    "fullRegression": {
+      "session": 8953,
+      "terminalChunk": "c74b80",
+      "exitCode": 0,
+      "passed": 6935,
+      "failed": 0,
+      "existingSkips": 11,
+      "files": 443,
+      "arrivalChecks": 54,
+      "arrivalFiles": 8
+    },
+    "sourceReplay": {
+      "toolChunk": "ff0885",
+      "exitCode": 0
+    },
+    "parentSourceCodec": {
+      "session": 29495,
+      "terminalChunk": "76b457",
+      "exitCode": 0
+    },
+    "sourceRender": {
+      "session": 33072,
+      "terminalChunk": "02ab06",
+      "exitCode": 0
+    },
+    "audioGeneration": {
+      "session": 86933,
+      "terminalChunk": "f1c697",
+      "exitCode": 0,
+      "permission": "Installed Mac speech service, allowed sandbox escalation; isolated local output only."
+    },
+    "modelIdCheck": {
+      "toolChunk": "74e6e3",
+      "exitCode": 0
+    },
+    "localBuild": {
+      "session": 79868,
+      "terminalChunk": "48d116",
+      "exitCode": 0,
+      "buildKey": "3c26ee36e6dd",
+      "precacheFiles": 4638,
+      "protectedFiles": 4004,
+      "protectedChanged": []
+    }
+  },
+  "rawEvidence": {
+    "mountain-arrival-rest-source.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-rest-source.json",
+      "sha256": "f840bddad360652b6e6184c4cb04953cc9478cfbadfdaab7132c8b25b8312510"
+    },
+    "mountain-arrival-rest-parent-source.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-rest-parent-source.json",
+      "sha256": "77b71cb051d06d66d15c6d304a685f42cfc98d63ad6688d1a09a9c75df541c8a"
+    },
+    "mountain-arrival-rest-root-full.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-rest-root-full.json",
+      "sha256": "b78a91f5f0b2081b3c78ebc67c5bb35f617008792e46bfed6e6bd9403b1936d0"
+    },
+    "mountain-arrival-rest-root-build.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-rest-root-build.log",
+      "sha256": "d63fad4e49fa58103dac3be4331f2579c348ab30d76e2ed4b3f4aae4fb18c559"
+    },
+    "mountain-arrival-rest-study.log": {
+      "path": ".local/complete-game-evidence/mountain-arrival-rest-study.log",
+      "sha256": "a835e219d9a59d439e3d65dc30e0a09bcd341f98bbeba0071d87bef458fcb88d"
+    },
+    "mountain-arrival-development-audio/manifest.json": {
+      "path": ".local/complete-game-evidence/mountain-arrival-development-audio/manifest.json",
+      "sha256": "31236ff5a592a919bf492f855087f37e65df5ad9678bf6a0d370e9bbdfa28375"
+    }
+  },
+  "sourceHashes": {
+    "src/data/oasis/mountainArrivalPlaces.js": "bfdc4b64e09196b9ed668b65178448e5948002fece2e1d226d6fdaab39f5c4ab",
+    "src/data/oasis/mountainArrival.js": "1de6abe685614312cd3a6f2903ece5068928520837ac4f09c3f8280801d0eea5",
+    "src/data/oasis/mountainArrivalCommands.js": "3871f044f94b98a6ebf470bf9c6871f5f472afc95a170d405340732dca568d2a",
+    "src/data/oasis/mountainArrivalCurriculum.js": "7e42ce42c74334b7db16a346d140fdd3e87b8fb0e0e05bfee3abc1a0a210ec91",
+    "src/data/oasis/mountainArrivalLines.js": "01b5988c88a02d971c3931cebea67c9e940e81d2979f94fd910fd69c10227934",
+    "src/data/oasis/mountainArrivalWork.js": "f29b11cec3c9ce17dfe625fb3a4bb2dc4ab6e4408847f0c09f37a674070e077e",
+    "src/data/oasis/mountainArrivalWorkCommands.js": "7cdc459376da808c8a25fc56d55aa3c3327ab16ac4df9e0b5c71bd4a5ef619c2",
+    "src/data/oasis/mountainArrivalProjection.js": "a1f02946ba2c155e6f9881d1936230e9ce499d263d905f5e096982909a35d6c7",
+    "src/game/systems/MountainArrivalTraveller.js": "a077ce2806b25375a873476f37ff7eb3e0641ecc725ce055e4b1ac42c916ac67",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "scripts/mountain-arrival-construction.mjs": "d3c4933206a485360b052c3ecc8c9cf7c6887490d566bac3ec8a1b57555dcab2",
+    "scripts/mountain-arrival-story-exercise.mjs": "5b31af3b784bcf5ccb844603e10bb039c55c834135a5d1749bd4598bc4c1171a",
+    "scripts/verify-mountain-arrival-story.mjs": "d945fd60b752ca19a05a43517234ecb80cd30a4b7abe6b8e4bdfb9f38926a251",
+    "src/data/oasis/journey.js": "09ed03f2e1b72cc30e4855ee671ff4cd9e775ce8f367db5997a54473160371f4",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/data/__tests__/mountainArrivalSave.test.js": "54283084dd7a00bd370af066a5d67adb1c73bff710250d1d1746e83cd048ae2a",
+    "scripts/verify-mountain-arrival-parent.mjs": "3f7e4abe13463d424b55390823c45d047e184e2776a19dd844d364f6871d7fa0",
+    "scripts/build-mountain-arrival-audio.mjs": "92dca34a4391a2af3760bfefef80eb3f8d657fa835b88180a18f2e2eb7918f7a",
+    "src/data/oasis/mountainArrivalReadiness.js": "1b3212650d54d6ed46e0bb5a2d7668ee0017a47d2bf87480ed613a99317ddfd2",
+    "src/store/slices/oasisJourneySlice.js": "f7a55dc1af669ce636dcb68db761d9200ba223c00aa1f9c40ffe28c021e29c40",
+    "src/store/slices/openingSlice.js": "72b018b079878b7b8dfffc4bf284658033dcfc8458feb536e1674d563a23e57e",
+    "src/store/slices/demoSlice.js": "f5a829bf8e69610d288e27b154c040a83701b460bbe7dfe9090e08d3d270dbbb",
+    "src/store/slices/__tests__/mountainArrivalIntegration.test.js": "518f71355fb6bfcec45909912d7cb4b2e468565c8e475bcc0a2d3a73335254d4",
+    "src/data/__tests__/mountainArrivalReadiness.test.js": "606e48178abf31880593d6d9c9bb42ee7b702f146dbef6756c9b8855266f1fd6",
+    "src/data/__tests__/mountainArrivalRest.test.js": "32610dc869e6f7b02b7076a62e84be69b0840b742da2a75173e74793760bbdba",
+    "src/data/__tests__/mountainArrivalConstruction.test.js": "450572ca74fb0064eeb4c512942e4abc92be5d3486e0c4fab7133556f430ab63",
+    "docs/stills/sprites.py": "dabd097db2373d0ccf42aec25c779f33e60772ca65205a543c4979f3dc92ae35",
+    "scripts/build-mountain-arrival-assets.py": "b11bf45e5545dfd7bea4fb73196e1851f72e9730ca2076016f3fa7240db0398f",
+    "scripts/study-mountain-arrival-rest.py": "f1cb57b2ba0a4a3fa418c53bed724bd5a2cf3d3368a9ee993ed8f5bc14df19bf"
+  },
+  "inspectedViews": {
+    "docs/stills-mountain-arrival-rest-study/png/heat-rest-complete-phone.png": "7e252d35f547c2a9fa7bf1852c3af30d19cb9e35d4fd635bbe8f7535a95b7ffc",
+    "docs/stills-mountain-arrival-rest-study/png/cold-rest-complete-phone.png": "d5b43b441c1297a080b9ff85842976574798e2a1366778ae380e03b39b5a5dfe",
+    "docs/stills-mountain-arrival-rest-study/png/heat-account-complete-phone.png": "06ff4c7118c1c26137a9e156d62bc268c3d770b68de11cb1fef18b148d57c840",
+    "docs/stills-mountain-arrival-rest-study/png/cold-account-complete-phone.png": "84771bd08d94d2a12aebebc7183bdfef730d3d17a903cdd20e326b740a2851fa"
+  },
+  "limits": [
+    "Arrival maps, lexical bank, trial and audio remain unregistered; no new district/page is counted.",
+    "Source teaching/model endings/player approaches and generated trial timing are explicit fixtures.",
+    "Root/save checks use disposable jsdom storage, not actual normal/demo Firefox journeys.",
+    "Rest changes a native static posture at the real stop; no continuous sit-down animation is claimed.",
+    "All qualified/native language/voice, owner, learner, device/controller, offline/cloud, duration/retention/transfer outcomes remain pending.",
+    "Nothing is pushed, deployed, downloaded or purchased."
+  ],
+  "next": "Playable connection: model screens, NativeWord lessons, physical traveller updates, registered maps/bank/audio/trial, and demo travel/chapter/reset controls, then actual three-profile normal/public continuations.",
+  "releaseReady": false
+}

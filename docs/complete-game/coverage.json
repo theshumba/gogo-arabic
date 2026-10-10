@@ -596,10 +596,10 @@
       "humanLanguageReview": "not recorded",
       "humanSceneReview": "not inferred from source",
       "nativeArrivalSource": {
-        "status": "unregistered bounded source story/curriculum, strict saves and source demo chapters/skips, not playable",
+        "status": "unregistered source story/demo, canonical root saves, trial readiness, seated pose and isolated development audio, not playable",
         "places": 6,
         "cast": 6,
-        "originalArtEntries": 36,
+        "originalArtEntries": 37,
         "sourceProfileDestinationBranches": 6,
         "isolatedViews": 234,
         "inspectedCurrentViews": 7,
@@ -607,7 +607,7 @@
         "addedRuntimeWordsPlacesTrialsPages": 0,
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "source teaching/trial guards and seated/rest presentation, then scoped demo reset/player controls, audio, registration and actual normal/public journeys",
+        "next": "Playable connection: model screens, NativeWord lessons, physical traveller updates, registered maps/bank/audio/trial, and demo travel/chapter/reset controls, then actual three-profile normal/public continuations.",
         "unregisteredDefinitions": 17,
         "unregisteredCoreWords": 20,
         "unregisteredRegionalWords": 27,
@@ -621,7 +621,16 @@
         "sourceDemoViews": 178,
         "sourceDemoCurrentPhonesInspected": 6,
         "sourceDemoProtectedFilesUnchanged": 8064,
-        "demoEvidence": "docs/complete-game/mountain-arrival-demo-source-evidence.json"
+        "demoEvidence": "docs/complete-game/mountain-arrival-demo-source-evidence.json",
+        "sourceRootDemoCodecChapters": 34,
+        "sourceTrialReadinessContract": true,
+        "sourceRestPosture": true,
+        "sourceDevelopmentAudioClips": 80,
+        "registeredArrivalAudioClips": 0,
+        "sourceRestViews": 234,
+        "sourceRestCurrentPhonesInspected": 4,
+        "sourceRestProtectedFilesUnchanged": 8300,
+        "restRootAudioEvidence": "docs/complete-game/mountain-arrival-rest-root-audio-evidence.json"
       }
     },
     {

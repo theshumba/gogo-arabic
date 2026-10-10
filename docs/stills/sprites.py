@@ -1094,3 +1094,10 @@ for _new,_old,_skin,_head,_ridge_extras,_cloth,_shade,_wrap,_wrap_shade in [
     ('ridge_mahir','departure_sufyan','tan','kufi',['front','belt'],(133,144,108),(78,93,56),(198,185,151),(127,114,81)),
 ]:
     G_CAST[_new]=dict(G_CAST[_old],skin=_skin,head=_head,extras=_ridge_extras,g=_cloth,G=_shade,h=_wrap,H=_wrap_shade,child=False)
+
+def ridge_rest_sprite():
+    """Kamal's original rear-facing seated posture at the same native cast scale."""
+    out=Image.new('RGBA',(16,24))
+    _paint(out,CAMP_SEATED_BODY,_pal('ridge_kamal'),oy=18)
+    out.alpha_composite(cast_sprite('ridge_kamal','up').crop((0,0,16,13)),(0,5))
+    return out

@@ -18,6 +18,7 @@ export const MOUNTAIN_ARRIVAL_ART=Object.fromEntries([
 ].map(([id,w,h])=>['ridge-arrival-'+id,{w,h,original:'scripts/build-mountain-arrival-assets.py'}]));
 for(const id of ['body-foot','body-back','body-whole','body-knee','body-forearm','body-shoulder','rest-shade','rest-room'])MOUNTAIN_ARRIVAL_ART['ridge-arrival-'+id]={w:32,h:24,original:'scripts/build-mountain-arrival-assets.py'};
 for(const id of ['weather-wind','weather-fog'])MOUNTAIN_ARRIVAL_ART['ridge-arrival-'+id]={w:80,h:64,original:'scripts/build-mountain-arrival-assets.py'};
+MOUNTAIN_ARRIVAL_ART['ridge-arrival-seated-kamal']={w:16,h:24,original:'scripts/build-mountain-arrival-assets.py'};
 const person=(id,x,y,activity,dir='down')=>({id,x,y,dir,activity});
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(r=>r.replaceAll('p','='));
 const card=(id,x,y,asset,activity,extra={})=>[table(id+'-table',x,y),item(id+'-card','ridge-arrival-'+asset,x,y,id+'-table',activity,extra)];
