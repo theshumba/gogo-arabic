@@ -1,5 +1,18 @@
 # Complete game progress
 
+## Saved delivery and four further source handoffs, 10 October
+
+Local checkpoint 55462759309cb4d2a5d80fd97772d882229a397b preserved the preceding four frozen handoffs and silent recovery. Both genuine six-page harbour runs, reader69188 and letters39741, now end one at the first delivery. Each retains the first carried crate and actual HTTP404 voice failure without granting heard progress, followed by 52 real silent model ends. The destination table opens the general description because it lacks the Coastal activity. Both complete rejected raw folders, logs and exact before sources remain archived. A private compiled-map proposal adds only the two missing delivery activities, preserving all 231 maps apart from those properties and every cast/source geometry. It remains unapplied while the running game stays frozen.
+
+Closed harbour harnesses drain outstanding document resources before deliberate hard navigation or reload. Actual UI assertions establish readiness, and unexpected request failures still reject. The unchanged strict preflight passes its 20 assertions, 12 negative fixtures, 56 chapter action combinations, two missing-parent CLI rejections and all 77 binding guards without a browser. The old normal Pass harness now has the same explicit process and element mute; its synthetic successful ends and clock fixtures remain disclosed.
+
+The beginner scholar's observed rejection52201 contains four partial responses for the existing registered maa.m4a and nabta.m4a files. Its archive retains all 33,608 actual rows. The new guard recognises only actual registered partial recordings and requires a complete HTTP200 file with exact local bytes; six unexpected statuses and unknown/wrong-path partial files still reject. Source replay is not a completed journey. Scholar beginner32222 and complete 16-context Pass76297 remain running silently, without acceptance inferred.
+
+Four additional frozen handoffs contain 161 exact owned source files: Deliveries41, Granada50, Palace Scholar37 and Palace Ending33. Deliveries has 54 scoped checks and 75 independent PCM bindings; Granada has 157 checks and 83 independent PCM bindings. The scholar/ending share 100 checks, the exact 178-word Palace mastery union, 38 independently decoded file-only models and 136 private views. Their real normal/public/master/page/ending acceptance remains zero. The final manuscript retains the exact legacy eight-page contract only after actual recount, assembly and acknowledgement. New Voyage/Coastal scholar, Palace player integration and Star Oasis work continues privately.
+
+The boatyard's private combined player and browser graphs parse, preserve their explicit guards and reject all six missing actual Arrival parents before output or browser launch. Four future harness candidates prepare actual saved trials, finite carry, all 58 public chapter actions, two continuous routes and 76 silent binding decodes. Their source fixtures earn no actual player acceptance. Everything stays local and unpublished. Totals remain 35 accepted districts, five pages and 33 major pieces remaining, alongside the full optional, continuing-life, system and human scope.
+
+
 ## Silent voice recovery and four frozen handoffs, 10 October
 
 The harbour browser-route failure attempts returned actual exit 1 without a missing-voice HTTP404. Their actual silent prompt ends remain evidence of successful playback, not failed playback. The scoped localhost proxy now produces an actual prompt HTTP404 and then an actual muted recovery end, finishing zero on session 34720. No game story or pass is earned by this smoke. The source delta and prior rejected raw runs are preserved in silent-voice-control-evidence.json.

@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "destination": "granada",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "isolated-source-pending-integration-media-browser-qualified-native-and-human-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewWords": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "sourceDemoPresets": 28,
+    "completeModels": 68,
+    "newOriginalCompleteModels": 67,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 69,
+    "canonicalDecodedReuses": 14,
+    "privateAudioBindings": 83,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "historicalFrame": {
+    "period": "fourteenth-century Granada garden frame",
+    "source": "https://whc.unesco.org/en/list/314/",
+    "title": "UNESCO World Heritage Centre, Alhambra, Generalife and Albayzín, Granada",
+    "checked": "2026-10-10",
+    "verified": "English description and Outstanding Universal Value identify the Generalife gardens/residence in the thirteenth and fourteenth centuries, Nasrid architecture, and irrigation linking architecture with landscape.",
+    "scope": "Only this city, period and garden frame is historical. Every person, building layout, gate, two competing requests, shared plan, six exercise markers, schedule and dialogue is original fiction.",
+    "reconstruction": false,
+    "historicalWaterQuantities": false,
+    "historicalEntitlementOrMethodClaims": false,
+    "historicalQuotedSpeech": false,
+    "qualifiedHistoricalReview": "pending"
+  },
+  "arc": {
+    "purpose": "Describe water routes and mediate competing garden plans.",
+    "maps": [
+      "granada:water-court",
+      "granada:garden-path",
+      "granada:plan-room",
+      "granada:makers-workshop",
+      "granada:meeting-pavilion"
+    ],
+    "variants": [
+      "west-first",
+      "east-first"
+    ],
+    "account": "The quiet sitting-place garden and the new-plant garden each retain an earlier whole-turn request. Two independently inspected supported plans remain beside a negotiated three-per-side schedule. Two existing stop boards are prepared once and seated independently at native branch gates. Each agreed branch opens, receives three fictional exercise markers and closes before the other opens. Both watered garden portions are checked independently with both gates closed.",
+    "conservation": "Two boards and six fictional exercise markers remain conserved. Markers are an exercise account, never physical water volumes or historical irrigation data. Only one gate is active. Wrong routing choices remain retained without changing portions or order.",
+    "completed": "Five three-turn conversations, two independent plan checks, a retained agreement, two seated boards, eight ended-model gate/check actions and report. Four readings and six individual returns unlock discovery and one finite next-plant/quiet-seat follow-up. Brief garden rest is optional after reporting.",
+    "physicalResultGuard": "Current visible native gate/bed texture and position, safe player pose, revision and actor reservations must agree before seating or ended-model physical actions are canonical. Authored source is never a live pose.",
+    "carry": "Existing boards become native seated gate supports. No inventory icon, cargo delivery, custody, repair petition or ambiguous-record chore."
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA teaching, not historical daily speech; qualified/native review pending.",
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "beginner": "Actual ended prompt and every complete answer model before selection, including plans, agreement, gates and checks. Repeat/clarification and meaning support remain usable. No mandatory writing.",
+    "letterReader": "Joined Arabic, restorable support and optional writing only an earlier correctly practised familiar model after actual teaching.",
+    "guards": [
+      "actual current model end",
+      "all choices heard",
+      "mounted component",
+      "unchanged profile/audio/context/revision",
+      "current proximity",
+      "unpaused state",
+      "actual displayed static cast",
+      "native safe pose",
+      "actor reservations",
+      "current visible positioned native gate/bed texture"
+    ],
+    "unsupportedProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/moved/unmounted callbacks",
+      "support as teaching/mastery",
+      "selection/writing as speaking/transfer",
+      "normal demo-skip history",
+      "invented/reordered gate outcomes"
+    ],
+    "save": "Exact-field additive leaf with bounded correction history, board/marker conservation, ordered one-gate turns, retained original/shared plans, independent portions/checks and dependent readings/returns. Explicit demo presets/bypasses/reset remain isolated."
+  },
+  "lexicon": {
+    "receipt": ".local/granada/lexical.json",
+    "receiptSHA256": "fe33132b7a1d800fcd30fe9277dac69c5e39613bfbf90220f635af77ff863b98",
+    "corpus": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "corpusSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "majra": {
+        "ar": "مَجْرًى",
+        "lemma": "مجرى",
+        "line": 59902,
+        "lineSHA256": "d69c92c737a41ef5c3a96104262fe96739dfe656a0f5fe51a704c8dfcd7af44a",
+        "sense": "gutter, channel, canalization",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "muwazana": {
+        "ar": "مُوَازَنَةٌ",
+        "lemma": "موازنة",
+        "line": 72472,
+        "lineSHA256": "26dad7916a483aeb7fff3cfc3038d76f8cd5c7a5a7fc5fa8e3603b220053335e",
+        "sense": "balancing, equilibrium",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateModules": 73,
+    "dictionaryExports": 74,
+    "lexiconDocuments": 12,
+    "inventoryFiles": 86,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank, all frozen destinations and Palace/Coastal lexicons, canonical IDs and normalized forms.",
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "familiarCanonicalReuses": [
+      "maa",
+      "hadiqa",
+      "khutta",
+      "yasar",
+      "hissa",
+      "qanaa",
+      "yamin",
+      "taqsim",
+      "ittifaq",
+      "num_3",
+      "num_6",
+      "natija",
+      "fath"
+    ],
+    "qualifiedNativeReview": "pending"
+  },
+  "audio": {
+    "manifest": ".local/granada/audio/manifest.json",
+    "manifestSHA256": "0fedf58553da9d0505f3e5ddd0d986b6ac138af2b725d1535a97cee14a88bae6",
+    "overlay": ".local/granada/audio/overlay.json",
+    "overlaySHA256": "303ca698611fbbbbf01dbb9b8da5662b50f5a8caf585d94580444cbcc7dc67e8",
+    "canonicalDecodeReceipt": ".local/granada/audio/reuse-decodes.json",
+    "canonicalDecodeReceiptSHA256": "ff5373e3014db89c7c218e9bbb99c83c74e8c023a012cb044c5a39816cd8dc8c",
+    "voice": "Already-installed Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 69,
+    "canonicalReusesIndependentlyDecoded": 14,
+    "nonempty16BitPCM": true,
+    "baseProductionRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "canonicalCompleteModelReused": "maFirstHelp, exact existing Arabic and production file retained without alias or duplicate clip.",
+    "actualBrowserBindingsEnded": 0,
+    "browserReasonPending": "No Granada Firefox slot authorized. Future private proof requires GOGO_GRANADA_MEDIA_SLOT=authorized before output/browser.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0,
+    "retainedFailure": "Initial sandboxed Majed output was empty and PCM inspection rejected it. File-only authorized installed-voice generation replaced it with independently decoded nonempty clips; no playback occurred."
+  },
+  "composition": {
+    "source": ".local/granada/source.json",
+    "sourceSHA256": "58a3710827ea36761b01e857d446166ba2f0be75427104321273311717ade94a",
+    "construction": ".local/granada/construction.json",
+    "constructionSHA256": "86cdc8834d4c3305db0555b76b29c18aacd2c02eb0bad87ce9ad9fd0d59196e7",
+    "scalePixels": 16,
+    "originalArtEntries": 25,
+    "states": 4,
+    "views": 60,
+    "phoneInspected": [
+      "granadacourt-idle-phone",
+      "granadagarden-remembered-phone",
+      "granadaplan-remembered-phone",
+      "granadaworkshop-remembered-phone",
+      "granadapavilion-remembered-phone"
+    ],
+    "additionalPhoneInspected": "granadagarden-release-phone, left gate open/left portion wet/right dry, explicit source fixture",
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "cast": "Six original fictional people with existing original faceless native stand-ins, never historical likenesses.",
+    "support": "Both gates, gardens and recurring gardeners fit one phone composition. Original plans, shared allocation and reading cards remain on raised native tables within support width. Every water/channel footprint stays hard under all source states. Safe approaches and doors are reachable.",
+    "peopleSheetUnchanged": true,
+    "nativeWorkAnimationAccepted": false,
+    "actualPlayerCameraAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "ownerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEightPageEndingSatisfied": false,
+    "requirements": [
+      "genuine same-profile actual state and result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "exact state/result/export/public backup hashes and exit zero",
+      "public backup/reset/isolation evidence",
+      "no fixture/demo markers"
+    ],
+    "rejectionReceipt": ".local/granada/normal-preflight-rejections.json",
+    "rejectionReceiptSHA256": "3785e53a91cb1063a3ebcfe9c71f37f6b6a6ee56931219b0d93de466ce7544c7",
+    "missingPredecessorProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectedBefore": [
+      "browser",
+      "network",
+      "listening",
+      "output"
+    ],
+    "futureDrivers": "Ordinary-control normal/public helpers imported only. Root must wire a disposable launcher after genuine predecessors exist. Fixtures never write actual saves or award predecessor pages/ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "privateCandidates": 6,
+    "guardFile": "docs/complete-game/granada-shared-guards.json",
+    "proposalFile": "docs/complete-game/granada-shared-proposal.json",
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary Granada demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+  },
+  "earlierFrozen": {
+    "receipt": ".local/granada/earlier-frozen-check.json",
+    "sha256": "005549b0e373f2262751aa7c460e969aa5a6885d135ef5e07047aa1d62942f14",
+    "byteExactFiles": 322
+  },
+  "sourceChecks": {
+    "receipt": ".local/granada/source-tests.json",
+    "sha256": "12218fdec6b3d9522b29531146359ba9fad0ee97eace9dfabfdff1dbae8412d9",
+    "files": 5,
+    "passed": 157,
+    "failed": 0,
+    "ownedSyntaxFiles": 41,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "resourceLimits": [
+    "Source fixtures, private compositions and PCM checks do not establish actual play.",
+    "No actual Granada browser playback or normal/demo/public journey, native human voice, qualified Arabic/historical acceptance or owner review.",
+    "Production media/shared integration, ordinary demo/public controls, animated native work/held support and three actual learner-profile journeys remain pending."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

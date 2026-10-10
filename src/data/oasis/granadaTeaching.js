@@ -1,0 +1,4 @@
+import {GRANADA_WORDS} from './granadaCurriculum.js';
+export const GRANADA_CONTEXTS={majra:{context:'A native branch channel has a clear bank, gate and destination garden.',wordImage:'granada-word-majra'},muwazana:{context:'The shared plan balances two garden needs while retaining both earlier proposals.',wordImage:'granada-word-muwazana'}};
+export function granadaTeachingDefinition(id,row){const expected=GRANADA_WORDS[id],context=GRANADA_CONTEXTS[id];if(!expected||!context||row&&row.ar!==expected.ar)return null;return {...expected,teachingContext:context.context,wordImage:context.wordImage};}
+export const GRANADA_WORD_ART=Object.fromEntries(Object.values(GRANADA_CONTEXTS).map(c=>[c.wordImage,{w:32,h:24,original:'scripts/granada-native-study.py',review:'private-original-pending-owner-review'}]));

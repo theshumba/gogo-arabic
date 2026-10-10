@@ -4,6 +4,7 @@ import {createHash} from 'node:crypto';
 import {firefox} from 'playwright';
 import {runMountainScholarNormal} from './mountainScholar-normal-firefox.mjs';
 import {normalEvidenceDir} from './normal-evidence-paths.mjs';
+import {registeredScholarPartialMedia,allowedScholarHTTPResponse} from './mountainScholar-http-responses.mjs';
 
 const profile=process.env.GOGO_PROFILE||'beginner';
 const out=normalEvidenceDir('mountain-scholar',profile);
@@ -26,6 +27,7 @@ catch(error){failure=error.stack;throw error;}
 finally{
  firefox.launch=launch;
  await fs.mkdir(out,{recursive:true});
- const receipt={profile,observabilityOnly:true,normalJourneyUnmodified:true,completed,failure,responses,failed,unexpectedHTTPResponses:responses.filter(row=>![200,304].includes(row.status)&&!(row.status===404&&row.url.endsWith('/mountain-scholar-folio-open.png'))&&!(row.status===206&&row.url.endsWith('.wav'))),preferences,journeyScriptSHA256:sha(await fs.readFile('scripts/mountainScholar-normal-firefox.mjs')),observerScriptSHA256:sha(await fs.readFile('scripts/mountainScholar-normal-network-receipt.mjs')),actualNativeVoiceProof:false,humanAcceptance:'pending',releaseReady:false};
+ const registered=await registeredScholarPartialMedia();
+ const receipt={profile,observabilityOnly:true,normalJourneyUnmodified:true,completed,failure,responses,failed,unexpectedHTTPResponses:responses.filter(row=>!allowedScholarHTTPResponse(row,registered.files)),preferences,registeredPartialAudioBanks:registered.hashes,httpGuardSourceSHA256:sha(await fs.readFile('scripts/mountainScholar-http-responses.mjs')),journeyScriptSHA256:sha(await fs.readFile('scripts/mountainScholar-normal-firefox.mjs')),observerScriptSHA256:sha(await fs.readFile('scripts/mountainScholar-normal-network-receipt.mjs')),actualNativeVoiceProof:false,humanAcceptance:'pending',releaseReady:false};
  await fs.writeFile(out+'/network-observations.json',JSON.stringify(receipt,null,2)+'\n');
 }

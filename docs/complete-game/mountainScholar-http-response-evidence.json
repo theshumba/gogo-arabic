@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "actualRejectedSession": 52201,
+  "actualTerminalExit": 1,
+  "rejectedNetworkReceipt": ".local/complete-game-evidence/mountain-scholar-existing-m4a-range-rejected/raw/network-at-failure.json",
+  "rejectedNetworkReceiptSHA256": "092b99f6576dc4c884ee03edcb12b99cd75d98c6b7e0e78c790dcb4c28a367eb",
+  "actualResponseRows": 33608,
+  "actualRegisteredM4APartialResponses": [
+    {
+      "url": "http://127.0.0.1:50554/assets/opening/audio/maa.m4a",
+      "status": 206,
+      "phase": "journey"
+    },
+    {
+      "url": "http://127.0.0.1:50554/assets/opening/audio/nabta.m4a",
+      "status": 206,
+      "phase": "journey"
+    },
+    {
+      "url": "http://127.0.0.1:50554/assets/opening/audio/maa.m4a",
+      "status": 206,
+      "phase": "journey"
+    },
+    {
+      "url": "http://127.0.0.1:50554/assets/opening/audio/nabta.m4a",
+      "status": 206,
+      "phase": "journey"
+    }
+  ],
+  "actualPreservedMedia": [
+    {
+      "file": "maa.m4a",
+      "registered": true,
+      "actualLocalBytes": 36717,
+      "sha256": "1f9e9bd00721e99515abdf4c1eaa963bf17479fe7bbc7b0cf0ef953ff5d3cae0",
+      "nativeListeningAccepted": false
+    },
+    {
+      "file": "nabta.m4a",
+      "registered": true,
+      "actualLocalBytes": 36329,
+      "sha256": "7177484442340c485720b95d35e6ae934c13a50070aa23f961d369757d30d2a1",
+      "nativeListeningAccepted": false
+    }
+  ],
+  "registeredFiles": 1816,
+  "registeredBanks": {
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724",
+    "src/data/opening/coastalArrivalAudioModels.json": "9bc3310c2229441412397cddd3cc908422598e9ed69b7d57949d620390d17aa4",
+    "src/data/opening/mountainHealerAudioModels.json": "f1330383748b1b9238719d611f4af69399a2c333c394c1e5d8019a7f7d40a62b",
+    "src/data/opening/mountainHearthAudioModels.json": "29743294260c7a44d6d20b8ef1c4658c879d890c385cced9eeb521b03a888d57",
+    "src/data/opening/mountainPassAudioModels.json": "3e8f7d3712e783742517328e31e8c493d52d5ed70ef3136d15ffe821b722b963",
+    "src/data/opening/mountainShelterAudioModels.json": "48ea86947790f739e3cb5a1ee9a0790facdaa399bb4ec103b12092b419b244db",
+    "src/data/opening/mountainWeatherAudioModels.json": "fb5c7af3ed84790356cac698c4d89ab0c5d9cbf80cc773ec1809ae024debff0a"
+  },
+  "sourceReplayPassed": true,
+  "rejectedUnexpectedStatuses": [
+    400,
+    401,
+    403,
+    404,
+    500,
+    502
+  ],
+  "unknown206Rejected": true,
+  "wrongAssetPath206Rejected": true,
+  "actualWholeJourneyRerun": {
+    "sessionId": 32222,
+    "status": "running",
+    "acceptanceInferred": false
+  },
+  "helper": "scripts/mountainScholar-http-responses.mjs",
+  "helperSHA256": "44c393ef751ed6539420cfa585c7e70548a68dca969598e62168df2caa8e164f",
+  "strictActualCompleteHTTPAndBytesRequiredOnRerun": true,
+  "actualReplayBrowserLaunches": 0,
+  "earlierFailureStillRejected": true,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false
+}

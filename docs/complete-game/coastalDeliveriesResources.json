@@ -1,0 +1,327 @@
+{
+  "observedAt": "2026-10-10T21:48:36.970658+00:00",
+  "status": "Complete isolated source/art/file-only PCM preparation; browser media proof pending authorised slot",
+  "evidenceSHA256": {
+    ".local/coastalDeliveries/source-evidence.json": "86d623540f7a2de7ebb9270b995ff0071a4cf7cbbe1dc9f3df6e88fa041d9403",
+    ".local/coastalDeliveries/syntax.json": "e0d1c65dc9f5750f0ca3e9a584ef5b5ae28c6dbf0b8c00ef8f1f8c2434d85484",
+    ".local/coastalDeliveries/test-results.json": "1294ee9789685347fba023b6455ea1da70853ed848b828048753dc256a80b494",
+    ".local/coastalDeliveries/study/construction.json": "3c12050fdc88259c775923deb201049155c28cec5c9d45131fcd66f286229d98",
+    ".local/coastalDeliveries/study/protected-hashes.json": "7a61dbfa3cdd7e23077a55058d5783b796bc9a55d8a5a13f1b477f3897ff138a",
+    ".local/coastalDeliveries/word-art/manifest.json": "1250d6b2eeeaa5720f929f83182bbeff6eb893bfa6c1c0437365e1b45fb3d8fe",
+    ".local/coastalDeliveries/audio/manifest.json": "9cff12b69441a53fb5a0a562d47fcf5d62472d1dc699da7956998573a9aeac43",
+    ".local/coastalDeliveries/audio/overlay.json": "84c837944f66ca86ec67b4605f5698657529daa8ba14928730f5393fc80df3ce",
+    ".local/coastalDeliveries/inspection.json": "1f91b003c434e3bde730f6b75feaa4852a01bd17d7003daacccfa5d5f402064c",
+    ".local/coastalDeliveries/model-dedup.json": "38b1519eb04cdb507077e1f9ed1d791b29b611fb337d275a142c455feba8aea8"
+  },
+  "newDefinitions": 22,
+  "newAuthoredModels": 50,
+  "canonicalFamiliarModelReuses": [
+    "caRepeatMale",
+    "caRepeatFemale",
+    "mhUnderstood"
+  ],
+  "earlierCanonicalWordReuses": 20,
+  "regionalBudget": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "islets": 23,
+    "deliveries": 22,
+    "selected": 117,
+    "remaining": 23,
+    "voyageReserved": 23
+  },
+  "identityPreservation": {
+    "district": "coastal_port:deliveries",
+    "suffixes": [
+      "delivery-quay",
+      "warehouse-lane",
+      "cargo-store",
+      "dispatch-office",
+      "repair-shed",
+      "dockworker-home"
+    ],
+    "purpose": "Explain where a delivery went and what happened on its way",
+    "preservedTravelRecordsDistrict": "coastal_port:records",
+    "preservedTravelSuffixes": [
+      "records-court",
+      "office-lane",
+      "logbook-room",
+      "ticket-office",
+      "chart-room",
+      "clerk-home"
+    ],
+    "allocation": "22 new definitions, 117 selected of 140, final 23 retained for Voyage"
+  },
+  "dictionarySource": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "dictionarySHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "sourceEvidence": {
+    "status": "Canonical isolated source preparation, not played parents or acceptance",
+    "normal": [
+      {
+        "profile": "beginner",
+        "variant": "cord-relay",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "beginner",
+        "variant": "wrapper-relay",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "cord-relay",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "wrapper-relay",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "cord-relay",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "wrapper-relay",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      }
+    ],
+    "chapters": 48,
+    "normalBrowserRuns": 0,
+    "humanAcceptance": "pending",
+    "releaseReady": false
+  },
+  "tests": {
+    "files": 7,
+    "passed": 54,
+    "failed": 0,
+    "syntaxChecks": 36
+  },
+  "nativeConstruction": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 118,
+    "renderedViews": 242,
+    "originalPieces": 39,
+    "newCastRows": 6,
+    "preservedCastRows": 217,
+    "registeredMapsUnchanged": 231,
+    "protectedFiles": 5271,
+    "protectedChanged": [],
+    "nativePacket": [
+      10,
+      10
+    ],
+    "supportedHeldPixelsExact": 3,
+    "carryDirections": 4,
+    "carryFrames": 4,
+    "finiteWork": "One document packet moves between supports and the player. Two wrappers and two cords conserve unused/active/retired materials; replace only the inspected failed portion. One corrected sticker, retained original dispatch and changed actual destination. No sailing.",
+    "nativeQualifiedOwnerReview": "pending",
+    "registeredPlayerJourneys": 0,
+    "releaseReady": false
+  },
+  "wordDiagrams": {
+    "sourceOnly": true,
+    "originalDiagrams": 22,
+    "distinctSha256": 22,
+    "nativeScale": [
+      32,
+      24
+    ],
+    "dictionaryFormPreserved": true,
+    "productionWrites": 0,
+    "protectedFiles": 3956,
+    "protectedChanged": [],
+    "review": "pending-qualified-review",
+    "nativeReview": "pending",
+    "ownerReview": "pending",
+    "registeredTeaching": false,
+    "releaseReady": false,
+    "sourceSha256": "6d06112ceddd8145a2901917bc58eed6e36a705b9c5391b773866710a8bfaee8"
+  },
+  "audio": {
+    "newDevelopmentClips": 72,
+    "exactEarlierBindings": 3,
+    "independentNonemptyPCM": 75,
+    "actualMutedFirefoxEnds": 0,
+    "actualRegisteredRowsPreserved": 1816,
+    "privateOverlayRows": 1888,
+    "futureWithBoatyard73Travel66Islets70Deliveries72Rows": 2097,
+    "aliasRows": 0,
+    "speakerOutput": false,
+    "voice": "Installed local Majed writing output files only, never speakers. Generated development placeholders.",
+    "paidOrNetworkCalls": 0,
+    "protectedFiles": 3964,
+    "protectedChanged": [],
+    "browserLaunched": false,
+    "browserClosed": false,
+    "processPrefForFutureOnly": "media.volume_scale string 0.0",
+    "futurePageElementsMuted": true,
+    "futurePageElementVolume": 0,
+    "futureWebAudioGain": 0,
+    "review": "pending-native-review"
+  },
+  "frozenEarlierHandoffs": [
+    {
+      "namespace": "coastalBoatyard",
+      "manifestSHA256": "c5bea76aeb57291b83d4bcc705628423b4d6b8a2a3a907612818033996fbb621",
+      "retainedFileCount": 45,
+      "acknowledgedRootChanges": [
+        {
+          "path": "scripts/coastalBoatyardWordArt.py",
+          "originalSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+          "currentSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+          "rootAcknowledgedDelta": "docs/complete-game/coastalBoatyard-runtime-art.json",
+          "deltaReceiptSHA256": "1394d8b9c8ed128cd35b51beb5a7fc933f1a63042d8a51c4a8facd841df008bb",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalTravel",
+      "manifestSHA256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+      "retainedFileCount": 38,
+      "acknowledgedRootChanges": [
+        {
+          "path": "scripts/coastalTravelStudy.py",
+          "originalSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+          "currentSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+          "rootAcknowledgedDelta": "docs/complete-game/coastalTravel-root-source-delta.json",
+          "deltaReceiptSHA256": "3de085696a88ed97d19498a2ae0308f5b12cf9f43e3230aa35e043b70b35a094",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalIslets",
+      "manifestSHA256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+      "retainedFileCount": 39,
+      "acknowledgedRootChanges": [],
+      "otherChangedFiles": []
+    }
+  ],
+  "resourceUse": [
+    "Original native architecture, stationary crane, physical packet/material/account art and 22 contextual diagrams",
+    "Retained native cast bases and palette read only, six original faceless styles; earlier cast pixels preserved",
+    "Retained actual local dictionary forms/senses/line hashes, zero downloads",
+    "Exact earlier canonical audio bytes reused; no duplicate familiar recording or aliases"
+  ],
+  "inspection": {
+    "reviewer": "Agent source/composition inspection, not owner approval",
+    "views": [
+      {
+        "file": "study/png/cord-relay-welcome-talk-phone.png",
+        "sha256": "c3cf749114131ac3b1de8458636af3a542eb78a0300b219c56a27ed2166ecf46"
+      },
+      {
+        "file": "study/png/cord-relay-find-guide-phone.png",
+        "sha256": "d79e3bdb3decf9138c7b5111209a61396a99605501e8fa7d7e936edbe906a618"
+      },
+      {
+        "file": "study/png/cord-relay-prepare-work-phone.png",
+        "sha256": "f99455e19a49b8518ad0be2ec27f12c8c5ea03b9b20f5cfc9b1f01cdbbaa2527"
+      },
+      {
+        "file": "study/png/cord-relay-dispatch-talk-phone.png",
+        "sha256": "b35220461f5a8b970fb86aaa73eb812817ad6ddfe18a708b0819e985ebd8c32a"
+      },
+      {
+        "file": "study/png/cord-relay-repair-work-phone.png",
+        "sha256": "1fd482f0e89eaba2ae77faf36d593d8bbc05236457bcc636a63f6874826b870e"
+      },
+      {
+        "file": "study/png/cord-relay-account-talk-phone.png",
+        "sha256": "8f19e2cda64c6cf68606bbdcd35860d4a11eb9488260a116ccb581fef15314c8"
+      },
+      {
+        "file": "study/png/cord-relay-relay-work-left-1-phone.png",
+        "sha256": "3eec3a76a934eef9b37e0d8e92fadbcdc38ed00e4153fac1a4aa334b83c99089"
+      },
+      {
+        "file": "study/png/wrapper-relay-deliver-work-up-3-phone.png",
+        "sha256": "3284eb899d07c2d4063de30f23cd219d34f78a687b01064b512bee33beb08a0d"
+      },
+      {
+        "file": "study/png/cord-relay-deliver-work-right-0-phone.png",
+        "sha256": "a0086bf108841b0f3516f288151c9049544a676d08ad801ee26ff706b8773981"
+      },
+      {
+        "file": "study/png/cord-relay-welcome-talk-laptop.png",
+        "sha256": "10bb3f668031da8ae539904ac6b53486238531b48b6aefeca56b4fb10e157b7b"
+      },
+      {
+        "file": "study/png/cord-relay-find-guide-laptop.png",
+        "sha256": "e1e7874608c66a2ff4f02f28dd8652a2960f61a2791ecedc230dd3fd41024de4"
+      }
+    ],
+    "fullPlaces": [
+      {
+        "file": "study/full/png/coastalDeliveriesQuay-full.png",
+        "sha256": "9b5f45d1e8872b089e422c8e38d9d52a1075bc5e9f1b435391827644b7b5c0ed"
+      },
+      {
+        "file": "study/full/png/coastalDeliveriesLane-full.png",
+        "sha256": "f1de0854f7dca51d569f2f81aec6872f2f982b58ef7af598e1dc80f587640303"
+      }
+    ],
+    "wordContactSheetSHA256": "646520e40e5028707a9256111ae4f93262f5d6543330ab676b0fdb175d7e099a",
+    "findings": "Six native work and account places have supported reading cards and finite material anchors. One document becomes one bound packet. Supported and held pixels match exactly. Original dispatch remains visible when corrected destination changes. The relay support is empty while the player holds its packet; failed material remains separately after repair. Native carry stays at scale one with actual cardinal grip and four walker frames. Architecture, crane, railing and cast remain original native work with review pending.",
+    "limits": "Composition fixtures are not an actual registered camera, pointer journey, collision playthrough or human approval. The relay inspection reveals an authored fictional incident, not a simulated weather event.",
+    "qualifiedNativeOwnerReview": "pending"
+  },
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "ownerRecordsWritten": 0,
+  "referenceRecordsWritten": 0,
+  "productionBuilds": 0,
+  "staged": false,
+  "committed": false,
+  "published": false,
+  "normalPlayerJourneys": 0,
+  "publicPlayerJourneys": 0,
+  "nativeQualifiedOwnerReview": "pending",
+  "humanLearningSpeakingTransferAcceptance": "pending",
+  "releaseReady": false,
+  "supersededRecordsPrep": "An unused new scripts/coastalRecordsWordGuard.mjs and private .local/coastalRecords candidate rows were retained before the root-authorised Deliveries correction. They are excluded from this allowlist and no Records source or registration was authored.",
+  "resolvedPreparationFailures": [
+    "One source test used an incorrect receiving-support ID and was corrected.",
+    "A private-evidence test used nonexistent definition.id rather than its canonical object key and was corrected.",
+    "A concurrent test read an in-progress private audio manifest; final tests run after file-only generation completes."
+  ]
+}

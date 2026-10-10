@@ -1,0 +1,2528 @@
+{
+  "sourceCandidateOnly": true,
+  "regionalNewDefinitions": 140,
+  "canonicalEarlierReuses": 38,
+  "districtCoreUnion": 91,
+  "coreNew": 61,
+  "coreReuse": 30,
+  "fullMasterUnion": 178,
+  "newDefinitionsAddedHere": 0,
+  "mandatoryReason": "Each word belongs to an existing approved regional teaching bank and retains its recorded study purpose. The world scholar checks that exact full teaching union; optional recap answers add no mandatory gate.",
+  "words": {
+    "palaceArrivalGatekeeper": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGate",
+          "purpose": "A formal welcome names the gatekeeper, place and respectful address. A title is not authority to grant a request."
+        }
+      ]
+    },
+    "palaceArrivalReception": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGate",
+          "purpose": "A formal welcome names the gatekeeper, place and respectful address. A title is not authority to grant a request."
+        }
+      ]
+    },
+    "palaceArrivalCourt": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGate",
+          "purpose": "A formal welcome names the gatekeeper, place and respectful address. A title is not authority to grant a request."
+        }
+      ]
+    },
+    "palaceArrivalPalace": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGate",
+          "purpose": "A formal welcome names the gatekeeper, place and respectful address. A title is not authority to grant a request."
+        }
+      ]
+    },
+    "palaceArrivalRespect": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGate",
+          "purpose": "A formal welcome names the gatekeeper, place and respectful address. A title is not authority to grant a request."
+        },
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        },
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        },
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        }
+      ]
+    },
+    "palaceArrivalTitle": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGate",
+          "purpose": "A formal welcome names the gatekeeper, place and respectful address. A title is not authority to grant a request."
+        }
+      ]
+    },
+    "palaceArrivalPetition": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        }
+      ]
+    },
+    "palaceArrivalMeeting": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        }
+      ]
+    },
+    "palaceArrivalSession": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        }
+      ]
+    },
+    "palaceArrivalJustice": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        },
+        {
+          "map": "palaceArrivalAudit",
+          "purpose": "Summarise actual receipt evidence fairly. A decision remains pending; the player cannot grant it."
+        }
+      ]
+    },
+    "talab": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        }
+      ]
+    },
+    "mawdu": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        }
+      ]
+    },
+    "ism": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        }
+      ]
+    },
+    "bab": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        },
+        {
+          "map": "palaceArrivalGarden",
+          "purpose": "The garden office acknowledges a door request. Receiving a petition does not approve construction."
+        }
+      ]
+    },
+    "kitab": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        3,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalCourt",
+          "purpose": "Read the two different written requests before choosing an office. Both remain visible on supported desks."
+        },
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        },
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceArrivalClerk": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        }
+      ]
+    },
+    "palaceArrivalRegister": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        }
+      ]
+    },
+    "palaceArrivalAmendment": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        },
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        }
+      ]
+    },
+    "palaceArrivalMargin": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        }
+      ]
+    },
+    "palaceArrivalAttachment": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        },
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        }
+      ]
+    },
+    "sijill": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        },
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        }
+      ]
+    },
+    "tasheeh": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        },
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "tawqi": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        },
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        }
+      ]
+    },
+    "wathiqa": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalRegister",
+          "purpose": "Distinguish the old office entry from its correction and retain both accounts."
+        }
+      ]
+    },
+    "palaceArrivalParagraph": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        }
+      ]
+    },
+    "palaceArrivalIntroduction": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        }
+      ]
+    },
+    "palaceArrivalOpening": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        }
+      ]
+    },
+    "palaceArrivalConclusion": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        }
+      ]
+    },
+    "maktaba": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "nuskha": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "satr": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1,
+        2,
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalLibrary",
+          "purpose": "Compare the opening, paragraph and conclusion of a short fictional request. This is not a scripture or historical quotation."
+        },
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        },
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        }
+      ]
+    },
+    "palaceArrivalDuty": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGarden",
+          "purpose": "The garden office acknowledges a door request. Receiving a petition does not approve construction."
+        }
+      ]
+    },
+    "palaceArrivalStatement": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGarden",
+          "purpose": "The garden office acknowledges a door request. Receiving a petition does not approve construction."
+        }
+      ]
+    },
+    "hadiqa": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1,
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGarden",
+          "purpose": "The garden office acknowledges a door request. Receiving a petition does not approve construction."
+        },
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        },
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        },
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "waraqa": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        3,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGarden",
+          "purpose": "The garden office acknowledges a door request. Receiving a petition does not approve construction."
+        },
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        },
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        },
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "jawab": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1,
+        3,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalGarden",
+          "purpose": "The garden office acknowledges a door request. Receiving a petition does not approve construction."
+        },
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        },
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        },
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        },
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        },
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "palaceArrivalSummary": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        1
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalAudit",
+          "purpose": "Summarise actual receipt evidence fairly. A decision remains pending; the player cannot grant it."
+        },
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        },
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        }
+      ]
+    },
+    "palaceArrivalArgument": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalAudit",
+          "purpose": "Summarise actual receipt evidence fairly. A decision remains pending; the player cannot grant it."
+        }
+      ]
+    },
+    "palaceArrivalVizier": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalAudit",
+          "purpose": "Summarise actual receipt evidence fairly. A decision remains pending; the player cannot grant it."
+        }
+      ]
+    },
+    "dalil": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1,
+        3,
+        4,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalAudit",
+          "purpose": "Summarise actual receipt evidence fairly. A decision remains pending; the player cannot grant it."
+        },
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "qarar": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        1,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceArrivalAudit",
+          "purpose": "Summarise actual receipt evidence fairly. A decision remains pending; the player cannot grant it."
+        },
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        },
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        },
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        },
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceChanceryCorrespondence": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        }
+      ]
+    },
+    "palaceChanceryMail": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        }
+      ]
+    },
+    "palaceChanceryDespatch": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        }
+      ]
+    },
+    "palaceChanceryEnvelope": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        }
+      ]
+    },
+    "risala": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        }
+      ]
+    },
+    "unwan": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        },
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        },
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        }
+      ]
+    },
+    "mustalim": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCourt",
+          "purpose": "Separate despatch from acknowledgement. Two addressed letters have different recipients."
+        },
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        }
+      ]
+    },
+    "palaceChanceryGreeting": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        }
+      ]
+    },
+    "palaceChanceryFormula": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        }
+      ]
+    },
+    "palaceChanceryPronoun": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        }
+      ]
+    },
+    "palaceChanceryExpression": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryAddresses",
+          "purpose": "Read the complete address and respectful opening. Familiar masculine and feminine forms support the two recipients."
+        }
+      ]
+    },
+    "palaceChanceryDraft": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        },
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceChanceryBody": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        }
+      ]
+    },
+    "palaceChanceryText": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        }
+      ]
+    },
+    "palaceChancerySentence": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        }
+      ]
+    },
+    "palaceChanceryPunctuation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        }
+      ]
+    },
+    "palaceChanceryBracket": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        }
+      ]
+    },
+    "tartib": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2,
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryWriting",
+          "purpose": "Build the letter in opening, body, closing order, preserving the original fictional complete text."
+        },
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        }
+      ]
+    },
+    "palaceChanceryScrutiny": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        }
+      ]
+    },
+    "palaceChanceryEditing": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        }
+      ]
+    },
+    "palaceChanceryComment": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        }
+      ]
+    },
+    "palaceChanceryAbbreviation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryCollation",
+          "purpose": "Keep one reading map with the first letter and a garden plan plus time card with the second. Check each real attachment."
+        }
+      ]
+    },
+    "palaceChanceryInvitation": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        }
+      ]
+    },
+    "palaceChanceryStyle": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        }
+      ]
+    },
+    "palaceChanceryConciseness": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        }
+      ]
+    },
+    "palaceChanceryStamp": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        }
+      ]
+    },
+    "sabahTime": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryLibrary",
+          "purpose": "The library recipient acknowledges a morning reading invitation with one map. No reading meeting is claimed to have taken place."
+        },
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "palaceChanceryNotification": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        }
+      ]
+    },
+    "palaceChanceryPostscript": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        }
+      ]
+    },
+    "khutta": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        },
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        },
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        },
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        },
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "masa": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        2
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceChanceryGarden",
+          "purpose": "The corrected garden invitation changes only its time/body. The address and two attachments remain fixed."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "palaceGalleryPassage": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "palaceGalleryComparison": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        },
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceGalleryDifference": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        }
+      ]
+    },
+    "palaceGalleryAccuracy": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        },
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        },
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "qiraa": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        },
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "maana": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        3,
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryCourt",
+          "purpose": "Read short fictional passages in context. Preserve their original wording when a later account changes."
+        },
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        },
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceGalleryDiacritics": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryVowel": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryDamma": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryFatha": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryKasra": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryTanwin": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryShadda": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryInflection": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryAccusative": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        }
+      ]
+    },
+    "palaceGalleryGenitive": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryEndings",
+          "purpose": "Hear the attested book forms in three complete contexts. Literal ending forms are separate from a claim about the whole passage."
+        },
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "palaceGalleryMatching": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        }
+      ]
+    },
+    "palaceGalleryAnalysis": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        },
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        }
+      ]
+    },
+    "palaceGalleryWording": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        3
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        },
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        },
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        },
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceGallerySingular": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        }
+      ]
+    },
+    "palaceGalleryPlural": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryComparison",
+          "purpose": "For each original specimen, match its full passage, attested noun ending and meaning. No single coloured mark substitutes for the complete account."
+        }
+      ]
+    },
+    "palaceGalleryClarity": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryAmendment",
+          "purpose": "The narrative object changes between book and line. Keep the earlier complete passage beside its correction; the unchanged ending alone cannot settle meaning."
+        },
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        }
+      ]
+    },
+    "palaceGalleryPronunciation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "palaceGalleryGrammar": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        }
+      ]
+    },
+    "qari": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGallerySource",
+          "purpose": "The third passage describes paper from a book. Hear the full original fictional context before comparing its book form."
+        },
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceGalleryInference": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGalleryProof",
+          "purpose": "Summarise three retained originals and one checked amendment from actual comparison evidence, without inventing a new account."
+        }
+      ]
+    },
+    "palaceGardensCustodian": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        }
+      ]
+    },
+    "palaceGardensResponsibility": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        }
+      ]
+    },
+    "palaceGardensReservation": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        }
+      ]
+    },
+    "palaceGardensPermission": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        }
+      ]
+    },
+    "zaair": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        },
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        }
+      ]
+    },
+    "waqt": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        5,
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensCourt",
+          "purpose": "Explain the shared visitor plan formally. A reservation follows current evidence; the earlier plan remains on its own support."
+        },
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        },
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "palaceGardensFountain": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "palaceGardensMaintenance": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "palaceGardensInspection": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "palaceGardensBoundary": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "palaceGardensHedge": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "palaceGardensPrecaution": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        }
+      ]
+    },
+    "maa": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        },
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        },
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "sharq": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "gharb": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "islah": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensWater",
+          "purpose": "Inspect both actual route notices before changing the visitor plan. Work closes one route; the other stays open."
+        }
+      ]
+    },
+    "palaceGardensPergola": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        }
+      ]
+    },
+    "palaceGardensRecreation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        }
+      ]
+    },
+    "palaceGardensCapacity": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        }
+      ]
+    },
+    "palaceGardensFragrance": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        }
+      ]
+    },
+    "zill": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        },
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        },
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "zahra": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensPavilion",
+          "purpose": "Offer the visitor a corrected shared plan beside the preserved original explanation. A quiet preference does not open a closed route."
+        },
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "palaceGardensGardener": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        }
+      ]
+    },
+    "palaceGardensPriority": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        }
+      ]
+    },
+    "palaceGardensAllocation": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        },
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        },
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "palaceGardensModeration": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        }
+      ]
+    },
+    "palaceGardensSufficiency": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensKeeper",
+          "purpose": "Use two fictional water units for two seed beds, one each, after pausing the fountain. Nothing is carried or purchased."
+        },
+        {
+          "map": "palaceGardensShelter",
+          "purpose": "Review the current visitor route, actual care record and retained explanation before giving the formal report."
+        }
+      ]
+    },
+    "palaceGardensSeedling": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "palaceGardensBlossoms": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "palaceGardensWatering": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "palaceGardensPreservation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "nabta": {
+      "introducedInPalace": false,
+      "coreDistricts": [
+        4
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "badhra": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "turab": {
+      "introducedInPalace": false,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceGardensSeed",
+          "purpose": "Care for two supported seedling beds within a finite water allowance. A discovered seed marker is an optional observation, not an invented harvest."
+        }
+      ]
+    },
+    "palaceCouncilDiscussion": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        }
+      ]
+    },
+    "palaceCouncilDeliberation": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        }
+      ]
+    },
+    "palaceCouncilConsensus": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        },
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceCouncilConsent": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilCourt",
+          "purpose": "Compare two proposals before agreeing a bounded next action. An opinion is not an adopted decision."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        }
+      ]
+    },
+    "palaceCouncilSession": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        }
+      ]
+    },
+    "palaceCouncilListener": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        }
+      ]
+    },
+    "palaceCouncilSpeaker": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        }
+      ]
+    },
+    "palaceCouncilParticipation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPassage",
+          "purpose": "Read the actual available discussion windows, rather than assuming another session exists."
+        }
+      ]
+    },
+    "palaceCouncilObjection": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceCouncilDisagreement": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceCouncilAgreement": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        }
+      ]
+    },
+    "palaceCouncilMediation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceCouncilPersuasion": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceCouncilCircle": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilSmall",
+          "purpose": "Ask Safiyya to repeat her complete objection, then distinguish its claim from the proposed decision."
+        }
+      ]
+    },
+    "palaceCouncilProposal": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "palaceCouncilOpinion": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        }
+      ]
+    },
+    "palaceCouncilClaim": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceCouncilRecommendation": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        }
+      ]
+    },
+    "palaceCouncilArgument": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        }
+      ]
+    },
+    "palaceCouncilConsequence": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilPetition",
+          "purpose": "Keep Afaf’s original proposal intact beside Safiyya’s alternative; no paper delivery is required."
+        },
+        {
+          "map": "palaceCouncilWaiting",
+          "purpose": "Review what was actually compared and agreed. Rest and personal preferences do not change the decision."
+        }
+      ]
+    },
+    "palaceCouncilVerification": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        5
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceCouncilCommitment": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        },
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceCouncilContribution": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceCouncilRecord",
+          "purpose": "Ghada acknowledges the named next action: compare the retained record before the next meeting. It remains pending."
+        }
+      ]
+    },
+    "palaceAudiencePurpose": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        }
+      ]
+    },
+    "palaceAudienceOutcome": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        },
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "palaceAudienceExperience": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        }
+      ]
+    },
+    "palaceAudienceContinuation": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceCourt",
+          "purpose": "Request a formal audience to explain the actual retained journey, without claiming the eighth page or ending."
+        },
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "palaceAudienceReturn": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        },
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "palaceAudienceImpression": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "palaceAudienceConnection": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "palaceAudienceContribution": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceGarden",
+          "purpose": "Return to a remembered shared plan and decide what to practise next. The continuing thread is a personal choice."
+        }
+      ]
+    },
+    "palaceAudiencePortfolio": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceAudienceFrame": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceAudienceCompleteness": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceAudienceAchievement": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceHall",
+          "purpose": "Present the actual supported portfolio and acknowledge exactly what is prepared: seven earlier pages and an empty eighth slot."
+        }
+      ]
+    },
+    "palaceAudienceFile": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceAudienceSequence": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceAudienceOrganization": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceAudienceAuthentication": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceAudienceBooklet": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceManuscript",
+          "purpose": "Retain the original account beside its complete correction, then assemble only the seven genuinely earned page IDs."
+        }
+      ]
+    },
+    "palaceAudienceClarification": {
+      "introducedInPalace": true,
+      "coreDistricts": [
+        6
+      ],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceAudienceInterpretation": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceAudienceIndication": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceAudienceAcquisition": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceTeachers",
+          "purpose": "Ask Afnan to repeat the specific discrepancy. An explanation and a learning claim must stay distinguishable from their evidence."
+        }
+      ]
+    },
+    "palaceAudienceSkill": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    },
+    "palaceAudiencePractice": {
+      "introducedInPalace": true,
+      "coreDistricts": [],
+      "studyPlaces": [
+        {
+          "map": "palaceAudienceHomeward",
+          "purpose": "Review the bounded formal account and choose a continuing practice thread, with no claimed speaking certificate or ending."
+        }
+      ]
+    }
+  }
+}

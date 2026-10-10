@@ -1,0 +1,204 @@
+{
+  "status": "Unapplied guarded future integration. Genuine registered Islets journey, actual media ends and owner/native acceptance remain pending.",
+  "applyNow": false,
+  "requiresIdleSharedCheckpoint": true,
+  "requiresActualRegisteredIslets": true,
+  "sharedBaseSHA256": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "scripts/silent-firefox.mjs": "63e3f756e793f0f89e51a0c1d47757282c256f693e910a26d575788c8f31cfa9",
+    "src/data/oasis/coastalIsletsPlaces.js": "3d0768041578fed54598979c9b068b7ce0421a647671a07eb029021305652561",
+    "src/data/oasis/coastalIsletsCommands.js": "cfae320e2af6432847b4c70ad5665cddf2c5d0a7d727974a8e55533091c9100e",
+    "src/data/oasis/coastalIsletsReadiness.js": "429e5112e914c8d621e0cc99882db6d4d5a2d7753e5f06279663c3e17df31b70",
+    "src/data/oasis/coastalTravelPlaces.js": "b3c46b33754d2b217ad159db0da4ceff85e3760ccc5149ecd64320c2fa532939",
+    "scripts/build-complete-route-plan.py": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5",
+    "docs/complete-game/route-plan.json": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+  },
+  "currentCompiledSW_SHA256": "ee1ec5bd8476ece388c20bd2f301d8fab9dceb16923e2391c7f3833b272db710",
+  "currentRegisteredBase": {
+    "maps": 231,
+    "cast": 217,
+    "audio": 1816
+  },
+  "frozenEarlierHandoffs": [
+    {
+      "namespace": "coastalBoatyard",
+      "manifestSHA256": "c5bea76aeb57291b83d4bcc705628423b4d6b8a2a3a907612818033996fbb621",
+      "retainedFileCount": 45,
+      "acknowledgedRootChanges": [
+        {
+          "path": "scripts/coastalBoatyardWordArt.py",
+          "originalSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+          "currentSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+          "rootAcknowledgedDelta": "docs/complete-game/coastalBoatyard-runtime-art.json",
+          "deltaReceiptSHA256": "1394d8b9c8ed128cd35b51beb5a7fc933f1a63042d8a51c4a8facd841df008bb",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalTravel",
+      "manifestSHA256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+      "retainedFileCount": 38,
+      "acknowledgedRootChanges": [
+        {
+          "path": "scripts/coastalTravelStudy.py",
+          "originalSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+          "currentSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+          "rootAcknowledgedDelta": "docs/complete-game/coastalTravel-root-source-delta.json",
+          "deltaReceiptSHA256": "3de085696a88ed97d19498a2ae0308f5b12cf9f43e3230aa35e043b70b35a094",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalIslets",
+      "manifestSHA256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+      "retainedFileCount": 39,
+      "acknowledgedRootChanges": [],
+      "otherChangedFiles": []
+    }
+  ],
+  "routeIdentity": {
+    "district": "coastal_port:deliveries",
+    "suffixes": [
+      "delivery-quay",
+      "warehouse-lane",
+      "cargo-store",
+      "dispatch-office",
+      "repair-shed",
+      "dockworker-home"
+    ],
+    "purpose": "Explain where a delivery went and what happened on its way",
+    "preservedTravelRecordsDistrict": "coastal_port:records",
+    "preservedTravelSuffixes": [
+      "records-court",
+      "office-lane",
+      "logbook-room",
+      "ticket-office",
+      "chart-room",
+      "clerk-home"
+    ],
+    "allocation": "22 new definitions, 117 selected of 140, final 23 retained for Voyage"
+  },
+  "operations": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "imports": "import{freshCoastalDeliveries,validateCoastalDeliveries}from'./coastalDeliveries.js';",
+      "freshField": "coastalDeliveries:freshCoastalDeliveries()",
+      "validatedField": "coastalDeliveries:validateCoastalDeliveries(value.coastalDeliveries,{demo})",
+      "contract": "Default absent own leaf only; retain every earlier leaf and reject malformed existing leaf atomically."
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "definitionExpression": "Object.fromEntries(Object.entries(COASTAL_DELIVERIES_WORDS).map(([id,w])=>[id,coastalDeliveriesTeachingDefinition(id,w)]))",
+      "contract": "Append exactly 22 deduplicated canonical definitions. Preserve exact muhtawa dictionary form مُحْتَوًى without added tanwin; 20 familiar words retain IDs/forms. All diagrams are contextual support, not redefinitions."
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "entry": "coastalDeliveries:COASTAL_DELIVERIES_TRIAL",
+      "contract": "20 unique current-modality taught new words, independent delayed recall at .97, calm generic all-20-correct real trial."
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "reducers": {
+        "setCoastalDeliveriesState": "state.coastalDeliveries=validateCoastalDeliveries(payload,{demo:IS_DEMO})",
+        "resetDemoCoastalDeliveries": "if(IS_DEMO)state.coastalDeliveries=freshCoastalDeliveries()",
+        "setDemoCoastalDeliveriesMoment": "if(IS_DEMO){const s=coastalDeliveriesDemoMoment(payload.id,payload.variant);if(s)state.coastalDeliveries=s;}"
+      },
+      "command": "coastalDeliveriesCommandAction(event,freshPhysical,{demo:IS_DEMO,replaceLeaf:slice.actions.setCoastalDeliveriesState})",
+      "trial": "coastalDeliveriesTrialAction(payload,{demo:IS_DEMO,physical:freshPhysical,startTrial:startOpeningTrial})",
+      "contract": "Actual foot, movement, reservation, revision and exact material payload guards. No raw earned dispatch or teleport; explicit source fixtures never enter normal runtime."
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "contract": "coastalDeliveriesReady only through coastalDeliveriesReadiness after genuine Islets story/pass/history plus six inherited distinct pages. coastalDeliveriesPassed only after actual perfect registered trial."
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "contract": "48 own chapter/variant combinations, continuous demo skips, own reset/reveal. coastalDeliveriesDemoResetCandidate preserves canonical familiar words, earlier checks and all normal stores."
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "compiler": "coastalDeliveriesPlacementCandidate(buildOpeningPlacements,actualRegisteredIsletsPlacements,work)",
+      "connection": "Append coastalIslets-coastalDeliveries-passage only at IsletsPath75,28 to DeliveriesQuay6,28. DeliveriesQuay4,28 returns to IsletsPath72,28. Preserve all earlier objects and require clear unoccupied real current native foot tiles.",
+      "runtimeGate": "coastalDeliveriesAvailable(root,false)",
+      "projection": "projectCoastalDeliveriesSpace(id,root.oasisJourney.coastalDeliveries.work)"
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "component": "CoastalDeliveriesConnectedMoment",
+      "interfaces": [
+        "snapshot",
+        "demo",
+        "audio",
+        "manifest",
+        "registeredWords",
+        "command(event,freshPhysical)",
+        "physical()",
+        "startTrial",
+        "NativeWordComponent",
+        "TrialComponent",
+        "SpeechComponent",
+        "renderDemoCheck",
+        "onClose"
+      ],
+      "contract": "Real NativeWord/current profile, complete modelled exchange, exact reading and purposeful return audio. Successful heard/reading/return only after supplied actual playback resolves. No simulated successful ended event."
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "physical": "coastalDeliveriesPhysicalSnapshot(scene,allLiveNativeProviders)",
+      "preload": "COASTAL_DELIVERIES_PRELOAD_KEYS",
+      "projection": "coastalDeliveriesSceneProjection(work,compile,base,textures)",
+      "carry": "coastalDeliveriesDrawCarry(scene,actualHeldSprite,work)",
+      "contract": "Preload every presently unplaced dynamic packet, stock, retired material, account and word asset. Refresh native collision/draw only on validated live-projection key. Draw single 10x10 packet at actual native walker display coordinates, cardinal grip, native scale one and appropriate depth. Packet has one owner; no sailing."
+    },
+    {
+      "file": "src/services/openingAudio.js",
+      "futureManifest": "src/data/opening/coastalDeliveriesAudioModels.json",
+      "newRows": 72,
+      "reuseCanonicalIds": [
+        "caRepeatMale",
+        "caRepeatFemale",
+        "mhUnderstood"
+      ],
+      "contract": "Append exactly 22 word and 50 model rows after exact current registered and all frozen-model dedup. Three familiar bindings retain exact source/hash bytes with no aliases or rerecordings. Resolve actual decode/end only."
+    }
+  ],
+  "artBridge": {
+    "generator": "scripts/coastalDeliveriesStudy.py",
+    "pieces": 39,
+    "privateAssets": ".local/coastalDeliveries/study/assets",
+    "copyOnlyDeclaredKeys": "COASTAL_DELIVERIES_ART plus six native ground rows, never all historical/private files",
+    "wordGenerator": "scripts/coastalDeliveriesWordArt.py",
+    "wordDiagrams": 22,
+    "privateWordAssets": ".local/coastalDeliveries/word-art",
+    "nativeWordAssets": "Copy exact coastalDeliveries-word-ID.png bytes to future canonical word-ID.png with exact teachingContext metadata.",
+    "people": "Append six original faceless 16x24 cast rows after actual registered Islets rows. Rerender against current protected base before applying; this proof preserves 217 earlier actual rows."
+  },
+  "audioBridge": {
+    "privateManifest": ".local/coastalDeliveries/audio/manifest.json",
+    "privateOverlay": ".local/coastalDeliveries/audio/overlay.json",
+    "newRows": 72,
+    "futureFileNames": "coastalDeliveries-ID.wav for new clips only",
+    "actualMutedFirefoxReceipt": "pending parent-authorised slot",
+    "nativeReview": "pending"
+  },
+  "futureBrowserGate": "scripts/coastalDeliveriesPreflight.mjs requires a real same-profile completed Islets final-state/result/public-backup/exit0 before any browser. actualPlayedStory, actualIsletsTrialPassed, actualModelsEnded, actualPublicBackup true; actualTrialWordCount20, actualTrialCorrect20, actualTrialPerfect true; no errors/failures, exact played source/media/state/backup hashes, normal mode, six distinct prior pages and unchanged own idle leaf. No fake played parent or normal route launch.",
+  "sharedFilesWritten": 0,
+  "productionFilesWritten": 0,
+  "normalPlayerRuns": 0,
+  "publicPlayerRuns": 0,
+  "releaseReady": false,
+  "guardRefresh": "These current guards expire when root registers earlier Coastal additions. Refresh only owned handoff at next idle source checkpoint before reviewing or applying."
+}

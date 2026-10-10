@@ -1,0 +1,174 @@
+{
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "Wiktionary contributors through Kaikki, CC BY-SA4.0/GFDL; existing SOURCE.txt retained.",
+  "supportingLemmas": {
+    "شهادة": {
+      "sourceLine": 527,
+      "lineSha256": "8bd367bc434a524c60c1a0faebbd2f5f5e5e81a98ad727f3d7ee6608aac81277",
+      "canonicalForm": "شهادة",
+      "pos": "noun",
+      "glosses": [
+        "verbal noun of شَهِدَ (šahida) (form I)",
+        "testimony, witness",
+        "statement"
+      ],
+      "authoredDiacriticForm": "شَهَادَة",
+      "diacriticReview": "Original model vocalisation, qualified/native review pending; not inferred from an unvowelled source headword.",
+      "specificModelForms": []
+    },
+    "جمع": {
+      "sourceLine": 3535,
+      "lineSha256": "ef3e05cb9ebccb910cc9b22abb916f1ce702046054719aa1d0741dc3eee074f1",
+      "canonicalForm": "جمع",
+      "pos": "verb",
+      "glosses": [
+        "to gather, to assemble, to keep together, to collect",
+        "to unite, to reconcile",
+        "to collect oneself, to recollect"
+      ],
+      "authoredDiacriticForm": "جَمَعَ",
+      "diacriticReview": "Original model vocalisation, qualified/native review pending; not inferred from an unvowelled source headword.",
+      "specificModelForms": [
+        {
+          "form": "جَمَعْتُ",
+          "tags": [
+            "active",
+            "first-person",
+            "indicative",
+            "masculine",
+            "past",
+            "perfective",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "jamaʕtu",
+          "links": [
+            [
+              "جَمَعْتُ",
+              "جمعت#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "جَمَعْتُ",
+          "tags": [
+            "active",
+            "feminine",
+            "first-person",
+            "indicative",
+            "past",
+            "perfective",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "jamaʕtu",
+          "links": [
+            [
+              "جَمَعْتُ",
+              "جمعت#Arabic"
+            ]
+          ]
+        }
+      ]
+    },
+    "ثمانية": {
+      "sourceLine": 3703,
+      "lineSha256": "b8641d7f9a0958373abd71905860a7a42a19b1a03668aa8578d1a59a6b5591ef",
+      "canonicalForm": "ثمانية",
+      "pos": "num",
+      "glosses": [
+        "eight"
+      ],
+      "authoredDiacriticForm": "ثَمَانِيَة",
+      "diacriticReview": "Original model vocalisation, qualified/native review pending; not inferred from an unvowelled source headword.",
+      "specificModelForms": []
+    },
+    "رتب": {
+      "sourceLine": 13785,
+      "lineSha256": "06b94a5ed595ac39748207d3267b210e821c4b5083df4c62e795fb3a904bcea1",
+      "canonicalForm": "رتب",
+      "pos": "verb",
+      "glosses": [
+        "to be or become firm, solid or stable",
+        "to be or become stationary or motionless (of a thing)",
+        "to stand upright (of a person)"
+      ],
+      "authoredDiacriticForm": "رَتَّبَ",
+      "diacriticReview": "Original model vocalisation, qualified/native review pending; not inferred from an unvowelled source headword.",
+      "specificModelForms": []
+    },
+    "واصل": {
+      "sourceLine": 14818,
+      "lineSha256": "0041b127a0c226a4f9b146564dc8ab3e9f44b687e1f4dcc605615855a4a93ed1",
+      "canonicalForm": "واصل",
+      "pos": "verb",
+      "glosses": [
+        "to be united with",
+        "to continue doing uninterruptedly",
+        "to hold close, or loving, communion, commerce or intercourse with (of love, chaste or unchaste)"
+      ],
+      "authoredDiacriticForm": "وَاصَلَ",
+      "diacriticReview": "Original model vocalisation, qualified/native review pending; not inferred from an unvowelled source headword.",
+      "specificModelForms": [
+        {
+          "form": "أُوَاصِلُ",
+          "tags": [
+            "active",
+            "first-person",
+            "imperfective",
+            "indicative",
+            "masculine",
+            "non-past",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "ʔuwāṣilu",
+          "links": [
+            [
+              "أُوَاصِلُ",
+              "أواصل#Arabic"
+            ]
+          ]
+        },
+        {
+          "form": "أُوَاصِلُ",
+          "tags": [
+            "active",
+            "feminine",
+            "first-person",
+            "imperfective",
+            "indicative",
+            "non-past",
+            "singular"
+          ],
+          "source": "conjugation",
+          "roman": "ʔuwāṣilu",
+          "links": [
+            [
+              "أُوَاصِلُ",
+              "أواصل#Arabic"
+            ]
+          ]
+        }
+      ]
+    },
+    "مخطوط": {
+      "sourceLine": 75452,
+      "lineSha256": "4278bdd356ad389a5506dbebe25694c5dcd6c23fb2a87e8e020867187938b14c",
+      "canonicalForm": "مخطوط",
+      "pos": "adj",
+      "glosses": [
+        "passive participle of خَطَّ (ḵaṭṭa)",
+        "drawn as a line",
+        "written"
+      ],
+      "authoredDiacriticForm": "مَخْطُوط",
+      "diacriticReview": "Original model vocalisation, qualified/native review pending; not inferred from an unvowelled source headword.",
+      "specificModelForms": []
+    }
+  },
+  "newStandaloneDefinitions": 0,
+  "review": "Supporting lemma evidence does not approve full sentence grammar, connected endings, transliteration, voice or human speaking. Qualified/native review pending."
+}

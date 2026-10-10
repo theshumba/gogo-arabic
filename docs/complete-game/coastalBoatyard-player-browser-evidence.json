@@ -1,0 +1,415 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "browserProposalSHA256": "880d5caf09567faacfd9684b910a471aa63cb4174296cfd77d80fce7c8deb3fc",
+  "bridgeProposalSHA256": "a7c67a67d3a60c498aaf96c971ef2b4cdacba22fa3138b7e62e6a703f4455a14",
+  "guardedFutureHarnessFiles": 4,
+  "combinedPlayerGraphInputs": 560,
+  "futureFirefoxGraphInputs": 210,
+  "missingActualParentRejections": [
+    {
+      "profile": "beginner",
+      "mode": "normal",
+      "actualMissingParentRejected": true,
+      "outputCreated": false
+    },
+    {
+      "profile": "beginner",
+      "mode": "public",
+      "actualMissingParentRejected": true,
+      "outputCreated": false
+    },
+    {
+      "profile": "reader",
+      "mode": "normal",
+      "actualMissingParentRejected": true,
+      "outputCreated": false
+    },
+    {
+      "profile": "reader",
+      "mode": "public",
+      "actualMissingParentRejected": true,
+      "outputCreated": false
+    },
+    {
+      "profile": "letters",
+      "mode": "normal",
+      "actualMissingParentRejected": true,
+      "outputCreated": false
+    },
+    {
+      "profile": "letters",
+      "mode": "public",
+      "actualMissingParentRejected": true,
+      "outputCreated": false
+    }
+  ],
+  "browserLaunches": 0,
+  "actualBindingDecodes": 0,
+  "plannedBindingDecodes": 76,
+  "plannedRealClockOnly": true,
+  "plannedActualTrialReloadAt": 7,
+  "plannedActualTrialBackupAt": 11,
+  "plannedEstablishedWordBookAndBackupControls": true,
+  "plannedFourPublicCarryDirections": true,
+  "chapterActions": [
+    {
+      "id": "welcome-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-carpenter",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "plan-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "check-original",
+      "variant": "two-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "hull-work",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-inspector",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "hull-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "inspect-hull",
+      "variant": "two-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-sailmaker",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "measure-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "measure-sail",
+      "variant": "two-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-clerk",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "correction-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "confirm-revised",
+      "variant": "two-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "sail-work",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "attach-sail",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-final-inspector",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "sail-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "inspect-sail",
+      "variant": "two-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-mentor",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "account-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-coordinator",
+      "variant": "two-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "report-talk",
+      "variant": "two-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "reported",
+      "variant": "two-piece",
+      "action": "reading",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "kit-held",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "plank-fitted",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "plank-pegged",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "patch-cut",
+      "variant": "two-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "remembered",
+      "variant": "two-piece",
+      "action": "return",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "welcome-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-carpenter",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "plan-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "check-original",
+      "variant": "three-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "hull-work",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-inspector",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "hull-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "inspect-hull",
+      "variant": "three-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-sailmaker",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "measure-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "measure-sail",
+      "variant": "three-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-clerk",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "correction-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "confirm-revised",
+      "variant": "three-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "sail-work",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "attach-sail",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-final-inspector",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "sail-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "inspect-sail",
+      "variant": "three-piece",
+      "action": "check",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-mentor",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "account-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "find-coordinator",
+      "variant": "three-piece",
+      "action": "meet",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "report-talk",
+      "variant": "three-piece",
+      "action": "exchange",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "reported",
+      "variant": "three-piece",
+      "action": "reading",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "kit-held",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "plank-fitted",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "plank-pegged",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "patch-cut",
+      "variant": "three-piece",
+      "action": "work",
+      "sourceFixtureOnly": true
+    },
+    {
+      "id": "remembered",
+      "variant": "three-piece",
+      "action": "return",
+      "sourceFixtureOnly": true
+    }
+  ],
+  "plannedContinuousDemoRoutes": 2,
+  "plannedNativeWordDemoChecks": 24,
+  "plannedDemoTrialAndScopedReset": true,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "actualPlayerJourneys": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false,
+  "limits": "Private source graphs, syntax, source-only chapter action classification and actual missing-parent preflight only. The player, voice bindings, physical carry, trial restores and real clock still require genuine actual played Arrival and future registered Firefox journeys. No positive parent is manufactured."
+}

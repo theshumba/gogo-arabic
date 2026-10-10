@@ -1,0 +1,15 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {GRANADA_SPACES,GRANADA_IDS,GRANADA_CAST,GRANADA_ART,GRANADA_PERIOD} from '../src/data/oasis/granadaPlaces.js';
+import {GRANADA_WORD_ART} from '../src/data/oasis/granadaTeaching.js';
+import {applyGranadaEvent} from '../src/data/oasis/granada.js';
+import {granadaGateModels} from '../src/data/oasis/granadaLines.js';
+import {granadaDemoMoment} from '../src/data/oasis/granadaDemo.js';
+import {projectGranadaMap} from '../src/data/oasis/granadaProjection.js';
+const out='.local/granada';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:GRANADA_SPACES,ids:GRANADA_IDS,cast:GRANADA_CAST,assets:{...GRANADA_ART,...GRANADA_WORD_ART}}),maps=Object.fromEntries(Object.keys(GRANADA_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(GRANADA_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','route','release','remembered'].map(phase=>{const state=granadaDemoMoment(phase,'west-first');if(phase==='release'){for(const action of ['open','release']){for(const line of granadaGateModels(action,'west'))if(!applyGranadaEvent(state,{type:'gate-model',branch:'west',action,line,revision:state.revision}))throw new Error('Source gate model failed');if(!applyGranadaEvent(state,{type:'gate-select',branch:'west',action,selected:granadaGateModels(action,'west')[0],revision:state.revision}))throw new Error('Source gate work failed');}}return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectGranadaMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/granada.js','src/data/oasis/granadaPlaces.js','src/data/oasis/granadaLines.js','src/data/oasis/granadaCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:GRANADA_PERIOD,palette:built.palette,art:{...GRANADA_ART,...GRANADA_WORD_ART},assets:built.assets,spaces:GRANADA_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

@@ -1,0 +1,3 @@
+import{freshPalaceEnding,applyPalaceEndingEvent,validatePalaceEnding,PALACE_ENDING_PHASES}from'./palaceEnding.js';
+export const PALACE_ENDING_DEMO_MOMENTS=Object.fromEntries(PALACE_ENDING_PHASES.map(phase=>[phase,{phase,title:phase}]));
+export function palaceEndingDemoMoment(id){if(!PALACE_ENDING_DEMO_MOMENTS[id])return null;const s=freshPalaceEnding();if(id!=='idle')applyPalaceEndingEvent(s,{type:'start'},{demo:true});while(s.phase!==id)if(!applyPalaceEndingEvent(s,{type:'skip',at:1+s.revision,token:'demo-ending-'+s.revision},{demo:true}))throw Error('Invalid ending chapter');return validatePalaceEnding(s,{demo:true});}

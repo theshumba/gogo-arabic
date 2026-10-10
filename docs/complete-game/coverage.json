@@ -612,7 +612,7 @@
         },
         "qualifiedLanguageVoiceOwnerReview": "pending",
         "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
-        "next": "Build Healer\u2019s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
+        "next": "Build Healer’s Court: six purposeful places, finite requested help, conversations/studies, strict saves, normal/demo integration and actual profile/public journeys. Continue all later scope.",
         "unregisteredDefinitions": 0,
         "unregisteredCoreWords": 0,
         "unregisteredRegionalWords": 0,
@@ -2014,7 +2014,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_oasis",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           }
         ]
       },
@@ -2034,7 +2034,7 @@
             "targetZone": "oasis_village",
             "targetEntry": "from_library",
             "label": "Oasis Village",
-            "labelArabic": "\u0648\u0627\u062d\u064e\u0629 \u0627\u0644\u062d\u064f\u0631\u0648\u0641"
+            "labelArabic": "واحَة الحُروف"
           },
           {
             "id": "library-to-marketplace",
@@ -2046,7 +2046,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_library",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           }
         ]
       },
@@ -2067,7 +2067,7 @@
             "targetZone": "ancient_library",
             "targetEntry": "from_marketplace",
             "label": "Ancient Library",
-            "labelArabic": "\u0627\u0644\u0645\u064e\u0643\u062a\u064e\u0628\u064e\u0629 \u0627\u0644\u0642\u064e\u062f\u064a\u0645\u064e\u0629"
+            "labelArabic": "المَكتَبَة القَديمَة"
           },
           {
             "id": "market-to-farmland",
@@ -2079,7 +2079,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_marketplace",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           }
         ]
       },
@@ -2101,7 +2101,7 @@
             "targetZone": "desert_marketplace",
             "targetEntry": "from_farmland",
             "label": "Desert Marketplace",
-            "labelArabic": "\u0633\u0648\u0642 \u0627\u0644\u0635\u064e\u0651\u062d\u0631\u0627\u0621"
+            "labelArabic": "سوق الصَّحراء"
           },
           {
             "id": "farm-to-bedouin",
@@ -2113,7 +2113,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_farmland",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           }
         ]
       },
@@ -2135,7 +2135,7 @@
             "targetZone": "farmland",
             "targetEntry": "from_bedouin",
             "label": "Farmland",
-            "labelArabic": "\u0627\u0644\u0623\u064e\u0631\u0636 \u0627\u0644\u0632\u0650\u0651\u0631\u0627\u0639\u0650\u064a\u064e\u0651\u0629"
+            "labelArabic": "الأَرض الزِّراعِيَّة"
           },
           {
             "id": "bedouin-to-mountain",
@@ -2147,7 +2147,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_bedouin",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           }
         ]
       },
@@ -2169,7 +2169,7 @@
             "targetZone": "bedouin_camp",
             "targetEntry": "from_mountain",
             "label": "Bedouin Camp",
-            "labelArabic": "\u0645\u064f\u062e\u064e\u064a\u064e\u0651\u0645 \u0627\u0644\u0628\u064e\u062f\u0648"
+            "labelArabic": "مُخَيَّم البَدو"
           },
           {
             "id": "mountain-to-port",
@@ -2181,7 +2181,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_mountain",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       },
@@ -2203,7 +2203,7 @@
             "targetZone": "mountain_village",
             "targetEntry": "from_port",
             "label": "Mountain Village",
-            "labelArabic": "\u0642\u064e\u0631\u064a\u0629 \u0627\u0644\u062c\u064e\u0628\u064e\u0644"
+            "labelArabic": "قَرية الجَبَل"
           },
           {
             "id": "port-to-palace",
@@ -2215,7 +2215,7 @@
             "targetZone": "royal_palace",
             "targetEntry": "from_port",
             "label": "Royal Palace",
-            "labelArabic": "\u0627\u0644\u0642\u064e\u0635\u0631 \u0627\u0644\u0645\u064e\u0644\u064e\u0643\u064a"
+            "labelArabic": "القَصر المَلَكي"
           }
         ]
       },
@@ -2237,7 +2237,7 @@
             "targetZone": "coastal_port",
             "targetEntry": "from_palace",
             "label": "Coastal Port",
-            "labelArabic": "\u0627\u0644\u0645\u0650\u064a\u0646\u0627\u0621"
+            "labelArabic": "المِيناء"
           }
         ]
       }
@@ -8344,7 +8344,7 @@
     },
     "browserEvidence": "docs/complete-game/demo-opening-evidence.json",
     "normalBrowserEvidence": "docs/complete-game/normal-opening-evidence.json",
-    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
+    "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars’ Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders’ Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
     "modelVoice": "1816 registered development rows, including 76 new Arrival clips and one exact canonical reuse. Human native recordings and qualified review remain pending.",
@@ -10217,6 +10217,330 @@
       "actualPlayerJourneys": 0
     },
     "humanNativeOwnerAcceptance": "pending",
+    "releaseReady": false
+  },
+  "latestSilentDeliverySourceContinuation": {
+    "version": 1,
+    "recordedAtUTC": "2026-10-10T22:02:32.583321+00:00",
+    "build": "12dff2d0a40c",
+    "silent": true,
+    "localAndUnpublished": true,
+    "actualClosedRejectedArrival": [
+      {
+        "sessionId": 69188,
+        "actualTerminalExit": 1,
+        "variant": "reader-warehouse-first",
+        "rawPreserved": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/gogo-coastal-arrival-reader-warehouse-first",
+        "failure": "locator.click: Timeout 60000ms exceeded for the delivery action",
+        "savedPhase": "first-work",
+        "savedTasks": [
+          "take-one"
+        ],
+        "heldCrate": "one",
+        "dialogs": [
+          "CloseLook closelyA supported delivery bench receives only the crate named in the current account.ContinueDevelopment Arabic and generated voice, native review pending."
+        ],
+        "actualControlledVoice404": [
+          {
+            "url": "http://127.0.0.1:50598/assets/opening/audio/coastalArrival-caWhereSailor.wav",
+            "status": 404,
+            "phase": "journey"
+          }
+        ],
+        "actualSilentEnds": 52,
+        "actualMediaErrors": [
+          {
+            "src": "http://127.0.0.1:50598/assets/opening/audio/coastalArrival-caWhereSailor.wav",
+            "code": 4,
+            "muted": true,
+            "volume": 0
+          }
+        ],
+        "otherRequestFailures": [
+          {
+            "url": "http://127.0.0.1:50598/src/components/Goals/StreakRewardToast.jsx",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/simple-thobe.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/simple-abaya.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/tilesets/desert-32x32/Desert%20Tileset%2032x32/DESERT%20TILESET%2032x32.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/travellers-cloak.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/desert-thobe.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/blue-thobe.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/green-abaya.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/scholars-robe.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/merchants-vest.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/bedouin-wrap.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/mountain-cloak.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/captains-coat.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/royal-garment.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/bodies/simple-thobe.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/heads/kufi.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/heads/ghutra.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/heads/turban.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/heads/hijab.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/heads/hood.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/player/heads/none.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/npcs/faceless/scholar-yusuf.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/npcs/faceless/merchant-fatima.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/npcs/faceless/student-khalid.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/npcs/faceless/librarian-ibrahim.png",
+            "error": "NS_BINDING_ABORTED"
+          },
+          {
+            "url": "http://127.0.0.1:50598/assets/sprites/npcs/faceless/scribe-amina.png",
+            "error": "NS_BINDING_ABORTED"
+          }
+        ],
+        "journeyAccepted": false
+      },
+      {
+        "sessionId": 39741,
+        "actualTerminalExit": 1,
+        "variant": "letters-court-first",
+        "rawPreserved": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/gogo-coastal-arrival-letters-court-first",
+        "failure": "locator.click: Timeout 60000ms exceeded for the delivery action",
+        "savedPhase": "first-work",
+        "savedTasks": [
+          "take-one"
+        ],
+        "heldCrate": "one",
+        "dialogs": [
+          "CloseLook closelyA supported receipt bench keeps the arriving crate outside the resting aisle.ContinueDevelopment Arabic and generated voice, native review pending."
+        ],
+        "actualControlledVoice404": [
+          {
+            "url": "http://127.0.0.1:50638/assets/opening/audio/coastalArrival-caWhereSailor.wav",
+            "status": 404,
+            "phase": "journey"
+          }
+        ],
+        "actualSilentEnds": 52,
+        "actualMediaErrors": [
+          {
+            "src": "http://127.0.0.1:50638/assets/opening/audio/coastalArrival-caWhereSailor.wav",
+            "code": 4,
+            "muted": true,
+            "volume": 0
+          }
+        ],
+        "otherRequestFailures": [
+          {
+            "url": "http://127.0.0.1:50638/src/components/Goals/StreakRewardToast.jsx",
+            "error": "NS_BINDING_ABORTED"
+          }
+        ],
+        "journeyAccepted": false
+      }
+    ],
+    "actualFailureArchive": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/archive.json",
+    "actualFailureArchiveSHA256": "5fe9533a1f4b92a791b7c0204c338e35e654f321a7b60197353d69c881c3da5a",
+    "preparedDeliveryActivities": {
+      "version": 1,
+      "source": "src/data/oasis/coastalArrivalPlaces.js",
+      "beforeSHA256": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+      "candidate": ".local/complete-game-evidence/coastal-arrival-delivery-registration/candidate/src/data/oasis/coastalArrivalPlaces.js",
+      "candidateSHA256": "cf43d6162b8608cae52340687469c4eedb236f07a31e0b370ebc002208b09509",
+      "changedActivities": [
+        {
+          "map": "quaywarehouse",
+          "id": "quay-warehouse-delivery",
+          "candidateActivity": "coastal-arrival-delivery",
+          "existingRoutingPrefix": "coastal-arrival-",
+          "actualRuntimePlayed": false
+        },
+        {
+          "map": "sailorrest",
+          "id": "quay-court-delivery",
+          "candidateActivity": "coastal-arrival-delivery",
+          "existingRoutingPrefix": "coastal-arrival-",
+          "actualRuntimePlayed": false
+        }
+      ],
+      "all231MapsPreservedApartFromTwoActivities": true,
+      "registeredCastUnchanged": true,
+      "sourceGeometryUnchanged": true,
+      "routerSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "privateCandidateOnly": true,
+      "applied": false,
+      "actualRuntimeJourneys": 0,
+      "acceptedDistricts": 35,
+      "acceptedPages": 5,
+      "releaseReady": false
+    },
+    "privateCandidateGraphActualExitCode": 0,
+    "navigationDrainsBeforeIntentionalDocumentDestruction": true,
+    "navigationIsNotUsedAsReadinessAcceptance": true,
+    "unexpectedRequestFailuresRemainStrict": true,
+    "closedHarnessDeltas": [
+      {
+        "path": "scripts/coastalArrival-browser-controls.mjs",
+        "beforePreserved": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/before-source/scripts/coastalArrival-browser-controls.mjs",
+        "beforeSHA256": "1effccdfb416901a5e19382cc32ab6e223d29aad75159e07d41c111d41fff860",
+        "afterSHA256": "65e0d65ce5073e043e5e4974613431651f51a21a93073acd5a2663f4dbc0df97"
+      },
+      {
+        "path": "scripts/coastalArrival-browser-driver.mjs",
+        "beforePreserved": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/before-source/scripts/coastalArrival-browser-driver.mjs",
+        "beforeSHA256": "f9bf7a32bf9720fb1cc264c0c9e51d08e044907b6a02906dc29277ce29ca99db",
+        "afterSHA256": "2a94b5608c2d354beb20cf6bef849019b28912c403fc5fe5f3d68141ffc5eba5"
+      },
+      {
+        "path": "scripts/coastalArrival-browser-normal-journey.mjs",
+        "beforePreserved": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/before-source/scripts/coastalArrival-browser-normal-journey.mjs",
+        "beforeSHA256": "bbfde94cdf7c127fb9b3adfa49f90edf2256e12e05ebd64604e68077900b8f23",
+        "afterSHA256": "2a602abb506e95e7636ef53a0a70096700201604659331a50d8f585da8fea4b4"
+      },
+      {
+        "path": "scripts/verify-mountain-pass.mjs",
+        "beforePreserved": ".local/complete-game-evidence/coastal-arrival-delivery-routing-rejected/before-source/scripts/verify-mountain-pass.mjs",
+        "beforeSHA256": "4bffda930968a565548dd6ac23fd234b14f93fd06163d3386391259d038d9315",
+        "afterSHA256": "3809e664e0f7b5b8475766fb9f4ef388e185a9a4d6c8778125308ecf6b767ce8"
+      }
+    ],
+    "navigationHelperSHA256": "a9ef6ba67ed2ce3e38d1f692802d5e302bfa583e2e0fc403fa9489c7f53c7913",
+    "normalPassNowExplicitlyMuted": true,
+    "normalPassSyntheticEndsStillDisclosed": true,
+    "preflightActualExitCode": 0,
+    "preflightBrowserLaunches": 0,
+    "newFrozenHandoffs": [
+      {
+        "area": "Deliveries",
+        "sourceFiles": 41,
+        "allowlist": "docs/complete-game/coastalDeliveriesOwnedFiles.json",
+        "allowlistSHA256": "718a39685765f2171c9cb1b6f6a638c1533de61d357735241efb3ce4d16ddcc9",
+        "privateProof": null,
+        "privateProofSHA256": null,
+        "actualSourceHashesExact": true,
+        "registered": false,
+        "actualPlayerJourneys": 0,
+        "humanAcceptance": "pending"
+      },
+      {
+        "area": "Granada",
+        "sourceFiles": 50,
+        "allowlist": "docs/complete-game/granada-owned-files.json",
+        "allowlistSHA256": "240f9fcc2a74a1c8ee491c086bba5b179cfdcd328b8b8003963090ec1ffaf378",
+        "privateProof": ".local/granada/ready-source-hashes.json",
+        "privateProofSHA256": "3bbb10f6892f8bd9525161343631d86434fa8007333803f16ba8048584f8cb36",
+        "actualSourceHashesExact": true,
+        "registered": false,
+        "actualPlayerJourneys": 0,
+        "humanAcceptance": "pending"
+      },
+      {
+        "area": "Palace Scholar",
+        "sourceFiles": 37,
+        "allowlist": "docs/complete-game/palaceScholarOwnedFiles.json",
+        "allowlistSHA256": "e4559812e380861aef5cf6230a9cbefa224bb505ab540f0dad933a63a4aef4aa",
+        "privateProof": ".local/palaceScholar/source-evidence.json",
+        "privateProofSHA256": "ccc2ef30fe2a7a18d696b515ffdb5103a2dd31a611c738920fa7ff00de9494f0",
+        "actualSourceHashesExact": true,
+        "registered": false,
+        "actualPlayerJourneys": 0,
+        "humanAcceptance": "pending"
+      },
+      {
+        "area": "Palace Ending",
+        "sourceFiles": 33,
+        "allowlist": "docs/complete-game/palaceEndingOwnedFiles.json",
+        "allowlistSHA256": "dc49187a8ce41ffe50c2616aecdf1bb7d2392150671ceda19255e9716991f92c",
+        "privateProof": ".local/palaceEnding/source-evidence.json",
+        "privateProofSHA256": "a63db0a1a9bd3a674d975b2f5b8e173e6447b705c26942ed087dc0f6849766fa",
+        "actualSourceHashesExact": true,
+        "registered": false,
+        "actualPlayerJourneys": 0,
+        "humanAcceptance": "pending"
+      }
+    ],
+    "boatyardPrivateBrowserProof": "docs/complete-game/coastalBoatyard-player-browser-evidence.json",
+    "scholarPartialMediaProof": "docs/complete-game/mountainScholar-http-response-evidence.json",
+    "activeJobs": {
+      "scholarBeginner": {
+        "sessionId": 32222,
+        "status": "running"
+      },
+      "passFullPublic": {
+        "sessionId": 76297,
+        "status": "running",
+        "requiredContexts": 16
+      }
+    },
+    "activeFrozenSourcePathsUnchanged": 48,
+    "gameBuildAssetChanges": 0,
+    "acceptedDistricts": 35,
+    "acceptedPages": 5,
+    "majorPiecesRemaining": 33,
     "releaseReady": false
   }
 }

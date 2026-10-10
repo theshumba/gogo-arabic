@@ -2361,3 +2361,14 @@ The beginner has reached the Mountain manuscript but its full journey still stop
 The islets, final Palace audience, Fez and Samarkand now have frozen source handoffs. Their physical tasks, conversations, retained corrections and teaching material remain separate from the running player until genuine earlier journeys allow integration. The boatyard's prepared player actions preserve earlier progress and keep exploration separate from normal learning. Deliveries, the Royal scholar and ending, and Granada continue independently. No handoff is counted as a played destination, reviewed Arabic or finished game, and nothing is published.
 
 Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. The silent harbour voice can fail and recover without inventing progress. Four actual player journeys remain running, and thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.
+
+
+## 227. The carried crate keeps its place
+
+Both harbour players reach the first delivery with the actual crate still held. The bench opens its ordinary description, leaving the delivery unfinished. Their failed runs stay on record. A private connection adds the two missing delivery activities while preserving the rooms, people and earlier maps. The change waits outside the running world.
+
+The missing harbour voice now returns a real failed request, grants no hearing progress and recovers through a real silent model end. The beginner Mountain journey exposed a different check: two existing recordings returned partial file responses. Its new guard recognises registered recordings and still requires their exact complete bytes. The beginner and full Departure chapter journey continue quietly; source replay does not become completed play.
+
+Deliveries, Granada, the Palace scholar and the ending have frozen local source handoffs. Their finite tasks, exact word banks, retained accounts and manuscript assembly await genuine earlier journeys and integration. The boatyard's future controls are prepared for real carried work, saved questions, backups and exploration. No source fixture creates a player, page or ending. Nothing is published.
+
+Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. Two silent actual journeys remain running, the harbour delivery connection is prepared, and four further authored handoffs are saved. Thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.
