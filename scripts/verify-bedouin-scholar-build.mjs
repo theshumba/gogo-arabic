@@ -1,13 +1,13 @@
 import {firefox} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
-import {openingProduction} from './opening-production-helpers.mjs';
+import {bedouinStoriesProduction} from './bedouin-stories-public-helpers.mjs';
 import {bedouinScholarSourceHashes} from './bedouin-scholar-evidence.mjs';
 import {BEDOUIN_WORLD_FACTS} from '../src/data/oasis/bedouinWorldCurriculum.js';
 const base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3166/gogo-arabic',sourceHashes=await bedouinScholarSourceHashes();
 const browser=await firefox.launch({headless:true}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],requests=[],failed=[];
 page.setDefaultTimeout(60000);page.on('pageerror',e=>errors.push(e.message));page.on('response',r=>{if(r.url().includes('/assets/opening/'))requests.push({url:r.url(),status:r.status()});});page.on('requestfailed',r=>{if(r.url().includes('/assets/opening/'))failed.push({url:r.url(),reason:r.failure()?.errorText});});
-const world=openingProduction(page,{interactionRetryMs:3000}),dialog=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>dialog().getByRole('button',{name,exact:true}).click(),close=()=>click('Close');
+const world=bedouinStoriesProduction(page,{interactionRetryMs:3000}),dialog=()=>page.getByRole('dialog',{name:'Opening moment'}),click=name=>dialog().getByRole('button',{name,exact:true}).click(),close=()=>click('Close');
 const ready=async()=>{await page.getByRole('button',{name:'Explore the opening',exact:true}).waitFor();await page.getByText('Opening the village...',{exact:true}).waitFor({state:'hidden'});};
 const demo=()=>page.evaluate(()=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo));
 const reset=async()=>{await page.getByRole('button',{name:'Explore the opening',exact:true}).click();await page.getByRole('button',{name:'Reset the Camp scholar and page',exact:true}).click();await page.waitForFunction(()=>JSON.parse(JSON.parse(localStorage.getItem('gogo-demo:persist:gogo-arabic')).demo).opening.map==='counciltent');await ready();};

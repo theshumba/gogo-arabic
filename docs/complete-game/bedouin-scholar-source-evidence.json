@@ -1,5 +1,5 @@
 {
-  "status": "source implementation, normal and public journeys pending",
+  "status": "Camp source, final full regression/build/public demo and all three final controlled normal journeys accepted; all human and full-game reviews pending",
   "regionalWords": 120,
   "newWords": 0,
   "regionalDistrictPasses": 6,
@@ -91,5 +91,42 @@
     "retained": ".local/complete-game-evidence/gogo-bedouin-scholar-reader-return-route-failure",
     "correctedReaderHandle": 27955,
     "correctedReaderOutcome": "pending"
-  }
+  },
+  "finalFullRegression": {
+    "handle": 48215,
+    "exit": 0,
+    "passed": 6881,
+    "failed": 0,
+    "existingSkipped": 11,
+    "files": 435,
+    "report": ".local/complete-game-evidence/camp-scholar-final-full.json"
+  },
+  "finalBuild": {
+    "handle": 23084,
+    "exit": 0,
+    "version": "34490de6738a",
+    "precacheFiles": 4638,
+    "log": ".local/complete-game-evidence/camp-scholar-idle-folio-build.log"
+  },
+  "finalPublicEvidence": "docs/complete-game/bedouin-scholar-public-evidence.json",
+  "initialReaderEvidence": "docs/complete-game/bedouin-scholar-reader-evidence.json",
+  "currentReader": {
+    "handle": 50691,
+    "exit": 0
+  },
+  "finalNormalProfiles": {
+    "reader": {
+      "handle": 50691,
+      "exit": 0
+    },
+    "letters": {
+      "handle": 11393,
+      "exit": 0
+    },
+    "beginner": {
+      "handle": 89204,
+      "exit": 0
+    }
+  },
+  "aggregateEvidence": "docs/complete-game/bedouin-scholar-evidence.json"
 }

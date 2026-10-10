@@ -1,0 +1,432 @@
+{
+  "status": "Selected lexical preparation only, not registered, reviewed or playable Mountain content.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki. Existing local SOURCE.txt provides attribution.",
+  "words": {
+    "qadam": {
+      "ar": "قَدَمٌ",
+      "tr": "qadamun",
+      "en": "foot",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "قدم",
+        "partOfSpeech": "noun",
+        "sourceLine": 395,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "foot"
+        ],
+        "rawLineSha256": "d3bc8da664fb341bfe71145e9a46bf5c02137e6c7ce9a56fabe253d7d38935ae",
+        "inspectedForm": "قَدَمٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "zahr": {
+      "ar": "ظَهْرٌ",
+      "tr": "ẓahrun",
+      "en": "back",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ظهر",
+        "partOfSpeech": "noun",
+        "sourceLine": 491,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "back, rear, reverse"
+        ],
+        "rawLineSha256": "f4d42a03bcef471b4bcdb8b73099f34a6b39fa75a8736590f50d23afc560d411",
+        "inspectedForm": "ظَهْرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "jasad": {
+      "ar": "جَسَدٌ",
+      "tr": "jasadun",
+      "en": "body",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "جسد",
+        "partOfSpeech": "noun",
+        "sourceLine": 2400,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "body"
+        ],
+        "rawLineSha256": "c25c8a843ae7d32de9805270a63bb8c3d0f31c2272bae4e060fd9a7b7e1eb8fb",
+        "inspectedForm": "جَسَدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "thalj": {
+      "ar": "ثَلْجٌ",
+      "tr": "ṯaljun",
+      "en": "snow",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ثلج",
+        "partOfSpeech": "noun",
+        "sourceLine": 2802,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "snow"
+        ],
+        "rawLineSha256": "4d8fcccd0eb368212e66a0cf7600dbcfe8e79c49374bacf9284b8dfa5df4f8c9",
+        "inspectedForm": "ثَلْجٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "taab": {
+      "ar": "تَعَبٌ",
+      "tr": "taʕabun",
+      "en": "fatigue",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "تعب",
+        "partOfSpeech": "noun",
+        "sourceLine": 3052,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "fatigue, weariness"
+        ],
+        "rawLineSha256": "cecabd3bf63d1ebfb2afb0d217c4e4191124bba199d7f06df8b0204d2109a1e8",
+        "inspectedForm": "تَعَبٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "rukba": {
+      "ar": "رُكْبَةٌ",
+      "tr": "rukbatun",
+      "en": "knee",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ركبة",
+        "partOfSpeech": "noun",
+        "sourceLine": 3599,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "knee"
+        ],
+        "rawLineSha256": "bea86d6f2a346d20109b003c395c9bf7e67aa4477f3752b40108e393c936b57b",
+        "inspectedForm": "رُكْبَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "haja": {
+      "ar": "حَاجَةٌ",
+      "tr": "ḥājatun",
+      "en": "need",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حاجة",
+        "partOfSpeech": "noun",
+        "sourceLine": 3756,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "need, necessity (act of needing something)"
+        ],
+        "rawLineSha256": "bf515892c28405e34bbb66347dcbb17541bb598bce3f0875b4b66759a40e39e2",
+        "inspectedForm": "حَاجَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "dhiraa": {
+      "ar": "ذِرَاعٌ",
+      "tr": "ḏirāʕun",
+      "en": "forearm",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ذراع",
+        "partOfSpeech": "noun",
+        "sourceLine": 3936,
+        "selectedSenseIndex": 3,
+        "selectedGlosses": [
+          "the portion of the upper appendage from the elbow to the wrist, the lower arm, the forearm"
+        ],
+        "rawLineSha256": "067468798ba625b2346a4b742ebfeb97fc82a7e1393bc2b2477b63f13e53a18d",
+        "inspectedForm": "ذِرَاعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "harrHeat": {
+      "ar": "حَرٌّ",
+      "tr": "ḥarrun",
+      "en": "heat",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حر",
+        "partOfSpeech": "noun",
+        "sourceLine": 4000,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "heat"
+        ],
+        "rawLineSha256": "cc3ac50356c09070078b6f64c16f591b8e56133c7267dfe6cb7b66ab61982e12",
+        "inspectedForm": "حَرٌّ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "dabab": {
+      "ar": "ضَبَابٌ",
+      "tr": "ḍabābun",
+      "en": "fog",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ضباب",
+        "partOfSpeech": "noun",
+        "sourceLine": 7394,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "fog"
+        ],
+        "rawLineSha256": "ab0e9c980591607bec2bc70b96f63c5ffcd265601ca42901a3ba50ca05c09011",
+        "inspectedForm": "ضَبَابٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "bard": {
+      "ar": "بَرْدٌ",
+      "tr": "bardun",
+      "en": "cold",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "برد",
+        "partOfSpeech": "noun",
+        "sourceLine": 8103,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "cold, coldness"
+        ],
+        "rawLineSha256": "2704696a59d8102727fbeb6067dce9bd450b136419a228de6291a29cd734aa30",
+        "inspectedForm": "بَرْدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "raha": {
+      "ar": "رَاحَةٌ",
+      "tr": "rāḥatun",
+      "en": "rest",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "راحة",
+        "partOfSpeech": "noun",
+        "sourceLine": 8257,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "rest"
+        ],
+        "rawLineSha256": "abd6bd30cef1eaffd62906b344ed5cdbb7d85f074a63c330491d339999ab6554",
+        "inspectedForm": "رَاحَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "alamPain": {
+      "ar": "أَلَمٌ",
+      "tr": "ʔalamun",
+      "en": "pain",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "ألم",
+        "partOfSpeech": "noun",
+        "sourceLine": 10021,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "pain"
+        ],
+        "rawLineSha256": "e0b953f33fdc156af37a69f42dd6a9b729862b8d8f4d1f0ad983c8dc1c72cda7",
+        "inspectedForm": "أَلَمٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "musaada": {
+      "ar": "مُسَاعَدَةٌ",
+      "tr": "musāʕadatun",
+      "en": "help",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "مساعدة",
+        "partOfSpeech": "noun",
+        "sourceLine": 10940,
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "help"
+        ],
+        "rawLineSha256": "19ae5233d8709db799cc8dd7570cd9be0215e1547a4a5c5529e76df6643d97d8",
+        "inspectedForm": "مُسَاعَدَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "hala": {
+      "ar": "حَالَةٌ",
+      "tr": "ḥālatun",
+      "en": "condition",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "حالة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13093,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "condition, state"
+        ],
+        "rawLineSha256": "501c15182ef14c05c986a6067b7336bdb215fe6f2834856856cfeb4de1031d2a",
+        "inspectedForm": "حَالَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    },
+    "katif": {
+      "ar": "كَتِفٌ",
+      "tr": "katifun",
+      "en": "shoulder",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "كتف",
+        "partOfSpeech": "noun",
+        "sourceLine": 13322,
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "the shoulder",
+          "the area between the shoulder joint and the base of the neck; the shoulder girdle"
+        ],
+        "rawLineSha256": "62a32df19fffa3284efe51a683e4af84e5fbaa90641d1246e4f5e49a51e99eab",
+        "inspectedForm": "كَتِف",
+        "formTags": [
+          "canonical"
+        ],
+        "teachingFormAdaptation": "Added indefinite nominative ending to the verified canonical feminine noun. Case form still requires qualified review."
+      }
+    },
+    "daraja": {
+      "ar": "دَرَجَةٌ",
+      "tr": "darajatun",
+      "en": "degree",
+      "review": "pending-native-review",
+      "evidence": {
+        "lemma": "درجة",
+        "partOfSpeech": "noun",
+        "sourceLine": 13826,
+        "selectedSenseIndex": 2,
+        "selectedGlosses": [
+          "degree"
+        ],
+        "rawLineSha256": "f79d26eef5de7b0ad389d7fd14c4c8065e8bb7d0c8b8962ce0a589228d98e14d",
+        "inspectedForm": "دَرَجَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "No teaching-form change."
+      }
+    }
+  },
+  "reuses": [
+    "rih",
+    "zill",
+    "sahab"
+  ],
+  "proposedCoreWordCount": 20,
+  "distinctUnregisteredDefinitions": 17,
+  "qualifiedNativeReview": "pending",
+  "modelLines": "not authored or reviewed",
+  "voices": "not generated",
+  "sceneTrialPageCountsAdded": 0
+}

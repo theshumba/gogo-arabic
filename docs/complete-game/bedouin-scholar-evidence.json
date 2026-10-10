@@ -1,0 +1,87 @@
+{
+  "status": "Camp fifth scholar/page accepted locally for all three controlled normal profiles and the public owner demo; human review pending",
+  "build": "34490de6738a",
+  "registeredPlaces": 188,
+  "developmentWordDefinitions": 403,
+  "districtTrials": 30,
+  "masterTrials": 5,
+  "manuscriptPages": 5,
+  "normalProfiles": {
+    "reader": {
+      "ownedHandle": 50691,
+      "exit": 0,
+      "modality": "read"
+    },
+    "letters": {
+      "ownedHandle": 11393,
+      "exit": 0,
+      "modality": "read"
+    },
+    "beginner": {
+      "ownedHandle": 89204,
+      "exit": 0,
+      "modality": "listen"
+    }
+  },
+  "eachNormalJourney": {
+    "sameProfileActualDeparturePredecessor": true,
+    "existingTaughtWords": 120,
+    "newLessonsClaimed": 0,
+    "currentDelayedRecalls": 120,
+    "perfectMasterAnswers": 120,
+    "partialReloadAt": 48,
+    "publicBackupRestoresAt": 73,
+    "separatePageCollectedOnce": true,
+    "oldPagesWordsLettersTrialsAndJourneysPreserved": true,
+    "collectedPageReloadViewerAndPublicBackup": true,
+    "physicalMountainRoadAndStarsReturn": true,
+    "demoSkipResetAndRealImage404CanvasRecoveryPreserveExactNormalLocalAndIndexedDb": true,
+    "resultTaughtWords": 403,
+    "resultTrialRecords": 14,
+    "resultPages": 5,
+    "errors": []
+  },
+  "public": {
+    "ownedHandle": 96336,
+    "exit": 0,
+    "publicControlsOnly": true,
+    "developmentHooks": false,
+    "skipRevealTrialBypassReloadViewerOnceOnlyPageAndScopedReset": true,
+    "earlierFourPagesChecksAndCampJourneyLeavesPreserved": true,
+    "normalLearningLeafOrSave": false,
+    "openingResponses": 3273,
+    "failedRequests": 0,
+    "pageErrors": []
+  },
+  "sourceProvenance": "All three final normal source-hash sets and final public source hashes match current files. Initial accepted reader predating the idle-folio change remains separate.",
+  "fullRegression": {
+    "handle": 48215,
+    "exit": 0,
+    "passed": 6881,
+    "failed": 0,
+    "existingSkipped": 11,
+    "files": 435
+  },
+  "buildReceipt": {
+    "handle": 23084,
+    "exit": 0,
+    "precacheFiles": 4638
+  },
+  "phoneViews": "All three final normal phones share exact SHA256 7880034d926b79decebdcde063db9ccc6093b186971de3ac0c5ca7c3623e14e7 with the inspected reader image. Final public phone inspected separately. Scrolled heading/text crop and adjacent vertical cast overlap remain, without owner approval.",
+  "evidence": [
+    "docs/complete-game/bedouin-scholar-reader-evidence.json",
+    "docs/complete-game/bedouin-scholar-letters-evidence.json",
+    "docs/complete-game/bedouin-scholar-beginner-evidence.json",
+    "docs/complete-game/bedouin-scholar-public-evidence.json"
+  ],
+  "limits": [
+    "controlled model ends and recall clock in normal drivers",
+    "inherited earlier campaign and letter fixtures remain explicit",
+    "no human language, speech, learning, duration, retention or transfer outcome inferred",
+    "native/qualified/owner/learner/offline/cloud/device/controller review and full remaining scope pending"
+  ],
+  "next": "Mountain Village Ridge Arrival, then all remaining promised worlds/destinations/systems",
+  "releaseReady": false,
+  "published": false,
+  "goal": "active, entire complete-game execution prompt"
+}

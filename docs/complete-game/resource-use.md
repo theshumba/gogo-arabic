@@ -522,3 +522,7 @@ Stories source demo reuses authored replacements, bounded dialogue clearing, fin
 ## Camp scholar and fifth folio page
 
 The six existing Camp district and study banks supply all 120 words without new vocabulary or voice generation. The Farmland scholar supplies the existing guarded trial, separate page, collection and scoped demo reset pattern. Sufyan and the Departure folio reuse the actual council-tent placements and original art builder; the appended native book variant keeps its table support and changes only after collection. `scripts/study-bedouin-scholar.py` renders six before/after source views from those placements. Owner review records remain unchanged. Normal three-profile and compiled public proof are still pending.
+
+## Mountain Arrival vocabulary preparation
+
+The approved Mountain Village body/feelings/weather/future-plan theme comes from `docs/LEARNING-JOURNEY.md`. Exact current noun records, senses and vowelled forms are selected from the retained Kaikki/Wiktionary dictionary, with per-record hashes and a freshly matching full-source hash. Seventeen unregistered definitions and three existing reuses are saved in `mountain-arrival-content-draft.json`; the shoulder case ending is an explicit adaptation pending review. Heat and pain use distinct proposed IDs from the existing hot and flag words. The original broader extract stays local. No word, voice, place or trial is registered by this preparation; qualified review remains pending. Attribution: https://kaikki.org/dictionary/Arabic/ and Wiktionary contributors, CC BY-SA 4.0/GFDL.

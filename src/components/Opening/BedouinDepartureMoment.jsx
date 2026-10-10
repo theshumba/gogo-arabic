@@ -62,5 +62,5 @@ export default function BedouinDepartureMoment({moment,audio,onClose}){
   {moment.id==='nuhaplanner'&&skip('route','Keep the destination distinct from the checked ridge.')}
   {moment.id==='sufyanscholar'&&skip('council','Report the revised time while keeping the council promise.')}
   {moment.id==='hafsatraveller'&&skip('road','Retell the completed work and revised plan.')}
-  {moment.id==='sufyanscholar'&&masterLink}{local&&study(local.words)}{back}</>;
+  {(moment.id==='sufyanscholar'||moment.id==='departure-master-folio-card')&&masterLink}{local&&study(local.words)}{back}</>;
 }

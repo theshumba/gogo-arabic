@@ -25,6 +25,14 @@ function mount(id='plan',order='blue',last='valley',audio=voice(),teach=true,ove
 }
 const saved=store=>store.getState().oasisJourney.campDeparture;
 describe('Departure conversations and physical work screens',()=>{
+ it('opens the Camp scholar from the supported folio before the Departure story is finished',()=>{
+  const o=freshOpeningLearning(),j=freshOasisJourney();Object.assign(o,{map:'counciltent',position:{x:16,y:9,dir:'up'}});
+  j.campaign.pages=['oasis_village','ancient_library','desert_marketplace','farmland'];j.campaign.met=[...j.campaign.pages];
+  const store=configureStore({reducer:{opening:openingReducer,oasisJourney:journeyReducer,demo:demoReducer},preloadedState:{opening:o,oasisJourney:j}}),before=structuredClone(store.getState().oasisJourney.campDeparture);
+  render(<Provider store={store}><BedouinDepartureMoment moment={{id:'departure-master-folio-card',map:'counciltent',activity:'camp-departure-reading'}} audio={voice()} onClose={()=>{}} /></Provider>);
+  fireEvent.click(screen.getByRole('button',{name:'Meet the Camp master scholar',exact:true}));expect(screen.getByText('Sufyan, Camp master scholar')).toBeTruthy();expect(store.getState().oasisJourney.campDeparture).toEqual(before);expect(store.getState().oasisJourney.campaign.pages).toHaveLength(4);expect(store.getState().opening.facts.campMasterPassed).toBeUndefined();
+ });
+
  it('offers the next taught word before an unlearned conversation',()=>{const {store}=mount('plan','blue','valley',voice(),false);expect(screen.getByRole('button',{name:'Learn council'})).toBeTruthy();expect(screen.queryByRole('button',{name:'Hear Aziza'})).toBeNull();expect(saved(store).heard).toBe(false);});
  for(const order of ['blue','green'])for(const last of ['hill','valley'])it(order+' '+last+' binds all 26 replies and three repetition ends to the current conversation',async()=>{
   let total=0,repeats=0;
