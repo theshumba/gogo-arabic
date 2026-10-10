@@ -1,6 +1,6 @@
 # Hearth Lane
 
-The third Mountain district plans tomorrow’s shared meal around two households’ stated wishes. One prefers breakfast before work and rest afterwards; the other prefers supper and a quiet morning. The kitchen later becomes available only in the evening. Ask for clarification, revise the shared plan and preserve the quiet-morning request. A new circumstance does not erase a person’s earlier account.
+The third Mountain district plans tomorrow’s shared meal around two households’ stated wishes. One prefers breakfast or lunch before work and rest afterwards; the other prefers supper and a quiet morning. The kitchen later becomes available only in the evening. Ask for clarification, revise the shared plan and preserve the quiet-morning request. A new circumstance does not erase a person’s earlier account.
 
 Six connected places have different purposes:
 

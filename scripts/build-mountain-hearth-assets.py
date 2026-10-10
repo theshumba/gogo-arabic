@@ -17,7 +17,7 @@ def generate(data,art_root):
         def line(b,t,width=1):d.line(b,fill=p[t],width=width)
         def loaf(x,y,ww=20,hh=10):
             d.ellipse((x,y,x+ww,y+hh),fill=p['woodLight'],outline=p['woodInk'])
-            for dx in [5,10,15]:line((x+dx,y+2,x+dx-2,y+hh-2),'woodGrain')
+            for dx in range(5,ww-1,5):line((x+dx,y+2,x+dx-2,y+hh-2),'woodGrain')
         def bowl(x,y,ww=22,hh=12,fill='clothWhite'):
             d.ellipse((x,y+3,x+ww,y+hh),fill=p['stoneShade'],outline=p['woodInk']);d.ellipse((x,y,x+ww,y+7),fill=p[fill],outline=p['woodInk']);line((x+3,y+2,x+ww-3,y+2),'stoneLight')
         def bench(top=15):
@@ -52,26 +52,31 @@ def generate(data,art_root):
                 x,y=slot['x'],slot['y'];surface=meta['surface']
                 assert x-6>=surface['x'] and x+9<=surface['x']+surface['w'] and y-6>=surface['y'] and y+5<=surface['y']+surface['h']
                 d.ellipse((x-6,y-6,x+6,y+5),fill=p['clothWhite'],outline=p['woodInk']);d.ellipse((x-3,y-3,x+3,y+2),outline=p['clothBlue']);line((x+9,y-5,x+9,y+4),'woodGrain')
-        elif name=='hearth':
+        elif name in ['hearth','hearth-idle']:
             box((5,9,w-6,h-4),'stoneShade','stoneInk');box((10,3,w-11,11),'stone','stoneInk')
             for y in [17,25,33,41,49]:line((7,y,w-8,y),'stoneInk');line((9,y+1,w-10,y+1),'stoneLight')
             d.ellipse((15,23,w-16,h-8),fill=p['woodInk'],outline=p['stoneLight']);box((16,40,w-17,h-8),'woodInk')
-            d.polygon([(23,52),(19,46),(27,38),(28,44),(35,35),(41,47),(37,52)],fill=p['clothRed'],outline=p['woodGrain']);d.polygon([(27,50),(27,45),(33,40),(36,49)],fill=p['woodLight'])
+            if name=='hearth':
+                d.polygon([(23,52),(19,46),(27,38),(28,44),(35,35),(41,47),(37,52)],fill=p['clothRed'],outline=p['woodGrain']);d.polygon([(27,50),(27,45),(33,40),(36,49)],fill=p['woodLight'])
             box((4,h-4,w-5,h-1),'stoneLight','stoneInk')
-        elif name in ['pantry-shelf','bread-rack']:
+        elif name in ['pantry-shelf','bread-rack','pantry-shelf-empty','bread-rack-empty']:
             box((3,3,w-4,h-1),'woodGrain','woodInk');box((6,6,w-7,h-5),'woodSide')
-            for y in [24,43,59]:
+            for y in [25,49]:
                 box((4,y,w-5,y+3),'woodTop','woodInk')
-                if name=='bread-rack':loaf(9,y-11,w-20,9)
-                else:
+                if name=='bread-rack':
+                    for x in [8,26]:loaf(x,y-11,12,9)
+                elif name=='pantry-shelf':
                     for x in [10,34]:bowl(x,y-11,18,10,'clothWhite')
-        elif name=='kneading-bench':
-            bench();bowl(8,16,17,8);d.ellipse((32,17,51,25),fill=p['woodLight'],outline=p['woodInk']);line((34,20,48,20),'clothWhite');line((31,12,55,12),'woodGrain',3)
-        elif name=='firewood-rack':
+        elif name in ['kneading-bench','kneading-empty','kneading-flour','kneading-dough']:
+            bench()
+            if name in ['kneading-bench','kneading-flour']:bowl(8,16,17,8)
+            if name in ['kneading-bench','kneading-dough']:d.ellipse((32,17,51,25),fill=p['woodLight'],outline=p['woodInk']);line((34,20,48,20),'clothWhite')
+            line((31,12,55,12),'woodGrain',3)
+        elif name in ['firewood-rack','firewood-rack-empty']:
             for x in [3,w-7]:box((x,5,x+3,h-1),'woodGrain','woodInk')
             box((2,h-8,w-3,h-5),'woodSide','woodInk')
-            for y in [9,16,23]:
-                box((7,y,w-8,y+5),'woodGrain','woodInk');line((10,y+2,w-12,y+2),'woodLight')
+            if name=='firewood-rack':
+                for y in [9,16,23]:box((7,y,w-8,y+5),'woodGrain','woodInk');line((10,y+2,w-12,y+2),'woodLight')
         elif name=='terrace-rail':
             for x in [3,29,57]:box((x,4,x+3,h-1),'woodGrain','woodInk')
             for y in [3,15]:box((1,y,w-2,y+3),'woodTop','woodInk');line((3,y+1,w-4,y+1),'woodLight')
@@ -87,15 +92,26 @@ def generate(data,art_root):
             else:line((6,7,24,7),'clothBlue');line((6,12,20,12),'woodGrain');line((6,17,24,17),'grassShade')
         elif name=='tablecloth':
             box((1,3,w-2,h-3),'clothWhite','woodInk');line((4,6,w-5,6),'clothBlue');line((4,h-6,w-5,h-6),'clothBlue')
-        elif name in ['portion-tray','held-tray']:
+        elif name in ['portion-tray','tray-empty','held-tray','held-tray-empty','held-tray-1','held-tray-2','held-tray-3']:
             box((0,h//2,w-1,h-2),'woodTop','woodInk');line((2,h-3,w-3,h-3),'woodLight')
-            if name=='held-tray':
-                for x in [2,9]:bowl(x,2,4,5,'clothBlue')
-            else:
-                for x in [3,11,19]:bowl(x,6,7,7,'clothBlue')
-        elif name=='pot':
+            count=4 if name in ['portion-tray','held-tray'] else int(name[-1]) if name[-1].isdigit() else 0
+            for x,y in ([(2,1),(9,1),(2,5),(9,5)] if name.startswith('held') else [(3,4),(19,4),(3,10),(19,10)])[:count]:bowl(x,y,4 if name.startswith('held') else 8,4 if name.startswith('held') else 7,'clothBlue')
+        elif name in ['held-ingredients','held-flour','held-dough','held-bread','held-pot']:
+            if name=='held-ingredients':
+                for x,y in [(1,1),(9,1),(1,6),(9,6)]:bowl(x,y,5,4)
+            elif name=='held-flour':bowl(2,1,11,9)
+            elif name=='held-dough':d.ellipse((1,3,14,10),fill=p['woodLight'],outline=p['woodInk']);line((4,6,10,5),'clothWhite')
+            elif name=='held-bread':
+                for x,y in [(1,1),(9,1),(1,6),(9,6)]:loaf(x,y,5,4)
+            else:d.ellipse((2,2,13,10),fill=p['stoneShade'],outline=p['woodInk']);d.ellipse((2,1,13,5),fill=p['stone'],outline=p['woodInk']);line((0,5,2,5),'woodInk');line((13,5,15,5),'woodInk')
+        elif name in ['pot','pot-cooked']:
             d.ellipse((6,7,26,22),fill=p['stoneShade'],outline=p['woodInk']);d.ellipse((5,5,27,12),fill=p['stone'],outline=p['woodInk']);line((8,8,24,8),'stoneLight');d.arc((0,8,10,17),90,270,fill=p['woodInk'],width=2);d.arc((22,8,31,17),270,90,fill=p['woodInk'],width=2)
-        elif name=='flour-bowl':bowl(4,6,24,14)
+            if name=='pot-cooked':d.ellipse((8,6,24,11),fill=p['grass'],outline=p['woodInk']);line((11,8,20,8),'woodLight')
+        elif name in ['flour-bowl','flour-bowl-half']:
+            bowl(4,6,24,14,'clothWhite' if name=='flour-bowl' else 'stoneShade')
+            if name=='flour-bowl-half':d.ellipse((7,9,25,13),fill=p['clothWhite'],outline=p['woodInk'])
+        elif name=='serving':
+            bowl(0,3,9,7,'grass');loaf(10,2,5,6)
         elif name=='dough':
             d.ellipse((3,9,28,20),fill=p['woodLight'],outline=p['woodInk']);line((9,13,16,11,23,14),'clothWhite')
         elif name=='bread':loaf(4,7,24,13)

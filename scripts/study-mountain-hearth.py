@@ -44,6 +44,16 @@ def main(result_path=None,output='docs/stills-mountain-hearth-study'):
             im=Image.open(art/(key+'.png')).convert('RGBA');assert im.size==(meta['w'],meta['h']) and im.getbbox(),key
     changed=[p for p,s in protected.items() if not (ROOT/p).is_file() or sha(ROOT/p)!=s];assert not changed,changed
     proof={'constructionOnly':True,'registeredMapsUnchanged':result['registeredMaps'],'maps':len(data['maps']),'states':len(states),'renderedViews':len(screens),'castRows':len(rows),'preservedCastRows':base_rows,'originalArtEntries':sum(k.startswith('hearth-') for k in data['assets']),'constructionChecks':result['constructionChecks'],'protectedFiles':len(protected),'protectedChanged':changed,'runtimeWordsVoicesTrialsPagesAdded':0,'humanOwnerLanguageReview':'pending','releaseReady':False}
+    if 'workEvidence' in result:
+        work=result['workEvidence']
+        for path,digest in work['sourceHashes'].items():assert sha(ROOT/path)==digest,path
+        proof['sourceWorkOnly']=True
+        proof['workBranches']=[{k:(len(v) if k in ('events','snapshots') else v) for k,v in branch.items()} for branch in work['branches']]
+        proof['sourceWorkStates']=[name for name,state in states.items() if state.get('sourceWorkOnly')]
+        proof['mainSaveCodecRegistration']=work['mainSaveCodecRegistration']
+        proof['normalBrowserJourneys']=work['normalBrowserJourneys']
+        proof['publicBrowserJourneys']=work['publicBrowserJourneys']
+        proof['workSourceHashes']=work['sourceHashes']
     paths=['src/data/oasis/mountainHearthPlaces.js','scripts/mountain-hearth-construction.mjs','scripts/build-mountain-hearth-assets.py','scripts/study-mountain-hearth.py','docs/stills/sprites.py','docs/stills/opening.py','src/data/opening/placements.js']
     proof['sourceHashes']={p:sha(ROOT/p) for p in paths}
     (out/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(out/'protected-hashes.json').write_text(json.dumps(protected,indent=2)+'\n');print(json.dumps(proof))

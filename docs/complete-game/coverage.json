@@ -1107,7 +1107,7 @@
         }
       },
       "nativeHearthPreparation": {
-        "status": "Six unregistered native source places and six cast variants rendered/inspected. Finite work/story/learning/player integration pending.",
+        "status": "Six unregistered native places and finite conserved meal/bread work. Changing story/curriculum/player/public-save integration pending.",
         "contentDraft": "docs/complete-game/mountain-hearth-content-draft.json",
         "brief": "docs/complete-game/mountain-hearth-next-addition.md",
         "newNounCandidates": 24,
@@ -1123,13 +1123,13 @@
         },
         "places": 6,
         "cast": 6,
-        "originalArtEntries": 25,
-        "isolatedStates": 8,
-        "isolatedViews": 38,
-        "inspectedCurrentPhoneViews": 8,
+        "originalArtEntries": 45,
+        "isolatedStates": 25,
+        "isolatedViews": 106,
+        "inspectedCurrentPhoneViews": 13,
         "registeredMapsUnchanged": 200,
         "earlierCastRowsUnchanged": 186,
-        "protectedFilesUnchanged": 9638,
+        "protectedFilesUnchanged": 9722,
         "constructionChecks": {
           "reachablePurposes": 45,
           "checkedDoors": 13,
@@ -1137,7 +1137,13 @@
           "allSixPlacesConnected": true
         },
         "evidence": "docs/complete-game/mountain-hearth-construction-evidence.json",
-        "next": "Build bounded conserved meal and bread work from actual same-profile Court parents, then changing conversations/curriculum/saves, player/audio/demo integration and all three normal/public journeys."
+        "next": "Connect changing household conversations and sourced curriculum to this bounded work, then strict normal/public saves, audio/player/demo integration and all three actual normal journeys.",
+        "workBranches": 12,
+        "workLeafRestores": 480,
+        "normalBrowserJourneys": 0,
+        "publicBrowserJourneys": 0,
+        "mainSaveCodecRegistration": false,
+        "workEvidence": "docs/complete-game/mountain-hearth-work-evidence.json"
       }
     },
     {

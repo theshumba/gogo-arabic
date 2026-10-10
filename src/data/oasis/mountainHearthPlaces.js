@@ -8,6 +8,7 @@ export const MOUNTAIN_HEARTH_MEAL_TABLE={surface:{x:4,y:7,w:88,h:28},portionSlot
 export const MOUNTAIN_HEARTH_ART=Object.fromEntries([
  ['kitchen-front',144,112],['pantry-front',96,96],['bakery-front',128,112],['hearth',64,64],['pantry-shelf',64,64],['kneading-bench',64,48],['bread-rack',48,64],['firewood-rack',48,32],['terrace-rail',64,32],['meal-table',96,64],['meal-awning',96,48],
  ['meal-plan',32,24],['changed-plan',32,24],['portion-ledger',32,24],['bakery-note',32,24],['terrace-account',32,24],['tablecloth',32,24],['portion-tray',32,24],['pot',32,24],['flour-bowl',32,24],['dough',32,24],['bread',32,24],['plate',16,16],['spoon',16,16],['held-tray',16,12],
+ ['pantry-shelf-empty',64,64],['bread-rack-empty',48,64],['kneading-empty',64,48],['kneading-flour',64,48],['kneading-dough',64,48],['tray-empty',32,24],['held-tray-empty',16,12],['held-ingredients',16,12],['held-pot',16,12],['held-flour',16,12],['held-dough',16,12],['held-bread',16,12],['serving',16,12],['pot-cooked',32,24],['held-tray-1',16,12],['held-tray-2',16,12],['held-tray-3',16,12],['firewood-rack-empty',48,32],['flour-bowl-half',32,24],['hearth-idle',64,64],
 ].map(([id,w,h])=>['hearth-'+id,{w,h,original:'scripts/build-mountain-hearth-assets.py'}]));
 Object.assign(MOUNTAIN_HEARTH_ART['hearth-meal-table'],MOUNTAIN_HEARTH_MEAL_TABLE);
 const person=(id,x,y,activity,dir='down')=>({id,x,y,dir,activity});
@@ -27,14 +28,14 @@ export const MOUNTAIN_HEARTH_SPACES={
   exit('hearth-lane-court-return',43,56,'healercourt',76,34,'left'),exit('hearth-lane-family-path',4,32,'hearthcourtyard',65,28,'left'),exit('hearth-lane-terrace-path',83,32,'hearthterrace',6,28,'right'),
  ],people:[person('hearthnaylaorganiser',43,35,'hearth-organiser','left')]},
  hearthkitchen:room('hearthkitchen',36,28,[
-  art('hearth-kitchen-cooking-place','hearth-hearth',6,8,4,2,{activity:'hearth-cooking-place'}),art('hearth-kitchen-firewood','hearth-firewood-rack',5,13,3,1),
+  art('hearth-kitchen-cooking-place','hearth-hearth-idle',6,8,4,2,{activity:'hearth-cooking-place',potSupport:{x:16,y:-19,w:32,h:24}}),art('hearth-kitchen-firewood','hearth-firewood-rack',5,13,3,1),
   ...cards('hearth-kitchen-pot',11,9,'hearth-pot','hearth-pot-support'),...cards('hearth-kitchen-plan',24,8,'hearth-changed-plan','hearth-meal-reading'),
   art('hearth-kitchen-meal-table','hearth-meal-table',14,14,6,2,{activity:'hearth-serving-place',...MOUNTAIN_HEARTH_MEAL_TABLE,look:'Four empty settings share one supported table. Serving has not happened yet.'}),
-  ...cards('hearth-kitchen-tray',25,14,'hearth-portion-tray','hearth-serving-tray'),...study('hearthkitchen',7,20),art('hearth-kitchen-rest-bench','ridge-arrival-bench',24,20,3,1,{activity:'hearth-rest'}),door('hearth-kitchen-return',18,25,'hearthlane',37,23),
+  ...cards('hearth-kitchen-tray',25,14,'hearth-tray-empty','hearth-serving-tray'),...study('hearthkitchen',7,20),art('hearth-kitchen-rest-bench','ridge-arrival-bench',24,20,3,1,{activity:'hearth-rest'}),door('hearth-kitchen-return',18,25,'hearthlane',37,23),
  ],[person('hearthharuncook',10,11,'hearth-cook','right')]),
  hearthpantry:room('hearthpantry',28,24,[
   art('hearth-pantry-reserve-left','hearth-pantry-shelf',5,8,4,1),art('hearth-pantry-reserve-right','hearth-pantry-shelf',19,8,4,1),
-  ...cards('hearth-pantry-count',12,11,'hearth-portion-ledger','hearth-portion-reading'),...cards('hearth-pantry-batch',5,13,'hearth-portion-tray','hearth-measured-batch'),...study('hearthpantry',18,15),
+  ...cards('hearth-pantry-count',12,11,'hearth-portion-ledger','hearth-portion-reading'),...cards('hearth-pantry-batch',5,13,'hearth-portion-ledger','hearth-measured-batch'),...study('hearthpantry',18,15),
   door('hearth-pantry-return',14,21,'hearthlane',62,31),
  ],[person('hearthfawzikeeper',13,13,'hearth-pantry-keeper','up')]),
  hearthcourtyard:{name:MOUNTAIN_HEARTH_NAMES.hearthcourtyard,districtId:district,w:72,h:52,interior:false,floor:'mountain-stone',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:63,y:23,w:9,h:12},{x:29,y:43,w:12,h:9}],start:{x:34,y:29,dir:'up'},ground:paths(72,52,[[13,26,59,7],[31,16,7,36],[16,18,37,5],[15,19,7,21],[49,19,7,21]]),objects:[
@@ -45,7 +46,7 @@ export const MOUNTAIN_HEARTH_SPACES={
   exit('hearth-family-lane-return',67,28,'hearthlane',7,32,'right'),exit('hearth-family-terrace-path',34,48,'hearthterrace',38,7,'down'),
  ],people:[person('hearthsalwahousehold',34,27,'hearth-first-household','left')]},
  hearthbakery:room('hearthbakery',32,28,[
-  art('hearth-bakery-oven','hearth-hearth',6,8,4,2,{activity:'hearth-baking-place'}),art('hearth-bakery-kneading','hearth-kneading-bench',15,12,4,2,{activity:'hearth-kneading-place'}),art('hearth-bakery-output','hearth-bread-rack',24,10,3,1,{activity:'hearth-bread-output'}),
+  art('hearth-bakery-oven','hearth-hearth-idle',6,8,4,2,{activity:'hearth-baking-place'}),art('hearth-bakery-firewood','hearth-firewood-rack',5,13,3,1),art('hearth-bakery-kneading','hearth-kneading-empty',15,12,4,2,{activity:'hearth-kneading-place'}),art('hearth-bakery-output','hearth-bread-rack-empty',24,10,3,1,{activity:'hearth-bread-output'}),
   ...cards('hearth-bakery-flour',11,9,'hearth-flour-bowl','hearth-flour-stock'),...cards('hearth-bakery-promise',21,16,'hearth-bakery-note','hearth-bakery-reading'),...study('hearthbakery',7,20),
   art('hearth-bakery-rest-bench','ridge-arrival-bench',24,21,3,1,{activity:'hearth-rest'}),door('hearth-bakery-return',16,25,'hearthlane',21,43),
  ],[person('hearthrashidbaker',17,15,'hearth-second-household','up')]),
