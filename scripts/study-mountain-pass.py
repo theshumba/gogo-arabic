@@ -65,6 +65,15 @@ def main(result_path=None,output='docs/stills-mountain-pass-study'):
         for key in ('registeredDistrictDefinitions','districtCoreWords','districtRegionalWords','pendingReviewModelDrafts','sourceDemoChapters','sourceDemoSkips','mainSaveCodecExercisedByThisSourceRun','normalBrowserJourneys','publicBrowserJourneys'):
             proof[key]=source[key]
         proof['storySourceHashes']=source['sourceHashes']
+    if 'storyEvidence' in result:
+        story=result['storyEvidence']
+        for path,digest in story['sourceHashes'].items():assert sha(ROOT/path)==digest,path
+        proof['sourceStoryOnly']=True
+        proof['storyBranches']=story['branches']
+        proof['storySourceHashes']=story['sourceHashes']
+        proof['storyStates']=[name for name,state in states.items() if state.get('sourceStoryOnly')]
+        proof['mainSaveCodecRegistration']=False
+        proof['normalBrowserJourneys']=proof['publicBrowserJourneys']=0
     paths=['src/data/oasis/mountainPassPlaces.js','scripts/mountain-pass-construction.mjs','scripts/build-mountain-pass-assets.py','scripts/study-mountain-pass.py','docs/stills/sprites.py','docs/stills/opening.py','src/data/opening/placements.js']
     proof['sourceHashes']={p:sha(ROOT/p) for p in paths}
     (out/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(out/'protected-hashes.json').write_text(json.dumps(protected,indent=2)+'\n');print(json.dumps(proof))

@@ -5,5 +5,9 @@ import {GROVE_NUMBERS} from '../oasis/groveCurriculum.js';
 export function taughtOpeningDistractors(opening,id,modality){
  if(!WORDS[id]||!['read','listen'].includes(modality))return [];
  const pool=WORDS[id].quantity?GROVE_NUMBERS:FIRST_WORDS[id]?Object.keys(FIRST_WORDS):Object.keys(WORDS).filter(other=>!WORDS[other].quantity);
- return pool.filter(other=>other!==id&&WORDS[other].icon!==WORDS[id].icon&&opening.words?.[other]?.taughtAt&&opening.words[other].modalities?.[modality]?.taughtAt);
+ const label=other=>String(WORDS[other][modality==='listen'?'en':'ar']).normalize('NFKC').trim().toLowerCase(),seen=new Set([label(id)]);
+ return pool.filter(other=>{
+  if(other===id||WORDS[other].icon===WORDS[id].icon||!opening.words?.[other]?.taughtAt||!opening.words[other].modalities?.[modality]?.taughtAt||seen.has(label(other)))return false;
+  seen.add(label(other));return true;
+ });
 }

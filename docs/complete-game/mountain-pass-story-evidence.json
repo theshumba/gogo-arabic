@@ -1,0 +1,344 @@
+{
+  "status": "Unregistered canonical conversations and measured guide rehearsal over two accepted Shelter source parents. Live teaching, media, public saves and demo remain pending.",
+  "sourceOnly": true,
+  "maps": 6,
+  "originalArtEntries": 20,
+  "newSourceCastRows": 6,
+  "earlierRegisteredCastRowsPreserved": 204,
+  "branches": [
+    {
+      "profile": "reader",
+      "route": "shelter-first",
+      "variant": "wrong-time",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 850,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "shelter-first",
+        "stops": [
+          "shelter",
+          "station",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "reader",
+      "route": "shelter-first",
+      "variant": "wrong-need",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 850,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "shelter-first",
+        "stops": [
+          "shelter",
+          "station",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "reader",
+      "route": "station-first",
+      "variant": "wrong-time",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 783,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "station-first",
+        "stops": [
+          "station",
+          "shelter",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "reader",
+      "route": "station-first",
+      "variant": "wrong-need",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 783,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "station-first",
+        "stops": [
+          "station",
+          "shelter",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "letters",
+      "route": "shelter-first",
+      "variant": "wrong-time",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 850,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "shelter-first",
+        "stops": [
+          "shelter",
+          "station",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "letters",
+      "route": "shelter-first",
+      "variant": "wrong-need",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 850,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "shelter-first",
+        "stops": [
+          "shelter",
+          "station",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "letters",
+      "route": "station-first",
+      "variant": "wrong-time",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 783,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "station-first",
+        "stops": [
+          "station",
+          "shelter",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    },
+    {
+      "profile": "letters",
+      "route": "station-first",
+      "variant": "wrong-need",
+      "weatherVariant": "east-wet",
+      "shelterVariant": "sami-quiet",
+      "talks": 17,
+      "correctReplies": 47,
+      "wrongRecoveries": 3,
+      "repetitions": 3,
+      "familiarWrites": 2,
+      "events": 783,
+      "storyJSONRestores": 36,
+      "readings": 4,
+      "returns": 6,
+      "ledger": {
+        "route": "station-first",
+        "stops": [
+          "station",
+          "shelter",
+          "pass"
+        ],
+        "earlierRetellingRetained": true,
+        "correctedRetelling": true,
+        "conditionalPlan": true,
+        "reported": true,
+        "routeBook": "guide"
+      },
+      "sourceFixtures": "Actual same-profile accepted Shelter parent. Player approaches, model/hear/replay callbacks and 39 unregistered read-teaching records are explicit source fixtures. Real bounded conversations and measured NativeGridWalker guide movement earn all work flags. No live lesson, voice playback, browser journey, public save codec, trial or page is inferred."
+    }
+  ],
+  "actualSourceParentHashes": {
+    "reader": "98f6547be096e6385a9807656f98537848b2719fd9dfd4565e355785a996720e",
+    "letters": "79363f6c50e41d3a4b49ec9e26f598b71869cb969652b73f4dbed4463fd7c15d"
+  },
+  "acceptedSourceEvents": 6532,
+  "wholeStoryJSONRestores": 288,
+  "exactSourceNounCandidates": 39,
+  "coreWords": 20,
+  "regionalStudyUnion": 63,
+  "pendingNativeModelDrafts": 106,
+  "originalPassModelDrafts": 75,
+  "familiarModelsWithEarlierProvenance": 31,
+  "sourceStates": 88,
+  "renderedViews": 358,
+  "protectedFilesUnchanged": 13021,
+  "inspectedCurrentViews": {
+    "docs/stills-mountain-pass-story/png/reader-shelter-first-wrong-time-correction-phone.png": "fbeffa9c5ea4b0bc04b841b2692d12d13815ee7c3835b9a09482355469c352bd",
+    "docs/stills-mountain-pass-story/png/reader-shelter-first-wrong-time-retelling-phone.png": "77b548206fbefc297365b4a96a9ad57afa1f2f4f7902a990bf9ba83169fed733",
+    "docs/stills-mountain-pass-story/png/reader-station-first-wrong-need-checked-station-phone.png": "dbda97eda0d635088a93ff1114682f171d17aee70e7cedae4519ca526b416325",
+    "docs/stills-mountain-pass-story/png/reader-shelter-first-wrong-time-checked-shelter-phone.png": "710771c4f6abc1061b1580d2158d2a6ce1264cb8e9506ffcb3066a23611ac982",
+    "docs/stills-mountain-pass-story/png/reader-shelter-first-wrong-time-council-phone.png": "e57ad06feb072c243b3e6c15c09713e85c2fef6cb03f445a07ee35e9bcaa1b34",
+    "docs/stills-mountain-pass-story/png/reader-shelter-first-wrong-time-report-phone.png": "23f988b58c7107248a8b8b7f57f3d44ae8145e7852ff483252d0f72dec7c13d4"
+  },
+  "inspectionNotes": [
+    "The earlier retelling remains visible while the corrected card is absent before correction. Both cards have supports after correction.",
+    "The route book stays with the guide at the court report. The station check view places the departing guide partly at the camera edge.",
+    "The shelter card approach retains the existing eight-pixel vertical cast overhang. No owner scene approval is inferred."
+  ],
+  "sourceHashes": {
+    "src/data/oasis/mountainPass.js": "86fe12aa54cd6d7683d1e8dfca202a210689c38f1a6ad052898576e365d6b015",
+    "src/data/oasis/mountainPassCommands.js": "e0bfa646ea4e1b32389dd933c6c4487ba34bf191d0a05662f54231ccecdcf8f3",
+    "src/data/oasis/mountainPassLines.js": "9e42024ef2199bca2a2767315537686255cfbd8ba441ba1b3424b66a6301d240",
+    "src/data/oasis/mountainPassCurriculum.js": "0d5c1c40ce1c8b5d5f9c732c3be6734a56791965f652d78a756018a12ec454e9",
+    "src/data/oasis/mountainPassPlaces.js": "565c5559345ccec4ab968d9cd7b52e7751d58395ad63439cd69f9cb773687855",
+    "src/data/oasis/mountainPassWork.js": "ca54f4f3f654d8e450d0b42e236fdfef0aca756498d3a7ba74f67734b8baffda",
+    "src/data/oasis/mountainPassWorkCommands.js": "28ad41107001dbbdea67bc48a75c732e1c424ca91398121bd260fd80ee69eb97",
+    "src/data/oasis/mountainPassProjection.js": "47b70231f47879d42c8ef6358f987b6f3b4e0b893e5f669faea73596242a5f45",
+    "src/game/systems/MountainPassGuide.js": "2ab648ced2e4d67a6148c805404831137218399a0409583c2649cb82a16b1d90",
+    "src/game/systems/NativeGridWalker.js": "a2e1f1b534de785981c888d34e0746b6c8a905a12b8a27b32e5c4593056d6fea",
+    "src/data/oasis/boundedNativeDialogue.js": "63fc888b6b67a910986a7fa4adcbbae7ffde525163b6fc3b833c250f91eaaeee",
+    "src/data/opening/questionChoices.js": "1d2a2c220396d7329c391ccb3d65a4671986d3b6da2f321595ad43ac11937fc4",
+    "src/data/opening/modelReply.js": "dcf0accf07481346c5a3ad7e8630c21d700e034c043cd2a9a7fb998465b1f839",
+    "scripts/mountain-pass-construction.mjs": "5f178e4574f3cd4bcdd3842ed8c98866db077fc8f06641a2dd2a0e32334d6273",
+    "scripts/mountain-pass-story-exercise.mjs": "2a7f7e29f2a6712edb90f7c131706c003dca244fa1caddd100d05ffabbded58b",
+    "scripts/verify-mountain-pass-story.mjs": "6cc7d119255415f6d051d2e71a5bb0a6899ae3b011c3c2a9d5ebca4db0002083",
+    "src/data/oasis/__tests__/mountainPassStory.test.js": "1eab27ad9d363a860b3afec37dd0688e618d58283c467c61f9eeab1dc67c93b8",
+    "scripts/build-mountain-pass-assets.py": "6538b06f2d26fae4f12b6c013ac0c5157c466df9690b36671ca639c4d67af62f",
+    "scripts/study-mountain-pass.py": "c6639952a409114625a515cd134ba179bd03c16c97119ee5f055b47c939f1027",
+    "docs/stills/sprites.py": "6bb29002030b8e471dfc22122b75224a9e6f0935c7680aa1d71365534860c2c8",
+    "docs/stills/opening.py": "5eafc7e4f326fe032339c0a3aa105eb6be2a7d609df12b14c9fa4ab44cc940f5",
+    "src/data/opening/placements.js": "54649458115cc4c64b8f5583128b50e1093fac08c1e6d9740532b340b7e2a272",
+    "scripts/collect-mountain-pass-story.py": "65f6e5c8731890012c28a975af3ccb62195a1f201d51e77b3edc7714dc04e997"
+  },
+  "retainedProofHashes": {
+    ".local/complete-game-evidence/mountain-pass-story/result.json": "d15e88689c3481771658c6e501dfc3a50707bc6fef99742dbdd4da371aa0107a",
+    "docs/stills-mountain-pass-story/construction.json": "3de9248bb35cbf2a103b315ca8ce108c1b33037f3401e208bce1fc5561b8cba6",
+    ".local/complete-game-evidence/mountain-pass-story/reader-shelter-first-wrong-time.json": "84ca2a95637091d5e1e3ae8a51290e1e8e80a665345aaa2827d67dda1458ba23",
+    ".local/complete-game-evidence/mountain-pass-story/reader-shelter-first-wrong-need.json": "7249e95015da850d58d9a0726d036f1834e8859b7ed20f543a31ed84eb13a533",
+    ".local/complete-game-evidence/mountain-pass-story/reader-station-first-wrong-time.json": "6319369adc275819e4ed21329837640e60d46770ed35a1a8fc9585383ef1b76d",
+    ".local/complete-game-evidence/mountain-pass-story/reader-station-first-wrong-need.json": "8abab568641e9ef3c45dfbdb31e488e41a59a1c8193c9f65640ae680718318d6",
+    ".local/complete-game-evidence/mountain-pass-story/letters-shelter-first-wrong-time.json": "4596975aa824d754bd1878e58b62232b37c721f28abc7140091e219e104ae6ef",
+    ".local/complete-game-evidence/mountain-pass-story/letters-shelter-first-wrong-need.json": "82b1da9e5fec63edd491d1ebfb6e283427838a1e7e29306f91858edb7c0d7434",
+    ".local/complete-game-evidence/mountain-pass-story/letters-station-first-wrong-time.json": "3a6130b828a8aaed0d2d7226505584cbb0168eaf525cda5c176a1e27af71925a",
+    ".local/complete-game-evidence/mountain-pass-story/letters-station-first-wrong-need.json": "4763cfc479f0df954afbe6bd9ef675d138326f4db67fce5771815dcdd1a4574f",
+    ".local/complete-game-evidence/mountain-pass-story-tests-corrected-fixture.json": "9a43c57bfe6ae9b0bf7caf58226267378126814dabefc43645324865fd2fa9a2",
+    ".local/complete-game-evidence/distinct-question-choices-tests.json": "ce0addfed932259ade87b75b3551ab6ca5f33296acd552cd9900b4c28b01101b",
+    ".local/complete-game-evidence/distinct-question-existing-contract-tests.json": "8a81301a637a71e7f974e07f4c6c97ff22603056476cf895f5abe099117885c5"
+  },
+  "focusedTests": {
+    "passed": 44,
+    "failed": 0,
+    "includesSourceStoryTests": 24,
+    "includesExistingPassWorkTests": 14,
+    "includesChoiceHelperAndComponentTests": 6
+  },
+  "existingTaughtOnlyChoiceContractTests": {
+    "passed": 5,
+    "failed": 0
+  },
+  "listeningChoiceFix": "Visible answer labels are unique within taught/practised candidates. Exact meanings are preserved, including the two different words labelled condition.",
+  "mainSaveCodecRegistration": false,
+  "registeredWordsVoicesTrialsPagesAdded": 0,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "acceptedDistricts": 34,
+  "acceptedPages": 5,
+  "pending": [
+    "Shelter beginner retry after duplicated listening-label failure, fresh reader/letters and compiled proofs on the repaired shared choice source, and actual Camp returns",
+    "Pass teaching, isolated development audio, strict trial and root/public save registration",
+    "Pass demo chapter/skip/travel/reset support and actual same-profile normal/public journeys",
+    "Qualified/native Arabic and voices, owner scene judgement and learner/device/offline/duration/retention/transfer evidence",
+    "Sixth Mountain scholar/page and every later campaign/post-story/optional/continuing-life/full-game requirement"
+  ],
+  "releaseReady": false
+}
