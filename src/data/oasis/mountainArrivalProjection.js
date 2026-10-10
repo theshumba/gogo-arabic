@@ -15,3 +15,13 @@ export function projectMountainArrivalMap(map,work,baseMaps){
  }
  return {...map,people};
 }
+const arrivalArt=s=>({
+ 'ridge-lookout-weather-frame':'ridge-arrival-weather-'+s.weather,
+ 'ridge-guide-weather-frame':'ridge-arrival-weather-'+s.weather,
+ ...(s.reported?{'ridge-entry-rest-card':'ridge-arrival-rest-'+(s.destination==='shade'?'shade':'room'),'ridge-lodge-account-card':'ridge-arrival-rest-'+(s.destination==='shade'?'shade':'room')}:{}),
+});
+export function projectMountainArrivalStoryMap(map,s,baseMaps){
+ const projected=projectMountainArrivalMap(map,s?.work,baseMaps);if(!spaces[map?.id]||!s?.situation)return projected;
+ const replacements=arrivalArt(s);
+ return {...projected,sprites:projected.sprites.map(p=>replacements[p.objectId]?{...p,asset:replacements[p.objectId]}:p),interactions:projected.interactions.map(p=>replacements[p.id]?{...p,asset:replacements[p.id]}:p)};
+}

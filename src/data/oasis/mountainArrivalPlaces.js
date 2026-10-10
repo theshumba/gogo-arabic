@@ -16,6 +16,8 @@ export const MOUNTAIN_ARRIVAL_RETURNS={
 export const MOUNTAIN_ARRIVAL_ART=Object.fromEntries([
  ['cliff',48,48],['pine',32,64],['lodge-front',112,96],['guide-front',96,80],['stair',64,32],['bench',48,24],['covered-bench',48,24],['chair',24,32],['bed',32,48],['blanket',32,24],['cup',16,16],['body-sheet',32,24],['weather-frame',80,64],['rest-account',32,24],['condition-card',32,24],['feeling-card',32,24],['help-card',32,24],['heat-card',32,24],['cold-card',32,24],['fog-card',32,24],['snow-card',32,24],['step-card',32,24],['shelter-picture',32,24],['shade',96,64],['shade-post',16,48],['pine-planter',32,32],
 ].map(([id,w,h])=>['ridge-arrival-'+id,{w,h,original:'scripts/build-mountain-arrival-assets.py'}]));
+for(const id of ['body-foot','body-back','body-whole','body-knee','body-forearm','body-shoulder','rest-shade','rest-room'])MOUNTAIN_ARRIVAL_ART['ridge-arrival-'+id]={w:32,h:24,original:'scripts/build-mountain-arrival-assets.py'};
+for(const id of ['weather-wind','weather-fog'])MOUNTAIN_ARRIVAL_ART['ridge-arrival-'+id]={w:80,h:64,original:'scripts/build-mountain-arrival-assets.py'};
 const person=(id,x,y,activity,dir='down')=>({id,x,y,dir,activity});
 const paths=(w,h,rects)=>nativePaths(w,h,rects).map(r=>r.replaceAll('p','='));
 const card=(id,x,y,asset,activity,extra={})=>[table(id+'-table',x,y),item(id+'-card','ridge-arrival-'+asset,x,y,id+'-table',activity,extra)];
@@ -54,7 +56,7 @@ export const MOUNTAIN_ARRIVAL_SPACES={
   ...card('ridge-guide-condition',17,8,'condition-card','ridge-arrival-report'),...card('ridge-guide-step',8,13,'step-card','ridge-arrival-reading'),...card('ridge-guide-heat',17,13,'heat-card','ridge-arrival-reading'),...study('ridgeguidehouse',20,17),door('ridge-guide-return',13,20,'ridgesquare',28,29),
  ],[person('ridgemahirteacher',13,10,'ridge-arrival-trial','left')]),
  lowerlookout:{name:MOUNTAIN_ARRIVAL_NAMES.lowerlookout,districtId:district,w:68,h:48,interior:false,floor:'mountain-stone',boundaryStyle:'rocks',nativeGroundLayers:true,boundaryOpenings:[{x:28,y:0,w:10,h:11}],start:{x:32,y:27,dir:'down'},ground:paths(68,48,[[30,0,7,33],[19,22,31,8],[17,30,34,5]]),objects:[
-  ...cliff('ridge-lookout-parapet',19,31,10),art('ridge-lookout-weather-frame','ridge-arrival-weather-frame',28,23,5,1,{activity:'ridge-arrival-observation'}),
+  ...cliff('ridge-lookout-parapet',19,31,10),art('ridge-lookout-weather-frame','ridge-arrival-weather-frame',29,23,5,1,{activity:'ridge-arrival-observation'}),
   ...card('ridge-lookout-fog',19,24,'fog-card','ridge-arrival-compare'),...card('ridge-lookout-snow',41,24,'snow-card','ridge-arrival-compare'),...study('lowerlookout',20,34),art('ridge-lookout-rest-bench','ridge-arrival-bench',38,34,3,1,{activity:'ridge-arrival-rest'}),
   art('ridge-lookout-pine-west','ridge-arrival-pine',15,21,2,1),art('ridge-lookout-pine-east','ridge-arrival-pine',51,22,2,1),exit('ridge-lookout-square-return',33,4,'ridgesquare',35,46,'up'),
  ],people:[person('ridgelatifawatcher',35,27,'ridge-arrival-observation','left')]},

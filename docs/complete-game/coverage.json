@@ -596,18 +596,24 @@
       "humanLanguageReview": "not recorded",
       "humanSceneReview": "not inferred from source",
       "nativeArrivalSource": {
-        "status": "unregistered construction and guarded source work, not playable",
+        "status": "unregistered bounded source story/curriculum and strict additive save preparation, not playable",
         "places": 6,
         "cast": 6,
-        "originalArtEntries": 26,
+        "originalArtEntries": 36,
         "sourceProfileDestinationBranches": 6,
-        "isolatedViews": 170,
-        "inspectedCurrentViews": 10,
-        "protectedFilesUnchanged": 7554,
+        "isolatedViews": 234,
+        "inspectedCurrentViews": 7,
+        "protectedFilesUnchanged": 7772,
         "addedRuntimeWordsPlacesTrialsPages": 0,
         "qualifiedLanguageVoiceOwnerReview": "pending",
-        "evidence": "docs/complete-game/mountain-arrival-source-evidence.json",
-        "next": "bounded dialogue/source curriculum and strict parent saves, then demo/player/audio/trial and actual normal/public journeys"
+        "evidence": "docs/complete-game/mountain-arrival-story-save-evidence.json",
+        "next": "separate demo chapters/skips/reset, source teaching/trial guards, player/audio connection, then actual normal/public journeys",
+        "unregisteredDefinitions": 17,
+        "unregisteredCoreWords": 20,
+        "unregisteredRegionalWords": 27,
+        "unregisteredModelDrafts": 63,
+        "sourceRepliesPerProfileSituation": 26,
+        "sourceLeafSaveCodecRoundTrips": 144
       }
     },
     {

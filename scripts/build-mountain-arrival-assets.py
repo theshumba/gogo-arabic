@@ -51,11 +51,17 @@ def generate(data,art_root):
         elif name=='shade':
             d.polygon([(1,13),(15,3),(w-17,3),(w-2,13),(w-4,24),(3,24)],fill=p['clothBlue'],outline=p['woodInk'])
             for x in range(10,w-10,9):line((x,6,x-4,21),'clothWhite')
-        elif name=='weather-frame':
+        elif name in ['weather-frame','weather-wind','weather-fog']:
             box((4,1,w-5,h-15),'woodGrain','woodInk');box((7,4,w-8,h-19),'sky','woodInk')
             for x in [9,w-15]:box((x,h-15,x+5,h-1),'woodSide','woodInk')
-            cloud(12,10);line((42,11,66,11,61,8),'stoneInk');line((39,17,65,17,61,20),'stoneInk')
-            for y in [29,33,37]:line((13,y,65,y),'snow',2)
+            cloud(12,10)
+            if name!='weather-fog':line((42,11,66,11,61,8),'stoneInk');line((39,17,65,17,61,20),'stoneInk')
+            if name=='weather-frame':
+                for y in [29,33,37]:line((13,y,65,y),'snow',2)
+            else:
+                d.polygon([(27,44),(37,27),(44,27),(58,44)],fill=p['stoneLight'],outline=p['stoneInk'])
+                if name=='weather-fog':
+                    for y in [11,17,29,35,41]:line((12,y,66,y),'snow',2)
         elif name=='pine-planter':
             box((3,19,28,31),'stone','stoneInk');line((5,23,26,23),'stoneLight');box((14,11,17,19),'woodGrain')
             d.polygon([(16,1),(27,14),(20,12),(24,19),(7,19),(11,12),(4,14)],fill=p['grassShade'],outline=p['stoneInk'])
@@ -65,10 +71,14 @@ def generate(data,art_root):
             box((0,0,w-1,h-1),'clothWhite','woodInk')
             if name=='blanket':
                 box((3,4,w-4,h-4),'clothBlue','woodInk');line((6,9,w-7,9),'clothWhite');line((6,15,w-7,15),'clothWhite');line((9,6,9,h-6),'clothGreen');line((23,6,23,h-6),'clothGreen')
-            elif name=='body-sheet':
+            elif name=='body-sheet' or name.startswith('body-'):
                 # Rear cloth silhouette and limb markers, without facial features.
                 box((13,3,18,7),'clothBlue','woodInk');box((10,8,21,15),'clothBlue','woodInk');line((9,9,7,16),'woodInk',2);line((22,9,24,16),'woodInk',2);line((13,16,12,21),'woodInk',2);line((18,16,19,21),'woodInk',2)
-                for x,y in [(7,14),(10,9),(18,18),(12,21)]:box((x-1,y-1,x+1,y+1),'clothRed')
+                if name=='body-sheet':
+                    for x,y in [(7,14),(10,9),(18,18),(12,21)]:box((x-1,y-1,x+1,y+1),'clothRed')
+                elif name=='body-whole':d.rectangle((6,2,25,22),outline=p['clothRed'])
+                else:
+                    x,y={'body-foot':(12,21),'body-back':(16,11),'body-knee':(18,18),'body-forearm':(7,14),'body-shoulder':(10,9)}[name];box((x-1,y-1,x+1,y+1),'clothRed')
             elif name=='snow-card':
                 cloud(5,3)
                 for x in [7,16,25]:line((x,17,x,21),'stoneShade');line((x-2,19,x+2,19),'stoneShade')
@@ -82,6 +92,10 @@ def generate(data,art_root):
                 d.polygon([(3,10),(11,3),(19,10)],fill=p['roof'],outline=p['stoneInk']);box((5,11,17,21),'stoneLight','stoneInk');box((10,15,13,21),'woodInk');line((22,9,27,9),'clothBlue',2);line((21,13,28,13),'clothBlue',2)
             elif name=='rest-account':
                 box((4,5,12,9),'clothBlue','woodInk');box((18,5,26,9),'clothGreen','woodInk');line((5,14,25,14),'woodGrain');line((5,18,23,18),'woodGrain');line((13,7,16,7),'woodGrain')
+            elif name=='rest-shade':
+                d.polygon([(3,8),(8,3),(24,3),(29,8),(28,11),(4,11)],fill=p['clothBlue'],outline=p['woodInk']);line((5,11,5,22),'woodGrain',2);line((26,11,26,22),'woodGrain',2);box((8,14,23,18),'woodTop','woodInk')
+            elif name=='rest-room':
+                d.polygon([(3,10),(16,2),(29,10)],fill=p['roof'],outline=p['stoneInk']);box((5,11,26,22),'stoneLight','stoneInk');box((13,14,18,22),'woodSide','woodInk')
             elif name=='condition-card':
                 for y,tone in [(6,'clothBlue'),(14,'clothGreen')]:d.ellipse((4,y,9,y+5),fill=p[tone],outline=p['woodInk']);line((13,y+2,26,y+2),'woodGrain')
             elif name=='feeling-card':

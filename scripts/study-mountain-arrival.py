@@ -49,5 +49,8 @@ def main(result_path=None,output=None):
     if result.get('workEvidence'):
         proof.update(sourceWorkOnly=True,sourceBranches=len(result['workEvidence']['branches']),fixtures='Dialogue flags and saved player/following approaches are explicit source fixtures; real measured traveller movement, no browser learning or human outcome.')
         (OUT/'work-evidence.json').write_text(json.dumps(result['workEvidence'],ensure_ascii=False,indent=2)+'\n')
+    if result.get('sourceEvidence'):
+        proof.update(sourceStoryOnly=True,sourceBranches=len(result['sourceEvidence']['branches']),fixtures='New-word teaching/modality, model ends and saved player approaches are explicit source fixtures; no browser learning or played voice.')
+        (OUT/'source-evidence.json').write_text(json.dumps(result['sourceEvidence'],ensure_ascii=False,indent=2)+'\n')
     (OUT/'construction.json').write_text(json.dumps(proof,indent=2)+'\n');(OUT/'protected-hashes.json').write_text(json.dumps(baseline,indent=2)+'\n');print(json.dumps(proof))
 if __name__=='__main__':main()
