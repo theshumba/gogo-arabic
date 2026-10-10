@@ -1,0 +1,89 @@
+{
+  "sourceOnly": true,
+  "applied": false,
+  "actualBrowserAccepted": false,
+  "originalRuntimeUnchanged": true,
+  "originalSheetUnchanged": true,
+  "originalSheetSHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+  "originalRowCount": 217,
+  "helperInputs": [
+    {
+      "file": "src/data/oasis/nativePeopleAtlas.js",
+      "sha256": "623cf6dbf265b3c499d7177f83b0f58b275d418529001ff1404c351e57e7e8c0"
+    },
+    {
+      "file": "src/data/oasis/nativePeopleAtlasBaseline.json",
+      "sha256": "5630b70c560619d86ab4dfc90ef8f32b105d30c9b535519591464801f2571b5a"
+    }
+  ],
+  "derivedBridge": ".local/complete-game-evidence/native-people-atlas-registration/Boatyard/bridge-proposals.json",
+  "derivedBoatyardSceneSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41",
+  "transitions": [
+    {
+      "stage": "Travel",
+      "transition": ".local/complete-game-evidence/native-people-atlas-registration/Travel/stage.json",
+      "transitionSHA256": "08911ced3b8d342939929fcd941eee79b018b78854cf586154b198ae681749df",
+      "originalSceneSHA256": "9a853ca9c186f00445b0572d8a75f6b43fd9a30d933a592133b78195edcc4e0b",
+      "derivedSceneSHA256": "5dacf19f9ed7fb4bf046b702daea92be2a00b94e55efb79558658cd965d6c236",
+      "expectedCurrentSceneSHA256": "5adc9a3b9555e4aa70cb070c7bd7cdfa2eafbaac4a4299fb12d867fd24ce0f41"
+    },
+    {
+      "stage": "Islets",
+      "transition": ".local/complete-game-evidence/native-people-atlas-registration/Islets/stage.json",
+      "transitionSHA256": "2da426a854239669ca05923d800a6d1801cdfa6c1ecff70cf511f34696247ea2",
+      "originalSceneSHA256": "414db853c140a5fb8ff7cf1a4bfb2c770ba7ad4a9183cb430e8e52312d400d51",
+      "derivedSceneSHA256": "60770a8d386e8624f40b7650c12e2af1bc797caa9c3988fe7dc596c33a8b90d4",
+      "expectedCurrentSceneSHA256": "5dacf19f9ed7fb4bf046b702daea92be2a00b94e55efb79558658cd965d6c236"
+    },
+    {
+      "stage": "Deliveries",
+      "transition": ".local/complete-game-evidence/native-people-atlas-registration/Deliveries/stage.json",
+      "transitionSHA256": "af8143d706a1aa83a39bc8b9f16052d0cf9fc1c6caf866986ebb43c031c67fdc",
+      "originalSceneSHA256": "07f6fe81ef7aee4e9da6ee8a980e9ae11af99e5c2327c2eca20171916efd58ab",
+      "derivedSceneSHA256": "e988c227f96540eedb3628fb9d932249d32b841966172875b43132ba90bb344e",
+      "expectedCurrentSceneSHA256": "60770a8d386e8624f40b7650c12e2af1bc797caa9c3988fe7dc596c33a8b90d4"
+    },
+    {
+      "stage": "Voyage",
+      "transition": ".local/complete-game-evidence/native-people-atlas-registration/Voyage/stage.json",
+      "transitionSHA256": "073378883680265476b3d8264921a3309e483e6ddef17870ad4eed02059312b5",
+      "originalSceneSHA256": "136c96ec2b5014d3409806d51b616ee80032685a1cbbc7e638c09fbdf814930a",
+      "derivedSceneSHA256": "c851246180b4da40aa3c98bd3eeac3c640c71347a2846368e521e4335d444997",
+      "expectedCurrentSceneSHA256": "e988c227f96540eedb3628fb9d932249d32b841966172875b43132ba90bb344e"
+    },
+    {
+      "stage": "Scholar",
+      "transition": ".local/complete-game-evidence/native-people-atlas-registration/Scholar/stage.json",
+      "transitionSHA256": "4b988a1ee4388f242d3ebe124c094771cb27d7490695b92802182718c38d4838",
+      "originalSceneSHA256": "7fac89b59634ae82f1e57324c542d677ce6b114cd9e9ff56e033ff7ef7aaebfe",
+      "derivedSceneSHA256": "00b05a84835dd6720a96417126c9f687d8e38f691c629821989ca8d11dd56225",
+      "expectedCurrentSceneSHA256": "c851246180b4da40aa3c98bd3eeac3c640c71347a2846368e521e4335d444997"
+    }
+  ],
+  "actualGeneratedBoatyardSheet": {
+    "sourceOnly": true,
+    "applied": false,
+    "actualBrowserAccepted": false,
+    "candidateFilename": "people-cohort-223.png",
+    "candidatePath": ".local/complete-game-evidence/native-people-atlas-registration/Boatyard/art/people-cohort-223.png",
+    "candidateSHA256": "ba19f3146b7a0b3ae6352ce5d7ba6544745fcae653e8afac46d028e284e1a154",
+    "width": 256,
+    "height": 5352,
+    "originalRows": 217,
+    "candidateRows": 223,
+    "preservedOriginalFrames": 3472,
+    "originalRGBAExact": true,
+    "originalPNGUnchanged": true,
+    "originalPNG_SHA256": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "frozenCompilerBundleSHA256": "9a480dee5bb9f1e3bc6c56118151940e500834b3df20646b584845b666f18770"
+  },
+  "scopedSourceChecks": 6,
+  "legacyFrameChecks": 3472,
+  "sourceTestsReceipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/native-people-atlas-source-result.json",
+  "sourceTestsReceiptSHA256": "50991b6b4a8fdcd244c90727b7ef1f12673cdd12aac4a0c394d4909f30b704e5",
+  "originalRuntimeImportAdded": false,
+  "frozenTransitionsOverwritten": false,
+  "genuineWholeArrivalParentsRequiredBeforeBoatyardApplication": true,
+  "nativeOwnerReview": "pending",
+  "published": false
+}

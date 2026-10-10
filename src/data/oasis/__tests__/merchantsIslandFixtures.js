@@ -1,0 +1,12 @@
+// Structural test fixtures only. They never issue predecessor pages or an ending to a player.
+import {MERCHANTS_ISLAND_PAGES,MERCHANTS_ISLAND_READINGS} from '../merchantsIsland.js';
+import {MERCHANTS_ISLAND_TALK_WORDS} from '../merchantsIslandCurriculum.js';
+import {merchantsIslandDemoMoment,merchantsIslandDemoPose} from '../merchantsIslandDemo.js';
+import {MERCHANTS_ISLAND_SPACES} from '../merchantsIslandPlaces.js';
+import {nativeSpaceBlocked} from '../nativePlaceTools.js';
+import {merchantsIslandNear} from '../merchantsIslandCommands.js';
+import {merchantsIslandCommandAdapter} from '../merchantsIslandIntegration.js';
+export const merchantsIslandCampaignShapeFixture=()=>({pages:[...MERCHANTS_ISLAND_PAGES],ending:{id:'manuscript-ending',version:1,completed:true,pagesObserved:[...MERCHANTS_ISLAND_PAGES]}});
+export function merchantsIslandFixture(phase='idle',variant='dates-offer',profile='reader',demo=false){const state=merchantsIslandDemoMoment(phase,variant);if(!demo){state.demoSkips=[];state.replies=state.replies.map(r=>({...r,demo:false}));}const mode=profile==='beginner'?'listen':'read',ids=[...new Set([...Object.values(MERCHANTS_ISLAND_TALK_WORDS).flat(),...MERCHANTS_ISLAND_READINGS.flatMap(r=>r.words),'qumash','thaman'])],words=Object.fromEntries(ids.map(id=>[id,{taughtAt:1,primary:mode,context:'retained-earlier-fixture',modalities:{[mode]:{taughtAt:1,delayedRecallAt:99,retainedEarlierField:'exact'}}}]));return {sourceOnly:true,opening:{...merchantsIslandDemoPose(phase,variant),profile,words},demo:{opening:merchantsIslandDemoPose(phase,variant),profile},oasisJourney:{merchantsIsland:state,campaign:demo?{pages:[]}:merchantsIslandCampaignShapeFixture()},time:{isPaused:false}};}
+export function merchantsIslandMove(root,id,demo=false){for(const[map,space]of Object.entries(MERCHANTS_ISLAND_SPACES)){const actor=[...space.people,...space.objects].find(o=>o.id===id);if(!actor)continue;const o=demo?root.demo.opening:root.opening;o.map=map;for(let y=actor.y-1;y<=actor.y+(actor.h||1);y++)for(let x=actor.x-1;x<=actor.x+(actor.w||1);x++){if(nativeSpaceBlocked(space,x,y))continue;o.position={x,y,dir:'up'};if(merchantsIslandNear(root,id,demo))return;}throw new Error('No safe MerchantsIsland approach');}throw new Error('Unknown MerchantsIsland target');}
+export const merchantsIslandFire=(root,event,demo=false)=>merchantsIslandCommandAdapter(root,{...event,revision:event.revision??root.oasisJourney.merchantsIsland.revision},demo);

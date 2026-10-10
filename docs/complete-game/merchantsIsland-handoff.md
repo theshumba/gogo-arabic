@@ -1,0 +1,27 @@
+# Merchants’ Island, frozen isolated source handoff
+
+The exact approved maps are arrival-quay, market-square, contract-room, supply-store and departure-office under `merchants_island`. Nura, Mazin, Hiba, Adnan, Lina and Samira support a finite shared commission with changing quantities and local game days. Every person, price, quantity and model is authored fiction, with fully vowelled fusha/MSA drafts pending qualified/native review. No historical market or reconstruction is claimed.
+
+Both original offers remain: four game kilograms of dates for eight game dirhams on day two, or three marked cloth units for nine dirhams on day three. Retaining terms does not force acceptance. Hear every decision model before accepting, declining or requesting one reduced later commission. Fresh revision acknowledgment is required. Decline before settlement releases reservations without erasing the original or taking goods/currency. Native scale, stock and departure work retains its measured quantity and decision-history position, even after a later decline. The single settlement conserves eight date kilograms, six cloth units and 36 game dirhams across both participants. Campaign wallet, inventory, pages and word requirements do not change.
+
+Five three-turn conversations, clarification, four supported readings and six individual returns lead to discovery, brief optional rest and one finite follow-up question/answer about quantity or retaining the original day. Original terms, revision, decision, measured quantity and stock consequences remain visible. Beginners need no writing. Other profiles can optionally write only an already taught and correctly practised familiar reply. Support records no teaching, mastery, speaking or transfer evidence. Failed, cancelled, replaced, moved, stale, changed-profile and unmounted callbacks cannot advance.
+
+Zero new definitions are added. All 14 contextual words and maFirstHelp reuse exact registered definitions/models and canonical voices without aliases. Actual 567 imported WORDS and frozen banks/lexicons were examined. The owned package contains 57 files. All 581 earlier owned files remain byte-exact, and the concurrent root Coastal public driver matches its supplied3376858e receipt.
+
+All 348 scoped checks pass in eight files, with zero skips. Installed esbuild transforms parse 47 direct owned JavaScript/JSX files and five private candidates, without a production build. Actual shared compilation yields236 maps,223 cast rows and215 canonical cast keys privately. All32 physical targets, including11 bare support tables, route into the real scoped connected component across three profiles,28 projected presets and four revised/declined target scenarios. Safe table edges, displayed textures, native poses, reservations and carry guards are checked. Exact proposed leaf handlers run through installed Redux/Immer while preserving current shared-save validator output. Full registered store/persistence/player acceptance is pending.
+
+Private original art includes 53 native entries,60 compositions and eight held-prop direction poses. Five phone compositions and the four date carry directions were actually inspected. The production people sheet is unchanged. Changed scale/stock states and native14x9 held props are private source candidates; animation, player camera, native carry and human taste acceptance remain pending.
+
+File-only installed Majed generated 82 development clips, independently decoded as nonempty16-bit PCM. Fifteen exact canonical reuses independently decode, giving 97 bindings while preserving 1,816 earlier canonical rows. No generation process remains. No Firefox, speakers, paid/network synthesis or production media imports were used. Actual browser-ended evidence and native human voice review remain pending.
+
+Future normal/public helpers require genuine same-profile state, result, public export/backup and exit-zero receipts, eight distinct actually earned canonical pages and an actually played ending. All three missing-predecessor profiles reject before browser, network, listening or output. Source fixtures award no predecessor pages or ending. Genuine ending evidence remains unsatisfied.
+
+Minimal guarded application order:
+
+1. At a root idle checkpoint reject any23-pin or five-before-hash drift and review all candidate after hashes. These scripts apply nothing.
+2. Materialise reviewed native art/cast and exact canonical audio reuses. Keep Majed development-only; add no dictionary aliases or campaign requirements.
+3. Apply the additive journey/save and reducer leaf together, then placements/projection, then connected-screen routing and scene preload/camera/entry/carry guards.
+4. Add ordinary demo scope, preset/check/reset/selector and public backup/import/reset/isolation controls.
+5. Obtain genuine same-profile eight-page ending receipts, then allocate silent Firefox and complete all three normal/public journeys plus qualified/native/player/human/owner acceptance.
+
+Allowlist: `docs/complete-game/merchantsIsland-owned-files.json`. Hash receipt: `.local/merchantsIsland/ready-source-hashes.json`. Resources: `docs/complete-game/merchantsIsland-resources.json`. Retained failures cover the initial15 source checks, three stale callbacks, one premature disabled-control test click, empty sandbox PCM and the corrected owned allowlist update. Raw logs retain jsdom storage limitations; no browser persistence success is inferred. No shared/game/build/production/owner or earlier namespace writes, commits or publication occurred.

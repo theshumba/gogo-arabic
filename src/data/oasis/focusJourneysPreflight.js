@@ -1,0 +1,3 @@
+import {palaceEndingPrerequisites} from './palaceEndingCommands.js';
+import {PALACE_ENDING_PAGES,validatePalaceEnding,palaceEndingContract} from './palaceEnding.js';
+export function focusJourneysAvailable(root,{demo=false}={}){if(demo)return true;try{const s=validatePalaceEnding(root.oasisJourney?.palaceEnding),c=palaceEndingContract(s),stored=root.oasisJourney?.campaign?.ending;return Boolean(palaceEndingPrerequisites(root)&&s.phase==='complete'&&s.receipts.length===6&&s.receipts.every(r=>r.demo===false)&&c&&stored?.id===c.id&&stored.version===1&&stored.completed===true&&Array.isArray(stored.pagesObserved)&&stored.pagesObserved.length===8&&stored.pagesObserved.every((id,i)=>id===PALACE_ENDING_PAGES[i]));}catch{return false;}}

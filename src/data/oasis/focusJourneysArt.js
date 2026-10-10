@@ -1,0 +1,1 @@
+export const FOCUS_JOURNEYS_ART=Object.fromEntries(['source','pair','reading','carry'].map(id=>['focusJourneys-'+id,{w:id==='carry'?12:24,h:id==='carry'?9:12,original:'scripts/focusJourneysArt.py'}]));

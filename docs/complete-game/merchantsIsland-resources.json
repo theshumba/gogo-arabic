@@ -1,0 +1,304 @@
+{
+  "version": 1,
+  "destination": "merchants_island",
+  "sourceNamespace": "merchantsIsland",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "frozen-isolated-source-preparation-pending-root-integration-player-qualified-native-human-and-owner-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewDefinitions": 0,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "distinctOffers": 2,
+    "chosenOriginalAgreements": 1,
+    "maximumRevision": 1,
+    "readings": 4,
+    "individualReturns": 6,
+    "finiteOptionalFollowupBranches": 2,
+    "sourceDemoPresets": 28,
+    "completeModels": 83,
+    "newOriginalModels": 82,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 82,
+    "exactCanonicalDecodedReuses": 15,
+    "privateAudioBindings": 97,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "fictionFrame": {
+    "label": "Merchants’ Island, original fictional finite trading",
+    "sources": [
+      "docs/complete-game/route-plan.json:merchants_island",
+      "src/data/zones.js:canonical24-zone IDs",
+      "src/data/oasis/merchantsIslandLines.js"
+    ],
+    "notice": "Every person, offer, price, quantity, local game day and place is original teaching fiction. The initial finite destination-owned stock and escrow are authored game resources, separate from campaign inventory/currency. No historical market, real price, legal/financial advice, pressure sale, paid chest, grind or factual commercial claim. Fully vowelled fusha/MSA drafts require qualified/native review.",
+    "period": null,
+    "authoredFiction": true,
+    "approvedRoute": {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    "routeGenerator": {
+      "path": "scripts/build-complete-route-plan.py",
+      "sha256": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5"
+    },
+    "canonicalZoneManifest": {
+      "path": "src/data/zones.js",
+      "sha256": "729034a68caec8b92bc756d704854fcfa31b3151a061b204e0534fb8eceb6277"
+    },
+    "exactMapIds": [
+      "merchants_island:arrival-quay",
+      "merchants_island:market-square",
+      "merchants_island:contract-room",
+      "merchants_island:supply-store",
+      "merchants_island:departure-office"
+    ],
+    "approvedPurpose": "Negotiate a shared commission with changing quantities and dates",
+    "historicalReconstruction": false,
+    "realMarketOrLegalClaim": false
+  },
+  "cast": [
+    {
+      "id": "merchantsIslandsafa",
+      "name": "Nura",
+      "existingFacelessStandInKey": "hana_copyist",
+      "humanAcceptance": "pending"
+    },
+    {
+      "id": "merchantsIslandzayd",
+      "name": "Mazin",
+      "existingFacelessStandInKey": "salwa_binder",
+      "humanAcceptance": "pending"
+    },
+    {
+      "id": "merchantsIslandnada",
+      "name": "Hiba",
+      "existingFacelessStandInKey": "muna_dryer",
+      "humanAcceptance": "pending"
+    },
+    {
+      "id": "merchantsIslandhuda",
+      "name": "Adnan",
+      "existingFacelessStandInKey": "basil_indexer",
+      "humanAcceptance": "pending"
+    },
+    {
+      "id": "merchantsIslandrami",
+      "name": "Lina",
+      "existingFacelessStandInKey": "rafiq_apprentice",
+      "humanAcceptance": "pending"
+    },
+    {
+      "id": "merchantsIslandlayla",
+      "name": "Samira",
+      "existingFacelessStandInKey": "leen_reader",
+      "humanAcceptance": "pending"
+    }
+  ],
+  "language": {
+    "register": "original fully vowelled fusha/MSA teaching drafts",
+    "qualifiedNativeReview": "pending",
+    "authoredDialogueSource": {
+      "path": "src/data/oasis/merchantsIslandLines.js",
+      "sha256": "9be0704b6b3ddd241cf45e4b70837c47c62bb88cb2a4addb5be8925e41f782c9"
+    },
+    "optionalWords": [],
+    "registeredRowsChecked": 567,
+    "lexicalDedup": {
+      "path": ".local/merchantsIsland/lexical.json",
+      "sha256": "b56bf6aeee2dfe7d764ef0598b292bb1df49379fecfa8b593bdd730812433491"
+    },
+    "exactCanonicalTradingDefinitionsAndVoices": {
+      "path": ".local/merchantsIsland/canonical-reuses.json",
+      "sha256": "80e4dc83af0aa9cc5ef348d7188f46bd59aa21f86e17caff45e85842185ca2b4"
+    },
+    "speaking": "optional and unassessed",
+    "supportAwardsTeaching": false,
+    "familiarWriting": "optional only for already taught and correctly practised familiar reply models"
+  },
+  "finiteTrade": {
+    "ownedTotals": {
+      "datesGameKg": 8,
+      "markedClothUnits": 6,
+      "gameDirhams": 36
+    },
+    "initialSplit": {
+      "playerDates": 8,
+      "playerCloth": 6,
+      "playerCurrency": 12,
+      "buyerCurrency": 24
+    },
+    "offers": {
+      "dates": {
+        "quantity": 4,
+        "price": 8,
+        "localDay": 2
+      },
+      "cloth": {
+        "quantity": 3,
+        "price": 9,
+        "localDay": 3
+      }
+    },
+    "revisions": {
+      "dates": {
+        "quantity": 2,
+        "price": 4,
+        "localDay": 3
+      },
+      "cloth": {
+        "quantity": 2,
+        "price": 6,
+        "localDay": 4
+      }
+    },
+    "revisionWindow": "Before physical work, one bounded quantity/date change with fresh model-ended acknowledgment",
+    "declineWindow": "Any time before settlement, without loss or erasure",
+    "measurement": "Goods, quantity, unit, basis and immutable decision-history index are retained at the native scale, including after later decline",
+    "conservation": "Reservations stay owned until a single settlement. Decline releases reservations; no global wallet, inventory, page or mastery reward. No wait timer or repeat trading loop.",
+    "savedOriginals": "Both complete distinct offer IDs and full immutable models remain beside original terms, any revision, current decision and final stock distribution"
+  },
+  "nativeSource": {
+    "compiler": "actual shared buildOpeningPlacements, read-only private inputs",
+    "privateMaps": 236,
+    "privateCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "physicalTargets": 32,
+    "bareSupports": 11,
+    "exhaustiveProjectedPresets": 28,
+    "additionalChangedTermTargetScenarios": 4,
+    "allProfilesConnectedComponentRendered": true,
+    "artEntries": 53,
+    "generatedArt": 53,
+    "compositions": 60,
+    "inspectedPhoneCompositions": 5,
+    "heldProps": 8,
+    "privateHeldDirectionPoses": 8,
+    "squarePixels": 16,
+    "nativeActorPixels": [
+      16,
+      24
+    ],
+    "art": {
+      "path": ".local/merchantsIsland/construction.json",
+      "sha256": "dd6964674eb96475820358ca101b6c443596c4a750392baf0ee3595e1f34bc22"
+    },
+    "inspection": {
+      "path": ".local/merchantsIsland/composition-inspection.json",
+      "sha256": "85fee9734979c8e6a1feed6e0bb39da9d5e6b5b95041dad87b42ece69e5bb93a"
+    },
+    "heldPoses": {
+      "path": ".local/merchantsIsland/held-poses.json",
+      "sha256": "7552a3309c1a7eadf8582777658af3a1f1f85c7563cceb36f9ce4f33d3388240"
+    },
+    "originalPeopleSheetUnchanged": true,
+    "liveAnimationCarryCameraPlayerAcceptance": "pending"
+  },
+  "sourceChecks": {
+    "scopedFiles": 8,
+    "passed": 348,
+    "failed": 0,
+    "skipped": 0,
+    "output": ".local/merchantsIsland/tests-final.txt",
+    "outputSHA256": "ac0840a7a3c237ec2939f1caedaadcff0a97f49ca2286c4f64921633fb19bf38",
+    "futureHelpersImported": true,
+    "actualBrowserLaunched": false,
+    "syntax": {
+      "path": ".local/merchantsIsland/source-syntax.json",
+      "sha256": "1752731fbeeb088bd30a430aac7ea488bc05376a7ef47d01b8f09835128f21a4"
+    },
+    "syntaxTransforms": 47,
+    "privateCandidateTransforms": 5,
+    "actualSharedReduxImmerLeafHandlers": true,
+    "currentSharedSaveValidatorEarlierOutputPreserved": true,
+    "fullJourneyStorePersistenceApplied": false
+  },
+  "media": {
+    "kind": "already-installed Majed, generated development placeholder",
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "fileOutputOnly": true,
+    "speakerOutput": false,
+    "paidOrNetworkVoice": false,
+    "manifest": {
+      "path": ".local/merchantsIsland/audio/manifest.json",
+      "sha256": "96ea0204e2c50c55adf6ee2cdaea4c044ac7687dd4e9187d0f8b9c80a8e2843f"
+    },
+    "overlay": {
+      "path": ".local/merchantsIsland/audio/overlay.json",
+      "sha256": "dadd19ca7265d5226300ab3ea62d64185a085809e78649155bdba895b4f4cf91"
+    },
+    "independentCanonicalPCM": {
+      "path": ".local/merchantsIsland/audio/reuse-decodes.json",
+      "sha256": "2d1c9c121b38e3d305b415259abdd265a1844cf00c8d6f93c8bb9472906f1d2b"
+    },
+    "allNewPCMNonempty": true,
+    "canonicalRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateGeneratedClips": 0,
+    "productionImports": 0,
+    "actualFirefoxEnded": 0,
+    "generationProcessesRemaining": 0
+  },
+  "futureEntry": {
+    "genuineEndingSatisfied": false,
+    "requirements": "Same-profile actual state/result/public export and backup/exit-zero receipts, eight distinct canonical actually earned pages and actually played ending, plus each page actual state/result/exit-zero evidence",
+    "missingPredecessorRejections": {
+      "path": ".local/merchantsIsland/normal-preflight-rejections.json",
+      "sha256": "bea4890ee47723bf914c4bb38cd3d60a1b76950bc026036901609b165f5e494e"
+    },
+    "rejectedProfiles": 3,
+    "browserLaunched": false,
+    "networkRequests": 0,
+    "driverOutputsCreated": 0,
+    "ordinaryFutureHelpersImported": true,
+    "sourceFixturesAwardPredecessors": false,
+    "silentFutureMedia": "Root-allocated Firefox only; media.volume_scale string 0.0, element muted/volume0 and zero WebAudio gain"
+  },
+  "guardedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "candidates": 5,
+    "pinnedInterfaces": 23,
+    "proposal": {
+      "path": "docs/complete-game/merchantsIsland-shared-proposal.json",
+      "sha256": "76ab3929badd3964259dfaf2d16bb4cedc44a0abbd272f47683e4369dacae979"
+    },
+    "guards": {
+      "path": "docs/complete-game/merchantsIsland-shared-guards.json",
+      "sha256": "16d1431737b606127a7fbd28ef45699d58aa9a7c2813f9a8025b4ad113e262d2"
+    },
+    "currentPinProof": {
+      "path": ".local/merchantsIsland/shared-pins-check.json",
+      "sha256": "a74ab16fdb63ffd0a9f21f0d00ebd4d8b78e83a3a7745a1fd4a371b1241190eb"
+    },
+    "earlierFrozenOwnedFiles": 581,
+    "earlierFrozenExact": true,
+    "earlierSourceProof": {
+      "path": ".local/merchantsIsland/earlier-frozen-check.json",
+      "sha256": "6efa684061c8c8c7b6d8cd153eae2de90fd09293d88a7335af6ebed9de065ee7"
+    },
+    "rootConcurrentDriverPreserved": {
+      "path": ".local/merchantsIsland/root-concurrent-driver.json",
+      "sha256": "26aede54b2e9300f6ec82d4ca8cadf39c2ba137ffe5eb5034b537a4ba63cd428"
+    }
+  },
+  "retainedFailures": {
+    "path": ".local/merchantsIsland/retained-failures.json",
+    "sha256": "f67ee39684f91ff18beb543c964357d911f7d7135760c747482a46af4c637c10"
+  },
+  "remaining": [
+    "Review and guarded application of five candidates at a root idle checkpoint",
+    "Materialise reviewed native art and faceless cast rows privately before production registration",
+    "Ordinary demo scope/selector/preset/check/reset controls and public backup/import/reset/isolation",
+    "Full registered store/save/player persistence and entry/routing/held-carry/camera acceptance",
+    "Genuine same-profile eight-page earned predecessor and actually played ending before all three normal/public journeys",
+    "Root-allocated silent Firefox actual ended evidence for all97 bindings",
+    "Qualified/native language and native human audio review",
+    "Actual player, owner and human taste acceptance"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "destination": "merchants_island",
+  "sharedWrites": 0,
+  "applied": false,
+  "sourceOnly": true,
+  "rootMustReview": true,
+  "normalPredecessorSatisfied": false,
+  "candidates": [
+    {
+      "path": "src/data/oasis/journey.js",
+      "beforeSHA256": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+      "afterSHA256": "3df48b9954ea5e1d57e6174f4a3886c49757719c935aad586a6f3af77a6dc5a8",
+      "privateCandidate": ".local/merchantsIsland/integration/src/data/oasis/journey.js"
+    },
+    {
+      "path": "src/store/slices/oasisJourneySlice.js",
+      "beforeSHA256": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+      "afterSHA256": "1a0aa0e32aa9aeb4cf6264fd5abbebd72bdcfdcdfcc490b102ff1c54119a7cca",
+      "privateCandidate": ".local/merchantsIsland/integration/src/store/slices/oasisJourneySlice.js"
+    },
+    {
+      "path": "src/data/opening/placements.js",
+      "beforeSHA256": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+      "afterSHA256": "cfa81e6be093b79e038142504c38298e04c470565227052bf696d2c2c73d7d6a",
+      "privateCandidate": ".local/merchantsIsland/integration/src/data/opening/placements.js"
+    },
+    {
+      "path": "src/components/Opening/OpeningWorld.jsx",
+      "beforeSHA256": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+      "afterSHA256": "286c2c66d734bd07794f8632de40f87fc4250ee160b22a0833bd93316004f39d",
+      "privateCandidate": ".local/merchantsIsland/integration/src/components/Opening/OpeningWorld.jsx"
+    },
+    {
+      "path": "src/game/scenes/OpeningScene.js",
+      "beforeSHA256": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+      "afterSHA256": "8d6cc1b58d41cd49c6da2bf4076bdd87ab30f95628223891516f2f5db76baec4",
+      "privateCandidate": ".local/merchantsIsland/integration/src/game/scenes/OpeningScene.js"
+    }
+  ],
+  "remaining": [
+    "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+    "Qualified/native review and production media materialisation",
+    "No new optional dictionary rows or word images; retain every canonical trading definition and voice",
+    "NativeWord.jsx known demo letter-prefix list and ordinary MerchantsIsland demo check/reset/selector registration",
+    "Native cast-sheet materialisation and animated work/held-support player evidence",
+    "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+    "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+    "Human taste/player acceptance"
+  ],
+  "rejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+}

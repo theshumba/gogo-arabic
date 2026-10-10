@@ -1,0 +1,3 @@
+import {FOCUS_JOURNEYS_LINES} from './focusJourneysContent.js';
+export function createFocusJourneysModel(audio){let generation=0,ready=null,closed=false;return {async hear(id){ready=null;if(closed||!FOCUS_JOURNEYS_LINES[id]?.generateAudio)return false;const token=++generation;try{await audio.play(id);if(!closed&&token===generation){ready={id,generation:token};return true;}}catch{}return false;},consume(id){if(ready?.id!==id||closed)return null;const r=ready;ready=null;return r;},stop(){generation++;ready=null;audio.stop?.();},destroy(){closed=true;this.stop();}};}
+// Only original dialogue/note IDs are generated. Verbatim Quran/classical text is excluded.

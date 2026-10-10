@@ -2405,3 +2405,12 @@ Three travellers complete the harbour account and trial, retaining their final s
 The remaining Coastal bridge and Desert of Silence have frozen source handoffs. Sea of Ink retains drafts and witnessed corrections, Merchants' Island conserves goods and agreed terms, and five focus stories keep source text distinct from original teaching. Preparation earns no played destination. Nothing is published.
 
 Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces. Optional activities, continuing life, systems and qualified/native/human/owner requirements remain in the full active goal.
+
+
+## 231. The restored world finishes opening
+
+A saved harbour account can reopen the same address as the screen that was already showing. The traveller's driver had moved on before that new world finished opening. The repaired route waits for the actual new document, allowing its campaign pictures to finish first. Two genuine six-page backups now return with every retained record intact and no failed request. The earlier failed restores and full public journey remain on record. A fresh public traveller continues with sound off.
+
+Focus stories and Merchants' Island have frozen local source handoffs. Source text stays separate from teaching, Quran recitation clearance remains pending, and the island conserves its finite goods and agreed terms. The future native cast sheet adds six Boatyard people under a separate filename while keeping every original row and pixel. These preparations change no running world and earn no played destination. Nothing is published.
+
+Where the story stands: thirty-six districts and six manuscript pages have controlled local acceptance. Three private harbour journeys and one fresh public journey remain running. Twelve districts, two pages, sixteen post-story destinations and the ending remain thirty-one main pieces, with optional life, systems and qualified/native/human/owner requirements still in the full active goal.

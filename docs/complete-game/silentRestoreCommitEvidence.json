@@ -1,0 +1,126 @@
+{
+  "recordedUTC": "2026-10-10T23:13:19.830982+00:00",
+  "scope": "Silent background Firefox and asynchronous public save-restore completion.",
+  "acceptedDistricts": 36,
+  "acceptedPages": 6,
+  "mainPiecesRemaining": 31,
+  "arrivalAccepted": false,
+  "currentBuild": "2c5fb41a08aa",
+  "compiledSW_SHA256": "5947618808cc422b45e63388daec4362161886b247d769c7dad1d555cfe2ef60",
+  "restoreRepair": {
+    "freshMainFrameCommitRequired": true,
+    "oldDocumentNetworkDrainedBeforeFileRestore": true,
+    "restoredDocumentNetworkDrainedBeforeLeaving": true,
+    "sourceBefore": [
+      {
+        "path": "scripts/coastalArrival-browser-navigation.mjs",
+        "sha256": "a9ef6ba67ed2ce3e38d1f692802d5e302bfa583e2e0fc403fa9489c7f53c7913"
+      },
+      {
+        "path": "scripts/coastalArrival-browser-controls.mjs",
+        "sha256": "65e0d65ce5073e043e5e4974613431651f51a21a93073acd5a2663f4dbc0df97"
+      },
+      {
+        "path": "scripts/firefox-art-recovery-requests.mjs",
+        "sha256": "dc3b145629b2a190648aed0f66e9dbba18b87cb6982a12451c42e6ffacb11728"
+      },
+      {
+        "path": "scripts/coastalArrival-browser-driver.mjs",
+        "sha256": "2a94b5608c2d354beb20cf6bef849019b28912c403fc5fe5f3d68141ffc5eba5"
+      }
+    ],
+    "sourceAfter": {
+      "scripts/coastalArrival-browser-navigation.mjs": "3aeadcbfa4992a90e9b5535697bb2961ccb2d5f9efb72035af8bd8c2ba28d297",
+      "scripts/coastalArrival-browser-controls.mjs": "e7a787dbd72b0f2bdc3afaae943680439d176b50e4201f367e3714dc62e7557f",
+      "scripts/firefox-art-recovery-requests.mjs": "dfa8433440e165e9c95120183275335d8b50c06db408a401bf30ef6392ac4dd4",
+      "scripts/coastalArrival-browser-driver.mjs": "8bb40ad709333366afc1251067f4af7be586ff8880b076f1b39e69a78673a688"
+    }
+  },
+  "strictRequests": {
+    "campaignPNGTrackingOptIn": true,
+    "otherDriversKeepDefaultOpeningOnlyTracking": true,
+    "onlyControlledFaultStartedPNGRequestsMayRecover": true,
+    "unexpectedJourneyCancellationsStillFail": true,
+    "everyRecoveredPNGRequiresActualHTTP200PNGBytesAndSHA256": true
+  },
+  "successfulActualRestoreSmoke": {
+    "actualToolSession": 94635,
+    "actualToolExitCode": 0,
+    "actualRestoreRoundTrips": 2,
+    "actualResultSHA256": "f1ff5f95709d40ff7fed282c42805316b7d87f40bcf94a4101de0aadf6cec44e",
+    "unexpectedFailedRequests": [],
+    "errors": [],
+    "districtAccepted": false,
+    "genuineSixPageParents": true,
+    "silentFirefoxPreference": "0.0"
+  },
+  "rejectedActualRestoreSmoke": {
+    "toolSession": 51116,
+    "actualToolExitCode": 1,
+    "accepted": false,
+    "actualRoundTrips": 3,
+    "failedRequests": 20,
+    "failureFileSHA256": "1677bc30ccfd152af2bb453915755de0dea730e12710ef0a561606617f656e15",
+    "reason": "Unexpected campaign resource cancellations remain failures."
+  },
+  "rejectedPublicJourneys": [
+    {
+      "actualSession": 63960,
+      "actualToolExitCode": 1,
+      "cause": "The driver used a nonexistent Mountain folio ID."
+    },
+    {
+      "actualSession": 34684,
+      "actualToolExitCode": 1,
+      "actualChapterScreenshots": 56,
+      "cause": "Unexpected journey image cancellations remain failures."
+    }
+  ],
+  "currentPublicJourney": {
+    "actualSession": 44411,
+    "actualToolTerminal": null,
+    "evidenceRoot": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/public-restored-screen-rerun/evidence",
+    "genuineSixPageParentsCopiedExactly": true
+  },
+  "unchangedRunningPrivateNormalSessions": {
+    "reader": 12159,
+    "letters": 44622,
+    "beginner": 45380
+  },
+  "actualNormalTerminals": null,
+  "actualSilentPreferenceProof": {
+    "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-reruns/restore-commit-repair/actual-active-silent-preferences.json",
+    "sha256": "4cc78e3faeb35c9ded2fd5a73fca826ba408138bfa8db1412dd65ac9abb9fd4b",
+    "actualDistinctTemporaryProfiles": 4,
+    "mediaVolumeScale": "0.0",
+    "ownerBrowserOrSystemVolumeChanged": false
+  },
+  "frozenPreparedPackages": {
+    "focusJourneys": {
+      "files": 36,
+      "scopedSourceChecks": 38,
+      "allowlistSHA256": "10a94e4cc571f947f22f78a070ee6cf8e111bca4c8665905e0c6998bf1cd56ee",
+      "receiptSHA256": "5bfc88fd0db7a77ec95dad12b7289e876c4dc28e87d2806b4f0d41617172cc40",
+      "actualPlayed": false,
+      "recitationClearance": "pending"
+    },
+    "merchantsIsland": {
+      "files": 57,
+      "scopedSourceChecks": 348,
+      "allowlistSHA256": "7e02c7e6df736b8c9bcde1685104ad9094a39a1ab136e0723ab4cb33e22ebb37",
+      "receiptSHA256": "569b77afd683c3528603f3d07d1299de30bef0d160ea127308247b2b29451f04",
+      "actualPlayed": false
+    }
+  },
+  "ownerMixedFilePins": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "qualifiedNativeHumanOwnerAcceptance": "pending",
+  "published": false,
+  "releaseReady": false
+}

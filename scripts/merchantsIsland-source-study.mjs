@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {MERCHANTS_ISLAND_SPACES,MERCHANTS_ISLAND_IDS,MERCHANTS_ISLAND_CAST,MERCHANTS_ISLAND_ART,MERCHANTS_ISLAND_PERIOD} from '../src/data/oasis/merchantsIslandPlaces.js';
+import {MERCHANTS_ISLAND_WORD_ART} from '../src/data/oasis/merchantsIslandTeaching.js';
+import {merchantsIslandDemoMoment} from '../src/data/oasis/merchantsIslandDemo.js';
+import {projectMerchantsIslandMap} from '../src/data/oasis/merchantsIslandProjection.js';
+const out='.local/merchantsIsland';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:MERCHANTS_ISLAND_SPACES,ids:MERCHANTS_ISLAND_IDS,cast:MERCHANTS_ISLAND_CAST,assets:{...MERCHANTS_ISLAND_ART,...MERCHANTS_ISLAND_WORD_ART}}),maps=Object.fromEntries(Object.keys(MERCHANTS_ISLAND_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(MERCHANTS_ISLAND_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','weigh','crossing','remembered'].map(phase=>{const state=merchantsIslandDemoMoment(phase,'dates-offer');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectMerchantsIslandMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/merchantsIsland.js','src/data/oasis/merchantsIslandPlaces.js','src/data/oasis/merchantsIslandLines.js','src/data/oasis/merchantsIslandCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:MERCHANTS_ISLAND_PERIOD,palette:built.palette,art:{...MERCHANTS_ISLAND_ART,...MERCHANTS_ISLAND_WORD_ART},assets:built.assets,spaces:MERCHANTS_ISLAND_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

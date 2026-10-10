@@ -3,13 +3,14 @@ import {createHash} from 'node:crypto';
 
 // A failed image destroys the opening scene and cancels its remaining images.
 // Retain every cancellation, accepting only requests begun during that fault.
-export function trackFirefoxOpeningRequests(page){
+export function trackFirefoxOpeningRequests(page,{includeCampaignImages=false}={}){
+  const tracks=url=>url.includes('/assets/opening/')||(includeCampaignImages&&new URL(url).pathname.includes('/assets/')&&new URL(url).pathname.endsWith('.png'));
  let phase='journey';
  const started=new WeakMap(),responses=[],failed=[];
  page.on('request',request=>started.set(request,phase));
- page.on('response',response=>{if(response.url().includes('/assets/opening/'))responses.push({url:response.url(),status:response.status(),phase:started.get(response.request())});});
- page.on('requestfailed',request=>{if(request.url().includes('/assets/opening/'))failed.push({url:request.url(),error:request.failure()?.errorText,startedDuring:started.get(request),failedDuring:phase});});
- return {responses,failed,beginArtFault(){phase='controlled-art-failure';},beginRecoveredOpening(){phase='recovered-opening';}};
+ page.on('response',response=>{if(tracks(response.url()))responses.push({url:response.url(),status:response.status(),phase:started.get(response.request())});});
+ page.on('requestfailed',request=>{if(tracks(request.url()))failed.push({url:request.url(),error:request.failure()?.errorText,startedDuring:started.get(request),failedDuring:phase});});
+ return {responses,failed,tracks,includeCampaignImages,beginArtFault(){phase='controlled-art-failure';},beginRecoveredOpening(){phase='recovered-opening';}};
 }
 
 export async function assertFirefoxOpeningRequestsRecovered(page,requests,faultSuffix){
