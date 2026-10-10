@@ -28,7 +28,8 @@
         "oasis_village:caravan_road"
       ],
       "masterScholarId": "oasis_village:master-scholar",
-      "status": "planned"
+      "status": "planned",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately."
     },
     {
       "id": "ancient_library",
@@ -47,7 +48,8 @@
         "ancient_library:archives"
       ],
       "masterScholarId": "ancient_library:master-scholar",
-      "status": "planned"
+      "status": "planned",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately."
     },
     {
       "id": "desert_marketplace",
@@ -66,7 +68,8 @@
         "desert_marketplace:agreement"
       ],
       "masterScholarId": "desert_marketplace:master-scholar",
-      "status": "planned"
+      "status": "planned",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately."
     },
     {
       "id": "farmland",
@@ -99,7 +102,8 @@
       "regionalStoryComplete": false,
       "nextWorldNativeConnected": true,
       "humanReview": "pending",
-      "releaseReady": false
+      "releaseReady": false,
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately."
     },
     {
       "id": "bedouin_camp",
@@ -178,7 +182,8 @@
         "letters": "docs/complete-game/bedouin-stories-letters-evidence.json",
         "beginner": "docs/complete-game/bedouin-stories-beginner-evidence.json"
       },
-      "storiesPublicJourney": "running on handle 49397, corrected Pages build d46e255d7772, not yet accepted"
+      "storiesPublicJourney": "running on handle 49397, corrected Pages build d46e255d7772, not yet accepted",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately."
     },
     {
       "id": "mountain_village",
@@ -186,7 +191,7 @@
       "kind": "campaign",
       "curriculumSource": "docs/LEARNING-JOURNEY.md",
       "theme": "Body, health and weather",
-      "wordBudget": 120,
+      "wordBudget": 140,
       "recurringPeopleTarget": 32,
       "districtIds": [
         "mountain_village:arrival",
@@ -197,7 +202,9 @@
         "mountain_village:council"
       ],
       "masterScholarId": "mountain_village:master-scholar",
-      "status": "planned"
+      "status": "planned",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately.",
+      "wordBudgetAdjustment": "Within the approved 100 to 150 range. The earlier 120-word study totals counted reuses and could not establish 800 distinct campaign words. Purposeful phrase, verb and contextual studies must supply the new definitions; no trial bank or actual registered word count changes through this plan."
     },
     {
       "id": "coastal_port",
@@ -205,7 +212,7 @@
       "kind": "campaign",
       "curriculumSource": "docs/LEARNING-JOURNEY.md",
       "theme": "Travel, directions and the past",
-      "wordBudget": 120,
+      "wordBudget": 140,
       "recurringPeopleTarget": 32,
       "districtIds": [
         "coastal_port:arrival",
@@ -216,7 +223,9 @@
         "coastal_port:voyage"
       ],
       "masterScholarId": "coastal_port:master-scholar",
-      "status": "planned"
+      "status": "planned",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately.",
+      "wordBudgetAdjustment": "Within the approved 100 to 150 range. The earlier 120-word study totals counted reuses and could not establish 800 distinct campaign words. Purposeful phrase, verb and contextual studies must supply the new definitions; no trial bank or actual registered word count changes through this plan."
     },
     {
       "id": "royal_palace",
@@ -224,7 +233,7 @@
       "kind": "campaign",
       "curriculumSource": "docs/LEARNING-JOURNEY.md",
       "theme": "Formal and Classical Arabic",
-      "wordBudget": 120,
+      "wordBudget": 140,
       "recurringPeopleTarget": 32,
       "districtIds": [
         "royal_palace:arrival",
@@ -235,7 +244,9 @@
         "royal_palace:audience"
       ],
       "masterScholarId": "royal_palace:master-scholar",
-      "status": "planned"
+      "status": "planned",
+      "wordBudgetBasis": "New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately.",
+      "wordBudgetAdjustment": "Within the approved 100 to 150 range. The earlier 120-word study totals counted reuses and could not establish 800 distinct campaign words. Purposeful phrase, verb and contextual studies must supply the new definitions; no trial bank or actual registered word count changes through this plan."
     },
     {
       "id": "baghdad",

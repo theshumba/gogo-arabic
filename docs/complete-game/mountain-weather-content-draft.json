@@ -117,7 +117,6 @@
   },
   "mountainUnionBefore": 84,
   "mountainUnionWithDraft": 104,
-  "remainingWordsWithin120PlanningBudget": 16,
   "overlapMethod": "Stable ID and unvowelled lemma compared against all 466 current definitions; no overlap found. Earlier Mountain study unions counted once.",
   "rawExtract": ".local/complete-game-evidence/mountain-weather-lexicon-inspection.json",
   "words": {
@@ -413,5 +412,9 @@
         "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
       }
     }
-  }
+  },
+  "correctedMountainNewDefinitionBudget": 140,
+  "currentRegisteredMountainNewDefinitions": 63,
+  "remainingNewDefinitionBudgetAfterDraft": 65,
+  "budgetCorrection": "The regional study union includes familiar reuses. The corrected late-world allowance is 140 new distinct definitions, within the approved 100 to 150 range; reuses do not consume those slots. Core trial words and current registration remain unchanged."
 }

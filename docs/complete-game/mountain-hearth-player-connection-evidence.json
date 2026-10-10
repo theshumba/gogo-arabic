@@ -105,17 +105,18 @@
     "limits": "Four sequential public demo skip routes from a selected authored welcome situation. Explicit work bypasses do not establish physically walked kitchen work or normal learning. Human scene, language, voice and learner outcomes remain pending."
   },
   "acceptance": {
-    "acceptedDistricts": 32,
+    "acceptedDistricts": 33,
     "acceptedManuscriptPages": 5,
-    "hearthDistrictAccepted": false,
-    "actualNormalHearthBrowserJourneys": 1,
+    "hearthDistrictAccepted": true,
+    "actualNormalHearthBrowserJourneys": 3,
     "wholeGameGoal": "active",
     "published": false
   },
   "pending": [
-    "Letter-aware and beginner actual same-profile Hearth journeys, delayed recall/perfect trial, failed-art recovery and earlier Camp-world returns",
-    "Qualified Arabic and native voice review",
-    "Owner scene judgement, learner outcomes, measured duration and all outstanding whole-game systems"
+    "Weather Ridge, Shelter Workshop, Pass Departure and the sixth scholar/page",
+    "The other two campaign worlds, sixteen post-story destinations, ending, optional/continuing life and outstanding whole-game systems",
+    "Distinct campaign vocabulary coverage and qualified Arabic/native voice review",
+    "Owner scene judgement, learner outcomes, device/controller/offline checks, measured duration and transfer assessment"
   ],
   "sourceReceiptSha256": "d0dc365216cf187bdacd6f9ea4bedc8d6af5412e822e645ba6f9e699b9ee1343",
   "sourceHashes": {
@@ -150,5 +151,7 @@
   },
   "releaseReady": false,
   "normalReaderEvidence": "docs/complete-game/mountain-hearth-normal-reader-evidence.json",
-  "normalReaderEarlierCampReturn": true
+  "normalReaderEarlierCampReturn": true,
+  "normalConnectionEvidence": "docs/complete-game/mountain-hearth-normal-evidence.json",
+  "normalEarlierCampWorldReturns": 3
 }

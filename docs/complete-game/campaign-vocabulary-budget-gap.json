@@ -1,0 +1,46 @@
+{
+  "status": "Planning capacity corrected; actual new-word coverage and qualified/native review remain incomplete.",
+  "currentDevelopmentDefinitions": 466,
+  "currentMountainStudyUnion": 84,
+  "currentMountainNewDefinitions": 63,
+  "plannedRegionalNewDefinitionBudgets": {
+    "oasis_village": 120,
+    "ancient_library": 120,
+    "desert_marketplace": 120,
+    "farmland": 120,
+    "bedouin_camp": 120,
+    "mountain_village": 140,
+    "coastal_port": 140,
+    "royal_palace": 140
+  },
+  "remainingMountainNewDefinitionSlots": 77,
+  "plannedDefinitionCeilingFromRemainingNewSlots": 823,
+  "requiredReviewedCampaignWordRange": [
+    800,
+    1200
+  ],
+  "minimumAdditionalDistinctDevelopmentDefinitionsNeeded": 334,
+  "minimumGapOutsideCorrectedRemainingNewSlots": 0,
+  "calculation": "Current global definitions + remaining Mountain new-definition slots + both unbuilt regional new-definition budgets. Familiar reuses do not consume new-definition slots. Stable definitions are counted before further lexical deduplication.",
+  "earlierPlanningError": {
+    "studySlotsCountedReuses": true,
+    "optimisticCeiling": 742,
+    "minimumGap": 58,
+    "retainedRawEvidence": ".local/complete-game-evidence/campaign-vocabulary-budget-before-context-adjustment.json",
+    "retainedRawEvidenceSha256": "be6e9380b96a93e51c30578677c14530c95925469f32571df0984f0ea39ba5a0"
+  },
+  "reviewedDefinitionCount": "not established by this audit; development selections remain subject to qualified/native review",
+  "next": "Fill the corrected allowance through purposeful main-campaign phrase, verb and contextual studies. Preserve existing trial banks and learner save evidence, verify distinct lexical introductions rather than repeated regional studies, and retain the approved 800 to 1200 scope. Budget capacity does not establish delivered or reviewed words.",
+  "sourceHashes": {
+    "src/data/oasis/roadCurriculum.js": "5b34c812531ea8cf01d49165a6575b429d6c8c90544fca4e6107962aa61b6058",
+    "src/data/opening/placements.js": "6d4afa8e80c7e824fedffce7fbe3afa8a729ccc165fc60ea39d1870d4affe8b4",
+    "docs/complete-game/route-plan.json": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25",
+    "docs/COMPLETE-GAME-BRIEF.md": "2ba996f3c6907466baf5f27055022931d1a55c6f65a069feef5c7664c3e5c0b8",
+    "scripts/build-complete-route-plan.py": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5",
+    "scripts/audit-campaign-vocabulary-budget.mjs": "e6bead3ab6254dbf3f3e63e597d4b85014d02856f0233dedeecc33bae4c197b5",
+    "src/data/oasis/mountainArrivalCurriculum.js": "188bdfbded07a2c6b244d5dd657da205daad035ce928fd8b218425407d54a201",
+    "src/data/oasis/mountainHealerCurriculum.js": "4b5ac0453ca1fa6c55b01f70691613addf5a923ddc72e4d1c8c23a053cc5da85",
+    "src/data/oasis/mountainHearthCurriculum.js": "b430367d39f9b2e44527210582fd63233c97dcca8f8e2d754d0220169fa5fdbd"
+  },
+  "releaseReady": false
+}

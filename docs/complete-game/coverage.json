@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival and Healer Court, both accepted in all three controlled normal profiles. Hearth has shared player, finite work, audio, public saves and accepted compiled demo routes; its reader normal journey and earlier Camp return pass, with letters and beginner still required.",
+      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court and Hearth, each accepted in all three controlled normal profiles with earlier-world returns. Compiled public demo and isolated save proofs are retained; qualified/native and owner review remain pending.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1107,7 +1107,7 @@
         }
       },
       "nativeHearthPreparation": {
-        "status": "Six places registered with shared player, finite kitchen/bread work, changing household story, curriculum, development audio and strict normal/public saves. Compiled Firefox chapter probes and all four full public demo skip routes pass; actual normal Hearth routes remain pending.",
+        "status": "All three controlled actual normal Hearth journeys and earlier Camp-world returns pass, alongside the retained root/public-save and compiled demo proofs. Qualified/native and owner review remain pending.",
         "contentDraft": "docs/complete-game/mountain-hearth-content-draft.json",
         "brief": "docs/complete-game/mountain-hearth-next-addition.md",
         "newNounCandidates": 24,
@@ -1137,10 +1137,10 @@
           "allSixPlacesConnected": true
         },
         "evidence": "docs/complete-game/mountain-hearth-construction-evidence.json",
-        "next": "Complete letter-aware and beginner actual normal continuations, delayed recall/perfect trials, failed-art recovery and earlier-world returns before district acceptance.",
+        "next": "Build Weather Ridge, then Shelter Workshop, Pass Departure and the sixth scholar/page. Fill distinct campaign vocabulary coverage and all remaining whole-game requirements.",
         "workBranches": 12,
         "workLeafRestores": 480,
-        "normalBrowserJourneys": 1,
+        "normalBrowserJourneys": 3,
         "publicBrowserJourneys": 4,
         "mainSaveCodecRegistration": true,
         "workEvidence": "docs/complete-game/mountain-hearth-work-evidence.json",
@@ -1171,13 +1171,22 @@
         "compiledChapterProbes": 68,
         "compiledCorrectReplies": 136,
         "decodedEndedDevelopmentClips": 102,
-        "actualNormalHearthBrowserJourneys": 1,
+        "actualNormalHearthBrowserJourneys": 3,
         "completePublicSkipRoutes": 4,
         "publicSkipStepsPerRoute": 15,
         "normalReaderPartialEvidence": "docs/complete-game/mountain-hearth-reader-partial-evidence.json",
         "normalReaderStatus": "Accepted complete controlled reader continuation and earlier Camp-world return; two earlier rejected full runs are retained.",
         "normalReaderEvidence": "docs/complete-game/mountain-hearth-normal-reader-evidence.json",
-        "normalReaderEarlierCampReturn": true
+        "normalReaderEarlierCampReturn": true,
+        "normalConnectionEvidence": "docs/complete-game/mountain-hearth-normal-evidence.json",
+        "normalLettersEvidence": "docs/complete-game/mountain-hearth-normal-letters-evidence.json",
+        "normalEarlierCampWorldReturns": 3,
+        "normalLearnerProfiles": [
+          "reader",
+          "letters",
+          "beginner"
+        ],
+        "districtAcceptedControlledLocally": true
       },
       "nativeWeatherPreparation": {
         "status": "Exact-source unregistered lexical draft; qualified/native review pending.",
@@ -1187,12 +1196,15 @@
         "regionalReuseWords": 10,
         "mountainStudyUnionBefore": 84,
         "mountainStudyUnionWithDraft": 104,
-        "remainingWordsWithin120PlanningBudget": 16,
         "teachingFormAdaptations": [
           "One added short vowel in the measuring-tool draft, explicitly recorded against the exact source form."
         ],
         "newRuntimeWordsPlacesTrialsPages": 0,
-        "next": "Continue Weather Ridge after the three normal Hearth journeys and earlier-world returns are accepted. Preserve the approved Weather Ridge, Shelter Workshop, Pass Departure and sixth scholar order."
+        "next": "Construct Weather Ridge from the saved comparison/recordkeeping brief, then its finite work, story, curriculum, isolated audio and actual normal/demo player routes.",
+        "brief": "docs/complete-game/mountain-weather-next-addition.md",
+        "correctedMountainNewDefinitionBudget": 140,
+        "currentRegisteredMountainNewDefinitions": 63,
+        "remainingNewDefinitionBudgetAfterDraft": 65
       }
     },
     {
@@ -9084,7 +9096,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "206 registered native places, 466 development definitions, 1428 model entries, 192 cast rows and 38 trial contracts: 33 district contracts and five master trials. Controlled local normal acceptance remains 32 districts and five scholars/pages; the reader Hearth normal journey and earlier Camp return pass, with letters and beginner still required. Teaching and model audio remain pending qualified/native review.",
+    "campaignIntegration": "206 registered native places, 466 development definitions, 1428 model entries, 192 cast rows and 38 trial contracts: 33 district contracts and five master trials. Controlled local normal acceptance is 33 districts and five scholars/pages, including all three Hearth profiles and earlier Camp returns. Teaching and model audio remain pending qualified/native review.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
@@ -9236,6 +9248,17 @@
       "humanComprehensionOutcome": "not inferred",
       "olderPanelAuditEvidence": "docs/complete-game/older-conversation-position-audit.json",
       "olderSeparatePanelsNeedingCorrection": []
+    },
+    "uniqueVocabularyBudgetAudit": {
+      "evidence": "docs/complete-game/campaign-vocabulary-budget-gap.json",
+      "script": "scripts/audit-campaign-vocabulary-budget.mjs",
+      "currentStableDevelopmentDefinitions": 466,
+      "currentMountainNewDefinitions": 63,
+      "currentMountainStudyUnion": 84,
+      "correctedRemainingRegionalNewDefinitionBudgets": 140,
+      "plannedDefinitionCeiling": 823,
+      "additionalDistinctDevelopmentDefinitionsToReach800": 334,
+      "status": "Planning capacity corrected within the approved 100 to 150 range per world, counting new words separately from familiar reuses. Actual introductions, lexical deduplication and qualified/native review remain incomplete."
     }
   },
   "activities": {
@@ -9297,10 +9320,10 @@
     ]
   },
   "localAcceptance": {
-    "campaignDistricts": 32,
+    "campaignDistricts": 33,
     "scholarsAndPages": 5,
     "basis": "Controlled normal fixtures and actual disposable Firefox routes, with inherited earlier campaign/letter fixtures explicit. This is not human review or release completion.",
-    "remainingCampaignDistricts": 16,
+    "remainingCampaignDistricts": 15,
     "remainingScholarsAndPages": 3,
     "postStoryDestinationsRemaining": 16,
     "endingRemaining": true,

@@ -97,7 +97,9 @@ for index,(wid,name,theme,skills,districts) in enumerate(campaign):
   story.append({'id':did+':story','zoneId':wid,'purpose':purpose,'arabicTask':skills[j],'wordBudget':16 if index==0 and j==0 else (24 if index==0 and j==5 else 20),'languageReview':'pending','status':'planned'})
  master=f'{wid}:master-scholar'
  story.append({'id':master,'requires':[d+':trial' for d in dids],'consequence':{'page':index+1,'nextWorld':campaign[index+1][0] if index<7 else None,'ending':index==7},'demoCompletionDistinct':True,'status':'planned'})
- worlds.append({'id':wid,'name':name,'kind':'campaign','curriculumSource':'docs/LEARNING-JOURNEY.md','theme':theme,'wordBudget':120,'recurringPeopleTarget':32,'districtIds':dids,'masterScholarId':master,'status':'planned'})
+ worlds.append({'id':wid,'name':name,'kind':'campaign','curriculumSource':'docs/LEARNING-JOURNEY.md','theme':theme,'wordBudget':140 if wid in ('mountain_village','coastal_port','royal_palace') else 120,'wordBudgetBasis':'New distinct campaign definitions introduced in this world; familiar regional reuses are counted separately.','recurringPeopleTarget':32,'districtIds':dids,'masterScholarId':master,'status':'planned'})
+ if wid in ('mountain_village','coastal_port','royal_palace'):
+  worlds[-1]['wordBudgetAdjustment']='Within the approved 100 to 150 range. The earlier 120-word study totals counted reuses and could not establish 800 distinct campaign words. Purposeful phrase, verb and contextual studies must supply the new definitions; no trial bank or actual registered word count changes through this plan.'
  if index: edges.append({'from':worlds[index-1]['id'],'to':wid,'normalRequires':worlds[index-1]['masterScholarId'],'demoRequires':'built-and-safe','return':True,'kind':'world-connection'})
 # The approved letter journey explicitly allows Groves and Spring in either order.
 # Both branches begin after Palm Village; the later Souk follows both trials.

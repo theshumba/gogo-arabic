@@ -1,0 +1,192 @@
+{
+  "checkpoint": "Hearth 3 actual same-profile normal journeys and earlier Camp-world returns",
+  "profiles": [
+    {
+      "profile": "reader",
+      "order": "cook-first",
+      "variant": "lunch",
+      "newLessons": 24,
+      "correctReplies": 34,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 16,
+      "workSamples": 317,
+      "sawIngredients": true,
+      "sawTray": true,
+      "ledger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9"
+    },
+    {
+      "profile": "letters",
+      "order": "baker-first",
+      "variant": "breakfast",
+      "newLessons": 24,
+      "correctReplies": 34,
+      "wrongRecoveries": 3,
+      "familiarWrites": 2,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 16,
+      "workSamples": 346,
+      "sawIngredients": true,
+      "sawTray": true,
+      "ledger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33"
+    },
+    {
+      "profile": "beginner",
+      "order": "cook-first",
+      "variant": "lunch",
+      "newLessons": 24,
+      "correctReplies": 34,
+      "wrongRecoveries": 3,
+      "familiarWrites": 0,
+      "repetitions": 3,
+      "readings": 4,
+      "returns": 6,
+      "restores": 16,
+      "workSamples": 318,
+      "sawIngredients": true,
+      "sawTray": true,
+      "ledger": {
+        "rawReserve": 4,
+        "rawCarried": 0,
+        "potRaw": 0,
+        "potCooked": 0,
+        "trayFood": 0,
+        "served": 4,
+        "flourReserve": 1,
+        "flourCarried": 0,
+        "dough": 0,
+        "ovenDough": 0,
+        "bakerBread": 0,
+        "rackBread": 0,
+        "trayBread": 0,
+        "woodReserve": 0,
+        "woodUsed": 2,
+        "tray": "table"
+      },
+      "earlierCampWorldReturn": [
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        }
+      ],
+      "actualTrialCheckpointSha256": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07"
+    }
+  ],
+  "sourceHashes": {
+    "src/components/Opening/MountainHearthMoment.jsx": "54fdfb12d82986a690353f97d7a72fba6425c5c180db88d8e23598d42fc263d4",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "6cc10d5dafbcab1f76b15c372b152d907f210af6d94016ad34f49c9ed5047d3f",
+    "src/game/scenes/OpeningScene.js": "07ba9842dd0aaa6e2e28241d5208ce5662507727a476a34807081d56fcf15db6",
+    "src/store/slices/oasisJourneySlice.js": "9c8c4495d5a7541a7a63aff3804c5eb527017cbf1c5831c818c50b728fff7381",
+    "src/store/slices/openingSlice.js": "efe3b57241be65b7f898072266c4c2df66163904c4df67bded38bcea2e7b6a99",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/oasis/mountainHearthReadiness.js": "93e8d822b0dd263f42f0835a0c09e16aacbf65ae4151495ae21c65e3174e91b2",
+    "src/game/systems/MountainHearthWorkers.js": "8f22577259894b0e3e822b5bad79b49478cc2847534c75e4f8bb6a467dc629d2",
+    "src/data/oasis/mountainHearthProjection.js": "d8c6a33088c056ddf51488158fd7ad31fe13bc97b42fb825bfa81e19f6ccdc34",
+    "src/data/oasis/mountainHearthCommands.js": "87ed8b5baaa1606553a3849dd6f82512539189ce55316f566690ebb0039bd982",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/verify-mountain-hearth.mjs": "b240dc1730443f3139b7757f751db33d1ab6dabe7b284dc8e44600bb232a2ef9",
+    "scripts/mountain-hearth-normal-journey.mjs": "e1ab05bd5897cfb90f0cd255c183b28c506f740c9f58b245ae87572cd550a672",
+    "scripts/mountain-hearth-art-fault-server.mjs": "09a652dd13f7999517e5e014efa66d8cf2fe0d4d6c2c702b167920d6b9ce329c",
+    "scripts/record-mountain-hearth-normal.mjs": "8e6189f52a8006d5c104dd44f4b787ccc9bdd7a5eb9e1ee06d24497ad9ccbc96"
+  },
+  "connectionReceiptSha256": "b0a4842c4da5e84570858eb65eee1ee5ba15e4efb6bf2d1ef8bdc379a1b5afdc",
+  "compiledBuild": "96485b3ac9db",
+  "rawEvidenceSha256": {
+    "gogo-mountain-hearth-reader/result.json": "7f191553a3dce061a1b014fce34a8512b77a56459076168e8dd479439d6234d7",
+    "gogo-mountain-hearth-reader/trial-state.json": "c16c738cee9e1520935fbf9b9fcd1f4c8db1a4f6f64479d55e6fd7574f382db9",
+    "gogo-mountain-hearth-reader/taught-state.json": "0e18e9145ea06bc3d7d89482006958b4bd59fb3ada4ded4ee19a8f80ff24d2c5",
+    "gogo-mountain-hearth-reader/http-art-fault.json": "3fff47b6b3d62c5539571aa0875b793bf3b02f5810c277a570deb5a40f6cc7ea",
+    "gogo-mountain-hearth-reader/earlier-camp-world-return/result.json": "8048e4e7691e50b7d3fd66ba6756ed63e4402aa5a614553ceef6d3d0d73e7a0c",
+    "gogo-mountain-hearth-reader/earlier-camp-world-return/state.json": "9c900afbee160a52f4d6b6faef00648c5762deadc99d0e44a2005de36b0b8b74",
+    "gogo-mountain-hearth-letters/result.json": "8ac0ea41688f0430fc424dc789584436a2f677e495450eeadb35a966c59d8dd0",
+    "gogo-mountain-hearth-letters/trial-state.json": "30bfecf7ddff0626acdde0c32517cf51b38be960a0ec74979eb7f79654acfd33",
+    "gogo-mountain-hearth-letters/taught-state.json": "6b8d0cc23352461bcaf5376f6373f507629c1bf4e0633320140982516f0275ec",
+    "gogo-mountain-hearth-letters/http-art-fault.json": "3fff47b6b3d62c5539571aa0875b793bf3b02f5810c277a570deb5a40f6cc7ea",
+    "gogo-mountain-hearth-letters/earlier-camp-world-return/result.json": "7d6f50b81ed3f7cfb19fb87fe8e699f19b648cfccdcc585d11ce118038522283",
+    "gogo-mountain-hearth-letters/earlier-camp-world-return/state.json": "dd3b4e5335777c9e9225b8bd599aa1279064a065f81b8c13e9fd54323aa54ee8",
+    "gogo-mountain-hearth-beginner/result.json": "964cff4957746b880f6f0f89653d8a09204e9b75fb6627477f34c1d85ddd77f9",
+    "gogo-mountain-hearth-beginner/trial-state.json": "f57e7e472608ab74e7d514f2ef6fb24169df65c98a7916fb60e12a6b9bb47a07",
+    "gogo-mountain-hearth-beginner/taught-state.json": "796b171700b6cecbe24b45e3222f2e58dfb7b10932c647a930256338e95d9fce",
+    "gogo-mountain-hearth-beginner/http-art-fault.json": "3fff47b6b3d62c5539571aa0875b793bf3b02f5810c277a570deb5a40f6cc7ea",
+    "gogo-mountain-hearth-beginner/earlier-camp-world-return/result.json": "338d253b5c6caf24b866953564ca96dbff29c9492ce798fa6ed9f76aef1b78f6",
+    "gogo-mountain-hearth-beginner/earlier-camp-world-return/state.json": "e201c475eb470cafbb0da10cdb538f2dabbb76e0957b13eebc0c9905bdd58bf9"
+  },
+  "acceptance": {
+    "acceptedDistricts": 33,
+    "acceptedManuscriptPages": 5,
+    "hearthDistrictAccepted": true,
+    "actualNormalHearthBrowserJourneys": 3,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "fixtures": "Same-profile accepted Court saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and finite cook/baker work execute normally. Actual development-clip decoding is proved separately by the compiled receipt.",
+  "pending": [
+    "Qualified/native Arabic and voice review",
+    "Owner scene judgement and learner/device/controller/duration/retention/transfer checks",
+    "The remaining fifteen districts, beginning with Weather Ridge, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements"
+  ],
+  "releaseReady": false,
+  "receiptRecorderSha256": "c9c62338b17213842e7a49389c94cba28767fe87883a86207b23fcd2d96d2eb9",
+  "inspectedPhoneViews": [
+    "reader actual four servings",
+    "letters actual four servings",
+    "beginner actual four servings",
+    "reader earlier Camp world"
+  ],
+  "knownEarlierGuidanceLimit": "Camp Departure still mentions practice before its already passed trial; pass, route and all earlier saved records remain exact. Shared completed-trial guidance correction remains pending.",
+  "vocabularyBudgetEvidence": "docs/complete-game/campaign-vocabulary-budget-gap.json"
+}
