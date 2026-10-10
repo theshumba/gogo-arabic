@@ -1,0 +1,40 @@
+// Retain compact receipts only after all three actual routes and earlier-world returns finish.
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {normalEvidenceDir,normalCheckpointPath} from './normal-evidence-paths.mjs';
+import {MOUNTAIN_HEARTH_DISTRICT} from '../src/data/oasis/mountainHearthCurriculum.js';
+import {hearthLedger} from '../src/data/oasis/mountainHearthWork.js';
+const read=p=>JSON.parse(fs.readFileSync(p)),sha=p=>createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const profiles=[],rawEvidenceSha256={},root='.local/complete-game-evidence/';let sharedHashes;
+for(const profile of ['reader','letters','beginner']){
+ const dir=normalEvidenceDir('mountain-hearth',profile),priorPath=normalCheckpointPath('mountain-healer',profile),prior=read(priorPath);
+ assert.equal(fs.readFileSync(dir+'/exit-code.txt','utf8').trim(),'0');
+ const result=read(dir+'/result.json'),taught=read(dir+'/taught-state.json'),trial=read(dir+'/trial-state.json'),s=trial.oasisJourney.mountainHearth;
+ assert.equal(result.browser,'Firefox');assert.equal(result.profile,profile);assert.deepEqual(result.errors,[]);
+ assert.equal(result.actualPredecessorSha256,sha(priorPath));assert.equal(new Set(result.lessons).size,24);
+ assert.equal(result.turns.length,34);assert.equal(s.attempts.filter(a=>a.correct).length,34);assert.equal(s.attempts.filter(a=>!a.correct).length,3);
+ assert.equal(s.attempts.filter(a=>a.mode==='written').length,profile==='beginner'?0:2);assert.equal(s.repetitions,3);assert.equal(s.readings.length,4);assert.equal(s.returns.length,6);
+ assert(s.reported&&s.work.reported&&s.discovery&&s.rested&&s.afterWorkRest&&s.morningRestRequested);assert.equal(s.personal,'rest-memory');assert.equal(hearthLedger(s.work).served,4);
+ assert(result.panelHoldsBothWorkers&&result.actualFiniteCookAndBakerWork&&result.fourSupportedServingsAndOneCook&&result.correctReplyPositionVaries);
+ assert(result.twentyCurrentDelayedRecallsAndPerfectTrialAnswers&&result.trialReloadAfterEightAndPublicBackupAfterTwelve&&result.demoSkipResetAndActualFailedArtPreserveNormalLocalAndIndexedDbBytes);
+ assert.equal(taught.opening.facts.mountainHearthReady,true);assert.equal(trial.opening.facts.mountainHearthPassed,true);assert.equal(trial.opening.trialHistory.length,prior.opening.trialHistory.length+1);
+ assert.deepEqual(trial.opening.trialHistory.slice(0,-1),prior.opening.trialHistory);assert.equal(trial.opening.trialHistory.at(-1).district,'mountainHearth');assert.deepEqual(trial.opening.letters,prior.opening.letters);
+ assert.deepEqual(trial.oasisJourney.campaign.pages,prior.oasisJourney.campaign.pages);assert.equal(trial.oasisJourney.campaign.pages.length,5);
+ for(const[k,v]of Object.entries(prior.oasisJourney))if(k!=='mountainHearth')assert.deepEqual(trial.oasisJourney[k],v);
+ for(const[id,w]of Object.entries(prior.opening.words)){assert.deepEqual(taught.opening.words[id],w);if(!MOUNTAIN_HEARTH_DISTRICT.words.includes(id))assert.deepEqual(trial.opening.words[id],w);}
+ for(const[path,hash]of Object.entries(result.sourceHashes))assert.equal(sha(path),hash,path);
+ if(sharedHashes)assert.deepEqual(result.sourceHashes,sharedHashes);else sharedHashes=result.sourceHashes;
+ const fault=read(dir+'/http-art-fault.json');assert(fault.actualHttp404ImageRequests.length>0);
+ const back=dir+'/earlier-camp-world-return';assert.equal(fs.readFileSync(back+'/exit-code.txt','utf8').trim(),'0');const returned=read(back+'/result.json'),state=read(back+'/state.json');
+ assert.equal(returned.profile,profile);assert.equal(returned.browser,'Firefox');assert.equal(returned.actualCompletedHearthPredecessorSha256,sha(dir+'/trial-state.json'));assert.deepEqual(returned.errors,[]);
+ assert.equal(state.opening.map,'mountainroad');assert.deepEqual(state.oasisJourney,trial.oasisJourney);for(const k of ['words','letters','trialHistory'])assert.deepEqual(state.opening[k],trial.opening[k]);
+ for(const[path,hash]of Object.entries(returned.sourceHashes))assert.equal(sha(path),hash,path);
+ for(const name of ['result.json','trial-state.json','taught-state.json','http-art-fault.json','earlier-camp-world-return/result.json','earlier-camp-world-return/state.json'])rawEvidenceSha256['gogo-mountain-hearth-'+profile+'/'+name]=sha(dir+'/'+name);
+ profiles.push({profile,order:s.order,variant:s.variant,newLessons:24,correctReplies:34,wrongRecoveries:3,familiarWrites:profile==='beginner'?0:2,repetitions:3,readings:4,returns:6,restores:result.restores.length,workSamples:result.workSamples.length,sawIngredients:result.sawIngredients,sawTray:result.sawTray,ledger:hearthLedger(s.work),earlierCampWorldReturn:returned.steps,actualTrialCheckpointSha256:sha(dir+'/trial-state.json')});
+}
+const connectionPath='docs/complete-game/mountain-hearth-player-connection-evidence.json',connection=read(connectionPath);
+assert.equal(connection.compiledFirefox.chapters,68);assert.equal(connection.compiledFirefox.decodedEndedDevelopmentClips,102);assert.equal(connection.completePublicSkips.routes,4);
+for(const[path,hash]of Object.entries(connection.sourceHashes))assert.equal(sha(path),hash,path);
+const receipt={checkpoint:'Hearth three actual same-profile normal journeys and earlier Camp-world returns',profiles,sourceHashes:sharedHashes,connectionReceiptSha256:sha(connectionPath),compiledBuild:connection.compiledFirefox.build,rawEvidenceSha256,acceptance:{acceptedDistricts:33,acceptedManuscriptPages:5,hearthDistrictAccepted:true,actualNormalHearthBrowserJourneys:3,wholeGameGoal:'active',published:false},fixtures:'Same-profile accepted Court saves, controlled model ends and delayed-recall clock, suppressed background review prompts, existing Run control, real HTTP art fault. Physical pointer movement and finite cook/baker work execute normally. Actual development-clip decoding is proved separately by the compiled receipt.',pending:['Qualified/native Arabic and voice review','Owner scene judgement and learner/device/controller/duration/retention/transfer checks','The remaining fifteen districts, beginning with Weather Ridge, three scholars/pages, sixteen post-story destinations, ending, optional/continuing life and full-game release requirements'],releaseReady:false};
+fs.writeFileSync('docs/complete-game/mountain-hearth-normal-evidence.json',JSON.stringify(receipt,null,2)+'\n');console.log(JSON.stringify({normalJourneys:3,earlierCampReturns:3,acceptedDistricts:33,acceptedPages:5,releaseReady:false}));

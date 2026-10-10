@@ -1,0 +1,51 @@
+{
+  "status": "Rejected full reader run, retained partial evidence only. A replay is required; Hearth is not accepted.",
+  "browser": "Firefox",
+  "profile": "reader",
+  "directory": ".local/complete-game-evidence/gogo-mountain-hearth-reader-trial-reopen-rejected/",
+  "correctReplies": 34,
+  "wrongRecoveries": 3,
+  "familiarWrites": 2,
+  "repetitions": 3,
+  "readings": 4,
+  "returns": 6,
+  "reportedFiniteWork": true,
+  "earlierPages": 5,
+  "activeSavedTrial": {
+    "district": "mountainHearth",
+    "answers": 8,
+    "total": 20,
+    "missed": 0
+  },
+  "failure": "The owned run ended one waiting for an automatically reopened trial dialog after reloading at answer eight. Saved trial answers remained intact; the next driver explicitly reopens the actual trial through Nayla when needed.",
+  "sourceHashes": {
+    "src/components/Opening/MountainHearthMoment.jsx": "54fdfb12d82986a690353f97d7a72fba6425c5c180db88d8e23598d42fc263d4",
+    "src/components/Opening/DistrictTrial.jsx": "5dd8eb070cb9e41f32a474e7efa85916c38960a1035782ca8134b9779a08f840",
+    "src/components/Opening/OpeningWorld.jsx": "6cc10d5dafbcab1f76b15c372b152d907f210af6d94016ad34f49c9ed5047d3f",
+    "src/game/scenes/OpeningScene.js": "07ba9842dd0aaa6e2e28241d5208ce5662507727a476a34807081d56fcf15db6",
+    "src/store/slices/oasisJourneySlice.js": "9c8c4495d5a7541a7a63aff3804c5eb527017cbf1c5831c818c50b728fff7381",
+    "src/store/slices/openingSlice.js": "efe3b57241be65b7f898072266c4c2df66163904c4df67bded38bcea2e7b6a99",
+    "src/data/opening/safeArrival.js": "14d448dac9631f35b03802137361a5c8b7bc1e6f3790629dedd31718b93cfe35",
+    "src/data/oasis/mountainHearthReadiness.js": "93e8d822b0dd263f42f0835a0c09e16aacbf65ae4151495ae21c65e3174e91b2",
+    "src/game/systems/MountainHearthWorkers.js": "8f22577259894b0e3e822b5bad79b49478cc2847534c75e4f8bb6a467dc629d2",
+    "src/data/oasis/mountainHearthProjection.js": "d8c6a33088c056ddf51488158fd7ad31fe13bc97b42fb825bfa81e19f6ccdc34",
+    "src/data/oasis/mountainHearthCommands.js": "87ed8b5baaa1606553a3849dd6f82512539189ce55316f566690ebb0039bd982",
+    "scripts/opening-browser-helpers.mjs": "963ab02166c0cd67fed622dbe07deba0d9c0f886085fbb0caca5029ca48f3f75",
+    "scripts/verify-mountain-hearth.mjs": "3f2395a29e41ea5524d16c6e524bdd28a79915002e243ce395743cde1a7edf32",
+    "scripts/mountain-hearth-normal-journey.mjs": "e1ab05bd5897cfb90f0cd255c183b28c506f740c9f58b245ae87572cd550a672",
+    "scripts/mountain-hearth-art-fault-server.mjs": "09a652dd13f7999517e5e014efa66d8cf2fe0d4d6c2c702b167920d6b9ce329c",
+    "scripts/record-mountain-hearth-normal.mjs": "8e6189f52a8006d5c104dd44f4b787ccc9bdd7a5eb9e1ee06d24497ad9ccbc96"
+  },
+  "rawEvidenceSha256": {
+    "failure-state.json": "c6b29946cdc222c31a7fc4a7ee577fe14e8547cae4138547ca7dca8a541c786e",
+    "taught-state.json": "1dc96867017d117608d8603b6796232dc097793c6b0a2715a251e5e6bfb135fd",
+    "story-state.json": "746a44c84f2a2dc63e7d1adcbd315640d2fcf88c24df2b29c3751f12a0203af2",
+    "failure-scene.json": "ed9c199aba2552f07fa1e3fe23c2323497eb152b59ee0280522ec1f4b53a112d",
+    "failure-dialog.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "exit-code.txt": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+  },
+  "fixtures": "Controlled model ends, a delayed-recall clock, suppressed background review prompts, existing Run control and same-profile accepted Court saves. No actual spoken competence or human approval inferred.",
+  "releaseReady": false,
+  "taughtDevelopmentRecords": 466,
+  "newRegionalLessons": 24
+}

@@ -1,0 +1,417 @@
+{
+  "status": "Exact-source unregistered noun selections and one explicitly adapted vowel mark. No new map, word, audio, trial or playable district is registered; qualified/native review remains pending.",
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "CC BY-SA 4.0 and GFDL; Wiktionary contributors via Kaikki, local SOURCE.txt.",
+  "purpose": "Weather Ridge: compare authored observations, distinguish an expectation from an observed change, clarify a revised fictional travel plan and remember who needs a sheltered route. This is teaching material, without a real weather forecast or emergency guidance.",
+  "existingDefinitionBaseline": 466,
+  "newDefinitions": 12,
+  "coreWords": [
+    "barq",
+    "raad",
+    "rutuba",
+    "balal",
+    "asifa",
+    "saqi",
+    "tawaqqu",
+    "tahdhir",
+    "himaya",
+    "malja",
+    "miqyas",
+    "dhawaban",
+    "rih",
+    "sahab",
+    "dabab",
+    "thalj",
+    "ghadan",
+    "qarar",
+    "ittifaq",
+    "waqt"
+  ],
+  "regionalReuse": [
+    "matar",
+    "rasd",
+    "shamal",
+    "janub",
+    "jiha",
+    "masafa",
+    "shams",
+    "samaa",
+    "zill",
+    "intizar"
+  ],
+  "existingReuseForms": {
+    "rih": {
+      "ar": "رِيحٌ",
+      "en": "wind"
+    },
+    "sahab": {
+      "ar": "سَحَابٌ",
+      "en": "clouds"
+    },
+    "dabab": {
+      "ar": "ضَبَابٌ",
+      "en": "fog"
+    },
+    "thalj": {
+      "ar": "ثَلْجٌ",
+      "en": "snow"
+    },
+    "ghadan": {
+      "ar": "غَدًا",
+      "en": "tomorrow"
+    },
+    "qarar": {
+      "ar": "قَرَارٌ",
+      "en": "decision"
+    },
+    "ittifaq": {
+      "ar": "اِتِّفَاقٌ",
+      "en": "agreement"
+    },
+    "waqt": {
+      "ar": "وَقْتٌ",
+      "en": "time"
+    },
+    "matar": {
+      "ar": "مَطَرٌ",
+      "en": "rain"
+    },
+    "rasd": {
+      "ar": "رَصْدٌ",
+      "en": "observation"
+    },
+    "shamal": {
+      "ar": "شَمَالٌ",
+      "en": "north"
+    },
+    "janub": {
+      "ar": "جَنُوبٌ",
+      "en": "south"
+    },
+    "jiha": {
+      "ar": "جِهَةٌ",
+      "en": "direction"
+    },
+    "masafa": {
+      "ar": "مَسَافَةٌ",
+      "en": "distance"
+    },
+    "shams": {
+      "ar": "شَمْسٌ",
+      "en": "sun"
+    },
+    "samaa": {
+      "ar": "سَمَاءٌ",
+      "en": "sky"
+    },
+    "zill": {
+      "ar": "ظِلٌّ",
+      "en": "shade"
+    },
+    "intizar": {
+      "ar": "اِنْتِظَارٌ",
+      "en": "waiting"
+    }
+  },
+  "mountainUnionBefore": 84,
+  "mountainUnionWithDraft": 104,
+  "remainingWordsWithin120PlanningBudget": 16,
+  "overlapMethod": "Stable ID and unvowelled lemma compared against all 466 current definitions; no overlap found. Earlier Mountain study unions counted once.",
+  "rawExtract": ".local/complete-game-evidence/mountain-weather-lexicon-inspection.json",
+  "words": {
+    "barq": {
+      "ar": "بَرْقٌ",
+      "tr": "barqun",
+      "en": "lightning",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "برق",
+        "partOfSpeech": "noun",
+        "sourceLine": 2078,
+        "rawLineSha256": "5ad5c5f1232d7feb2bf6377e1d72810072e66a868981c6cfb361cde92c345ad0",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "lightning"
+        ],
+        "inspectedForm": "بَرْقٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "raad": {
+      "ar": "رَعْدٌ",
+      "tr": "raʕdun",
+      "en": "thunder",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "رعد",
+        "partOfSpeech": "noun",
+        "sourceLine": 3285,
+        "rawLineSha256": "11e0cfb4344ce97d3e27d3ad42ed4dd07ccaf8233c2d0440fc95c712f173b1a4",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "thunder"
+        ],
+        "inspectedForm": "رَعْدٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "rutuba": {
+      "ar": "رُطُوبَةٌ",
+      "tr": "ruṭūbatun",
+      "en": "humidity",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "رطوبة",
+        "partOfSpeech": "noun",
+        "sourceLine": 2238,
+        "rawLineSha256": "8fe5bad21a452bd0db4a9a1482785df0d0b7ea34c8e514025a36e845ee579e39",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "humidity, moistness, dampness"
+        ],
+        "inspectedForm": "رُطُوبَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "balal": {
+      "ar": "بَلَلٌ",
+      "tr": "balalun",
+      "en": "wetness",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "بلل",
+        "partOfSpeech": "noun",
+        "sourceLine": 3010,
+        "rawLineSha256": "6fd31e3aac554ee2d0c9762cef0ad799c9ee48a3f9359f623b455d6b3a5df7e2",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "wetness"
+        ],
+        "inspectedForm": "بَلَلٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "asifa": {
+      "ar": "عَاصِفَةٌ",
+      "tr": "ʕāṣifatun",
+      "en": "storm",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "عاصفة",
+        "partOfSpeech": "noun",
+        "sourceLine": 8385,
+        "rawLineSha256": "5ed302a38347d914fd6b4e6072b24dd4cbd40812944c7a915ecef2e00e6990f0",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "storm"
+        ],
+        "inspectedForm": "عَاصِفَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "saqi": {
+      "ar": "صَقِيعٌ",
+      "tr": "ṣaqīʕun",
+      "en": "hoarfrost",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "صقيع",
+        "partOfSpeech": "noun",
+        "sourceLine": 64451,
+        "rawLineSha256": "a8ce9b100d930ccad0dab69b12bda94839f8f036c0e5aa977724b684631cb587",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "hoarfrost"
+        ],
+        "inspectedForm": "صَقِيعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "tawaqqu": {
+      "ar": "تَوَقُّعٌ",
+      "tr": "tawaqquʕun",
+      "en": "expectation",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "توقع",
+        "partOfSpeech": "noun",
+        "sourceLine": 6124,
+        "rawLineSha256": "2bcb626455d67d72d71bf248218d6f410e0c9ba001ebc49a1047e3879f4e6ac6",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "expectation"
+        ],
+        "inspectedForm": "تَوَقُّعٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "tahdhir": {
+      "ar": "تَحْذِيرٌ",
+      "tr": "taḥḏīrun",
+      "en": "warning",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "تحذير",
+        "partOfSpeech": "noun",
+        "sourceLine": 4207,
+        "rawLineSha256": "55a6957327ee996b71494d97ecaaab0604dcdc90f4c4513ec141bdd42e899990",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "verbal noun of حَذَّرَ (ḥaḏḏara) (form II)",
+          "warning (“instance of warning someone”)"
+        ],
+        "inspectedForm": "تَحْذِيرٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "himaya": {
+      "ar": "حِمَايَةٌ",
+      "tr": "ḥimāyatun",
+      "en": "protection",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "حماية",
+        "partOfSpeech": "noun",
+        "sourceLine": 10783,
+        "rawLineSha256": "8e20cf1a39cf158b0f1cf2ee1ae7c8cea5b420dfd263d602398663eb055d6952",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "protection"
+        ],
+        "inspectedForm": "حِمَايَةٌ",
+        "formTags": [
+          "ar-infl-a",
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "malja": {
+      "ar": "مَلْجَأٌ",
+      "tr": "maljaʔun",
+      "en": "shelter",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ملجأ",
+        "partOfSpeech": "noun",
+        "sourceLine": 58774,
+        "rawLineSha256": "0a4f5661465ea51572dc4317f3fdeb4fb1c6c97291b192b25449929631f32282",
+        "selectedSenseIndex": 0,
+        "selectedGlosses": [
+          "shelter, refuge, asylum"
+        ],
+        "inspectedForm": "مَلْجَأٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    },
+    "miqyas": {
+      "ar": "مِقْيَاسٌ",
+      "tr": "miqyāsun",
+      "en": "measuring tool",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "مقياس",
+        "partOfSpeech": "noun",
+        "sourceLine": 70705,
+        "rawLineSha256": "c507ccb8329d13c4c8561b7c0efb3692ca9e927dbb0cb264503186c453668b61",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "tool for measurement"
+        ],
+        "inspectedForm": "مِقْياسٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "Added the short fathah on qaf for the fully vowelled teaching draft. Source form is retained above; qualified/native review is required."
+      }
+    },
+    "dhawaban": {
+      "ar": "ذَوَبَانٌ",
+      "tr": "ḏawabānun",
+      "en": "melting",
+      "review": "pending-qualified-review",
+      "evidence": {
+        "lemma": "ذوبان",
+        "partOfSpeech": "noun",
+        "sourceLine": 75860,
+        "rawLineSha256": "6d1625198bdca42feb7f5d7c1b4a8c340d0a9f01eb698c18793b8ce77b61a68a",
+        "selectedSenseIndex": 1,
+        "selectedGlosses": [
+          "solution, melting (heating a solid until it becomes a liquid)"
+        ],
+        "inspectedForm": "ذَوَبَانٌ",
+        "formTags": [
+          "indefinite",
+          "nominative",
+          "singular",
+          "triptote"
+        ],
+        "teachingFormAdaptation": "None. Exact selected local indefinite nominative singular form."
+      }
+    }
+  }
+}

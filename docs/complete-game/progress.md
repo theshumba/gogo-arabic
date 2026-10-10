@@ -1,5 +1,13 @@
 # Complete game progress
 
+## Hearth normal continuation and Weather Ridge preparation
+
+The first normal reader attempt stopped at an inherited word-review interruption before Hearth. The retained retry completed all 34 correct replies, three wrong recoveries, two familiar writes, three repetitions, finite cooking/baking, four readings, six returns, rest and discovery. It taught all 24 new regional words, completed twenty delayed recalls and saved eight correct trial answers. The owned run ended one waiting for automatic trial reopening after reload, so it is rejected. Both failure directories remain local. `mountain-hearth-reader-partial-evidence.json` records only this partial evidence.
+
+The unchanged player now has a normal journey driver that explicitly reopens an active saved trial through Nayla when needed. Reader replay session 75030 is live at this checkpoint, with output in `.local/complete-game-evidence/mountain-hearth-normal-reader-resume.log`. The separate letter-aware and beginner routes and all three earlier Camp-world returns remain required. No new district or sixth page is counted: 32 of 48 districts and five of eight scholars/pages remain accepted locally. The full goal stays active and unpublished.
+
+Weather Ridge has twelve exact-source unregistered noun candidates, eight core reuses and ten additional contextual reuses. A fresh full dictionary hash matches the retained source; each selected sense and form has its source-line hash. One added short vowel in the measuring-tool draft is explicitly pending review. The proposed study union is 104 words, against 84 in the current three Mountain districts and the 120-word regional planning budget. `mountain-weather-content-draft.json` adds no runtime definitions, places, audio or trial.
+
 ## Hearth Lane player, audio and save connection
 
 Hearth now uses the shared player, physical Court entrance, conversation screens, kitchen/bakery workers, native carried supplies and saved stock. The six places, 24 additional definitions and one trial contract bring the registered totals to 206 places, 466 definitions, 38 trial contracts and 192 cast rows. All 200 earlier places remain exact except the deliberate Court exit; 442 earlier definitions, 37 trial contracts, 186 cast rows/pixels, old audio and earlier still recipes remain exact. The 69 native Hearth art entries include 24 teaching diagrams. Owner and qualified language/voice review remain pending.

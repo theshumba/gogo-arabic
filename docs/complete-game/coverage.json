@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival and Healer Court, both accepted in all three controlled normal profiles and compiled public demo routes. Hearth Lane is source preparation.",
+      "sourceStatus": "Legacy rooms plus registered native Arrival and Healer Court, both accepted in all three controlled normal profiles. Hearth Lane has shared player, finite work, audio, public saves and accepted compiled demo routes; its three normal continuations remain pending.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1173,7 +1173,24 @@
         "decodedEndedDevelopmentClips": 102,
         "actualNormalHearthBrowserJourneys": 0,
         "completePublicSkipRoutes": 4,
-        "publicSkipStepsPerRoute": 15
+        "publicSkipStepsPerRoute": 15,
+        "normalReaderPartialEvidence": "docs/complete-game/mountain-hearth-reader-partial-evidence.json",
+        "normalReaderStatus": "Rejected full run after eight saved trial answers; complete replay pending."
+      },
+      "nativeWeatherPreparation": {
+        "status": "Exact-source unregistered lexical draft; qualified/native review pending.",
+        "contentDraft": "docs/complete-game/mountain-weather-content-draft.json",
+        "newNounCandidates": 12,
+        "coreEarlierReuses": 8,
+        "regionalReuseWords": 10,
+        "mountainStudyUnionBefore": 84,
+        "mountainStudyUnionWithDraft": 104,
+        "remainingWordsWithin120PlanningBudget": 16,
+        "teachingFormAdaptations": [
+          "One added short vowel in the measuring-tool draft, explicitly recorded against the exact source form."
+        ],
+        "newRuntimeWordsPlacesTrialsPages": 0,
+        "next": "Continue Weather Ridge after the three normal Hearth journeys and earlier-world returns are accepted. Preserve the approved Weather Ridge, Shelter Workshop, Pass Departure and sixth scholar order."
       }
     },
     {
