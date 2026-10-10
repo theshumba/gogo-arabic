@@ -1,5 +1,19 @@
 # Complete game progress
 
+## Shelter normal/demo save connection and development audio, 10 October
+
+Previous goal turn: progress, the source story, independent bay checks and demo routes were committed. Current HEAD and protected owner-mixed files were revalidated before connecting the same story to the main saved journey. No district acceptance or full-game scope is inferred from this checkpoint.
+
+Older backups gain only an empty Shelter story record. Canonical root commands retain the real request/work/check/correction/promise conditions, and demo presets, skips, scoped reset and pass facts stay unavailable in normal mode. A completed story and four readings can set a story-ready flag; independent word recall and practised modality still control trial readiness. No new trial pass, word strength, speaking assessment or sixth page is awarded.
+
+Twelve normal source branches complete 16,344 public-backup restores through the actual root reducers and codec. Twelve separate demo branches complete 16,308. All 84 demo chapter leaves round-trip, malformed import attempts leave the live store unchanged, and scoped reset/slot tests retain earlier checks and normal storage sentinels. The same actual Weather parent hashes retain earlier words and journey leaves; the source story separately proves all earlier opening records unchanged. Recorded canonical worker events are replayed at the root boundary. New teaching, model ends and nearby player approaches remain explicit fixtures, with actual measured controllers proved in the separate source exercise. These are not walked normal/public browser journeys. The demo predecessor deliberately omits earlier bounded dialogue attempts/practised as a separate authored source fixture; it is not a normal backup imported into demo.
+
+The first root driver uses an older receipt filename and is retained as a rejected run. Its corrected owned job 3717 ends zero. Thirty-eight affected checks pass first, followed by full regression: 7,110 passes, zero failures and eleven existing skips across 463 files. The installed Redux Toolkit declarations/examples confirm the existing slice/thunk/middleware pattern. No installed framework API is guessed from training data.
+
+Installed Majed ar_001 generates 26 noun clips and 85 fictional model clips in isolated local storage, 111 in total. Nonempty PCM checks pass and all 3,385 protected production files remain exact. Owned disposable Firefox media job 18576 ends zero: all 111 muted, accelerated local WAVs decode and end with duration/hash checks and no page errors. This is isolated media evidence, with no native approval or game/browser journey inferred. The installed Playwright launch/preference declarations were read. No paid voice, new pack, engine, owner verdict or publication is introduced.
+
+Receipts: `mountain-shelter-root-evidence.json` and `mountain-shelter-development-audio-evidence.json`. Next: connect player places/travel, teaching, audio, the district trial and owner-demo controls. Actual normal/public Firefox journeys, earlier-world returns and human review remain necessary. Shelter player places and words remain unregistered: runtime stays at 212 places, 478 development definitions and 198 cast rows. Controlled acceptance remains 34 of 48 districts and five of eight scholars/pages. Thirty-four major pieces and the wider optional/continuing-life/human/system scope remain. The entire game goal stays active, local and unpublished.
+
 ## Shelter Workshop source story and demo, 10 October
 
 Previous implementation turn: progress, the construction and conserved repair work were committed. The intervening count answer changed no implementation state. Current HEAD and protected owner-mixed files were checked before continuing the full approved game scope.

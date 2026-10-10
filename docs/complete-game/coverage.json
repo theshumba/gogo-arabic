@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court, Hearth and Weather, each accepted in all three controlled normal profiles with earlier-world returns. Shelter now has unregistered construction, finite work, sourced curriculum, full story and isolated demo chapters; human language/voice/owner review remains pending.",
+      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court, Hearth and Weather, each accepted in all three controlled normal profiles with earlier-world returns. Shelter now has source construction/work/story/demo, an additive normal/demo save connection and isolated development audio, with player/word/trial/audio registration still ahead; human language/voice/owner review remains pending.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1291,7 +1291,7 @@
         ]
       },
       "nativeShelterPreparation": {
-        "status": "Shelter source story, physical inspection conditions, conserved work and isolated demo only. Not registered or accepted as a playable district.",
+        "status": "Source story plus additive normal/demo root save connection and isolated generated development audio. Player places, words, trial and audio remain unregistered; no new district acceptance.",
         "newSourceMaps": 6,
         "sourceCastRowsAdded": 6,
         "originalArtEntries": 63,
@@ -1300,11 +1300,11 @@
         "regionalStudyWords": 44,
         "sourceBranches": 12,
         "workLeafJSONRestores": 672,
-        "mainSaveCodecRegistration": false,
+        "mainSaveCodecRegistration": true,
         "normalBrowserJourneys": 0,
         "publicBrowserJourneys": 0,
         "releaseReady": false,
-        "next": "Connect strict root/public normal/demo saves, player places and travel, development models, teaching and trial. Then run actual normal/public Firefox journeys and earlier-world returns before district acceptance; continue the whole later scope.",
+        "next": "Connect player places and physical travel, teaching, audio, the district trial and owner-demo controls. Run actual normal/public Firefox journeys and earlier-world returns before accepting the district; continue the complete later scope.",
         "evidence": "docs/complete-game/mountain-shelter-work-evidence.json",
         "sourceStoryBranches": 24,
         "sourceStoryAcceptedEvents": 32652,
@@ -1333,7 +1333,26 @@
           "skipped": 0
         },
         "fullRegressionRerun": false,
-        "storyDemoEvidence": "docs/complete-game/mountain-shelter-story-demo-evidence.json"
+        "storyDemoEvidence": "docs/complete-game/mountain-shelter-story-demo-evidence.json",
+        "normalRootBranches": 12,
+        "demoRootBranches": 12,
+        "rootPublicCodecRestores": {
+          "normal": 16344,
+          "demo": 16308
+        },
+        "rootDemoChapterLeavesRoundTripped": 84,
+        "rootRegression": {
+          "passed": 7110,
+          "failed": 0,
+          "existingSkips": 11,
+          "files": 463
+        },
+        "isolatedDevelopmentAudioClips": 111,
+        "actualIsolatedFirefoxDecodedAndEnded": 111,
+        "registeredShelterAudioClips": 0,
+        "protectedProductionFilesUnchangedByAudio": 3385,
+        "rootEvidence": "docs/complete-game/mountain-shelter-root-evidence.json",
+        "developmentAudioEvidence": "docs/complete-game/mountain-shelter-development-audio-evidence.json"
       }
     },
     {

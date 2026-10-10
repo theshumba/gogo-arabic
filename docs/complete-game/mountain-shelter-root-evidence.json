@@ -1,0 +1,303 @@
+{
+  "status": "Additive Shelter normal/demo journey saves and canonical root commands. Player places, teaching, trial and audio registration remain ahead.",
+  "mainJourneySaveRegistered": true,
+  "registeredPlayerPlaces": 0,
+  "registeredShelterWords": 0,
+  "registeredShelterClips": 0,
+  "acceptedDistricts": 34,
+  "pages": 5,
+  "normalBrowserJourneys": 0,
+  "publicBrowserJourneys": 0,
+  "normalRootBranches": 12,
+  "demoRootBranches": 12,
+  "publicCodecRestores": {
+    "normal": 16344,
+    "demo": 16308
+  },
+  "demoChapterLeavesRoundTripped": 84,
+  "normalRootDemoPresetsResetSkipAndPassBlocked": true,
+  "rootStoryReadinessDoesNotAwardTrialPassOrPage": true,
+  "malformedImportLeavesStoreUnchanged": true,
+  "demoSlotAndNormalStorageSentinelsExact": true,
+  "sourceEarlierLearningAndRootWordsJourneyLeavesExact": true,
+  "regression": {
+    "numPassedTests": 7110,
+    "numFailedTests": 0,
+    "numPendingTests": 11
+  },
+  "regressionFiles": 463,
+  "branches": [
+    {
+      "mode": "normal",
+      "branches": [
+        {
+          "profile": "reader",
+          "variant": "sami-quiet",
+          "order": "cloth-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "reader",
+          "variant": "sami-quiet",
+          "order": "carpentry-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "reader",
+          "variant": "rana-quiet",
+          "order": "cloth-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "reader",
+          "variant": "rana-quiet",
+          "order": "carpentry-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "sami-quiet",
+          "order": "cloth-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "sami-quiet",
+          "order": "carpentry-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "rana-quiet",
+          "order": "cloth-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "rana-quiet",
+          "order": "carpentry-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 2,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "sami-quiet",
+          "order": "cloth-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "sami-quiet",
+          "order": "carpentry-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "rana-quiet",
+          "order": "cloth-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "rana-quiet",
+          "order": "carpentry-first",
+          "restores": 1362,
+          "correct": 38,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        }
+      ]
+    },
+    {
+      "mode": "demo",
+      "branches": [
+        {
+          "profile": "reader",
+          "variant": "sami-quiet",
+          "order": "cloth-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "reader",
+          "variant": "sami-quiet",
+          "order": "carpentry-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "reader",
+          "variant": "rana-quiet",
+          "order": "cloth-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "reader",
+          "variant": "rana-quiet",
+          "order": "carpentry-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "sami-quiet",
+          "order": "cloth-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "sami-quiet",
+          "order": "carpentry-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "rana-quiet",
+          "order": "cloth-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "letters",
+          "variant": "rana-quiet",
+          "order": "carpentry-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "sami-quiet",
+          "order": "cloth-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "sami-quiet",
+          "order": "carpentry-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "rana-quiet",
+          "order": "cloth-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        },
+        {
+          "profile": "beginner",
+          "variant": "rana-quiet",
+          "order": "carpentry-first",
+          "restores": 1359,
+          "correct": 0,
+          "written": 0,
+          "earlierRecordsExact": true,
+          "normalPassAwarded": false
+        }
+      ]
+    }
+  ],
+  "fixtures": "Disposable in-memory storage and source teaching/model-end/player-position fixtures. Real root reducers and public save codec. New-word teaching, model ends and adjacent positions are explicit fixtures. Recorded canonical worker events replay at the root command boundary; the separate source exercise runs actual measured workers. No player registration, decoded clips or walked browser learning is inferred.",
+  "demoPredecessor": "Separate source fixture derived from earlier story outcomes, omitting earlier bounded dialogue attempts/practised. Not a normal backup import.",
+  "sourceHashes": {
+    "src/data/oasis/journey.js": "a500532ff2e73c09d2db19b6c11e9bd4a20d8b9b232f77aaf9b9cbd35351f60b",
+    "src/store/slices/oasisJourneySlice.js": "6523085c4b5ac1472b1441bf80f6003739f4cee7d61147fc55a8c8b8c68b58db",
+    "src/store/slices/openingSlice.js": "6e819fd46db58e9ec9204f20180326ca97c3984ff795a027208de1c7e6a340a0",
+    "src/store/slices/demoSlice.js": "3287f02adc735af29e5d5b3746e88bbddbec6ce15e247c0f8a015bc385b6ec40",
+    "src/services/saveManager.js": "3e98f50422d432b0087c7e897aa52eb97429e1ded011bda3639587705d3e9902",
+    "src/store/demoGuard.js": "638a2dc9c0968bfb95e3cdb37d9c547139dc7d6c43e33d31f6840b40d82b5448",
+    "scripts/verify-mountain-shelter-root.mjs": "e9ecad5e2e0008128d4854dd49748aee741c38e078bacbbbf65f138565ad7b4b"
+  },
+  "supportingSourceHashes": {
+    "scripts/collect-mountain-shelter-root.py": "bfd9f5cbe684dbfbe6b1fb0ed1d84832392c8b459cecc83daf41f2b98540111f",
+    "src/data/__tests__/mountainShelterSave.test.js": "a51cdf3039bd26352d5032c303e79370b959f09a753fb72f66c23d6f797fbf10"
+  },
+  "retainedProofHashes": {
+    ".local/complete-game-evidence/mountain-shelter-root-result.json": "939663d7c71e0247e47f46a8c11fb44c9699e019d84727cae9e63d221a2e5f40",
+    ".local/complete-game-evidence/mountain-shelter-root-regression.json": "f7080e1ec60e41b09eb2b1c71e2bd0ecbe4bdc46d8e7d452b7328090162296c7",
+    ".local/complete-game-evidence/mountain-shelter-story-inspection-source.json": "7f20d78a406f4763b15546605f32358fdd76a5d59ca316c34a4a49fe34d15604"
+  },
+  "languageVoiceOwnerLearnerDeviceDurationRetentionTransferReview": "pending",
+  "releaseReady": false
+}

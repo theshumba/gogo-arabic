@@ -1,3 +1,9 @@
+import {freshMountainShelter,applyMountainShelterEvent} from '../../data/oasis/mountainShelter.js';
+import {mountainShelterDemoMoment} from '../../data/oasis/mountainShelterDemo.js';
+import {canonicalMountainShelterCommand} from '../../data/oasis/mountainShelterCommands.js';
+import {mountainShelterStoryReady,mountainShelterReadiness} from '../../data/oasis/mountainShelterReadiness.js';
+import {mountainShelterAvailable} from '../../data/oasis/mountainShelterWorkCommands.js';
+import {rememberMountainShelter} from './openingSlice.js';
 import {freshMountainWeather,applyMountainWeatherEvent} from '../../data/oasis/mountainWeather.js';
 import {mountainWeatherDemoMoment} from '../../data/oasis/mountainWeatherDemo.js';
 import {canonicalMountainWeatherCommand} from '../../data/oasis/mountainWeatherCommands.js';
@@ -107,6 +113,12 @@ const routeOf = (state) => springOf(state).route ??= freshSpringRoute();
 const soukOf=(state) => state.souk ??= freshSouk();
 const marketOf=(state) => soukOf(state).market ??= freshMarket();
 const slice = createSlice({ name: 'oasisJourney', initialState: freshOasisJourney(), reducers: {
+  mountainShelterEvent(state,{payload}) {
+    const next=JSON.parse(JSON.stringify(state.mountainShelter||freshMountainShelter()));
+    if(applyMountainShelterEvent(next,payload,{demo:IS_DEMO}))state.mountainShelter=next;
+  },
+  resetDemoMountainShelter(state) {if(IS_DEMO)state.mountainShelter=freshMountainShelter();},
+  setDemoMountainShelterMoment(state,{payload}) {if(IS_DEMO){const s=mountainShelterDemoMoment(payload?.id,payload?.variant,payload?.order);if(s)state.mountainShelter=s;}},
   mountainWeatherEvent(state,{payload}) {
     const next=JSON.parse(JSON.stringify(state.mountainWeather||freshMountainWeather()));
     if(applyMountainWeatherEvent(next,payload,{demo:IS_DEMO}))state.mountainWeather=next;
@@ -947,5 +959,18 @@ export const mountainWeatherCommand=(event,physical)=>(dispatch,getState)=>{
 export const startMountainWeatherTrial=payload=>(dispatch,getState)=>{
  const state=getState(),o=state.opening,p=o?.position;
  if(IS_DEMO||payload?.district!=='mountainWeather'||!Number.isFinite(payload.at)||!mountainWeatherReadiness(state,payload.at).ready||o.map!=='weatherridge'||!p||Math.abs(p.x-49)+Math.abs(p.y-29)>1)return;
+ dispatch(startOpeningTrial(payload));
+};
+
+export const {resetDemoMountainShelter,setDemoMountainShelterMoment}=slice.actions;
+export const mountainShelterCommand=(event,physical)=>(dispatch,getState)=>{
+ const canonical=canonicalMountainShelterCommand(getState(),event,IS_DEMO,physical);if(!canonical)return;
+ dispatch(slice.actions.mountainShelterEvent(canonical));
+ const state=getState();if(!IS_DEMO&&mountainShelterAvailable(state)&&mountainShelterStoryReady(state.oasisJourney.mountainShelter))dispatch(rememberMountainShelter());
+};
+
+export const startMountainShelterTrial=payload=>(dispatch,getState)=>{
+ const state=getState(),o=state.opening,p=o?.position;
+ if(IS_DEMO||payload?.district!=='mountainShelter'||!Number.isFinite(payload.at)||!mountainShelterReadiness(state,payload.at).ready||o.map!=='sheltercourt'||!p||Math.abs(p.x-49)+Math.abs(p.y-29)>1)return;
  dispatch(startOpeningTrial(payload));
 };
