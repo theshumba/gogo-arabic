@@ -1,0 +1,90 @@
+// Original fictional fully vowelled fusha, qualified/native review pending. Model stars are authored exercise objects, never real astronomy.
+const line=(ar,en)=>({ar,en,source:"Original fictional teaching draft, src/data/oasis/starOasisLines.js",review:"pending-qualified-native-review"});
+export const STAR_OASIS_LINES={
+ soInvitation:line("إِلَى أَيْنَ يَذْهَبُ الزَّائِرُ؟","Where is the visitor going?"),
+ soToShelter:line("يَذْهَبُ إِلَى الْمَلْجَإِ عَلَى التَّلِّ.","The visitor is going to the shelter on the rise."),
+ soToCourt:line("يَبْقَى فِي السَّاحَةِ وَلَا يَسْلُكُ الْمَسَارَ.","The visitor stays in the court and does not follow the route."),
+ soModelQuestion:line("هَلْ نَصِفُ نُجُومَ نَمُوذَجِنَا؟","Are we describing the stars in our model?"),
+ soModelOnly:line("نَعَمْ، نَصِفُ نَمُوذَجًا فِي هٰذَا التَّمْرِينِ.","Yes, we describe a model in this exercise."),
+ soRealSky:line("نَصِفُ السَّمَاءَ الْحَقِيقِيَّةَ مِنْ هٰذَا النَّمُوذَجِ.","We describe the real sky from this model."),
+ soRepeatGoal:line("أَعِدْ وِجْهَةَ الزَّائِرِ.","Repeat the visitor’s destination."),
+ soEarlierClue:line("اِتْبَعِ النَّجْمَ عِنْدَ الْمَدْخَلِ.","Follow the star at the entrance."),
+ soWatchTree:line("فِي نَمُوذَجِنَا، النَّجْمُ فَوْقَ الْمَدْخَلِ بِجَانِبِ الشَّجَرَةِ.","In our model, the star is above the entrance beside the tree."),
+ soWatchStone:line("فِي نَمُوذَجِنَا، النَّجْمُ فَوْقَ الْمَدْخَلِ بِجَانِبِ الْحَجَرِ.","In our model, the star is above the entrance beside the stone."),
+ soClarify:line("أَيُّ مَدْخَلٍ تَعْنِي؟","Which entrance do you mean?"),
+ soAskDetail:line("أَسْأَلُ عَنْ وَصْفِ الْمَدْخَلِ.","I ask for a description of the entrance."),
+ soGuessDetail:line("أَخْتَارُ مَدْخَلًا قَبْلَ التَّوْضِيحِ.","I choose an entrance before clarification."),
+ soKeptQuestion:line("هَلْ نُبْقِي الْوَصْفَ الْأَوَّلَ؟","Do we retain the first description?"),
+ soKeepClue:line("نَعَمْ، نُبْقِيهِ مَعَ التَّوْضِيحِ.","Yes, we retain it beside the clarification."),
+ soEraseClue:line("لَا، نَمْحُوهُ بَعْدَ السُّؤَالِ.","No, we erase it after asking."),
+ soRepeatQuestion:line("هَلْ تَطْلُبُ إِعَادَةَ الْوَصْفِ؟","Do you ask for the description again?"),
+ soRepeatYes:line("نَعَمْ، أَطْلُبُ إِعَادَتَهُ قَبْلَ الْمَشْيِ.","Yes, I ask for it again before walking."),
+ soRepeatNo:line("لَا، أُخْفِي غُمُوضَ الْوَصْفِ.","No, I hide the ambiguity in the description."),
+ soPlanReed:line("أَمُرُّ بِالْمَدْخَلِ عِنْدَ الشَّجَرَةِ، ثُمَّ يَكُونُ الْمَاءُ عَلَى يَمِينِي، ثُمَّ أَصِلُ إِلَى الْقُمَاشِ الْمُخَطَّطِ.","I pass the entrance by the tree, then water is on my right, then I reach the striped cloth."),
+ soPlanRock:line("أَمُرُّ بِالْمَدْخَلِ عِنْدَ الْحَجَرِ، ثُمَّ يَكُونُ الْمَاءُ عَلَى يَسَارِي، ثُمَّ أَصِلُ إِلَى الْقُمَاشِ السَّادَةِ.","I pass the entrance by the stone, then water is on my left, then I reach the plain cloth."),
+ soRouteQuestion:line("كَيْفَ نُمَيِّزُ بَيْنَ الْمَدْخَلَيْنِ؟","How do we distinguish the two entrances?"),
+ soUseLandmark:line("نَسْتَعْمِلُ الْوَصْفَ الَّذِي وَضَّحْنَاهُ.","We use the description we clarified."),
+ soUseAny:line("نَسْتَعْمِلُ أَيَّ مَدْخَلٍ بِلَا سُؤَالٍ.","We use any entrance without asking."),
+ soPlaqueQuestion:line("أَيْنَ نَضَعُ إِشَارَةَ الْمَسَارِ؟","Where do we put the route sign?"),
+ soOnSupport:line("نَضَعُهَا عَلَى حَامِلِهَا عِنْدَ الْمَوْضِعِ.","We put it on its support at the location."),
+ soOnFloor:line("نَتْرُكُهَا عَلَى الْأَرْضِ بَعِيدًا عَنِ الْمَسَارِ.","We leave it on the ground away from the route."),
+ soRepeatRoute:line("أَعِدْ كَيْفَ نُمَيِّزُ الْمَدْخَلَ.","Repeat how we distinguish the entrance."),
+ soArchTree:line("أَمُرُّ بِالْمَدْخَلِ بِجَانِبِ الشَّجَرَةِ.","I pass the entrance beside the tree."),
+ soArchStone:line("أَمُرُّ بِالْمَدْخَلِ بِجَانِبِ الْحَجَرِ.","I pass the entrance beside the stone."),
+ soWaterQuestion:line("أَيُّ مَسَارٍ يَطَابِقُ وَصْفَ الْمَاءِ؟","Which path matches the water description?"),
+ soWaterRight:line("أَسْلُكُ الْمَسَارَ الَّذِي الْمَاءُ عَلَى يَمِينِهِ.","I take the path with water on its right."),
+ soWaterLeft:line("أَسْلُكُ الْمَسَارَ الَّذِي الْمَاءُ عَلَى يَسَارِهِ.","I take the path with water on its left."),
+ soWaterLandmarkQuestion:line("هَلْ نَتْرُكُ وَصْفَ الْمَاءِ؟","Do we discard the water description?"),
+ soKeepWater:line("لَا، نُبْقِيهِ لِتَمْيِيزِ الْمَسَارِ.","No, we retain it to distinguish the path."),
+ soDropWater:line("نَعَمْ، نَسْلُكُ أَيَّ مَسَارٍ.","Yes, we take any path."),
+ soRepeatWater:line("أَعِدْ جِهَةَ الْمَاءِ فِي الْوَصْفِ.","Repeat the side of the water in the description."),
+ soShelterStriped:line("أَصِلُ إِلَى الْمَلْجَإِ ذِي الْقُمَاشِ الْمُخَطَّطِ.","I reach the shelter with striped cloth."),
+ soShelterPlain:line("أَصِلُ إِلَى الْمَلْجَإِ ذِي الْقُمَاشِ السَّادَةِ.","I reach the shelter with plain cloth."),
+ soOutcome:line("هَلْ بَقِيَتْ أَوْصَافُ الْمَوَاضِعِ؟","Did the descriptions of the locations remain?"),
+ soDescriptionsKept:line("نَعَمْ، بَقِيَتْ مَعَ إِشَارَاتِ الْمَسَارِ.","Yes, they remained with the route signs."),
+ soDescriptionsLost:line("لَا، نَسِينَا مَا وَصَفْنَاهُ.","No, we forgot what we described."),
+ soArrivedQuestion:line("هَلْ وَصَلْنَا إِلَى الْمَلْجَإِ الْمَقْصُودِ؟","Did we reach the intended shelter?"),
+ soArrivedYes:line("نَعَمْ، وَصَلْنَا بَعْدَ التَّوْضِيحِ.","Yes, we arrived after clarification."),
+ soArrivedAny:line("وَصَلْنَا إِلَى مَلْجَإٍ آخَرَ.","We arrived at another shelter."),
+ soReportQuestion:line("مَاذَا نَقُولُ لِلزَّائِرِ؟","What do we tell the visitor?"),
+ soReportRoute:line("نَصِفُ الْمَسَارَ وَنَطْلُبُ التَّوْضِيحَ عِنْدَ الْغُمُوضِ.","We describe the route and ask for clarification when it is ambiguous."),
+ soReportGuess:line("نَطْلُبُ مِنْهُ أَنْ يُخَمِّنَ الْمَسَارَ.","We ask the visitor to guess the route."),
+ soReadClue:line("الْوَصْفُ الْأَوَّلُ بَاقٍ مَعَ تَوْضِيحِهِ.","The first description remains beside its clarification."),
+ soReadClueWrong:line("الْوَصْفُ الْأَوَّلُ مَمْحُوٌّ.","The first description is erased."),
+ soReadModel:line("أَوْصَافُ النُّجُومِ مِنْ نَمُوذَجِ التَّمْرِينِ.","The star descriptions come from the exercise model."),
+ soReadModelWrong:line("النَّمُوذَجُ يُثْبِتُ مَوَاضِعَ نُجُومِ السَّمَاءِ.","The model establishes the positions of real sky stars."),
+ soReadRoute:line("ثَلَاثُ إِشَارَاتٍ عَلَى حَوَامِلِهَا فِي الْمَسَارِ.","Three signs are on their supports along the route."),
+ soReadRouteWrong:line("الْإِشَارَاتُ بَعِيدَةٌ عَنِ الْمَسَارِ.","The signs are away from the route."),
+ soReadArrival:line("وَصَلْنَا إِلَى الْمَلْجَإِ الْمَقْصُودِ.","We reached the intended shelter."),
+ soReadArrivalWrong:line("لَمْ نُمَيِّزِ الْمَلْجَأَ الْمَقْصُودَ.","We did not distinguish the intended shelter."),
+ soReturnSafa:line("نَطْلُبُ وَصْفًا وَاضِحًا قَبْلَ إِرْشَادِ الزَّائِرِ.","We ask for a clear description before guiding the visitor."),
+ soReturnZayd:line("بَقِيَتْ إِشَارَةُ الْمَدْخَلِ عَلَى حَامِلِهَا.","The entrance sign remains on its support."),
+ soReturnNada:line("جِهَةُ الْمَاءِ تُمَيِّزُ الْمَسَارَ.","The side of the water distinguishes the path."),
+ soReturnHuda:line("ثَلَاثُ إِشَارَاتٍ مَوْجُودَةٌ، وَلَمْ نَزِدْ عَلَيْهَا.","Three signs are present, and we did not add more."),
+ soReturnRami:line("الْوَصْفُ الْعَامُّ بَاقٍ مَعَ التَّفْصِيلِ.","The general description remains beside the detail."),
+ soReturnLayla:line("يُمْكِنُ لِلزَّائِرِ أَنْ يَسْأَلَ عَنْ هٰذَا الْمَلْجَإِ.","The visitor can ask about this shelter."),
+ soDiscovery:line("الْجُلُوسُ فِي الْمَلْجَإِ يَفْتَحُ سُؤَالًا عَنْ رِحْلَةٍ أُخْرَى.","Sitting in the shelter opens a question about another trip."),
+ soDiscoveryWrong:line("لَا يُمْكِنُ طَلَبُ تَوْضِيحٍ فِي رِحْلَةٍ أُخْرَى.","Clarification cannot be requested on another trip."),
+ soFocusPartner:line("سَأَسْأَلُ الزَّائِرَ أَيَّ وَصْفٍ يَحْتَاجُ إِلَيْهِ.","I will ask which description the visitor needs."),
+ soFocusOrder:line("سَأَسْأَلُ عَنْ مَسَارٍ آخَرَ قَبْلَ الْمَشْيِ.","I will ask about another route before walking."),
+ soRest:line("أَسْتَرِيحُ قَلِيلًا فِي الْمَلْجَإِ.","I rest briefly in the shelter."),
+ maFirstHelp:{ar:'مَاذَا نَفْعَلُ أَوَّلًا؟',en:'What do we do first?',canonicalAudioId:'maFirstHelp',source:'src/data/opening/audioModels.json:maFirstHelp, exact existing complete model',review:'canonical-existing-model-reused'},
+};
+const turn=(prompt,answer,other,extra={})=>({prompt,answer,choices:[answer,other],...extra});
+export const starOasisReference=variant=>variant==='rock-arch'?'rock':'reed';
+export const starOasisResult=(variant,id)=>id==='arch'?starOasisReference(variant):id==='water'?(variant==='rock-arch'?'left':'right'):id==='shelter'?(variant==='rock-arch'?'plain':'striped'):null;
+export const starOasisWatchModels=()=>['soWatchTree','soWatchStone'];
+export const starOasisAgreementModels=()=>['soPlanReed','soPlanRock'];
+export const starOasisPlan=variant=>variant==='rock-arch'?'soPlanRock':'soPlanReed';
+export const starOasisRouteModels=id=>({arch:['soArchTree','soArchStone'],water:['soWaterRight','soWaterLeft'],shelter:['soShelterStriped','soShelterPlain']}[id]||[]);
+export const starOasisRouteAnswer=(variant,id)=>starOasisRouteModels(id)[variant==='rock-arch'?1:0];
+export const starOasisWorkActor=(variant,id)=>id==='watch'?'starOasis-watch-model':id==='arch'?'starOasis-arch-'+starOasisReference(variant):id==='water'?'starOasis-water-'+(variant==='rock-arch'?'right':'left')+'-route':id==='shelter'?'starOasis-shelter-'+(variant==='rock-arch'?'plain':'striped'):null;
+export function starOasisTalks(variant){const rock=variant==='rock-arch';return{
+ invitation:{person:'starOasissafa',next:'watch',turns:[turn('soInvitation','soToShelter','soToCourt'),turn('soModelQuestion','soModelOnly','soRealSky'),turn('soRepeatGoal','soToShelter','soToCourt',{familiarWrite:true})]},
+ clarify:{person:'starOasisrami',next:'agreement',turns:[turn('soClarify','soAskDetail','soGuessDetail',{clarification:true}),turn('soKeptQuestion','soKeepClue','soEraseClue'),turn('soRepeatQuestion','soRepeatYes','soRepeatNo')]},
+ route:{person:'starOasiszayd',next:'arch',turns:[turn('maFirstHelp','soUseLandmark','soUseAny'),turn('soPlaqueQuestion','soOnSupport','soOnFloor'),turn('soRepeatRoute','soUseLandmark','soUseAny',{familiarWrite:true})]},
+ water:{person:'starOasisnada',next:'crossing',turns:[turn('soWaterQuestion',rock?'soWaterLeft':'soWaterRight',rock?'soWaterRight':'soWaterLeft',{clarification:true}),turn('soWaterLandmarkQuestion','soKeepWater','soDropWater'),turn('soRepeatWater',rock?'soWaterLeft':'soWaterRight',rock?'soWaterRight':'soWaterLeft',{familiarWrite:true})]},
+ outcome:{person:'starOasislayla',next:'report',turns:[turn('soOutcome','soDescriptionsKept','soDescriptionsLost'),turn('soArrivedQuestion','soArrivedYes','soArrivedAny'),turn('soReportQuestion','soReportRoute','soReportGuess')]},
+};}
+export const STAR_OASIS_READINGS=[{id:'clue',map:'starOasischart',object:'starOasis-clue-reading',words:['ghumud','tawdih'],models:['soReadClue','soReadClueWrong'],answer:'soReadClue',notice:'The ambiguous first clue remains beside the clarified route.'},{id:'model',map:'starOasiscourt',object:'starOasis-model-reading',words:['najm','layl'],models:['soReadModel','soReadModelWrong'],answer:'soReadModel',notice:'Only the authored exercise stars were observed; no real sky positions are asserted.'},{id:'route',map:'starOasiswater',object:'starOasis-route-reading',words:['ishara','masar'],models:['soReadRoute','soReadRouteWrong'],answer:'soReadRoute',notice:'The three actual checkpoint descriptions and supported plaques remain together.'},{id:'arrival',map:'starOasisshelter',object:'starOasis-arrival-reading',words:['malja','tamyiz'],models:['soReadArrival','soReadArrivalWrong'],answer:'soReadArrival',notice:'The matched shelter was reached through local checkpoints.'}];
+export const STAR_OASIS_RETURNS={starOasissafa:'soReturnSafa',starOasiszayd:'soReturnZayd',starOasisnada:'soReturnNada',starOasishuda:'soReturnHuda',starOasisrami:'soReturnRami',starOasislayla:'soReturnLayla'};

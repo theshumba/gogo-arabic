@@ -1,0 +1,9 @@
+// Future genuine same-profile Coastal seventh-page gate. No browser or output is created.
+import assert from'node:assert/strict';import fs from'node:fs/promises';
+import{palaceScholarReadEvidence,palaceScholarValidateEnvelope,palaceScholarSHA}from'./palaceScholarBrowserEvidence.mjs';
+import{PALACE_SCHOLAR_PREVIOUS_PAGES}from'../src/data/oasis/palaceScholarCurriculum.js';
+import{coastalScholarPassed,validateCoastalScholar}from'../src/data/oasis/coastalScholar.js';
+import{PALACE_PLAYER_MODULES}from'../src/data/oasis/palacePlayerIntegrationRegistry.js';
+export function palacePlayerValidatePredecessor(prior,result,profile,stateBytes,backupBytes){palaceScholarValidateEnvelope(prior,result,profile,stateBytes,backupBytes);assert.equal(result.actualNormalJourney,true);assert.equal(result.actualPageCollection,true);assert.equal(result.actualCoastalScholarPassed,true);assert.equal(result.actualModelsEnded,true);assert(coastalScholarPassed(prior));const c=validateCoastalScholar(prior.oasisJourney.coastalScholar);assert(c.met&&c.pageVisited);assert.deepEqual(prior.oasisJourney.campaign.pages,PALACE_SCHOLAR_PREVIOUS_PAGES);for(const d of Object.values(PALACE_PLAYER_MODULES))assert.deepEqual(d.validate(prior.oasisJourney[d.key]),d.fresh());return prior;}
+export async function palacePlayerPreflight(profile,dir){const evidence=await palaceScholarReadEvidence(profile,dir,{stateName:'page-state.json',pages:PALACE_SCHOLAR_PREVIOUS_PAGES,validate:palacePlayerValidatePredecessor});for(const[p,h]of Object.entries(evidence.result.sourceHashes)){assert(/^(src|scripts|public|dist)\//.test(p)&&!p.split('/').includes('..'));assert.equal(palaceScholarSHA(await fs.readFile(p)),h,'Played source/media has changed: '+p);}return evidence;}
+if(process.argv[1]?.endsWith('/palacePlayerIntegrationPreflight.mjs'))await palacePlayerPreflight(process.env.GOGO_PROFILE||'reader',process.env.GOGO_PALACE_PREDECESSOR);

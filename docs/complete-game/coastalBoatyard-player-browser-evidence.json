@@ -1,11 +1,11 @@
 {
   "sourceOnly": true,
   "applied": false,
-  "browserProposalSHA256": "880d5caf09567faacfd9684b910a471aa63cb4174296cfd77d80fce7c8deb3fc",
-  "bridgeProposalSHA256": "a7c67a67d3a60c498aaf96c971ef2b4cdacba22fa3138b7e62e6a703f4455a14",
+  "browserProposalSHA256": "065607e29b5bd38a1672c101577dbf63c052f142a2463571f1943418afa73cdb",
+  "bridgeProposalSHA256": "f38302c25f5b36df0528b2f1e4e0609ec0b956e432cec8b07d2caa433eee41d9",
   "guardedFutureHarnessFiles": 4,
-  "combinedPlayerGraphInputs": 560,
-  "futureFirefoxGraphInputs": 210,
+  "combinedPlayerGraphInputs": 561,
+  "futureFirefoxGraphInputs": 211,
   "missingActualParentRejections": [
     {
       "profile": "beginner",

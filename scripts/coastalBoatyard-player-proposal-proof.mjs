@@ -8,11 +8,11 @@ import {pathToFileURL} from 'node:url';
 import {OPENING_PLACEMENTS as before} from '../src/data/opening/placements.js';
 import {NATIVE_WORDS as oldWords} from '../src/data/oasis/roadCurriculum.js';
 import {NATIVE_TRIALS as oldTrials} from '../src/data/oasis/districtTrials.js';
-import {COASTAL_BOATYARD_CAST,COASTAL_BOATYARD_IDS} from '../src/data/oasis/coastalBoatyardPlaces.js';
+import {COASTAL_BOATYARD_CAST,COASTAL_BOATYARD_IDS,COASTAL_BOATYARD_WORK_TARGETS} from '../src/data/oasis/coastalBoatyardPlaces.js';
 import {COASTAL_BOATYARD_WORDS} from '../src/data/oasis/coastalBoatyardWords.js';
 import {coastalBoatyardTeachingDefinition} from '../src/data/oasis/coastalBoatyardTeaching.js';
 import {COASTAL_BOATYARD_ARRIVAL_PASSAGE} from '../src/data/oasis/coastalBoatyardConnection.js';
-import {coastalBoatyardConnectedSourceSpaces} from '../src/data/oasis/coastalBoatyardConnection.js';
+import {coastalBoatyardConnectedPlayerSpaces,COASTAL_BOATYARD_PLAYER_SUPPORTS} from '../src/data/oasis/coastalBoatyardPlayerActivities.js';
 import {coastalBoatyardCradleSupport} from '../src/data/oasis/coastalBoatyardProjection.js';
 import {projectCoastalBoatyardMap} from '../src/data/oasis/coastalBoatyardRegisteredProjection.js';
 import {freshCoastalBoatyardWork,validateCoastalBoatyardWork,COASTAL_BOATYARD_WORK_STEPS} from '../src/data/oasis/coastalBoatyardWork.js';
@@ -63,16 +63,38 @@ for(const variant of ['two-piece','three-piece'])for(let n=0;n<=7;n++)for(let bi
 }
 assert.equal(workStates.length,29);
 const comparable=map=>({...map,sprites:map.sprites.map(({id,...sprite})=>sprite)});
-let projectionComparisons=0;
+let projectionComparisons=0,workTargetScreenChecks=0,compiledActivityScreenChecks=0;
+const screenTargets=new Set();
 for(const work of workStates){
- const compiled=candidate.buildOpeningPlacements({spaces:coastalBoatyardConnectedSourceSpaces(work)});
+ const spaces=coastalBoatyardConnectedPlayerSpaces(work),compiled=candidate.buildOpeningPlacements({spaces});
  for(const id of Object.keys(COASTAL_BOATYARD_IDS)){
   const projected=projectCoastalBoatyardMap(after.maps[id],{work}),expected=coastalBoatyardCradleSupport(compiled.maps[id]);
   assert.deepEqual(comparable(projected),comparable(expected),id+' '+JSON.stringify(work));
   assert.deepEqual(projectCoastalBoatyardMap(projected,{work}),projected,'Repeated work projection stays bounded');
+  for(const object of spaces[id].objects.filter(object=>object.activity?.startsWith('coastal-boatyard-'))){
+   const actual=projected.interactions.filter(row=>row.id===object.id);
+   assert.equal(actual.length,1,'Unique real action target '+object.id);
+   assert.equal(actual[0].activity,object.activity,'The connected screen receives '+object.id);
+   screenTargets.add(object.id);compiledActivityScreenChecks++;
+  }
+  for(const person of spaces[id].people){
+   const actual=projected.people.find(row=>row.id===person.id);
+   assert(actual,'Actual compiled person '+person.id);
+   assert.equal(actual.activity,person.activity);
+   assert(actual.activity.startsWith('coastal-boatyard-'));
+   screenTargets.add(person.id);compiledActivityScreenChecks++;
+  }
   projectionComparisons++;
  }
+ for(const[step,target]of Object.entries(COASTAL_BOATYARD_WORK_TARGETS)){
+  const actual=projectCoastalBoatyardMap(after.maps[target.map],{work}).interactions.find(row=>row.id===target.object);
+  assert(actual?.activity?.startsWith('coastal-boatyard-'),'The real work support opens the connected screen: '+step);
+  if(COASTAL_BOATYARD_PLAYER_SUPPORTS[target.object])assert.equal(actual.activity,COASTAL_BOATYARD_PLAYER_SUPPORTS[target.object].activity);
+  workTargetScreenChecks++;
+ }
 }
+assert.equal(workTargetScreenChecks,29*7);
+assert.equal(Object.keys(COASTAL_BOATYARD_PLAYER_SUPPORTS).length,2);
 const backups=[];
 for(const profile of ['reader','letters','beginner']){
  const file='.local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-pass-'+profile+'/trial-state.json',bytes=await fs.readFile(file),prior=JSON.parse(bytes);
@@ -83,6 +105,6 @@ for(const profile of ['reader','letters','beginner']){
  backups.push({profile,genuineFivePagePassCheckpoint:file,sha256:sha(bytes),allExistingLeavesAndOpeningExact:true,boatyardFresh:true,publicBackupRoundTrip:true});
 }
 for(const row of proposals.files)assert.equal(sha(await fs.readFile(row.file)),row.beforeSHA256,row.file);
-const result={sourceOnly:true,privateCandidateExecution:true,applied:false,sharedWrites:0,productionWrites:0,earlierPlacesExactExceptSeparateBoatyardPassageAndListedBoundaryInstanceIds:231,boundaryInstanceChanges,candidatePlaces:237,earlierCastRowsExact:217,candidateCastRows:223,earlierDefinitionsExact:567,candidateDefinitions:591,earlierTrialsExact:43,candidateTrials:44,twentyWordTrial:true,resolvedNewPortalDestinations:true,supportedNativeHull:true,finiteWorkStates:workStates.length,productionCompilerProjectionComparisons:projectionComparisons,unrelatedPlacesRecompiledAtRuntime:0,backups,proposalSHA256:sha(await fs.readFile(out+'/shared-proposals.json')),bundleSHA256:sha(await fs.readFile(bundle)),actualArrivalParents:0,actualBoatyardJourneys:0,acceptedDistricts:35,acceptedPages:5,releaseReady:false,limits:'Pure future source registration and genuine five-page predecessor backup preservation only. Store/scene/components/demo/art remain unapplied; no Arrival or Boatyard journey, six-page parent, reviewed Arabic, native voice or human acceptance is invented.'};
+const result={sourceOnly:true,privateCandidateExecution:true,applied:false,sharedWrites:0,productionWrites:0,earlierPlacesExactExceptSeparateBoatyardPassageAndListedBoundaryInstanceIds:231,boundaryInstanceChanges,candidatePlaces:237,earlierCastRowsExact:217,candidateCastRows:223,earlierDefinitionsExact:567,candidateDefinitions:591,earlierTrialsExact:43,candidateTrials:44,twentyWordTrial:true,resolvedNewPortalDestinations:true,supportedNativeHull:true,finiteWorkStates:workStates.length,productionCompilerProjectionComparisons:projectionComparisons,explicitWorkSupportActivities:COASTAL_BOATYARD_PLAYER_SUPPORTS,workTargetScreenChecks,compiledActivityScreenChecks,distinctConnectedScreenTargets:[...screenTargets],frozenAuthoredPlacesPreserved:true,unrelatedPlacesRecompiledAtRuntime:0,backups,proposalSHA256:sha(await fs.readFile(out+'/shared-proposals.json')),bundleSHA256:sha(await fs.readFile(bundle)),actualArrivalParents:0,actualBoatyardJourneys:0,acceptedDistricts:35,acceptedPages:5,releaseReady:false,limits:'Pure future source registration and genuine five-page predecessor backup preservation only. Store/scene/components/demo/art remain unapplied; no Arrival or Boatyard journey, six-page parent, reviewed Arabic, native voice or human acceptance is invented.'};
 await fs.writeFile(out+'/pure-registration-result.json',JSON.stringify(result,null,2)+'\n');await fs.writeFile('docs/complete-game/coastalBoatyard-player-candidate-evidence.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({candidatePlaces:237,cast:223,definitions:591,trials:44,actualBackups:3,sharedWrites:0,applied:false}));

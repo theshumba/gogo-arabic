@@ -1,6 +1,7 @@
 import {COASTAL_BOATYARD_IDS} from './coastalBoatyardPlaces.js';
 import {COASTAL_BOATYARD_ART} from './coastalBoatyardArt.js';
 import {projectCoastalBoatyardSpace} from './coastalBoatyardProjection.js';
+import {coastalBoatyardPlayerInteraction} from './coastalBoatyardPlayerActivities.js';
 
 const stockIds=new Set(['coastalBoatyard-hull-kit','coastalBoatyard-cloth-stock','coastalBoatyard-cloth-remnant','coastalBoatyard-thread-spool']);
 const changingIds=new Set(['coastalBoatyard-boat','coastalBoatyard-measurement-card','coastalBoatyard-record-current-card']);
@@ -18,7 +19,7 @@ export function projectCoastalBoatyardMap(map,story){
   if(!art||art.w!==sprite.width||art.h!==sprite.height)throw Error('Boatyard work must retain its registered native hull bounds.');
   return {...sprite,asset:object.asset};
  });
- const interactions=map.interactions.filter(object=>!stockIds.has(object.id)).map(object=>changed.has(object.id)?{...changed.get(object.id),bounds:object.bounds}:object);
+ const interactions=map.interactions.filter(object=>!stockIds.has(object.id)).map(object=>coastalBoatyardPlayerInteraction(changed.has(object.id)?{...changed.get(object.id),bounds:object.bounds}:object));
  for(const object of projected.objects.filter(object=>stockIds.has(object.id))){
   const support=map.supports.find(support=>support.id===object.on),art=COASTAL_BOATYARD_ART[object.asset],offset=object.offset||0;
   if(!support||!art||offset<0||offset+art.w>support.width)throw Error('Boatyard stock requires its actual supported native surface.');

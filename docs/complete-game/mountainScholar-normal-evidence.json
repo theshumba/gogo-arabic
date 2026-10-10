@@ -1,0 +1,294 @@
+{
+  "version": 1,
+  "status": "Three actual completed normal scholar visits, awaiting whole current Pass acceptance",
+  "currentBuild": "12dff2d0a40c",
+  "normalProfiles": [
+    {
+      "profile": "reader",
+      "observedToolSessionId": 58304,
+      "observedToolExitCode": 0,
+      "actualPassParentSHA256": "891b04e7fbee323e864baa970e7e96a2ac68708ff6efca78cff896b69ac010ab",
+      "actualResultSHA256": "73c24f5d2db98105812d52a22912ae24749ebbb59b05e392542431b77256b217",
+      "actualPageStateSHA256": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
+      "taughtCurrentModality": 189,
+      "delayedIndependentRecalls": 189,
+      "perfectMasterAnswers": 189,
+      "separateFolioCollection": true,
+      "idempotent": true,
+      "earlierWorldReturn": [
+        {
+          "id": "shelter-court-weather-return",
+          "to": "weatherridge"
+        },
+        {
+          "id": "weather-ridge-hearth-return",
+          "to": "hearthterrace"
+        },
+        {
+          "id": "hearth-terrace-lane-return",
+          "to": "hearthlane"
+        },
+        {
+          "id": "hearth-lane-court-return",
+          "to": "healercourt"
+        },
+        {
+          "id": "healer-court-arrival-return",
+          "to": "ridgeentry"
+        },
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        },
+        {
+          "id": "departure-road-return",
+          "to": "departurecircle"
+        },
+        {
+          "id": "departure-council-front:door:33",
+          "to": "counciltent"
+        }
+      ],
+      "restores": [
+        {
+          "index": 48,
+          "reload": true
+        },
+        {
+          "index": 73,
+          "actualPublicBackupExportAndImport": true
+        }
+      ],
+      "backups": [
+        {
+          "path": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/actual-Mountain-scholar-73-answer-public-backup.json",
+          "sha256": "0e4ad989224d82b16f14405a2a4c589dae368c659344290e9b0ebed1e18201be",
+          "actualPublicExportAndImport": true
+        },
+        {
+          "path": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/actual-earned-sixth-page-public-backup.json",
+          "sha256": "7d3b44deab8d30d894981a3fdb9319f1e25644a9ad2a5ed367f0e68675cda750",
+          "actualPublicExportAndImport": true
+        }
+      ],
+      "successfulModelEnds": "Explicit synthetic callbacks, not real native listening evidence",
+      "recallClock": "Explicit fixture",
+      "humanLearning": "pending"
+    },
+    {
+      "profile": "letters",
+      "observedToolSessionId": 33529,
+      "observedToolExitCode": 0,
+      "actualPassParentSHA256": "cb5fb857e00178fa77944271fdb585c29d9a2322a467d276ecd423362edc8260",
+      "actualResultSHA256": "a3fd069a0d6cf67c5e9eaea8c50ce3cba5df0775da4d5cf1dc9bde6534923548",
+      "actualPageStateSHA256": "91e229295f478f9d87f1ac9b191a823f2fd0a98aceb9a3a1db110fc1e2b5d182",
+      "taughtCurrentModality": 189,
+      "delayedIndependentRecalls": 189,
+      "perfectMasterAnswers": 189,
+      "separateFolioCollection": true,
+      "idempotent": true,
+      "earlierWorldReturn": [
+        {
+          "id": "shelter-court-weather-return",
+          "to": "weatherridge"
+        },
+        {
+          "id": "weather-ridge-hearth-return",
+          "to": "hearthterrace"
+        },
+        {
+          "id": "hearth-terrace-lane-return",
+          "to": "hearthlane"
+        },
+        {
+          "id": "hearth-lane-court-return",
+          "to": "healercourt"
+        },
+        {
+          "id": "healer-court-arrival-return",
+          "to": "ridgeentry"
+        },
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        },
+        {
+          "id": "departure-road-return",
+          "to": "departurecircle"
+        },
+        {
+          "id": "departure-council-front:door:33",
+          "to": "counciltent"
+        }
+      ],
+      "restores": [
+        {
+          "index": 48,
+          "reload": true
+        },
+        {
+          "index": 73,
+          "actualPublicBackupExportAndImport": true
+        }
+      ],
+      "backups": [
+        {
+          "path": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/actual-Mountain-scholar-73-answer-public-backup.json",
+          "sha256": "6ab6d90559ff29f589fc2605b92be61218cb83b3ad92928c760a321aa55af11f",
+          "actualPublicExportAndImport": true
+        },
+        {
+          "path": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/actual-earned-sixth-page-public-backup.json",
+          "sha256": "67e44bbe3e9fbce0a6df0c52a086f2b52475bac1ead1d3cb2479be95896506ac",
+          "actualPublicExportAndImport": true
+        }
+      ],
+      "successfulModelEnds": "Explicit synthetic callbacks, not real native listening evidence",
+      "recallClock": "Explicit fixture",
+      "humanLearning": "pending"
+    },
+    {
+      "profile": "beginner",
+      "observedToolSessionId": 32222,
+      "observedToolExitCode": 0,
+      "actualPassParentSHA256": "40981c68dd52654094e23d307daaf82d75daff51d6e6a2deed04d4f6d16a9baa",
+      "actualResultSHA256": "d58bfee7ad0cc32ed6081b1bd4ff8d7ec5e5f9be7c8738c137af02257985eeb6",
+      "actualPageStateSHA256": "e0eb0b65d186f86e39b0b5a7058f2033f8f664c8628a86f22e6160e1e944592c",
+      "taughtCurrentModality": 189,
+      "delayedIndependentRecalls": 189,
+      "perfectMasterAnswers": 189,
+      "separateFolioCollection": true,
+      "idempotent": true,
+      "earlierWorldReturn": [
+        {
+          "id": "shelter-court-weather-return",
+          "to": "weatherridge"
+        },
+        {
+          "id": "weather-ridge-hearth-return",
+          "to": "hearthterrace"
+        },
+        {
+          "id": "hearth-terrace-lane-return",
+          "to": "hearthlane"
+        },
+        {
+          "id": "hearth-lane-court-return",
+          "to": "healercourt"
+        },
+        {
+          "id": "healer-court-arrival-return",
+          "to": "ridgeentry"
+        },
+        {
+          "id": "ridge-entry-camp-return",
+          "to": "mountainroad"
+        },
+        {
+          "id": "departure-road-return",
+          "to": "departurecircle"
+        },
+        {
+          "id": "departure-council-front:door:33",
+          "to": "counciltent"
+        }
+      ],
+      "restores": [
+        {
+          "index": 48,
+          "reload": true
+        },
+        {
+          "index": 73,
+          "actualPublicBackupExportAndImport": true
+        }
+      ],
+      "backups": [
+        {
+          "path": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/actual-Mountain-scholar-73-answer-public-backup.json",
+          "sha256": "714ebcc62c3e2f73d5ade4b2de3c3a5d7ef550c516b7b3f895bdde418f0beced",
+          "actualPublicExportAndImport": true
+        },
+        {
+          "path": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/actual-earned-sixth-page-public-backup.json",
+          "sha256": "f0bb4b88124a5ca47a9e02193cc9cd9aae04ab2a8961bc774dc46ecf2db8fa45",
+          "actualPublicExportAndImport": true
+        }
+      ],
+      "successfulModelEnds": "Explicit synthetic callbacks, not real native listening evidence",
+      "recallClock": "Explicit fixture",
+      "humanLearning": "pending"
+    }
+  ],
+  "public": {
+    "path": ".local/complete-game-evidence/gogo-mountain-scholar-public-canvas-ready-silent/result.json",
+    "sha256": "f33f225d4620227fbb526419f6823f5efa47f8b0bfcfbe894ffbc7fb69ab9413",
+    "observedToolSessionId": 54724,
+    "observedToolExitCode": 0,
+    "actualCompiledControls": true,
+    "realSilentAcceleratedModels": true
+  },
+  "normalPlayerActionsByteExactAcrossHistoricalHarnessDelta": true,
+  "historicalSourceCompatibility": [
+    {
+      "receipt": "reader",
+      "path": "scripts/mountainScholar-normal-firefox.mjs",
+      "historicalCommit": "8d46270512908851c2e91b6b6241361949e7edf9",
+      "historicalSHA256": "9805e55df7b37fe6516055a546a01b87da6253f595e20b1c517545adf46b722b",
+      "currentSHA256": "f9202a1bf7245993b9eba53ad85308adf9a2873c12cb209a03c832713ceb1035",
+      "actualPlayerActionsByteExact": true,
+      "delta": "Strict registered HTTP validation, failure observations and additional evidence fields only",
+      "historicalSourceHashesRetained": true
+    },
+    {
+      "receipt": "letters",
+      "path": "scripts/mountainScholar-normal-firefox.mjs",
+      "historicalCommit": "8d46270512908851c2e91b6b6241361949e7edf9",
+      "historicalSHA256": "9805e55df7b37fe6516055a546a01b87da6253f595e20b1c517545adf46b722b",
+      "currentSHA256": "f9202a1bf7245993b9eba53ad85308adf9a2873c12cb209a03c832713ceb1035",
+      "actualPlayerActionsByteExact": true,
+      "delta": "Strict registered HTTP validation, failure observations and additional evidence fields only",
+      "historicalSourceHashesRetained": true
+    },
+    {
+      "receipt": "compiled-public",
+      "path": "scripts/mountainScholar-normal-firefox.mjs",
+      "historicalCommit": "8d46270512908851c2e91b6b6241361949e7edf9",
+      "historicalSHA256": "9805e55df7b37fe6516055a546a01b87da6253f595e20b1c517545adf46b722b",
+      "currentSHA256": "f9202a1bf7245993b9eba53ad85308adf9a2873c12cb209a03c832713ceb1035",
+      "actualPlayerActionsByteExact": true,
+      "delta": "Strict registered HTTP validation, failure observations and additional evidence fields only",
+      "historicalSourceHashesRetained": true
+    }
+  ],
+  "rawHashes": {
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/result.json": "73c24f5d2db98105812d52a22912ae24749ebbb59b05e392542431b77256b217",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/taught-state.json": "5df3e3d0a1152f6bbf2069a2d14282eecdaae3d5f6283c5c75dea6aaba961457",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/recalled-state.json": "41a88ce782ec250a6f12f9d1c75673dcce0937888023eb860aa0d40227a79d91",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/partial-state.json": "edccbb2a804117b89fbbced75c1393dc330b2e765ba2d9c21f710fadc1b210a0",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/trial-state.json": "177203ba35cb8a355bebf8c71b90e8b9d705a2ce4388694b28f34a0422bdbeca",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-reader/page-state.json": "0b240bc49dd0b556d539f8d5c15b20fdce7db265cbf137fd6aa7362b74d5c054",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/result.json": "a3fd069a0d6cf67c5e9eaea8c50ce3cba5df0775da4d5cf1dc9bde6534923548",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/taught-state.json": "8e2e122e4f28dadf1bd1a6d8309b4eb20602b1a4f0a947c5fb61dca729775c85",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/recalled-state.json": "f0dd56357c10d2d3955c54d3ae78acdb3be333602f9a36d930650bbb3d9f66a3",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/partial-state.json": "7ffa88b8eb24526c344fea580ee84f7e8304303c6d581be93242713bb362fcc1",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/trial-state.json": "f533a1203f55d0c69dd5112b7fdbf5037017d9e3ed2142bea0df2aa6b4d776b6",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-letters/page-state.json": "91e229295f478f9d87f1ac9b191a823f2fd0a98aceb9a3a1db110fc1e2b5d182",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/result.json": "d58bfee7ad0cc32ed6081b1bd4ff8d7ec5e5f9be7c8738c137af02257985eeb6",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/taught-state.json": "b1eadc909267a891f338020a966f046605b849d653e7354d8ed3fc61723e24a4",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/recalled-state.json": "32d8e2d46f76e42b9192c9a188446707c8cb33a2d8010d2a90d9cd6edca8c0ac",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/partial-state.json": "1d348817bd94361a2dd9c72bff5c5689978e5932decdffa23adb80839e2cba95",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/trial-state.json": "034cc6ee79f0fdc1cf9bba9b9f47c014ce8e588e028b8b9eb95d1b5dc1e8fad0",
+    ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/page-state.json": "e0eb0b65d186f86e39b0b5a7058f2033f8f664c8628a86f22e6160e1e944592c"
+  },
+  "actualSixthPageHeldByAllThreeProfiles": true,
+  "aggregateAcceptance": {
+    "acceptedDistricts": 35,
+    "acceptedPages": 5,
+    "sixthPageAccepted": false,
+    "wholeGameGoal": "active",
+    "published": false
+  },
+  "qualifiedNativeOwnerAndLearnerAcceptance": "pending",
+  "releaseReady": false
+}

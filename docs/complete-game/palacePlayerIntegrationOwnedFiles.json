@@ -1,0 +1,29 @@
+{
+  "namespace": "palacePlayerIntegration",
+  "frozen": true,
+  "sharedApplication": false,
+  "files": [
+    "docs/complete-game/palacePlayerIntegration.md",
+    "docs/complete-game/palacePlayerIntegrationGuardedShared.json",
+    "docs/complete-game/palacePlayerIntegrationHandoff.md",
+    "docs/complete-game/palacePlayerIntegrationOwnedFiles.json",
+    "docs/complete-game/palacePlayerIntegrationResourceUse.md",
+    "scripts/palacePlayerIntegrationAudioCandidates.mjs",
+    "scripts/palacePlayerIntegrationCandidates.mjs",
+    "scripts/palacePlayerIntegrationEvidence.mjs",
+    "scripts/palacePlayerIntegrationPreflight.mjs",
+    "scripts/palacePlayerIntegrationSourceExercise.mjs",
+    "scripts/palacePlayerIntegrationTargets.mjs",
+    "src/components/Opening/PalacePlayerIntegrationControls.jsx",
+    "src/components/Opening/PalacePlayerIntegrationMoment.jsx",
+    "src/components/Opening/PalacePlayerIntegrationMoment.test.jsx",
+    "src/data/__tests__/palacePlayerIntegration.test.js",
+    "src/data/oasis/palacePlayerIntegrationAudio.js",
+    "src/data/oasis/palacePlayerIntegrationDemo.js",
+    "src/data/oasis/palacePlayerIntegrationOpeningScene.js",
+    "src/data/oasis/palacePlayerIntegrationRegistry.js",
+    "src/data/oasis/palacePlayerIntegrationScene.js",
+    "src/data/oasis/palacePlayerIntegrationStore.js",
+    "src/data/oasis/palacePlayerIntegrationTargets.js"
+  ]
+}

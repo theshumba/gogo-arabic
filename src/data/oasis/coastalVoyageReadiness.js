@@ -1,0 +1,7 @@
+import {openingProgress,wordModality} from '../opening/learning.js';
+import {validateCoastalVoyage} from './coastalVoyage.js';
+import {COASTAL_VOYAGE_DISTRICT} from './coastalVoyageCurriculum.js';
+import {coastalVoyageAvailable} from './coastalVoyageCommands.js';
+export const COASTAL_VOYAGE_TRIAL={...COASTAL_VOYAGE_DISTRICT,fact:'coastalVoyagePassed',requires:['coastalDeliveriesPassed','coastalVoyageReady'],gate:'coastalDeliveriesPassed',title:'Safiya’s Voyage trial',label:'Voyage',storyMessage:'Walk the two stop route with the one itinerary strip, preserve its original plan beside actual stamps, confirm land-road arrival and read all four supported accounts.',after:'The earlier plan, two actual stop stamps, land arrival and next arrangement are remembered. Earlier places remain available.'};
+export function coastalVoyageStoryReady(s){try{const v=validateCoastalVoyage(s);return v.phase==='remembered'&&v.work.reported&&v.work.tasks.length===6&&v.retainedOriginal&&v.readings.length===4;}catch{return false;}}
+export function coastalVoyageReadiness(state,at=Date.now()){const opening={...state.opening,words:state.opening?.words||{}},progress=openingProgress(opening,at,COASTAL_VOYAGE_DISTRICT),storyReady=coastalVoyageAvailable(state)&&coastalVoyageStoryReady(state.oasisJourney?.coastalVoyage),modalityTaught=COASTAL_VOYAGE_DISTRICT.words.every(id=>opening.words[id]?.modalities?.[wordModality(opening,id)]?.taughtAt);return {...progress,storyReady,ready:storyReady&&modalityTaught&&progress.ready};}

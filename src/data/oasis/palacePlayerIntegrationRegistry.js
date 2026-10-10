@@ -1,0 +1,86 @@
+// Guarded append-only registry candidates. This file never registers shared game data.
+import * as ArrivalStory from './palaceArrival.js';
+import * as ArrivalPlaces from './palaceArrivalPlaces.js';
+import * as ArrivalProjection from './palaceArrivalProjection.js';
+import * as ArrivalReadiness from './palaceArrivalReadiness.js';
+import * as ArrivalTeaching from './palaceArrivalTeaching.js';
+import * as ArrivalDemo from './palaceArrivalDemo.js';
+import * as ArrivalArt from './palaceArrivalArt.js';
+import * as ArrivalCommands from './palaceArrivalCommands.js';
+import * as ArrivalSave from './palaceArrivalSave.js';
+import * as ArrivalAudio from './palaceArrivalAudio.js';
+import * as ArrivalWords from './palaceArrivalWords.js';
+import * as ChanceryStory from './palaceChancery.js';
+import * as ChanceryPlaces from './palaceChanceryPlaces.js';
+import * as ChanceryProjection from './palaceChanceryProjection.js';
+import * as ChanceryReadiness from './palaceChanceryReadiness.js';
+import * as ChanceryTeaching from './palaceChanceryTeaching.js';
+import * as ChanceryDemo from './palaceChanceryDemo.js';
+import * as ChanceryArt from './palaceChanceryArt.js';
+import * as ChanceryCommands from './palaceChanceryCommands.js';
+import * as ChancerySave from './palaceChancerySave.js';
+import * as ChanceryAudio from './palaceChanceryAudio.js';
+import * as ChanceryWords from './palaceChanceryWords.js';
+import * as GalleryStory from './palaceGallery.js';
+import * as GalleryPlaces from './palaceGalleryPlaces.js';
+import * as GalleryProjection from './palaceGalleryProjection.js';
+import * as GalleryReadiness from './palaceGalleryReadiness.js';
+import * as GalleryTeaching from './palaceGalleryTeaching.js';
+import * as GalleryDemo from './palaceGalleryDemo.js';
+import * as GalleryArt from './palaceGalleryArt.js';
+import * as GalleryCommands from './palaceGalleryCommands.js';
+import * as GallerySave from './palaceGallerySave.js';
+import * as GalleryAudio from './palaceGalleryAudio.js';
+import * as GalleryWords from './palaceGalleryWords.js';
+import * as GardensStory from './palaceGardens.js';
+import * as GardensPlaces from './palaceGardensPlaces.js';
+import * as GardensProjection from './palaceGardensProjection.js';
+import * as GardensReadiness from './palaceGardensReadiness.js';
+import * as GardensTeaching from './palaceGardensTeaching.js';
+import * as GardensDemo from './palaceGardensDemo.js';
+import * as GardensArt from './palaceGardensArt.js';
+import * as GardensCommands from './palaceGardensCommands.js';
+import * as GardensSave from './palaceGardensSave.js';
+import * as GardensAudio from './palaceGardensAudio.js';
+import * as GardensWords from './palaceGardensWords.js';
+import * as CouncilStory from './palaceCouncil.js';
+import * as CouncilPlaces from './palaceCouncilPlaces.js';
+import * as CouncilProjection from './palaceCouncilProjection.js';
+import * as CouncilReadiness from './palaceCouncilReadiness.js';
+import * as CouncilTeaching from './palaceCouncilTeaching.js';
+import * as CouncilDemo from './palaceCouncilDemo.js';
+import * as CouncilArt from './palaceCouncilArt.js';
+import * as CouncilCommands from './palaceCouncilCommands.js';
+import * as CouncilSave from './palaceCouncilSave.js';
+import * as CouncilAudio from './palaceCouncilAudio.js';
+import * as CouncilWords from './palaceCouncilWords.js';
+import * as AudienceStory from './palaceAudience.js';
+import * as AudiencePlaces from './palaceAudiencePlaces.js';
+import * as AudienceProjection from './palaceAudienceProjection.js';
+import * as AudienceReadiness from './palaceAudienceReadiness.js';
+import * as AudienceTeaching from './palaceAudienceTeaching.js';
+import * as AudienceDemo from './palaceAudienceDemo.js';
+import * as AudienceArt from './palaceAudienceArt.js';
+import * as AudienceCommands from './palaceAudienceCommands.js';
+import * as AudienceSave from './palaceAudienceSave.js';
+import * as AudienceAudio from './palaceAudienceAudio.js';
+import * as AudienceWords from './palaceAudienceWords.js';
+import {PALACE_SCHOLAR_TRIAL,PALACE_SCHOLAR_WORDS} from './palaceScholarCurriculum.js';
+import * as Scholar from './palaceScholar.js';import * as ScholarPlaces from './palaceScholarPlaces.js';import * as ScholarProjection from './palaceScholarProjection.js';import * as ScholarAudio from './palaceScholarAudio.js';import * as ScholarDemo from './palaceScholarDemo.js';
+import * as Ending from './palaceEnding.js';import * as EndingPlaces from './palaceEndingPlaces.js';import * as EndingProjection from './palaceEndingProjection.js';import * as EndingAudio from './palaceEndingAudio.js';import * as EndingDemo from './palaceEndingDemo.js';
+import {NATIVE_WORDS} from './roadCurriculum.js';import {NATIVE_TRIALS} from './districtTrials.js';
+export const PALACE_PLAYER_DISTRICTS={palaceArrival:{key:'palaceArrival',story:ArrivalStory,places:ArrivalPlaces,projection:ArrivalProjection,commands:ArrivalCommands,save:ArrivalSave,audio:ArrivalAudio,teaching:ArrivalTeaching,demo:ArrivalDemo,art:ArrivalArt,fresh:ArrivalStory.freshPalaceArrival,validate:ArrivalStory.validatePalaceArrival,result:ArrivalSave.palaceArrivalCommandResult,available:ArrivalCommands.palaceArrivalAvailable,readiness:ArrivalReadiness.palaceArrivalReadiness,storyReady:ArrivalReadiness.palaceArrivalStoryReady,trial:ArrivalReadiness.PALACE_ARRIVAL_TRIAL,spaces:ArrivalPlaces.PALACE_ARRIVAL_SPACES,ids:ArrivalPlaces.PALACE_ARRIVAL_IDS,cast:ArrivalPlaces.PALACE_ARRIVAL_CAST,assets:ArrivalArt.PALACE_ARRIVAL_ART,wordAssets:ArrivalTeaching.PALACE_ARRIVAL_WORD_ART,words:ArrivalWords.PALACE_ARRIVAL_WORDS,definition:ArrivalTeaching.palaceArrivalTeachingDefinition,sources:ArrivalAudio.palaceArrivalAudioSources,binding:ArrivalAudio.palaceArrivalAudioBinding,projectMap:ArrivalProjection.projectPalaceArrivalMap,projectSpace:ArrivalProjection.projectPalaceArrivalSpace,conversation:ArrivalStory.palaceArrivalConversation,nextPerson:ArrivalStory.palaceArrivalNextPerson,demoMoments:ArrivalDemo.PALACE_ARRIVAL_DEMO_MOMENTS,demoMoment:ArrivalDemo.palaceArrivalDemoMoment,demoPose:ArrivalDemo.palaceArrivalDemoPose,reset:ArrivalSave.palaceArrivalDemoResetCopies},
+palaceChancery:{key:'palaceChancery',story:ChanceryStory,places:ChanceryPlaces,projection:ChanceryProjection,commands:ChanceryCommands,save:ChancerySave,audio:ChanceryAudio,teaching:ChanceryTeaching,demo:ChanceryDemo,art:ChanceryArt,fresh:ChanceryStory.freshPalaceChancery,validate:ChanceryStory.validatePalaceChancery,result:ChancerySave.palaceChanceryCommandResult,available:ChanceryCommands.palaceChanceryAvailable,readiness:ChanceryReadiness.palaceChanceryReadiness,storyReady:ChanceryReadiness.palaceChanceryStoryReady,trial:ChanceryReadiness.PALACE_CHANCERY_TRIAL,spaces:ChanceryPlaces.PALACE_CHANCERY_SPACES,ids:ChanceryPlaces.PALACE_CHANCERY_IDS,cast:ChanceryPlaces.PALACE_CHANCERY_CAST,assets:ChanceryArt.PALACE_CHANCERY_ART,wordAssets:ChanceryTeaching.PALACE_CHANCERY_WORD_ART,words:ChanceryWords.PALACE_CHANCERY_WORDS,definition:ChanceryTeaching.palaceChanceryTeachingDefinition,sources:ChanceryAudio.palaceChanceryAudioSources,binding:ChanceryAudio.palaceChanceryAudioBinding,projectMap:ChanceryProjection.projectPalaceChanceryMap,projectSpace:ChanceryProjection.projectPalaceChancerySpace,conversation:ChanceryStory.palaceChanceryConversation,nextPerson:ChanceryStory.palaceChanceryNextPerson,demoMoments:ChanceryDemo.PALACE_CHANCERY_DEMO_MOMENTS,demoMoment:ChanceryDemo.palaceChanceryDemoMoment,demoPose:ChanceryDemo.palaceChanceryDemoPose,reset:ChancerySave.palaceChanceryDemoResetCopies},
+palaceGallery:{key:'palaceGallery',story:GalleryStory,places:GalleryPlaces,projection:GalleryProjection,commands:GalleryCommands,save:GallerySave,audio:GalleryAudio,teaching:GalleryTeaching,demo:GalleryDemo,art:GalleryArt,fresh:GalleryStory.freshPalaceGallery,validate:GalleryStory.validatePalaceGallery,result:GallerySave.palaceGalleryCommandResult,available:GalleryCommands.palaceGalleryAvailable,readiness:GalleryReadiness.palaceGalleryReadiness,storyReady:GalleryReadiness.palaceGalleryStoryReady,trial:GalleryReadiness.PALACE_GALLERY_TRIAL,spaces:GalleryPlaces.PALACE_GALLERY_SPACES,ids:GalleryPlaces.PALACE_GALLERY_IDS,cast:GalleryPlaces.PALACE_GALLERY_CAST,assets:GalleryArt.PALACE_GALLERY_ART,wordAssets:GalleryTeaching.PALACE_GALLERY_WORD_ART,words:GalleryWords.PALACE_GALLERY_WORDS,definition:GalleryTeaching.palaceGalleryTeachingDefinition,sources:GalleryAudio.palaceGalleryAudioSources,binding:GalleryAudio.palaceGalleryAudioBinding,projectMap:GalleryProjection.projectPalaceGalleryMap,projectSpace:GalleryProjection.projectPalaceGallerySpace,conversation:GalleryStory.palaceGalleryConversation,nextPerson:GalleryStory.palaceGalleryNextPerson,demoMoments:GalleryDemo.PALACE_GALLERY_DEMO_MOMENTS,demoMoment:GalleryDemo.palaceGalleryDemoMoment,demoPose:GalleryDemo.palaceGalleryDemoPose,reset:GallerySave.palaceGalleryDemoResetCopies},
+palaceGardens:{key:'palaceGardens',story:GardensStory,places:GardensPlaces,projection:GardensProjection,commands:GardensCommands,save:GardensSave,audio:GardensAudio,teaching:GardensTeaching,demo:GardensDemo,art:GardensArt,fresh:GardensStory.freshPalaceGardens,validate:GardensStory.validatePalaceGardens,result:GardensSave.palaceGardensCommandResult,available:GardensCommands.palaceGardensAvailable,readiness:GardensReadiness.palaceGardensReadiness,storyReady:GardensReadiness.palaceGardensStoryReady,trial:GardensReadiness.PALACE_GARDENS_TRIAL,spaces:GardensPlaces.PALACE_GARDENS_SPACES,ids:GardensPlaces.PALACE_GARDENS_IDS,cast:GardensPlaces.PALACE_GARDENS_CAST,assets:GardensArt.PALACE_GARDENS_ART,wordAssets:GardensTeaching.PALACE_GARDENS_WORD_ART,words:GardensWords.PALACE_GARDENS_WORDS,definition:GardensTeaching.palaceGardensTeachingDefinition,sources:GardensAudio.palaceGardensAudioSources,binding:GardensAudio.palaceGardensAudioBinding,projectMap:GardensProjection.projectPalaceGardensMap,projectSpace:GardensProjection.projectPalaceGardensSpace,conversation:GardensStory.palaceGardensConversation,nextPerson:GardensStory.palaceGardensNextPerson,demoMoments:GardensDemo.PALACE_GARDENS_DEMO_MOMENTS,demoMoment:GardensDemo.palaceGardensDemoMoment,demoPose:GardensDemo.palaceGardensDemoPose,reset:GardensSave.palaceGardensDemoResetCopies},
+palaceCouncil:{key:'palaceCouncil',story:CouncilStory,places:CouncilPlaces,projection:CouncilProjection,commands:CouncilCommands,save:CouncilSave,audio:CouncilAudio,teaching:CouncilTeaching,demo:CouncilDemo,art:CouncilArt,fresh:CouncilStory.freshPalaceCouncil,validate:CouncilStory.validatePalaceCouncil,result:CouncilSave.palaceCouncilCommandResult,available:CouncilCommands.palaceCouncilAvailable,readiness:CouncilReadiness.palaceCouncilReadiness,storyReady:CouncilReadiness.palaceCouncilStoryReady,trial:CouncilReadiness.PALACE_COUNCIL_TRIAL,spaces:CouncilPlaces.PALACE_COUNCIL_SPACES,ids:CouncilPlaces.PALACE_COUNCIL_IDS,cast:CouncilPlaces.PALACE_COUNCIL_CAST,assets:CouncilArt.PALACE_COUNCIL_ART,wordAssets:CouncilTeaching.PALACE_COUNCIL_WORD_ART,words:CouncilWords.PALACE_COUNCIL_WORDS,definition:CouncilTeaching.palaceCouncilTeachingDefinition,sources:CouncilAudio.palaceCouncilAudioSources,binding:CouncilAudio.palaceCouncilAudioBinding,projectMap:CouncilProjection.projectPalaceCouncilMap,projectSpace:CouncilProjection.projectPalaceCouncilSpace,conversation:CouncilStory.palaceCouncilConversation,nextPerson:CouncilStory.palaceCouncilNextPerson,demoMoments:CouncilDemo.PALACE_COUNCIL_DEMO_MOMENTS,demoMoment:CouncilDemo.palaceCouncilDemoMoment,demoPose:CouncilDemo.palaceCouncilDemoPose,reset:CouncilSave.palaceCouncilDemoResetCopies},
+palaceAudience:{key:'palaceAudience',story:AudienceStory,places:AudiencePlaces,projection:AudienceProjection,commands:AudienceCommands,save:AudienceSave,audio:AudienceAudio,teaching:AudienceTeaching,demo:AudienceDemo,art:AudienceArt,fresh:AudienceStory.freshPalaceAudience,validate:AudienceStory.validatePalaceAudience,result:AudienceSave.palaceAudienceCommandResult,available:AudienceCommands.palaceAudienceAvailable,readiness:AudienceReadiness.palaceAudienceReadiness,storyReady:AudienceReadiness.palaceAudienceStoryReady,trial:AudienceReadiness.PALACE_AUDIENCE_TRIAL,spaces:AudiencePlaces.PALACE_AUDIENCE_SPACES,ids:AudiencePlaces.PALACE_AUDIENCE_IDS,cast:AudiencePlaces.PALACE_AUDIENCE_CAST,assets:AudienceArt.PALACE_AUDIENCE_ART,wordAssets:AudienceTeaching.PALACE_AUDIENCE_WORD_ART,words:AudienceWords.PALACE_AUDIENCE_WORDS,definition:AudienceTeaching.palaceAudienceTeachingDefinition,sources:AudienceAudio.palaceAudienceAudioSources,binding:AudienceAudio.palaceAudienceAudioBinding,projectMap:AudienceProjection.projectPalaceAudienceMap,projectSpace:AudienceProjection.projectPalaceAudienceSpace,conversation:AudienceStory.palaceAudienceConversation,nextPerson:AudienceStory.palaceAudienceNextPerson,demoMoments:AudienceDemo.PALACE_AUDIENCE_DEMO_MOMENTS,demoMoment:AudienceDemo.palaceAudienceDemoMoment,demoPose:AudienceDemo.palaceAudienceDemoPose,reset:AudienceSave.palaceAudienceDemoResetCopies}};
+export const PALACE_PLAYER_EXTRAS={palaceScholar:{key:'palaceScholar',fresh:Scholar.freshPalaceScholar,validate:Scholar.validatePalaceScholar,spaces:ScholarPlaces.PALACE_SCHOLAR_SPACES,ids:ScholarPlaces.PALACE_SCHOLAR_IDS,cast:ScholarPlaces.PALACE_SCHOLAR_CAST,assets:ScholarPlaces.PALACE_SCHOLAR_ART,projectMap:ScholarProjection.projectPalaceScholarMap,sources:ScholarAudio.palaceScholarAudioSources,binding:ScholarAudio.palaceScholarAudioBinding,demoMoment:ScholarDemo.palaceScholarDemoMoment},palaceEnding:{key:'palaceEnding',fresh:Ending.freshPalaceEnding,validate:Ending.validatePalaceEnding,spaces:EndingPlaces.PALACE_ENDING_SPACES,ids:EndingPlaces.PALACE_ENDING_IDS,cast:EndingPlaces.PALACE_ENDING_CAST,assets:EndingPlaces.PALACE_ENDING_ART,projectMap:EndingProjection.projectPalaceEndingMap,projectSpace:EndingProjection.projectPalaceEndingSpace,sources:EndingAudio.palaceEndingAudioSources,binding:EndingAudio.palaceEndingAudioBinding,demoMoment:EndingDemo.palaceEndingDemoMoment}};
+export const PALACE_PLAYER_MODULES={...PALACE_PLAYER_DISTRICTS,...PALACE_PLAYER_EXTRAS};
+export function palacePlayerAppend(earlier,additional){for(const key of Object.keys(additional))if(Object.hasOwn(earlier,key))throw Error('Append collision: '+key);return {...earlier,...additional};}
+export const PALACE_PLAYER_NEW_WORDS=Object.assign({},...Object.values(PALACE_PLAYER_DISTRICTS).map(d=>Object.fromEntries(Object.keys(d.words).map(id=>[id,d.definition(id)]))));
+export const PALACE_PLAYER_WORDS=palacePlayerAppend(NATIVE_WORDS,PALACE_PLAYER_NEW_WORDS);
+export const PALACE_PLAYER_TRIALS=palacePlayerAppend(NATIVE_TRIALS,{...Object.fromEntries(Object.values(PALACE_PLAYER_DISTRICTS).map(d=>[d.trial.id,d.trial])),palaceMaster:PALACE_SCHOLAR_TRIAL});
+export const PALACE_PLAYER_MAP_IDS=Object.values(PALACE_PLAYER_MODULES).flatMap(d=>Object.keys(d.ids));
+export const PALACE_PLAYER_MASTER_WORDS=PALACE_SCHOLAR_WORDS;
+export const palacePlayerModuleForMap=map=>Object.values(PALACE_PLAYER_MODULES).find(d=>Object.hasOwn(d.ids,map))||null;

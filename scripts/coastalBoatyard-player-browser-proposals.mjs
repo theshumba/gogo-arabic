@@ -13,7 +13,7 @@ async function edit(file,before,after){
 }
 const evidence='scripts/coastalBoatyardBrowserEvidence.mjs';
 await edit(evidence,"'src/components/Opening/OpeningWorld.jsx':'CoastalBoatyardConnectedMoment'","'src/components/Opening/OpeningWorld.jsx':'CoastalBoatyardPlayerMoment'");
-await edit(evidence,"'src/data/opening/placements.js':'COASTAL_BOATYARD_SPACES'","'src/data/opening/placements.js':'coastalBoatyardConnectedSourceSpaces'");
+await edit(evidence,"'src/data/opening/placements.js':'COASTAL_BOATYARD_SPACES'","'src/data/opening/placements.js':'coastalBoatyardConnectedPlayerSpaces'");
 await edit(evidence,"'src/store/slices/demoSlice.js':'coastalBoatyardDemoMoment'","'src/store/slices/demoSlice.js':'resetDemoCoastalBoatyardChecks','src/components/Opening/CoastalBoatyardPlayerMoment.jsx':'coastalBoatyardCommand'");
 await edit(evidence,'coastalBoatyardAudioSources,COASTAL_BOATYARD_AUDIO_REUSES','coastalBoatyardAudioSources,coastalBoatyardAudioBinding,COASTAL_BOATYARD_AUDIO_REUSES');
 await edit(evidence," hashes['dist/sw.js']=",` const boundPath='src/data/opening/coastalBoatyardAudioBindings.json',boundBytes=await fs.readFile(path.join(ROOT,boundPath)),bound=JSON.parse(boundBytes);hashes[boundPath]=coastalBoatyardSHA(boundBytes);for(const id of Object.keys(sources))assert(coastalBoatyardAudioBinding(id,bound),'Exact real player model binding '+id);

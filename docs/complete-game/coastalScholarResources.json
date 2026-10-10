@@ -1,0 +1,188 @@
+{
+  "observedAt": "2026-10-10T22:13:06.911649+00:00",
+  "status": "Frozen isolated source/native composition/file-only PCM preparation, no Firefox or player acceptance",
+  "evidenceSHA256": {
+    ".local/coastalScholar/source-evidence.json": "2e0b5d6a2796550377889d05aeb9d6a783194216a872afc5f84214921b3a81eb",
+    ".local/coastalScholar/inspection.json": "37367782cf8b2e8036774f8a70ab080ec47f9d2d5db2343b37e9bbd1f1acecc3",
+    ".local/coastalScholar/study/construction.json": "f398baee9c72e7753917cb8b15e7f6806fb39d56e6733468dc1679d999f2f431",
+    ".local/coastalScholar/study/protected-hashes.json": "7a61dbfa3cdd7e23077a55058d5783b796bc9a55d8a5a13f1b477f3897ff138a",
+    ".local/coastalScholar/audio/manifest.json": "8fede08162bb487df362c891a0c86c7bab7227506c57e32d5044857206dfb7b2",
+    ".local/coastalScholar/regional-bank.json": "2f1853b01acd1879bb188c7508e4f3607d476a940f933b72d5038570cb1d8e62"
+  },
+  "regionalAllocation": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "islets": 23,
+    "deliveries": 22,
+    "voyage": 23,
+    "selected": 140,
+    "remaining": 0,
+    "preservedTravelIdentity": "coastal_port:records",
+    "preservedDeliveriesIdentity": "coastal_port:deliveries"
+  },
+  "newDefinitions": 0,
+  "newAuthoredModels": 0,
+  "newMediaRows": 0,
+  "exactEarlierModelReuses": 6,
+  "independentNonemptyPCM": 6,
+  "actualMutedFirefoxEnds": 0,
+  "actualRegisteredAudioRowsPreserved": 1816,
+  "privateVoyageOverlayRows": 1889,
+  "futureCombinedCoastalAudioRows": 2170,
+  "noAliasRows": true,
+  "dictionary": {
+    "source": "Retained local Kaikki/Wiktionary Arabic JSONL, exact forms/senses/line hashes in coastalVoyageLexicon.json",
+    "sha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "downloads": 0,
+    "qualifiedReview": "pending"
+  },
+  "sourceExercise": {
+    "sourceOnly": true,
+    "regionalNewDefinitions": 140,
+    "exactChallengeWords": 183,
+    "optionalRecapsGatePage": false,
+    "variants": [
+      {
+        "profile": "beginner",
+        "recaps": false,
+        "commands": 3,
+        "pages": 7,
+        "independentClockFixture": true
+      },
+      {
+        "profile": "beginner",
+        "recaps": true,
+        "commands": 15,
+        "pages": 7,
+        "independentClockFixture": true
+      },
+      {
+        "profile": "reader",
+        "recaps": false,
+        "commands": 3,
+        "pages": 7,
+        "independentClockFixture": true
+      },
+      {
+        "profile": "reader",
+        "recaps": true,
+        "commands": 15,
+        "pages": 7,
+        "independentClockFixture": true
+      },
+      {
+        "profile": "letters",
+        "recaps": false,
+        "commands": 3,
+        "pages": 7,
+        "independentClockFixture": true
+      },
+      {
+        "profile": "letters",
+        "recaps": true,
+        "commands": 15,
+        "pages": 7,
+        "independentClockFixture": true
+      }
+    ],
+    "actualNormalJourneys": 0,
+    "nativeOwnerReview": "pending",
+    "releaseReady": false
+  },
+  "nativeConstruction": {
+    "constructionOnly": true,
+    "maps": 1,
+    "states": 12,
+    "renderedViews": 25,
+    "originalPieces": 9,
+    "newCastRows": 1,
+    "preservedCastRows": 217,
+    "registeredMapsUnchanged": 231,
+    "protectedFiles": 5271,
+    "protectedChanged": [],
+    "finiteWork": "One nearby supported folio remains physically separate from Maryam and six optional recap supports. No recap gates the seventh page.",
+    "nativeQualifiedOwnerReview": "pending",
+    "registeredPlayerJourneys": 0,
+    "releaseReady": false
+  },
+  "tests": {
+    "testFiles": 10,
+    "passed": 56,
+    "failed": 0,
+    "syntaxChecks": 60,
+    "actualBrowserLearningClaim": false
+  },
+  "frozenEarlierHandoffs": [
+    {
+      "namespace": "coastalBoatyard",
+      "manifestSHA256": "c5bea76aeb57291b83d4bcc705628423b4d6b8a2a3a907612818033996fbb621",
+      "fileCount": 46,
+      "acknowledgedRootDeltas": [
+        {
+          "path": "scripts/coastalBoatyardWordArt.py",
+          "earlierSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+          "currentSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+          "rootDelta": "docs/complete-game/coastalBoatyard-runtime-art.json",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalTravel",
+      "manifestSHA256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+      "fileCount": 39,
+      "acknowledgedRootDeltas": [
+        {
+          "path": "scripts/coastalTravelStudy.py",
+          "earlierSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+          "currentSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+          "rootDelta": "docs/complete-game/coastalTravel-root-source-delta.json",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalIslets",
+      "manifestSHA256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+      "fileCount": 40,
+      "acknowledgedRootDeltas": [],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalDeliveries",
+      "manifestSHA256": "718a39685765f2171c9cb1b6f6a638c1533de61d357735241efb3ce4d16ddcc9",
+      "fileCount": 41,
+      "acknowledgedRootDeltas": [],
+      "otherChangedFiles": []
+    }
+  ],
+  "arrivalUnappliedActivityPrerequisite": {
+    "status": "Root-owned unapplied two Arrival destination-table activities, prerequisite for future actual player integration",
+    "sourceSHA256": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "script": "scripts/coastalArrival-delivery-proposals.mjs",
+    "scriptSHA256": "ecb6112e1a3eeafb7a9105429339e1bf7852cd0e170f6a733f95404efa232f03",
+    "applied": false,
+    "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-registration/proposal.json",
+    "receiptSHA256": "f82e199f6298d93460fe63cd6523b7453d45e1c806566a7c20e085cf876bf83b"
+  },
+  "speakerOutput": false,
+  "paidVoiceCalls": 0,
+  "networkVoiceCalls": 0,
+  "browserLaunched": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "builds": 0,
+  "ownerRecordsWritten": 0,
+  "staged": false,
+  "committedByThisTask": false,
+  "published": false,
+  "normalPlayerJourneys": 0,
+  "publicPlayerJourneys": 0,
+  "nativeQualifiedOwnerReview": "pending",
+  "humanLearningSpeakingTransferAcceptance": "pending",
+  "releaseReady": false
+}

@@ -1,3 +1,4 @@
+import {silentFirefoxPrefs,silenceFirefoxPage} from './silent-firefox.mjs';
 import {firefox} from 'playwright';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
@@ -8,8 +9,8 @@ import {openingBrowser} from './opening-browser-helpers.mjs';
 import {OPENING_PLACEMENTS} from '../src/data/opening/placements.js';
 const profile=process.env.GOGO_PROFILE||'reader',base=process.env.GOGO_BASE_URL||'http://127.0.0.1:3133',root=normalEvidenceDir('mountain-pass',profile),out=root+'/earlier-camp-world-return';
 const bytes=await readCompletedNormalCheckpoint('mountain-pass',profile),prior=JSON.parse(bytes);assert(prior.opening.facts.mountainPassPassed&&prior.opening.facts.mountainShelterPassed&&prior.opening.facts.mountainWeatherPassed);assert.equal(prior.oasisJourney.campaign.pages.length,5);await fs.mkdir(out,{recursive:true});
-const paths=['scripts/verify-mountain-pass-camp-return.mjs','scripts/opening-browser-helpers.mjs','src/game/scenes/OpeningScene.js','src/components/Opening/OpeningWorld.jsx','src/data/opening/placements.js','src/store/slices/oasisJourneySlice.js'],hashes={};for(const p of paths)hashes[p]=createHash('sha256').update(await fs.readFile(p)).digest('hex');
-const browser=await firefox.launch({headless:true,firefoxUserPrefs:{'webgl.disabled':true,'dom.serviceWorkers.enabled':false}}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],steps=[];page.setDefaultTimeout(90000);page.on('pageerror',e=>errors.push(e.message));
+const paths=['scripts/silent-firefox.mjs','scripts/verify-mountain-pass-camp-return.mjs','scripts/opening-browser-helpers.mjs','src/game/scenes/OpeningScene.js','src/components/Opening/OpeningWorld.jsx','src/data/opening/placements.js','src/store/slices/oasisJourneySlice.js'],hashes={};for(const p of paths)hashes[p]=createHash('sha256').update(await fs.readFile(p)).digest('hex');
+const browser=await firefox.launch({headless:true,firefoxUserPrefs:silentFirefoxPrefs({'webgl.disabled':true,'dom.serviceWorkers.enabled':false})}),page=await browser.newPage({viewport:{width:390,height:844}}),errors=[],steps=[];page.setDefaultTimeout(90000);await silenceFirefoxPage(page);page.on('pageerror',e=>errors.push(e.message));
 const at=Math.max(...prior.opening.trialHistory.map(t=>t.completedAt));await page.addInitScript(at=>{Date.now=()=>at;},at);
 const h=openingBrowser(page,{settleTimeout:90000,readyTimeout:90000});
 async function ready(map){await h.ready(map);await page.evaluate(()=>{window.__OPENING_GAME__.scene.getScene('OpeningScene').nextReviewAt=Infinity;});const review=page.getByRole('dialog',{name:'Opening moment'}).filter({has:page.locator('[data-opening-question]')});if(await review.isVisible())await review.getByRole('button',{name:'Close',exact:true}).click();const run=page.getByRole('button',{name:'Run',exact:true});if(await run.count())await run.click();}

@@ -1,0 +1,1799 @@
+{
+  "source": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+  "sourceBytes": 521119644,
+  "sourceSha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+  "licence": "Wiktionary contributors via Kaikki, CC BY-SA 4.0/GFDL. See retained SOURCE.txt.",
+  "review": "pending-qualified-native-review",
+  "words": {
+    "usbu": {
+      "lemma": "أسبوع",
+      "canonicalForm": "أُسْبُوع",
+      "sourceForms": [
+        {
+          "form": "أُسْبُوع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "week (unit of time)",
+      "sourceSense": {
+        "links": [
+          [
+            "week",
+            "week"
+          ]
+        ],
+        "glosses": [
+          "week (unit of time)"
+        ],
+        "id": "en-أسبوع-ar-noun-H~CoKAg5",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root س ب ع",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 3 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Days of the week",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Days of the week",
+            "langcode": "ar"
+          },
+          {
+            "name": "Time",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Time",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "sourceLine": 660,
+      "sourceLineSha256": "7e17014d6c304aff8665c3c85665b1d3454be06fa545df91d6ebf810470f1f0c",
+      "ar": "أُسْبُوعٌ",
+      "en": "week",
+      "tr": "ʔusbūʕun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "shahr": {
+      "lemma": "شهر",
+      "canonicalForm": "شَهْر",
+      "sourceForms": [
+        {
+          "form": "شَهْر",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "month (unit of time)",
+      "sourceSense": {
+        "links": [
+          [
+            "month",
+            "month"
+          ]
+        ],
+        "glosses": [
+          "month (unit of time)"
+        ],
+        "id": "en-شهر-ar-noun-~9DYNtK1",
+        "categories": [
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "56 6 7 6 3 3 6 7 3 4"
+          },
+          {
+            "name": "Arabic entries with etymology texts",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "88 12"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "82 7 0 2 3 0 0 3 2 0 2"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "59 5 2 5 7 2 2 7 5 2 2"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "91 9"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "37 12 6 8 6 3 3 6 8 3 6"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "92 8"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "56 4 7 5 4 4 5 7 4 5"
+          },
+          {
+            "name": "Pages with 10 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "52 3 2 5 3 2 2 3 5 2 2 1 7 2 2 2 1 1 1"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "70 2 1 3 2 1 1 2 3 1 2 1 4 1 1 1 1 1 1"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "43 3 3 6 3 3 3 3 6 3 3 1 8 3 3 2 1 1 1"
+          },
+          {
+            "name": "Time",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "orig": "ar:Time",
+            "langcode": "ar",
+            "_dis": "85 15 0 0 0 0 0 0 0 0 0"
+          }
+        ]
+      },
+      "sourceLine": 661,
+      "sourceLineSha256": "93565c883a01f95d2854930108ae91ae4c14b56ce128fb55a265937a594fa60a",
+      "ar": "شَهْرٌ",
+      "en": "month",
+      "tr": "šahrun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "safar": {
+      "lemma": "سفر",
+      "canonicalForm": "سَفَر",
+      "sourceForms": [
+        {
+          "form": "سَفَر",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "departure, journey, travel",
+      "sourceSense": {
+        "links": [
+          [
+            "departure",
+            "departure"
+          ],
+          [
+            "journey",
+            "journey"
+          ],
+          [
+            "travel",
+            "travel"
+          ]
+        ],
+        "glosses": [
+          "departure, journey, travel"
+        ],
+        "id": "en-سفر-ar-noun-uo-D~roU"
+      },
+      "sourceLine": 1504,
+      "sourceLineSha256": "88a37af1ef681f05a66950362556cf10e8a9149168f68bec9e3b9a69644fb3dc",
+      "ar": "سَفَرٌ",
+      "en": "travel",
+      "tr": "safarun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "iqrar": {
+      "lemma": "إقرار",
+      "canonicalForm": "إِقْرَار",
+      "sourceForms": [
+        {
+          "form": "إِقْرَار",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "confirmation, affirmation",
+      "sourceSense": {
+        "links": [
+          [
+            "confirmation",
+            "confirmation"
+          ],
+          [
+            "affirmation",
+            "affirmation"
+          ]
+        ],
+        "glosses": [
+          "confirmation, affirmation"
+        ],
+        "id": "en-إقرار-ar-noun-LD5Yfywy"
+      },
+      "sourceLine": 6961,
+      "sourceLineSha256": "b4f2ec4b7e3d6d3936ccda6bd33e5cca5714910a39974a4ffd871b481ed1163d",
+      "ar": "إِقْرَارٌ",
+      "en": "confirmation",
+      "tr": "ʔiqrārun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "rukub": {
+      "lemma": "ركوب",
+      "canonicalForm": "رُكُوب",
+      "sourceForms": [
+        {
+          "form": "رُكُوب",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "embarking",
+      "sourceSense": {
+        "links": [
+          [
+            "embarking",
+            "embarking"
+          ]
+        ],
+        "glosses": [
+          "embarking"
+        ],
+        "id": "en-ركوب-ar-noun-nozDZoSn",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "7 35 30 7 22"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "22 25 24 12 17"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "7 35 33 7 17"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 36 35 3 21"
+          }
+        ]
+      },
+      "sourceLine": 10907,
+      "sourceLineSha256": "e1fbe1c4297fabf065a02651f52956d37929eb1c9c9c426194b55e277660b5e1",
+      "ar": "رُكُوبٌ",
+      "en": "embarking",
+      "tr": "rukūbun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "tasdiq": {
+      "lemma": "تصديق",
+      "canonicalForm": "تَصْدِيق",
+      "sourceForms": [
+        {
+          "form": "تَصْدِيق",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "confirmation, confirming an assertion",
+      "sourceSense": {
+        "links": [
+          [
+            "confirmation",
+            "confirmation"
+          ],
+          [
+            "confirming",
+            "confirming"
+          ]
+        ],
+        "glosses": [
+          "confirmation, confirming an assertion"
+        ],
+        "id": "en-تصديق-ar-noun-qYgzjGFe",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 13 37 5 3 39"
+          }
+        ]
+      },
+      "sourceLine": 11323,
+      "sourceLineSha256": "b83536f137a3a685900cb0c870ad52a61a28c6f43095dbdbbb9d37a22e029919",
+      "ar": "تَصْدِيقٌ",
+      "en": "confirming an assertion",
+      "tr": "taṣdīqun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "qudum": {
+      "lemma": "قدوم",
+      "canonicalForm": "قُدُوم",
+      "sourceForms": [
+        {
+          "form": "قُدُوم",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "arrival; coming",
+      "sourceSense": {
+        "examples": [
+          {
+            "raw_tags": [
+              "to a man"
+            ],
+            "text": "شُكْرًا لِقُدُومِكَ!",
+            "roman": "šukran li-qudūmika!",
+            "translation": "Thank you for coming!",
+            "english": "Thank you for coming!",
+            "type": "example"
+          },
+          {
+            "raw_tags": [
+              "to a woman"
+            ],
+            "text": "شُكْرًا لِقُدُومِكِ!",
+            "roman": "šukran li-qudūmiki!",
+            "translation": "Thank you for coming!",
+            "english": "Thank you for coming!",
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "arrival",
+            "arrival"
+          ],
+          [
+            "coming",
+            "coming"
+          ]
+        ],
+        "glosses": [
+          "arrival; coming"
+        ],
+        "id": "en-قدوم-ar-noun-yZLBo0MF",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "16 7 36 25 16"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "34 35 32"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 12 34 37 5"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 12 34 37 6"
+          }
+        ]
+      },
+      "sourceLine": 11504,
+      "sourceLineSha256": "10b5f62dfad1099bd288c35ef12ea390bb7a96f834d3b7846d472fe6364f8c06",
+      "ar": "قُدُومٌ",
+      "en": "arrival",
+      "tr": "qudūmun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "murur": {
+      "lemma": "مرور",
+      "canonicalForm": "مُرُور",
+      "sourceForms": [
+        {
+          "form": "مُرُور",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "passage, transit",
+      "sourceSense": {
+        "links": [
+          [
+            "passage",
+            "passage"
+          ],
+          [
+            "transit",
+            "transit"
+          ]
+        ],
+        "glosses": [
+          "passage, transit"
+        ],
+        "id": "en-مرور-ar-noun-7x1GKK--"
+      },
+      "sourceLine": 11587,
+      "sourceLineSha256": "a64a1116bcd8d644a9308e6d6f62c35ab37758a2512317b7e891ce22eed76e30",
+      "ar": "مُرُورٌ",
+      "en": "passage",
+      "tr": "murūrun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "rukhsa": {
+      "lemma": "رخصة",
+      "canonicalForm": "رُخْصَة",
+      "sourceForms": [
+        {
+          "form": "رُخْصَة",
+          "tags": [
+            "canonical"
+          ]
+        }
+      ],
+      "selectedGloss": "permit",
+      "sourceSense": {
+        "links": [
+          [
+            "permit",
+            "permit"
+          ]
+        ],
+        "glosses": [
+          "permit"
+        ],
+        "id": "en-رخصة-ar-noun-hUQaQ8fL"
+      },
+      "sourceLine": 13858,
+      "sourceLineSha256": "6c6275a420da59210100d61fcc5c27ca1b184b3900c303ea218eab5b0c64a73d",
+      "ar": "رُخْصَةٌ",
+      "en": "permit",
+      "tr": "ruḵṣatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "rakib": {
+      "lemma": "راكب",
+      "canonicalForm": "رَاكِب",
+      "sourceForms": [
+        {
+          "form": "رَاكِب",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "passenger, rider",
+      "sourceSense": {
+        "links": [
+          [
+            "passenger",
+            "passenger"
+          ],
+          [
+            "rider",
+            "rider"
+          ]
+        ],
+        "glosses": [
+          "passenger, rider"
+        ],
+        "id": "en-راكب-ar-noun-o~4WcZMK",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "76 12 12"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "52 24 24"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "52 24 24"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "47 27 27"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "53 23 23"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "51 24 24"
+          },
+          {
+            "name": "Arabic nouns with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "51 24 24"
+          },
+          {
+            "name": "Arabic nouns with triptote broken plural in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "51 25 25"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "47 27 27"
+          },
+          {
+            "name": "Arabic terms belonging to the root ر ك ب",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "66 17 17"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "67 17 17"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "82 9 9"
+          }
+        ]
+      },
+      "sourceLine": 14189,
+      "sourceLineSha256": "a087c3822c24151bca56f31aa702cfd10f9eb6e7ef65aaec3d49360566e7d588",
+      "ar": "رَاكِبٌ",
+      "en": "passenger",
+      "tr": "rākibun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "mada": {
+      "lemma": "مدى",
+      "canonicalForm": "مَدًى",
+      "sourceForms": [
+        {
+          "form": "مَدًى",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "duration, period, term, goal",
+      "sourceSense": {
+        "links": [
+          [
+            "duration",
+            "duration"
+          ],
+          [
+            "period",
+            "period"
+          ],
+          [
+            "term",
+            "term"
+          ],
+          [
+            "goal",
+            "goal"
+          ]
+        ],
+        "glosses": [
+          "duration, period, term, goal"
+        ],
+        "id": "en-مدى-ar-noun-Qc9-KCNJ",
+        "categories": [
+          {
+            "name": "Arabic nouns with singular in -an",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "19 18 20 11 13 19"
+          }
+        ]
+      },
+      "sourceLine": 14773,
+      "sourceLineSha256": "7fc2885af8995b7d14e453a7a10a753f4a57550342300ca14a9b07fb30ebbcc7",
+      "ar": "مَدًى",
+      "en": "duration",
+      "tr": "madan",
+      "teachingFormAdaptation": "Exact retained defective noun canonical form, including its tanwin; qualified/native review pending."
+    },
+    "tadarruj": {
+      "lemma": "تدرج",
+      "canonicalForm": "تَدَرُّج",
+      "sourceForms": [
+        {
+          "form": "تَدَرُّج",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "sequence",
+      "sourceSense": {
+        "links": [
+          [
+            "sequence",
+            "sequence"
+          ]
+        ],
+        "glosses": [
+          "sequence"
+        ],
+        "id": "en-تدرج-ar-noun-vzfHwghx"
+      },
+      "sourceLine": 25090,
+      "sourceLineSha256": "44dba2e091206d1645696cac8d481fb8d5e906b21431ffbc6fab0e0b1ad05209",
+      "ar": "تَدَرُّجٌ",
+      "en": "sequence",
+      "tr": "tadarrujun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "ibta": {
+      "lemma": "إبطاء",
+      "canonicalForm": "إِبْطَاء",
+      "sourceForms": [
+        {
+          "form": "إِبْطَاء",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "delay",
+      "sourceSense": {
+        "links": [
+          [
+            "أَبْطَأَ",
+            "أبطأ#Arabic"
+          ],
+          [
+            "delay",
+            "delay"
+          ]
+        ],
+        "glosses": [
+          "verbal noun of أَبْطَأَ (ʔabṭaʔa) (form IV)",
+          "delay"
+        ],
+        "id": "en-إبطاء-ar-noun-utpTwmTH",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Arabic terms belonging to the root ب ط ء",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "50 50"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "32 68"
+          }
+        ]
+      },
+      "sourceLine": 60163,
+      "sourceLineSha256": "88f5b4921fd2047609bc9a23b345aafe173afbf135fcb94680b7bc2a604f0d3a",
+      "ar": "إِبْطَاءٌ",
+      "en": "delay",
+      "tr": "ʔibṭāʔun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "muhla": {
+      "lemma": "مهلة",
+      "canonicalForm": "مُهْلَة",
+      "sourceForms": [
+        {
+          "form": "مُهْلَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "extra period of time, grace period, extension, leeway, respite, delay, deferment",
+      "sourceSense": {
+        "links": [
+          [
+            "extra",
+            "extra"
+          ],
+          [
+            "period",
+            "period"
+          ],
+          [
+            "time",
+            "time"
+          ],
+          [
+            "grace period",
+            "grace period"
+          ],
+          [
+            "extension",
+            "extension"
+          ],
+          [
+            "leeway",
+            "leeway"
+          ],
+          [
+            "respite",
+            "respite"
+          ],
+          [
+            "delay",
+            "delay"
+          ],
+          [
+            "deferment",
+            "deferment"
+          ]
+        ],
+        "glosses": [
+          "extra period of time, grace period, extension, leeway, respite, delay, deferment"
+        ],
+        "id": "en-مهلة-ar-noun-BIoIphHm",
+        "categories": [
+          {
+            "name": "Time",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Time",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "7 93"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "5 95"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "5 95"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "27 73"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "15 85"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 97"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "3 97"
+          }
+        ]
+      },
+      "sourceLine": 60795,
+      "sourceLineSha256": "cf6d3bf53b7b823e82594e295c9d944b4c814d12743c5e6799223f26742286c8",
+      "ar": "مُهْلَةٌ",
+      "en": "extra period of time",
+      "tr": "muhlatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "marsa": {
+      "lemma": "مرسى",
+      "canonicalForm": "مَرْسًى",
+      "sourceForms": [
+        {
+          "form": "مَرْسًى",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "anchorage, harbour, marina, dock, jetty",
+      "sourceSense": {
+        "links": [
+          [
+            "anchorage",
+            "anchorage"
+          ],
+          [
+            "harbour",
+            "harbour"
+          ],
+          [
+            "marina",
+            "marina"
+          ],
+          [
+            "dock",
+            "dock"
+          ],
+          [
+            "jetty",
+            "jetty"
+          ]
+        ],
+        "glosses": [
+          "anchorage, harbour, marina, dock, jetty"
+        ],
+        "id": "en-مرسى-ar-noun-m0aprYUQ",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns of place",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with diptote broken plural in -in",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with singular in -an",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ر س و",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 2 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Nautical",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Nautical",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "sourceLine": 62793,
+      "sourceLineSha256": "eb637aa837a756d92189cbf05f664ce9169ab6e49c36f55a61357dcc0ea2c276",
+      "ar": "مَرْسًى",
+      "en": "anchorage",
+      "tr": "marsan",
+      "teachingFormAdaptation": "Exact retained defective noun canonical form, including its tanwin; qualified/native review pending."
+    },
+    "mutataliya": {
+      "lemma": "متتالية",
+      "canonicalForm": "مُتَتَالِيَة",
+      "sourceForms": [
+        {
+          "form": "مُتَتَالِيَة",
+          "tags": [
+            "canonical",
+            "feminine"
+          ]
+        }
+      ],
+      "selectedGloss": "sequence, progression",
+      "sourceSense": {
+        "topics": [
+          "mathematics",
+          "sciences"
+        ],
+        "links": [
+          [
+            "mathematics",
+            "mathematics"
+          ],
+          [
+            "sequence",
+            "sequence"
+          ],
+          [
+            "progression",
+            "progression"
+          ]
+        ],
+        "synonyms": [
+          {
+            "word": "مُتَوَالِيَة"
+          },
+          {
+            "word": "مُتَتَابِعَة"
+          }
+        ],
+        "raw_glosses": [
+          "(mathematics) sequence, progression"
+        ],
+        "glosses": [
+          "sequence, progression"
+        ],
+        "id": "en-متتالية-ar-noun-Ja5qEzl7",
+        "categories": [
+          {
+            "name": "Mathematics",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Mathematics",
+            "langcode": "ar"
+          },
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries referencing pages with etymology sections missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with etymology texts",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with etymology trees",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "36 64"
+          },
+          {
+            "name": "Arabic nouns with sound feminine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic nouns with triptote singular in -a",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic terms suffixed with ة",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Pages with etymology trees",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          }
+        ],
+        "derived": [
+          {
+            "english": "arithmetic progression",
+            "translation": "arithmetic progression",
+            "alt": "mutatāliya(t) ḥisābiyya",
+            "word": "مُتَتَالِيَة حِسَابِيَّة"
+          }
+        ]
+      },
+      "sourceLine": 70381,
+      "sourceLineSha256": "4a61757cf1d768ba42fb489b2772ebfd9adefe60a5f612a63bccbb70b9f0b359",
+      "ar": "مُتَتَالِيَةٌ",
+      "en": "progression",
+      "tr": "mutatāliyatun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "ghuduw": {
+      "lemma": "غدو",
+      "canonicalForm": "غُدُوّ",
+      "sourceForms": [
+        {
+          "form": "غُدُوّ",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "morning journey",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "مَن اِشْتَدَّ إِلْحَاحُهُ تَوَالَى غُدُوُّهُ وَرَوَاحُهُ",
+            "bold_text_offsets": [
+              [
+                35,
+                44
+              ]
+            ],
+            "roman": "man ištadda ʔilḥāḥuhu tawālā ḡuduwwuhu warawāḥuhu",
+            "bold_roman_offsets": [
+              [
+                29,
+                38
+              ]
+            ],
+            "translation": "Whoever becomes persistent, his coming and going become more frequent (Abu Hayyan al-Tawhidi)",
+            "english": "Whoever becomes persistent, his coming and going become more frequent (Abu Hayyan al-Tawhidi)",
+            "bold_translation_offsets": [
+              [
+                32,
+                38
+              ]
+            ],
+            "type": "example"
+          },
+          {
+            "text": "وَلِسُلَيْمَـٰنَ ٱلرِّيحَ غُدُوُّهَا شَهْرٌۭ وَرَوَاحُهَا شَهْرٌۭ ۖ",
+            "ref": "609–632 CE, Qur'an, 34:12:",
+            "english": "And to Solomon ˹We subjected˺ the wind: its morning stride was a month’s journey and so was its evening stride.",
+            "type": "quotation",
+            "bold_text_offsets": [
+              [
+                26,
+                36
+              ]
+            ],
+            "translation": "And to Solomon ˹We subjected˺ the wind: its morning stride was a month’s journey and so was its evening stride.",
+            "bold_translation_offsets": [
+              [
+                44,
+                58
+              ]
+            ]
+          }
+        ],
+        "links": [
+          [
+            "morning",
+            "morning"
+          ]
+        ],
+        "glosses": [
+          "morning journey"
+        ],
+        "id": "en-غدو-ar-noun-zqNP8-Mf",
+        "categories": [
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "38 44 18"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "40 46 14"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "39 35 25"
+          }
+        ]
+      },
+      "sourceLine": 72484,
+      "sourceLineSha256": "0eefef2740a34e1f1295500c25f7ce07be90cb042f37bda41923e97b7c198f08",
+      "ar": "غُدُوٌّ",
+      "en": "morning journey",
+      "tr": "ġuduwwun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "maal": {
+      "lemma": "مآل",
+      "canonicalForm": "مَآل",
+      "sourceForms": [
+        {
+          "form": "مَآل",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "end, result, outcome, consequence",
+      "sourceSense": {
+        "links": [
+          [
+            "end",
+            "end"
+          ],
+          [
+            "result",
+            "result"
+          ],
+          [
+            "outcome",
+            "outcome"
+          ],
+          [
+            "consequence",
+            "consequence"
+          ]
+        ],
+        "glosses": [
+          "end, result, outcome, consequence"
+        ],
+        "id": "en-مآل-ar-noun-Lu6UUI2f",
+        "categories": [
+          {
+            "name": "Arabic entries referencing missing etymons",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic terms belonging to the root ء و ل",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages using etymon with no ID",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 3 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with etymon",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          }
+        ]
+      },
+      "sourceLine": 75446,
+      "sourceLineSha256": "cf0cee876b0e1b446857c4551e8d7cc79baa584129d5deb9d18d976c46310082",
+      "ar": "مَآلٌ",
+      "en": "outcome",
+      "tr": "maʔālun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "rais": {
+      "lemma": "رئيس",
+      "canonicalForm": "رَئِيس",
+      "sourceForms": [
+        {
+          "form": "رَئِيس",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "captain",
+      "sourceSense": {
+        "topics": [
+          "government",
+          "military",
+          "politics",
+          "war"
+        ],
+        "links": [
+          [
+            "military",
+            "military"
+          ],
+          [
+            "captain",
+            "captain"
+          ]
+        ],
+        "raw_glosses": [
+          "(military) captain"
+        ],
+        "glosses": [
+          "captain"
+        ],
+        "id": "en-رئيس-ar-noun-J4C47vmY",
+        "categories": [
+          {
+            "name": "Military",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Military",
+            "langcode": "ar"
+          }
+        ]
+      },
+      "sourceLine": 918,
+      "sourceLineSha256": "be27057ccbe1f5e1db3ebbdc4ba20ef85f01791322b424f2b99e8d103ef58285",
+      "ar": "رَئِيسٌ",
+      "en": "captain",
+      "tr": "raʔīsun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "mallah": {
+      "lemma": "ملاح",
+      "canonicalForm": "مَلَّاح",
+      "sourceForms": [
+        {
+          "form": "مَلَّاح",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "mariner, shipman, sailor, helmsman",
+      "sourceSense": {
+        "links": [
+          [
+            "mariner",
+            "mariner"
+          ],
+          [
+            "shipman",
+            "shipman"
+          ],
+          [
+            "sailor",
+            "sailor"
+          ],
+          [
+            "helmsman",
+            "helmsman"
+          ]
+        ],
+        "glosses": [
+          "mariner, shipman, sailor, helmsman"
+        ],
+        "id": "en-ملاح-ar-noun-cv00-FcH",
+        "derived": [
+          {
+            "roman": "milāḥa",
+            "english": "art of navigation",
+            "translation": "art of navigation",
+            "word": "مِلَاحَة"
+          },
+          {
+            "roman": "mallāḥiyya",
+            "english": "boatwright’s art, shipbuilding, سِفَانَة (sifāna)",
+            "translation": "boatwright’s art, shipbuilding, سِفَانَة (sifāna)",
+            "word": "مَلَّاحِيَّة"
+          },
+          {
+            "roman": "milāḥ",
+            "english": "wind blowing the sails propelling the ship",
+            "translation": "wind blowing the sails propelling the ship",
+            "word": "مِلَاح"
+          }
+        ],
+        "categories": [
+          {
+            "name": "Arabic nouns with sound masculine plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Arabic terms belonging to the root م ل ح",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb"
+          },
+          {
+            "name": "Nautical occupations",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "orig": "ar:Nautical occupations",
+            "langcode": "ar",
+            "_dis": "4 61 18 14 3"
+          }
+        ]
+      },
+      "sourceLine": 1980,
+      "sourceLineSha256": "a098ee8e4042da7096655e3f7a7d8c6ab4969dfd9575d44ad5b626140097b4e6",
+      "ar": "مَلَّاحٌ",
+      "en": "sailor",
+      "tr": "mallāḥun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "qil": {
+      "lemma": "قلع",
+      "canonicalForm": "قِلْع",
+      "sourceForms": [
+        {
+          "form": "قِلْع",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "sail, canvas",
+      "sourceSense": {
+        "links": [
+          [
+            "sail",
+            "sail"
+          ],
+          [
+            "canvas",
+            "canvas"
+          ]
+        ],
+        "glosses": [
+          "sail, canvas"
+        ],
+        "id": "en-قلع-ar-noun-gS7WfGnQ",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "10 37 27 27"
+          },
+          {
+            "name": "Arabic nouns with basic triptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "18 22 30 30"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "18 21 30 30"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "18 22 30 30"
+          },
+          {
+            "name": "Pages with 4 entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "13 20 34 34"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w+disamb",
+            "_dis": "12 20 34 34"
+          }
+        ]
+      },
+      "sourceLine": 1928,
+      "sourceLineSha256": "8d4bc4e3915968fdd3d5a7595e536ba8e9bfd9927bdeeceffe5eaf87928d8da1",
+      "ar": "قِلْعٌ",
+      "en": "sail",
+      "tr": "qilʕun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "anjar": {
+      "lemma": "أنجر",
+      "canonicalForm": "أَنْجَر",
+      "sourceForms": [
+        {
+          "form": "أَنْجَر",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "anchor",
+      "sourceSense": {
+        "links": [
+          [
+            "anchor",
+            "anchor"
+          ]
+        ],
+        "glosses": [
+          "anchor"
+        ],
+        "id": "en-أنجر-ar-noun-eb-w4rp2",
+        "categories": [
+          {
+            "name": "Arabic entries with incorrect language header",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic diptote broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with basic triptote singular",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic nouns with broken plural",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Arabic rebracketings",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with 1 entry",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Pages with entries",
+            "kind": "other",
+            "parents": [],
+            "source": "w"
+          },
+          {
+            "name": "Ship parts",
+            "kind": "other",
+            "parents": [],
+            "source": "w",
+            "orig": "ar:Ship parts",
+            "langcode": "ar"
+          }
+        ],
+        "synonyms": [
+          {
+            "roman": "mirsāh",
+            "word": "مِرْسَاة"
+          }
+        ]
+      },
+      "sourceLine": 7890,
+      "sourceLineSha256": "815735f7b789b61e93bb4076f4c4aade07e01072b1ed30d2b9bb7f0ac9bdc4cd",
+      "ar": "أَنْجَرٌ",
+      "en": "anchor",
+      "tr": "ʔanjarun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    },
+    "majaz": {
+      "lemma": "مجاز",
+      "canonicalForm": "مَجَاز",
+      "sourceForms": [
+        {
+          "form": "مَجَاز",
+          "tags": [
+            "canonical",
+            "masculine"
+          ]
+        }
+      ],
+      "selectedGloss": "passage, road",
+      "sourceSense": {
+        "examples": [
+          {
+            "text": "مَجَاز الزُّقَاق",
+            "bold_text_offsets": [
+              [
+                0,
+                6
+              ]
+            ],
+            "roman": "majāz az-zuqāq",
+            "bold_roman_offsets": [
+              [
+                0,
+                5
+              ]
+            ],
+            "translation": "Strait of Gibraltar",
+            "english": "Strait of Gibraltar",
+            "type": "example"
+          }
+        ],
+        "links": [
+          [
+            "passage",
+            "passage"
+          ],
+          [
+            "road",
+            "road"
+          ]
+        ],
+        "glosses": [
+          "passage, road"
+        ],
+        "id": "en-مجاز-ar-noun-CkSZRNZW",
+        "categories": []
+      },
+      "sourceLine": 14684,
+      "sourceLineSha256": "70c6e687c89cd05d2dc1b56b89bd3e3404dfa716ad07b118d9d46ab12cee7bf0",
+      "ar": "مَجَازٌ",
+      "en": "passageway",
+      "tr": "majāzun",
+      "teachingFormAdaptation": "Indefinite nominative tanwin added to the exact canonical noun. Context narrows the retained sense; qualified/native review pending."
+    }
+  },
+  "budget": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "islets": 23,
+    "deliveries": 22,
+    "voyage": 23,
+    "selected": 140,
+    "remaining": 0,
+    "futureAllocations": []
+  },
+  "limits": "Dictionary nouns are exact retained evidence. Tanwin, narrowed teaching gloss, original sentences and maritime fiction still need qualified/native review. No quotation, historical date or real travel advice is asserted."
+}

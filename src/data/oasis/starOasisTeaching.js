@@ -1,0 +1,4 @@
+import {STAR_OASIS_WORDS} from './starOasisCurriculum.js';
+export const STAR_OASIS_CONTEXTS={ghumud:{context:'The first general entrance clue remains beside a precise repeated landmark description.',wordImage:'starOasis-word-ghumud'},tamyiz:{context:'Different native entrance, water-side and cloth landmarks distinguish a supported route.',wordImage:'starOasis-word-tamyiz'}};
+export function starOasisTeachingDefinition(id,row){const expected=STAR_OASIS_WORDS[id],context=STAR_OASIS_CONTEXTS[id];if(!expected||!context||row&&row.ar!==expected.ar)return null;return {...expected,teachingContext:context.context,wordImage:context.wordImage};}
+export const STAR_OASIS_WORD_ART=Object.fromEntries(Object.values(STAR_OASIS_CONTEXTS).map(c=>[c.wordImage,{w:32,h:24,original:'scripts/starOasis-native-study.py',review:'private-original-pending-owner-review'}]));

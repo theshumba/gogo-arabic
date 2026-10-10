@@ -1,0 +1,118 @@
+{
+  "version": 1,
+  "beforeManifest": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/manifest.json",
+  "beforeManifestSHA256": "cf90b8e490ec541635df3e573783080293edb3a955eea804241341cda924d5c7",
+  "rootOwnedDeltas": [
+    {
+      "file": "scripts/coastalBoatyard-player-proposals.mjs",
+      "beforeSHA256": "913b491d8d82fed2d6b4b037cf5fb617860c6fc6e454d4ec852014e78d169b03",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/scripts/coastalBoatyard-player-proposals.mjs",
+      "afterSHA256": "445abef2a26615ce1f9be8209e5f6b38c76aa3b2435cf9586277da50c5b8744a"
+    },
+    {
+      "file": "scripts/coastalBoatyard-player-proposal-proof.mjs",
+      "beforeSHA256": "2d7b37818f12d3caf5ae53405772e1eeecb0d7cfe67b7ffda6825753c11c1ae3",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/scripts/coastalBoatyard-player-proposal-proof.mjs",
+      "afterSHA256": "4ad6ae44f8c62594ad6efb065a951e565199124fdd74b90c0631ff49288e260f"
+    },
+    {
+      "file": "scripts/coastalBoatyard-player-browser-proposals.mjs",
+      "beforeSHA256": "b3f8c3858379c4ed5e148d5de2fe7caad3c3e99fe748a60aa58fbc50f6961fab",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/scripts/coastalBoatyard-player-browser-proposals.mjs",
+      "afterSHA256": "38cb3edaf3af662df233043dddeabcc2b7bd18e599d80de6f229fc82bd440d1f"
+    },
+    {
+      "file": "src/data/oasis/coastalBoatyardRegisteredProjection.js",
+      "beforeSHA256": "d3c3c3917be592f246abbee48184a274dd6fabb224bd47dd08679cdaee4a354c",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/src/data/oasis/coastalBoatyardRegisteredProjection.js",
+      "afterSHA256": "9d01a3cb3c266cc36f721ca6c8233330b0c55c0434409a8fc9101078bdfbd374"
+    },
+    {
+      "file": "docs/complete-game/coastalBoatyard-player-candidate-evidence.json",
+      "beforeSHA256": "f828c4ec5fd461fc025dff17dfd2a36c9a35510f307829d7434dadcb2c1116fa",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/docs/complete-game/coastalBoatyard-player-candidate-evidence.json",
+      "afterSHA256": "25ec3fcb2883a67da1656612ddfeabdea741094f5fb320a5e81e62eb064f63b5"
+    },
+    {
+      "file": "docs/complete-game/coastalBoatyard-player-bridge-evidence.json",
+      "beforeSHA256": "1db1c322a5d30160ce2bb7ee1c3d74016e8142019f3118c09c394ae0083e8a2c",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/docs/complete-game/coastalBoatyard-player-bridge-evidence.json",
+      "afterSHA256": "0883fbf0e1534e4251d9a9614f0592f99369ec75444c7bd9ded55c2590fef7b3"
+    },
+    {
+      "file": "docs/complete-game/coastalBoatyard-player-browser-evidence.json",
+      "beforeSHA256": "35e835221e62d80df93688c22564aaedd9d834b17f7960f1f121069de6ab0a1b",
+      "beforePreserved": ".local/complete-game-evidence/coastalBoatyard-work-routing-before/source/docs/complete-game/coastalBoatyard-player-browser-evidence.json",
+      "afterSHA256": "a22207b6738832b2bfcc42df08cd9e648a6055bc3c22ec149cdcf8fee1e4c0f1"
+    }
+  ],
+  "newRootOwnedAdapter": {
+    "file": "src/data/oasis/coastalBoatyardPlayerActivities.js",
+    "sha256": "4f9405d1f0f3446cd20eb2e7e76406bc53070401bc43e234fa686a9796841fa8",
+    "frozenOriginalPlacesConnectionProjectionUnchanged": true
+  },
+  "explicitSupportActivities": {
+    "coastalBoatyard-kit-rack": {
+      "map": "coastalBoatyardTimber",
+      "activity": "coastal-boatyard-kit-work"
+    },
+    "coastalBoatyard-cutting-bench": {
+      "map": "coastalBoatyardLoft",
+      "activity": "coastal-boatyard-cloth-work"
+    }
+  },
+  "actualToolResults": [
+    {
+      "name": "private-base-registration",
+      "actualExitCode": 0
+    },
+    {
+      "name": "private-29-state-projection-and-routing",
+      "actualExitCode": 0,
+      "productionCompilerProjectionComparisons": 174,
+      "workTargetScreenChecks": 203,
+      "allCompiledObjectPersonActivityChecks": 804,
+      "distinctScreenTargets": 30
+    },
+    {
+      "name": "private-player-bridge",
+      "sessionId": 88189,
+      "actualTerminalExit": 0,
+      "browserGraphInputs": 561,
+      "explicitSyntheticBranches": 6,
+      "demoPresets": 58
+    },
+    {
+      "name": "private-future-browser-graph",
+      "sessionId": 90740,
+      "actualTerminalExit": 0,
+      "playerGraphInputs": 561,
+      "harnessGraphInputs": 211,
+      "missingGenuineArrivalPreflightsRejected": 6,
+      "browserLaunches": 0
+    }
+  ],
+  "candidateConnectedScreenRoutePrefixChecked": true,
+  "newReceipts": [
+    {
+      "file": ".local/complete-game-evidence/coastalBoatyard-player-registration/shared-proposals.json",
+      "sha256": "e6457161bafcc4efbe156da59b071b3cc12d0f86d3e69dd48c745a0cee63074a"
+    },
+    {
+      "file": ".local/complete-game-evidence/coastalBoatyard-player-bridge-registration/bridge-proposals.json",
+      "sha256": "f38302c25f5b36df0528b2f1e4e0609ec0b956e432cec8b07d2caa433eee41d9"
+    },
+    {
+      "file": ".local/complete-game-evidence/coastalBoatyard-player-browser-registration/browser-proposals.json",
+      "sha256": "065607e29b5bd38a1672c101577dbf63c052f142a2463571f1943418afa73cdb"
+    }
+  ],
+  "activeAndFrozenSourcesStillExact": 37,
+  "gameBuildAssetWrites": 0,
+  "applied": false,
+  "actualBoatyardJourneys": 0,
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "releaseReady": false,
+  "limits": "Private source routing adaptation only. Genuine completed Arrival parents, runtime integration, actual player journeys and human/native/owner acceptance remain pending."
+}

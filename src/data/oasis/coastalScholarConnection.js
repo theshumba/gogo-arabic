@@ -1,0 +1,3 @@
+import {COASTAL_SCHOLAR_ENTRY,COASTAL_SCHOLAR_MAP,COASTAL_SCHOLAR_SPACES} from './coastalScholarPlaces.js';
+import {nativeSpaceBlocked} from './nativePlaceTools.js';
+export function coastalScholarConnectionCandidate(spaces){const source=spaces?.coastalVoyageCouncil;if(!source||spaces[COASTAL_SCHOLAR_MAP]||source.objects.some(o=>o.id===COASTAL_SCHOLAR_ENTRY.id))throw Error('Expected exact Voyage council without a registered scholar entry.');for(const[x,y]of [[27,20],[28,20],[26,21],[28,21]])if(nativeSpaceBlocked(source,x,y)||source.people.some(p=>p.x===x&&p.y===y))throw Error('Scholar doorway or approach occupied.');return {...spaces,coastalVoyageCouncil:{...source,objects:[...source.objects,structuredClone(COASTAL_SCHOLAR_ENTRY)]},...COASTAL_SCHOLAR_SPACES};}

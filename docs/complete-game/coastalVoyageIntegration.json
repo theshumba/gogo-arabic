@@ -1,0 +1,184 @@
+{
+  "status": "Guarded unapplied source/player/media integration preparation, not actual journeys or acceptance",
+  "applyNow": false,
+  "requiresIdleSharedCheckpoint": true,
+  "sharedBaseSHA256": {
+    "src/data/oasis/journey.js": "3c92a6a3791e305096d85f0ff05aec35e81ee27e71b812ccc5829115580bb008",
+    "src/data/oasis/campaignJourney.js": "323d72089e23905c9a736392790cfe20dbab55fe1e45d86d2de95af79bc0b700",
+    "src/data/oasis/roadCurriculum.js": "49c5295f250ff149dda137092af774a8d8812bdae6702e1aeaeeadc3ad831cf3",
+    "src/data/oasis/districtTrials.js": "1e7cbbb0ea7bd50efb6c4b35882a73c058a968205f243a57616a08fc5b9d53a6",
+    "src/store/slices/oasisJourneySlice.js": "7c0db5f2766e2dd2e64b69b049114b309b0f661115eef5d3df04be4c5e25a468",
+    "src/store/slices/openingSlice.js": "c2eb36c8498c00e53fde283cc7de23c1e9c61058c8ba0264fb310f3317481588",
+    "src/store/slices/demoSlice.js": "5da21a9a2d90f6488775a99080c0bedf9dbc81dd28de650389527dd0343d5a1f",
+    "src/data/opening/placements.js": "d9c8d5a8bff7d83ff4c0ce35f4a21303fd878bd83e620bbc8bbfc9fcdfae966f",
+    "src/components/Opening/OpeningWorld.jsx": "40a887f121891cbfca1d47714b4964bae5ee0c674265cb4cd7953c91de73c23e",
+    "src/game/scenes/OpeningScene.js": "d6745349e138d7fdcc335af17b46460cff8b9a96eeef0070306965b9a2071015",
+    "src/services/openingAudio.js": "0016c4ddc0cbaa382dfea3fdef3ebc19d9d5d5691fe6e605a6005c76096d4346",
+    "scripts/silent-firefox.mjs": "63e3f756e793f0f89e51a0c1d47757282c256f693e910a26d575788c8f31cfa9",
+    "src/data/oasis/coastalArrivalPlaces.js": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "src/data/oasis/coastalDeliveriesPlaces.js": "7a7958680ab71195ab4ad3d849214670458d9797af6c79added42c2bdbd2255d",
+    "src/data/oasis/coastalVoyagePlaces.js": "3331694caa467b8303a09c2dee55e05727c9161800c7db44657e816bb949e9d5",
+    "scripts/build-complete-route-plan.py": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5",
+    "docs/complete-game/route-plan.json": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+  },
+  "currentCompiledSW_SHA256": "ee1ec5bd8476ece388c20bd2f301d8fab9dceb16923e2391c7f3833b272db710",
+  "actualRegisteredBase": {
+    "maps": 231,
+    "cast": 217,
+    "audioRows": 1816
+  },
+  "arrivalTableActivityPrerequisite": {
+    "status": "Root-owned unapplied two Arrival destination-table activities, prerequisite for future actual player integration",
+    "sourceSHA256": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "script": "scripts/coastalArrival-delivery-proposals.mjs",
+    "scriptSHA256": "ecb6112e1a3eeafb7a9105429339e1bf7852cd0e170f6a733f95404efa232f03",
+    "applied": false,
+    "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-registration/proposal.json",
+    "receiptSHA256": "f82e199f6298d93460fe63cd6523b7453d45e1c806566a7c20e085cf876bf83b"
+  },
+  "frozenEarlierHandoffs": [
+    {
+      "namespace": "coastalBoatyard",
+      "manifestSHA256": "c5bea76aeb57291b83d4bcc705628423b4d6b8a2a3a907612818033996fbb621",
+      "fileCount": 46,
+      "acknowledgedRootDeltas": [
+        {
+          "path": "scripts/coastalBoatyardWordArt.py",
+          "earlierSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+          "currentSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+          "rootDelta": "docs/complete-game/coastalBoatyard-runtime-art.json",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalTravel",
+      "manifestSHA256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+      "fileCount": 39,
+      "acknowledgedRootDeltas": [
+        {
+          "path": "scripts/coastalTravelStudy.py",
+          "earlierSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+          "currentSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+          "rootDelta": "docs/complete-game/coastalTravel-root-source-delta.json",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalIslets",
+      "manifestSHA256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+      "fileCount": 40,
+      "acknowledgedRootDeltas": [],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalDeliveries",
+      "manifestSHA256": "718a39685765f2171c9cb1b6f6a638c1533de61d357735241efb3ce4d16ddcc9",
+      "fileCount": 41,
+      "acknowledgedRootDeltas": [],
+      "otherChangedFiles": []
+    }
+  ],
+  "regionalAllocation": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "islets": 23,
+    "deliveries": 22,
+    "voyage": 23,
+    "selected": 140,
+    "remaining": 0,
+    "preservedTravelIdentity": "coastal_port:records",
+    "preservedDeliveriesIdentity": "coastal_port:deliveries"
+  },
+  "normalGate": "coastalVoyageAvailable(root), genuine completed same-profile Deliveries story/pass and six inherited pages",
+  "preflight": "scripts/coastalVoyagePreflight.mjs",
+  "preflightContract": "Before any browser, require real same-profile normal Firefox predecessor state/result/public backup and actual exit 0, no predecessorFixture, actualPlayedStory/actualModelsEnded/actualPublicBackup true, perfect 20-word trial and exact source/media/state/backup hashes. Never fabricate or export source fixtures as real played parents.",
+  "modules": {
+    "freshLeaf": "freshCoastalVoyage()",
+    "validator": "validateCoastalVoyage(value,{demo})",
+    "commands": "canonicalCoastalVoyageCommand(root,event,demo,physical)",
+    "replaceAction": "coastalVoyageCommandAction(event,freshPhysical,{demo,replaceLeaf})",
+    "trialAction": "coastalVoyageTrialAction(payload,{demo,physical:freshPhysical,startTrial})",
+    "connectedMoment": "CoastalVoyageConnectedMoment",
+    "momentAdapter": "coastalVoyageMomentTarget(moment,leaf)",
+    "demoReset": "coastalVoyageDemoResetCandidate(root)"
+  },
+  "operations": [
+    {
+      "file": "src/data/oasis/journey.js",
+      "operation": "Append validated coastalVoyage leaf. Default only absent own leaf, preserve prior leaves, reject invalid imports atomically."
+    },
+    {
+      "file": "src/data/oasis/districtTrials.js",
+      "operation": "Append coastalVoyage:COASTAL_VOYAGE_TRIAL, strict 20 taught new current-modality delayed independent recalls at .97, calm perfect20 actual trial."
+    },
+    {
+      "file": "src/data/oasis/roadCurriculum.js",
+      "operation": "Append exactly23 COASTAL_VOYAGE_WORDS through coastalVoyageTeachingDefinition. Preserve exact defective forms مَدًى and مَرْسًى, canonical familiar definitions unchanged. Reject all ID/form conflicts against earlier registered/frozen banks."
+    },
+    {
+      "file": "src/store/slices/oasisJourneySlice.js",
+      "operation": "Inject guarded actual replace/trial actions; never raw-dispatch earned states, fixture parents or player teleports. Read fresh native foot position, motion and all reservations immediately before dispatch."
+    },
+    {
+      "file": "src/store/slices/openingSlice.js",
+      "operation": "Set ready only through own readiness and predecessor gates, passed only after actual registered perfect trial. Keep optional recaps without score/strength changes."
+    },
+    {
+      "file": "src/store/slices/demoSlice.js",
+      "operation": "Append isolated own chapters, skips, reveal and reset. Never alter normal stores, prior words/pages/facts or canonical familiar words."
+    },
+    {
+      "file": "src/data/opening/placements.js",
+      "operation": "Append six exact planned maps/six cast through coastalVoyagePlacementCandidate after actual Deliveries registration, lane79,28->quay6,28 and quay4,28->lane76,28; preserve prior geometry."
+    },
+    {
+      "file": "src/components/Opening/OpeningWorld.jsx",
+      "operation": "Route all own compiled activities to the actual connected component; normalise each supported two-tile table to its exact on-surface card using own moment adapter. NativeWord and actual model end promises stay injected; errors/late ends grant nothing."
+    },
+    {
+      "file": "src/game/scenes/OpeningScene.js",
+      "operation": "Preload all COASTAL_VOYAGE_PRELOAD_KEYS, including dynamic supported/held strip/stamps/readings/word diagrams. Refresh finite collision/projection by validated key and draw one10x12 strip at actual cardinal walker display, scale1/fourframes."
+    },
+    {
+      "file": "src/services/openingAudio.js",
+      "operation": "Append exactly73 new rows, 23words50models, future prefix coastalVoyage-ID.wav. Reuse caRepeatMale/caRepeatFemale/mhUnderstood with exact source/hash guards and no alias rows."
+    }
+  ],
+  "artBridge": {
+    "generator": "scripts/coastalVoyageStudy.py",
+    "privateAssets": ".local/coastalVoyage/study/assets",
+    "declaredOriginalPieces": 43,
+    "cast": [
+      16,
+      24
+    ],
+    "nativeTile": 16,
+    "viewport": 256,
+    "faceless": true,
+    "review": "pending-owner-review",
+    "productionCopies": "Only declared own asset keys, native ground and appended original cast after prior registration; preserve all earlier pixels."
+  },
+  "actualMutedMediaFirefoxEnds": 0,
+  "mediaSlot": "Not authorised, no browser launched",
+  "mediaDriver": "scripts/coastalVoyageAudioFirefox.mjs",
+  "silentContract": {
+    "processPref": "media.volume_scale string 0.0",
+    "elementsMuted": true,
+    "elementVolume": 0,
+    "webAudioGain": 0,
+    "generation": "Installed Majed writes output files only, never speakers."
+  },
+  "normalPlayerRuns": 0,
+  "publicPlayerRuns": 0,
+  "sharedFilesWritten": 0,
+  "productionFilesWritten": 0,
+  "nativeQualifiedOwnerAcceptance": "pending",
+  "humanLearningSpeakingTransferAcceptance": "pending",
+  "releaseReady": false
+}

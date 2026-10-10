@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "recordedAtUTC": "2026-10-10T22:18:45.309770+00:00",
+  "currentBuild": "12dff2d0a40c",
+  "silent": true,
+  "localAndUnpublished": true,
+  "actualCurrentFullDeparturePublic": {
+    "sessionId": 76297,
+    "actualTerminalExit": 0,
+    "result": ".local/complete-game-evidence/gogo-mountain-pass-public-12dff-silent/result.json",
+    "resultSHA256": "3500e28655ebd802cbd09d416909214659fff9636ae65db1b6bde4c2862ac5c3",
+    "fullCurrentContexts": 16,
+    "chapters": 432,
+    "turns": 752,
+    "actualSilentModelEnds": 145,
+    "normalStoresExact": true,
+    "sourceHashesExact": true,
+    "playerAcceptanceInferred": false
+  },
+  "actualThreeScholarProfilesCompleted": true,
+  "actual189WordPerfectMasters": 3,
+  "actualSeparateSixthPagesHeld": 3,
+  "scholarReport": "docs/complete-game/mountainScholar-normal-evidence.json",
+  "scholarReportSHA256": "6f14e3071efca8674ba68a30b221ff593f7b2ee3253e53ac6b02b6019c4a64d9",
+  "actualBeginnerRegisteredMediaGuardCompleted": {
+    "sessionId": 32222,
+    "actualTerminalExit": 0,
+    "exactCompleteRegisteredPartialFiles": 189,
+    "unexpectedHTTPResponses": []
+  },
+  "scholarNormalSyntheticMediaAndClockDisclosed": true,
+  "historicalReaderAndLettersActualUIActionsByteExact": true,
+  "newFrozenHandoffs": [
+    {
+      "area": "Coastal Voyage",
+      "sourceFiles": 40,
+      "allowlist": "docs/complete-game/coastalVoyageOwnedFiles.json",
+      "allowlistSHA256": "ed22b01971338729938b7573f8762bacbeb2d662c1493ae80c2a7f5331700cc0",
+      "sourceReceipt": null,
+      "sourceReceiptSHA256": null,
+      "ownedHashesExact": true,
+      "registered": false,
+      "actualPlayerJourneys": 0,
+      "humanNativeOwnerAcceptance": "pending"
+    },
+    {
+      "area": "Coastal Scholar",
+      "sourceFiles": 29,
+      "allowlist": "docs/complete-game/coastalScholarOwnedFiles.json",
+      "allowlistSHA256": "4884a1615ab2587d60ee258874c56f55245af15680d066af94da8b1180fdf60b",
+      "sourceReceipt": null,
+      "sourceReceiptSHA256": null,
+      "ownedHashesExact": true,
+      "registered": false,
+      "actualPlayerJourneys": 0,
+      "humanNativeOwnerAcceptance": "pending"
+    },
+    {
+      "area": "Star Oasis",
+      "sourceFiles": 50,
+      "allowlist": "docs/complete-game/starOasis-owned-files.json",
+      "allowlistSHA256": "e90b81f222e3def4a28272013c5d062cdda86c188fc1080d518295f614e0d8a7",
+      "sourceReceipt": ".local/starOasis/ready-source-hashes.json",
+      "sourceReceiptSHA256": "5cc6d0073c69596108e029e41b338fc31a9be125e20b9b300b0e98701ea36e5c",
+      "ownedHashesExact": true,
+      "registered": false,
+      "actualPlayerJourneys": 0,
+      "humanNativeOwnerAcceptance": "pending"
+    },
+    {
+      "area": "Palace player integration",
+      "sourceFiles": 22,
+      "allowlist": "docs/complete-game/palacePlayerIntegrationOwnedFiles.json",
+      "allowlistSHA256": "7d9a62574ebcd4b94719be760efc295cf93032483a027910d0ce138bc457fbba",
+      "sourceReceipt": ".local/palacePlayerIntegration/source-evidence.json",
+      "sourceReceiptSHA256": "6c84439f176b8b1164dbd09575c67b16f83b1c64ff572e71928209c02a706518",
+      "ownedHashesExact": true,
+      "registered": false,
+      "actualPlayerJourneys": 0,
+      "humanNativeOwnerAcceptance": "pending"
+    }
+  ],
+  "newFrozenSourceFiles": 141,
+  "boatyardWorkRouting": "docs/complete-game/coastalBoatyard-player-routing-evidence.json",
+  "boatyardWorkRoutingSHA256": "8e5e5a572f1fdcdab999de727a4775bad0965a490b0366cd89731bc2bcabdce2",
+  "boatyardPrivateProjectionComparisons": 174,
+  "boatyardPrivateWorkTargetChecks": 203,
+  "boatyardPrivateObjectPersonChecks": 804,
+  "boatyardProductionApplied": false,
+  "currentGuardedPassRegistrationProof": ".local/complete-game-evidence/mountain-pass-current-registration/result.json",
+  "currentGuardedPassRegistrationProofSHA256": "cc361d5fec69f9fb4051f65468a4b344b830932f08ffa28dfdadff749a7c5f09",
+  "historicalRawRegistrationPreserved": true,
+  "currentPassNormalParentsAreFreshSameProfileShelterCopies": true,
+  "originalActualEarnedPassAndScholarParentsPreserved": true,
+  "activeJobs": {
+    "currentNormalReader": {
+      "sessionId": 4733,
+      "status": "running"
+    },
+    "currentNormalLetters": {
+      "sessionId": 31708,
+      "status": "running"
+    },
+    "currentNormalBeginner": {
+      "sessionId": 75051,
+      "status": "running"
+    },
+    "currentSixteenContinuousDepartureSkipRoutes": {
+      "sessionId": 45438,
+      "status": "running"
+    }
+  },
+  "gameBuildAssetChanges": 0,
+  "ownerMixedPathsExactAndExcluded": {
+    "docs/stills-complete-opening/states.json": "c9e8bb8beb45730c822ded381ffd8d9ea5a55bec0e1039ff9b1c7005102bd4fb",
+    "docs/stills-complete-opening/things.json": "5f58fa7403c4dc5cc9ecfc326d9113c1e5d9bf99930b529a2d3ae13530a9aec5",
+    "public/assets/opening/CREDITS.txt": "32b4c555e7dd6dc4e16d04ff0c7fce37f242050497cf64c08c388468824b6d2f",
+    "public/assets/opening/people.png": "cf8e8dbce795aa5446d49ed3c7aebe04b7c673f29567fa3279febb82b70011a9",
+    "public/assets/opening/placements.json": "6d83a09fa45a7ef8a95bec69b9a04d0036bb446cefe6a3ed0db82e40a96c3e2c",
+    "src/data/opening/audioModels.json": "4b3a7e7c597314d92aff3139f45e4ffcffc0b4fc15a6dec463538a8be499e724"
+  },
+  "acceptedDistricts": 35,
+  "acceptedPages": 5,
+  "majorPiecesRemaining": 33,
+  "acceptanceRequiresCurrentCompletedPassNormalAndContinuousSkipEvidence": true,
+  "wholeGameGoal": "active",
+  "releaseReady": false
+}

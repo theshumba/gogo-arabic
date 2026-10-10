@@ -1,0 +1,11 @@
+import {starOasisWorkActor} from './starOasisLines.js';
+import {starOasisObjectAsset} from './starOasisProjection.js';
+import {canonicalStarOasisCommand} from './starOasisCommands.js';
+import {canonicalStarOasisSkip,starOasisDemoTarget} from './starOasisDemo.js';
+import {starOasisConversation,STAR_OASIS_READINGS} from './starOasis.js';
+import {STAR_OASIS_SPACES} from './starOasisPlaces.js';
+// Future live scene snapshots are mandatory. Authored static actors are not walking actors.
+export function canonicalStarOasisPlayerCommand(root,event,demo=false,physical){const o=demo===true?root.demo?.opening:root.opening,p=o?.position,s=root.oasisJourney?.starOasis,space=STAR_OASIS_SPACES[o?.map];if(!space||!p||!s||physical?.halted||physical?.playerMoving||!physical?.player||!Array.isArray(physical.people)||!Array.isArray(physical.entityTargets))return null;if(physical.player.map!==o.map||physical.player.x!==p.x||physical.player.y!==p.y||physical.revision!==s.revision)return null;if(physical.entityTargets.some(t=>t.map===o.map&&t.x===p.x&&t.y===p.y)||physical.people.some(t=>t.map===o.map&&t.x===p.x&&t.y===p.y))return null;
+ if(physical.playerTarget&&(physical.playerTarget.map!==o.map||physical.playerTarget.x!==p.x||physical.playerTarget.y!==p.y))return null;
+ if(['watch-model','watch','route-model','checkpoint'].includes(event?.type)){const actor=starOasisWorkActor(s.variant,event.type.startsWith('watch')?'watch':event.id);if(!actor||physical.modelAssets?.[actor]!==starOasisObjectAsset(s,actor))return null;}
+ const actor=['start','report'].includes(event?.type)?'starOasissafa':event?.type==='skip'?starOasisDemoTarget(s.phase,s.variant):['hear','support','model','clarify','reply'].includes(event?.type)?starOasisConversation(s)?.person:['return','return-model'].includes(event?.type)?event.person:null;const authored=space.people.find(a=>a.id===actor);if(authored){const live=physical.people.find(a=>a.id===actor&&a.map===o.map);if(!live||live.moving||live.x!==authored.x||live.y!==authored.y)return null;}if(['reading-model','reading'].includes(event?.type)&&!STAR_OASIS_READINGS.some(r=>r.id===event.id&&r.map===o.map))return null;return event?.type==='skip'?canonicalStarOasisSkip(root,event,demo):canonicalStarOasisCommand(root,event,demo);}

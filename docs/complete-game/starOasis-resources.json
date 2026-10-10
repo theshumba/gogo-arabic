@@ -1,0 +1,312 @@
+{
+  "version": 1,
+  "destination": "star_oasis",
+  "sourceNamespace": "starOasis",
+  "sourceOnly": true,
+  "registered": false,
+  "status": "isolated-source-pending-integration-media-browser-qualified-native-and-human-acceptance",
+  "counts": {
+    "maps": 5,
+    "castRows": 6,
+    "optionalNewWords": 2,
+    "campaignRequirementAdded": 0,
+    "conversations": 5,
+    "turnsPerConversation": 3,
+    "readings": 4,
+    "individualReturns": 6,
+    "sourceDemoPresets": 28,
+    "completeModels": 68,
+    "newOriginalCompleteModels": 67,
+    "canonicalCompleteModelReuses": 1,
+    "newDevelopmentClips": 69,
+    "canonicalDecodedReuses": 13,
+    "privateAudioBindings": 82,
+    "actualBrowserMediaEnded": 0,
+    "actualPlayerJourneys": 0
+  },
+  "fictionFrame": {
+    "period": null,
+    "authoredFiction": true,
+    "approvedRoute": {
+      "path": "docs/complete-game/route-plan.json",
+      "sha256": "fbdb86f576312a36fada0538fc47a3cc44b99e7a1c11a7ecd4fb76db92756e25"
+    },
+    "routeGenerator": {
+      "path": "scripts/build-complete-route-plan.py",
+      "sha256": "e917495359403df9a1d8b5241c9c80f32d83b29e57c8765d043e07f9afcb49a5"
+    },
+    "verifiedScope": "The approved stable destination is star_oasis with the five listed map suffixes and the purpose Navigate using described landmarks and ask for clarification.",
+    "scope": "Every person, place layout, model star, entrance, cloth, route, plaque quantity and dialogue is original teaching fiction. Stars are authored marks on native model stands and architectural supports.",
+    "realAstronomyClaims": false,
+    "realConstellationsBearingsDistancesOrTimes": false,
+    "historicalReconstruction": false,
+    "historicalQuotedSpeech": false,
+    "realNavigationInstruction": false
+  },
+  "arc": {
+    "purpose": "Navigate using described landmarks and ask for clarification.",
+    "maps": [
+      "star_oasis:watch-court",
+      "star_oasis:night-route",
+      "star_oasis:chart-tent",
+      "star_oasis:water-stop",
+      "star_oasis:ridge-shelter"
+    ],
+    "variants": [
+      "reed-arch",
+      "rock-arch"
+    ],
+    "account": "An actually heard general entrance clue remains beside two supported model descriptions. The visitor asks for clarification, chooses the distinguishing tree or stone reference and retains the complete route. Three existing plaques are prepared once and seated in order at the matching entrance, water-side path and cloth-marked shelter. Current native position and appearance must match each retained description.",
+    "conservation": "Exactly three fictional route plaques, available plus marked equals three. One observation reference and three sequential checkpoint observations are retained. Wrong dialogue and physical choices remain without changing plaques or observations.",
+    "completed": "Five three-turn conversations, a supported two-model watch check, a retained two-model agreement, three ended-model physical checkpoint actions and report. Four contextual readings and six individual returns unlock discovery and one finite visitor-partner or another-route-before-walking follow-up. Optional brief shelter rest follows report.",
+    "physicalResultGuard": "Current visible native model/entrance/water-side/shelter texture and position, safe player pose, revision and actor reservations must agree before canonical checkpoint commands. Authored source is never a live pose.",
+    "carry": "Existing plaques become native seated route supports. No inventory icon, cargo delivery, manuscript custody or restoration task."
+  },
+  "learning": {
+    "register": "Original fully vowelled fusha/MSA teaching. Qualified/native review pending.",
+    "profiles": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "beginner": "Actual ended prompt and every complete choice before selection, including the general clue, watch models, agreement and checkpoints. Repeat, clarification and meaning support remain usable. No mandatory writing.",
+    "letterReader": "Joined Arabic, restorable support and optional writing only an earlier correctly practised familiar model after teaching.",
+    "guards": [
+      "actual current model end",
+      "all choices heard",
+      "mounted component",
+      "unchanged profile/audio/context/revision",
+      "current proximity",
+      "unpaused state",
+      "actual displayed static cast",
+      "native safe pose",
+      "actor reservations",
+      "current visible positioned native texture"
+    ],
+    "unsupportedProgressRejected": [
+      "failed/cancelled/replaced playback",
+      "stale/moved/unmounted callbacks",
+      "support as teaching/mastery",
+      "selection/writing as speaking/transfer",
+      "normal demo-skip history",
+      "invented/reordered checkpoint outcomes"
+    ],
+    "speaking": "Optional and unassessed. No speaking evidence awarded.",
+    "save": "Exact-field additive leaf with bounded correction history, plaque conservation, ordered retained observations and complete route beside the original clue, dependent readings/returns and finite follow-up. Explicit demo presets/bypasses/reset remain isolated."
+  },
+  "lexicon": {
+    "receipt": {
+      "path": ".local/starOasis/lexical.json",
+      "sha256": "4fc8baea278f558fb58e9faed64be0635f3d4b04bb00be0a9fcbc81a7913702f"
+    },
+    "corpus": "asset-library/data/arabic/kaikki-wiktionary/kaikki.org-dictionary-Arabic.jsonl",
+    "corpusSHA256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "exactCandidates": {
+      "ghumud": {
+        "ar": "غُمُوضٌ",
+        "lemma": "غموض",
+        "line": 60672,
+        "lineSHA256": "fb28f95cbb5cb7d604ddd4bde59d1cb7b70b13abbe688023bc8897f605237021",
+        "sense": "uncertainty, ambiguity",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      },
+      "tamyiz": {
+        "ar": "تَمْيِيزٌ",
+        "lemma": "تمييز",
+        "line": 59567,
+        "lineSHA256": "3e38e77204df4510787fb3c17548199acaaf9d9a3cd5bc03f666ba6566825051",
+        "sense": "distinguishing, discriminating, discerning",
+        "formsVerified": true,
+        "attribution": "Wiktionary contributors via Kaikki, CC BY-SA 4.0 and GFDL; original English teaching gloss",
+        "nativeReview": "pending"
+      }
+    },
+    "registeredActualWORDS": 567,
+    "candidateModules": 75,
+    "dictionaryExports": 75,
+    "lexiconDocuments": 12,
+    "inventoryFiles": 88,
+    "dedup": "Actual registered WORDS including JSON-backed imports, every available scoped Words/Curriculum bank, all frozen destinations and Palace/Coastal lexicons, canonical IDs and normalized forms.",
+    "rejectedCollisions": [
+      "maalam, coastalIsletsWords",
+      "muftaraq, coastalTravelWords",
+      "wuduh, palaceGallery",
+      "istidlal, palaceGallery",
+      "iltibas, Cairo",
+      "dalala, PalaceAudience"
+    ],
+    "canonicalAliasesAdded": 0,
+    "campaignWordsAdded": 0,
+    "familiarCanonicalReuses": [
+      "najm",
+      "layl",
+      "masar",
+      "tawdih",
+      "sual",
+      "ishara",
+      "jiha",
+      "maa",
+      "yamin",
+      "yasar",
+      "malja",
+      "natija"
+    ],
+    "qualifiedNativeReview": "pending"
+  },
+  "audio": {
+    "manifest": {
+      "path": ".local/starOasis/audio/manifest.json",
+      "sha256": "58bbe7e0312329acbd047bca5fd66301701588a372f40a0b6ebb83f8b14ea41f"
+    },
+    "overlay": {
+      "path": ".local/starOasis/audio/overlay.json",
+      "sha256": "dd806bded7ad82d07295c3adf744e1376da778bd7445e501fcb0d07bb2003762"
+    },
+    "canonicalDecodeReceipt": {
+      "path": ".local/starOasis/audio/reuse-decodes.json",
+      "sha256": "cac0c03ff376995196534761cccc1c3b380ac140abec583ca49d42fa2cab7a73"
+    },
+    "voice": "Already-installed Majed, generated development placeholder",
+    "fileOnly": true,
+    "speakerOutput": false,
+    "networkSynthesis": false,
+    "newClipsIndependentlyDecoded": 69,
+    "canonicalReusesIndependentlyDecoded": 13,
+    "nonempty16BitPCM": true,
+    "baseProductionRowsPreserved": 1816,
+    "aliasRows": 0,
+    "duplicateClips": 0,
+    "canonicalCompleteModelReused": "maFirstHelp, exact existing Arabic and production file retained without alias or duplicate clip.",
+    "actualBrowserBindingsEnded": 0,
+    "browserReasonPending": "No Star Oasis Firefox slot authorized. Future private proof requires GOGO_STAR_OASIS_MEDIA_SLOT=authorized before output/browser.",
+    "futureSilentControls": {
+      "media.volume_scale": "0.0",
+      "elementsMuted": true,
+      "elementVolume": 0,
+      "webAudioGain": 0
+    },
+    "nativeHumanRecording": false,
+    "qualifiedNativeReview": "pending",
+    "releaseReady": false,
+    "productionImports": 0,
+    "retainedFailure": "Initial sandboxed Majed output was empty and PCM inspection rejected it. File-only authorized installed-voice generation then produced independently decoded nonempty clips. No playback occurred."
+  },
+  "composition": {
+    "source": {
+      "path": ".local/starOasis/source.json",
+      "sha256": "95a1e148cff1f8853e06f8001bb51fc5564fe2b25522d7601a6d7f1b04e6b9a0"
+    },
+    "construction": {
+      "path": ".local/starOasis/construction.json",
+      "sha256": "e06aa0a1330544034499cadb6696429d27356f903161b23d5a3388732ccaf5f3"
+    },
+    "scalePixels": 16,
+    "originalArtEntries": 35,
+    "states": 4,
+    "views": 60,
+    "phoneInspected": [
+      "starOasiscourt-idle-phone",
+      "starOasisroute-remembered-phone",
+      "starOasischart-remembered-phone",
+      "starOasiswater-remembered-phone",
+      "starOasisshelter-remembered-phone"
+    ],
+    "registeredInputPlaces": 231,
+    "registeredInputCastRows": 217,
+    "privateCompiledPlaces": 236,
+    "privateCompiledCastRows": 223,
+    "privateCanonicalCastKeys": 215,
+    "cast": "Six original fictional people with existing original faceless native stand-ins.",
+    "support": "Distinct court/model, two entrances, supported tent documents, pool-side paths and cloth-marked shelters. Native reading cards fit raised table widths. Model stars are authored objects, never observed real sky data. Water footprint stays hard under all states. Every supported activity and doorway has a safe reachable approach.",
+    "peopleSheetUnchanged": true,
+    "nativeWorkAnimationAccepted": false,
+    "actualPlayerCameraAccepted": false,
+    "romesteadDepthHumanAccepted": false,
+    "ownerAcceptance": "pending"
+  },
+  "normalGate": {
+    "actualEightPageEndingSatisfied": false,
+    "requirements": [
+      "genuine same-profile actual state and result",
+      "eight distinct canonical earned-page receipts",
+      "actually played completed manuscript ending",
+      "exact state/result/export/public backup hashes and exit zero",
+      "public backup/reset/isolation evidence",
+      "no fixture/demo markers"
+    ],
+    "rejectionReceipt": {
+      "path": ".local/starOasis/normal-preflight-rejections.json",
+      "sha256": "c5df9ba61588e98d6ec0e3efe6254788bb44c794dcb8526188753290eab3c02b"
+    },
+    "missingPredecessorProfilesRejected": [
+      "beginner",
+      "letters",
+      "reader"
+    ],
+    "rejectedBefore": [
+      "browser",
+      "network",
+      "listening",
+      "output"
+    ],
+    "futureDrivers": "Ordinary-control normal/public helpers imported only. Root must wire a disposable launcher after genuine predecessors exist. Fixtures never write actual saves or award predecessor pages/ending."
+  },
+  "sharedIntegration": {
+    "applied": false,
+    "sharedWrites": 0,
+    "pins": 23,
+    "privateCandidates": 6,
+    "guardFile": {
+      "path": "docs/complete-game/starOasis-shared-guards.json",
+      "sha256": "092aeb138fd0035fa3784622d6a022afd33330aaf09eefc33ddf72dca0f02f3f"
+    },
+    "proposalFile": {
+      "path": "docs/complete-game/starOasis-shared-proposal.json",
+      "sha256": "22e54ea0c958b9ad23d7c7b4cde2b75b80f29b8696ca69e2cbc6837120051945"
+    },
+    "remaining": [
+      "Preserve canonical production definitions and familiar voices; no optional campaign-word requirement",
+      "Qualified/native review and production media materialisation",
+      "Word-image materialisation from the two original contextual source images",
+      "NativeWord.jsx known demo letter-prefix list and ordinary StarOasis demo check/reset/selector registration",
+      "Native cast-sheet materialisation and animated work/held-support player evidence",
+      "Destination-specific dialogue travel gate and demo public-reset/save isolation acceptance",
+      "Actual eight-page ending predecessor and all three normal/public Firefox journeys",
+      "Human taste/player acceptance"
+    ],
+    "driftRejection": "Do not apply after any pinned shared byte drift. Recompose and review against root’s idle checkpoint. This script never writes shared files."
+  },
+  "earlierFrozen": {
+    "receipt": {
+      "path": ".local/starOasis/earlier-frozen-check.json",
+      "sha256": "907cd3f671b7628bd432d707c1c14114827e81432b52ee876f4eebc0a8763d08"
+    },
+    "byteExactFiles": 372
+  },
+  "sourceChecks": {
+    "receipt": {
+      "path": ".local/starOasis/source-tests.json",
+      "sha256": "4b2464556647d53affb1e9a2788416d50f18feb37db179d2acfa1188b646b783"
+    },
+    "files": 5,
+    "passed": 167,
+    "failed": 0,
+    "skipped": 0,
+    "ownedSyntaxFiles": 41,
+    "privateCandidateSyntaxFiles": 6,
+    "productionBuild": false
+  },
+  "resourceLimits": [
+    "Source fixtures, private compositions and PCM checks do not establish actual play.",
+    "No actual Star Oasis browser playback or normal/demo/public journey, native human voice, qualified Arabic acceptance or owner review.",
+    "Production media/shared integration, ordinary demo/public controls, animated native work/held support and three actual learner-profile journeys remain pending."
+  ],
+  "skillsRead": [
+    "gogo-world-look",
+    "closed-doors",
+    "definition-of-done",
+    "do-not-cross"
+  ]
+}

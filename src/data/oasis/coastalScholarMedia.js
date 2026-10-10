@@ -1,0 +1,4 @@
+import {COASTAL_SCHOLAR_RECAPS} from './coastalScholar.js';
+export const COASTAL_SCHOLAR_AUDIO_IDS=COASTAL_SCHOLAR_RECAPS.map(r=>r.line);
+export function coastalScholarAudioBinding(id,receipt){const recap=COASTAL_SCHOLAR_RECAPS.find(r=>r.line===id),row=receipt?.bindings?.[id];return recap?.model&&row&&row.canonicalAudioId===id&&row.ar===recap.model.ar&&row.en===recap.model.en&&row.source===recap.model.source&&row.generatedForScholar===false&&/^[a-f0-9]{64}$/.test(row.sha256)&&row.seconds>0&&row.peak>0&&row.review==='pending-native-review'&&row.nativeHumanRecording===false?row:null;}
+export function coastalScholarBoundAudio(audio,receipt){return {play(id){const row=coastalScholarAudioBinding(id,receipt);return row&&typeof audio?.play==='function'?audio.play(row.canonicalAudioId):Promise.reject(Error('The exact reused scholar model is unavailable.'));},stop(){audio?.stop?.();}};}

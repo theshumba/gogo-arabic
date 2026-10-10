@@ -76,5 +76,19 @@
   "earlierFailureStillRejected": true,
   "acceptedDistricts": 35,
   "acceptedPages": 5,
-  "releaseReady": false
+  "releaseReady": false,
+  "actualCompletedWholeJourneyRerun": {
+    "sessionId": 32222,
+    "actualTerminalExit": 0,
+    "result": ".local/complete-game-evidence/shelter-distinct-choices/gogo-mountain-scholar-beginner/result.json",
+    "resultSHA256": "d58bfee7ad0cc32ed6081b1bd4ff8d7ec5e5f9be7c8738c137af02257985eeb6",
+    "actualStrongCurrentModalityWords": 189,
+    "actualPerfectMasterAnswers": 189,
+    "actualSeparatePageCount": 6,
+    "registeredPartialFilesCompletedAndExact": 189,
+    "unexpectedHTTPResponses": [],
+    "helperSHA256": "44c393ef751ed6539420cfa585c7e70548a68dca969598e62168df2caa8e164f",
+    "nativeVoiceOrListeningAcceptance": false,
+    "priorRunningRecordRetained": true
+  }
 }

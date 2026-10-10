@@ -4,12 +4,12 @@
   "applied": false,
   "sharedWrites": 0,
   "productionWrites": 0,
-  "bridgeProposalSHA256": "a7c67a67d3a60c498aaf96c971ef2b4cdacba22fa3138b7e62e6a703f4455a14",
+  "bridgeProposalSHA256": "f38302c25f5b36df0528b2f1e4e0609ec0b956e432cec8b07d2caa433eee41d9",
   "browserGraphs": [
     "OpeningWorld",
     "OpeningScene"
   ],
-  "browserGraphInputs": 560,
+  "browserGraphInputs": 561,
   "branches": [
     {
       "profile": "beginner",

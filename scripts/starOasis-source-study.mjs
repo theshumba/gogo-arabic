@@ -1,0 +1,13 @@
+import {readFileSync,mkdirSync,writeFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {buildOpeningPlacements} from '../src/data/opening/placements.js';
+import {STAR_OASIS_SPACES,STAR_OASIS_IDS,STAR_OASIS_CAST,STAR_OASIS_ART,STAR_OASIS_PERIOD} from '../src/data/oasis/starOasisPlaces.js';
+import {STAR_OASIS_WORD_ART} from '../src/data/oasis/starOasisTeaching.js';
+import {starOasisDemoMoment} from '../src/data/oasis/starOasisDemo.js';
+import {projectStarOasisMap} from '../src/data/oasis/starOasisProjection.js';
+const out='.local/starOasis';mkdirSync(out,{recursive:true});
+const built=buildOpeningPlacements({spaces:STAR_OASIS_SPACES,ids:STAR_OASIS_IDS,cast:STAR_OASIS_CAST,assets:{...STAR_OASIS_ART,...STAR_OASIS_WORD_ART}}),maps=Object.fromEntries(Object.keys(STAR_OASIS_IDS).map(id=>[id,{...built.maps[id],review:{composition:'original-fictional-private-study-pending-owner-review',language:'pending-native-review',audio:'private-generated-development-placeholder; native-human-recording-pending'}}]));
+const originalRows=Object.fromEntries(STAR_OASIS_CAST.map(([id,,key])=>[id,built.peopleRows.findIndex(other=>built.castKeys[other]===key)]));if(Object.values(originalRows).some(n=>n<0))throw new Error('Unverified faceless stand-in row');
+const views=['idle','arch','crossing','remembered'].map(phase=>{const state=starOasisDemoMoment(phase,'reed-arch');return {phase,state,maps:Object.fromEntries(Object.entries(maps).map(([id,m])=>[id,projectStarOasisMap(m,state)]))};});
+const hashes=Object.fromEntries(['src/data/oasis/starOasis.js','src/data/oasis/starOasisPlaces.js','src/data/oasis/starOasisLines.js','src/data/oasis/starOasisCurriculum.js','public/assets/opening/people.png'].map(p=>[p,createHash('sha256').update(readFileSync(p)).digest('hex')]));
+writeFileSync(out+'/source.json',JSON.stringify({sourceOnly:true,registered:false,releaseReady:false,privateCompiledPlaces:Object.keys(built.maps).length,privateCompiledCastRows:built.peopleRows.length,privateCanonicalCastKeys:Object.keys(built.castKeys).length,period:STAR_OASIS_PERIOD,palette:built.palette,art:{...STAR_OASIS_ART,...STAR_OASIS_WORD_ART},assets:built.assets,spaces:STAR_OASIS_SPACES,originalRows,views,hashes},null,2));console.log(JSON.stringify({maps:5,states:4,sourceOnly:true,productionWrites:0}));

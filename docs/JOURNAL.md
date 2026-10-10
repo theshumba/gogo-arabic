@@ -2372,3 +2372,14 @@ The missing harbour voice now returns a real failed request, grants no hearing p
 Deliveries, Granada, the Palace scholar and the ending have frozen local source handoffs. Their finite tasks, exact word banks, retained accounts and manuscript assembly await genuine earlier journeys and integration. The boatyard's future controls are prepared for real carried work, saved questions, backups and exploration. No source fixture creates a player, page or ending. Nothing is published.
 
 Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. Two silent actual journeys remain running, the harbour delivery connection is prepared, and four further authored handoffs are saved. Thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.
+
+
+## 228. Three travellers carry the Mountain page
+
+The beginner now completes the Mountain manuscript journey alongside the reader and letter-aware traveller. Each recalls the complete bank, finishes the perfect challenge and takes the sixth page as a separate physical act. Their saved questions survive returning and a public backup. Exact complete recordings resolve the beginner's partial-file check without inventing hearing progress or human review.
+
+The current Departure story finishes every authored variation, and its actual development models end silently. Fresh normal journeys and their earlier Camp returns keep their own evidence root, preserving the earned parents already used by the scholar. Continuous exploration routes continue on the same game version. The world remains fixed while these travellers finish.
+
+The Coastal voyage and seventh scholar, Star Oasis and Palace player bridge now have frozen source handoffs. The boatyard's two working supports receive explicit private connections, while its finite kit, measured cloth, repaired hull and retained account keep their original geometry. No prepared route becomes a played journey, and no fixture awards a page or ending. Nothing is published.
+
+Where the story stands: thirty-five districts and five manuscript pages have controlled local acceptance. Three actual travellers hold the sixth page, full current Departure chapter coverage is complete, and four silent player journeys remain running. Thirty-three major pieces remain alongside the wider activities, continuing world, systems and human review. The full game goal stays active.

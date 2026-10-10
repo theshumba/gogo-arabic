@@ -443,6 +443,51 @@
   "supportedNativeHull": true,
   "finiteWorkStates": 29,
   "productionCompilerProjectionComparisons": 174,
+  "explicitWorkSupportActivities": {
+    "coastalBoatyard-kit-rack": {
+      "map": "coastalBoatyardTimber",
+      "activity": "coastal-boatyard-kit-work"
+    },
+    "coastalBoatyard-cutting-bench": {
+      "map": "coastalBoatyardLoft",
+      "activity": "coastal-boatyard-cloth-work"
+    }
+  },
+  "workTargetScreenChecks": 203,
+  "compiledActivityScreenChecks": 804,
+  "distinctConnectedScreenTargets": [
+    "coastalBoatyard-gate-account-card",
+    "coastalBoatyard-study:coastalBoatyardGate-card",
+    "coastalBoatyard-gate-rest",
+    "coastalBoatyardSawsan",
+    "coastalBoatyard-boat",
+    "coastalBoatyard-hull-check-card",
+    "coastalBoatyard-sail-check-card",
+    "coastalBoatyard-study:coastalBoatyardSlip-card",
+    "coastalBoatyardRuqayya",
+    "coastalBoatyard-kit-rack",
+    "coastalBoatyard-original-card",
+    "coastalBoatyard-study:coastalBoatyardTimber-card",
+    "coastalBoatyard-hull-kit",
+    "coastalBoatyardBilal",
+    "coastalBoatyard-cutting-bench",
+    "coastalBoatyard-measurement-card",
+    "coastalBoatyard-study:coastalBoatyardLoft-card",
+    "coastalBoatyard-cloth-stock",
+    "coastalBoatyard-thread-spool",
+    "coastalBoatyardDana",
+    "coastalBoatyard-record-old-card",
+    "coastalBoatyard-record-current-card",
+    "coastalBoatyard-study:coastalBoatyardRecords-card",
+    "coastalBoatyardYasir",
+    "coastalBoatyard-launch-account-card",
+    "coastalBoatyard-launch-samples-card",
+    "coastalBoatyard-study:coastalBoatyardLaunch-card",
+    "coastalBoatyard-launch-rest",
+    "coastalBoatyardMarwan",
+    "coastalBoatyard-cloth-remnant"
+  ],
+  "frozenAuthoredPlacesPreserved": true,
   "unrelatedPlacesRecompiledAtRuntime": 0,
   "backups": [
     {
@@ -470,8 +515,8 @@
       "publicBackupRoundTrip": true
     }
   ],
-  "proposalSHA256": "c89784e3d8194a46ecf55946467f0b4770e32fe628a5452de41f704a0316cb57",
-  "bundleSHA256": "f6f9e071125cb0ef0721624cda04f9644010cc0eb9ae2e5c56b1f5ec19ce415a",
+  "proposalSHA256": "e6457161bafcc4efbe156da59b071b3cc12d0f86d3e69dd48c745a0cee63074a",
+  "bundleSHA256": "9a480dee5bb9f1e3bc6c56118151940e500834b3df20646b584845b666f18770",
   "actualArrivalParents": 0,
   "actualBoatyardJourneys": 0,
   "acceptedDistricts": 35,

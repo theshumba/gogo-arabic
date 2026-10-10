@@ -1,0 +1,214 @@
+{
+  "observedAt": "2026-10-10T22:13:06.887918+00:00",
+  "status": "Frozen isolated source/native composition/file-only PCM preparation, no Firefox or player acceptance",
+  "evidenceSHA256": {
+    ".local/coastalVoyage/source-evidence.json": "926942ee2b682faa27d74ede9d7ab52c211dd585aef103ace661f3352d18f9c5",
+    ".local/coastalVoyage/inspection.json": "76adc28d579819c972295a44537fa1affcbd0ec1e9be4f18bd4dea8a1c95163f",
+    ".local/coastalVoyage/study/construction.json": "70d0460fee9d5b27acf2ea80e18ec25c420e28a1d6703728c1915425be1ed2ff",
+    ".local/coastalVoyage/study/protected-hashes.json": "7a61dbfa3cdd7e23077a55058d5783b796bc9a55d8a5a13f1b477f3897ff138a",
+    ".local/coastalVoyage/audio/manifest.json": "0392327246904cf4a247aa5e3e35c9a447084fb74000ea041bfc3184424abd74",
+    ".local/coastalVoyage/syntax.json": "9c76e8fc16e39308d5dcc7dec4f14f35c9643b300a986bd77cff0a911b6cb87b",
+    ".local/coastalVoyage/test-results.json": "70fd8f43d2285933e689f601a36cb549582190ef68501aebd0b783642b54a5d8",
+    ".local/coastalVoyage/word-art/manifest.json": "32b81e63cdf8572c8cd97dbb6238d63f6a2ac26ea460260bd5be910ebe42fd0e",
+    ".local/coastalVoyage/audio/overlay.json": "05bd99db52ee387e9adce7de6a620612cadb84001cda59f8e699ac39583327cd"
+  },
+  "regionalAllocation": {
+    "regional": 140,
+    "arrival": 24,
+    "boatyard": 24,
+    "travel": 24,
+    "islets": 23,
+    "deliveries": 22,
+    "voyage": 23,
+    "selected": 140,
+    "remaining": 0,
+    "preservedTravelIdentity": "coastal_port:records",
+    "preservedDeliveriesIdentity": "coastal_port:deliveries"
+  },
+  "newDefinitions": 23,
+  "newAuthoredModels": 50,
+  "newMediaRows": 73,
+  "exactEarlierModelReuses": 3,
+  "independentNonemptyPCM": 76,
+  "actualMutedFirefoxEnds": 0,
+  "actualRegisteredAudioRowsPreserved": 1816,
+  "privateVoyageOverlayRows": 1889,
+  "futureCombinedCoastalAudioRows": 2170,
+  "noAliasRows": true,
+  "dictionary": {
+    "source": "Retained local Kaikki/Wiktionary Arabic JSONL, exact forms/senses/line hashes in coastalVoyageLexicon.json",
+    "sha256": "21109d073ba3c433d47f5621b8547268d1814f930c97c1d5da52d479a4dab549",
+    "downloads": 0,
+    "qualifiedReview": "pending"
+  },
+  "sourceExercise": {
+    "status": "Canonical isolated source preparation, not played parents or acceptance",
+    "normal": [
+      {
+        "profile": "beginner",
+        "variant": "office-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "beginner",
+        "variant": "cabin-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 0,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "office-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "reader",
+        "variant": "cabin-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "office-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      },
+      {
+        "profile": "letters",
+        "variant": "cabin-first",
+        "events": 129,
+        "restores": 129,
+        "wrongRecoveries": 7,
+        "writes": 3,
+        "storyReady": true,
+        "learningReady": false
+      }
+    ],
+    "chapters": 48,
+    "normalBrowserRuns": 0,
+    "humanAcceptance": "pending",
+    "releaseReady": false
+  },
+  "nativeConstruction": {
+    "constructionOnly": true,
+    "maps": 6,
+    "states": 251,
+    "renderedViews": 508,
+    "originalPieces": 43,
+    "newCastRows": 6,
+    "preservedCastRows": 217,
+    "registeredMapsUnchanged": 231,
+    "protectedFiles": 5271,
+    "protectedChanged": [],
+    "nativeStrip": [
+      10,
+      12
+    ],
+    "supportedHeldPixelsExact": 5,
+    "carryDirections": 4,
+    "carryFrames": 4,
+    "finiteWork": "One itinerary strip receives two actual ordered stop stamps while held, then is mounted beside its retained earlier plan. Four conserved ink portions, fixed stamps and actual palace-road arrival. Next boarding stays planned; boat stays moored.",
+    "nativeQualifiedOwnerReview": "pending",
+    "registeredPlayerJourneys": 0,
+    "releaseReady": false
+  },
+  "tests": {
+    "testFiles": 10,
+    "passed": 56,
+    "failed": 0,
+    "syntaxChecks": 60,
+    "actualBrowserLearningClaim": false
+  },
+  "frozenEarlierHandoffs": [
+    {
+      "namespace": "coastalBoatyard",
+      "manifestSHA256": "c5bea76aeb57291b83d4bcc705628423b4d6b8a2a3a907612818033996fbb621",
+      "fileCount": 46,
+      "acknowledgedRootDeltas": [
+        {
+          "path": "scripts/coastalBoatyardWordArt.py",
+          "earlierSHA256": "2ac0ac05b006c6d872a1581c08ce759bd95a20f98db0847963f290bbb92bd2dc",
+          "currentSHA256": "ed28256e9ea9e7345411f0b15332ccd9511a9fe69796465c618d5b1c00788115",
+          "rootDelta": "docs/complete-game/coastalBoatyard-runtime-art.json",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalTravel",
+      "manifestSHA256": "6083c929c8c4a7c655dc666eea0a75ae536825e0d6ed44316eeecbef377e7e84",
+      "fileCount": 39,
+      "acknowledgedRootDeltas": [
+        {
+          "path": "scripts/coastalTravelStudy.py",
+          "earlierSHA256": "6e76eb1f75a1ae1f60a3aaf1c13884de1c357bf5abd7de7dd2fbe93608407a62",
+          "currentSHA256": "2ca0e5ff2d1e5be7bffc7250fc9158c2e08537a2b74ca1e5d808066b988ab76b",
+          "rootDelta": "docs/complete-game/coastalTravel-root-source-delta.json",
+          "changedByThisTask": false
+        }
+      ],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalIslets",
+      "manifestSHA256": "4846075d4b0a259391b013485c43410d8eeed21648a1b9b7db672ad76dfefd19",
+      "fileCount": 40,
+      "acknowledgedRootDeltas": [],
+      "otherChangedFiles": []
+    },
+    {
+      "namespace": "coastalDeliveries",
+      "manifestSHA256": "718a39685765f2171c9cb1b6f6a638c1533de61d357735241efb3ce4d16ddcc9",
+      "fileCount": 41,
+      "acknowledgedRootDeltas": [],
+      "otherChangedFiles": []
+    }
+  ],
+  "arrivalUnappliedActivityPrerequisite": {
+    "status": "Root-owned unapplied two Arrival destination-table activities, prerequisite for future actual player integration",
+    "sourceSHA256": "8b5ad6948bc571ef932de8ed0cb194c0cf0bc24009de05c7a41cb82559224ffc",
+    "script": "scripts/coastalArrival-delivery-proposals.mjs",
+    "scriptSHA256": "ecb6112e1a3eeafb7a9105429339e1bf7852cd0e170f6a733f95404efa232f03",
+    "applied": false,
+    "receipt": ".local/complete-game-evidence/coastal-arrival-delivery-registration/proposal.json",
+    "receiptSHA256": "f82e199f6298d93460fe63cd6523b7453d45e1c806566a7c20e085cf876bf83b"
+  },
+  "speakerOutput": false,
+  "paidVoiceCalls": 0,
+  "networkVoiceCalls": 0,
+  "browserLaunched": false,
+  "sharedWrites": 0,
+  "productionWrites": 0,
+  "builds": 0,
+  "ownerRecordsWritten": 0,
+  "staged": false,
+  "committedByThisTask": false,
+  "published": false,
+  "normalPlayerJourneys": 0,
+  "publicPlayerJourneys": 0,
+  "nativeQualifiedOwnerReview": "pending",
+  "humanLearningSpeakingTransferAcceptance": "pending",
+  "releaseReady": false
+}
