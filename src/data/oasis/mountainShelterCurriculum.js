@@ -1,4 +1,4 @@
-// Verified source nouns and contextual studies, unregistered and pending qualified/native review.
+// Verified source nouns and contextual studies, registered development content, pending qualified/native review.
 export const MOUNTAIN_SHELTER_WORDS={
   "minshar": {
     "ar": "مِنْشَارٌ",

@@ -1137,3 +1137,8 @@ _weather_spec=_weather_import.spec_from_file_location('weather_cast_builder',_We
 _weather_module=_weather_import.module_from_spec(_weather_spec);_weather_spec.loader.exec_module(_weather_module)
 from types import SimpleNamespace as _WeatherNamespace
 _weather_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))
+
+# Shelter adults append distinct costumes to the same native faceless bodies.
+_shelter_spec=_weather_import.spec_from_file_location('shelter_cast_builder',_WeatherPath(__file__).resolve().parents[2]/'scripts/build-mountain-shelter-assets.py')
+_shelter_module=_weather_import.module_from_spec(_shelter_spec);_shelter_spec.loader.exec_module(_shelter_module)
+_shelter_module.register_cast(_WeatherNamespace(G_CAST=G_CAST))

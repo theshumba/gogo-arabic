@@ -583,7 +583,7 @@
       "id": "mountain_village",
       "name": "Mountain Village",
       "kind": "campaign",
-      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court, Hearth and Weather, each accepted in all three controlled normal profiles with earlier-world returns. Shelter now has source construction/work/story/demo, an additive normal/demo save connection and isolated development audio, with player/word/trial/audio registration still ahead; human language/voice/owner review remains pending.",
+      "sourceStatus": "Legacy rooms plus registered native Arrival, Healer Court, Hearth and Weather accepted in all three controlled normal profiles. Shelter now has connected places, finite workers, requests, two independent inspections, teaching, development audio, strict trial and owner-demo chapters. Actual normal/public journeys and all human review remain pending.",
       "exteriorsPresent": 1,
       "connectedInteriorIds": [
         "mountain_home_interior",
@@ -1291,7 +1291,7 @@
         ]
       },
       "nativeShelterPreparation": {
-        "status": "Source story plus additive normal/demo root save connection and isolated generated development audio. Player places, words, trial and audio remain unregistered; no new district acceptance.",
+        "status": "Registered Shelter player places, finite workers, teaching, audio, strict trial and 84 owner-demo chapter combinations. Full normal/public journeys and human review remain pending; no new district acceptance.",
         "newSourceMaps": 6,
         "sourceCastRowsAdded": 6,
         "originalArtEntries": 63,
@@ -1304,7 +1304,7 @@
         "normalBrowserJourneys": 0,
         "publicBrowserJourneys": 0,
         "releaseReady": false,
-        "next": "Connect player places and physical travel, teaching, audio, the district trial and owner-demo controls. Run actual normal/public Firefox journeys and earlier-world returns before accepting the district; continue the complete later scope.",
+        "next": "Finish actual compiled public chapter/skip routes, all three normal Firefox journeys and earlier-world returns before accepting Shelter. Continue Pass Departure, sixth scholar/page and the entire later scope.",
         "evidence": "docs/complete-game/mountain-shelter-work-evidence.json",
         "sourceStoryBranches": 24,
         "sourceStoryAcceptedEvents": 32652,
@@ -1317,7 +1317,7 @@
         "sourcePlaceInspections": 2,
         "sourceReadings": 4,
         "sourceCharacterReturns": 6,
-        "unregisteredModelDrafts": 85,
+        "unregisteredModelDrafts": 0,
         "sourceDemoChapters": 21,
         "sourceDemoSkipKinds": 19,
         "sourceDemoContinuations": 160,
@@ -1332,7 +1332,7 @@
           "failed": 0,
           "skipped": 0
         },
-        "fullRegressionRerun": false,
+        "fullRegressionRerun": true,
         "storyDemoEvidence": "docs/complete-game/mountain-shelter-story-demo-evidence.json",
         "normalRootBranches": 12,
         "demoRootBranches": 12,
@@ -1349,10 +1349,31 @@
         },
         "isolatedDevelopmentAudioClips": 111,
         "actualIsolatedFirefoxDecodedAndEnded": 111,
-        "registeredShelterAudioClips": 0,
+        "registeredShelterAudioClips": 111,
         "protectedProductionFilesUnchangedByAudio": 3385,
         "rootEvidence": "docs/complete-game/mountain-shelter-root-evidence.json",
-        "developmentAudioEvidence": "docs/complete-game/mountain-shelter-development-audio-evidence.json"
+        "developmentAudioEvidence": "docs/complete-game/mountain-shelter-development-audio-evidence.json",
+        "registeredPlaces": 6,
+        "registeredDefinitions": 26,
+        "registeredModelDrafts": 85,
+        "registeredShelterTrialContracts": 1,
+        "registeredStaticArt": 63,
+        "earlierPlacesPreserved": 212,
+        "earlierWordDefinitionsPreserved": 478,
+        "earlierCastPixelsPreserved": 198,
+        "registeredProtectedFilesUnchanged": 3503,
+        "playerConnectionEvidence": "docs/complete-game/mountain-shelter-player-connection-evidence.json",
+        "playerConnectionRegression": {
+          "passed": 7122,
+          "failed": 0,
+          "existingSkips": 11,
+          "files": 464
+        },
+        "currentCompiledBuild": "4a1a4597d61d",
+        "currentPublicChapterActiveSession": 59933,
+        "currentPublicPreviewActiveSession": 53270,
+        "registeredFirefoxClipsDecodedAndEnded": 111,
+        "publicChapterResult": "Running; no complete chapter acceptance recorded yet."
       }
     },
     {
@@ -2952,10 +2973,10 @@
       "/opening?mode=demo"
     ],
     "sharedPlacements": "src/data/opening/placements.js",
-    "sourceSceneCount": 212,
+    "sourceSceneCount": 218,
     "constructionOnlyDistricts": [],
     "playerConnectionPendingBrowserDistricts": [],
-    "runtime": "212 registered native places, 478 development definitions, 1515 development model/word entries, 198 cast rows and 39 trial contracts. Controlled local acceptance is 34 districts and five scholars/pages, including all three Weather journeys and earlier Camp returns. All human language/voice/scene/outcome and full-game release requirements remain pending.",
+    "runtime": "218 registered native places, 504 development definitions, 1626 development model/word entries, 204 cast rows and 40 trial contracts. Controlled local acceptance remains 34 districts and five scholars/pages. Shelter is connected but not yet accepted. All human review and full-game release requirements remain pending.",
     "connectedDemoMaps": [
       {
         "id": "farmland:harvest:harvest-green",
@@ -7967,7 +7988,7 @@
     "trial": "Herds: all twenty taught, actual arrival inspected/reported and four familiar comparisons, then delayed independent recall in the practised modality, 97% strong and perfect answers with calm mode. Normal Farm Workshops: all twenty taught after both produced orders delivered/reported and four supported before/after studies; Animal care: all twenty taught after both keeper responses checked and reported and four supported word-family studies; Orchard: all twenty taught after both sorted batches delivered and reported and four supported comparison studies; Canal Junction: all twenty taught after both routes reported and four supported instruction studies; Farm Village: all twenty taught after the completed routine report and four supported verb studies; Trade Council: all twenty taught after both fulfilled agreements and four supported studies; Provision Lanes: all twenty taught after kitchen restock and four supported studies; Caravan Market: all twenty taught after dispatch and four label studies; village: all sixteen taught; Groves, Spring, Souk and Scholars\u2019 Quarter: twenty taught in each; Caravan Road: twenty-four; Library entrance: twenty after the visitor report and joined-word study; Binders\u2019 Lane: twenty after the repaired book and mark comparisons; Catalogue: twenty after the three copies, cards, readers and four demonstrative examples; Script School: twenty after the four notes, two installations and four agreement studies; Observatory: twenty after three compared views, checked records, publication and four hamza studies; Oasis master: all 85 currently connected words, including four optional room words, with the planned 35 additional Oasis definitions still outstanding; 97% strong with delayed independent recall in the practised modality, perfect-answer pass and calm mode. Demo skips create story consequences only.",
     "learningEvidence": "Heard, taught, assisted and independent listening/reading records are separate. Recording is optional and unscored; context recall is not established transfer. Question distractors require actual teaching in the same modality; a lone known word stays supported, with no independent recall. src/data/opening/questionChoices.js.",
     "originalSaves": "Explicit previewed copy or progress-file import, with one recoverable previous opening; original strong flags create no new FSRS evidence.",
-    "modelVoice": "1515 local development model/word entries. Weather adds 87 separate clips, all decoded and ended in the accepted compiled Firefox chapter probe. Qualified/native voice review remains pending.",
+    "modelVoice": "1626 local development model/word entries. Shelter registers 111 separate generated placeholders. Native recordings and qualified review remain pending.",
     "work": {
       "source": "src/data/oasis/life.js",
       "simulation": "src/game/living/simulation.js",
@@ -9244,7 +9265,7 @@
   },
   "learning": {
     "approvedOpening": "experiments/five/shared/core.js",
-    "campaignIntegration": "212 registered native places, 478 development definitions, 1515 development model/word entries, 198 cast rows and 39 trial contracts. Controlled local acceptance is 34 districts and five scholars/pages, including all three Weather journeys and earlier Camp returns. All human language/voice/scene/outcome and full-game release requirements remain pending.",
+    "campaignIntegration": "218 registered native places, 504 development definitions, 1626 development model/word entries, 204 cast rows and 40 trial contracts. Controlled local acceptance remains 34 districts and five scholars/pages. Shelter is connected but not yet accepted. All human review and full-game release requirements remain pending.",
     "qualifiedReview": "pending",
     "measuredPlaytime": "pending",
     "alphabetLetters": 28,
